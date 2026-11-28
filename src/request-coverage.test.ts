@@ -618,3 +618,22 @@ test("dated Mitsubishi UK price lists add the Galant Estate for 2002-2004 withou
   const plain = searchVehicles("2003 Mitsubishi Galant", { fuzzy: false }).find(r => r.kind === "model");
   expect(plain?.modelName.toUpperCase()).toBe("GALANT");
 });
+
+test("dated Vauxhall UK Omega pages add the Omega Estate for 1996-2003 without replacing the Omega rows", () => {
+  for (const year of [1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003]) {
+    const hit = searchVehicles(`${year} Vauxhall Omega Estate`, { fuzzy: false }).find(r => r.kind === "model");
+    expect(hit).toMatchObject({ makeId: 100101, matchKind: "exact" });
+    expect(hit?.modelName.toUpperCase()).toBe("OMEGA ESTATE");
+    expect(hit?.years).toContain(year);
+    expect(resolveVehicle(`${year} Vauxhall Omega Estate`, { market: "GB" }).status).toBe("MATCHED");
+  }
+  for (const year of [1995, 2004]) {
+    expect(searchVehicles(`${year} Vauxhall Omega Estate`, { fuzzy: false }).find(r => r.kind === "model")).toBeUndefined();
+    expect(resolveVehicle(`${year} Vauxhall Omega Estate`, { market: "GB" }).status).toBe("YEAR_UNVERIFIED");
+  }
+  expect(resolveVehicle("2001 Vauxhall Omega Estate", { market: "FR" }).status).toBe("SCOPE_UNVERIFIED");
+  const plain = searchVehicles("2001 Vauxhall Omega", { fuzzy: false }).find(r => r.kind === "model");
+  expect(plain?.modelName.toUpperCase()).toBe("OMEGA");
+  const omega = getModels({ makeId: 100101, year: 2001 }).find(r => r.modelName.toUpperCase() === "OMEGA");
+  expect(omega?.modelId).toBe(1151091187);
+});
