@@ -6094,6 +6094,72 @@
       "yearBasis": "catalog-year",
       "url": "https://web.archive.org/web/20030921093635/http://vauxhall.co.uk:80/showroom/search/engines.jhtml?brand=Omega&trimLevel=CD&bodyStyle=5-door+estate&displayType=search&vehicleType=Car",
       "note": "Official Vauxhall UK online showroom engine page for the Omega CD 5-door estate (vauxhall.co.uk/showroom/search/engines.jhtml); captured 2003-09-21. The Omega Elite 5-door estate page was captured 2003-12-20 (https://web.archive.org/web/20031220231435/http://vauxhall.co.uk:80/showroom/search/engines.jhtml?brand=Omega&trimLevel=Elite&bodyStyle=5-door+estate&vehicleType=Car) and the 2003-10-06 Omega trim page describes the GLS as a saloon or estate (https://web.archive.org/web/20031006030718/http://vauxhall.co.uk:80/showroom/search/models.jhtml?brand=Omega&vehicleType=Car). Vauxhall UK sold the Omega as a four-door saloon and a five-door estate; the estate is listed here as 'Omega Estate', a body of its own beside the existing VAUXHALL OMEGA row. The capture establishes the estate was offered in that calendar year; the cited copy is the Internet Archive's. Calendar marketed year only, not factory model year or generation. No year before 1996 is claimed (the earliest dated vauxhall.co.uk Omega capture is 1996-11-26) and no year after 2003 is claimed (the 2004-02-27 vauxhall.co.uk Omega showroom capture lists no trim levels, and no dated 2004 Omega estate page was found). The existing VAUXHALL OMEGA row and the OPEL Omega rows are unchanged. Facts only; no text or images copied. Retrieved 2026-11-28."
+    },
+    {
+      "year": 2014,
+      "makeId": 449,
+      "make": "MERCEDES-BENZ",
+      "model": "B-Class Electric Drive",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=35247",
+      "note": "U.S. EPA FuelEconomy.gov vehicle record 35247 (web service https://www.fueleconomy.gov/ws/rest/vehicle/35247): model year 2014, Mercedes-Benz 'B-Class Electric Drive', base model 'B-Class Electric Drive', Midsize Cars, battery-electric (132 kW AC induction), front-wheel drive. The all-electric U.S. B-Class (EPA names it 'B-Class Electric Drive' for 2014-2015 and 'B250e' for 2016-2017); its own model, not the petrol B-Class or the ambiguous EU-registry 'ELECTRIC DRIVE'/'B 250 E' rows. Retrieved 2026-11-29.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2015,
+      "makeId": 449,
+      "make": "MERCEDES-BENZ",
+      "model": "B-Class Electric Drive",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=35960",
+      "note": "U.S. EPA FuelEconomy.gov vehicle record 35960 (web service https://www.fueleconomy.gov/ws/rest/vehicle/35960): model year 2015, Mercedes-Benz 'B-Class Electric Drive', base model 'B-Class Electric Drive', Midsize Cars, battery-electric (132 kW AC induction), front-wheel drive. The all-electric U.S. B-Class (EPA names it 'B-Class Electric Drive' for 2014-2015 and 'B250e' for 2016-2017); its own model, not the petrol B-Class or the ambiguous EU-registry 'ELECTRIC DRIVE'/'B 250 E' rows. Retrieved 2026-11-29.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2016,
+      "makeId": 449,
+      "make": "MERCEDES-BENZ",
+      "model": "B250e",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=36997",
+      "note": "U.S. EPA FuelEconomy.gov vehicle record 36997 (web service https://www.fueleconomy.gov/ws/rest/vehicle/36997): model year 2016, Mercedes-Benz 'B250e', base model 'B-Class Electric Drive', Midsize Cars, battery-electric (132 kW AC induction), front-wheel drive. The all-electric U.S. B-Class (EPA names it 'B-Class Electric Drive' for 2014-2015 and 'B250e' for 2016-2017); its own model, not the petrol B-Class or the ambiguous EU-registry 'ELECTRIC DRIVE'/'B 250 E' rows. Retrieved 2026-11-29.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2017,
+      "makeId": 449,
+      "make": "MERCEDES-BENZ",
+      "model": "B250e",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=38002",
+      "note": "U.S. EPA FuelEconomy.gov vehicle record 38002 (web service https://www.fueleconomy.gov/ws/rest/vehicle/38002): model year 2017, Mercedes-Benz 'B250e', base model 'B-Class Electric Drive', Midsize Cars, battery-electric (132 kW AC induction), front-wheel drive. The all-electric U.S. B-Class (EPA names it 'B-Class Electric Drive' for 2014-2015 and 'B250e' for 2016-2017); its own model, not the petrol B-Class or the ambiguous EU-registry 'ELECTRIC DRIVE'/'B 250 E' rows. Retrieved 2026-11-29.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2016,
+      "makeId": 449,
+      "make": "MERCEDES-BENZ",
+      "model": "B-Class Electric Drive",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=36997",
+      "note": "U.S. EPA FuelEconomy.gov vehicle record 36997 (web service https://www.fueleconomy.gov/ws/rest/vehicle/36997): model year 2016 'B250e' carries EPA base model 'B-Class Electric Drive' (Midsize Cars, battery-electric, 132 kW AC induction, front-wheel drive), the same base model as EPA records 35247 (2014) and 35960 (2015). Published under the EPA base model name so the all-electric U.S. B-Class keeps one model across 2014-2017; the exact model-year name 'B250e' is recorded separately. Retrieved 2026-11-29.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2017,
+      "makeId": 449,
+      "make": "MERCEDES-BENZ",
+      "model": "B-Class Electric Drive",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=38002",
+      "note": "U.S. EPA FuelEconomy.gov vehicle record 38002 (web service https://www.fueleconomy.gov/ws/rest/vehicle/38002): model year 2017 'B250e' carries EPA base model 'B-Class Electric Drive' (Midsize Cars, battery-electric, 132 kW AC induction, front-wheel drive), the same base model as EPA records 35247 (2014) and 35960 (2015). Published under the EPA base model name so the all-electric U.S. B-Class keeps one model across 2014-2017; the exact model-year name 'B250e' is recorded separately. Retrieved 2026-11-29.",
+      "yearBasis": "model-year"
     }
   ],
   "catalogYearMetadata": {

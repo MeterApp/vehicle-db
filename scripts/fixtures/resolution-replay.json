@@ -152,5 +152,7 @@
   {"query":"2018 Ford KA+ TREND","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Ka Sedan"]},
   {"query":"2018 Ford Ka+ Sedan","cohort":"synthetic","expectedStatus":"SCOPE_UNVERIFIED"},
   {"query":"2003 SAIPA Pride","cohort":"synthetic","options":{"market":"IR"},"expectedStatus":"MATCHED","forbiddenModelNames":["Rio","Avella"]},
-  {"query":"2003 Kia Pride","cohort":"synthetic","expectedStatus":"YEAR_UNVERIFIED"}
+  {"query":"2003 Kia Pride","cohort":"synthetic","expectedStatus":"YEAR_UNVERIFIED"},
+  {"query":"2014 Mercedes-Benz B-Class Electric Drive","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["B-Class","B CLASS","B 250","ELECTRIC DRIVE"]},
+  {"query":"2017 Mercedes-Benz B-Class Electric Drive","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["B-Class","B CLASS","B 250","ELECTRIC DRIVE"]}
 ]
