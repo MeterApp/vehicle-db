@@ -1,4 +1,12 @@
 import data from "./data";
+import {
+  buildSearchIndex,
+  normalizeSearchText,
+  type IndexedMakeRow,
+  type IndexedModelRow,
+  type SearchIndex,
+  type SearchText,
+} from "./search-index";
 
 export type VehicleSearchMatchKind = "exact" | "prefix" | "token" | "contains" | "fuzzy";
 
@@ -47,43 +55,6 @@ export interface VehicleModelSearchResult extends VehicleSearchResultBase {
 
 export type VehicleSearchResult = VehicleMakeSearchResult | VehicleModelSearchResult;
 
-interface SearchText {
-  spaced: string;
-  compact: string;
-  tokens: string[];
-}
-
-interface IndexedMakeRow {
-  year: number;
-  vehicleTypeId: number;
-  sourceMask: number;
-}
-
-interface IndexedMake {
-  makeId: number;
-  makeName: string;
-  forms: SearchText[];
-  rows: IndexedMakeRow[];
-}
-
-type IndexedModelRow = (typeof data.models)[number];
-
-interface IndexedModel {
-  makeId: number;
-  makeName: string;
-  vehicleTypeId: number;
-  vehicleTypeName: string;
-  makeForms: SearchText[];
-  modelForms: SearchText[];
-  combinedForms: SearchText[];
-  rows: IndexedModelRow[];
-}
-
-interface SearchIndex {
-  makes: IndexedMake[];
-  models: IndexedModel[];
-}
-
 interface LexicalMatch {
   kind: VehicleSearchMatchKind;
   rank: number;
@@ -118,29 +89,8 @@ const MATCH_RANK: Record<VehicleSearchMatchKind, number> = {
   fuzzy: 4,
 };
 
-// These are search-only colloquialisms. They do not rewrite catalog identities.
-const MAKE_SEARCH_ALIASES = new Map<string, string[]>([
-  ["alfa romeo", ["alfa"]],
-  ["bmw", ["bimmer", "beemer"]],
-  ["chevrolet", ["chevy"]],
-  ["general motors", ["gm"]],
-  ["harley davidson", ["harley"]],
-  ["mercedes benz", ["mercedes", "benz", "merc"]],
-  ["volkswagen", ["vw"]],
-  // TQ WULING is the official Malaysian brand; retain its published identity.
-  ["tq wuling", ["wuling"]],
-  // Reviewed manufacturer brand names; numeric catalog make IDs stay stable.
-  // Evidence: data/identity/catalog.json makeAliases (Hero FY2024-25 report,
-  // Maruti Suzuki March 2026 sales release). These are lexical candidates only.
-  ["hero", ["hero motocorp"]],
-  ["maruti", ["maruti suzuki"]],
-]);
-
 const sourceMaskById = new Map(
   data.sources.map((source, index) => [source.source_id, 2 ** index]),
-);
-const vehicleTypeNameById = new Map(
-  data.vehicleTypes.map((type) => [type.vehicle_type_id, type.vehicle_type_name]),
 );
 
 let _searchIndex: SearchIndex | null = null;
@@ -324,113 +274,8 @@ function collectMatches(
 }
 
 function getSearchIndex(): SearchIndex {
-  if (_searchIndex) return _searchIndex;
-
-  const makesById = new Map<number, IndexedMake>();
-  const makeRowsById = new Map<number, Map<string, IndexedMakeRow>>();
-  for (const make of data.makes) {
-    const baseForm = normalizeSearchText(make.make_name);
-    const aliases = MAKE_SEARCH_ALIASES.get(baseForm.spaced) ?? [];
-    makesById.set(make.make_id, {
-      makeId: make.make_id,
-      makeName: make.make_name,
-      forms: uniqueForms([baseForm, ...aliases.map(normalizeSearchText)]),
-      rows: [],
-    });
-    makeRowsById.set(make.make_id, new Map());
-  }
-
-  const modelsByKey = new Map<
-    string,
-    IndexedModel & { modelFormMap: Map<string, SearchText> }
-  >();
-
-  for (const row of data.models) {
-    const [year, makeId, modelId, modelNameIndex, vehicleTypeId, sourceMask] = row;
-    const make = makesById.get(makeId);
-    const modelName = data.modelNames[modelNameIndex];
-    const vehicleTypeName = vehicleTypeNameById.get(vehicleTypeId);
-    if (!make || modelName == null || vehicleTypeName == null) continue;
-
-    const makeRows = makeRowsById.get(makeId)!;
-    const makeRowKey = `${year}\u0000${vehicleTypeId}`;
-    const existingMakeRow = makeRows.get(makeRowKey);
-    if (existingMakeRow) existingMakeRow.sourceMask |= sourceMask;
-    else makeRows.set(makeRowKey, { year, vehicleTypeId, sourceMask });
-
-    const modelForm = normalizeSearchText(modelName);
-    const key = `${makeId}\u0000${modelForm.compact}\u0000${vehicleTypeId}`;
-    let model = modelsByKey.get(key);
-    if (!model) {
-      model = {
-        makeId,
-        makeName: make.makeName,
-        vehicleTypeId,
-        vehicleTypeName,
-        makeForms: make.forms,
-        modelForms: [],
-        combinedForms: [],
-        modelFormMap: new Map(),
-        rows: [],
-      };
-      modelsByKey.set(key, model);
-    }
-
-    model.modelFormMap.set(`${modelForm.spaced}\u0000${modelForm.compact}`, modelForm);
-    model.rows.push(row);
-  }
-
-  for (const make of makesById.values()) {
-    make.rows = [...makeRowsById.get(make.makeId)!.values()];
-  }
-
-  const models: IndexedModel[] = [...modelsByKey.values()].map(
-    ({ modelFormMap, ...model }) => {
-      model.modelForms = [...modelFormMap.values()];
-      model.combinedForms = uniqueForms(
-        model.makeForms.flatMap((makeForm) =>
-          model.modelForms.map((modelForm) =>
-            normalizeSearchText(`${makeForm.spaced} ${modelForm.spaced}`),
-          ),
-        ),
-      );
-      return model;
-    },
-  );
-
-  _searchIndex = {
-    makes: [...makesById.values()],
-    models,
-  };
+  if (!_searchIndex) _searchIndex = buildSearchIndex();
   return _searchIndex;
-}
-
-function normalizeSearchText(value: string): SearchText {
-  const spaced = value
-    .normalize("NFKD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLocaleLowerCase("en-US")
-    .replace(/&/g, " and ")
-    .replace(/[\u2019']/g, "")
-    .replace(/[^a-z0-9]+/g, " ")
-    .trim()
-    .replace(/\s+/g, " ");
-
-  return {
-    spaced,
-    compact: spaced.replace(/\s/g, ""),
-    tokens: spaced.length === 0 ? [] : spaced.split(" "),
-  };
-}
-
-function uniqueForms(forms: SearchText[]): SearchText[] {
-  const seen = new Set<string>();
-  return forms.filter((form) => {
-    const key = `${form.spaced}\u0000${form.compact}`;
-    if (seen.has(key)) return false;
-    seen.add(key);
-    return true;
-  });
 }
 
 function parseQueries(query: string, optionYear: number | undefined): ParsedQuery[] {
