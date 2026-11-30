@@ -159,5 +159,9 @@
   {"query":"2014 Mercedes-Benz B-Class Electric Drive","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["B-Class","B CLASS","B 250","ELECTRIC DRIVE"]},
   {"query":"2017 Mercedes-Benz B-Class Electric Drive","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["B-Class","B CLASS","B 250","ELECTRIC DRIVE"]},
   {"query":"2026 Aletra L8","cohort":"synthetic","options":{"market":"ID"},"expectedStatus":"MATCHED"},
-  {"query":"2025 Aletra L8","cohort":"synthetic","options":{"market":"ID"},"expectedStatus":"MATCHED"}
+  {"query":"2025 Aletra L8","cohort":"synthetic","options":{"market":"ID"},"expectedStatus":"MATCHED"},
+  {"query":"2021 Chevrolet Beat","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED","forbiddenModelNames":["Spark","Aveo","Bolt","Bolt EV","Sail"]},
+  {"query":"2019 Chevrolet Beat Notchback","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED","forbiddenModelNames":["Beat","Aveo","Sail","Onix"]},
+  {"query":"2018 Chevrolet Beat","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED","forbiddenModelNames":["Spark","Aveo","Bolt","Bolt EV","Sail","Beat Notchback"]},
+  {"query":"2022 Chevrolet Beat","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"YEAR_UNVERIFIED"}
 ]
