@@ -3005,6 +3005,39 @@
       "note": "Official Ford of Britain release dated 2011-05-04 (UK shipping of the new Focus Estate) identifies Focus Estate in the UK market. The page is no longer on www.ford.co.uk; its Internet Archive copy is cited, and the year is the release's own dateline, not the capture date. Calendar marketed year only, not factory model year or visual-generation equivalence. Retrieved 2026-10-31."
     },
     {
+      "year": 2012,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Focus Estate",
+      "vehicleTypeId": 2,
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20120915110020/http://www.ford.co.uk:80/FordMotability/Motability-Offers/FocusEstate/tabid=tab0",
+      "note": "Official Ford of Britain Motability offer page for the Focus Estate (ford.co.uk/FordMotability/Motability-Offers/FocusEstate), offering the Focus Zetec Estate and Focus Titanium Estate for applications accepted between 1 July 2012 and 30 September 2012 (prices stated as correct at 29 June 2012); captured 2012-09-15, with an earlier capture of the same page on 2012-03-14. The page is no longer on www.ford.co.uk; its Internet Archive copy is cited, and the year is the offer's own stated application window, not the capture date. Calendar marketed year only, not factory model year or visual-generation equivalence. The existing FORD FOCUS and FORD MONDEO rows are unchanged. Facts only; no text or images copied. Retrieved 2026-11-30."
+    },
+    {
+      "year": 2013,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Focus Estate",
+      "vehicleTypeId": 2,
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20130218222553/http://www.ford.co.uk/FordMotability/Motability-Offers/FocusEstate/tabid=tab0",
+      "note": "Official Ford of Britain Motability offer page for the Focus Estate (ford.co.uk/FordMotability/Motability-Offers/FocusEstate), offering the Focus Zetec Estate for applications accepted between 1 January 2013 and 31 March 2013 (prices stated as correct at 1 January 2013); captured 2013-02-18. The page is no longer on www.ford.co.uk; its Internet Archive copy is cited, and the year is the offer's own stated application window, not the capture date. Calendar marketed year only, not factory model year or visual-generation equivalence. The existing FORD FOCUS and FORD MONDEO rows are unchanged. Facts only; no text or images copied. Retrieved 2026-11-30."
+    },
+    {
+      "year": 2014,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Focus Estate",
+      "vehicleTypeId": 2,
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20140706210136/http://www.ford.co.uk/FordMotability/Motability-Offers/FocusEstate/tabid=tab0",
+      "note": "Official Ford of Britain Motability offer page for the Focus Estate (ford.co.uk/FordMotability/Motability-Offers/FocusEstate), offering the Focus Zetec Navigator Estate and Focus Titanium Navigator Estate for applications accepted between 1 July 2014 and 30 September 2014 (prices stated as correct at 1 July 2014); captured 2014-07-06. The page is no longer on www.ford.co.uk; its Internet Archive copy is cited, and the year is the offer's own stated application window, not the capture date. Calendar marketed year only, not factory model year or visual-generation equivalence. The existing FORD FOCUS and FORD MONDEO rows are unchanged. Facts only; no text or images copied. Retrieved 2026-11-30."
+    },
+    {
       "year": 2015,
       "makeId": 460,
       "make": "FORD",
@@ -3102,6 +3135,17 @@
       "yearBasis": "catalog-year",
       "url": "https://web.archive.org/web/20130709225008/http://www.ford.co.uk/experience-ford/AboutFord/News/VehicleNews/2013/Simplified-Mondeo-Range",
       "note": "Official Ford of Britain release dated 2013-04-11 (simplified UK Mondeo range with the estate's CO2 figures) identifies Mondeo Estate in the UK market. The page is no longer on www.ford.co.uk; its Internet Archive copy is cited, and the year is the release's own dateline, not the capture date. Calendar marketed year only, not factory model year or visual-generation equivalence. Retrieved 2026-10-31."
+    },
+    {
+      "year": 2014,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Mondeo Estate",
+      "vehicleTypeId": 2,
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20140628012339/http://www.ford.co.uk/FordMotability/Motability-Offers/Mondeo",
+      "note": "Official Ford of Britain Motability offer page for the Mondeo (ford.co.uk/FordMotability/Motability-Offers/Mondeo), offering the Mondeo Titanium X Business Edition as a 5 door or Estate for applications accepted between 1 April 2014 and 30 June 2014 (prices stated as correct at 1 April 2014); captured 2014-06-28, with a capture on 2014-03-27 of the 1 January to 31 March 2014 offer naming the same 5 door or Estate choice. The page is no longer on www.ford.co.uk; its Internet Archive copy is cited, and the year is the offer's own stated application window, not the capture date. Calendar marketed year only, not factory model year or visual-generation equivalence. The existing FORD FOCUS and FORD MONDEO rows are unchanged. Facts only; no text or images copied. Retrieved 2026-11-30."
     },
     {
       "year": 2015,
