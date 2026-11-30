@@ -154,5 +154,7 @@
   {"query":"2003 SAIPA Pride","cohort":"synthetic","options":{"market":"IR"},"expectedStatus":"MATCHED","forbiddenModelNames":["Rio","Avella"]},
   {"query":"2003 Kia Pride","cohort":"synthetic","expectedStatus":"YEAR_UNVERIFIED"},
   {"query":"2014 Mercedes-Benz B-Class Electric Drive","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["B-Class","B CLASS","B 250","ELECTRIC DRIVE"]},
-  {"query":"2017 Mercedes-Benz B-Class Electric Drive","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["B-Class","B CLASS","B 250","ELECTRIC DRIVE"]}
+  {"query":"2017 Mercedes-Benz B-Class Electric Drive","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["B-Class","B CLASS","B 250","ELECTRIC DRIVE"]},
+  {"query":"2026 Aletra L8","cohort":"synthetic","options":{"market":"ID"},"expectedStatus":"MATCHED"},
+  {"query":"2025 Aletra L8","cohort":"synthetic","options":{"market":"ID"},"expectedStatus":"MATCHED"}
 ]

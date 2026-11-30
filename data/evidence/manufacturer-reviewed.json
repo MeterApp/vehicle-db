@@ -6160,6 +6160,28 @@
       "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=38002",
       "note": "U.S. EPA FuelEconomy.gov vehicle record 38002 (web service https://www.fueleconomy.gov/ws/rest/vehicle/38002): model year 2017 'B250e' carries EPA base model 'B-Class Electric Drive' (Midsize Cars, battery-electric, 132 kW AC induction, front-wheel drive), the same base model as EPA records 35247 (2014) and 35960 (2015). Published under the EPA base model name so the all-electric U.S. B-Class keeps one model across 2014-2017; the exact model-year name 'B250e' is recorded separately. Retrieved 2026-11-29.",
       "yearBasis": "model-year"
+    },
+    {
+      "year": 2025,
+      "makeId": 4731049219,
+      "make": "ALETRA",
+      "model": "L8",
+      "vehicleTypeId": 7,
+      "market": "ID",
+      "yearBasis": "catalog-year",
+      "url": "https://www.aletra.id/id/news/targetkan-tkdn-lebih-dari-40-persen-aletra-telah-mulai-perakitan-pertama-model-l8-di-indonesia",
+      "note": "Aletra (PT Aletra Mobil Nusantara) official site, news item dated 26 Mei 2025 (republished from Jawapos): \"PT Aletra Mobil Nusantara telah memulai perakitan pertama model L8\" at PT Handal Indonesia Motor, Purwakarta, after the brand launched its first product at GJAW 2024. Its 18 Juni 2025 item (https://www.aletra.id/id/news/debut-akhir-2024-mobil-listrik-aletra-dikirim-ke-konsumen-bulan-ini) reports customer handovers from late June to late July 2025 and names two battery variants of the L8 EV, short range and \"L8s EV long range\"; the 23 Juli 2025 item (https://www.aletra.id/id/news/mpv-listrik-aletra-l8-8-seater-meluncur-di-giias-2025-harga-menggiurkan-1) reports the L8 8-seater launch at GIIAS 2025 priced like the 7-seater. The product page (https://www.aletra.id/id/product) titles the model \"Aletra L8\", a \"Medium Electric MPV 7-Seater\". L8s (battery), 7/8-seater and L8-EX100 are specifications of the L8, not separate vehicles here. Calendar sales year in Indonesia (catalog year), not a factory model year. Retrieved 2026-11-30."
+    },
+    {
+      "year": 2026,
+      "makeId": 4731049219,
+      "make": "ALETRA",
+      "model": "L8",
+      "vehicleTypeId": 7,
+      "market": "ID",
+      "yearBasis": "catalog-year",
+      "url": "https://www.aletra.id/id/news/promo-resolution-to-drive-better-01-jan-2026-31-jan-2026",
+      "note": "Aletra official promotion dated 1 Januari 2026, \"PROMO Resolution To Drive Better (01 Jan 2026 - 31 Jan 2026)\", offers the \"ALETRA L8 7 & 8 Seater\" at Rp 488.000.000 OTR Jadetabek with cashback and trade-in offers. Calendar sales year in Indonesia (catalog year), not a factory model year. Retrieved 2026-11-30."
     }
   ],
   "catalogYearMetadata": {
