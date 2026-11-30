@@ -7,6 +7,7 @@ import {
   type SearchIndex,
   type SearchText,
 } from "./search-index";
+import { tokenPrefixCloseness } from "./search-token";
 
 export type VehicleSearchMatchKind = "exact" | "prefix" | "token" | "contains" | "fuzzy";
 
@@ -228,16 +229,26 @@ function collectMatches(
     });
   }
 
+  // Models of one make share its forms array: match the make once per call.
+  const makeMatches = new Map<SearchText[], LexicalMatch | undefined>();
   for (const model of index.models) {
     if (options.vehicleTypeId != null && model.vehicleTypeId !== options.vehicleTypeId) continue;
 
+    // The make and combined forms only matter when the model name does not match.
+    let match = matchForms(query, model.modelForms, fuzzyOnly);
+    if (!match) {
+      let makeMatch = makeMatches.get(model.makeForms);
+      if (makeMatch === undefined && !makeMatches.has(model.makeForms)) {
+        makeMatch = matchForms(query, model.makeForms, fuzzyOnly);
+        makeMatches.set(model.makeForms, makeMatch);
+      }
+      if (!makeMatch) match = matchForms(query, model.combinedForms, fuzzyOnly);
+    }
+    if (!match || (fuzzyOnly && match.kind !== "fuzzy")) continue;
+
+    // Built only for a match: a skipped key and a non-match both continue.
     const key = `model\u0000${model.makeId}\u0000${model.modelForms[0].compact}\u0000${model.vehicleTypeId}`;
     if (includedKeys.has(key)) continue;
-
-    const modelMatch = matchForms(query, model.modelForms, fuzzyOnly);
-    const makeMatch = matchForms(query, model.makeForms, fuzzyOnly);
-    const match = modelMatch ?? (makeMatch ? undefined : matchForms(query, model.combinedForms, fuzzyOnly));
-    if (!match || (fuzzyOnly && match.kind !== "fuzzy")) continue;
 
     const variants = selectModelVariants(model.rows, year, sourceMask);
     if (variants.length === 0) continue;
@@ -368,30 +379,6 @@ function lexicalMatch(kind: VehicleSearchMatchKind, closeness: number): LexicalM
 
 function compareMatches(left: LexicalMatch, right: LexicalMatch): number {
   return left.rank - right.rank || left.closeness - right.closeness;
-}
-
-function tokenPrefixCloseness(queryTokens: string[], targetTokens: string[]): number | undefined {
-  if (queryTokens.length === 0 || queryTokens.length > targetTokens.length) return undefined;
-
-  const unused = new Set(targetTokens.map((_, index) => index));
-  let closeness = 0;
-  for (const queryToken of [...queryTokens].sort((left, right) => right.length - left.length)) {
-    let bestIndex: number | undefined;
-    let bestDifference = Number.MAX_SAFE_INTEGER;
-    for (const index of unused) {
-      const targetToken = targetTokens[index];
-      if (!targetToken.startsWith(queryToken)) continue;
-      const difference = targetToken.length - queryToken.length;
-      if (difference < bestDifference) {
-        bestDifference = difference;
-        bestIndex = index;
-      }
-    }
-    if (bestIndex == null) return undefined;
-    unused.delete(bestIndex);
-    closeness += bestDifference;
-  }
-  return closeness;
 }
 
 function fuzzyTokenDistance(queryTokens: string[], targetTokens: string[]): number | undefined {
