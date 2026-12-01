@@ -163,5 +163,6 @@
   {"query":"2021 Chevrolet Beat","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED","forbiddenModelNames":["Spark","Aveo","Bolt","Bolt EV","Sail"]},
   {"query":"2019 Chevrolet Beat Notchback","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED","forbiddenModelNames":["Beat","Aveo","Sail","Onix"]},
   {"query":"2018 Chevrolet Beat","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED","forbiddenModelNames":["Spark","Aveo","Bolt","Bolt EV","Sail","Beat Notchback"]},
-  {"query":"2022 Chevrolet Beat","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"YEAR_UNVERIFIED"}
+  {"query":"2022 Chevrolet Beat","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"YEAR_UNVERIFIED"},
+  {"query":"2006 Mazda Isamu Genki","cohort":"synthetic","options":{"market":"TW","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["323","Familia","3"]}
 ]
