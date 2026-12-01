@@ -164,5 +164,9 @@
   {"query":"2019 Chevrolet Beat Notchback","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED","forbiddenModelNames":["Beat","Aveo","Sail","Onix"]},
   {"query":"2018 Chevrolet Beat","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED","forbiddenModelNames":["Spark","Aveo","Bolt","Bolt EV","Sail","Beat Notchback"]},
   {"query":"2022 Chevrolet Beat","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"YEAR_UNVERIFIED"},
-  {"query":"2006 Mazda Isamu Genki","cohort":"synthetic","options":{"market":"TW","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["323","Familia","3"]}
+  {"query":"2006 Mazda Isamu Genki","cohort":"synthetic","options":{"market":"TW","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["323","Familia","3"]},
+  {"query":"1957 Chevrolet Nomad","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Bel Air","Jimny Nomade","Vulcan Nomad","Vulcan 1500 Nomad","Vulcan 1600 Nomad","Vulcan 1700 Nomad","Nomade"]},
+  {"query":"1958 Chevrolet Nomad","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"YEAR_UNVERIFIED"},
+  {"query":"1963 Studebaker Avanti","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Avantime","Avanti II","Avanti Convertible","Avanti Coupe"]},
+  {"query":"1964 Studebaker Avanti","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"YEAR_UNVERIFIED"}
 ]

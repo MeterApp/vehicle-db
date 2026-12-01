@@ -20,3 +20,10 @@ test("marketed catalog years use a separate source and do not extend model-year 
   expect(() => buildReviewedCatalogs({ records: [record, current], metadata, catalogYearMetadata: { ...catalogYearMetadata, id: metadata.id } })).toThrow(/distinct/);
   expect(() => buildReviewedCatalogs({ records: [{ ...record, yearBasis: "launch-year" as never }], metadata })).toThrow(/basis/);
 });
+test("reviewed manufacturer evidence accepts pre-1990 model years from 1900", () => {
+  const catalog = buildReviewedCatalog([{ ...record, year: 1957 }, { ...record, model: "Edge", year: 1900 }], metadata);
+  expect(catalog.models.map(r => r[0])).toEqual([1900, 1957]);
+  expect(() => buildReviewedCatalog([{ ...record, year: 1899 }], metadata)).toThrow(/evidence/);
+  expect(() => buildReviewedCatalog([{ ...record, year: 1957.5 }], metadata)).toThrow(/evidence/);
+  expect(() => buildReviewedCatalog([{ ...record, year: new Date().getUTCFullYear() + 3 }], metadata)).toThrow(/evidence/);
+});
