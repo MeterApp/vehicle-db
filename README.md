@@ -8,7 +8,7 @@
 
 An offline, international vehicle make/model catalog for Node.js and TypeScript. The package combines U.S. model-year data, the UK registered fleet, the European Union's new car and van registration register, the daily-updated Dutch vehicle register, Asian-origin vehicles registered in New Zealand, Malaysian registration transactions, Brazil's national vehicle register, an Indian manufacturer catalog, the Brazil-exclusive Hyundai HB20 family, recent U.S. model configurations from FuelEconomy.gov, and reviewed manufacturer body derivatives and Saudi model-year evidence into one small, zero-dependency API. It never makes runtime network requests.
 
-The current snapshot spans **1990–2027** and includes **1,611 makes** and **42,381 models** in **197,392 model years**, from **23 data sources**. Those are distinct vehicles by name, with case, accents and punctuation normalized while preserving the distinct 03+ badge, which is how the [Car Image API](https://carimage.dev/cars?ref=catalog) counts and lists them. The package's own records number more (1,623 makes from `getMakes()`), because sources spell some makes and models more than one way (`MOTO GUZZI` and `MOTO-GUZZI`) and a few makes have no model in these years; see [Snapshot stats](#snapshot-stats).
+The current snapshot spans **1957–2027** and includes **1,612 makes** and **42,383 models** in **197,394 model years**, from **23 data sources**. Those are distinct vehicles by name, with case, accents and punctuation normalized while preserving the distinct 03+ badge, which is how the [Car Image API](https://carimage.dev/cars?ref=catalog) counts and lists them. The package's own records number more (1,624 makes from `getMakes()`), because sources spell some makes and models more than one way (`MOTO GUZZI` and `MOTO-GUZZI`) and a few makes have no model in these years; see [Snapshot stats](#snapshot-stats).
 
 The catalog covers seven vehicle types: **Motorcycle**, **Passenger Car**, **Truck**, **Bus**, **Multipurpose Passenger Vehicle (MPV)**, **Auto Rickshaw**, and **Other Vehicle**. The European source adds continental models from Dacia, Cupra, DS, Lynk & Co, Alpine, and the Chinese brands entering Europe such as BYD, MG, Omoda, Xpeng, and Nio, as sold in the EU rather than the UK or U.S. The Dutch register keeps that coverage current: vehicles first registered this year appear within days, so 2026 models such as the BYD Atto 2 and Renault 5 E-Tech are already listed. The Asia-Pacific sources add Japanese domestic and kei models, Chinese EVs, Indian and Korean vehicles, Southeast Asian makes such as Perodua and Proton, and additional motorcycles and commercial vehicles. The Brazilian register adds the cars and motorcycles that fill Brazil's roads but are rarely sold elsewhere, such as the Fiat Argo, Mobi and Toro, the Volkswagen Gol and Saveiro, the Renault Kwid, and the Honda Biz and Pop.
 
@@ -401,7 +401,7 @@ New sources in 2.13.0:
 
 ## Dated manufacturer catalogs
 
-The reviewed manufacturer sources now include focused US, Indian and Vietnamese additions. `manufacturer-reviewed` carries explicit model-year evidence; `manufacturer-reviewed-catalog` uses **catalog years**: a model was marketed during a specific year documented by a dated sales offer, sales bulletin or manufacturer catalog. These calendar years are not model years or years of manufacture. `getDataSources().yearBasis` identifies these reviewed sources; the per-row rationale remains in `data/evidence/manufacturer-reviewed.json`, and the market of each reviewed row also ships in the bundle so that `resolveVehicle(query, { market })` can match it.
+The reviewed manufacturer sources now include focused US, Indian and Vietnamese additions. `manufacturer-reviewed` carries explicit model-year evidence; `manufacturer-reviewed-catalog` uses **catalog years**: a model was marketed during a specific year documented by a dated sales offer, sales bulletin or manufacturer catalog. These calendar years are not model years or years of manufacture. Bulk sources start in 1990; a reviewed manufacturer record may date an earlier production vehicle (from 1900) when its own source states the year, as the 1957 Chevrolet Nomad and 1963 Studebaker Avanti do. `getDataSources().yearBasis` identifies these reviewed sources; the per-row rationale remains in `data/evidence/manufacturer-reviewed.json`, and the market of each reviewed row also ships in the bundle so that `resolveVehicle(query, { market })` can match it.
 
 For scoped resolution of a dated catalog record, pass `yearBasis: "catalog-year"` and its evidenced market. Catalog presence does not establish a generation, facelift, derivative or render; requesting visual depth remains unresolved without reviewed appearance evidence. Lynk & Co 03 and 03+ stay distinct, as do Defender OCTA, Range Rover Sport SV and Cayenne Electric from their base models. The regional additions cover only individually evidenced years; 07, generic Song and unverified editions remain pending in [the source plan](docs/mail-coverage-source-plan.md).
 
@@ -428,15 +428,15 @@ New coverage in 2.18.0 adds 112 sourced year/model/type records and four makes (
 
 | | |
 |---|---:|
-| Years | 1990–2027 |
+| Years | 1957–2027 |
 | Sources | 23 |
 | Vehicle types | 7 |
-| Makes | 1,611 |
-| Models | 42,381 |
-| Model years | 197,392 |
-| Make records (`getMakes()`) | 1,623 |
-| Model records (distinct `modelId`) | 46,901 |
-| Model-year records (`getModels()`) | 218,889 |
+| Makes | 1,612 |
+| Models | 42,383 |
+| Model years | 197,394 |
+| Make records (`getMakes()`) | 1,624 |
+| Model records (distinct `modelId`) | 46,903 |
+| Model-year records (`getModels()`) | 218,891 |
 | Bundled TypeScript data | 7.61 MB |
 
 ## Refreshing and rebuilding

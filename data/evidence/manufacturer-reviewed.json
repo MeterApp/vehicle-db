@@ -6358,6 +6358,28 @@
       "yearBasis": "catalog-year",
       "url": "https://web.archive.org/web/20061113082005id_/http://www.mazda.com.tw:80/2005/vehicles/isamugenki/price.html",
       "note": "Mazda Taiwan official site (www.mazda.com.tw), Isamu Genki price page, Internet Archive capture 2006-11-13: '2006 Isamu Genki 4門價格：48.5萬' and '2006 Isamu Genki 5門價格：49.5萬'. The specification page captured 2006-02-12 (https://web.archive.org/web/20060212150519id_/http://www.mazda.com.tw:80/2005/vehicles/isamugenki/features.html) titles the 4-door and 5-door 'ISAMU Genki' (1598 c.c.). Corroborated by the Taiwan Insurance Institute (TII, 保險事業發展中心) car replacement-price table J03/J01, Taiwan government open data (https://data.gov.tw/dataset/156807, Open Government Data License, version 1.0; CSV https://openapi.tii.org.tw/TIIOPENDATA/API/CSV_EXPORT?TableID=J01), make code 11 (MAZDA), records 11-06-07 'Isamu Genki 1.6 NB 4D' and 11-06-08 'Isamu Genki 1.6 HB 5D' created 2006-06-26. Calendar sales year in Taiwan (catalog year), not a factory model year. Retrieved 2026-12-01."
+    },
+    {
+      "year": 1957,
+      "makeId": 467,
+      "make": "CHEVROLET",
+      "model": "Nomad",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://www.gm.com/heritage/collection/chevrolet/1957-chevrolet-nomad",
+      "note": "GM Heritage Collection page '1957 Chevy Nomad': '1957 Chevrolet Nomad ... Chevrolet 2-door sports station wagon, with 1957 as its last and final build in a three year run' and 'The name Nomad continued but as a 4-door model from 1958 on'. Only the 1957 US model year the page names is added; 1955-1956 and the 1958-on 4-door Nomad are not added here. Retrieved 2026-12-01."
+    },
+    {
+      "year": 1963,
+      "makeId": 3941313254,
+      "make": "STUDEBAKER",
+      "model": "Avanti",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://www.auto-brochures.com/makes/Studebaker/Studebaker_US%201963.pdf",
+      "note": "Studebaker Corporation 1963 US full-line sales brochure (scan): cover '63 Avanti Lark Cruiser Hawk, Studebaker Corporation'; page 2 'No other word describes the 1963 cars from Studebaker ... the sophisticated, performance and safety leader - AVANTI'; page 3 presents the Avanti two-door coupe ('ample room for four adults'). 1963 US model year only; the 1964 Studebaker Avanti and the later Avanti Motor Corporation cars (make AVANTI) are not added here. Make ID is stableSourceId('manufacturer-reviewed:make:STUDEBAKER'), a new make. Retrieved 2026-12-01."
     }
   ],
   "catalogYearMetadata": {
