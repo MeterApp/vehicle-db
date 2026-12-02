@@ -2,6 +2,9 @@
 import fs from "fs";
 import { stableSourceId, assertNoIdCollision, writeSnapshot, type SourceCatalog } from "./catalog-types";
 export interface ReviewedModel { year: number; makeId: number; make: string; model: string; vehicleTypeId: number; market: string; url: string; note: string; yearBasis?: "model-year" | "catalog-year" }
+/** Reviewed manufacturer evidence may date any production vehicle; bulk importers keep their own 1990 start. */
+export const MIN_REVIEWED_YEAR = 1900;
+export const MAX_REVIEWED_YEAR = new Date().getUTCFullYear() + 2;
 const VEHICLE_TYPES = [
   { vehicle_type_id: 1, vehicle_type_name: "Motorcycle" },
   { vehicle_type_id: 2, vehicle_type_name: "Passenger Car" },
@@ -15,7 +18,7 @@ export function buildReviewedCatalog(records: ReviewedModel[], metadata: SourceC
   const makeMap = new Map<number, string>(), used = new Map<number,string>();
   const modelNames = [...new Set(records.map(r => r.model))].sort();
   const models: SourceCatalog["models"] = records.map(r => {
-    if (!Number.isInteger(r.year) || r.year < 1990 || !/^https:\/\//.test(r.url) || !r.note || !/^[A-Z]{2}$/.test(r.market)) throw new Error("Invalid reviewed model evidence");
+    if (!Number.isInteger(r.year) || r.year < MIN_REVIEWED_YEAR || r.year > MAX_REVIEWED_YEAR || !/^https:\/\//.test(r.url) || !r.note || !/^[A-Z]{2}$/.test(r.market)) throw new Error("Invalid reviewed model evidence");
     if (!VEHICLE_TYPES.some(t => t.vehicle_type_id === r.vehicleTypeId) ||
       !Number.isSafeInteger(r.makeId) || r.makeId <= 0 || !r.make.trim() || !r.model.trim() ||
       (r.yearBasis !== undefined && !["model-year", "catalog-year"].includes(r.yearBasis))) throw new Error("Invalid reviewed model identity/type/year basis");
