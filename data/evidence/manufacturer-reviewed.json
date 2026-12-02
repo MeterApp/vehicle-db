@@ -6380,6 +6380,39 @@
       "yearBasis": "model-year",
       "url": "https://www.auto-brochures.com/makes/Studebaker/Studebaker_US%201963.pdf",
       "note": "Studebaker Corporation 1963 US full-line sales brochure (scan): cover '63 Avanti Lark Cruiser Hawk, Studebaker Corporation'; page 2 'No other word describes the 1963 cars from Studebaker ... the sophisticated, performance and safety leader - AVANTI'; page 3 presents the Avanti two-door coupe ('ample room for four adults'). 1963 US model year only; the 1964 Studebaker Avanti and the later Avanti Motor Corporation cars (make AVANTI) are not added here. Make ID is stableSourceId('manufacturer-reviewed:make:STUDEBAKER'), a new make. Retrieved 2026-12-01."
+    },
+    {
+      "year": 2024,
+      "makeId": 474,
+      "make": "HONDA",
+      "model": "Click125",
+      "vehicleTypeId": 1,
+      "market": "PH",
+      "url": "https://www.hondaph.com/motorcycle/news/honda-philippines-inc-celebrates-the-click125-new-model-and-engine-localization-milestone",
+      "note": "Honda Philippines Inc. release dated February 19, 2026 lists the Click 125 production milestones: 'December 2022: Click 125 Frame Assembly Localization', 'April 2024: Click 125 Model Refresh', 'April 2025: Click 125 Model Refresh'. Catalog year (the dated April 2024 refresh), not a factory model year. Earlier years (the Dec 2022 'All-New CLICK125' launch) are not asserted. Scooter, published as Motorcycle like the PCX and ADV rows. Retrieved 2026-11-16.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2025,
+      "makeId": 474,
+      "make": "HONDA",
+      "model": "Click125",
+      "vehicleTypeId": 1,
+      "market": "PH",
+      "url": "https://www.hondaph.com/motorcycle/news/honda-philippines-inc-celebrates-the-click125-new-model-and-engine-localization-milestone",
+      "note": "Same Honda Philippines Inc. release (February 19, 2026) lists 'April 2025: Click 125 Model Refresh'. Catalog year, not a factory model year. Retrieved 2026-11-16.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 474,
+      "make": "HONDA",
+      "model": "Click125",
+      "vehicleTypeId": 1,
+      "market": "PH",
+      "url": "https://www.hondaph.com/motorcycle/news/game-changer-upgrade-honda-introduces-the-click125-2026-year-model",
+      "note": "Honda Philippines Inc. release dated February 12, 2026, 'Game Changer Upgrade: Honda Introduces the Click125 2026 Year Model': the Click125 scooter in Standard and Smart Edition variants, available at Honda 3S Shops and authorized dealers nationwide from February 6. Model year as stated by the manufacturer for the Philippine market. Variants and the later Click125 Street (August 27, 2026, no model year stated) are trims, not separate models. Retrieved 2026-11-16.",
+      "yearBasis": "model-year"
     }
   ],
   "catalogYearMetadata": {
@@ -6387,7 +6420,7 @@
     "name": "Reviewed dated manufacturer market catalogs",
     "url": "https://lynkco.com.vn/en",
     "license": "Source attribution (factual product names only)",
-    "region": "Vietnam, India, China and United States, Germany, United Kingdom, South Africa, Mexico, Turkey, Russia, United Kingdom (Jeep), Croatia and France (Renault, Renault Trucks), Australia (Toyota, Nissan, Ford), Philippines (Kia), Chile (Chevrolet, Chery, Suzuki, Kia, Great Wall, Maxus)",
+    "region": "Vietnam, India, China and United States, Germany, United Kingdom, South Africa, Mexico, Turkey, Russia, United Kingdom (Jeep), Croatia and France (Renault, Renault Trucks), Australia (Toyota, Nissan, Ford), Philippines (Kia, Honda), Chile (Chevrolet, Chery, Suzuki, Kia, Great Wall, Maxus)",
     "retrievedAt": "2026-10-24",
     "yearBasis": "catalog-year",
     "description": "Individually reviewed dated sales, portfolio, launch and explicitly retrieved catalog observations. Catalog years are observations, not factory model years. Includes announced Torcal, not delivery-year proof. Per-record sources and scopes remain in data/evidence/manufacturer-reviewed.json."
