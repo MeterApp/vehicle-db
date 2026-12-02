@@ -259,8 +259,8 @@ test("dated UK Toyota Touring Sports observations fill estate years without repl
 
 test("dated UK Ford Focus and Mondeo estate observations fill estate years without replacing the parents", () => {
   const cases: Array<[string, string, number[]]> = [
-    ["Focus Estate", "FOCUS ESTATE", [2009, 2010, 2011, 2015]],
-    ["Mondeo Estate", "MONDEO ESTATE", [2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2015, 2016]],
+    ["Focus Estate", "FOCUS ESTATE", [2009, 2010, 2011, 2012, 2013, 2014, 2015]],
+    ["Mondeo Estate", "MONDEO ESTATE", [2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016]],
   ];
   for (const [model, name, years] of cases) {
     for (const year of years) {
@@ -270,12 +270,14 @@ test("dated UK Ford Focus and Mondeo estate observations fill estate years witho
       expect(hit?.years).toContain(year);
     }
   }
-  // Only Ford of Britain releases that name the estate count. Years with only a
-  // pan-European "wagon" release, a reveal, or no dated UK release stay unclaimed.
+  // Only dated Ford of Britain pages that name the estate count (releases, and the
+  // Motability offers with their own application windows for Focus Estate 2012-2014
+  // and Mondeo Estate 2014). Years with only a pan-European "wagon" release, a
+  // reveal, or no dated UK page stay unclaimed.
   const focus = searchVehicles("2011 Ford Focus Estate", { fuzzy: false, sourceId: "manufacturer-reviewed-catalog" }).find(r => r.kind === "model");
-  for (const year of [2008, 2012, 2013, 2014, 2016, 2018, 2020, 2024]) expect(focus?.years ?? []).not.toContain(year);
+  for (const year of [2008, 2016, 2018, 2020, 2024]) expect(focus?.years ?? []).not.toContain(year);
   const mondeo = searchVehicles("2011 Ford Mondeo Estate", { fuzzy: false, sourceId: "manufacturer-reviewed-catalog" }).find(r => r.kind === "model");
-  for (const year of [2005, 2014, 2017, 2018, 2019, 2020]) expect(mondeo?.years ?? []).not.toContain(year);
+  for (const year of [2005, 2017, 2018, 2019, 2020]) expect(mondeo?.years ?? []).not.toContain(year);
   // The U.S. EPA Focus Station Wagon stays its own model.
   expect(searchVehicles("2005 Ford Focus Station Wagon", { fuzzy: false }).find(r => r.kind === "model")?.modelName.toUpperCase()).toBe("FOCUS STATION WAGON");
   for (const [query, name] of [["2016 Ford Focus", "FOCUS"], ["2010 Ford Mondeo", "MONDEO"]]) {
@@ -546,7 +548,7 @@ test("dated Renault UK pages add the Clio Sport Tourer estate without replacing 
 });
 
 test("dated Peugeot UK showroom pages add the 306 Estate and 406 Estate without replacing the 306, 406 or NL 306 Break rows", () => {
-  const ranges: Array<[string, number, number]> = [["306 ESTATE", 1999, 2001], ["406 ESTATE", 1999, 2002]];
+  const ranges: Array<[string, number, number]> = [["306 ESTATE", 1999, 2001], ["406 ESTATE", 1999, 2003]];
   for (const [model, first, last] of ranges) {
     const name = `Peugeot ${model.split(" ")[0]} Estate`;
     for (let year = first; year <= last; year++) {
@@ -566,4 +568,74 @@ test("dated Peugeot UK showroom pages add the 306 Estate and 406 Estate without 
     const plain = searchVehicles(`2000 Peugeot ${base}`, { fuzzy: false }).find(r => r.kind === "model");
     expect(plain?.modelName.toUpperCase()).toBe(base);
   }
+});
+
+test("dated Nissan UK price lists add the Primera Estate for 2003-2004 without replacing the Primera or NL Primera wagon rows", () => {
+  for (const year of [2003, 2004]) {
+    const hit = searchVehicles(`${year} Nissan Primera Estate`, { fuzzy: false }).find(r => r.kind === "model");
+    expect(hit).toMatchObject({ makeId: 478, matchKind: "exact" });
+    expect(hit?.modelName.toUpperCase()).toBe("PRIMERA ESTATE");
+    expect(hit?.years).toContain(year);
+    expect(resolveVehicle(`${year} Nissan Primera Estate`, { market: "GB" }).status).toBe("MATCHED");
+  }
+  for (const year of [2002, 2005]) {
+    expect(searchVehicles(`${year} Nissan Primera Estate`, { fuzzy: false }).find(r => r.kind === "model")).toBeUndefined();
+    expect(resolveVehicle(`${year} Nissan Primera Estate`, { market: "GB" }).status).toBe("YEAR_UNVERIFIED");
+  }
+  expect(resolveVehicle("2003 Nissan Primera Estate", { market: "FR" }).status).toBe("SCOPE_UNVERIFIED");
+  const plain = searchVehicles("2003 Nissan Primera", { fuzzy: false }).find(r => r.kind === "model");
+  expect(plain?.modelName.toUpperCase()).toBe("PRIMERA");
+});
+
+test("dated Volkswagen UK range pages add the Polo Estate for 2000-2001 without replacing the Polo, Polo Van or NL Polo Classic rows", () => {
+  for (const year of [2000, 2001]) {
+    const hit = searchVehicles(`${year} Volkswagen Polo Estate`, { fuzzy: false }).find(r => r.kind === "model");
+    expect(hit).toMatchObject({ makeId: 482, matchKind: "exact" });
+    expect(hit?.modelName.toUpperCase()).toBe("POLO ESTATE");
+    expect(hit?.years).toContain(year);
+    expect(resolveVehicle(`${year} Volkswagen Polo Estate`, { market: "GB" }).status).toBe("MATCHED");
+  }
+  for (const year of [1999, 2002]) {
+    expect(searchVehicles(`${year} Volkswagen Polo Estate`, { fuzzy: false }).find(r => r.kind === "model")).toBeUndefined();
+    expect(resolveVehicle(`${year} Volkswagen Polo Estate`, { market: "GB" }).status).toBe("YEAR_UNVERIFIED");
+  }
+  expect(resolveVehicle("2000 Volkswagen Polo Estate", { market: "FR" }).status).toBe("SCOPE_UNVERIFIED");
+  const plain = searchVehicles("2000 Volkswagen Polo", { fuzzy: false }).find(r => r.kind === "model");
+  expect(plain?.modelName.toUpperCase()).toBe("POLO");
+});
+
+test("dated Mitsubishi UK price lists add the Galant Estate for 2002-2004 without replacing the Galant rows", () => {
+  for (const year of [2002, 2003, 2004]) {
+    const hit = searchVehicles(`${year} Mitsubishi Galant Estate`, { fuzzy: false }).find(r => r.kind === "model");
+    expect(hit).toMatchObject({ makeId: 481, matchKind: "exact" });
+    expect(hit?.modelName.toUpperCase()).toBe("GALANT ESTATE");
+    expect(hit?.years).toContain(year);
+    expect(resolveVehicle(`${year} Mitsubishi Galant Estate`, { market: "GB" }).status).toBe("MATCHED");
+  }
+  for (const year of [2001, 2005]) {
+    expect(searchVehicles(`${year} Mitsubishi Galant Estate`, { fuzzy: false }).find(r => r.kind === "model")).toBeUndefined();
+    expect(resolveVehicle(`${year} Mitsubishi Galant Estate`, { market: "GB" }).status).toBe("YEAR_UNVERIFIED");
+  }
+  expect(resolveVehicle("2003 Mitsubishi Galant Estate", { market: "FR" }).status).toBe("SCOPE_UNVERIFIED");
+  const plain = searchVehicles("2003 Mitsubishi Galant", { fuzzy: false }).find(r => r.kind === "model");
+  expect(plain?.modelName.toUpperCase()).toBe("GALANT");
+});
+
+test("dated Vauxhall UK Omega pages add the Omega Estate for 1996-2003 without replacing the Omega rows", () => {
+  for (const year of [1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003]) {
+    const hit = searchVehicles(`${year} Vauxhall Omega Estate`, { fuzzy: false }).find(r => r.kind === "model");
+    expect(hit).toMatchObject({ makeId: 100101, matchKind: "exact" });
+    expect(hit?.modelName.toUpperCase()).toBe("OMEGA ESTATE");
+    expect(hit?.years).toContain(year);
+    expect(resolveVehicle(`${year} Vauxhall Omega Estate`, { market: "GB" }).status).toBe("MATCHED");
+  }
+  for (const year of [1995, 2004]) {
+    expect(searchVehicles(`${year} Vauxhall Omega Estate`, { fuzzy: false }).find(r => r.kind === "model")).toBeUndefined();
+    expect(resolveVehicle(`${year} Vauxhall Omega Estate`, { market: "GB" }).status).toBe("YEAR_UNVERIFIED");
+  }
+  expect(resolveVehicle("2001 Vauxhall Omega Estate", { market: "FR" }).status).toBe("SCOPE_UNVERIFIED");
+  const plain = searchVehicles("2001 Vauxhall Omega", { fuzzy: false }).find(r => r.kind === "model");
+  expect(plain?.modelName.toUpperCase()).toBe("OMEGA");
+  const omega = getModels({ makeId: 100101, year: 2001 }).find(r => r.modelName.toUpperCase() === "OMEGA");
+  expect(omega?.modelId).toBe(1151091187);
 });

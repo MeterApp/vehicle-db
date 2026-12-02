@@ -1,7 +1,7 @@
 {
   "name": "@meterapp/vehicle-db",
-  "version": "2.83.0",
-  "description": "Offline international database of car, motorcycle, truck and bus makes, models and years (1990-2027) for vehicle pickers, autocomplete and validation, with transparent car images for every entry through carimage.dev",
+  "version": "2.98.0",
+  "description": "Offline international database of car, motorcycle, truck and bus makes, models and years (1990-2027, plus individually reviewed earlier vehicles) for vehicle pickers, autocomplete and validation, with transparent car images for every entry through carimage.dev",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/MeterApp/vehicle-db.git"
