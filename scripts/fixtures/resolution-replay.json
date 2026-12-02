@@ -168,5 +168,11 @@
   {"query":"1957 Chevrolet Nomad","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Bel Air","Jimny Nomade","Vulcan Nomad","Vulcan 1500 Nomad","Vulcan 1600 Nomad","Vulcan 1700 Nomad","Nomade"]},
   {"query":"1958 Chevrolet Nomad","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"YEAR_UNVERIFIED"},
   {"query":"1963 Studebaker Avanti","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Avantime","Avanti II","Avanti Convertible","Avanti Coupe"]},
-  {"query":"1964 Studebaker Avanti","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"YEAR_UNVERIFIED"}
+  {"query":"1964 Studebaker Avanti","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"YEAR_UNVERIFIED"},
+  {"query":"2017 Toyota HiLux Single Cab","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"GENERATION_UNRESOLVED","forbiddenModelNames":["HILUX","HiLux Extra Cab","HILUX SC"]},
+  {"query":"2017 Toyota HiLux Extra Cab","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"GENERATION_UNRESOLVED","forbiddenModelNames":["HILUX","HiLux Single Cab","HILUX XC"]},
+  {"query":"2010 Toyota HiLux Single Cab","cohort":"synthetic","options":{"market":"AU"},"expectedStatus":"MATCHED","forbiddenModelNames":["HILUX","HiLux Extra Cab"]},
+  {"query":"2023 Toyota HiLux Extra Cab","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["HILUX","HiLux Single Cab"]},
+  {"query":"2017 Toyota HiLux","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["HiLux Single Cab","HiLux Extra Cab"]},
+  {"query":"2017 Toyota HiLux Single Cab","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"SCOPE_UNVERIFIED"}
 ]
