@@ -1,7 +1,7 @@
 {
   "name": "@meterapp/vehicle-db",
-  "version": "2.61.0",
-  "description": "Offline international database for cars, motorcycles, trucks, buses, MPVs, and more",
+  "version": "2.96.0",
+  "description": "Offline international database of car, motorcycle, truck and bus makes, models and years (1990-2027, plus individually reviewed earlier vehicles) for vehicle pickers, autocomplete and validation, with transparent car images for every entry through carimage.dev",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/MeterApp/vehicle-db.git"
@@ -75,6 +75,9 @@
     "typecheck": "tsc --noEmit && tsc -p tsconfig.scripts.json",
     "prepublishOnly": "pnpm run build",
     "test": "vitest run",
+    "lint": "pnpm run check:sources",
+    "check:sources": "tsx scripts/check-source-format.ts",
+    "format:sources": "tsx scripts/check-source-format.ts --write",
     "build:identities": "tsx scripts/build-identities.ts",
     "check:compatibility": "tsx scripts/check-compatibility.ts",
     "refresh:fueleconomy-us": "tsx scripts/import-fueleconomy-us.ts",
@@ -111,7 +114,15 @@
     "renavam",
     "byd",
     "international",
-    "offline"
+    "offline",
+    "car-images",
+    "vehicle-images",
+    "car-api",
+    "vehicle-api",
+    "car-database",
+    "vehicle-picker",
+    "automotive",
+    "transparent-png"
   ],
   "author": "",
   "license": "ISC",

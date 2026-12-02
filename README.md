@@ -4,15 +4,17 @@
 ![license](https://img.shields.io/npm/l/@meterapp/vehicle-db)
 [![playground](https://img.shields.io/badge/playground-carimage.dev-black)](https://carimage.dev/playground?ref=catalog)
 
+<p align="center"><a href="https://carimage.dev/cars/toyota/rav4/2025?ref=catalog"><img src="https://carimage.dev/images/previews/toyota/rav4/2025/silver/front-3-4-600.webp" width="420" alt="2025 Toyota RAV4, front three-quarter view, transparent background, from the Car Image API"></a></p>
+
 An offline, international vehicle make/model catalog for Node.js and TypeScript. The package combines U.S. model-year data, the UK registered fleet, the European Union's new car and van registration register, the daily-updated Dutch vehicle register, Asian-origin vehicles registered in New Zealand, Malaysian registration transactions, Brazil's national vehicle register, an Indian manufacturer catalog, the Brazil-exclusive Hyundai HB20 family, recent U.S. model configurations from FuelEconomy.gov, and reviewed manufacturer body derivatives and Saudi model-year evidence into one small, zero-dependency API. It never makes runtime network requests.
 
-The current snapshot spans **1990–2027** and includes **1,608 makes** and **42,353 models** in **197,265 model years**, from **23 data sources**. Those are distinct vehicles by name, with case, accents and punctuation normalized while preserving the distinct 03+ badge, which is how the [Car Image API](https://carimage.dev/cars?ref=catalog) counts and lists them. The package's own records number more (1,620 makes from `getMakes()`), because sources spell some makes and models more than one way (`MOTO GUZZI` and `MOTO-GUZZI`) and a few makes have no model in these years; see [Snapshot stats](#snapshot-stats).
+The current snapshot spans **1957–2027** and includes **1,612 makes** and **42,384 models** in **197,397 model years**, from **23 data sources**. Those are distinct vehicles by name, with case, accents and punctuation normalized while preserving the distinct 03+ badge, which is how the [Car Image API](https://carimage.dev/cars?ref=catalog) counts and lists them. The package's own records number more (1,624 makes from `getMakes()`), because sources spell some makes and models more than one way (`MOTO GUZZI` and `MOTO-GUZZI`) and a few makes have no model in these years; see [Snapshot stats](#snapshot-stats).
 
 The catalog covers seven vehicle types: **Motorcycle**, **Passenger Car**, **Truck**, **Bus**, **Multipurpose Passenger Vehicle (MPV)**, **Auto Rickshaw**, and **Other Vehicle**. The European source adds continental models from Dacia, Cupra, DS, Lynk & Co, Alpine, and the Chinese brands entering Europe such as BYD, MG, Omoda, Xpeng, and Nio, as sold in the EU rather than the UK or U.S. The Dutch register keeps that coverage current: vehicles first registered this year appear within days, so 2026 models such as the BYD Atto 2 and Renault 5 E-Tech are already listed. The Asia-Pacific sources add Japanese domestic and kei models, Chinese EVs, Indian and Korean vehicles, Southeast Asian makes such as Perodua and Proton, and additional motorcycles and commercial vehicles. The Brazilian register adds the cars and motorcycles that fill Brazil's roads but are rarely sold elsewhere, such as the Fiat Argo, Mobi and Toro, the Volkswagen Gol and Saveiro, the Renault Kwid, and the Honda Biz and Pop.
 
 ## Demo and playground
 
-This catalog is the backbone of the [Car Image API](https://carimage.dev?ref=catalog) — an AI-native API that renders studio-quality, transparent-background images of every vehicle listed here (eight camera views, any paint color, PNG/WebP/JPG up to 1024 px, 1 credit per image with 100 free credits to start; see [pricing](https://carimage.dev/pricing?ref=catalog)). Explore the data in the [interactive playground](https://carimage.dev/playground?ref=catalog) or browse every make and model at [carimage.dev/cars](https://carimage.dev/cars?ref=catalog).
+This catalog is the backbone of the [Car Image API](https://carimage.dev?ref=catalog), which renders studio-quality, transparent-background images of every vehicle listed here: nine camera views, any paint color, PNG, WebP or JPG. Explore the data in the [interactive playground](https://carimage.dev/playground?ref=catalog) or browse every make and model at [carimage.dev/cars](https://carimage.dev/cars?ref=catalog).
 
 **Need to know where your vehicles operate?** [Geocode AI](https://geocodeai.dev/?ref=catalog) is the boundary API from the same team: get the polygon of any country, state, county, city, district or postcode by name or point, test whether a vehicle's location falls inside a service area, or describe a zone in plain language ("the nine Bay Area counties except San Jose") and get one validated polygon back, for fleet territories, pricing and fare zones, dispatch regions and geofences. REST, MCP and CLI; see [the docs](https://geocodeai.dev/docs?ref=catalog).
 
@@ -124,6 +126,18 @@ const years = getAvailableYears({
   sourceId: "nhtsa-vpic",
 });
 ```
+
+## Show a picture of any vehicle in this catalog
+
+A make, model and year picked from this package can be shown as a transparent-background image with one request to the [Car Image API](https://carimage.dev?ref=catalog), in nine views (front, rear, both sides, all four three-quarter corners and top-down) and any paint color. Typical uses are a vehicle picker that shows the car the driver chose, inventory and catalog pages, wrap, tint and PPF visualizers, and dealer tools that start from a VIN.
+
+```bash
+curl -H "Authorization: Bearer $CAR_IMAGE_API_KEY" \
+  "https://carimage.dev/api/v1/images/car?make=toyota&model=rav4&year=2025&view=front-3-4&color=red" \
+  -o rav4.png
+```
+
+A free account includes 30 vehicle images, no card needed: [get a key](https://carimage.dev/dashboard?ref=catalog). Code examples for the browser, React, Shopify and WordPress are in the [guides](https://carimage.dev/docs?ref=catalog); [pricing](https://carimage.dev/pricing?ref=catalog) lists the plans.
 
 ## Driver search and autocomplete
 
@@ -237,15 +251,17 @@ getAppearancePackages({ makeId: 515, modelId: 2184, year: 2021, market: "US" });
 //    exteriorDifferences: ["grille", "front_bumper", "rear_bumper", "side_skirts", "spoiler", "wheels", "badges", "exhaust"],
 //    years: [2021, 2022, 2023, 2024], markets: ["US"], yearBasis: "model-year", evidenceIds: [...] }]
 getAppearancePackages({ makeId: 515, modelId: 2184, year: 2021 }); // []: the package is scoped to the US
+getAppearancePackages({ makeId: 515, modelId: 2184, year: 2021, anyMarket: true }); // [F SPORT (US)]: every market
 ```
 
 - `slug` is the maker's package name in lower-case kebab form (`appearancePackageSlug("F SPORT")` is `f-sport`). It is unique per catalog vehicle and year (two packages may share it only in disjoint markets) and stable once published.
 - A market-scoped package is returned only when `market` is given and in its scope; with no market, only packages without a market scope are returned.
+- `anyMarket: true` returns every package offered on the row in that year in any market, in one call: exactly the union, by `specificationId`, of the call without a market and the call for every market. A package is included when its specification and its exterior are both unscoped, only one of them is market-scoped, or both are scoped and their market lists share a market. `market` is ignored when `anyMarket` is true. The result has the same shape and order (by `slug`, then `specificationId`) as any other call.
 - `exteriorDifferences` are the parts the package's evidence shows differ from the base car, from a fixed list (`EXTERIOR_DIFFERENCES`): `grille`, `front_bumper`, `rear_bumper`, `side_skirts`, `wheels`, `badges`, `mirrors`, `spoiler`, `exhaust`, `lamps`, `trim_color`. A part the source does not show is not listed, and options such as a handling package are left out.
 
 In the graph a package is a `specification` identity whose `specification.trim` is the package name, under the derivative (body) it is offered on, with `years`, `markets` and `yearBasis` from its evidence; a `visual` identity under it carries `exteriorDifferences`; and catalog links with `relation: "offered-on"` name the catalog rows it is offered on. Those rows still describe the base car, so `resolveVehicle` ignores offered-on links and never walks from a base car down to a package: `2022 Lexus LX 600` resolves exactly as before, and `2021 Lexus IS F Sport` stays `UNRESOLVED_TOKENS` instead of becoming the IS F. A performance model with its own bodywork (IS F, M3) or a body (Touring, a cab) is a catalog model, never a package.
 
-| Package | Rows offered on | Years | Market | Exterior differences | Evidence |
+| Package | Rows offered on | Years | 1957–2027 | Exterior differences | Evidence |
 | --- | --- | --- | --- | --- | --- |
 | Lexus IS F SPORT | IS, IS 350, IS 350 AWD, IS350; IS 300, IS 300 AWD, IS300 (2024) | 2021–2024 (model year) | US | grille, front and rear bumper, side skirts, spoiler, wheels, badges, exhaust | Lexus USA newsroom, 2021–2024 releases |
 | Lexus LX 600 F SPORT | LX, LX 600 | 2022 (model year) | US | grille, wheels | Lexus 2022 LX 600 press release |
@@ -385,7 +401,7 @@ New sources in 2.13.0:
 
 ## Dated manufacturer catalogs
 
-The reviewed manufacturer sources now include focused US, Indian and Vietnamese additions. `manufacturer-reviewed` carries explicit model-year evidence; `manufacturer-reviewed-catalog` uses **catalog years**: a model was marketed during a specific year documented by a dated sales offer, sales bulletin or manufacturer catalog. These calendar years are not model years or years of manufacture. `getDataSources().yearBasis` identifies these reviewed sources; the per-row rationale remains in `data/evidence/manufacturer-reviewed.json`, and the market of each reviewed row also ships in the bundle so that `resolveVehicle(query, { market })` can match it.
+The reviewed manufacturer sources now include focused US, Indian and Vietnamese additions. `manufacturer-reviewed` carries explicit model-year evidence; `manufacturer-reviewed-catalog` uses **catalog years**: a model was marketed during a specific year documented by a dated sales offer, sales bulletin or manufacturer catalog. These calendar years are not model years or years of manufacture. Bulk sources start in 1990; a reviewed manufacturer record may date an earlier production vehicle (from 1900) when its own source states the year, as the 1957 Chevrolet Nomad and 1963 Studebaker Avanti do. `getDataSources().yearBasis` identifies these reviewed sources; the per-row rationale remains in `data/evidence/manufacturer-reviewed.json`, and the market of each reviewed row also ships in the bundle so that `resolveVehicle(query, { market })` can match it.
 
 For scoped resolution of a dated catalog record, pass `yearBasis: "catalog-year"` and its evidenced market. Catalog presence does not establish a generation, facelift, derivative or render; requesting visual depth remains unresolved without reviewed appearance evidence. Lynk & Co 03 and 03+ stay distinct, as do Defender OCTA, Range Rover Sport SV and Cayenne Electric from their base models. The regional additions cover only individually evidenced years; 07, generic Song and unverified editions remain pending in [the source plan](docs/mail-coverage-source-plan.md).
 
@@ -412,16 +428,16 @@ New coverage in 2.18.0 adds 112 sourced year/model/type records and four makes (
 
 | | |
 |---|---:|
-| Years | 1990–2027 |
+| Years | 1957–2027 |
 | Sources | 23 |
 | Vehicle types | 7 |
-| Makes | 1,608 |
-| Models | 42,353 |
-| Model years | 197,265 |
-| Make records (`getMakes()`) | 1,620 |
-| Model records (distinct `modelId`) | 46,866 |
-| Model-year records (`getModels()`) | 218,762 |
-| Bundled TypeScript data | 7.60 MB |
+| Makes | 1,612 |
+| Models | 42,384 |
+| Model years | 197,397 |
+| Make records (`getMakes()`) | 1,624 |
+| Model records (distinct `modelId`) | 46,905 |
+| Model-year records (`getModels()`) | 218,894 |
+| Bundled TypeScript data | 7.61 MB |
 
 ## Refreshing and rebuilding
 
