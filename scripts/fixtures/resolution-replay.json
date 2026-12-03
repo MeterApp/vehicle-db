@@ -176,5 +176,13 @@
   {"query":"2023 Toyota HiLux Extra Cab","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["HILUX","HiLux Single Cab"]},
   {"query":"2017 Toyota HiLux","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["HiLux Single Cab","HiLux Extra Cab"]},
   {"query":"2017 Toyota HiLux Single Cab","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2021 TOYOTA Agya","cohort":"synthetic","options":{"market":"ID","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["AQUA","AYGO","WIGO"]}
+  {"query":"2021 TOYOTA Agya","cohort":"synthetic","options":{"market":"ID","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["AQUA","AYGO","WIGO"]},
+  {"query":"2016 Toyota HiLux Extra Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["HILUX","HiLux Extra Cab","HiLux Single Cab","HiLux Extra Cab Pick-Up"]},
+  {"query":"2017 Toyota HiLux Extra Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["HILUX","HiLux Extra Cab","HiLux Single Cab","HiLux Extra Cab Pick-Up"]},
+  {"query":"2018 Toyota HiLux Extra Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["HILUX","HiLux Extra Cab","HiLux Single Cab","HiLux Extra Cab Pick-Up"]},
+  {"query":"2017 Toyota HiLux Extra Cab Chassis","cohort":"synthetic","options":{"market":"US","yearBasis":"catalog-year"},"expectedStatus":"SCOPE_UNVERIFIED","forbiddenModelNames":["HILUX","HiLux Extra Cab Pick-Up"]},
+  {"query":"2016 Toyota HiLux Extra Cab Pick-Up","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["HILUX","HiLux Extra Cab","HiLux Single Cab","HiLux Extra Cab Chassis"]},
+  {"query":"2017 Toyota HiLux Extra Cab Pick-Up","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["HILUX","HiLux Extra Cab","HiLux Single Cab","HiLux Extra Cab Chassis"]},
+  {"query":"2018 Toyota HiLux Extra Cab Pick-Up","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["HILUX","HiLux Extra Cab","HiLux Single Cab","HiLux Extra Cab Chassis"]},
+  {"query":"2017 Toyota HiLux Extra Cab Pick-Up","cohort":"synthetic","options":{"market":"US","yearBasis":"catalog-year"},"expectedStatus":"SCOPE_UNVERIFIED","forbiddenModelNames":["HILUX","HiLux Extra Cab Chassis"]}
 ]

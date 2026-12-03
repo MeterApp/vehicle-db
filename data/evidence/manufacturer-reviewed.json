@@ -6842,6 +6842,28 @@
       "url": "https://media.chevrolet.com/Pages/galleries/MX/Chevrolet/Cars/2018/cavalier.html?page=1",
       "note": "Chevrolet Mexico official gallery is explicitly titled Cavalier 2018, tagged GM:2018 and MX/ES/Cars, and contains the 2018 Cavalier sedan. Confirms only this Mexican model year; no inference about adjacent years or equivalence to the earlier US Cavalier. Retrieved 2026-12-03.",
       "yearBasis": "model-year"
+    },
+    {
+      "year": 2017,
+      "makeId": 448,
+      "make": "TOYOTA",
+      "model": "HiLux Extra Cab Chassis",
+      "vehicleTypeId": 3,
+      "market": "AU",
+      "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=e069d93e-0656-48cf-8116-beb02f89a219",
+      "note": "Toyota Australia press release dated 20 September 2017 lists the extra-cab chassis body for a separately fitted tray separately in its range table; updated range on sale 6 October 2017. Calendar-year Australian catalog presence only. No factory model year, other years, generation-level visual equivalence, grade or image availability asserted. Factual body name only; retrieved 2026-12-03.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2017,
+      "makeId": 448,
+      "make": "TOYOTA",
+      "model": "HiLux Extra Cab Pick-Up",
+      "vehicleTypeId": 3,
+      "market": "AU",
+      "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=e069d93e-0656-48cf-8116-beb02f89a219",
+      "note": "Toyota Australia press release dated 20 September 2017 lists the extra-cab pick-up body with its integrated load bed separately in its range table; updated range on sale 6 October 2017. Calendar-year Australian catalog presence only. No factory model year, other years, generation-level visual equivalence, grade or image availability asserted. Factual body name only; retrieved 2026-12-03.",
+      "yearBasis": "catalog-year"
     }
   ],
   "catalogYearMetadata": {
