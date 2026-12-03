@@ -6820,6 +6820,17 @@
       "url": "https://web.archive.org/web/20250114140746/https://www.toyota.com.au/hilux/range",
       "note": "Toyota Australia's HiLux range page lists extra cab HiLux models next to the double cab (Internet Archive capture 2025-01-14). Calendar year of the dated capture only, not factory model year; the eighth-generation HiLux sold in Australia. The extra cab body is visually distinct from the double cab and from the existing generic HILUX rows. Retrieved 2026-12-02.",
       "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2021,
+      "makeId": 448,
+      "make": "TOYOTA",
+      "model": "Agya",
+      "vehicleTypeId": 2,
+      "market": "ID",
+      "url": "https://pressroom.toyota.astra.co.id/50-tahun-toyota-di-indonesia-toyota-hadirkan-berbagai-program-sebagai-bentuk-realisasi-dari-total",
+      "note": "Toyota-Astra Motor's 9 April 2021 announcement explicitly offers Agya in its second-quarter 2021 Indonesian sales program. This establishes 2021 calendar-year catalog presence only, not a factory model year or neighbouring years. Toyota's 19 March 2020 launch announcement identifies Agya as a hatchback: https://pressroom.toyota.astra.co.id/start-never-stop-makin-memperkuat-segmen-hatchback-di-kalangan-anak-muda-modern-toyota-hadirkan-new . Base nameplate only; no engine, gearbox or TRD/GR Sport trim entries. Retrieved 2026-12-03.",
+      "yearBasis": "catalog-year"
     }
   ],
   "catalogYearMetadata": {
@@ -6827,8 +6838,8 @@
     "name": "Reviewed dated manufacturer market catalogs",
     "url": "https://lynkco.com.vn/en",
     "license": "Source attribution (factual product names only)",
-    "region": "Vietnam, India, China and United States, Germany, United Kingdom, South Africa, Mexico, Turkey, Russia, United Kingdom (Jeep), Croatia and France (Renault, Renault Trucks), Australia (Toyota, Nissan, Ford), Philippines (Kia, Honda), Chile (Chevrolet, Chery, Suzuki, Kia, Great Wall, Maxus)",
-    "retrievedAt": "2026-10-24",
+    "region": "Vietnam, India, China and United States, Germany, United Kingdom, South Africa, Mexico, Turkey, Russia, United Kingdom (Jeep), Croatia and France (Renault, Renault Trucks), Australia (Toyota, Nissan, Ford), Philippines (Kia, Honda), Chile (Chevrolet, Chery, Suzuki, Kia, Great Wall, Maxus), Indonesia (Toyota)",
+    "retrievedAt": "2026-12-03",
     "yearBasis": "catalog-year",
     "description": "Individually reviewed dated sales, portfolio, launch and explicitly retrieved catalog observations. Catalog years are observations, not factory model years. Includes announced Torcal, not delivery-year proof. Per-record sources and scopes remain in data/evidence/manufacturer-reviewed.json."
   }
