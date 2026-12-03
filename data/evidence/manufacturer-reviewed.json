@@ -5,8 +5,8 @@
     "name": "Reviewed manufacturer model-year catalogs",
     "url": "https://www.kia.com/saudiarabia/en.html",
     "license": "Source attribution (factual product names only)",
-    "region": "Saudi Arabia, United States, China and India",
-    "retrievedAt": "2026-10-21",
+    "region": "Saudi Arabia, United States, China and India, Mexico",
+    "retrievedAt": "2026-12-03",
     "description": "Individually reviewed marketed models and body derivatives with explicit model-year evidence. Evidence URLs and market scopes are retained in data/evidence/manufacturer-reviewed.json. Published Changan/Wuling/Bajaj regional entries are retained for source-filter compatibility; their original evidence is now in data/evidence/manufacturer-catalogs/legacy-regional.json and maintained by refresh:manufacturer-catalogs.",
     "yearBasis": "model-year"
   },
@@ -6831,6 +6831,17 @@
       "url": "https://pressroom.toyota.astra.co.id/50-tahun-toyota-di-indonesia-toyota-hadirkan-berbagai-program-sebagai-bentuk-realisasi-dari-total",
       "note": "Toyota-Astra Motor's 9 April 2021 announcement explicitly offers Agya in its second-quarter 2021 Indonesian sales program. This establishes 2021 calendar-year catalog presence only, not a factory model year or neighbouring years. Toyota's 19 March 2020 launch announcement identifies Agya as a hatchback: https://pressroom.toyota.astra.co.id/start-never-stop-makin-memperkuat-segmen-hatchback-di-kalangan-anak-muda-modern-toyota-hadirkan-new . Base nameplate only; no engine, gearbox or TRD/GR Sport trim entries. Retrieved 2026-12-03.",
       "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2018,
+      "makeId": 467,
+      "make": "CHEVROLET",
+      "model": "Cavalier",
+      "vehicleTypeId": 2,
+      "market": "MX",
+      "url": "https://media.chevrolet.com/Pages/galleries/MX/Chevrolet/Cars/2018/cavalier.html?page=1",
+      "note": "Chevrolet Mexico official gallery is explicitly titled Cavalier 2018, tagged GM:2018 and MX/ES/Cars, and contains the 2018 Cavalier sedan. Confirms only this Mexican model year; no inference about adjacent years or equivalence to the earlier US Cavalier. Retrieved 2026-12-03.",
+      "yearBasis": "model-year"
     }
   ],
   "catalogYearMetadata": {
