@@ -4,6 +4,7 @@ import { createMarketAnswerer, getMarketCoverage, getRowMarkets, isOfferedIn } f
 import { resolveVehicle } from "./resolve";
 import { assignLines, compileMarketData, lineKey, readLineFiles, readOffers, type LineFile } from "../scripts/market-lines";
 import data from "./data";
+import graph from "./identity-data";
 
 /** The first catalog row of a make (any spelling of the make) named exactly so (case ignored) in a year. */
 function row(make: string, model: string, year: number) {
@@ -116,6 +117,35 @@ describe("market answers", () => {
   });
 });
 
+describe("dating scopes", () => {
+  it.each([
+    ["TESLA", "CYBERTRUCK", 2024],
+    ["RIVIAN", "R1T", 2023],
+    ["LUCID", "AIR", 2023],
+  ])("does not list %s %s %i in GB from an identity dated against the GB and NL registers", (make, model, year) => {
+    const [gb] = getRowMarkets({ ...row(make, model, year), markets: ["GB"] })!;
+    expect(gb.evidence.some((e) => e.startsWith("identity:"))).toBe(false);
+    expect(gb.answer).not.toBe("listed");
+    // Not a reviewed make: never absent either.
+    expect(gb.answer).toBe("unknown");
+  });
+
+  it("keeps register and real market evidence", () => {
+    expect(answer("TESLA", "MODEL 3", 2023, "GB")).toBe("listed");
+    expect(getRowMarkets({ ...row("TESLA", "MODEL 3", 2023), markets: ["GB"] })![0].evidence).toContain("uk-dft-vehicle-licensing");
+    const hilux = getRowMarkets({ ...row("TOYOTA", "HILUX", 2021), markets: ["AU"] })![0];
+    expect(hilux.answer).toBe("listed");
+    expect(hilux.evidence.some((e) => e.startsWith("identity:toyota:hilux"))).toBe(true);
+  });
+
+  it("marks every multi-register scope in the graph as a dating scope", () => {
+    for (const n of graph.identities) {
+      const markets = [...(n.markets ?? [])].sort().join(",");
+      if (markets === "GB,NL" || markets === "GB,NL,US") expect(n.marketBasis, n.id).toBe("registers");
+    }
+  });
+});
+
 describe("resolveVehicle marketEvidence", () => {
   it("marks a match on an identity with no market scope as unscoped", () => {
     const au = resolveVehicle("2024 Tesla Cybertruck", { market: "AU" });
@@ -126,6 +156,10 @@ describe("resolveVehicle marketEvidence", () => {
   });
 
   it("marks reviewed rows and market-scoped identities as scoped", () => {
+    for (const query of ["2024 Tesla Cybertruck", "2023 Rivian R1T", "2023 Lucid Air"]) {
+      const gb = resolveVehicle(query, { market: "GB" });
+      expect(gb.status === "MATCHED" ? gb.marketEvidence : "unscoped", query).toBe("unscoped");
+    }
     const navara = resolveVehicle("2012 Nissan Navara D40", { market: "AU" });
     expect(navara.status === "MATCHED" && navara.marketEvidence).toBe("scoped");
     const ranger = resolveVehicle("2019 Ford Ranger", { market: "AU", yearBasis: "catalog-year", depth: "visual" });

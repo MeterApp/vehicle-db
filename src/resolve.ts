@@ -82,7 +82,8 @@ export function createVehicleResolver(catalog: Catalog, identities: IdentityGrap
       ? { status, selection: candidates[0], candidates, unresolvedTokens, revision: identities.revision, ...(options.market !== undefined ? { marketEvidence: scoped ? "scoped" as const : "unscoped" as const } : {}) }
       : { status, candidates, unresolvedTokens, revision: identities.revision };
     // Evidence for the requested market: an identity (or its ancestors) whose scope names the market.
-    const namesMarket = (n: VehicleIdentity) => options.market !== undefined && ancestry(n).some(p => p.markets?.includes(options.market!));
+    // A dating scope (`marketBasis: "registers"`) is no evidence of the market, and neither is any identity under one.
+    const namesMarket = (n: VehicleIdentity) => options.market !== undefined && !ancestry(n).some(p => p.marketBasis === "registers") && ancestry(n).some(p => p.markets?.includes(options.market!));
     if (!query.trim() || query.length > 512 || (options.year !== undefined && (!Number.isInteger(options.year) || options.year < 1886 || options.year > 2200))) return result("INVALID_INPUT");
     let text = norm(query), year = options.year;
     // Only a leading year is inferred. Model names such as Peugeot 2008 are preserved.

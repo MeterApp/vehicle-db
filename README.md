@@ -291,6 +291,8 @@ Registers name the same car differently: the UK register files `BMW 320i`, `330i
 
 Markets without a register (Australia, Japan, South Africa, Ireland...) are covered by reviewed offers in `data/evidence/market-offers.json`, verified on the seller's own pages: the Ram 1500, 2500 and 3500 in Australia and New Zealand, the Silverado 1500 and HD in Australia, the F-150 and Tundra in Australia, the GMC Yukon in Australia and New Zealand, and Alpina in Great Britain.
 
+Generations and facelifts dated against the UK and Dutch (and US) registers carry those registers as their `markets` with `marketBasis: "registers"`: the scope says where the dates were checked, not that the car was sold there, so it never makes a row `listed` (the Cybertruck, R1T and Lucid Air are dated so and are not listed in GB by it). Only scopes resting on evidence of a market (the Australian HiLux, Ranger and Navara, Vauxhall in GB, Opel in DE, Vietnamese and Indian catalogs) count.
+
 `resolveVehicle(query, { market })` now says what a `MATCHED` rests on: `marketEvidence: "scoped"` when a reviewed row or an identity scoped to that market matched, `"unscoped"` when only identities with no market scope did (the Tesla Cybertruck matches under any market).
 
 ## API
