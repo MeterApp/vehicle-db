@@ -174,5 +174,6 @@
   {"query":"2010 Toyota HiLux Single Cab","cohort":"synthetic","options":{"market":"AU"},"expectedStatus":"MATCHED","forbiddenModelNames":["HILUX","HiLux Extra Cab"]},
   {"query":"2023 Toyota HiLux Extra Cab","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["HILUX","HiLux Single Cab"]},
   {"query":"2017 Toyota HiLux","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["HiLux Single Cab","HiLux Extra Cab"]},
-  {"query":"2017 Toyota HiLux Single Cab","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"SCOPE_UNVERIFIED"}
+  {"query":"2017 Toyota HiLux Single Cab","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"SCOPE_UNVERIFIED"},
+  {"query":"2021 TOYOTA Agya","cohort":"synthetic","options":{"market":"ID","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["AQUA","AYGO","WIGO"]}
 ]
