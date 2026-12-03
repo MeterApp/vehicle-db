@@ -435,7 +435,7 @@ New coverage in 2.18.0 adds 112 sourced year/model/type records and four makes (
 | Models | 42,388 |
 | Model years | 197,450 |
 | Make records (`getMakes()`) | 1,624 |
-| Model records (distinct `modelId`) | 46,909 |
+| Model records (distinct `modelId`) | 46,910 |
 | Model-year records (`getModels()`) | 218,947 |
 | Bundled TypeScript data | 7.61 MB |
 
