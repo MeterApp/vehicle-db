@@ -19,8 +19,14 @@ export interface VehicleResolutionCandidate {
   evidenceIds: string[];
 }
 export type VehicleResolutionStatus = "MATCHED" | "UNKNOWN_MAKE" | "UNKNOWN_MODEL" | "UNRESOLVED_TOKENS" | "GENERATION_UNRESOLVED" | "AMBIGUOUS" | "YEAR_UNVERIFIED" | "SCOPE_UNVERIFIED" | "KNOWN_DERIVATIVE_UNSUPPORTED" | "INVALID_INPUT";
+/**
+ * With `market`: `scoped` when the match rests on evidence for that market (a reviewed row of that market, or an
+ * identity whose scope names it); `unscoped` when it rests only on identities or rows with no market scope,
+ * which match under any market (the Tesla Cybertruck "matches" in AU). Absent without `market`.
+ */
+export type MarketEvidence = "scoped" | "unscoped";
 export type VehicleResolution = {
-  status: "MATCHED"; selection: VehicleResolutionCandidate; candidates: VehicleResolutionCandidate[]; unresolvedTokens: string[]; revision: string;
+  status: "MATCHED"; selection: VehicleResolutionCandidate; candidates: VehicleResolutionCandidate[]; unresolvedTokens: string[]; revision: string; marketEvidence?: MarketEvidence;
 } | { status: Exclude<VehicleResolutionStatus, "MATCHED">; candidates: VehicleResolutionCandidate[]; unresolvedTokens: string[]; revision: string };
 interface Catalog {
   makes: { make_id: number; make_name: string }[];
@@ -72,9 +78,11 @@ export function createVehicleResolver(catalog: Catalog, identities: IdentityGrap
   };
   const select = (r: readonly number[]): ResolvedCatalogSelection => ({ year: r[0], makeId: r[1], modelId: r[2], modelName: catalog.modelNames[r[3]], vehicleTypeId: r[4], sourceIds: catalog.sources.filter((_, i) => (r[5] & 2 ** i) !== 0).map(s => s.source_id) });
   return function resolve(query: string, options: ResolveVehicleOptions = {}): VehicleResolution {
-    const result = (status: VehicleResolutionStatus, candidates: VehicleResolutionCandidate[] = [], unresolvedTokens: string[] = []): VehicleResolution => status === "MATCHED"
-      ? { status, selection: candidates[0], candidates, unresolvedTokens, revision: identities.revision }
+    const result = (status: VehicleResolutionStatus, candidates: VehicleResolutionCandidate[] = [], unresolvedTokens: string[] = [], scoped?: boolean): VehicleResolution => status === "MATCHED"
+      ? { status, selection: candidates[0], candidates, unresolvedTokens, revision: identities.revision, ...(options.market !== undefined ? { marketEvidence: scoped ? "scoped" as const : "unscoped" as const } : {}) }
       : { status, candidates, unresolvedTokens, revision: identities.revision };
+    // Evidence for the requested market: an identity (or its ancestors) whose scope names the market.
+    const namesMarket = (n: VehicleIdentity) => options.market !== undefined && ancestry(n).some(p => p.markets?.includes(options.market!));
     if (!query.trim() || query.length > 512 || (options.year !== undefined && (!Number.isInteger(options.year) || options.year < 1886 || options.year > 2200))) return result("INVALID_INPUT");
     let text = norm(query), year = options.year;
     // Only a leading year is inferred. Model names such as Peugeot 2008 are preserved.
@@ -123,7 +131,8 @@ export function createVehicleResolver(catalog: Catalog, identities: IdentityGrap
         const knownLinks = catalogLinks.some(l => l.identityId === candidates[0].identityId);
         return result(knownLinks && year !== undefined ? "YEAR_UNVERIFIED" : "KNOWN_DERIVATIVE_UNSUPPORTED", candidates);
       }
-      return result("MATCHED", candidates);
+      const matchedAlias = aliases.some(a => a.markets?.includes(options.market ?? "") && scopeMatches(a, context) && a.targetId === candidates[0].identityId);
+      return result("MATCHED", candidates, [], matchedAlias || namesMarket(nodes.get(candidates[0].identityId!)!));
     }
     const exact = rows.filter(r => names[r[3]] === text);
     const yearRows = exact.filter(r => year === undefined || r[0] === year);
@@ -151,7 +160,8 @@ export function createVehicleResolver(catalog: Catalog, identities: IdentityGrap
           const visuals = identities.identities.filter(v => v.kind === "visual" && scopeOk(v) && linked.some(p => descends(v, p)));
           return { ...flat(rs), visualIdentityIds: visuals.map(v => v.id), evidenceIds: [...new Set(linked.flatMap(n => ancestry(n)).flatMap(p => p.evidenceIds))] };
         });
-        return result(scoped.length === 1 ? "MATCHED" : "AMBIGUOUS", scoped);
+        const rested = verified.filter(r => verifiedGroups[0]?.includes(r));
+        return result(scoped.length === 1 ? "MATCHED" : "AMBIGUOUS", scoped, [], rested.some(r => reviewed.get(r)?.includes(market) || inScope(r).some(namesMarket)));
       }
       const linked = [...new Set(verified.flatMap(inScope))];
       // A linked identity deeper than the request answers with its ancestor at that depth; a shallower one with its scoped children.
@@ -159,7 +169,7 @@ export function createVehicleResolver(catalog: Catalog, identities: IdentityGrap
       if (!deep.length) return result("GENERATION_UNRESOLVED", [...groups.values()].map(rs => rs.filter(r => verified.includes(r))).filter(rs => rs.length).map(flat));
       // The selections are the verified rows that led to the identity, through itself, a descendant or an ancestor.
       const scoped = deep.map(n => ({ ...candidateOf(n, verified), catalogSelections: verified.filter(r => inScope(r).some(x => ancestry(x).some(p => p.id === n.id) || ancestry(n).some(p => p.id === x.id))).map(select) }));
-      return result(scoped.length === 1 ? "MATCHED" : "AMBIGUOUS", scoped);
+      return result(scoped.length === 1 ? "MATCHED" : "AMBIGUOUS", scoped, [], deep.length === 1 && (namesMarket(deep[0]) || linked.some(x => namesMarket(x) && (ancestry(x).some(p => p.id === deep[0].id) || ancestry(deep[0]).some(p => p.id === x.id)))));
     }
     const prefixes = [...rows.map(r => names[r[3]]), ...identities.identities.filter(n => n.makeId === makeId).flatMap(n => n.names.map(norm))].filter(n => text.startsWith(n + " ")).sort((a,b) => b.length-a.length);
     return prefixes.length ? result("UNRESOLVED_TOKENS", [], text.slice(prefixes[0].length).trim().split(" ")) : result("UNKNOWN_MODEL");

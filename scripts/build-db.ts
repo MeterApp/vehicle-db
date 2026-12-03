@@ -6,6 +6,7 @@
 import fs from "fs";
 import path from "path";
 import { compareStrings, normalizeName, type SourceCatalog } from "./catalog-types";
+import { SOURCE_MARKETS } from "./source-markets";
 
 const SOURCES_DIRECTORY = path.join(__dirname, "..", "data", "sources");
 const COMPACT_JSON_PATH = path.join(__dirname, "..", "data", "compact.json");
@@ -84,6 +85,14 @@ interface CompiledSource {
   year_to: number;
   make_count: number;
   model_count: number;
+  /** ISO 3166-1 alpha-2 markets the source proves presence in (scripts/source-markets.ts). */
+  markets: string[];
+  /** The market is recorded per row (reviewedMarkets), not per source. */
+  row_markets?: boolean;
+  /** Complete for its markets in these years and vehicle types: absence means not on the road there. */
+  complete_from?: number;
+  complete_to?: number;
+  complete_vehicle_type_ids?: number[];
 }
 
 interface CompactData {
@@ -315,6 +324,7 @@ function compile(sources: SourceCatalog[]): CompactData {
       year_to: years.reduce((maximum, year) => Math.max(maximum, year), -Infinity),
       make_count: new Set(matchingModels.map((model) => model.makeId)).size,
       model_count: matchingModels.length,
+      ...compileMarkets(source.metadata.id, years.reduce((maximum, year) => Math.max(maximum, year), -Infinity)),
     };
   });
 
@@ -329,6 +339,23 @@ function compile(sources: SourceCatalog[]): CompactData {
     modelNames,
     models,
     reviewedMarkets: { sets: marketSets, rows: marketRows },
+  };
+}
+
+function compileMarkets(sourceId: string, yearTo: number): Pick<CompiledSource, "markets" | "row_markets" | "complete_from" | "complete_to" | "complete_vehicle_type_ids"> {
+  const declared = SOURCE_MARKETS[sourceId];
+  if (!declared) throw new Error(`Source ${sourceId} declares no markets in scripts/source-markets.ts`);
+  if (declared.markets.some((market) => !/^[A-Z]{2}$/.test(market))) throw new Error(`Source ${sourceId} has an invalid market`);
+  return {
+    markets: [...declared.markets],
+    ...(declared.rowMarkets ? { row_markets: true } : {}),
+    ...(declared.complete
+      ? {
+          complete_from: declared.complete.yearFrom,
+          complete_to: Math.min(declared.complete.yearTo ?? yearTo, yearTo),
+          complete_vehicle_type_ids: [...declared.complete.vehicleTypeIds],
+        }
+      : {}),
   };
 }
 
@@ -352,6 +379,11 @@ interface CompactData {
     year_to: number;
     make_count: number;
     model_count: number;
+    markets: string[];
+    row_markets?: boolean;
+    complete_from?: number;
+    complete_to?: number;
+    complete_vehicle_type_ids?: number[];
   }[];
   vehicleTypes: { vehicle_type_id: number; vehicle_type_name: string }[];
   makes: { make_id: number; make_name: string }[];

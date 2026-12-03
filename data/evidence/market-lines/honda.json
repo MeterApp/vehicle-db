@@ -1,0 +1,339 @@
+{
+  "make": "HONDA",
+  "review": {
+    "state": "reviewed",
+    "reviewedAt": "2026-12-02",
+    "years": [
+      2000,
+      2027
+    ],
+    "note": "Lines are the UK DfT VEH0124 car generic models (CIVIC, CR-V, JAZZ, HR-V, ACCORD...). A name that starts with a generic, spaces ignored (CR V, CRV), is that line; Japanese names of UK lines are linked (Fit to Jazz, Vezel to HR-V, Edix to FR-V). Honda motorcycles are not reviewed: absence is claimed for cars, MPVs and trucks only. Read with `pnpm run market-lines show HONDA`: the names that answer absent in GB are US, Japanese and Asian models (Pilot, Ridgeline, Passport, Element, Freed, N-Box, City, Brio...)."
+  },
+  "lines": [
+    {
+      "line": "CIVIC",
+      "patterns": [
+        "^(HONDA )?CIVIC( |$)",
+        "^(HONDA )?CIVIC ?[0-9]DR"
+      ]
+    },
+    {
+      "line": "CR V",
+      "patterns": [
+        "^(HONDA )?CR ?V( |$)"
+      ]
+    },
+    {
+      "line": "ACCORD",
+      "patterns": [
+        "^(HONDA )?ACCORD( |$)"
+      ]
+    },
+    {
+      "line": "JAZZ",
+      "patterns": [
+        "^(HONDA )?JAZZ( |$)",
+        "^(HONDA )?FIT( |$)"
+      ],
+      "note": "Fit is the Japanese and US name of the Jazz; the UK also holds imported ones under FIT."
+    },
+    {
+      "line": "HR V",
+      "patterns": [
+        "^(HONDA )?HR ?V( |$)",
+        "^(HONDA )?VEZEL( |$)"
+      ],
+      "note": "Vezel is the Japanese name of the HR-V."
+    },
+    {
+      "line": "PRELUDE",
+      "patterns": [
+        "^(HONDA )?PRELUDE( |$)"
+      ]
+    },
+    {
+      "line": "FR V",
+      "patterns": [
+        "^(HONDA )?FR ?V( |$)",
+        "^(HONDA )?EDIX( |$)"
+      ],
+      "note": "Edix is the Japanese name of the FR-V."
+    },
+    {
+      "line": "INSIGHT",
+      "patterns": [
+        "^(HONDA )?INSIGHT( |$)"
+      ]
+    },
+    {
+      "line": "S2000",
+      "patterns": [
+        "^(HONDA )?S ?2000( |$)"
+      ]
+    },
+    {
+      "line": "INTEGRA",
+      "patterns": [
+        "^(HONDA )?INTEGRA( |$)"
+      ]
+    },
+    {
+      "line": "ODYSSEY",
+      "patterns": [
+        "^(HONDA )?ODYSSEY( |$)"
+      ]
+    },
+    {
+      "line": "LEGEND",
+      "patterns": [
+        "^(HONDA )?LEGEND( |$)"
+      ]
+    },
+    {
+      "line": "ACTY",
+      "patterns": [
+        "^(HONDA )?ACTY( |$)"
+      ]
+    },
+    {
+      "line": "STEPWAGON",
+      "patterns": [
+        "^(HONDA )?STEP ?WA?GO?N( |$)"
+      ]
+    },
+    {
+      "line": "STREAM",
+      "patterns": [
+        "^(HONDA )?STREAM( |$)"
+      ]
+    },
+    {
+      "line": "NSX",
+      "patterns": [
+        "^(HONDA )?NSX( |$)"
+      ]
+    },
+    {
+      "line": "CR Z",
+      "patterns": [
+        "^(HONDA )?CR ?Z( |$)"
+      ]
+    },
+    {
+      "line": "CRX",
+      "patterns": [
+        "^(HONDA )?CR ?X( |$)"
+      ]
+    },
+    {
+      "line": "SHUTTLE",
+      "patterns": [
+        "^(HONDA )?SHUTTLE( |$)"
+      ]
+    },
+    {
+      "line": "LOGO",
+      "patterns": [
+        "^(HONDA )?LOGO( |$)"
+      ]
+    },
+    {
+      "line": "E",
+      "patterns": [
+        "^(HONDA )?E$",
+        "^(HONDA )?E ADVANCE",
+        "^(HONDA )?E N ?Y?1( |$)"
+      ],
+      "note": "The UK files the Honda e and the e:Ny1 under one generic E; e:N1 is the e:Ny1's name in Asia."
+    },
+    {
+      "line": "S660",
+      "patterns": [
+        "^(HONDA )?S ?660( |$)"
+      ]
+    },
+    {
+      "line": "ZR V",
+      "patterns": [
+        "^(HONDA )?ZR ?V( |$)"
+      ]
+    },
+    {
+      "line": "N VAN",
+      "patterns": [
+        "^(HONDA )?N ?VAN( |$)"
+      ]
+    },
+    {
+      "line": "CONCERTO",
+      "patterns": [
+        "^(HONDA )?CONCERTO( |$)"
+      ]
+    },
+    {
+      "line": "INSPIRE",
+      "patterns": [
+        "^(HONDA )?INSPIRE( |$)"
+      ]
+    }
+  ],
+  "own": {
+    "names": [
+      "AIRWAVE",
+      "AMAZE",
+      "ANC",
+      "ATC185S",
+      "ATC200B",
+      "ATC250ES",
+      "ATC70B",
+      "AVANCIER",
+      "BALLADE",
+      "BR V",
+      "BRIO",
+      "C50",
+      "C50E",
+      "C50ZAL",
+      "C90",
+      "CAPA",
+      "CB",
+      "CBF",
+      "CBR",
+      "CBX",
+      "CD200T",
+      "CF70C",
+      "CITY",
+      "CITY E HEV",
+      "CLARITY",
+      "CM200T",
+      "CR125R",
+      "CR250R",
+      "CR450R",
+      "CR480R",
+      "CR500R",
+      "CR60R",
+      "CR80R",
+      "CROSSROAD",
+      "CROSSTOUR",
+      "CT125C",
+      "CX500B",
+      "CX500C",
+      "DOMANI",
+      "ELEMENT",
+      "ELEVATE",
+      "ELYSION",
+      "FCX CLARITY",
+      "FREED",
+      "FT500D",
+      "GL1100A",
+      "GL1100C",
+      "GL1100D",
+      "GL1200A",
+      "GL1200D",
+      "GL500D",
+      "GRACE",
+      "H100A",
+      "H100S",
+      "JADE",
+      "LAGREAT",
+      "LIFE",
+      "MDX",
+      "ME360",
+      "MOBILIO",
+      "MTX80RF",
+      "N BOX",
+      "N ONE",
+      "N WGN",
+      "NC50A",
+      "NC700SA",
+      "NC750",
+      "NE50T",
+      "NFR250RGK",
+      "NH80MD",
+      "NS50D",
+      "NS50MSB",
+      "NT50H",
+      "NXR125",
+      "ORTHIA",
+      "PA50DXV",
+      "PARTNER",
+      "PASSPORT",
+      "PASSPORT AWD",
+      "PASSPORT AWD TRAILSPORT",
+      "PASSPORT FWD",
+      "PF50MR2",
+      "PILOT",
+      "PILOT AWD",
+      "PILOT AWD TOURING ELITE BLACK",
+      "PILOT AWD TRAILSPORT",
+      "PILOT FWD",
+      "PROLOGUE",
+      "PROLOGUE AWD ELITE",
+      "PROLOGUE AWD TOURING",
+      "PROLOGUE FWD",
+      "PX50",
+      "PXR50",
+      "QUINTET",
+      "RIDGELINE",
+      "RIDGELINE AWD",
+      "RIDGELINE AWD TRAILSPORT",
+      "RS125R",
+      "S MX",
+      "S800",
+      "SABER",
+      "SES125",
+      "SH50",
+      "SPADA",
+      "SPIKE",
+      "SPORTS",
+      "ST50J",
+      "SUPER ONE",
+      "SXS 700",
+      "TLM240R",
+      "TN360",
+      "TORNEO",
+      "TOURING",
+      "TRANSALP",
+      "TRX",
+      "TRX250F",
+      "TRX250R",
+      "TRX250T",
+      "TRX300FW",
+      "TRX350D",
+      "TRX350F",
+      "TRX350G",
+      "TRX350T",
+      "TRX420F",
+      "TRX420T",
+      "TRX500F",
+      "TRX680F",
+      "VAMOS",
+      "VF1000R",
+      "VF750C",
+      "VF750S",
+      "WR V",
+      "XBR500G",
+      "XBR500H",
+      "XL125K",
+      "XL125S",
+      "XL250R",
+      "XL250S",
+      "XR200A",
+      "XR250R",
+      "XR500A",
+      "XR600R",
+      "XR80",
+      "Z50R",
+      "ZEST"
+    ],
+    "patterns": [],
+    "note": "Lines with no UK car generic: US models (Pilot, Passport, Ridgeline, Element, Prologue, Clarity), Japanese and Asian ones (Freed, N-Box, City, Brio, Amaze, Airwave...), and quads and motorcycles the UK files as cars under their own names (TRX, ATC, SXS 700)."
+  },
+  "unknown": {
+    "names": [
+      "ACURA",
+      "CR",
+      "S"
+    ],
+    "note": "Acura models filed under Honda, and fragments that name no line."
+  }
+}

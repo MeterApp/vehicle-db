@@ -1,0 +1,285 @@
+{
+  "make": "CHEVROLET",
+  "review": {
+    "state": "reviewed",
+    "reviewedAt": "2026-12-02",
+    "years": [
+      2000,
+      2027
+    ],
+    "note": "The UK DfT VEH0124 register holds Chevrolet only under the generics of the cars GM sold in Europe (Aveo, Captiva, Cruze, Spark, Trax, Volt, Camaro, Corvette...). Lines are those generics, with spelling variants, chassis codes (1YY07 CORVETTE COUPE) and body words; the North American families (Silverado, Tahoe, Suburban, Colorado...) are lines of their own with no UK generic. Read with `pnpm run market-lines show CHEVROLET`: the names that answer absent in GB are the North American, Brazilian (Onix, Celta, the Opel-based Astra and Corsa) and Indian models."
+  },
+  "lines": [
+    {
+      "line": "AVEO",
+      "patterns": [
+        "^(CHEVROLET |CHEVY )?AVEO( |$)",
+        "^(CHEVROLET |CHEVY )?KALOS( |$)"
+      ],
+      "note": "The UK sold the first Aveo as the Kalos until 2008 (UK generic KALOS)."
+    },
+    {
+      "line": "CAMARO",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?(2 DOOR )?CAMARO( |$)"
+      ]
+    },
+    {
+      "line": "CAPTIVA",
+      "patterns": [
+        "^(CHEVROLET |CHEVY )?CAPTIVA( |$)"
+      ]
+    },
+    {
+      "line": "CORVETTE",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?(1YY[0-9]{2} )?CORVETTE( |$)"
+      ],
+      "names": [
+        "Z06"
+      ]
+    },
+    {
+      "line": "CRUZE",
+      "patterns": [
+        "^(CHEVROLET |CHEVY )?CRUZE( |$)"
+      ]
+    },
+    {
+      "line": "EPICA",
+      "patterns": [
+        "^(CHEVROLET |CHEVY )?EPICA( |$)"
+      ]
+    },
+    {
+      "line": "LACETTI",
+      "patterns": [
+        "^(CHEVROLET |CHEVY )?LACETTI( |$)"
+      ]
+    },
+    {
+      "line": "MATIZ",
+      "patterns": [
+        "^(CHEVROLET |CHEVY )?MATIZ( |$)"
+      ]
+    },
+    {
+      "line": "ORLANDO",
+      "patterns": [
+        "^(CHEVROLET |CHEVY )?ORLANDO( |$)"
+      ]
+    },
+    {
+      "line": "SPARK",
+      "patterns": [
+        "^(CHEVROLET |CHEVY )?SPARK( |$)"
+      ],
+      "names": [
+        "M300"
+      ],
+      "note": "M300 is the platform code of the 2010 Spark."
+    },
+    {
+      "line": "TACUMA",
+      "patterns": [
+        "^(CHEVROLET |CHEVY )?TACUMA( |$)"
+      ]
+    },
+    {
+      "line": "TRAX",
+      "patterns": [
+        "^(CHEVROLET |CHEVY )?(TRAX|TRACKER)( |$)"
+      ],
+      "note": "The Trax was sold as the Tracker in some markets; the 2013 Trax is the one the UK sold."
+    },
+    {
+      "line": "VOLT",
+      "patterns": [
+        "^(CHEVROLET |CHEVY )?VOLT( |$)"
+      ]
+    },
+    {
+      "line": "SILVERADO",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?SILVERADO?( |$)",
+        "^(CHEVROLET |CHEVY |CHEVROL )?[CK] ?(1500|2500)( |$)",
+        "^(CHEVROLET |CHEVY |CHEVROL )?K ?1500 SILVERADO",
+        "^(CHEVROLET |CHEVY |CHEVROL )?CHEYENNE( |$)"
+      ],
+      "note": "No UK generic: the Silverado and its C/K predecessors (C 1500, K2500), the Cheyenne trim and misspellings (SILVERAD) are one line."
+    },
+    {
+      "line": "TAHOE",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?TAHOE( |$)"
+      ]
+    },
+    {
+      "line": "SUBURBAN",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?SU(R)?BURBAN( |$)"
+      ]
+    },
+    {
+      "line": "BLAZER",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?([24] DOOR )?BLAZER( |$)"
+      ],
+      "exclude": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?S 10 BLAZER"
+      ]
+    },
+    {
+      "line": "COLORADO",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?COLORADO( |$)"
+      ]
+    },
+    {
+      "line": "EQUINOX",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?EQUINOX( |$)"
+      ]
+    },
+    {
+      "line": "TRAVERSE",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?TRAVERSE( |$)"
+      ]
+    },
+    {
+      "line": "TRAILBLAZER",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?(T15506 )?TRAILBLAZER( |$)"
+      ]
+    },
+    {
+      "line": "EXPRESS",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?EXPRESS( |$)",
+        "^(CHEVROLET |CHEVY |CHEVROL )?CHEVY VAN( |$)",
+        "^(CHEVROLET |CHEVY |CHEVROL )?CG21405 CHEVY VAN",
+        "^(CHEVROLET |CHEVY |CHEVROL )?VAN 1500$"
+      ]
+    },
+    {
+      "line": "AVALANCHE",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?AVALANC?H?E( |$)"
+      ]
+    },
+    {
+      "line": "MALIBU",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?MALIBU( |$)"
+      ]
+    },
+    {
+      "line": "IMPALA",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?IMPALA( |$)"
+      ]
+    },
+    {
+      "line": "BOLT",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?BOLT( |$)"
+      ]
+    },
+    {
+      "line": "HHR",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?HHR( |$)"
+      ]
+    },
+    {
+      "line": "SONIC",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?SONIC( |$)"
+      ]
+    },
+    {
+      "line": "ONIX",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?ONIX( |$)"
+      ]
+    },
+    {
+      "line": "S10",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?S ?10( |$)",
+        "^(CHEVROLET |CHEVY |CHEVROL )?S 10 PICKUP"
+      ]
+    },
+    {
+      "line": "CORSA",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?CORSA( |$)"
+      ]
+    },
+    {
+      "line": "BEAT",
+      "patterns": [
+        "^(CHEVROLET |CHEVY |CHEVROL )?BEAT( |$)"
+      ]
+    }
+  ],
+  "own": {
+    "names": [
+      "3100",
+      "AGILE",
+      "ALERO SEDAN",
+      "ASTRA",
+      "ASTRO VAN",
+      "BEL AIR",
+      "C10",
+      "CAPRICE POLICE VEHICLE",
+      "CAVALIER",
+      "CELTA",
+      "CHEVROLET NUBIRA",
+      "CITY EXPRESS",
+      "COBALT",
+      "EL CAMINO",
+      "EVANDA",
+      "GEO PRIZM",
+      "GROOVE",
+      "KODIAK",
+      "LUMINA",
+      "MERIVA",
+      "METRO",
+      "MONTANA",
+      "MONTE CARLO",
+      "NUBIRA",
+      "OMEGA",
+      "OPTRA",
+      "PRISMA",
+      "SAIL",
+      "SPIN",
+      "SS",
+      "SSR",
+      "TRANS SPORT",
+      "U100",
+      "UPLANDER",
+      "VECTRA",
+      "VENTURE",
+      "ZAFIRA"
+    ],
+    "patterns": [],
+    "note": "North American, Brazilian, Korean and Indian models with no UK generic, each its own line."
+  },
+  "unknown": {
+    "names": [
+      "Y",
+      "VAN",
+      "1500",
+      "1500 VAN",
+      "2500",
+      "3 TON",
+      "GMT 400",
+      "CLASSIC",
+      "MW",
+      "BRIGHTDROP"
+    ],
+    "note": "Words, tonnages and platform codes that name no single line; BrightDrop is a separate GM brand."
+  }
+}

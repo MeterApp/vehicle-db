@@ -1,0 +1,316 @@
+{
+  "make": "HYUNDAI",
+  "review": {
+    "state": "reviewed",
+    "reviewedAt": "2026-12-02",
+    "years": [
+      2000,
+      2027
+    ],
+    "note": "Lines are the UK DfT VEH0124 generic models (I10, I20, I30, TUCSON, KONA, IONIQ, SANTA FE...). A name that starts with a generic, spaces ignored (I 30, I30), is that line; other markets' names of UK lines are linked (ix35 to Tucson, Azera to Grandeur, Avante to Elantra, Tiburon to Coupe, Atos to Atoz), the H-1 family is the UK's i800 and iLoad, and every Ioniq is one line. Read with `pnpm run market-lines show HYUNDAI`: the names that answer absent in GB are US, Korean, Indian and Brazilian models (Palisade, Santa Cruz, Creta, Venue, HB20...)."
+  },
+  "lines": [
+    {
+      "line": "ACCENT",
+      "patterns": [
+        "^(HYUNDAI )?ACCENT( |$)"
+      ]
+    },
+    {
+      "line": "AMICA",
+      "patterns": [
+        "^(HYUNDAI )?AMICA( |$)"
+      ]
+    },
+    {
+      "line": "ATOZ",
+      "patterns": [
+        "^(HYUNDAI )?ATO[SZ]( |$)"
+      ],
+      "note": "Atos and Atoz are one car; the UK files it as ATOZ."
+    },
+    {
+      "line": "BAYON",
+      "patterns": [
+        "^(HYUNDAI )?BAYON( |$)"
+      ],
+      "note": "UK files the Bayon under BAYON and under generics named after its trims (BAYON ADVANCE, BAYON BLACK...)."
+    },
+    {
+      "line": "COUPE",
+      "patterns": [
+        "^(HYUNDAI )?S ?COUPE( |$)",
+        "^(HYUNDAI )?COUPE( |$)",
+        "^(HYUNDAI )?TIBURON( |$)",
+        "^(HYUNDAI )?TUSCANI( |$)"
+      ],
+      "note": "Tiburon and Tuscani are other markets' names of the Coupe."
+    },
+    {
+      "line": "ELANTRA",
+      "patterns": [
+        "^(HYUNDAI )?ELANTRA( |$)",
+        "^(HYUNDAI )?AVANTE( |$)"
+      ],
+      "note": "Avante is the Korean name of the Elantra."
+    },
+    {
+      "line": "GENESIS",
+      "patterns": [
+        "^(HYUNDAI )?GENESIS( |$)",
+        "^(HYUNDAI )?GENESIS COUPE"
+      ],
+      "note": "The Hyundai Genesis sedan and coupe; the Genesis brand's G70, G80, GV70... are another make and answer unknown here."
+    },
+    {
+      "line": "GETZ",
+      "patterns": [
+        "^(HYUNDAI )?GETZ( |$)"
+      ]
+    },
+    {
+      "line": "GRANDEUR",
+      "patterns": [
+        "^(HYUNDAI )?GRANDEUR( |$)",
+        "^(HYUNDAI )?AZERA( |$)"
+      ],
+      "note": "Azera is the US name of the Grandeur."
+    },
+    {
+      "line": "H 1",
+      "patterns": [
+        "^(HYUNDAI )?I ?800( |$)",
+        "^(HYUNDAI )?I ?LOAD( |$)",
+        "^(HYUNDAI )?H ?1( |$)",
+        "^(HYUNDAI )?H ?1 ?STAREX",
+        "^(HYUNDAI )?H ?1STAREXGRAND",
+        "^(HYUNDAI )?(GRAND )?STAREX( |$)",
+        "^(HYUNDAI )?H ?[23]00( |$)",
+        "^(HYUNDAI )?H 1 H[23]00",
+        "^(HYUNDAI )?SR H200"
+      ],
+      "note": "The H-1 (Starex) is sold in the UK as the i800 people carrier and the iLoad van; H200 and H300 are its versions."
+    },
+    {
+      "line": "I10",
+      "patterns": [
+        "^(HYUNDAI )?I ?10( |$)"
+      ]
+    },
+    {
+      "line": "I20",
+      "patterns": [
+        "^(HYUNDAI )?I ?20( |$)"
+      ]
+    },
+    {
+      "line": "I30",
+      "patterns": [
+        "^(HYUNDAI )?I ?30( |$)",
+        "^(HYUNDAI )?I ?30 ?CW( |$)"
+      ]
+    },
+    {
+      "line": "I40",
+      "patterns": [
+        "^(HYUNDAI )?I ?40( |$)"
+      ]
+    },
+    {
+      "line": "INSTER",
+      "patterns": [
+        "^(HYUNDAI )?INSTER( |$)"
+      ]
+    },
+    {
+      "line": "IONIQ",
+      "patterns": [
+        "^(HYUNDAI )?IONIQ( |$)",
+        "^(HYUNDAI )?IONIQ ?[0-9]( |$)"
+      ],
+      "note": "UK files the Ioniq hatchback, Ioniq 5 and Ioniq 9 under IONIQ, IONIQ 5 and IONIQ 9 CALLIGRAPHY...: one line."
+    },
+    {
+      "line": "IX20",
+      "patterns": [
+        "^(HYUNDAI )?IX ?20( |$)"
+      ]
+    },
+    {
+      "line": "KONA",
+      "patterns": [
+        "^(HYUNDAI )?KONA( |$)",
+        "^(HYUNDAI )?HYUNDAIKONAKAUAI$",
+        "^(HYUNDAI )?KAUAI( |$)"
+      ]
+    },
+    {
+      "line": "LANTRA",
+      "patterns": [
+        "^(HYUNDAI )?LANTRA( |$)"
+      ]
+    },
+    {
+      "line": "MATRIX",
+      "patterns": [
+        "^(HYUNDAI )?MATRIX( |$)"
+      ]
+    },
+    {
+      "line": "NEXO",
+      "patterns": [
+        "^(HYUNDAI )?NEXO( |$)"
+      ]
+    },
+    {
+      "line": "PONY",
+      "patterns": [
+        "^(HYUNDAI )?PONY( |$)"
+      ]
+    },
+    {
+      "line": "SANTA FE",
+      "patterns": [
+        "^(HYUNDAI )?(GRAND )?SANTA ?FE( |$)"
+      ],
+      "note": "The Grand Santa Fe is the long Santa Fe.",
+      "exclude": [
+        "^(HYUNDAI )?SANTA CRUZ( |$)"
+      ]
+    },
+    {
+      "line": "SONATA",
+      "patterns": [
+        "^(HYUNDAI )?SONATA( |$)",
+        "^(HYUNDAI )?NF SONATA( |$)"
+      ]
+    },
+    {
+      "line": "STARIA",
+      "patterns": [
+        "^(HYUNDAI )?STARIA( |$)"
+      ]
+    },
+    {
+      "line": "TERRACAN",
+      "patterns": [
+        "^(HYUNDAI )?TERRACAN( |$)"
+      ]
+    },
+    {
+      "line": "TRAJET",
+      "patterns": [
+        "^(HYUNDAI )?TRAJET( |$)"
+      ]
+    },
+    {
+      "line": "TUCSON",
+      "patterns": [
+        "^(HYUNDAI )?TUCSON( |$)",
+        "^(HYUNDAI )?IX ?35( |$)",
+        "^(HYUNDAI )?HYUNDAITUCSONIX35$",
+        "^(HYUNDAI )?TUSCON( |$)"
+      ],
+      "note": "The UK sold the second Tucson as the ix35 (2010-2015)."
+    },
+    {
+      "line": "VELOSTER",
+      "patterns": [
+        "^(HYUNDAI )?VELOSTER( |$)"
+      ]
+    },
+    {
+      "line": "XG",
+      "patterns": [
+        "^(HYUNDAI )?XG( |$)",
+        "^(HYUNDAI )?XG ?[0-9]{2,3}( |$)"
+      ]
+    },
+    {
+      "line": "H100",
+      "patterns": [
+        "^(HYUNDAI )?H ?100( |$)"
+      ]
+    },
+    {
+      "line": "IX55",
+      "patterns": [
+        "^(HYUNDAI )?(VERACRUZ )?IX ?55( |$)",
+        "^(HYUNDAI )?VERACRUZ( |$)"
+      ],
+      "note": "The Veracruz was sold in Europe as the ix55; it is not in the UK register."
+    }
+  ],
+  "own": {
+    "names": [
+      "ALCAZAR",
+      "AURA",
+      "CRETA",
+      "CUSTIN",
+      "ELEXIO",
+      "ENTOURAGE",
+      "EON ERA",
+      "EQUUS",
+      "EXCEL",
+      "EXTER",
+      "GALLOPER JK T01",
+      "GALOPPER",
+      "GRAND I10",
+      "GRAND I10 SEDAN",
+      "H350",
+      "HB20",
+      "HB20S",
+      "HB20X",
+      "HD45",
+      "HD60",
+      "HD65",
+      "HD75",
+      "I45",
+      "IMAX",
+      "LAVITA",
+      "MIGHTY",
+      "MIGHTY ELECTRIC",
+      "PALISADE",
+      "PALISADE AWD",
+      "PALISADE FWD",
+      "PALISADE HYBRID AWD",
+      "PALISADE HYBRID FWD",
+      "PALISADE HYBRID FWD BLUE",
+      "PALISADE XRT PRO",
+      "PAVISE QV",
+      "SANTA CRUZ",
+      "SANTA CRUZ AWD",
+      "SANTA CRUZ AWD NX4 OB 2 5 AWD 8AT",
+      "SANTA CRUZ AWD NX4 OB 2 5T AWD 8AT",
+      "SANTA CRUZ FWD",
+      "SANTA CRUZ XRT AWD",
+      "STARGAZER",
+      "VENUE",
+      "VERNA",
+      "XCIENT"
+    ],
+    "patterns": [],
+    "note": "Lines with no UK generic: US, Korean, Indian, Brazilian and Asian models (Palisade, Santa Cruz, Venue, Creta, HB20, Grand i10, Alcazar, Entourage, Equus...) and trucks (Mighty, Xcient, HD65)."
+  },
+  "unknown": {
+    "patterns": [
+      "^(G|GV)[0-9]{2}( |$)",
+      "^GENESIS G"
+    ],
+    "names": [
+      "SANTA",
+      "SR",
+      "TB",
+      "JM",
+      "FX",
+      "HR",
+      "I35",
+      "PICK UP",
+      "1200",
+      "1400",
+      "X2",
+      "HIGHWAY VAN"
+    ],
+    "note": "Genesis-brand models filed under Hyundai (G70, GV80, GENESIS G80). Fragments and codes that name no single line (SANTA, SR, TB, JM), and UK generics whose model the reviewer could not identify (1200, 1400 and X2, single registrations)."
+  }
+}

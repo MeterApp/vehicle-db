@@ -1,0 +1,449 @@
+{
+  "make": "VOLKSWAGEN",
+  "review": {
+    "state": "reviewed",
+    "reviewedAt": "2026-12-02",
+    "years": [
+      2000,
+      2027
+    ],
+    "note": "Lines are the UK DfT VEH0124 generic models (GOLF, POLO, PASSAT, TRANSPORTER, CADDY, ID3...). A name that starts with a generic, spaces ignored (T ROC, TROC; ID 4, ID4), is that line; e-Golf, GTI, R32 and Rabbit are the Golf, GLI is the Jetta, the Up! trims (Move Up, High Up) are the Up, abbreviated Transporters (T PORTER, TPORTER) are the Transporter, and the ID.7 and Tayron, which the UK files under generics named after versions, are one line each. Read with `pnpm run market-lines show VOLKSWAGEN`: the names that answer absent in GB are US, Brazilian, Indian and Chinese models, the Multivan before the 2022 T7 (the UK sold the Caravelle and Shuttle), and Malaysian registrations of models after their production."
+  },
+  "lines": [
+    {
+      "line": "AMAROK",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?AMAROK( |$)"
+      ]
+    },
+    {
+      "line": "ARTEON",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?ARTEON( |$)"
+      ]
+    },
+    {
+      "line": "BEETLE",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?(NEW ?)?BEETLE( |$)"
+      ]
+    },
+    {
+      "line": "BORA",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?BORA( |$)"
+      ]
+    },
+    {
+      "line": "CADDY",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?(E ?)?CADD?Y( |MAXI|$)"
+      ],
+      "note": "UK also files the Caddy Maxi under CADDYMAXI and CADY MXI...",
+      "names": [
+        "ABT E CADDY"
+      ]
+    },
+    {
+      "line": "CALIFORNIA",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?CALIFORNIA( |$)"
+      ]
+    },
+    {
+      "line": "CARAVELLE",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?CARAVELLE( |$)"
+      ],
+      "names": [
+        "ABT E CARAVELLE"
+      ]
+    },
+    {
+      "line": "CC",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?CC( |$)"
+      ]
+    },
+    {
+      "line": "CLIPPER",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?CLIPPER( |$)"
+      ]
+    },
+    {
+      "line": "CORRADO",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?CORRADO( |$)"
+      ]
+    },
+    {
+      "line": "CRAFTER",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?CRAFTER( |$)"
+      ]
+    },
+    {
+      "line": "DERBY",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?DERBY( |$)"
+      ]
+    },
+    {
+      "line": "EOS",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?EOS( |$)"
+      ]
+    },
+    {
+      "line": "FOX",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?FOX( |$)",
+        "^(VW |VOLKSWAGEN )?URBAN FOX"
+      ],
+      "names": [
+        "URBAN"
+      ],
+      "note": "UK files the Fox under FOX and URBAN (URBAN FOX)."
+    },
+    {
+      "line": "GOLF",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?(E ?)?GOLF( |$)",
+        "^(VW |VOLKSWAGEN )?GTI$"
+      ],
+      "note": "The e-Golf and the GTI are the Golf; UK files them under GOLF (E-GOLF, GOLF GTI). The R32 and the Rabbit (US) are the Golf.",
+      "names": [
+        "GTI S SE AUTOBAHN",
+        "R32",
+        "RABBIT"
+      ]
+    },
+    {
+      "line": "GRAND CALIFORNIA",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?GRAND ?CALIFORNIA( |$)"
+      ]
+    },
+    {
+      "line": "ID BUZZ",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?ID ?BUZZ( |$)"
+      ]
+    },
+    {
+      "line": "ID3",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?ID ?3( |$)"
+      ]
+    },
+    {
+      "line": "ID4",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?ID ?4( |$)"
+      ]
+    },
+    {
+      "line": "ID5",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?ID ?5( |$)"
+      ]
+    },
+    {
+      "line": "ID7",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?ID ?7( |$)"
+      ],
+      "note": "UK files the ID.7 under generics named after its versions (ID7 GTX, ID7 MATCH PRO, ID7 PRO LAUNCH EDITION 1)."
+    },
+    {
+      "line": "JETTA",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?JETTA( |$)"
+      ],
+      "names": [
+        "GLI"
+      ],
+      "note": "GLI is the Jetta GLI."
+    },
+    {
+      "line": "K 70",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?K ?70( |$)"
+      ]
+    },
+    {
+      "line": "KARMANN GHIA",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?KARMANN ?GHIA( |$)"
+      ]
+    },
+    {
+      "line": "KOMBI",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?KOMBI( |$)"
+      ]
+    },
+    {
+      "line": "LT",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?LT ?[0-9]{2}A?( |$)",
+        "^(VW |VOLKSWAGEN )?LT$"
+      ]
+    },
+    {
+      "line": "LUPO",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?LUPO( |$)"
+      ]
+    },
+    {
+      "line": "MICROBUS",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?MICROBUS( |$)"
+      ]
+    },
+    {
+      "line": "MULTIVAN",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?MULTIVAN( |$)"
+      ]
+    },
+    {
+      "line": "PASSAT",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?PASSAT( |$)"
+      ]
+    },
+    {
+      "line": "PHAETON",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?PHAETON( |$)"
+      ]
+    },
+    {
+      "line": "PICK UP",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?PICK ?UP( |$)"
+      ]
+    },
+    {
+      "line": "POLO",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?POLO( |$)"
+      ]
+    },
+    {
+      "line": "SANTANA",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?SANTANA( |$)"
+      ]
+    },
+    {
+      "line": "SCIROCCO",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?SCIROCCO( |$)"
+      ]
+    },
+    {
+      "line": "SHARAN",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?SHARAN( |$)"
+      ]
+    },
+    {
+      "line": "SYNCRO",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?SYNCRO( |$)"
+      ]
+    },
+    {
+      "line": "T CROSS",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?T ?CROSS( |$)"
+      ]
+    },
+    {
+      "line": "T ROC",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?T ?ROC( |$)"
+      ]
+    },
+    {
+      "line": "TAIGO",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?TAIGO( |$)"
+      ]
+    },
+    {
+      "line": "TAYRON",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?TAYRON( |$)"
+      ]
+    },
+    {
+      "line": "TIGUAN",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?TIGUAN( |$)"
+      ]
+    },
+    {
+      "line": "TL",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?TL( |$)"
+      ]
+    },
+    {
+      "line": "TOUAREG",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?TOUAREG( |$)"
+      ]
+    },
+    {
+      "line": "TOURAN",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?TOURAN( |$)"
+      ]
+    },
+    {
+      "line": "TRANSPORTER",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?(E ?)?TRANSPORTER( |$)",
+        "^(VW |VOLKSWAGEN )?T SPORTR",
+        "^(VW |VOLKSWAGEN )?T[4-7]( |$)",
+        "^(VW |VOLKSWAGEN )?T ?S?PORTER( |$)",
+        "^(VW |VOLKSWAGEN )?TRAN ER ",
+        "^(VW |VOLKSWAGEN )?TRANSPORT$"
+      ],
+      "note": "UK also files Transporters under ETRANSPORTER T32 COMMERCE and T SPORTR T32...; T4 to T7 are its generations.",
+      "names": [
+        "ABT E TRANSPORTER"
+      ]
+    },
+    {
+      "line": "UP",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?((E|MOVE|HIGH|TAKE|CROSS) )?UP( |$)"
+      ]
+    },
+    {
+      "line": "VARIANT",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?VARIANT( |$)"
+      ]
+    },
+    {
+      "line": "VENTO",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?VENTO( |$)"
+      ]
+    },
+    {
+      "line": "XL1",
+      "patterns": [
+        "^(VW |VOLKSWAGEN )?XL1( |$)"
+      ]
+    }
+  ],
+  "own": {
+    "names": [
+      "1000",
+      "1200",
+      "1300",
+      "1303",
+      "1500",
+      "1600",
+      "181",
+      "411",
+      "412",
+      "640 MEG VANSATION A",
+      "800",
+      "A VARIANT",
+      "ADRIA COMPACT MAX DL",
+      "ATLAS",
+      "ATLAS 4MOTION",
+      "ATLAS 4MOTION PEAK EDITION",
+      "ATLAS CROSS SPORT",
+      "ATLAS CROSS SPORT 4MOTION",
+      "ATLAS SE 4MOTION",
+      "ATLAS SEL 4MOTION",
+      "AUTO SLEEPERS",
+      "CROSSFOX",
+      "DELIVERY",
+      "ERIBA 0 AUTOMATIC",
+      "EUROVAN",
+      "FUSCA",
+      "GOL",
+      "ID 6",
+      "ID POLO",
+      "JERBA",
+      "KNAUS TIPLS PLATNM SELCT650MEG",
+      "KNAUS TOURER VANSATION 500LT A",
+      "KNAUS VAN TIVW VANSATION640MEG",
+      "KNAUS WAVE VANSATION 640 MEG",
+      "MELLOR CRAFTER",
+      "MOTOR CARAVAN",
+      "NIVUS",
+      "OBSVW7J0",
+      "PARATI",
+      "QUANTUM",
+      "ROUTAN",
+      "SAVEIRO",
+      "SPACECROSS",
+      "SPACEFOX",
+      "TAIGUN",
+      "TAOS",
+      "TAOS 4MOTION",
+      "TERA",
+      "TERAMONT",
+      "TERAMONT X",
+      "VILORAN",
+      "VIRTUS",
+      "VOYAGE",
+      "WEINSBERG",
+      "WESTFALIA"
+    ],
+    "note": "Lines the UK register holds under no Volkswagen generic: US models (Atlas, Atlas Cross Sport, Taos, Routan, EuroVan), Brazilian and Indian models (Gol, Saveiro, Virtus, Nivus, Taigun...), Chinese ones (ID.6, Teramont), the 2026 ID. Polo, and older models and motorhome builders the UK holds under their own names.",
+    "patterns": []
+  },
+  "unknown": {
+    "patterns": [
+      "^[0-9]"
+    ],
+    "names": [
+      "KARMANN COLORADO",
+      "E VENTJE",
+      "AG",
+      "BESTEL",
+      "BESTEL V D",
+      "BLIX 3M",
+      "BUSINESS VAN",
+      "BUSNIESS VAN",
+      "INFOWHEELS",
+      "HOLTHAUSEN CT CARL 80",
+      "ABK MULTI CAB 1301 EX",
+      "ADVENTURE",
+      "ADVENTURE XL",
+      "CABRIO",
+      "TDI",
+      "UPI",
+      "SPEEDER 2",
+      "SPEEDER T6",
+      "SMALLANDER",
+      "SMALLANDER XL",
+      "VENTJE",
+      "VENTJE T7",
+      "VERKENNER",
+      "VERKENNER XL",
+      "WIDDER",
+      "DELUXE MICROBUS",
+      "SAFARI",
+      "VOKARO",
+      "T2 CAMPER",
+      "T2 KOMBI",
+      "TYPE 2",
+      "TYPE 4"
+    ],
+    "note": "Type and platform codes of the Dutch register (1J, 9N, 7DF AAB1, 70X02A) and words that name no line (BESTEL, BUSINESS VAN, ADVENTURE) or a converter's product. Campervan conversions of the Dutch and EU registers (Ventje, Smallander, Verkenner, Speeder, Widder) and Malaysian registrations of classic or converted vans."
+  }
+}

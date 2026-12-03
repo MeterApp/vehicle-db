@@ -39,7 +39,7 @@ jobs:
       - name: Verify generated catalog
         run: |
           pnpm run build:data
-          git diff --exit-code -- data/compact.json src/data.ts src/identity-data.ts
+          git diff --exit-code -- data/compact.json src/data.ts src/identity-data.ts src/market-data.ts
 
       - name: Preserve published selections
         env:

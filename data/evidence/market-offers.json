@@ -1,0 +1,161 @@
+{
+  "about": "Vehicles sold new in a market that has no register in this package, reviewed against the seller's own pages (the manufacturer or its appointed importer, or a dated web.archive.org snapshot of those pages). Each offer names a catalog make, the exact catalog model names it covers (`*`: every model of the make), the calendar years it was on sale new there (inclusive; a gap in the evidence is a gap in the years), the markets (ISO 3166-1 alpha-2) and the seller, with evidence. A personal import or an aftermarket conversion is not an offer. Compiled into src/market-data.ts by `pnpm run build:data`; the market answer reads them as `listed` (evidence `reviewed-offer:<id>`). Retrieved 2026-12-02. Not verified and therefore not added: GMC Sierra (no GMSV page found through August 2025), the New Zealand Silverado (no New Zealand launch date on a GMSV page), the end year of the Ram 1500 DS, and the model year of the first Australian F-150s.",
+  "offers": [
+    {
+      "id": "ram-2500-au",
+      "make": "RAM",
+      "models": ["2500"],
+      "years": [2015, 2026],
+      "markets": ["AU"],
+      "seller": "Ram Trucks Australia (American Special Vehicles, an Ateco and Walkinshaw venture), remanufactured to right-hand drive in Melbourne",
+      "evidence": [
+        { "url": "https://www.ramtrucks.com.au/news-and-updates/ram-passes-30-000-sales-to-become-australia-s-top-selling-us-pick-up-brand/2452/", "retrievedAt": "2026-12-02", "note": "Ram Trucks Australia, 2025-07-18: the first vehicle sold was a 2500, delivered in Queensland on Christmas Eve 2015, remanufactured from left- to right-hand drive in Melbourne." },
+        { "url": "https://www.ramtrucks.com.au/", "retrievedAt": "2026-12-02", "note": "Live range lists the 2500." }
+      ]
+    },
+    {
+      "id": "ram-3500-au-2016",
+      "make": "RAM",
+      "models": ["3500"],
+      "years": [2016, 2019],
+      "markets": ["AU"],
+      "seller": "Ram Trucks Australia (American Special Vehicles)",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20160305170249/http://ramtrucks.com.au/", "retrievedAt": "2026-12-02", "note": "Snapshot of March 2016: Laramie 2500 and 3500 on sale; American Special Vehicles is the authorised importer." },
+        { "url": "https://web.archive.org/web/20200221115313/https://www.ramtrucks.com.au/", "retrievedAt": "2026-12-02", "note": "Snapshot of February 2020: 1500 and 2500 only, no 3500; the offer is closed at 2019." }
+      ]
+    },
+    {
+      "id": "ram-3500-au-2021",
+      "make": "RAM",
+      "models": ["3500"],
+      "years": [2021, 2026],
+      "markets": ["AU"],
+      "seller": "Ram Trucks Australia (American Special Vehicles)",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20211010101336/https://www.ramtrucks.com.au/", "retrievedAt": "2026-12-02", "note": "Snapshot of October 2021: New 2500/3500 Laramie on sale." },
+        { "url": "https://www.ramtrucks.com.au/", "retrievedAt": "2026-12-02", "note": "Live range lists the 3500." }
+      ]
+    },
+    {
+      "id": "ram-1500-au",
+      "make": "RAM",
+      "models": ["1500"],
+      "years": [2018, 2026],
+      "markets": ["AU"],
+      "seller": "Ram Trucks Australia (American Special Vehicles)",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20180321104147/https://www.ramtrucks.com.au/", "retrievedAt": "2026-12-02", "note": "Snapshot of March 2018: 2500 and 3500, no 1500 yet." },
+        { "url": "https://web.archive.org/web/20180712071842/https://www.ramtrucks.com.au/", "retrievedAt": "2026-12-02", "note": "Snapshot of July 2018: 1500 Laramie added." },
+        { "url": "https://web.archive.org/web/20211010101336/https://www.ramtrucks.com.au/", "retrievedAt": "2026-12-02", "note": "Snapshot of October 2021: the new-generation 1500 Laramie and Limited on sale." }
+      ]
+    },
+    {
+      "id": "ram-1500-classic-au",
+      "make": "RAM",
+      "models": ["1500 Classic"],
+      "years": [2019, 2022],
+      "markets": ["AU"],
+      "seller": "Ram Trucks Australia (American Special Vehicles)",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20210411043859/https://www.ramtrucks.com.au/", "retrievedAt": "2026-12-02", "note": "Snapshot of April 2021: the previous-generation 1500 sold as Express and Warlock (the US 1500 Classic from model year 2019)." },
+        { "url": "https://web.archive.org/web/20220305152825/https://www.ramtrucks.com.au/", "retrievedAt": "2026-12-02", "note": "Snapshot of March 2022: Express and Warlock still listed; no later year is evidenced." }
+      ]
+    },
+    {
+      "id": "ram-2500-3500-nz",
+      "make": "RAM",
+      "models": ["2500", "3500"],
+      "years": [2016, 2026],
+      "markets": ["NZ"],
+      "seller": "Ram Trucks New Zealand (American Special Vehicles, later Ateco Group NZ)",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20160812234220/http://www.ramtrucks.co.nz:80/", "retrievedAt": "2026-12-02", "note": "Snapshot of August 2016: Laramie 2500 and 3500 on sale in New Zealand; American Special Vehicles the only authorised importer." }
+      ]
+    },
+    {
+      "id": "ram-1500-nz",
+      "make": "RAM",
+      "models": ["1500"],
+      "years": [2020, 2026],
+      "markets": ["NZ"],
+      "seller": "Ram Trucks New Zealand (Ateco Group NZ)",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20200804104158/https://www.ramtrucks.co.nz/", "retrievedAt": "2026-12-02", "note": "Snapshot of August 2020: 1500 Express and Warlock on sale in New Zealand, distributed by Ateco Group NZ. The first year is a bound from this snapshot." }
+      ]
+    },
+    {
+      "id": "chevrolet-silverado-hd-au",
+      "make": "CHEVROLET",
+      "models": ["Silverado", "Silverado HD"],
+      "years": [2018, 2026],
+      "markets": ["AU"],
+      "seller": "Holden Special Vehicles (HSV), then GM Specialty Vehicles (GMSV) from 2021, remanufactured to right-hand drive in Clayton South",
+      "evidence": [
+        { "url": "https://www.hsv.com.au/live/story/hsv-releases-chevrolet-silverado-specifications-and-pricing/a7915f25-ff33-40b5-b6a7-5d3f344a09fb/", "retrievedAt": "2026-12-02", "note": "HSV, 29 March 2018: Silverado 2500HD and 3500HD prices, right-hand-drive conversion at Clayton South from April 2018. vPIC files the 2018 heavy-duty trucks under Silverado and from 2019 under Silverado HD." },
+        { "url": "https://web.archive.org/web/20220106021654/https://www.gmspecialtyvehicles.com/", "retrievedAt": "2026-12-02", "note": "GMSV snapshot of January 2022: Silverado HD LTZ Premium in the range, landing late 2021." }
+      ]
+    },
+    {
+      "id": "chevrolet-silverado-1500-au",
+      "make": "CHEVROLET",
+      "models": ["Silverado LD", "Silverado 1500"],
+      "years": [2020, 2026],
+      "markets": ["AU"],
+      "seller": "Holden Special Vehicles (HSV), then GM Specialty Vehicles (GMSV)",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20200804022839/https://www.hsv.com.au/", "retrievedAt": "2026-12-02", "note": "HSV snapshot of August 2020: All-New Silverado 1500 available now." },
+        { "url": "https://web.archive.org/web/20201223161209/https://www.gmspecialtyvehicles.com", "retrievedAt": "2026-12-02", "note": "GMSV snapshot of December 2020: Silverado 1500 on sale in Australia and New Zealand." }
+      ]
+    },
+    {
+      "id": "ford-f-150-au",
+      "make": "FORD",
+      "models": ["F-150", "F150"],
+      "years": [2023, 2026],
+      "markets": ["AU"],
+      "seller": "Ford Australia, remanufactured to right-hand drive by RMA Automotive",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20240224023019/https://media.ford.com/content/fordmedia/img/au/en/news/2023/02/23/ford-opens-order-books-for-f-150--australias-next-big-thing.html", "retrievedAt": "2026-12-02", "note": "Ford Australia, 23 February 2023: XLT and Lariat order books open." },
+        { "url": "https://web.archive.org/web/20240225064913/https://media.ford.com/content/fordmedia/img/au/en/news/2023/09/27/australian-ford-f-150-in-full-swing--customer-deliveries-begin-i.html", "retrievedAt": "2026-12-02", "note": "Ford Australia, 27 September 2023: customer deliveries begin in November 2023. No release states the model year." },
+        { "url": "https://web.archive.org/web/20240316173038/https://media.ford.com/content/fordmedia/img/au/en/news/2023/11/22/ford-australia-kicks-off-f-150-deliveries--gives-customers-a-pee.html", "retrievedAt": "2026-12-02", "note": "Ford Australia, 22 November 2023: F-150 deliveries have started." }
+      ]
+    },
+    {
+      "id": "toyota-tundra-au",
+      "make": "TOYOTA",
+      "models": ["Tundra"],
+      "years": [2024, 2026],
+      "markets": ["AU"],
+      "seller": "Toyota Australia, remanufactured to right-hand drive by Walkinshaw",
+      "evidence": [
+        { "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=b1101837-cdd7-4295-98d3-49f6a8d09a00", "retrievedAt": "2026-12-02", "note": "Toyota Australia, 19 September 2024: Tundra approved for sale from November 2024." },
+        { "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=99b888de-1ad8-4f40-9961-48854a6395ed", "retrievedAt": "2026-12-02", "note": "Toyota Australia, 18 November 2024: Tundra Limited launched. The 300 vehicles of the Tundra Insider Program from December 2023 were leased, not sold, and are not counted." }
+      ]
+    },
+    {
+      "id": "gmc-yukon-au-nz",
+      "make": "GMC",
+      "models": ["Yukon"],
+      "years": [2025, 2026],
+      "markets": ["AU", "NZ"],
+      "seller": "GM Specialty Vehicles (GMSV)",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20241203044043/https://www.gmspecialtyvehicles.com/", "retrievedAt": "2026-12-02", "note": "GMSV snapshot of December 2024: Yukon Denali upcoming, register interest only." },
+        { "url": "https://web.archive.org/web/20250804145533/https://www.gmspecialtyvehicles.com/", "retrievedAt": "2026-12-02", "note": "GMSV snapshot of August 2025: Yukon Denali in the range, with Australian and New Zealand dealer locators." }
+      ]
+    },
+    {
+      "id": "alpina-gb",
+      "make": "ALPINA",
+      "models": ["*"],
+      "years": [1990, 2025],
+      "markets": ["GB"],
+      "seller": "Sytner, sole UK importer and retailer of ALPINA (the UK register files these cars under BMW)",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20231130073537/https://www.sytner.co.uk/bmw/alpina/range", "retrievedAt": "2026-12-02", "note": "Sytner states it has been the sole UK importer and retailer for ALPINA since 1985 (the seller's own claim) and lists the B3, B4, B5, B8, D3 S, D5 S, XB7 and XD3. The years start at the catalog's first year." },
+        { "url": "https://web.archive.org/web/20221129171509/https://www.press.bmwgroup.com/united-kingdom/article/detail/T0373034EN_GB/", "retrievedAt": "2026-12-02", "note": "BMW Group UK press release: BMW acquires the ALPINA brand; the existing cooperation runs to the end of 2025, so the offer ends with 2025." }
+      ]
+    }
+  ]
+}

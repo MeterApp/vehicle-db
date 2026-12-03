@@ -1,0 +1,138 @@
+{
+  "make": "LEXUS",
+  "review": {
+    "state": "reviewed",
+    "reviewedAt": "2026-12-02",
+    "years": [
+      2000,
+      2027
+    ],
+    "note": "The UK DfT VEH0124 register files Lexus by family and engine (IS 300, LC 500, ES 300, NX 350, RX 450H); other registers by engine with or without a space (LC500, IS300H, ES 350). A line is the family letters (ES, IS, LC, LX...) with any engine number, hybrid suffix or F after them; the F models (IS F, GS F, RC F) are their family. The GX, LX, HS, TX and GX are not in the UK register: they answer absent in GB, as Lexus never sold them there."
+  },
+  "lines": [
+    {
+      "line": "CT",
+      "patterns": [
+        "^(LEXUS )?CT( |[0-9]|F( |$)|$)"
+      ]
+    },
+    {
+      "line": "ES",
+      "patterns": [
+        "^(LEXUS )?ES( |[0-9]|F( |$)|$)"
+      ]
+    },
+    {
+      "line": "GS",
+      "patterns": [
+        "^(LEXUS )?GS( |[0-9]|F( |$)|$)"
+      ]
+    },
+    {
+      "line": "GX",
+      "patterns": [
+        "^(LEXUS )?GX( |[0-9]|F( |$)|$)"
+      ]
+    },
+    {
+      "line": "HS",
+      "patterns": [
+        "^(LEXUS )?HS( |[0-9]|F( |$)|$)"
+      ]
+    },
+    {
+      "line": "IS",
+      "patterns": [
+        "^(LEXUS )?IS( |[0-9]|F( |$)|$)"
+      ]
+    },
+    {
+      "line": "LBX",
+      "patterns": [
+        "^(LEXUS )?LBX( |[0-9]|F( |$)|$)"
+      ]
+    },
+    {
+      "line": "LC",
+      "patterns": [
+        "^(LEXUS )?LC( |[0-9]|F( |$)|$)"
+      ]
+    },
+    {
+      "line": "LFA",
+      "patterns": [
+        "^(LEXUS )?LFA( |[0-9]|F( |$)|$)"
+      ]
+    },
+    {
+      "line": "LM",
+      "patterns": [
+        "^(LEXUS )?LM( |[0-9]|F( |$)|$)"
+      ]
+    },
+    {
+      "line": "LS",
+      "patterns": [
+        "^(LEXUS )?LS( |[0-9]|F( |$)|$)"
+      ]
+    },
+    {
+      "line": "LX",
+      "patterns": [
+        "^(LEXUS )?LX( |[0-9]|F( |$)|$)"
+      ]
+    },
+    {
+      "line": "NX",
+      "patterns": [
+        "^(LEXUS )?NX( |[0-9]|F( |$)|$)"
+      ]
+    },
+    {
+      "line": "RC",
+      "patterns": [
+        "^(LEXUS )?RC( |[0-9]|F( |$)|$)"
+      ]
+    },
+    {
+      "line": "RX",
+      "patterns": [
+        "^(LEXUS )?RX( |[0-9]|F( |$)|$)"
+      ]
+    },
+    {
+      "line": "RZ",
+      "patterns": [
+        "^(LEXUS )?RZ( |[0-9]|F( |$)|$)"
+      ]
+    },
+    {
+      "line": "SC",
+      "patterns": [
+        "^(LEXUS )?SC( |[0-9]|F( |$)|$)"
+      ]
+    },
+    {
+      "line": "TX",
+      "patterns": [
+        "^(LEXUS )?TX( |[0-9]|F( |$)|$)"
+      ]
+    },
+    {
+      "line": "UX",
+      "patterns": [
+        "^(LEXUS )?UX( |[0-9]|F( |$)|$)"
+      ]
+    }
+  ],
+  "own": {
+    "names": []
+  },
+  "unknown": {
+    "names": [
+      "HYBRID",
+      "ZX"
+    ],
+    "note": "Words that name no line (HYBRID) or no Lexus model the reviewer could identify (ZX, Malaysia 2023-2026)."
+  }
+}
