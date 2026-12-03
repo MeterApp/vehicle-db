@@ -1,5 +1,5 @@
 {
-  "about": "Vehicles sold new in a market that has no register in this package, reviewed against the seller's own pages (the manufacturer or its appointed importer, or a dated web.archive.org snapshot of those pages). Each offer names a catalog make, the exact catalog model names it covers (`*`: every model of the make), the calendar years it was on sale new there (inclusive; a gap in the evidence is a gap in the years), the markets (ISO 3166-1 alpha-2) and the seller, with evidence. A personal import or an aftermarket conversion is not an offer. Compiled into src/market-data.ts by `pnpm run build:data`; the market answer reads them as `listed` (evidence `reviewed-offer:<id>`). Retrieved 2026-12-02. Not verified and therefore not added: GMC Sierra (no GMSV page found through August 2025), the New Zealand Silverado (no New Zealand launch date on a GMSV page), the end year of the Ram 1500 DS, and the model year of the first Australian F-150s.",
+  "about": "Vehicles sold new in a market that has no register in this package, reviewed against the seller's own pages (the manufacturer or its appointed importer, or a dated web.archive.org snapshot of those pages). Each offer names a catalog make, the exact catalog model names it covers (`*`: every model of the make), the calendar years it was on sale new there (inclusive; a gap in the evidence is a gap in the years), the markets (ISO 3166-1 alpha-2) and the seller, with evidence. A personal import or an aftermarket conversion is not an offer. Compiled into src/market-data.ts by `pnpm run build:data`; the market answer reads them as `listed` (evidence `reviewed-offer:<id>`). Retrieved 2026-12-02. Not verified and therefore not added: GMC Sierra (no GMSV page found through August 2025), the New Zealand Silverado (no New Zealand launch date on a GMSV page), the end year of the Ram 1500 DS, and the model year of the first Australian F-150s. Cyprus (2026-12-03): the official importers' own sites, read through dated web.archive.org snapshots; the years are those the snapshots show. Not added for want of a page from the year: the Honda Civic 1997, Toyota Corolla 1999, Toyota Yaris 2008 and Volkswagen Golf 2001. Not offers: the Honda Fit, Mazda Demio and a 2018 Nissan Note, Japanese names and used imports the importers never sold (Honda Cyprus sold the Jazz). Australia (2026-12-03): the vehicles an Australian customer named, from Ford, Toyota, Nissan, Volkswagen and Isuzu Australia's own sites and newsrooms; toyota.com.au and ford.com.au refuse direct fetches, so their live pages were read through 2026 archive snapshots. The LandCruiser Prado is the car the UK and US sell as the Land Cruiser (250 Series); the AU LandCruiser is the 200 and 300 Series and the 70 Series. Not verified: a 2005 start for the Navara D40 (earliest page 2006) and the AU Ford Ranger before its 2011 launch.",
   "offers": [
     {
       "id": "ram-2500-au",
@@ -155,6 +155,328 @@
       "evidence": [
         { "url": "https://web.archive.org/web/20231130073537/https://www.sytner.co.uk/bmw/alpina/range", "retrievedAt": "2026-12-02", "note": "Sytner states it has been the sole UK importer and retailer for ALPINA since 1985 (the seller's own claim) and lists the B3, B4, B5, B8, D3 S, D5 S, XB7 and XD3. The years start at the catalog's first year." },
         { "url": "https://web.archive.org/web/20221129171509/https://www.press.bmwgroup.com/united-kingdom/article/detail/T0373034EN_GB/", "retrievedAt": "2026-12-02", "note": "BMW Group UK press release: BMW acquires the ALPINA brand; the existing cooperation runs to the end of 2025, so the offer ends with 2025." }
+      ]
+    },
+    {
+      "id": "audi-a3-cy",
+      "make": "AUDI",
+      "models": ["A3", "A3 SPORTBACK", "A3 LIMOUSINE", "A3 SEDAN"],
+      "years": [2021, 2022],
+      "markets": ["CY"],
+      "seller": "Unicars Ltd, the Audi importer for Cyprus (audi.com.cy)",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20211024190448/https://www.audi.com.cy/cy/web/en/models/a3.html", "retrievedAt": "2026-12-03", "note": "Audi Cyprus A3 model page, snapshot 2021-10-24: A3 Sportback, A3 Saloon, S3 Saloon and S3 Sportback." },
+        { "url": "https://web.archive.org/web/20220929040107/https://www.audi.com.cy/cy/web/en/models/q2.html", "retrievedAt": "2026-12-03", "note": "Audi Cyprus models page, snapshot 2022-09-29: the model filter lists the A3; footer names Unicars Ltd, 2022." }
+      ]
+    },
+    {
+      "id": "bmw-3-series-cy-2006",
+      "make": "BMW",
+      "models": ["3 SERIES"],
+      "years": [2006, 2006],
+      "markets": ["CY"],
+      "seller": "BMW Cyprus (bmw.com.cy)",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20060225031639/http://www.bmw.com.cy:80/products.cfm", "retrievedAt": "2026-12-03", "note": "BMW Cyprus products page, snapshot 2006-02-25: 3 Series Sedan (E90), Touring, Coupe and Convertible." },
+        { "url": "https://web.archive.org/web/20060504091431/http://www.bmw.com.cy:80/products.cfm?objectid=4BB3AA6A-BDBD-FA90-8D56212AE1738CC3", "retrievedAt": "2026-12-03", "note": "BMW Cyprus 3 Series product page, snapshot 2006-05-04, with E90 sedan pictures." }
+      ]
+    },
+    {
+      "id": "bmw-3-series-cy-2019",
+      "make": "BMW",
+      "models": ["3 SERIES"],
+      "years": [2019, 2021],
+      "markets": ["CY"],
+      "seller": "BMW Cyprus (bmw.com.cy), Char. Pilakoutas Group",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20191117170903/https://www.bmw.com.cy/en/all-models/3-series/sedan/2018/bmw-3-series-sedan-inspire.html", "retrievedAt": "2026-12-03", "note": "BMW Cyprus 3 Series Sedan (G20) page, snapshot 2019-11-17." },
+        { "url": "https://web.archive.org/web/20210613075014/https://www.bmw.com.cy/en/index.html", "retrievedAt": "2026-12-03", "note": "BMW Cyprus home page, snapshot 2021-06-13: model menu links the 3 Series Sedan, 3 Series Touring, M3 Sedan and M340i." },
+        { "url": "https://web.archive.org/web/20180529191536/http://www.pilakoutasgroup.com.cy:80/", "retrievedAt": "2026-12-03", "note": "Char. Pilakoutas Group, snapshot 2018-05-29: lists BMW and links to bmw.com.cy." }
+      ]
+    },
+    {
+      "id": "ford-focus-cy",
+      "make": "FORD",
+      "models": ["FOCUS"],
+      "years": [2013, 2013],
+      "markets": ["CY"],
+      "seller": "Michaels Automotive Ltd, Ford Cyprus (fordcyprus.com)",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20130530092351/http://www.fordcyprus.com/", "retrievedAt": "2026-12-03", "note": "Ford Cyprus home page, snapshot 2013-05-30: range includes New Focus from EUR 12,900; footer names Michaels Automotive Ltd, 2013." },
+        { "url": "https://web.archive.org/web/20130302042912/http://www.fordcyprus.com/Cars/New_Focus", "retrievedAt": "2026-12-03", "note": "Ford Cyprus New Focus page (third generation), snapshot 2013-03-02, with models and price list." }
+      ]
+    },
+    {
+      "id": "mercedes-benz-c-class-cy",
+      "make": "MERCEDES-BENZ",
+      "models": ["C-Class", "C CLASS"],
+      "years": [2016, 2018],
+      "markets": ["CY"],
+      "seller": "Cyprus Import Corporation (CIC Ltd), mercedes-benz.com.cy",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20160125175341/http://www.mercedes-benz.com.cy/content/cyprus/mpc/mpc_cyprus_website/enng/home_mpc/passengercars.html", "retrievedAt": "2026-12-03", "note": "Mercedes-Benz Cyprus passenger cars page, snapshot 2016-01-25: C-Class Saloon, Estate and Coupe." },
+        { "url": "https://web.archive.org/web/20170530133323/http://www.mercedes-benz.com.cy/content/cyprus/mpc/mpc_cyprus_website/enng/home_mpc/passengercars.html", "retrievedAt": "2026-12-03", "note": "Same page, snapshot 2017-05-30: C-Class Saloon, Estate and Coupe with ex-factory prices; CIC Ltd service offers." },
+        { "url": "https://web.archive.org/web/20181106084953/https://www.mercedes-benz.com.cy/", "retrievedAt": "2026-12-03", "note": "Mercedes-Benz Cyprus home page, snapshot 2018-11-06: promotes the new C-Class Cabriolet." }
+      ]
+    },
+    {
+      "id": "mazda-2-cy",
+      "make": "MAZDA",
+      "models": ["2", "Mazda2"],
+      "years": [2015, 2016],
+      "markets": ["CY"],
+      "seller": "GPA Motion Ltd, Mazda Cyprus (mazda.com.cy)",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20150425001907/http://www.mazda.com.cy/cars/mazda2", "retrievedAt": "2026-12-03", "note": "Mazda Cyprus, snapshot 2015-04-25: the All-New Mazda2 hatchback with a price list dated 2015-02-20." },
+        { "url": "https://web.archive.org/web/20160403022517/http://www.mazda.com.cy:80/request-test-drive/mazda2", "retrievedAt": "2026-12-03", "note": "Mazda Cyprus test-drive form for the All-new Mazda2, snapshot 2016-04-03." },
+        { "url": "https://web.archive.org/web/20141209183113/http://www.mazda.com.cy:80/legal-mentions", "retrievedAt": "2026-12-03", "note": "Mazda Cyprus legal page, snapshot 2014-12-09: GPA Motion Ltd is the official Mazda distributor in Cyprus." }
+      ]
+    },
+    {
+      "id": "nissan-note-cy",
+      "make": "NISSAN",
+      "models": ["NOTE"],
+      "years": [2015, 2017],
+      "markets": ["CY"],
+      "seller": "Nissan Cyprus (nissan.com.cy), New Nissan Cyprus Ltd",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20150413054730/http://www.nissan.com.cy/city-cars/new-note", "retrievedAt": "2026-12-03", "note": "Nissan Cyprus New Note page, snapshot 2015-04-13." },
+        { "url": "https://web.archive.org/web/20170709202953/https://www.nissan.com.cy/vehicles/new-vehicles.html", "retrievedAt": "2026-12-03", "note": "Nissan Cyprus new cars, snapshot 2017-07-09: the Note with a starting price. Gone from the range by the 2017-10-28 and 2018-05-31 snapshots." }
+      ]
+    },
+    {
+      "id": "peugeot-307-cy",
+      "make": "PEUGEOT",
+      "models": ["307"],
+      "years": [2002, 2002],
+      "markets": ["CY"],
+      "seller": "MPM Eurocars, Peugeot Cyprus (peugeot.com.cy)",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20020305101647/http://www.peugeot.com.cy:80/newcars.shtm", "retrievedAt": "2026-12-03", "note": "Peugeot Cyprus new cars page, snapshot 2002-03-05: 206, 306, 307, 406, 607 and vans." },
+        { "url": "https://web.archive.org/web/20020324154641/http://www.peugeot.com.cy:80/307/307main.shtm", "retrievedAt": "2026-12-03", "note": "Peugeot Cyprus 307 page, snapshot 2002-03-24: XR, XS, XT and XSi." }
+      ]
+    },
+    {
+      "id": "peugeot-308-cy",
+      "make": "PEUGEOT",
+      "models": ["308"],
+      "years": [2019, 2020],
+      "markets": ["CY"],
+      "seller": "GPA Vision Drive Ltd, the official Peugeot importer in Cyprus (peugeot.com.cy)",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20191121032000/https://www.peugeot.com.cy/308-5-door.html", "retrievedAt": "2026-12-03", "note": "Peugeot Cyprus 308 5-door page, snapshot 2019-11-21, with a specifications and prices PDF dated May 2019." },
+        { "url": "https://web.archive.org/web/20200717184918/https://www.peugeot.com.cy/", "retrievedAt": "2026-12-03", "note": "Peugeot Cyprus home page, snapshot 2020-07-17: the car selector lists the 308 5 Doors." }
+      ]
+    },
+    {
+      "id": "toyota-corolla-cy",
+      "make": "TOYOTA",
+      "models": ["COROLLA"],
+      "years": [2020, 2020],
+      "markets": ["CY"],
+      "seller": "Dickran Ouzounian & Co Ltd, Toyota Cyprus (toyota.com.cy)",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20200530190645/https://www.toyota.com.cy/", "retrievedAt": "2026-12-03", "note": "Toyota Cyprus home page, snapshot 2020-05-30: Corolla Hatchback and Corolla Sedan with prices." },
+        { "url": "https://web.archive.org/web/20200605172350/https://www.toyota.com.cy/new-cars/corolla-hatchback/", "retrievedAt": "2026-12-03", "note": "Toyota Cyprus Corolla Hatchback page, snapshot 2020-06-05." }
+      ]
+    },
+    {
+      "id": "volkswagen-golf-cy-2002",
+      "make": "VOLKSWAGEN",
+      "models": ["GOLF"],
+      "years": [2002, 2003],
+      "markets": ["CY"],
+      "seller": "Volkswagen Cyprus (volkswagen.com.cy)",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20021104224706/http://www.volkswagen.com.cy:80/golf/golf-hatchback-engines.shtml", "retrievedAt": "2026-12-03", "note": "Volkswagen Cyprus Golf engines table (fourth generation), snapshot 2002-11-04." },
+        { "url": "https://web.archive.org/web/20030218141319/http://www.volkswagen.com.cy:80/golf/golf-main.html", "retrievedAt": "2026-12-03", "note": "Volkswagen Cyprus Golf page, snapshot 2003-02-18: Saloon, Variant, Cabrio and Van." }
+      ]
+    },
+    {
+      "id": "volkswagen-golf-cy-2016",
+      "make": "VOLKSWAGEN",
+      "models": ["GOLF"],
+      "years": [2016, 2017],
+      "markets": ["CY"],
+      "seller": "Unicars Ltd, Volkswagen Cyprus (vw.com.cy)",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20160811015642/http://www.vw.com.cy:80/content/vw_pkw/importers/cy/en/models.html", "retrievedAt": "2026-12-03", "note": "Volkswagen Cyprus models page, snapshot 2016-08-11: Golf, Golf GTI and Golf R, offered by Unicars Ltd." },
+        { "url": "https://web.archive.org/web/20170105102347/http://www.vw.com.cy:80/content/vw_pkw/importers/cy/en/models/golf.html", "retrievedAt": "2026-12-03", "note": "Volkswagen Cyprus Golf page with a starting price, snapshot 2017-01-05." }
+      ]
+    },
+    {
+      "id": "ford-ranger-au",
+      "make": "FORD",
+      "models": ["RANGER", "Ranger Next Gen"],
+      "years": [2011, 2026],
+      "markets": ["AU"],
+      "seller": "Ford Motor Company of Australia",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20120222201044/http://www.ford.com.au/commercial/ranger", "retrievedAt": "2026-12-03", "note": "Ford Australia, snapshot 2012-02-22: Ranger (All-New) in the commercial range; the Dec 2012 snapshot lists its 2011 launch TV commercial." },
+        { "url": "https://web.archive.org/web/20181121104400/https://www.ford.com.au/commercial/ranger/", "retrievedAt": "2026-12-03", "note": "Ford Australia, snapshot 2018-11-21: The 2019 Ford Ranger range, XLT, Wildtrak and Raptor." },
+        { "url": "https://web.archive.org/web/20220415122846/https://media.ford.com/content/fordmedia/img/au/en/news/2022/04/07/2022-ranger-pricing-announced.html", "retrievedAt": "2026-12-03", "note": "Ford Media Australia, 2022-04-07: Next-Generation Ranger pricing, orders open, arrivals from June 2022." },
+        { "url": "https://web.archive.org/web/20261015075951/https://www.ford.com.au/trucks-and-vans/ranger/", "retrievedAt": "2026-12-03", "note": "Ford Australia, snapshot 2026-10-15: Ford Ranger 2026 range." }
+      ]
+    },
+    {
+      "id": "ford-everest-au",
+      "make": "FORD",
+      "models": ["EVEREST"],
+      "years": [2015, 2026],
+      "markets": ["AU"],
+      "seller": "Ford Motor Company of Australia",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20151101104221/http://www.ford.com.au/suv/everest", "retrievedAt": "2026-12-03", "note": "Ford Australia, snapshot 2015-11-01: 2015 Ford Everest showroom page with Build & Quote." },
+        { "url": "https://web.archive.org/web/20230325181741/https://www.ford.com.au/about-ford/newsroom/2022/ford-everest-pricing-confirmed/", "retrievedAt": "2026-12-03", "note": "Ford Australia newsroom, 2022-05-13: next-generation Everest pricing, Ambiente to Platinum." },
+        { "url": "https://web.archive.org/web/20261029095204/https://www.ford.com.au/suv/everest/", "retrievedAt": "2026-12-03", "note": "Ford Australia, snapshot 2026-10-29: offers on the 2026.5MY Everest." }
+      ]
+    },
+    {
+      "id": "toyota-hilux-au",
+      "make": "TOYOTA",
+      "models": ["HILUX", "HiLux Extra Cab", "HiLux Single Cab"],
+      "years": [2005, 2026],
+      "markets": ["AU"],
+      "seller": "Toyota Motor Corporation Australia",
+      "evidence": [
+        { "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=8b826aed-b589-417a-8008-062ec3f387c6", "retrievedAt": "2026-12-03", "note": "Toyota Australia, 2015-09-28, HiLux through the generations: the seventh generation of 2005 and the eighth now arriving." },
+        { "url": "https://web.archive.org/web/20070516072942/http://www.toyota.com.au/hilux", "retrievedAt": "2026-12-03", "note": "toyota.com.au HiLux page, snapshot 2007-05-16." },
+        { "url": "https://pressroom.toyota.com.au/PressKit?pk-code=b06f2aa8-67cd-447b-87d9-a3a856570c2f", "retrievedAt": "2026-12-03", "note": "Toyota Australia 2015 HiLux press kit, 2015-09-28: the eighth-generation HiLux." },
+        { "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=8687ce65-f719-4ef0-921c-d0d3d641dbfc", "retrievedAt": "2026-12-03", "note": "Toyota Australia, 2025-12-08: new-generation HiLux range launched in Australia." }
+      ]
+    },
+    {
+      "id": "toyota-landcruiser-70-au",
+      "make": "TOYOTA",
+      "models": ["LandCruiser 70"],
+      "years": [1985, 2026],
+      "markets": ["AU"],
+      "seller": "Toyota Motor Corporation Australia",
+      "evidence": [
+        { "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=2cbbc39d-7b27-441e-a169-c35911fb3fb6", "retrievedAt": "2026-12-03", "note": "Toyota Australia, 2024-07-08: 346,742 70 Series sold since its 1985 introduction; V8 since 2007, final V8s in 2024-2025." },
+        { "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=ceaa3ca3-3682-4ecc-9610-561334eae2d6", "retrievedAt": "2026-12-03", "note": "Toyota Australia, 2026-07-06: 70 Series GXL wagon automatic available to order again." },
+        { "url": "https://web.archive.org/web/20261004033428/https://www.toyota.com.au/landcruiser-70", "retrievedAt": "2026-12-03", "note": "toyota.com.au LandCruiser 70 range page, snapshot 2026-10-04." }
+      ]
+    },
+    {
+      "id": "toyota-landcruiser-au",
+      "make": "TOYOTA",
+      "models": ["LANDCRUISER", "LAND CRUISER", "LAND CRUISER (200 SERIES)", "LAND CRUISER V8", "LAND CRUISER 300 GR SPORT"],
+      "years": [2007, 2026],
+      "markets": ["AU"],
+      "seller": "Toyota Motor Corporation Australia",
+      "evidence": [
+        { "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=773b3fe0-ad64-4fcb-8ab0-57e84e41dfef", "retrievedAt": "2026-12-03", "note": "Toyota Australia, 2007-11-04: LandCruiser 200 Series wagon launched." },
+        { "url": "https://web.archive.org/web/20210609132759/https://www.toyota.com.au/landcruiser-200", "retrievedAt": "2026-12-03", "note": "toyota.com.au LandCruiser 200 page, snapshot 2021-06-09." },
+        { "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=fd4aa6d5-ed4b-4f7b-ade6-8f55f38ba965", "retrievedAt": "2026-12-03", "note": "Toyota Australia, 2021-10-05: all-new LandCruiser 300 Series launched." },
+        { "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=d16f932f-d9c3-4aed-9d05-2a2579216971", "retrievedAt": "2026-12-03", "note": "Toyota Australia, 2026-05-05: LandCruiser 300 GR Sport and Sahara ZX hybrid for mid-2026." }
+      ]
+    },
+    {
+      "id": "toyota-landcruiser-prado-au",
+      "make": "TOYOTA",
+      "models": ["LAND CRUISER PRADO", "LANDCRUISER PRADO", "LAND CRUISER (150 SERIES)"],
+      "years": [2009, 2026],
+      "markets": ["AU"],
+      "seller": "Toyota Motor Corporation Australia",
+      "evidence": [
+        { "url": "https://pressroom.toyota.com.au/PressKit?pk-code=6d9229cd-d70e-49b0-8c94-1743acaf0e57", "retrievedAt": "2026-12-03", "note": "Toyota Australia 2009 Prado press kit, 2009-11-21: the fourth-generation LandCruiser Prado." },
+        { "url": "https://web.archive.org/web/20240619110940/https://www.toyota.com.au/prado", "retrievedAt": "2026-12-03", "note": "toyota.com.au Prado page, snapshot 2024-06-19: the outgoing Prado on sale, the new one upcoming." },
+        { "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=7efc4693-5bc0-4a98-a586-7fab2ac72328", "retrievedAt": "2026-12-03", "note": "Toyota Australia, 2024-11-13: new-generation LandCruiser Prado launched (the car Toyota UK and US sell as Land Cruiser 250)." },
+        { "url": "https://web.archive.org/web/20260825095148/https://www.toyota.com.au/prado", "retrievedAt": "2026-12-03", "note": "toyota.com.au LandCruiser Prado range page, snapshot 2026-08-25." }
+      ]
+    },
+    {
+      "id": "toyota-camry-au",
+      "make": "TOYOTA",
+      "models": ["Camry", "CAMRY"],
+      "years": [2017, 2026],
+      "markets": ["AU"],
+      "seller": "Toyota Motor Corporation Australia",
+      "evidence": [
+        { "url": "https://pressroom.toyota.com.au/PressKit?pk-code=21469d85-094d-494b-a78c-5acce514e913", "retrievedAt": "2026-12-03", "note": "Toyota Australia 2017 Camry press kit, 2017-11-19: the eighth-generation Camry, imported from Japan." },
+        { "url": "https://pressroom.toyota.com.au/PressKit?pk-code=10336e8d-5e86-4552-aeda-690409a0706a", "retrievedAt": "2026-12-03", "note": "Toyota Australia 2024 Camry press kit, 2024-09-16: the new hybrid-only Camry." },
+        { "url": "https://web.archive.org/web/20261004033433/https://www.toyota.com.au/camry", "retrievedAt": "2026-12-03", "note": "toyota.com.au Camry page, snapshot 2026-10-04." }
+      ]
+    },
+    {
+      "id": "nissan-patrol-au",
+      "make": "NISSAN",
+      "models": ["PATROL"],
+      "years": [1997, 2026],
+      "markets": ["AU"],
+      "seller": "Nissan Motor Co. (Australia)",
+      "evidence": [
+        { "url": "https://www.nissan.com.au/vehicles/browse-range/patrol/heritage.html", "retrievedAt": "2026-12-03", "note": "Nissan Australia Patrol heritage: Y61 GU 1997-2016, Y62 Patrol and Patrol Warrior 2013 to the present." },
+        { "url": "https://australia.nissannews.com/en-AU/releases/the-2013-all-new-nissan-patrol", "retrievedAt": "2026-12-03", "note": "Nissan Australia, 2012-10-16: the Y62 Patrol on sale from February 2013, the Y61 turbo-diesel alongside." },
+        { "url": "https://global.nissannews.com/en/releases/release-b7368b89b5a94669b5ff56522d003649-nissan-australia-presents-its-final-iteration-of-the-acclaimed-patrol-y61-wagon-the-legend-edition", "retrievedAt": "2026-12-03", "note": "Nissan, 2016-12-09: the final Patrol Y61 wagon, the Legend Edition, on sale in Australia." },
+        { "url": "https://www.nissan.com.au/vehicles/browse-range/patrol.html", "retrievedAt": "2026-12-03", "note": "Live Nissan Australia Patrol page: MY26 5.6L V8 Ti and Ti-L." }
+      ]
+    },
+    {
+      "id": "nissan-navara-au",
+      "make": "NISSAN",
+      "models": ["NAVARA", "NP300 NAVARA"],
+      "years": [2006, 2026],
+      "markets": ["AU"],
+      "seller": "Nissan Motor Co. (Australia)",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20060704043201/http://www.nissan.com.au/navaradual/", "retrievedAt": "2026-12-03", "note": "nissan.com.au, snapshot 2006-07-04: the all-new 2006 Navara Dual Cab and the Navara Single Cab range." },
+        { "url": "https://australia.nissannews.com/en-AU/releases/nissan-announces-australian-pricing-grades-and-specification-for-all-new-nissan-np300-navara", "retrievedAt": "2026-12-03", "note": "Nissan Australia, 2015-04-16: NP300 Navara on sale from May 2015, replacing the outgoing D40 and D22." },
+        { "url": "https://www.nissan.com.au/about-nissan/news-and-events/news/2026/Feb/all-new-nissan-navara.html", "retrievedAt": "2026-12-03", "note": "Nissan Australia, 2026-02-05: the fifth-generation Navara on sale in March, replacing the D23." }
+      ]
+    },
+    {
+      "id": "nissan-navara-d40-au",
+      "make": "NISSAN",
+      "models": ["Navara D40"],
+      "years": [2006, 2015],
+      "markets": ["AU"],
+      "seller": "Nissan Motor Co. (Australia)",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20060704043201/http://www.nissan.com.au/navaradual/", "retrievedAt": "2026-12-03", "note": "nissan.com.au, snapshot 2006-07-04: the all-new 2006 Navara Dual Cab (the D40)." },
+        { "url": "https://australia.nissannews.com/en-AU/releases/nissan-releases-navara-25th-anniversary-limited-edition", "retrievedAt": "2026-12-03", "note": "Nissan Australia, 2012-11-19: the D40 on sale, with V6 ST-X and ST-X 550, alongside the D22." },
+        { "url": "https://australia.nissannews.com/en-AU/releases/nissan-announces-australian-pricing-grades-and-specification-for-all-new-nissan-np300-navara", "retrievedAt": "2026-12-03", "note": "Nissan Australia, 2015-04-16: the D40 and D22 outgoing as the NP300 arrives." }
+      ]
+    },
+    {
+      "id": "nissan-navara-d22-au",
+      "make": "NISSAN",
+      "models": ["Navara D22"],
+      "years": [2012, 2015],
+      "markets": ["AU"],
+      "seller": "Nissan Motor Co. (Australia)",
+      "evidence": [
+        { "url": "https://australia.nissannews.com/en-AU/releases/nissan-releases-navara-25th-anniversary-limited-edition", "retrievedAt": "2026-12-03", "note": "Nissan Australia, 2012-11-19: the D22, introduced in 1993, still on sale beside the D40." },
+        { "url": "https://australia.nissannews.com/en-AU/releases/nissan-announces-australian-pricing-grades-and-specification-for-all-new-nissan-np300-navara", "retrievedAt": "2026-12-03", "note": "Nissan Australia, 2015-04-16: the D22 outgoing as the NP300 arrives." }
+      ]
+    },
+    {
+      "id": "volkswagen-amarok-au",
+      "make": "VOLKSWAGEN",
+      "models": ["AMAROK"],
+      "years": [2011, 2026],
+      "markets": ["AU"],
+      "seller": "Volkswagen Group Australia",
+      "evidence": [
+        { "url": "https://web.archive.org/web/20110224041842/http://www.volkswagen.com.au:80/en/models/amarok.html", "retrievedAt": "2026-12-03", "note": "volkswagen.com.au Amarok page, snapshot 2011-02-24." },
+        { "url": "https://web.archive.org/web/20220920205927/https://www.volkswagen.com.au/en/models/amarok.html", "retrievedAt": "2026-12-03", "note": "volkswagen.com.au Amarok page, snapshot 2022-09-20: first-generation figures, 132-200 kW." },
+        { "url": "https://web.archive.org/web/20230526194327/https://www.volkswagen.com.au/en/models/amarok.html", "retrievedAt": "2026-12-03", "note": "volkswagen.com.au, snapshot 2023-05-26: the All-New Amarok, available now." },
+        { "url": "https://www.volkswagen.com.au/en/models/amarok.html", "retrievedAt": "2026-12-03", "note": "Live Volkswagen Australia Amarok page: MY25 and MY26 offers." }
+      ]
+    },
+    {
+      "id": "isuzu-d-max-au",
+      "make": "ISUZU",
+      "models": ["D-MAX"],
+      "years": [2008, 2026],
+      "markets": ["AU"],
+      "seller": "Isuzu UTE Australia",
+      "evidence": [
+        { "url": "https://www.isuzuute.com.au/discover/history-timeline", "retrievedAt": "2026-12-03", "note": "Isuzu UTE Australia timeline: launched locally with the D-MAX in 2008, the new D-MAX in 2012, the new generation in 2020." },
+        { "url": "https://web.archive.org/web/20200229070246/https://www.isuzuute.com.au/d-max/overview", "retrievedAt": "2026-12-03", "note": "isuzuute.com.au D-MAX overview, snapshot 2020-02-29 (second generation)." },
+        { "url": "https://www.isuzuute.com.au/about/news/iua-celebrates-its-200k-vehicle-delivery", "retrievedAt": "2026-12-03", "note": "Isuzu UTE Australia, 2021-03-19: the third-generation D-MAX launched in September 2020." },
+        { "url": "https://www.isuzuute.com.au/d-max/overview", "retrievedAt": "2026-12-03", "note": "Live Isuzu UTE Australia D-MAX page: 2025 and 2026 build-plate vehicles." }
       ]
     }
   ]

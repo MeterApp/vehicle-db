@@ -1,0 +1,259 @@
+{
+  "make": "MITSUBISHI",
+  "review": {
+    "state": "reviewed",
+    "reviewedAt": "2026-12-03",
+    "years": [
+      2000,
+      2023
+    ],
+    "note": "Lines are the UK DfT VEH0124 generic models (ASX, COLT, LANCER, L200, OUTLANDER, SHOGUN...). A name that starts with a generic's words, spaces ignored, is that line; the UK files the Eclipse Cross under ECLIPSE, the Shogun Sport and Shogun Pinin under SHOGUN, and Pajero and Montero are the Shogun (maker page in the line note); the Outlander Sport and the RVR are the ASX and the Mirage is the Space Star (maker releases in the line notes). Canter, Challenger and Chariot are not lines (see unknown). Years end at 2023, not the catalog's last year: Mitsubishi left the UK new-car market in 2021 and returned in 2026 with the Outlander PHEV and L200 (UK press, Nov-Dec 2025), so cars built in 2024-2025 and first registered in 2026 are not yet in the register's 2025 fleet. Read with `pnpm run market-lines show MITSUBISHI`: the names that answer absent in GB are US-only (Endeavor, Raider), Australian (380), Japanese (Dignity, Proudia) and Asian (Xpander) models, and New Zealand, Malaysian, US, EU and Brazilian rows of UK lines in years the UK register holds none of the line (Galant 2010-2011 and 2017-2021, Diamante, Colt 2015 on, i-MiEV 2015 on, L300 2014-2018, Lancer 2019 on, Eclipse 2011-2012, RVR 2002, Space Runner 2002, Townbox 2018, FTO 2022, and 2023 ASX, L200, Mirage/Space Star and Outlander). Not verified: the register counts the fleet licensed or SORN since 2014, so a personal import scrapped before 2014 is not in it (Minicab, Delica, Diamante rows are the most exposed). Skeptic pass 2026-12-03: DELICA, GRANDIS and MINICAB moved to unknown (Delica D:5 imports of 2016 on are sold by UK importers but not filed under DELICA; the 2001-2002 Grandis is the Chariot Grandis the UK holds under CHARIOT; Minicab trucks are UK imports the register mostly does not file by name). Not verified either way: Diamante 2001-2002, Space Runner/RVR 2002, Townbox 2018, Raider and Endeavor personal imports, which may sit in MITSUBISHI MODEL MISSING."
+  },
+  "lines": [
+    {
+      "line": "3000",
+      "patterns": [
+        "^3000( |$)",
+        "^3000 ?GT( |$)"
+      ]
+    },
+    {
+      "line": "ASX",
+      "patterns": [
+        "^ASX( |$)",
+        "^OUTLANDER SPORT( |$)"
+      ],
+      "names": [
+        "RVR"
+      ],
+      "note": "Mitsubishi's release of 2017-04-18 (https://www.mitsubishi-motors.com/en/newsrelease/2017/detail1047.html) names the RVR as known as the ASX / Outlander Sport in some markets. The UK register also files OUTLANDER SPORT AUTO under OUTLANDER and the 1990s RVR under RVR (2000): RVR rows of 2000 stay listed in GB by their own name; ASX rows start in 2010, so the link does not reach the older RVR."
+    },
+    {
+      "line": "CARISMA",
+      "patterns": [
+        "^CARISMA( |$)"
+      ]
+    },
+    {
+      "line": "COLT",
+      "patterns": [
+        "^COLT( |$)"
+      ]
+    },
+    {
+      "line": "DIAMANTE",
+      "patterns": [
+        "^DIAMANTE( |$)"
+      ]
+    },
+    {
+      "line": "ECLIPSE",
+      "patterns": [
+        "^ECLIPSE( |$)"
+      ],
+      "note": "UK files the Eclipse Cross (ECLIPSE CROSS 2 4X2, ECLIPSE CROSS 4 4X4 CVT) under the ECLIPSE generic, so the Eclipse Cross names are this line by the register's own filing."
+    },
+    {
+      "line": "FTO",
+      "patterns": [
+        "^FTO( |$)"
+      ]
+    },
+    {
+      "line": "GALANT",
+      "patterns": [
+        "^GALANT( |$)"
+      ]
+    },
+    {
+      "line": "I CITY",
+      "patterns": [
+        "^I ?CITY( |$)"
+      ]
+    },
+    {
+      "line": "I MIEV",
+      "patterns": [
+        "^I ?MIEV( |$)"
+      ]
+    },
+    {
+      "line": "L200",
+      "patterns": [
+        "^L ?200( |$)"
+      ],
+      "note": "UK files L200 TRITON V6 under L200; the bare TRITON name is not linked (no maker page read naming the two as one car in a market)."
+    },
+    {
+      "line": "L300",
+      "patterns": [
+        "^L ?300( |$)"
+      ]
+    },
+    {
+      "line": "LANCER",
+      "patterns": [
+        "^LANCER( |$)"
+      ]
+    },
+    {
+      "line": "LEGNUM",
+      "patterns": [
+        "^LEGNUM( |$)"
+      ]
+    },
+    {
+      "line": "MINICAB TRUCK",
+      "patterns": [
+        "^MINICAB( |$)",
+        "^MINICAB ?TRUCK( |$)"
+      ],
+      "note": "UK descriptions MINICAB TRUCK 2WD/4WD start with MINICAB. The bare name MINICAB is listed in unknown (exact names win over patterns): see the unknown note."
+    },
+    {
+      "line": "MIRAGE",
+      "patterns": [
+        "^MIRAGE( |$)",
+        "^SPACE ?STAR( |$)"
+      ],
+      "exclude": [
+        "^MIRAGE G4( |$)"
+      ],
+      "note": "Mitsubishi's release of 2019-11-18 (https://www.mitsubishi-motors.com/en/newsroom/newsrelease/2019/20191118_1.html) says the Mirage is sold as Space Star in some European and Asian markets (the UK files SPACE STAR and MIRAGE generics from 2013); the EU register names it SPACE STAR/MIRAGE. The same release says the Attrage is sold as Mirage G4: that sedan is not linked (unknown). The 1998-2005 Space Star MPV and the 1995-2003 Mirage share this line by name only in their overlapping years; that can only make a row listed, never absent."
+    },
+    {
+      "line": "OUTLANDER",
+      "patterns": [
+        "^OUTLANDER( |$)"
+      ],
+      "exclude": [
+        "^OUTLANDER SPORT( |$)"
+      ]
+    },
+    {
+      "line": "SHOGUN",
+      "patterns": [
+        "^SHOGUN( |$)",
+        "^PAJERO( |$)",
+        "^MONTERO( |$)"
+      ],
+      "exclude": [
+        "^PAJERO (SPORT|TR4|DAKAR)( |$)",
+        "^MONTERO SPORT( |$)"
+      ],
+      "note": "Shogun is the UK name of the Pajero (Montero in North America and Spain): https://www.mitsubishi-motors.com.ph/about-us/heritage/explore-pajero says the Pajero is known as the Montero or Shogun in some markets. UK also files PAJERO (PAJERO PININ, PAJERO IO) under its own PAJERO generic and the Shogun Pinin and Shogun Sport under SHOGUN. Pajero Sport, Montero Sport, Pajero TR4 and Pajero Dakar are other cars: excluded (unknown)."
+    },
+    {
+      "line": "SIGMA",
+      "patterns": [
+        "^SIGMA( |$)"
+      ]
+    },
+    {
+      "line": "SPACE RUNNER",
+      "patterns": [
+        "^SPACE ?RUNNER( |$)"
+      ],
+      "note": "UK holds both SPACE RUNNER and SPACERUNNER generics for the same car."
+    },
+    {
+      "line": "SPACE WAGON",
+      "patterns": [
+        "^SPACE ?WAGON( |$)"
+      ]
+    },
+    {
+      "line": "STARION",
+      "patterns": [
+        "^STARION( |$)"
+      ]
+    },
+    {
+      "line": "TOWN BOX",
+      "patterns": [
+        "^TOWN ?BOX( |$)"
+      ]
+    }
+  ],
+  "own": {
+    "names": [
+      "380",
+      "DIGNITY",
+      "ENDEAVOR",
+      "PISTACHIO",
+      "PROUDIA",
+      "RAIDER",
+      "XFORCE",
+      "XPANDER"
+    ],
+    "patterns": [],
+    "note": "Lines the UK register holds under no Mitsubishi generic: US-only models (Endeavor, Raider pickup), Asian-market models (Xpander, Xforce), the Australian 380, and Japanese-market Dignity, Proudia and Pistachio."
+  },
+  "unknown": {
+    "names": [
+      "3 C 13",
+      "AIRTREK",
+      "ASPIRE",
+      "ATTRAGE",
+      "CEDIA",
+      "CJ0",
+      "CJO",
+      "CP9",
+      "CT9A EV07",
+      "DELICA",
+      "DELICA MINI",
+      "DION",
+      "DOUBLE CAB 4WD VAN INTENSE A T",
+      "DOUBLE CAB 4WD VAN INTENSE L200",
+      "DOUBLE CAB 4WD VAN INVITEL200",
+      "EK",
+      "EK CROSS",
+      "EXPRESS",
+      "FB631",
+      "FB631 MITSUBISHI CANTER",
+      "FB634",
+      "FB83B",
+      "FB83BV",
+      "FE534",
+      "FE649",
+      "FE659",
+      "FE73B",
+      "FE84P",
+      "FH",
+      "FIGHTER",
+      "FK",
+      "FM",
+      "FS",
+      "FUSO",
+      "FUSO TRUCK BUS CORPORATION",
+      "FV",
+      "GRANDIS",
+      "GTO",
+      "I CAR",
+      "L400",
+      "LIBERO",
+      "MAGNA",
+      "MIEV",
+      "MINICA",
+      "MINICAB",
+      "MIRAGE G4",
+      "MONTERO SPORT",
+      "NIMBUS",
+      "OUTLAER",
+      "PAJERO DAKAR",
+      "PAJERO SPORT",
+      "PAJERO TR4",
+      "ROSA",
+      "SPACE",
+      "TOPPO",
+      "TRITON",
+      "VERADA"
+    ],
+    "patterns": [
+      "^CANTER( |$)",
+      "^CHALLENGER( |$)",
+      "^CHARIOT( |$)"
+    ],
+    "note": "Not linkable: Fuso truck and bus chassis/type codes and ranges (FB/FE codes, FH/FK/FM/FS/FV, Fighter, Rosa, Fuso), RDW type codes (CJ0, CP9, CT9A EV07), fragments (SPACE, OUTLAER, DOUBLE CAB ... L200 RDW names), and names that are or may be the same car as a UK line but with no register filing or maker page read for the link: Triton (L200), Airtrek (Outlander), GTO (3000GT), Attrage and Mirage G4 (one sedan, not linked to the Mirage hatchback), Cedia and Libero (Lancer), Nimbus (Space Wagon), Magna, Verada, Aspire, L400, Express, Pajero Sport/Montero Sport, Pajero TR4, Pajero Dakar, Delica Mini, i car and MiEV. Dion and Minica are UK generics only before 2000, and Japanese kei names (ek, Toppo) may be personal imports: unknown rather than absent. Three UK generics are not made lines because the name spans a car the UK holds under another label in the years the register lacks it: CANTER (UK files the Canter from 2019 under the make MITSUBISHI FUSO, generic FUSO CANTER), CHALLENGER (the NZ Challenger 2004-2016 is the Pajero Sport the UK files as SHOGUN SPORT) and CHARIOT (the Chariot Grandis is the UK Grandis). Their rows stay listed in GB where the UK register holds their own name. DELICA, GRANDIS and MINICAB (the bare names) answer unknown after a skeptic pass: the UK register files only the Delica Space Gear (to 2012) under DELICA, while UK importers list Delica D:5s of 2016-2025 for sale (https://www.grabacar.uk/used-cars-for-sale/mitsubishi/delica-d5/diesel) and the register holds hundreds of MITSUBISHI MODEL MISSING cars and vans a year; the catalog's GRANDIS of 2001-2002 (NZ rows) is the Chariot Grandis, which the UK register holds as CHARIOT GRANDIS AUTO for 2001 and 2002 under CHARIOT; and Minicab trucks are UK imports (a Mitsubishi UK dealer lists Minicab Trucks, https://exeter.mitsubishi-motors.co.uk/used/mitsubishi/minicab/minicab-truck-4wd/exeter/devon/259658) that the register files under MINICAB TRUCK only for 2011, 2022 and 2024-2025. Rows of these names stay listed in GB where the UK register holds their own name (Delica 2000-2013, Grandis 2003-2011); the rest answer unknown, not absent."
+  }
+}

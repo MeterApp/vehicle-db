@@ -1,0 +1,235 @@
+{
+  "make": "MAZDA",
+  "review": {
+    "state": "reviewed",
+    "reviewedAt": "2026-12-03",
+    "years": [
+      2000,
+      2027
+    ],
+    "note": "Lines are the UK DfT VEH0124 generic models (2, 3, 5, 6, CX-3, CX-5, MX-5, B SERIES...). A name that starts with a generic, with or without the MAZDA prefix and spaces ignored (MAZDA3, MX5, CX 5), is that line; Japanese names are linked only where Mazda's own history pages name the two as one car (Demio to 2, Axela to 3, Premacy to 5, Atenza to 6, Roadster to MX-5). Read with `pnpm run market-lines show MAZDA`. The names that answer absent in GB are models the register holds under no Mazda generic (CX-8, CX-9, CX-50, CX-70, CX-90, Mazda8, Biante, Verisa and the kei cars Carol, Flair, Scrum) and rows dated after the UK line ended (323 2015, 5 2019+, 6 and MAZDA6 2025 (NL RDW shows these are late first registrations of the petrol Mazda6, not the 6e), BT-50 2012+ (UK descriptions end 2010), CX-3 2025, CX-5 2007-2010, CX-7 2015+, E2000 2007+, Familia 2011+, MPV 2016+, MX-6 2017, Premacy 2019+, RX-7 2015+, RX-8 2013+, Tribute 2008+). Not verified: whether the 6e (2025) reached UK roads under MODEL MISSING, so 6E and CX 6E are unknown; whether Mazda UK sold the second BT-50 after 2011 (the register files none)."
+  },
+  "lines": [
+    {
+      "line": "2",
+      "patterns": [
+        "^(MAZDA ?)?2( |$)",
+        "^DEMIO( |$)"
+      ],
+      "note": "Demio is the Japanese name of the Mazda2: Mazda's history pages name 'Mazda Demio (Mazda2)' (https://www.mazda.com/en/about/history/2000-2004/ and https://www.mazda.com/en/about/history/2010-2014/). The UK also holds imported ones under its own DEMIO generic."
+    },
+    {
+      "line": "3",
+      "patterns": [
+        "^(MAZDA ?)?3( |$)",
+        "^AXELA( |$)"
+      ],
+      "note": "Axela is the Japanese name of the Mazda3: 'Mazda Axela (Mazda3)' (https://www.mazda.com/en/about/history/2000-2004/, https://www.mazda.com/en/about/history/2010-2014/)."
+    },
+    {
+      "line": "5",
+      "patterns": [
+        "^(MAZDA ?)?5( |$)",
+        "^PREMACY( |$)"
+      ],
+      "note": "Premacy is the Japanese name of the Mazda5: 'Premacy (Mazda5)' (https://www.mazda.com/en/about/history/2005-2009/, https://www.mazda.com/en/about/history/2010-2014/). The UK also holds the earlier Premacy under its own PREMACY generic (2000-2017)."
+    },
+    {
+      "line": "6",
+      "patterns": [
+        "^(MAZDA ?)?6( |$)",
+        "^ATENZA( |$)"
+      ],
+      "note": "Atenza is the Japanese name of the Mazda6: 'Mazda Atenza (Mazda6)' (https://www.mazda.com/en/about/history/2000-2004/, https://www.mazda.com/en/about/history/2010-2014/). 6E (the 2025 electric 6e) is not in this line."
+    },
+    {
+      "line": "121",
+      "patterns": [
+        "^121( |$)"
+      ]
+    },
+    {
+      "line": "323",
+      "patterns": [
+        "^323F?( |$)"
+      ]
+    },
+    {
+      "line": "626",
+      "patterns": [
+        "^626( |$)"
+      ]
+    },
+    {
+      "line": "B SERIES",
+      "patterns": [
+        "^B ?SERIES( |$)",
+        "^B ?[0-9]{4}( |$)",
+        "^BT ?50( |$)"
+      ],
+      "note": "The UK files B1800/B2000/B2200/B2500 and BT 50 descriptions under B SERIES."
+    },
+    {
+      "line": "BONGO FRIENDEE A",
+      "patterns": [
+        "^BONGO FRIENDEE( |$)"
+      ]
+    },
+    {
+      "line": "CX 3",
+      "patterns": [
+        "^CX ?3( |$)"
+      ]
+    },
+    {
+      "line": "CX 30",
+      "patterns": [
+        "^CX ?30( |$)"
+      ]
+    },
+    {
+      "line": "CX 5",
+      "patterns": [
+        "^CX ?5( |$)"
+      ]
+    },
+    {
+      "line": "CX 60",
+      "patterns": [
+        "^CX ?60( |$)"
+      ]
+    },
+    {
+      "line": "CX 7",
+      "patterns": [
+        "^CX ?7( |$)"
+      ]
+    },
+    {
+      "line": "CX 80 EXCLUSIVE LINE D MHEV A",
+      "patterns": [
+        "^CX ?80( |$)"
+      ],
+      "note": "The UK generic is a model description (CX-80 EXCLUSIVE-LINE D MHEV A); its descriptions are all CX-80s."
+    },
+    {
+      "line": "E SERIES",
+      "patterns": [
+        "^E ?SERIES( |$)",
+        "^E ?2000( |$)",
+        "^E ?2200( |$)"
+      ],
+      "note": "The UK files E2000 and E2200 under E SERIES; E1400, E1800 and E2500 have no UK description and are in unknown."
+    },
+    {
+      "line": "MIATA",
+      "patterns": [
+        "^MIATA( |$)"
+      ]
+    },
+    {
+      "line": "MX 3",
+      "patterns": [
+        "^MX ?3( |$)"
+      ]
+    },
+    {
+      "line": "MX 30",
+      "patterns": [
+        "^MX ?30( |$)"
+      ]
+    },
+    {
+      "line": "MX 5",
+      "patterns": [
+        "^MX ?5( |$)",
+        "^ROADSTER( |$)"
+      ],
+      "note": "Roadster is the Japanese name of the MX-5: 'Roadster (MX-5)' (https://www.mazda.com/en/about/history/2000-2004/, https://www.mazda.com/en/about/history/2005-2009/, https://www.mazda.com/en/about/history/2010-2014/)."
+    },
+    {
+      "line": "MX 6",
+      "patterns": [
+        "^MX ?6( |$)"
+      ]
+    },
+    {
+      "line": "RX 7",
+      "patterns": [
+        "^RX ?7( |$)"
+      ]
+    },
+    {
+      "line": "RX 8",
+      "patterns": [
+        "^RX ?8( |$)"
+      ]
+    },
+    {
+      "line": "XEDOS",
+      "patterns": [
+        "^XEDOS( |$)"
+      ]
+    }
+  ],
+  "own": {
+    "names": [
+      "1000",
+      "110S",
+      "1300",
+      "1400",
+      "600",
+      "800",
+      "EUNOS",
+      "FAMILIA",
+      "MILLENIA",
+      "MONTROSE",
+      "MPS",
+      "MPV",
+      "TRIBUTE",
+      "R SERIES",
+      "RX 87",
+      "8",
+      "MAZDA8",
+      "BIANTE",
+      "CAROL",
+      "FLAIR",
+      "SCRUM",
+      "VERISA",
+      "SENTIA"
+    ],
+    "patterns": [
+      "^CX ?(8|9|50|70|90)( |$)"
+    ],
+    "note": "UK generics of their own (1000, 110S, 1300, 1400, 600, 800, EUNOS, FAMILIA, MILLENIA, MONTROSE, MPS, MPV, TRIBUTE, R SERIES, RX 87), and models the UK register holds under no Mazda generic or description: CX-8, CX-9, CX-50, CX-70, CX-90 (no CX-8/CX-9/CX-50/CX-70/CX-90 description in VEH0124), Mazda8, Biante, Verisa, Sentia and the Suzuki-built kei cars Carol, Flair and Scrum."
+  },
+  "unknown": {
+    "names": [
+      "300",
+      "ASTINA",
+      "BONGO",
+      "BOUNTY",
+      "BRAVO",
+      "BRAWNY",
+      "CAPELLA",
+      "COSMO",
+      "E1400",
+      "E1800",
+      "E2500",
+      "FIGHTER",
+      "ISAMU GENKI",
+      "LANTIS",
+      "NB",
+      "NEO",
+      "PROTEGE",
+      "SD 1 D 32",
+      "SP25",
+      "T 4600",
+      "TITAN",
+      "6E",
+      "CX 6E"
+    ],
+    "patterns": [],
+    "note": "Names that cannot be linked or claimed absent: bare words and codes (300, NB, NEO, SD 1 D 32, T 4600, SP25 is a Mazda3 trim in AU/NZ), trucks and vans the UK files as MODEL MISSING or not at all (Titan, Bounty, Bravo, Brawny, Bongo, Fighter, E1400/E1800/E2500), Japanese names of UK lines without a maker page naming them one car (Capella, Lantis, Astina, Protege: Mazda only names Familia S-Wagon = Protege5/Astina), Cosmo and Lantis rows dated long after production, the Isamu Genki concept, and the 6e and CX-6e: the 6e went on sale in the UK in 2025 but VEH0124 holds no 6E description (it may sit under MODEL MISSING), and the CX-6e is after the register's last year."
+  }
+}

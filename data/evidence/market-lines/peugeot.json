@@ -1,0 +1,396 @@
+{
+  "make": "PEUGEOT",
+  "review": {
+    "state": "reviewed",
+    "reviewedAt": "2026-12-03",
+    "years": [
+      2000,
+      2026
+    ],
+    "note": "Lines are the UK DfT VEH0124 generic models (106, 107, 108, 2008, 206, 207, 208, 3008, 307, 308, 407, 408, 5008, 508, Boxer, Expert, Partner, Rifter, Traveller, RCZ, iOn, the taxi bodies E7, Eurotaxi, Eurobus, Premier, Independence, Horizon...). A name that starts with a generic number or word, optionally after PEUGEOT, NEW or the e- prefix of the electric versions (e-208, e-2008, e-Rifter), is that line; 2008ALL, 5008ALL, 308CC and PEUGOT 108 are explicit, and the EU register's N2008/N208/N3008/N5008 (N for nouvelle) are linked to their numbers. The UK's 2025 generics such as 208 ALLURE MHEV AUTO mix several models' descriptions and fall in the line their own number names. Read with `pnpm run market-lines show PEUGEOT`: the names that answer absent in GB are models never sold in the UK (301, 4008, the first 408 saloon of 2010-2018, Hoggar, Landtrek) and stray years of UK lines from other registers (4007 2017, 405 2019 and 505 2005-2025 from vPIC, 504 2020 and 806 2015 from Malaysia, 807 2015 and iOn 2020 from the EU register) where the UK holds no car of those manufacture years. Not verified: what the UK-only 253 generic and the RDW codes 230L, 244L and 335 are (left unknown); the 4008 is absent on the register's own evidence (no 4008 generic), no Peugeot UK page was checked. Skeptic pass 2026-12-03: 207 PASSION (senatran 2008-2013, the Mercosur 206-based saloon) was taken out of the 207 line, which it joined only by the shared number, and listed in own; no UK description names it. 307 SEDAN (senatran) stays in 307: it is the 307's own saloon body."
+  },
+  "lines": [
+    {
+      "line": "1007",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?1007( |$)"
+      ]
+    },
+    {
+      "line": "104",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?104( |$)"
+      ]
+    },
+    {
+      "line": "106",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?106( |$)"
+      ]
+    },
+    {
+      "line": "107",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?107( |$)"
+      ]
+    },
+    {
+      "line": "108",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?108( |$)"
+      ],
+      "names": [
+        "PEUGOT 108"
+      ],
+      "note": "PEUGOT 108 is an RDW misspelling of the 108."
+    },
+    {
+      "line": "2008",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?2008( |$)",
+        "^N ?2008( |$)"
+      ],
+      "names": [
+        "2008ALL"
+      ],
+      "note": "N 2008 / N2008 (EU register) is the new 2008 under the same name with an N (nouvelle) prefix."
+    },
+    {
+      "line": "204",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?204( |$)"
+      ]
+    },
+    {
+      "line": "205",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?205( |$)"
+      ]
+    },
+    {
+      "line": "206",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?206( |$)"
+      ]
+    },
+    {
+      "line": "207",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?207( |$)"
+      ]
+    },
+    {
+      "line": "208",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?208( |$)",
+        "^N ?208( |$)"
+      ]
+    },
+    {
+      "line": "3008",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?3008( |$)",
+        "^N ?3008( |$)"
+      ]
+    },
+    {
+      "line": "304",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?304( |$)"
+      ]
+    },
+    {
+      "line": "305",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?305( |$)"
+      ]
+    },
+    {
+      "line": "306",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?306( |$)"
+      ]
+    },
+    {
+      "line": "307",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?307( |$)"
+      ]
+    },
+    {
+      "line": "308",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?308( |$)"
+      ],
+      "names": [
+        "308CC"
+      ],
+      "note": "308CC is the 308 CC: the UK register files 308 CC descriptions under 308."
+    },
+    {
+      "line": "309",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?309( |$)"
+      ]
+    },
+    {
+      "line": "4007",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?4007( |$)"
+      ]
+    },
+    {
+      "line": "403",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?403( |$)"
+      ]
+    },
+    {
+      "line": "404",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?404( |$)"
+      ]
+    },
+    {
+      "line": "405",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?405( |$)"
+      ]
+    },
+    {
+      "line": "406",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?406( |$)"
+      ]
+    },
+    {
+      "line": "407",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?407( |$)"
+      ]
+    },
+    {
+      "line": "408",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?408( |$)"
+      ]
+    },
+    {
+      "line": "5008",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?5008( |$)",
+        "^N ?5008( |$)"
+      ],
+      "names": [
+        "5008ALL"
+      ]
+    },
+    {
+      "line": "504",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?504( |$)"
+      ]
+    },
+    {
+      "line": "505",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?505( |$)"
+      ]
+    },
+    {
+      "line": "508",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?508( |$)"
+      ]
+    },
+    {
+      "line": "604",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?604( |$)"
+      ]
+    },
+    {
+      "line": "605",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?605( |$)"
+      ]
+    },
+    {
+      "line": "607",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?607( |$)"
+      ]
+    },
+    {
+      "line": "806",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?806( |$)"
+      ]
+    },
+    {
+      "line": "807",
+      "patterns": [
+        "^(PEUGEOT )?(NEW )?(E ?)?807( |$)"
+      ]
+    },
+    {
+      "line": "BIPPER",
+      "patterns": [
+        "^(PEUGEOT )?(E ?)?BIPPER( |$)"
+      ]
+    },
+    {
+      "line": "BOXER",
+      "patterns": [
+        "^(PEUGEOT )?(E ?)?BOXER( |$)"
+      ]
+    },
+    {
+      "line": "EXPERT",
+      "patterns": [
+        "^(PEUGEOT )?(E ?)?EXPERT( |$)"
+      ]
+    },
+    {
+      "line": "PARTNER",
+      "patterns": [
+        "^(PEUGEOT )?(E ?)?PARTNER( |$)"
+      ]
+    },
+    {
+      "line": "RCZ",
+      "patterns": [
+        "^(PEUGEOT )?(E ?)?RCZ( |$)"
+      ]
+    },
+    {
+      "line": "RIFTER",
+      "patterns": [
+        "^(PEUGEOT )?(E ?)?RIFTER( |$)"
+      ]
+    },
+    {
+      "line": "TRAVELLER",
+      "patterns": [
+        "^(PEUGEOT )?(E ?)?TRAVELLER( |$)"
+      ]
+    },
+    {
+      "line": "ION",
+      "patterns": [
+        "^(PEUGEOT )?(E ?)?ION( |$)"
+      ]
+    },
+    {
+      "line": "E7",
+      "patterns": [
+        "^(PEUGEOT )?(E ?)?E7( |$)"
+      ]
+    },
+    {
+      "line": "EUROTAXI",
+      "patterns": [
+        "^(PEUGEOT )?(E ?)?EUROTAXI( |$)"
+      ]
+    },
+    {
+      "line": "EUROBUS",
+      "patterns": [
+        "^(PEUGEOT )?(E ?)?EUROBUS( |$)"
+      ]
+    },
+    {
+      "line": "PREMIER",
+      "patterns": [
+        "^(PEUGEOT )?(E ?)?PREMIER( |$)"
+      ]
+    },
+    {
+      "line": "INDEPENDENCE",
+      "patterns": [
+        "^(PEUGEOT )?(E ?)?INDEPENDENCE( |$)"
+      ]
+    },
+    {
+      "line": "HORIZON",
+      "patterns": [
+        "^(PEUGEOT )?(E ?)?HORIZON( |$)"
+      ]
+    }
+  ],
+  "own": {
+    "names": [
+      "301",
+      "4008",
+      "HOGGAR",
+      "LANDTREK",
+      "207 PASSION"
+    ],
+    "patterns": [],
+    "note": "Models Peugeot never sold in the UK and the UK register holds under no Peugeot generic or description: the 301 saloon (Europe east, Asia, Latin America), the 4008 SUV (continental Europe, Asia, Australia; Honest John said it was not scheduled for the UK: https://honestjohn.co.uk/askhj/answer/41287/peugeot-4008---coming-to-the-uk-), the Hoggar pickup (Brazil), the Landtrek pickup (Latin America, Africa, Malaysia) and the 207 Passion, the Brazil/Argentina saloon of 2008-2013 built on the 206 platform (not the European 207; it shares only the number, so it is not in the 207 line: https://www.autoo.com.br/peugeot/207-passion/). No UK model description starts with any of these names."
+  },
+  "unknown": {
+    "names": [
+      "0",
+      "0U",
+      "2",
+      "2 RFN",
+      "3 NFU",
+      "3 RFN",
+      "3 RHY",
+      "230 D",
+      "230L",
+      "244L",
+      "335",
+      "3008 5008",
+      "253",
+      "ATOM",
+      "BERLINGO",
+      "MOVANO",
+      "VIVARO ZAFIRA LIFE",
+      "ZAFIRA LIFE",
+      "NUEVO",
+      "SONIC",
+      "Y",
+      "PART OUTDOOR",
+      "RANCH",
+      "ALLIED",
+      "AUTO SLEEPERS",
+      "AUTO TRAIL",
+      "AUTOCRUISE",
+      "AUTOHAUS",
+      "BAILEY",
+      "BAILEY AUTOGRAPH",
+      "BARON 530",
+      "CAPRON CARADO CV 640 AUTO",
+      "CAPRON ELDDIS",
+      "CAPRON LIBERTE VIP690 1",
+      "CHAUSSON",
+      "COMPACT",
+      "COMPASS",
+      "ELDDIS",
+      "GIOTTILINE",
+      "GIOTTIVAN",
+      "ITINEO",
+      "MCLOUIS",
+      "PEUGEOT RAPIDO",
+      "PLA",
+      "S8",
+      "SUNLIGHT",
+      "THEAULT",
+      "HOOGLANDER",
+      "POSSL",
+      "CREW CAB ABK 2401",
+      "MULTI CAB ABK 2301",
+      "FIXXTER XXL",
+      "E FIXXTER XXL",
+      "BUXY",
+      "JET FORCE",
+      "METAL X",
+      "SATELIS",
+      "TWEET"
+    ],
+    "patterns": [],
+    "note": "Not linkable: type and body codes (0, 2 RFN, 3 NFU, 230L, 244L, 335), other makes filed under Peugeot (Berlingo, Movano, Zafira Life), motorhome and conversion builders on Boxer/Expert/Partner chassis (Bailey, Elddis, Auto-Sleepers, Itineo, Theault, Allied, Possl...), scooters the catalog holds as cars (Buxy, Jet Force, Metal X, Satelis, Tweet), bare or truncated words (Atom, Nuevo, Sonic, Y, Part Outdoor, Ranch), the UK-only 253 generic of unknown identity, and the ambiguous 3008 5008."
+  }
+}
