@@ -110,6 +110,8 @@ export function createMarketAnswerer(catalog: Catalog, markets: MarketData, iden
     if (link.relation === "offered-on") continue;
     const chain: VehicleIdentity[] = [];
     for (let node = nodes.get(link.identityId); node && !chain.includes(node); node = node.parentId ? nodes.get(node.parentId) : undefined) chain.push(node);
+    // A dating scope (`marketBasis: "registers"`) limits where the dates apply; it is no evidence of a sale.
+    if (chain.some((n) => n.markets?.length && n.marketBasis === "registers")) continue;
     const scoped = chain.filter((n) => n.markets?.length);
     if (!scoped.length) continue;
     const allowed = scoped.reduce<string[]>((acc, n) => acc.filter((m) => n.markets!.includes(m)), [...scoped[0].markets!]);

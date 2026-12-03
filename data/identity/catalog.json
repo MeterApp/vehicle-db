@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-11-13-appearance-packages",
+  "revision": "2026-12-03-market-basis",
   "identities": [
     {
       "id": "bmw:4",
@@ -3602,6 +3602,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "B5"
       ]
@@ -3630,6 +3631,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "B6"
       ]
@@ -3658,6 +3660,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "B7"
       ]
@@ -3690,6 +3693,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "B8"
       ]
@@ -3718,7 +3722,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a4:fourth:facelift-2013",
@@ -3745,7 +3750,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a4:fifth",
@@ -3775,6 +3781,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "B9"
       ]
@@ -3801,7 +3808,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a4:fifth:facelift-2020",
@@ -3830,7 +3838,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a4-avant",
@@ -3873,6 +3882,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "B5"
       ]
@@ -3900,6 +3910,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "B6"
       ]
@@ -3926,6 +3937,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "B7"
       ]
@@ -3958,6 +3970,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "B8"
       ]
@@ -3986,7 +3999,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a4-avant:fourth:facelift-2013",
@@ -4013,7 +4027,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a4-avant:fifth",
@@ -4042,6 +4057,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "B9"
       ]
@@ -4067,7 +4083,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a4-avant:fifth:facelift-2020",
@@ -4095,7 +4112,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a5",
@@ -4141,6 +4159,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "8T"
       ]
@@ -4169,7 +4188,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a5:first:facelift-2013",
@@ -4198,7 +4218,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a5:second",
@@ -4227,6 +4248,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "F5"
       ]
@@ -4253,7 +4275,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a5:second:facelift-2020",
@@ -4280,7 +4303,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a5:third",
@@ -4305,6 +4329,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "B10"
       ]
@@ -4343,6 +4368,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "B10"
       ]
@@ -4388,6 +4414,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "8T"
       ]
@@ -4414,7 +4441,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a5-sportback:first:facelift-2013",
@@ -4443,7 +4471,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a5-sportback:second",
@@ -4473,6 +4502,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "F5"
       ]
@@ -4499,7 +4529,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a5-sportback:second:facelift-2020",
@@ -4527,7 +4558,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a5-coupe",
@@ -4568,6 +4600,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "8T"
       ]
@@ -4592,7 +4625,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a5-coupe:first:facelift-2013",
@@ -4620,7 +4654,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a5-coupe:second",
@@ -4649,6 +4684,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "F5"
       ]
@@ -4674,7 +4710,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a5-coupe:second:facelift-2020",
@@ -4701,7 +4738,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a5-cabriolet",
@@ -4744,6 +4782,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "8F"
       ]
@@ -4770,7 +4809,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a5-cabriolet:first:facelift-2013",
@@ -4798,7 +4838,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a5-cabriolet:second",
@@ -4827,6 +4868,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "F5"
       ]
@@ -4852,7 +4894,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:a5-cabriolet:second:facelift-2020",
@@ -4879,7 +4922,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:q3",
@@ -4923,6 +4967,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "8U"
       ]
@@ -4951,7 +4996,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:q3:first:facelift-2016",
@@ -4977,7 +5023,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:q3:second",
@@ -5006,6 +5053,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "F3"
       ]
@@ -5030,7 +5078,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:q3-sportback",
@@ -5071,6 +5120,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "F3"
       ]
@@ -5094,7 +5144,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:q5",
@@ -5140,6 +5191,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "8R"
       ]
@@ -5168,7 +5220,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:q5:first:facelift-2013",
@@ -5196,7 +5249,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:q5:second",
@@ -5225,6 +5279,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "FY"
       ]
@@ -5252,7 +5307,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:q5:second:facelift-2021",
@@ -5279,7 +5335,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:q5:third",
@@ -5301,7 +5358,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:q5-sportback",
@@ -5339,6 +5397,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "FY"
       ]
@@ -5361,7 +5420,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "skoda:kodiaq",
@@ -5402,6 +5462,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "NS"
       ]
@@ -5429,7 +5490,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "skoda:kodiaq:first:facelift-2022",
@@ -5453,7 +5515,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "skoda:kodiaq:second",
@@ -5475,7 +5538,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "renault:clio",
@@ -5518,6 +5582,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "IV"
       ]
@@ -5545,7 +5610,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "renault:clio:fourth:facelift-2017",
@@ -5570,7 +5636,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "renault:clio:fifth",
@@ -5597,6 +5664,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "V"
       ]
@@ -5624,7 +5692,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "renault:clio:fifth:facelift-2024",
@@ -5648,7 +5717,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "renault:clio:sixth",
@@ -5669,6 +5739,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "VI"
       ]
@@ -5713,6 +5784,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "A9"
       ]
@@ -5739,7 +5811,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "peugeot:208:first:facelift-2016",
@@ -5765,7 +5838,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "peugeot:208:second",
@@ -5793,6 +5867,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "P21"
       ]
@@ -5820,7 +5895,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "peugeot:208:second:facelift-2024",
@@ -5845,7 +5921,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "peugeot:2008",
@@ -5886,6 +5963,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "A94"
       ]
@@ -5912,7 +5990,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "peugeot:2008:first:facelift-2017",
@@ -5937,7 +6016,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "peugeot:2008:second",
@@ -5964,6 +6044,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "P24"
       ]
@@ -5990,7 +6071,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "peugeot:2008:second:facelift-2024",
@@ -6015,7 +6097,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "peugeot:308",
@@ -6056,6 +6139,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "T7"
       ]
@@ -6082,7 +6166,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "peugeot:308:first:facelift-2012",
@@ -6106,7 +6191,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "peugeot:308:second",
@@ -6135,6 +6221,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "T9"
       ]
@@ -6162,7 +6249,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "peugeot:308:second:facelift-2018",
@@ -6188,7 +6276,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "peugeot:308:third",
@@ -6214,6 +6303,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "P51"
       ]
@@ -6259,6 +6349,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "T8"
       ]
@@ -6286,7 +6377,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "peugeot:3008:first:facelift-2014",
@@ -6311,7 +6403,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "peugeot:3008:second",
@@ -6339,6 +6432,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "P84"
       ]
@@ -6366,7 +6460,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "peugeot:3008:second:facelift-2021",
@@ -6390,7 +6485,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "peugeot:3008:third",
@@ -6413,6 +6509,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "P64"
       ]
@@ -6458,6 +6555,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "T8"
       ]
@@ -6485,7 +6583,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "peugeot:5008:first:facelift-2014",
@@ -6510,7 +6609,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "peugeot:5008:second",
@@ -6538,6 +6638,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "P87"
       ]
@@ -6564,7 +6665,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "peugeot:5008:second:facelift-2021",
@@ -6589,7 +6691,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "peugeot:5008:third",
@@ -6612,6 +6715,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "P65"
       ]
@@ -6655,6 +6759,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "F8"
       ]
@@ -6682,7 +6787,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:e-tron-gt:first:facelift-2025",
@@ -6706,7 +6812,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:q4-e-tron",
@@ -6745,6 +6852,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "F4"
       ]
@@ -6773,7 +6881,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:q4-e-tron:first:facelift-2027",
@@ -6795,7 +6904,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "audi:q8-e-tron",
@@ -6831,6 +6941,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "GE"
       ]
@@ -6874,6 +6985,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "G26"
       ]
@@ -6901,7 +7013,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "bmw:i4:first:facelift-2025",
@@ -6925,7 +7038,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "bmw:i5",
@@ -6965,6 +7079,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "G60"
       ]
@@ -7008,6 +7123,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "G70"
       ]
@@ -7036,7 +7152,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "bmw:i7:first:facelift-2027",
@@ -7059,7 +7176,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "bmw:ix",
@@ -7100,6 +7218,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "I20"
       ]
@@ -7128,7 +7247,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "bmw:ix:first:facelift-2026",
@@ -7152,7 +7272,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "chevrolet:blazer-ev-awd",
@@ -7188,7 +7309,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "chevrolet:equinox-ev-awd",
@@ -7224,7 +7346,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "chevrolet:silverado-ev",
@@ -7257,7 +7380,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "ford:mustang-mach-e",
@@ -7298,6 +7422,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "CX727"
       ]
@@ -7340,6 +7465,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "RG3"
       ]
@@ -7367,7 +7493,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "genesis:electrified-g80:first:facelift-2025",
@@ -7391,7 +7518,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "genesis:electrified-gv70",
@@ -7429,6 +7557,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "JK1"
       ]
@@ -7456,7 +7585,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "genesis:gv60",
@@ -7495,6 +7625,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "JW1"
       ]
@@ -7522,7 +7653,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "genesis:gv60:first:facelift-2026",
@@ -7545,7 +7677,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "hyundai:ioniq",
@@ -7590,6 +7723,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "AE"
       ]
@@ -7617,7 +7751,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "hyundai:ioniq:first:facelift-2020",
@@ -7645,7 +7780,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "hyundai:ioniq-5",
@@ -7685,6 +7821,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "NE"
       ]
@@ -7712,7 +7849,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "hyundai:ioniq-5:first:facelift-2025",
@@ -7736,7 +7874,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "hyundai:ioniq-6",
@@ -7774,6 +7913,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "CE"
       ]
@@ -7800,7 +7940,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "hyundai:ioniq-6:first:facelift-2026",
@@ -7823,7 +7964,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "hyundai:ioniq-9",
@@ -7861,6 +8003,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "ME"
       ]
@@ -7899,6 +8042,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "AE"
       ]
@@ -7941,6 +8085,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "OS"
       ]
@@ -7967,7 +8112,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "hyundai:kona-electric:first:facelift-2021",
@@ -7992,7 +8138,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "jaguar:i-pace",
@@ -8034,6 +8181,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "X590"
       ]
@@ -8063,7 +8211,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "jaguar:i-pace:first:facelift-2024",
@@ -8087,7 +8236,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "jeep:wagoneer-s",
@@ -8123,7 +8273,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "kia:ev3",
@@ -8160,6 +8311,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "SV1"
       ]
@@ -8202,6 +8354,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "CV"
       ]
@@ -8229,7 +8382,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "kia:ev6:first:facelift-2025",
@@ -8253,7 +8407,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "kia:ev9",
@@ -8292,6 +8447,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "MV"
       ]
@@ -8333,6 +8489,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "DE"
       ]
@@ -8361,6 +8518,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "SG2"
       ]
@@ -8403,6 +8561,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "PS"
       ]
@@ -8443,7 +8602,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "lucid:air",
@@ -8481,7 +8641,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "lucid:gravity",
@@ -8517,7 +8678,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "maserati:granturismo",
@@ -8566,6 +8728,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "M145"
       ]
@@ -8600,7 +8763,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "maserati:granturismo:first:facelift-2018",
@@ -8624,7 +8788,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "maserati:granturismo:second",
@@ -8650,6 +8815,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "M189"
       ]
@@ -8677,7 +8843,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "maserati:granturismo:second:facelift-2027",
@@ -8700,7 +8867,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "maserati:grecale",
@@ -8739,6 +8907,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "M182"
       ]
@@ -8767,7 +8936,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mazda:mx-30",
@@ -8808,6 +8978,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "DR"
       ]
@@ -8856,6 +9027,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "W245"
       ]
@@ -8883,7 +9055,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mercedes-benz:b-class:first:facelift-2009",
@@ -8910,7 +9083,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mercedes-benz:b-class:second",
@@ -8938,6 +9112,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "W246"
       ]
@@ -8963,7 +9138,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mercedes-benz:b-class:second:facelift-2015",
@@ -8990,7 +9166,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mercedes-benz:b-class:third",
@@ -9018,6 +9195,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "W247"
       ]
@@ -9044,7 +9222,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mercedes-benz:b-class:third:facelift-2023",
@@ -9070,7 +9249,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mercedes-benz:cla",
@@ -9112,6 +9292,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "C117"
       ]
@@ -9138,7 +9319,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mercedes-benz:cla:first:facelift-2017",
@@ -9163,7 +9345,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mercedes-benz:cla:second",
@@ -9190,6 +9373,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "C118"
       ]
@@ -9217,7 +9401,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mercedes-benz:cla:second:facelift-2024",
@@ -9241,7 +9426,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mercedes-benz:cla:third",
@@ -9264,6 +9450,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "C174"
       ]
@@ -9305,6 +9492,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "X243"
       ]
@@ -9331,7 +9519,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mercedes-benz:eqb:first:facelift-2024",
@@ -9355,7 +9544,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mercedes-benz:eqe",
@@ -9393,6 +9583,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "V295"
       ]
@@ -9431,6 +9622,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "X294"
       ]
@@ -9473,6 +9665,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "V297"
       ]
@@ -9500,7 +9693,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mercedes-benz:eqs:first:facelift-2025",
@@ -9525,7 +9719,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mercedes-benz:eqs:first:facelift-2027",
@@ -9548,7 +9743,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mercedes-benz:eqs-450-plus-suv",
@@ -9586,6 +9782,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "X296"
       ]
@@ -9625,6 +9822,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "W465"
       ]
@@ -9669,6 +9867,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "X253"
       ]
@@ -9696,7 +9895,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mercedes-benz:glc:first:facelift-2020",
@@ -9721,7 +9921,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mercedes-benz:glc:second",
@@ -9746,6 +9947,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "X254"
       ]
@@ -9783,6 +9985,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "X540"
       ]
@@ -9821,6 +10024,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "X540"
       ]
@@ -9860,6 +10064,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "X296"
       ]
@@ -9900,6 +10105,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "F56"
       ]
@@ -9924,7 +10130,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mini:cooper-se:first:facelift-2022",
@@ -9948,7 +10155,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mini:cooper-se:second",
@@ -9971,6 +10179,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "J01"
       ]
@@ -10019,6 +10228,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "R60"
       ]
@@ -10047,7 +10257,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mini:countryman:first:facelift-2015",
@@ -10073,7 +10284,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mini:countryman:second",
@@ -10102,6 +10314,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "F60"
       ]
@@ -10129,7 +10342,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mini:countryman:second:facelift-2021",
@@ -10155,7 +10369,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mini:countryman:third",
@@ -10178,6 +10393,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "U25"
       ]
@@ -10216,6 +10432,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "U25"
       ]
@@ -10260,6 +10477,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "HA3W"
       ]
@@ -10300,7 +10518,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "nissan:ariya:first:original",
@@ -10326,7 +10545,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "nissan:ariya:first:facelift-2027",
@@ -10349,7 +10569,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "nissan:leaf",
@@ -10393,6 +10614,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "ZE0"
       ]
@@ -10424,6 +10646,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "ZE1"
       ]
@@ -10452,7 +10675,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "nissan:leaf:second:facelift-2023",
@@ -10477,7 +10701,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "nissan:leaf:third",
@@ -10499,7 +10724,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "polestar:polestar-2",
@@ -10539,7 +10765,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "polestar:polestar-2:first:original",
@@ -10563,7 +10790,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "polestar:polestar-2:first:facelift-2024",
@@ -10589,7 +10817,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "polestar:polestar-3",
@@ -10626,7 +10855,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "polestar:polestar-4",
@@ -10663,7 +10893,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "porsche:cayenne:first",
@@ -10692,6 +10923,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "E1"
       ]
@@ -10720,7 +10952,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "porsche:cayenne:first:facelift-2008",
@@ -10746,7 +10979,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "porsche:cayenne:second",
@@ -10775,6 +11009,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "E2"
       ]
@@ -10802,7 +11037,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "porsche:cayenne:second:facelift-2015",
@@ -10828,7 +11064,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "porsche:cayenne:third",
@@ -10856,6 +11093,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "E3"
       ]
@@ -10884,7 +11122,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "porsche:cayenne:third:facelift-2024",
@@ -10908,7 +11147,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "porsche:cayenne-coupe",
@@ -10950,6 +11190,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "E3"
       ]
@@ -10978,7 +11219,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "porsche:cayenne-coupe:first:facelift-2024",
@@ -11004,7 +11246,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "porsche:macan:first",
@@ -11035,6 +11278,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "95B"
       ]
@@ -11063,7 +11307,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "porsche:macan:first:facelift-2019",
@@ -11088,7 +11333,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "porsche:macan:first:facelift-2022",
@@ -11112,7 +11358,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "porsche:macan-4-electric",
@@ -11148,7 +11395,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "porsche:macan-electric",
@@ -11183,7 +11431,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "porsche:macan-turbo-electric",
@@ -11219,7 +11468,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "porsche:taycan",
@@ -11261,6 +11511,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "Y1A"
       ]
@@ -11289,7 +11540,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "porsche:taycan:first:facelift-2025",
@@ -11314,7 +11566,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "porsche:taycan-sport-turismo",
@@ -11351,6 +11604,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "Y1B"
       ]
@@ -11376,7 +11630,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "porsche:taycan-sport-turismo:first:facelift-2025",
@@ -11399,7 +11654,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "porsche:taycan-turbo-cross-turismo",
@@ -11437,6 +11693,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "Y1B"
       ]
@@ -11462,7 +11719,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "porsche:taycan-turbo-cross-turismo:first:facelift-2025",
@@ -11486,7 +11744,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "rivian:r1s",
@@ -11524,7 +11783,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "rivian:r1t",
@@ -11562,7 +11822,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "rivian:r2",
@@ -11595,7 +11856,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "rolls-royce:spectre",
@@ -11635,6 +11897,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "RR25"
       ]
@@ -11679,6 +11942,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "C453"
       ]
@@ -11705,7 +11969,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "smart:eq-fortwo:third:facelift-2020",
@@ -11732,7 +11997,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "subaru:solterra",
@@ -11770,7 +12036,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "subaru:solterra:first:original",
@@ -11795,7 +12062,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "subaru:solterra:first:facelift-2026",
@@ -11818,7 +12086,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "subaru:trailseeker",
@@ -11852,7 +12121,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "subaru:uncharted",
@@ -11886,7 +12156,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "tesla:cybertruck",
@@ -11922,7 +12193,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "tesla:model-3",
@@ -11966,7 +12238,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "tesla:model-3:first:original",
@@ -11994,7 +12267,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "tesla:model-3:first:facelift-2024",
@@ -12020,7 +12294,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "tesla:model-s",
@@ -12067,7 +12342,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "tesla:model-s:first:original",
@@ -12092,7 +12368,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "tesla:model-s:first:facelift-2017",
@@ -12118,7 +12395,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "tesla:model-s:first:facelift-2021",
@@ -12145,7 +12423,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "tesla:model-x",
@@ -12189,7 +12468,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "tesla:model-x:first:original",
@@ -12215,7 +12495,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "tesla:model-x:first:facelift-2022",
@@ -12242,7 +12523,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "tesla:model-y",
@@ -12283,7 +12565,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "tesla:model-y:first:original",
@@ -12310,7 +12593,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "tesla:model-y:first:facelift-2026",
@@ -12334,7 +12618,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "tesla:roadster",
@@ -12373,7 +12658,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "tesla:roadster:first:original",
@@ -12397,7 +12683,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "tesla:roadster:first:facelift-2011",
@@ -12422,7 +12709,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "toyota:bz",
@@ -12456,7 +12744,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "toyota:bz-woodland",
@@ -12490,7 +12779,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "toyota:bz4x",
@@ -12528,7 +12818,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "toyota:bz4x:first:original",
@@ -12553,7 +12844,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "toyota:bz4x:first:facelift-2026",
@@ -12576,7 +12868,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "vinfast:vf-8",
@@ -12614,7 +12907,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "vinfast:vf-9",
@@ -12652,7 +12946,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "volkswagen:e-golf",
@@ -12694,6 +12989,7 @@
         "NL",
         "US"
       ],
+      "marketBasis": "registers",
       "codes": [
         "Mk7"
       ]
@@ -12720,7 +13016,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "volkswagen:e-golf:first:facelift-2017",
@@ -12746,7 +13043,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "volkswagen:id-4",
@@ -12785,7 +13083,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "volkswagen:id-buzz",
@@ -12821,7 +13120,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "volvo:ec40",
@@ -12857,6 +13157,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "539"
       ]
@@ -12896,7 +13197,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "volvo:ex40",
@@ -12932,6 +13234,7 @@
         "GB",
         "NL"
       ],
+      "marketBasis": "registers",
       "codes": [
         "536"
       ]
@@ -12970,7 +13273,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "ford:ranger",
@@ -14247,7 +14551,8 @@
       "markets": [
         "GB",
         "NL"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mercedes-benz:glc-400-4matic-with-eq-te:first:documented",
@@ -14270,7 +14575,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "mercedes-benz:glc400-4matic-electric:first:documented",
@@ -14294,7 +14600,8 @@
         "GB",
         "NL",
         "US"
-      ]
+      ],
+      "marketBasis": "registers"
     },
     {
       "id": "lexus:is",

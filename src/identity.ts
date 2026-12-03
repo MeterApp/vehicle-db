@@ -4,6 +4,13 @@ export type YearBasis = "model-year" | "manufacture-year" | "registration-year" 
 export interface IdentityScope {
   years?: number[];
   markets?: string[];
+  /**
+   * `registers`: `markets` names the registers whose rows the dates were checked against (a dating scope), not
+   * evidence that the vehicle was sold there. Such a scope still limits resolution, but never counts as market
+   * evidence (`@meterapp/vehicle-db/markets`, `resolveVehicle(...).marketEvidence`). Absent: the scope rests on
+   * evidence of those markets.
+   */
+  marketBasis?: "registers";
   yearBasis?: YearBasis;
 }
 export interface IdentityEvidence {
