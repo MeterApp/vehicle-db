@@ -30,6 +30,9 @@ describe("market answers", () => {
     ["TOYOTA", "HILUX INVINCIBLE D-4D 4WD DCB", 2019],
     ["LEXUS", "LC 500", 2024],
     ["TOYOTA", "COROLLA", 2022],
+    ["SUBARU", "CROSSTREK", 2022],
+    ["MAZDA", "MAZDA2", 2015],
+    ["PEUGEOT", "308 GT LINE", 2019],
   ])("lists %s %s %i in GB through its register line", (make, model, year) => {
     expect(answer(make, model, year, "GB")).toBe("listed");
   });
@@ -48,6 +51,9 @@ describe("market answers", () => {
     ["KIA", "TELLURIDE", 2024],
     ["CHEVROLET", "SUBURBAN", 2022],
     ["VOLKSWAGEN", "ATLAS", 2023],
+    ["SUBARU", "ASCENT", 2022],
+    ["MAZDA", "CX-50", 2024],
+    ["ISUZU", "ASCENDER", 2006],
   ])("answers %s %s %i absent in GB: a reviewed make the complete UK register does not hold", (make, model, year) => {
     const [gb] = getRowMarkets({ ...row(make, model, year), markets: ["GB"] })!;
     expect(gb).toEqual({ market: "GB", answer: "absent", evidence: ["uk-dft-vehicle-licensing"] });
@@ -58,8 +64,8 @@ describe("market answers", () => {
   });
 
   it("answers unknown, never absent, for a make whose lines are not reviewed", () => {
-    expect(answer("SUBARU", "CROSSTREK", 2022, "GB")).toBe("unknown");
-    expect(answer("MAZDA", "CX-50", 2024, "GB")).toBe("unknown");
+    expect(answer("JEEP", "GLADIATOR", 2022, "GB")).toBe("unknown");
+    expect(answer("GMC", "SIERRA", 2022, "GB")).toBe("unknown");
   });
 
   it("answers unknown after a register's last year: it cannot know a model launched since", () => {
@@ -88,6 +94,31 @@ describe("market answers", () => {
     expect(ram.evidence).toEqual(["reviewed-offer:ram-1500-au"]);
   });
 
+  it.each([
+    ["FORD", "RANGER", 2019, "ford-ranger-au"],
+    ["FORD", "EVEREST", 2023, "ford-everest-au"],
+    ["TOYOTA", "HILUX", 2015, "toyota-hilux-au"],
+    ["TOYOTA", "LANDCRUISER 70", 2024, "toyota-landcruiser-70-au"],
+    ["TOYOTA", "LANDCRUISER", 2022, "toyota-landcruiser-au"],
+    ["TOYOTA", "LAND CRUISER PRADO", 2018, "toyota-landcruiser-prado-au"],
+    ["NISSAN", "PATROL", 2020, "nissan-patrol-au"],
+    ["NISSAN", "NAVARA D40", 2012, "nissan-navara-d40-au"],
+    ["VOLKSWAGEN", "AMAROK", 2018, "volkswagen-amarok-au"],
+    ["ISUZU", "D-MAX", 2022, "isuzu-d-max-au"],
+  ])("lists %s %s %i in AU on Australian maker evidence", (make, model, year, offer) => {
+    const [au] = getRowMarkets({ ...row(make, model, year), markets: ["AU"] })!;
+    expect(au.answer).toBe("listed");
+    expect(au.evidence).toContain(`reviewed-offer:${offer}`);
+  });
+
+  it("lists Cypriot importer offers in their years, and not the Japanese used-import names", () => {
+    expect(answer("AUDI", "A3", 2022, "CY")).toBe("listed");
+    expect(answer("PEUGEOT", "308", 2019, "CY")).toBe("listed");
+    expect(answer("NISSAN", "NOTE", 2017, "CY")).toBe("listed");
+    expect(answer("NISSAN", "NOTE", 2018, "CY")).toBe("unknown");
+    expect(answer("HONDA", "FIT", 2014, "CY")).toBe("unknown");
+  });
+
   it("answers for every market any evidence names, sorted, and null for a row that does not exist", () => {
     const all = getRowMarkets(row("TOYOTA", "COROLLA", 2022))!;
     expect(all.map((a) => a.market)).toEqual([...all.map((a) => a.market)].sort());
@@ -100,7 +131,7 @@ describe("market answers", () => {
     const coverage = getMarketCoverage();
     const reviewed = coverage.reviewedMakes.map((m) => m.makeName.toUpperCase());
     for (const make of ["BMW", "MERCEDES-BENZ", "AUDI", "TOYOTA", "LEXUS", "LAND ROVER", "VOLKSWAGEN", "FORD", "CHEVROLET", "NISSAN", "KIA", "HYUNDAI", "HONDA"]) expect(reviewed).toContain(make);
-    expect(reviewed).not.toContain("SUBARU");
+    expect(reviewed).not.toContain("JEEP");
     expect(coverage.completeSources.map((s) => s.sourceId).sort()).toEqual(["malaysia-jpj-registrations", "nhtsa-vpic", "rdw-nl-vehicle-register", "uk-dft-vehicle-licensing"]);
     expect(coverage.offers.some((o) => o.id === "toyota-tundra-au" && o.markets.includes("AU"))).toBe(true);
     expect(coverage.markets).toEqual(expect.arrayContaining(["AU", "GB", "MY", "NL", "NZ", "US"]));

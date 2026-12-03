@@ -1,0 +1,156 @@
+{
+  "make": "SUBARU",
+  "review": {
+    "state": "reviewed",
+    "reviewedAt": "2026-12-03",
+    "years": [
+      2000,
+      2027
+    ],
+    "note": "Lines are the UK DfT VEH0124 Subaru generic models (FORESTER, IMPREZA, LEGACY, OUTBACK, XV, BRZ, LEVORG, SOLTERRA, JUSTY, TRIBECA B9, SVX, VIVIO); a name that starts with a generic is that line; WRX is in the IMPREZA line (Impreza WRX until 2014, on Subaru Australia's page). Crosstrek is linked to XV on Subaru Europe's own launch release (the Crosstrek is an all-new iteration of the XV, which it replaces). US-only ASCENT and 2026 UNCHARTED are lines of their own; BAJA is own. Read with `pnpm run market-lines show SUBARU`. Names that answer absent in GB, each read: Ascent and Baja (US-only); B9 Tribeca/Tribeca 2014-2017 (UK register ends 2012); BRZ 2024-2025 (UK BRZ ends 2022); Impreza 2023-2025 incl. 4-/5-Door and Sport (UK Impreza ends 2021); Justy 2017-2019 (Japanese Thor rebadge, UK Justy ends 2011); Levorg 2012-2013 and 2023-2025 (UK Levorg 2015-2021); Legacy 2022-2025 (UK Legacy ends 2020); Vivio 2001 (UK Vivio pre-2000); WRX 2023-2025 (UK WRX STI ends 2019, Impreza 2021). Those rest on the register alone: not verified against Subaru UK range histories, and the register holds SUBARU MODEL MISSING cars every year 2000-2024."
+  },
+  "lines": [
+    {
+      "line": "1 8",
+      "names": [
+        "1 8",
+        "1 8 DL4 SW",
+        "1 8 GL SEDAN"
+      ]
+    },
+    {
+      "line": "FORESTER",
+      "patterns": [
+        "^FORESTER( |$)"
+      ]
+    },
+    {
+      "line": "IMPREZA",
+      "patterns": [
+        "^IMPREZA( |$)",
+        "^WRX( |$)"
+      ],
+      "note": "The WRX was the Impreza WRX until its fourth generation (2014): Subaru Australia, https://www.subaru.com.au/news/subaru-sti-news-a-new-era-of-performance-exhilaration (the fourth generation is set apart 'by not carrying the Impreza name'). The UK register files IMPREZA WRX and IMPREZA WRX STI under IMPREZA (2000-2020) and WRX STI under WRX (2005-2019), so the UK generics IMPREZA and WRX are one line here; a later WRX (2022) can read listed through Impreza's last UK year, 2021."
+    },
+    {
+      "line": "JUSTY",
+      "patterns": [
+        "^JUSTY( |$)"
+      ],
+      "names": [
+        "G3X JUSTY"
+      ],
+      "note": "G3X JUSTY is the UK-filed JUSTY G3X with its words swapped."
+    },
+    {
+      "line": "LEGACY",
+      "patterns": [
+        "^LEGACY( |$)"
+      ]
+    },
+    {
+      "line": "OUTBACK",
+      "patterns": [
+        "^OUTBACK( |$)"
+      ]
+    },
+    {
+      "line": "XV",
+      "patterns": [
+        "^XV( |$)",
+        "^CROSSTREK( |$)"
+      ],
+      "names": [
+        "C TREK TORING EBXR SYM AWD CVT"
+      ],
+      "note": "Subaru Europe: 'The Crosstrek is an all-new iteration of the Subaru XV, which it will replace in the European line-up' (https://www.subaru.eu/media/subaru-launches-all-new-crosstrek-in-europe); the XV was sold in the US as XV Crosstrek and Crosstrek. The UK files the Crosstrek's two trims as CROSSTREK LTD EBXR SYM AWD CVT and C-TREK TORING EBXR SYM AWD CVT (Limited and Touring)."
+    },
+    {
+      "line": "BRZ",
+      "patterns": [
+        "^BRZ( |$)"
+      ]
+    },
+    {
+      "line": "LEVORG",
+      "patterns": [
+        "^LEVORG( |$)"
+      ]
+    },
+    {
+      "line": "SOLTERRA",
+      "patterns": [
+        "^SOLTERRA( |$)"
+      ]
+    },
+    {
+      "line": "SVX",
+      "patterns": [
+        "^SVX( |$)"
+      ]
+    },
+    {
+      "line": "TRIBECA B9",
+      "patterns": [
+        "^(B9 )?TRIBECA( |$)"
+      ],
+      "note": "UK model descriptions file both B9 TRIBECA and TRIBECA B9 under TRIBECA B9."
+    },
+    {
+      "line": "VIVIO",
+      "patterns": [
+        "^VIVIO( |$)"
+      ]
+    },
+    {
+      "line": "ASCENT",
+      "patterns": [
+        "^ASCENT( |$)"
+      ],
+      "note": "US model; no UK generic."
+    },
+    {
+      "line": "UNCHARTED",
+      "patterns": [
+        "^UNCHARTED( |$)"
+      ],
+      "note": "2026 EV; no UK register year yet."
+    }
+  ],
+  "own": {
+    "names": [
+      "BAJA"
+    ],
+    "patterns": [],
+    "note": "BAJA: US-only pickup (2003-2006); the UK register holds no Subaru generic for it in any year."
+  },
+  "unknown": {
+    "names": [
+      "282",
+      "4WD",
+      "BLITZEN",
+      "CUSTOM",
+      "DEX",
+      "DL",
+      "E OUTBACK",
+      "EXIGA",
+      "LANCASTER",
+      "LIBERTY",
+      "PICK UP",
+      "R1",
+      "R2",
+      "REX",
+      "SAMBA",
+      "SAMBAR",
+      "SAMBAR TRUCK AWD",
+      "STELLA",
+      "TRAVIQ",
+      "TREZIA",
+      "Z"
+    ],
+    "patterns": [
+      "^TRAILSEEKER( |$)"
+    ],
+    "note": "Names that cannot be linked or claimed absent. 282, 4WD, DL, CUSTOM, PICK UP, Z: codes and bare words (the UK holds the first five under their own generics). BLITZEN, LANCASTER, LIBERTY: Japanese and Australian names of Legacy/Outback versions; no maker page in hand to link them. DEX, EXIGA, R1, R2, REX, SAMBA, SAMBAR, SAMBAR TRUCK AWD, STELLA, TRAVIQ, TREZIA: Japanese or European-only models or rebadges; the UK register holds SUBARU MODEL MISSING cars and light goods vehicles in almost every year 2000-2024 and Sambar trucks are imported (SAMBAR TRUCK AWD 2021, 2025), so absence cannot be claimed. TRAILSEEKER and E OUTBACK: press reports say they are one car under US and European names, but no Subaru page in hand says so."
+  }
+}

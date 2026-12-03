@@ -1,0 +1,104 @@
+{
+  "make": "BYD",
+  "review": {
+    "state": "reviewed",
+    "reviewedAt": "2026-12-03",
+    "years": [2000, 2027],
+    "note": "Lines are the UK DfT VEH0124 generic models, read with `pnpm run market-lines show BYD` (.cache/uk-dft): ATTO 3 (ATTO 3, ATTO 3 COMFORT/DESIGN descriptions), ATTO 2 BOOST, DOLPHIN (with the DOLPHIN COMFORT EV and DOLPHIN DESIGN EV generics, which are Dolphin trims), SEAL (the SEAL DESIGN EV generic, whose SEAL DESIGN EV and SEAL EXCELLENCE EV AWD descriptions are the Seal saloon), SEAL 6, E6, ETP (ETP3 van) and SHARK 6. The UK register files other cars under two of these generics: SEAL U and SEALION 7 descriptions under SEAL DESIGN EV and DOLPHIN SURF descriptions under DOLPHIN. Those are different cars, so they are not linked to the Seal or Dolphin lines; they are in `unknown` (they were on UK roads, so they must never answer absent). Market names of those cars that could not be linked on a maker page in this run (YUAN PLUS for the Atto 3, SEAGULL, DOLPHIN MINI and ATTO 1 for the Dolphin Surf, SONG PLUS and SEALION 6 for the Seal U, bare SEALION) are also `unknown`, as are DOLPHIN G and SEAL 5 DM (not verified), F3DM, the Denza brand filed under BYD, type codes (4 25T, 6F 6R, 8TT, 8Y, E6H, E6Y, ETH8, ETM6, VB) and US heavy trucks. Names that answer absent in GB, all with no UK generic and not sold by BYD in the UK to the reviewer's knowledge (not verified against BYD UK's archive): HAN, HAN EV, TANG, TANG EV, SONG PRO, YUAN PRO, KING, M6, EMAX 7; and, by the register's own years, E6 rows outside 2013-2015 and 2021-2023 (the UK holds e6 cars made in 2014 and 2022 only) and ETP3 2022 (the UK holds ETP3 vans made in 2020 and 2024). UK buses (ENVIRO, EBUS) are out of scope."
+  },
+  "lines": [
+    {
+      "line": "ATTO 3",
+      "patterns": ["^(BYD )?ATTO ?3( |$)"],
+      "note": "UK files ATTO 3, ATTO 3 COMFORT and ATTO 3 DESIGN under ATTO 3; ATTO 3 EVO is the updated Atto 3 (RDW 2026), filed by its name start."
+    },
+    {
+      "line": "ATTO 2 BOOST",
+      "patterns": ["^(BYD )?ATTO ?2( |$)", "^(BYD )?ATTO2( |$)"],
+      "names": ["ATTO 2 BOOST"],
+      "note": "UK generic ATTO 2 BOOST (description ATTO 2 BOOST, 2025); ATTO 2 and ATTO 2 DM I start with the same model name."
+    },
+    {
+      "line": "DOLPHIN",
+      "names": ["DOLPHIN", "DOLPHIN COMFORT", "DOLPHIN COMFORT EV", "DOLPHIN DESIGN EV"],
+      "note": "UK generics DOLPHIN (DOLPHIN ACTIVE EV, DOLPHIN BOOST EV), DOLPHIN COMFORT EV and DOLPHIN DESIGN EV are the Dolphin hatchback's trims. DOLPHIN SURF, also filed under the DOLPHIN generic, is a different car and is not in this line."
+    },
+    {
+      "line": "SEAL",
+      "names": ["SEAL", "SEAL DESIGN EV"],
+      "note": "UK generic SEAL DESIGN EV: its SEAL DESIGN EV and SEAL EXCELLENCE EV AWD descriptions (2023-2025) are the Seal saloon. The SEAL U and SEALION 7 descriptions under the same generic are other cars and are not in this line."
+    },
+    {
+      "line": "SEAL 6",
+      "patterns": ["^(BYD )?SEAL ?6( |$)"],
+      "note": "UK generic SEAL 6 (SEAL 6 BOOST DM-I PHEV AUTO, SEAL 6 COMFORT LTE DM-I PHEV A, 2025); the saloon and Touring are one model line."
+    },
+    {
+      "line": "E6",
+      "names": ["E6"],
+      "note": "UK generic E6 (2014, 2022)."
+    },
+    {
+      "line": "ETP",
+      "names": ["ETP", "ETP3"],
+      "note": "UK generic ETP holds ETP3 and ETP3 EV descriptions (light goods, 2020-2024)."
+    },
+    {
+      "line": "SHARK 6",
+      "patterns": ["^(BYD )?SHARK ?6( |$)"],
+      "note": "UK generic SHARK 6 HEV AUTOMATIC (light goods, 2025)."
+    },
+    {
+      "line": "HAN",
+      "names": ["HAN", "HAN EV"],
+      "note": "Han and Han EV are one model; no UK generic."
+    },
+    {
+      "line": "TANG",
+      "names": ["TANG", "TANG EV"],
+      "note": "Tang and Tang EV are one model; no UK generic."
+    }
+  ],
+  "own": {
+    "names": ["SONG PRO", "YUAN PRO", "KING", "M6", "EMAX 7"],
+    "note": "Models of other markets (Brazil, Malaysia, India) with no UK generic: Song Pro, Yuan Pro, King, M6 and eMAX 7."
+  },
+  "unknown": {
+    "names": [
+      "SEAL U",
+      "SEAL U DM I",
+      "SEALION",
+      "SEALION 5",
+      "SEALION 6",
+      "SEALION 7",
+      "SEALION 8",
+      "SONG PLUS",
+      "DOLPHIN SURF",
+      "DOLPHIN MINI",
+      "DOLPHIN G",
+      "SEAGULL",
+      "ATTO 1",
+      "YUAN PLUS",
+      "SEAL 5 DM",
+      "F3DM",
+      "DENZA",
+      "DENZA D9",
+      "4 25T",
+      "6F 6R",
+      "8TT",
+      "8Y",
+      "E6H",
+      "E6Y",
+      "ETH8",
+      "ETM6",
+      "VB",
+      "ELECTRIC TRUCK",
+      "ELECTRIC TRUCK CHASSIS",
+      "ELECTRIC TRUCK TRACTOR",
+      "FUEL CELL TRUCK",
+      "FUEL CELL TRUCK CHASSIS",
+      "FUEL CELL TRUCK TRACTOR"
+    ],
+    "note": "SEAL U and SEALION 7 (UK files them under the SEAL DESIGN EV generic) and DOLPHIN SURF (under DOLPHIN) were on UK roads but are other cars than the Seal and Dolphin, so they cannot be linked to those lines. Other market names of those cars not linked on a maker page in this run (SONG PLUS, SEALION 6, SEAGULL, DOLPHIN MINI, ATTO 1, YUAN PLUS) and bare SEALION. SEALION 5 and 8, DOLPHIN G and SEAL 5 DM: not verified. F3DM: not verified. DENZA: another brand filed under BYD. Type codes (4 25T, 6F 6R, 8TT, 8Y, E6H, E6Y, ETH8, ETM6, VB) and US heavy trucks."
+  }
+}

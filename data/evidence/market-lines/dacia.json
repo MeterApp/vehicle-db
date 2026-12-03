@@ -1,0 +1,78 @@
+{
+  "make": "DACIA",
+  "review": {
+    "state": "reviewed",
+    "reviewedAt": "2026-12-03",
+    "years": [
+      2000,
+      2027
+    ],
+    "note": "Lines are the UK DfT VEH0124 Dacia generics: BIGSTER (filed under BIGSTER EXPRESSION HEV AUTO), DUSTER (with the 2025 trim generics DUSTER EXPRESSION/EXTREME/JOURNEY and the Duster van), JOGGER, LOGAN (the UK holds only LOGAN MCV estates under it), PICK UP (the 2005 Dacia Pick-Up), SANDERO (with the Sandero Stepway) and SPRING; every trim name links by the UK register's own descriptions. LOGAN VAN, LOGAN PICK UP (no UK van or pick-up description) and the bare code SD answer unknown. Read with `pnpm run market-lines show DACIA`, the names that answer absent in GB are DOKKER and LODGY (no UK description at all; press says the Lodgy never went on sale in the UK, the Dokker's UK status is not verified beyond the register) and the years of LOGAN (2005-2007, 2023-2025), SANDERO (2008) and SPRING (2020-2022) outside the UK register's years for those generics (UK sales: Dacia from 2013, Spring from 2024). Not verified: the register's DACIA MODEL MISSING cars (a handful a year 2003-2025) could hide personal imports of any of these."
+  },
+  "lines": [
+    {
+      "line": "BIGSTER",
+      "patterns": [
+        "^BIGSTER( |$)"
+      ],
+      "note": "The UK files the Bigster under the generic BIGSTER EXPRESSION HEV AUTO with descriptions BIGSTER EXPRESSION HEV AUTO, BIGSTER EXPRESSION TCE MHEV (show)."
+    },
+    {
+      "line": "DUSTER",
+      "patterns": [
+        "^DUSTER( |$)"
+      ],
+      "note": "The UK files every Duster under DUSTER (cars and light goods vehicles, 2011-2025, descriptions DUSTER ACCESS 4X2, DUSTER COMFORT BLUE DCI 4X2, DUSTER TECHROAD BLUE DCI 4X2...); the 2025 cars are also filed under the trim generics DUSTER EXPRESSION, DUSTER EXTREME and DUSTER JOURNEY, which are this line."
+    },
+    {
+      "line": "JOGGER",
+      "patterns": [
+        "^JOGGER( |$)"
+      ]
+    },
+    {
+      "line": "LOGAN",
+      "patterns": [
+        "^LOGAN( MCV.*)?$"
+      ],
+      "note": "Every UK description under LOGAN is a LOGAN MCV estate (LOGAN MCV ACCESS, LOGAN MCV STEPWAY COMFORT TCE...); no van or pick-up description, so LOGAN VAN and LOGAN PICK UP are left unknown."
+    },
+    {
+      "line": "PICK UP",
+      "names": [
+        "PICK UP"
+      ],
+      "note": "The UK generic PICK-UP (light goods vehicles, 2005) is the older Dacia Pick-Up, not the Logan pick-up."
+    },
+    {
+      "line": "SANDERO",
+      "patterns": [
+        "^SANDERO( |$)"
+      ],
+      "note": "The UK files the Sandero Stepway under SANDERO (SANDERO STEPWAY AMBIANCE DCI, SANDERO STEPWAY TECHROAD TCE...)."
+    },
+    {
+      "line": "SPRING",
+      "patterns": [
+        "^SPRING( |$)"
+      ]
+    }
+  ],
+  "own": {
+    "names": [
+      "DOKKER",
+      "LODGY"
+    ],
+    "patterns": [],
+    "note": "The UK register holds no DOKKER or LODGY generic or description under any Dacia generic (its Dacia generics are BIGSTER, DUSTER, JOGGER, LOGAN (MCV only), PICK-UP, SANDERO, SPRING, DENEM and MODEL MISSING). Commercial Motor (2012, https://archive.commercialmotor.com/article/23rd-august-2012/9/the-best-van-you-cant-have) reported the Dokker van would not come to the UK, and Parkers (2020, https://parkers.co.uk/vans-pickups/news/2020/dacia-commercial-vehicle-show) said Dacia still sold no commercial vehicle in the UK."
+  },
+  "unknown": {
+    "names": [
+      "LOGAN VAN",
+      "LOGAN PICK UP",
+      "SD"
+    ],
+    "patterns": [],
+    "note": "LOGAN VAN and LOGAN PICK UP: the UK holds the Logan line only as MCV estates and no van or pick-up description; whether either body was ever registered in the UK (possibly as MODEL MISSING) could not be verified. SD is a bare code from the EU register."
+  }
+}

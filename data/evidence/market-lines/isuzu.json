@@ -1,0 +1,115 @@
+{
+  "make": "ISUZU",
+  "review": {
+    "state": "reviewed",
+    "reviewedAt": "2026-12-03",
+    "years": [
+      2002,
+      2027
+    ],
+    "note": "Lines are the UK DfT VEH0124 ISUZU generic models: BIGHORN, D MAX (every D-Max version, V-Cross included, and the EU/RDW D MAX N57, N60, XL VETH and the TF-coded RDW D-Max names), PICK UP, PIAZZA, RODEO (the UK Rodeo pickup, 2003-2013) and TROOPER. Pick Up, Rodeo and D-Max are kept as separate lines: Isuzu UK's history page lists the TF (1988), the Rodeo (2004) and the D-Max (2012) as separate introductions and does not name any two as one car (https://www.isuzu.co.uk/about/, read 2026-12-03), and no maker page was read that names the Rodeo and D-Max as one car in the UK. Isuzu trucks and buses are `unknown`, not `own`: the UK register files them under the separate make ISUZU TRUCKS (FORWARD, GRAFTER, NKR, NPR, NQR) or MODEL MISSING. The MU, MU-7 and MU-X are their own lines (the UK MU generic holds only 1991-1997 builds). Read with `pnpm run market-lines show ISUZU`: the 19 names that answer absent in GB are US-only models (Ascender, Axiom, i-280/290/350/370, VehiCROSS, the 2001 US Rodeo SUV), Japan-market models (Aska, Wizard, Como, Fargo and Filly vans), the MU/MU-7/MU-X, Malaysian registrations of the Trooper 2015-2022 (registration years long after UK sales ended in 2013), and the New Zealand RODEO 2001. Not verified: whether the New Zealand 2001 RODEO is the TF pickup the UK sold as PICK UP (it answers absent because the UK Rodeo generic starts in 2003 and no maker page links the two names); what Malaysia's INVADER and New Zealand's KB rows are (left unknown). Skeptic pass 2026-12-03: years start at 2002 so that 2000-2001 Isuzu rows answer unknown. The 2001 RODEO rows are a wrong refusal otherwise: the US 2001 Rodeo is the Isuzu UE the UK sold as the Vauxhall Frontera, and the New Zealand 2001 RODEO is most likely the Japanese-market 4WD TF (Japan used Rodeo for 4WD TFs, https://en.wikipedia.org/wiki/Isuzu_Faster), which the UK register files as ISUZU PICK-UP 2001-2006; RODEO cannot leave its line without breaking the RDW TFS 77 RODEO link, and a 2002 RODEO still reaches the UK RODEO 2003 builds within a year. WIZARD, MU, COMO, FARGO, FILLY and ASKA moved from own to unknown (see the unknown note). The NZ 2001 RODEO's identity was not confirmed on a register or maker page."
+  },
+  "lines": [
+    {
+      "line": "BIGHORN",
+      "patterns": [
+        "^BIG ?HORN( |$)"
+      ],
+      "note": "UK files BIGHORN descriptions (BIGHORN LWB DIESEL AUTO, BIGHORN SWB DIESEL AUTO) under BIGHORN, 2002-2005."
+    },
+    {
+      "line": "D MAX",
+      "patterns": [
+        "^D ?MAX( |$)",
+        "^TF[RS] [0-9]+ D ?MAX( |$)"
+      ],
+      "note": "UK files every D-Max version (D MAX BLADE, D MAX UTAH, D MAX YUKON, D MAX EIGER, D MAX V CROSS) under D MAX, and V-Cross also under D MAX V CROSS. The EU register's D MAX N57/N60 and RDW's D MAX XL VETH start with D MAX; RDW's TFR 86 D MAX and TFS 85/86 D MAX are the D-Max trade name behind Isuzu's TF chassis code."
+    },
+    {
+      "line": "PICK UP",
+      "patterns": [
+        "^PICK ?UP( |$)"
+      ],
+      "note": "UK files PICK UP 4X2 TD LWB etc. under PICK UP, 2001-2008."
+    },
+    {
+      "line": "PIAZZA",
+      "patterns": [
+        "^PIAZZA( |$)"
+      ]
+    },
+    {
+      "line": "RODEO",
+      "patterns": [
+        "^RODEO( |$)",
+        "^TFS 77 RODEO( |$)"
+      ],
+      "exclude": [
+        "RODEO AMIGO"
+      ],
+      "note": "UK files the Rodeo pickup (RODEO 2 5TD LWB D CAB 2WD) under RODEO, 2003-2013. RDW's TFS 77 RODEO 4X4 is the Rodeo trade name behind Isuzu's TF chassis code. The US Rodeo is an SUV that shares only the name; its rows match the UK name by spelling alone."
+    },
+    {
+      "line": "TROOPER",
+      "patterns": [
+        "^TROOPER( |$)"
+      ],
+      "note": "UK files every Trooper version (TROOPER CITATION DT LWB, TROOPER 3 1 DIESEL TURBO) under TROOPER, 2000-2013."
+    }
+  ],
+  "own": {
+    "names": [
+      "MU 7",
+      "MU X",
+      "ASCENDER",
+      "AXIOM",
+      "HOMBRE",
+      "I 280",
+      "I 290",
+      "I 350",
+      "I 370",
+      "VEHICROSS",
+      "RODEO AMIGO"
+    ],
+    "patterns": [],
+    "note": "Names the UK register does not hold under any Isuzu generic from 2002, and that were not sold in the UK as another make's car: the Thai MU-7 and the MU-X (the UK MU generic holds only 1991-1997 builds; they share only the word MU); US-only models (Ascender, Axiom, Hombre, i-Series pickups, Rodeo Amigo, VehiCROSS). Their US sister cars (GMC Envoy/Chevrolet TrailBlazer, Chevrolet S-10, Chevrolet Colorado/GMC Canyon) have no UK DfT generic either (searched the cached VEH0124 files)."
+  },
+  "unknown": {
+    "names": [
+      "CREW CAB",
+      "KB",
+      "INVADER",
+      "JOURNEY",
+      "JUSTON",
+      "GIGA",
+      "FORWARD",
+      "ELF",
+      "N A",
+      "NON RENSEIGNE",
+      "SERIE N",
+      "BTF",
+      "ATFR",
+      "ATFS",
+      "FR",
+      "NP",
+      "F6",
+      "F7",
+      "MU",
+      "WIZARD",
+      "COMO",
+      "FARGO",
+      "FILLY",
+      "ASKA"
+    ],
+    "patterns": [
+      "^[A-Z]{0,2} ?SERIES( |$)",
+      "^C E SERIES( |$)",
+      "^[CEFN][A-Z]{1,2}[0-9]*[A-Z]?( |$)",
+      "^[CEFN][A-Z]{1,2} [0-9]+( |$)",
+      "^N[0-9A-Z]+ ",
+      "^[LMN][0-9]+[A-Z]?( |$)",
+      "^T[678]F( |$)"
+    ],
+    "note": "Isuzu's light, medium and heavy trucks and buses (N, F, C/E, Elf, Forward, Giga, Journey, NKR/NPR/NQR, M21/M27, L35, N35): the UK register files Isuzu trucks under the separate make ISUZU TRUCKS (FORWARD, GRAFTER, NKR, NPR, NQR) or as MODEL MISSING, not under any ISUZU generic, so they cannot answer absent. Also bare words (CREW CAB, N A, NON RENSEIGNE), EU type codes (ATFR, ATFS, BTF), the South African KB and Malaysia's INVADER, which the reviewer could not tie to one line with a maker page. Skeptic pass 2026-12-03 moved six names here from own because the same car was on UK roads under another make, which a line cannot link: WIZARD and the 1998-2004 MU are the Isuzu UE that the UK sold as the Vauxhall Frontera and Frontera Sport (https://en.wikipedia.org/wiki/Isuzu_Wizard; UK DfT holds VAUXHALL FRONTERA); COMO is the Nissan Caravan E25/NV350 and FARGO the rebadged E24 Homy (https://en.wikipedia.org/wiki/Nissan_Caravan), both sold as the Nissan Urvan, and UK DfT holds NISSAN URVAN builds of 2002, 2007 and 2010; FILLY (Fargo Filly) was not identified; ASKA 2001 is a rebadged Japanese Honda Accord, and UK DfT files every Accord under HONDA ACCORD."
+  }
+}

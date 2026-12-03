@@ -1,0 +1,166 @@
+{
+  "make": "SKODA",
+  "review": {
+    "state": "reviewed",
+    "reviewedAt": "2026-12-03",
+    "years": [
+      2000,
+      2026
+    ],
+    "note": "Lines are the UK DfT VEH0124 generic models (FABIA, OCTAVIA, SUPERB, KAMIQ, KAROQ, KODIAQ, SCALA, RAPID, CITIGO, ENYAQ, ELROQ EDITION, ROOMSTER, YETI, FELICIA and the oddly dated classic generics 105, 120, COMBI, FAVORIT, MB, S100, S110). A name that starts with a generic is that line (body and trim words: COMBI, SE L, VRS, SCOUT, LAURIN KLEMENT); every Elroq is ELROQ EDITION, the UK's only Elroq generic; RAPIDE is the UK's RAPID E. Read with `pnpm run market-lines show SKODA`: the names that answer absent in GB are KUSHAQ and SLAVIA (India-only models, no UK filing under any Skoda generic) and RAPID 2021 (an RDW row; the UK register holds no Rapid made after 2019, when it was replaced by the Scala). Rally cars (FABIA R5, FABIA RS RALLY2), EPIQ (sold in the UK from 2026, after the register's last year), PRAKTIK, ELROC 50, the 1980s RAPID COUPE 136 G and bare 130/136 answer unknown. Not verified: whether PRAKTIK (Roomster-based van) was sold in the UK under ROOMSTER; and the MY answers rest on the JPJ import holding no SKODA make at all, which was not checked against Skoda Malaysia sales."
+  },
+  "lines": [
+    {
+      "line": "105",
+      "patterns": [
+        "^105( |$)"
+      ]
+    },
+    {
+      "line": "120",
+      "patterns": [
+        "^120( |$)"
+      ]
+    },
+    {
+      "line": "CITIGO",
+      "patterns": [
+        "^CITIGO( |$)"
+      ]
+    },
+    {
+      "line": "COMBI",
+      "patterns": [
+        "^COMBI$"
+      ]
+    },
+    {
+      "line": "ELROQ EDITION",
+      "patterns": [
+        "^ELROQ( |$)"
+      ],
+      "note": "UK files every Elroq under the generic ELROQ EDITION (ELROQ EDITION, ELROQ SE, ELROQ SE L)."
+    },
+    {
+      "line": "ENYAQ",
+      "patterns": [
+        "^ENYAQ( |$)"
+      ]
+    },
+    {
+      "line": "FABIA",
+      "patterns": [
+        "^FABIA( |$)"
+      ],
+      "note": "FABIA COMBI is the Fabia estate; the rally cars FABIA R5 and FABIA RS RALLY2 are not linked (in unknown)."
+    },
+    {
+      "line": "FAVORIT",
+      "patterns": [
+        "^FAVORIT( |$)"
+      ]
+    },
+    {
+      "line": "FELICIA",
+      "patterns": [
+        "^FELICIA( |$)"
+      ],
+      "note": "UK files the Felicia pick-up under FELICIA (FELICIA PICK UP 1 3)."
+    },
+    {
+      "line": "KAMIQ",
+      "patterns": [
+        "^KAMIQ( |$)"
+      ]
+    },
+    {
+      "line": "KAROQ",
+      "patterns": [
+        "^KAROQ( |$)"
+      ]
+    },
+    {
+      "line": "KODIAQ",
+      "patterns": [
+        "^KODIAQ( |$)"
+      ]
+    },
+    {
+      "line": "MB",
+      "patterns": [
+        "^MB$"
+      ]
+    },
+    {
+      "line": "OCTAVIA",
+      "patterns": [
+        "^OCTAVIA( |$)"
+      ]
+    },
+    {
+      "line": "RAPID",
+      "patterns": [
+        "^RAPIDE?( |$)"
+      ],
+      "note": "UK files RAPID E TDI and the Rapid Spaceback under RAPID; the 1980s RAPID COUPE 136 G is not linked (in unknown)."
+    },
+    {
+      "line": "ROOMSTER",
+      "patterns": [
+        "^ROOMSTER( |$)"
+      ]
+    },
+    {
+      "line": "S100",
+      "patterns": [
+        "^S100( |L|$)"
+      ]
+    },
+    {
+      "line": "S110",
+      "patterns": [
+        "^S110( |L|$)"
+      ]
+    },
+    {
+      "line": "SCALA",
+      "patterns": [
+        "^SCALA( |$)"
+      ]
+    },
+    {
+      "line": "SUPERB",
+      "patterns": [
+        "^SUPERB( |$)"
+      ]
+    },
+    {
+      "line": "YETI",
+      "patterns": [
+        "^YETI( |$)"
+      ]
+    }
+  ],
+  "own": {
+    "names": [
+      "KUSHAQ",
+      "SLAVIA"
+    ],
+    "patterns": [],
+    "note": "KUSHAQ and SLAVIA are India-market models (india and manufacturer sources only; the UK register holds neither name under any Skoda generic)."
+  },
+  "unknown": {
+    "names": [
+      "FABIA R5",
+      "FABIA RS RALLY2",
+      "PRAKTIK",
+      "ELROC 50",
+      "RAPID COUPE 136 G",
+      "130",
+      "136",
+      "EPIQ"
+    ],
+    "patterns": [],
+    "note": "FABIA R5 and FABIA RS RALLY2 are rally cars; PRAKTIK (the Roomster-based van, RDW and EU only) is not in the UK register under that name and no maker page was checked; ELROC 50 is an RDW spelling not linked on a shared word; RAPID COUPE 136 G is the 1980s Rapid, not the 2012 Rapid. 130 and 136 are bare numbers (pre-2000 Skoda 130/136 rows), not linked. EPIQ is a 2026 model on sale in the UK (https://www.skoda.co.uk/news/details/skoda-confirms-uk-pricing-and-specification-for-new-all-electric-epiq), after the UK register's last year (2025); it is not own, since the UK register will hold it once a 2026 year is published."
+  }
+}
