@@ -14,7 +14,7 @@ Compared with 2.104.0:
 
 Models with added rows:
 
-- TOYOTA: HiLux Extra Cab Cab Chassis (2017), HiLux Extra Cab Pick-Up (2017)
+- TOYOTA: HiLux Extra Cab Chassis (2017), HiLux Extra Cab Pick-Up (2017)
 
 ## 2.104.0 (2026-12-03)
 
