@@ -63,6 +63,13 @@ Every record must be traceable to a public dataset or a manufacturer source; see
   a generation or a market the source does not state.
 - Factual product names only: no copied text, no images.
 
+## Market line linkage
+
+Which catalog names are one model line (so that `BMW 320i` is listed in GB through the UK's `3 SERIES`) is reviewed
+data, one file per make in `data/evidence/market-lines/`, and reviewed offers for markets without a register are in
+`data/evidence/market-offers.json`. A run reviews one make and ends in one small pull request: follow
+[docs/market-lines.md](docs/market-lines.md) (`pnpm run market-lines queue | show | propose | adopt | check | measure`).
+
 ## Shipping a batch
 
 1. Add the data with its evidence, then rebuild: `pnpm run build:data`.
@@ -76,7 +83,7 @@ Every record must be traceable to a public dataset or a manufacturer source; see
 
    ```bash
    pnpm install --frozen-lockfile --prefer-offline
-   pnpm run build:data && git diff --exit-code -- data/compact.json src/data.ts src/identity-data.ts
+   pnpm run build:data && git diff --exit-code -- data/compact.json src/data.ts src/identity-data.ts src/market-data.ts
    pnpm run check:compatibility <prior-release-ref>   # for example v2.51.0
    pnpm run replay
    pnpm test

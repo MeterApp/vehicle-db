@@ -1,0 +1,89 @@
+{
+  "make": "LAND ROVER",
+  "review": {
+    "state": "reviewed",
+    "reviewedAt": "2026-12-02",
+    "years": [
+      2000,
+      2027
+    ],
+    "note": "Lines are the UK DfT VEH0124 generic models: DEFENDER, DISCOVERY (which holds the Discovery Sport), FREELANDER, RANGE ROVER, RANGE ROVER SPORT, RANGE ROVER EVOQUE and RANGE ROVER VELAR. Registers shorten the Range Rover names (Evoque, Velar, R ROVER SPORT, RR SPORT); the patterns take every spelling. Range Rover rows that a register files under a make RANGE ROVER are a different catalog make and are not reviewed here."
+  },
+  "lines": [
+    {
+      "line": "DEFENDER",
+      "patterns": [
+        "^(LAND ROVER |LANDROVER |NEW )?DEFENDER( |$)",
+        "^(90|110|127|130)$",
+        "^LANDROVER (90|110|130)( |$)",
+        "^LD 130"
+      ],
+      "note": "UK files the Defender 90, 110 and 130 under DEFENDER and the pre-1990 Ninety and One Ten under 90 and 110 as well."
+    },
+    {
+      "line": "DISCOVERY",
+      "patterns": [
+        "^(LAND ROVER |LANDROVER |NEW )?DISCO(VERY|VRY|Y)?( |$)",
+        "^LR[34]( |$)",
+        "^DISCOVERY[0-9]"
+      ],
+      "note": "UK files the Discovery Sport under DISCOVERY (DISCO Y SPORT...), and in 2025 a Discovery edition under a generic of its own. LR3 and LR4 are the US names of the Discovery 3 and 4."
+    },
+    {
+      "line": "FREELANDER",
+      "patterns": [
+        "^(LAND ROVER |LANDROVER |NEW )?FREEL( |ANDER|DER)",
+        "^LR2( |$)"
+      ],
+      "note": "LR2 is the US name of the Freelander 2."
+    },
+    {
+      "line": "RANGE ROVER",
+      "patterns": [
+        "^(LAND ROVER |LANDROVER |NEW )?(RANGE ROVER|R ROVER|RANGEROVER|RROVER|RANGE)( |$)"
+      ],
+      "exclude": [
+        "(SPORT|EVOQUE|EVQ|VELAR)( |$)"
+      ]
+    },
+    {
+      "line": "RANGE ROVER SPORT",
+      "patterns": [
+        "^(LAND ROVER |LANDROVER |NEW )?(RANGE ROVER|R ROVER|RR|RROVER) SPORT( |$)",
+        "^RANGE ROVER SPORT"
+      ]
+    },
+    {
+      "line": "RANGE ROVER EVOQUE",
+      "patterns": [
+        "^(LAND ROVER |LANDROVER |NEW )?((RANGE ROVER|R ROVER|R R|RR|RROVER) )?(EVOQUE|EVQ)( |$)"
+      ],
+      "note": "Registers call it Evoque or Range Rover Evoque; the UK files it under RANGE ROVER EVOQUE (R R EVOQUE...)."
+    },
+    {
+      "line": "RANGE ROVER VELAR",
+      "patterns": [
+        "^(LAND ROVER |LANDROVER |NEW )?((RANGE ROVER|R ROVER|RR) )?VELAR( |$)"
+      ]
+    }
+  ],
+  "own": {
+    "names": [
+      "109",
+      "88",
+      "SERIES III"
+    ],
+    "note": "The Series models (88, 109, Series III) the UK holds under their own names."
+  },
+  "unknown": {
+    "names": [
+      "LA",
+      "LAND CRUISER",
+      "LANDROVER",
+      "LD",
+      "LD4LTD",
+      "LT"
+    ],
+    "note": "Abbreviations of the Dutch register that name no line (LA, LD, LT), the make alone, and a Toyota name filed under Land Rover in Malaysia."
+  }
+}

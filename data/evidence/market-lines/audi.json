@@ -1,0 +1,299 @@
+{
+  "make": "AUDI",
+  "review": {
+    "state": "reviewed",
+    "reviewedAt": "2026-12-02",
+    "years": [
+      2000,
+      2027
+    ],
+    "note": "Lines are the UK DfT VEH0124 generic models (A3, S3, RS3, Q5, SQ5, TT, E-TRON), which hold every version and body (A3 SPORTBACK, A4 AVANT, Q4 E-TRON SPORT). A model name with or without a space (RS 3, RS3; Q 5) and with its body, trim and engine words is its generic. S and RS models are their own lines, as in the UK register; the A6 allroad is A6 except the 2000-2011 ALLROAD generic. Chassis codes the Dutch register uses (8P, 4F...) are the model they code. Read with `pnpm run market-lines show AUDI`: no name answers absent in GB from 2000."
+  },
+  "lines": [
+    {
+      "line": "A1",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?A ?1L?( |$)"
+      ]
+    },
+    {
+      "line": "A2",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?A ?2L?( |$)"
+      ],
+      "names": [
+        "8Z"
+      ],
+      "note": "Platform codes the Dutch register files: 8Z."
+    },
+    {
+      "line": "A3",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?A ?3L?( |$)"
+      ],
+      "names": [
+        "8L",
+        "8P",
+        "A3SLINE S ED",
+        "A3SLINE SP ED TDI168 QUAT"
+      ],
+      "note": "Platform codes the Dutch register files: 8L, 8P."
+    },
+    {
+      "line": "A4",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?A ?4L?( |$)"
+      ],
+      "names": [
+        "8E",
+        "8H"
+      ],
+      "note": "Platform codes the Dutch register files: 8E, 8H."
+    },
+    {
+      "line": "A5",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?A ?5L?( |$)"
+      ]
+    },
+    {
+      "line": "A6",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?A ?6L?( |$)"
+      ],
+      "names": [
+        "4B",
+        "4F"
+      ],
+      "note": "Platform codes the Dutch register files: 4B, 4F."
+    },
+    {
+      "line": "A7",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?A ?7L?( |$)"
+      ]
+    },
+    {
+      "line": "A8",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?A ?8L?( |$)"
+      ],
+      "names": [
+        "4E"
+      ],
+      "note": "Platform codes the Dutch register files: 4E."
+    },
+    {
+      "line": "S1",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?S ?1( |$)"
+      ]
+    },
+    {
+      "line": "S3",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?S ?3( |$)"
+      ]
+    },
+    {
+      "line": "S4",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?S ?4( |$)"
+      ]
+    },
+    {
+      "line": "S5",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?S ?5( |$)"
+      ]
+    },
+    {
+      "line": "S6",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?S ?6( |$)"
+      ]
+    },
+    {
+      "line": "S7",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?S ?7( |$)"
+      ]
+    },
+    {
+      "line": "S8",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?S ?8( |$)"
+      ]
+    },
+    {
+      "line": "RS2",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?RS ?2( |$)"
+      ]
+    },
+    {
+      "line": "RS3",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?RS ?3( |$)"
+      ]
+    },
+    {
+      "line": "RS4",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?RS ?4( |$)"
+      ]
+    },
+    {
+      "line": "RS5",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?RS ?5( |$)"
+      ]
+    },
+    {
+      "line": "RS6",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?RS ?6( |$)"
+      ]
+    },
+    {
+      "line": "RS7",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?RS ?7( |$)"
+      ]
+    },
+    {
+      "line": "Q2",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?Q ?2( |$)"
+      ]
+    },
+    {
+      "line": "Q3",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?Q ?3( |$)"
+      ]
+    },
+    {
+      "line": "Q4",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?Q ?4( |$)"
+      ]
+    },
+    {
+      "line": "Q5",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?Q ?5( |$)"
+      ]
+    },
+    {
+      "line": "Q6",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?Q ?6( |$)"
+      ]
+    },
+    {
+      "line": "Q7",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?Q ?7( |$)"
+      ]
+    },
+    {
+      "line": "Q8",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?Q ?8( |$)"
+      ]
+    },
+    {
+      "line": "SQ2",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?SQ ?2( |$)"
+      ]
+    },
+    {
+      "line": "SQ5",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?SQ ?5( |$)"
+      ]
+    },
+    {
+      "line": "SQ6",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?SQ ?6( |$)"
+      ]
+    },
+    {
+      "line": "SQ7",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?SQ ?7( |$)"
+      ]
+    },
+    {
+      "line": "SQ8",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?SQ ?8( |$)"
+      ]
+    },
+    {
+      "line": "RSQ3",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?RS ?Q ?3( |$)"
+      ]
+    },
+    {
+      "line": "RSQ8",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?RS ?Q ?8( |$)"
+      ]
+    },
+    {
+      "line": "TT",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?TT( |$)",
+        "^([0-9][A-Z] )?(AUDI )?TTS( |$)",
+        "^([0-9][A-Z] )?(AUDI )?TT ?RS( |$)"
+      ],
+      "names": [
+        "8N",
+        "TTSLINE SP ED"
+      ],
+      "note": "UK files the TTS and TT RS under TT as well as under generics of their own (TTS, TTRS): one line. 8N is the first TT's platform code."
+    },
+    {
+      "line": "R8",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?R8( |$)"
+      ]
+    },
+    {
+      "line": "E TRON",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?E ?TRON( |$)",
+        "^([0-9][A-Z] )?(AUDI )?(RS |S )?E ?TRON GT( |$)"
+      ],
+      "note": "UK files the e-tron SUV and Sportback and the e-tron GT, S e-tron GT and RS e-tron GT under one generic E-TRON (from 2024 also S E-TRON GT LAUNCH ED QUATTRO); the Q8 e-tron is Q8."
+    },
+    {
+      "line": "ALLROAD",
+      "patterns": [
+        "^([0-9][A-Z] )?(AUDI )?ALLROAD( |$)"
+      ],
+      "note": "The A6 allroad quattro of 2000-2011, which the UK files under a generic ALLROAD."
+    }
+  ],
+  "own": {
+    "patterns": [
+      "^(100|200|50|60|70|80|90|V8|C|COUPE|CABRIOLET|QUATTRO|AVANT|SUPER 90|Q9|SQ9)( |$)"
+    ],
+    "note": "Older models the UK files under their own names (80, 100, 200, V8, Coupe, Cabriolet, quattro). Also the 2027 Q9 and SQ9 (after the register's last year)."
+  },
+  "unknown": {
+    "names": [
+      "RS",
+      "HYBRID",
+      "CABRIO",
+      "B5",
+      "8G AUDI CABRIO"
+    ],
+    "note": "Words that name no single line (RS, HYBRID, CABRIO) and platform codes shared by several models (B5)."
+  }
+}

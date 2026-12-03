@@ -57,7 +57,8 @@ test("lists what a release added, removed and changed", () => {
   expect(diff.counts).toEqual({
     catalogRowsAdded: 3, catalogRowsRemoved: 1, modelIdsChanged: 1, makesAdded: 1, modelsAdded: 2,
     identitiesAdded: 1, identitiesChanged: 1, identitiesRemoved: 1, catalogLinksAdded: 1, catalogLinksRemoved: 1,
-    aliasesAdded: 1, aliasesRemoved: 1, makeAliasesAdded: 1, makeAliasesRemoved: 0, evidenceAdded: 1, evidenceRemoved: 0, visualRulesAdded: 0, visualRulesRemoved: 0, requestRefs: 3,
+    aliasesAdded: 1, aliasesRemoved: 1, makeAliasesAdded: 1, makeAliasesRemoved: 0, evidenceAdded: 1, evidenceRemoved: 0, visualRulesAdded: 0, visualRulesRemoved: 0,
+    marketMakesReviewed: 0, marketMakesUnreviewed: 0, marketOffersAdded: 0, marketOffersRemoved: 0, requestRefs: 3,
   });
 });
 
@@ -108,4 +109,14 @@ test("counts allow/deny rules between visual identities and lists them in the ch
   expect(renderChangelogSection(scoped, "2026-11-12")).toContain("- Appearance rules: 2 allow/deny rules added, 0 removed.");
   const unchanged = buildReleaseDiff({ version: "1.0.0", catalog, graph }, { version: "1.1.0", catalog, graph }, { generatedAt: "2026-11-12T00:00:00.000Z" });
   expect(renderChangelogSection(unchanged, "2026-11-12")).not.toContain("Appearance rules");
+});
+
+test("reports makes whose market lines were reviewed and reviewed offers, only when a release touches them", () => {
+  const catalog = { makes: [], modelNames: [], models: [] };
+  const before = { version: "1.0.0", catalog, markets: { reviewedMakes: ["BMW"], offers: [] } } as unknown as ReleaseSide;
+  const diff = buildReleaseDiff(before, { ...before, version: "1.1.0", markets: { reviewedMakes: ["BMW", "KIA"], offers: ["ram-1500-au"] } }, { generatedAt: "2026-12-02T00:00:00.000Z" });
+  expect(diff.markets).toEqual({ reviewedMakes: { added: ["KIA"], removed: [] }, offers: { added: ["ram-1500-au"], removed: [] } });
+  expect(diff.counts).toMatchObject({ marketMakesReviewed: 1, marketOffersAdded: 1 });
+  expect(renderChangelogSection(diff, "2026-12-02")).toContain("- Markets: line linkage reviewed for 1 make (KIA), 0 withdrawn; 1 reviewed offer added, 0 removed.");
+  expect(renderChangelogSection(buildReleaseDiff(before, { ...before, version: "1.1.0" }, { generatedAt: "2026-12-02T00:00:00.000Z" }), "2026-12-02")).not.toContain("Markets");
 });

@@ -23,8 +23,9 @@ import { searchVehicles } from "@meterapp/vehicle-db/search";
 import { resolveVehicle, getVisualCompatibilityRules } from "@meterapp/vehicle-db/resolve";
 import { normalizeIdentityText, evaluateVisualCompatibility } from "@meterapp/vehicle-db/identity";
 import { getAppearancePackages } from "@meterapp/vehicle-db/packages";
+import { getRowMarkets, isOfferedIn, getMarketCoverage } from "@meterapp/vehicle-db/markets";
 const require = createRequire(import.meta.url);
-for (const subpath of ["", "/search", "/resolve", "/identity", "/packages", "/package.json"]) assert.ok(Object.keys(require("@meterapp/vehicle-db" + subpath)).length);
+for (const subpath of ["", "/search", "/resolve", "/identity", "/packages", "/markets", "/package.json"]) assert.ok(Object.keys(require("@meterapp/vehicle-db" + subpath)).length);
 assert.equal(require("@meterapp/vehicle-db/package.json").version, ${JSON.stringify(manifest.version)});
 globalThis.fetch = () => { throw new Error("Offline catalog must never use the network"); };
 const toyota = getMakes({ year: 2024 }).find(make => make.makeName.toLowerCase() === "toyota");
@@ -49,6 +50,14 @@ const lexus = getMakes({ year: 2022 }).find(make => make.makeName.toLowerCase() 
 const is = getModels({ year: 2022, makeId: lexus.makeId }).find(model => model.modelName === "IS");
 assert.deepEqual(getAppearancePackages({ makeId: lexus.makeId, modelId: is.modelId, year: 2022, market: "US" }).map(p => p.slug), ["f-sport"]);
 assert.deepEqual(getAppearancePackages({ makeId: lexus.makeId, modelId: is.modelId, year: 2022 }), []);
+// Market answers: a reviewed make's line is listed through the register's family label, a non-UK line is absent.
+const bmw = getMakes().find(make => make.makeName === "BMW");
+const bmw320i = getModels({ year: 2020, makeId: bmw.makeId }).find(model => model.modelName === "320I");
+assert.equal(isOfferedIn({ makeId: bmw.makeId, modelId: bmw320i.modelId, year: 2020, market: "GB" }), "listed");
+const tacoma = getModels({ year: 2022, makeId: toyota.makeId }).find(model => model.modelName.toUpperCase() === "TACOMA");
+assert.equal(getRowMarkets({ makeId: toyota.makeId, modelId: tacoma.modelId, year: 2022, markets: ["GB"] })[0].answer, "absent");
+assert.ok(getMarketCoverage().reviewedMakes.length >= 13);
+assert.equal(resolveVehicle("2024 Tesla Cybertruck", { market: "AU" }).marketEvidence, "unscoped");
 `);
   run(process.execPath, [join(work, "consumer.mjs")]);
   const types = `
@@ -57,6 +66,10 @@ import { searchVehicles } from "@meterapp/vehicle-db/search";
 import { resolveVehicle, getVisualCompatibilityRules } from "@meterapp/vehicle-db/resolve";
 import { normalizeIdentityText, evaluateVisualCompatibility, type VisualCompatibility } from "@meterapp/vehicle-db/identity";
 import { getAppearancePackages, type AppearancePackage, type ExteriorDifference } from "@meterapp/vehicle-db/packages";
+import { getRowMarkets, type MarketAnswer, type RowMarketAnswer } from "@meterapp/vehicle-db/markets";
+const marketAnswers: RowMarketAnswer[] | null = getRowMarkets({ makeId: 452, modelId: 1, year: 2020 });
+const marketAnswer: MarketAnswer | undefined = marketAnswers?.[0]?.answer;
+void marketAnswer;
 const packages: AppearancePackage[] = getAppearancePackages({ makeId: 515, modelId: 2184, year: 2022, market: "US" });
 const parts: ExteriorDifference[] = packages.flatMap(p => p.exteriorDifferences);
 void parts;

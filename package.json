@@ -1,6 +1,6 @@
 {
   "name": "@meterapp/vehicle-db",
-  "version": "2.101.0",
+  "version": "2.102.0",
   "description": "Offline international database of car, motorcycle, truck and bus makes, models and years (1990-2027, plus individually reviewed earlier vehicles) for vehicle pickers, autocomplete and validation, with transparent car images for every entry through carimage.dev",
   "repository": {
     "type": "git",
@@ -38,6 +38,11 @@
       "types": "./dist/packages.d.ts",
       "require": "./dist/packages.js",
       "default": "./dist/packages.js"
+    },
+    "./markets": {
+      "types": "./dist/markets.d.ts",
+      "require": "./dist/markets.js",
+      "default": "./dist/markets.js"
     }
   },
   "typesVersions": {
@@ -53,6 +58,9 @@
       ],
       "packages": [
         "dist/packages.d.ts"
+      ],
+      "markets": [
+        "dist/markets.d.ts"
       ]
     }
   },
@@ -62,7 +70,7 @@
   ],
   "scripts": {
     "build:db": "pnpm run build:data",
-    "build:data": "tsx scripts/build-db.ts && tsx scripts/build-identities.ts",
+    "build:data": "tsx scripts/build-db.ts && tsx scripts/build-identities.ts && tsx scripts/market-lines.ts build",
     "refresh:nhtsa": "tsx scripts/import-nhtsa.ts",
     "refresh:uk-dft": "tsx scripts/import-uk-dft.ts",
     "refresh:nzta-asia-pacific": "tsx scripts/import-nzta-asia-pacific.ts",
@@ -88,7 +96,9 @@
     "refresh:manufacturer-catalogs": "tsx scripts/import-manufacturer-catalogs.ts",
     "refresh:india": "tsx scripts/import-indian-catalogs.ts",
     "refresh:india-history": "tsx scripts/import-indian-history.ts",
-    "deps:install": "pnpm install --frozen-lockfile --prefer-offline"
+    "deps:install": "pnpm install --frozen-lockfile --prefer-offline",
+    "build:markets": "tsx scripts/market-lines.ts build",
+    "market-lines": "tsx scripts/market-lines.ts"
   },
   "keywords": [
     "nhtsa",

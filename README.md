@@ -267,6 +267,32 @@ In the graph a package is a `specification` identity whose `specification.trim` 
 | Lexus LX 600 F SPORT | LX, LX 600 | 2022 (model year) | US | grille, wheels | Lexus 2022 LX 600 press release |
 | Lexus LX 600 F SPORT | LX, LX 600 | 2026 (catalog year) | VN | grille, wheels | Lexus Vietnam LX 600 F SPORT page |
 
+## Where a vehicle was on the road (markets)
+
+`@meterapp/vehicle-db/markets` answers, per market (ISO 3166-1 alpha-2), whether a catalog row was on the road there, without name guessing by the caller:
+
+```typescript
+import { getRowMarkets, isOfferedIn, getMarketCoverage } from "@meterapp/vehicle-db/markets";
+
+isOfferedIn({ makeId, modelId, year: 2020, market: "GB" }); // "listed" | "absent" | "unknown"
+getRowMarkets({ makeId, modelId, year: 2020, markets: ["GB", "AU"] });
+// [{ market: "AU", answer: "unknown", evidence: [] },
+//  { market: "GB", answer: "listed", evidence: ["uk-dft-vehicle-licensing"], via: "line" }]   // BMW 320i
+getMarketCoverage(); // reviewed makes, the registers that can answer absent, reviewed offers
+```
+
+- **`listed`**: a source of that market holds the row's name (spaces and punctuation ignored) or another name of its model **line**, within a year either way; or a reviewed row, a market-scoped identity or a reviewed offer names the market. `via` says whether the row's own name or only its line was found.
+- **`absent`**: the make's line linkage is reviewed, and a register complete for that market, vehicle type and year holds no name of the line. A year after a register's last is `unknown`.
+- **`unknown`**: anything else. A make whose lines are not reviewed never answers `absent`.
+
+Registers name the same car differently: the UK register files `BMW 320i`, `330i` and `M340i` under `3 SERIES`, `GLA 180` under `GLA CLASS`, the Evoque under `RANGE ROVER EVOQUE`. Line linkage is reviewed data, one file per make in `data/evidence/market-lines/`, built from the UK register's own model descriptions beside each family label. The first reviewed makes are BMW, Mercedes-Benz, Audi, Toyota, Lexus, Land Rover, Volkswagen, Ford, Chevrolet, Nissan, Kia, Hyundai and Honda (about a third of car, MPV and truck rows since 2015); the rest are backfilled one make per run ([runbook](docs/market-lines.md)).
+
+`getDataSources()` says which market each source proves (`markets`), whether markets are per row (`rowMarkets`, the reviewed manufacturer sources) and where it is complete (`complete`): the UK DfT register for GB (manufacture years 2000–2025), vPIC for US (2000 on), RDW for NL (2005 on) and Malaysia JPJ for MY (2016 on), for cars, trucks and MPVs. New Zealand's register (Asian-origin vehicles only), the Indian and Brazilian catalogs and FuelEconomy.gov prove presence only; the EU register keeps no country per row and proves no single market. Registered is not sold new: a register lists personal imports, so the UK's 4-Runners make the 4Runner `listed` in GB.
+
+Markets without a register (Australia, Japan, South Africa, Ireland...) are covered by reviewed offers in `data/evidence/market-offers.json`, verified on the seller's own pages: the Ram 1500, 2500 and 3500 in Australia and New Zealand, the Silverado 1500 and HD in Australia, the F-150 and Tundra in Australia, the GMC Yukon in Australia and New Zealand, and Alpina in Great Britain.
+
+`resolveVehicle(query, { market })` now says what a `MATCHED` rests on: `marketEvidence: "scoped"` when a reviewed row or an identity scoped to that market matched, `"unscoped"` when only identities with no market scope did (the Tesla Cybertruck matches under any market).
+
 ## API
 
 ### `getDataSources(): DataSource[]`
@@ -288,6 +314,9 @@ interface DataSource {
   yearTo: number;
   makeCount: number;
   modelCount: number;
+  markets: string[];          // ISO 3166-1 alpha-2 markets a row of this source proves presence in
+  rowMarkets?: boolean;       // the market is recorded per row (reviewed manufacturer sources)
+  complete?: { yearFrom: number; yearTo: number; vehicleTypeIds: number[] }; // absence means not on the road there
 }
 ```
 

@@ -24,6 +24,18 @@ export interface DataSource {
   yearTo: number;
   makeCount: number;
   modelCount: number;
+  /**
+   * ISO 3166-1 alpha-2 markets a row of this source proves presence in. Empty when the source names no single
+   * country (the EU-wide register) or records the market per row (`rowMarkets`).
+   */
+  markets: string[];
+  /** The market is recorded per row (reviewed manufacturer sources); see `@meterapp/vehicle-db/markets`. */
+  rowMarkets?: boolean;
+  /**
+   * Present when the source holds every make and model of its markets in these years and vehicle types, so a
+   * model line it does not hold was not on the road there (used only for makes with reviewed line linkage).
+   */
+  complete?: { yearFrom: number; yearTo: number; vehicleTypeIds: number[] };
 }
 
 export interface Make {
@@ -131,6 +143,11 @@ export function getDataSources(): DataSource[] {
     yearTo: source.year_to,
     makeCount: source.make_count,
     modelCount: source.model_count,
+    markets: [...source.markets],
+    ...(source.row_markets ? { rowMarkets: true } : {}),
+    ...(source.complete_from !== undefined
+      ? { complete: { yearFrom: source.complete_from, yearTo: source.complete_to!, vehicleTypeIds: [...source.complete_vehicle_type_ids!] } }
+      : {}),
   }));
 }
 

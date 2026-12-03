@@ -1,0 +1,492 @@
+{
+  "make": "FORD",
+  "review": {
+    "state": "reviewed",
+    "reviewedAt": "2026-12-02",
+    "years": [
+      2000,
+      2027
+    ],
+    "note": "Lines are the UK DfT VEH0124 generic models (FIESTA, FOCUS, KUGA, RANGER, TRANSIT...). A name that starts with a generic, spaces ignored (C MAX, CMAX), is that line; the Tourneo Connect, Courier and Custom are one TOURNEO line, as the UK also files them under TOURNEO; the Transit Connect, Courier and Custom are lines of their own, the Mach-E is not the Mustang, the Shelby GT500 is. The UK holds personally imported F-150s under F150, so the F-150 answers listed in GB in those years. Read with `pnpm run market-lines show FORD`: the names that answer absent in GB are US, Australian, Brazilian and Asian models and the US Explorer, Edge and Maverick in years the UK register holds none."
+  },
+  "lines": [
+    {
+      "line": "ANGLIA",
+      "patterns": [
+        "^(FORD )?ANGLIA( |$)"
+      ]
+    },
+    {
+      "line": "B MAX",
+      "patterns": [
+        "^(FORD )?B ?MAX( |$)"
+      ]
+    },
+    {
+      "line": "C MAX",
+      "patterns": [
+        "^(FORD )?C ?MAX( |$)"
+      ]
+    },
+    {
+      "line": "CAPRI",
+      "patterns": [
+        "^(FORD )?CAPRI( |$)"
+      ],
+      "note": "The UK files the 2024 electric Capri under CAPRI, CAPRI PREMIUM EV and CAPRI SELECT: one line with the classic Capri."
+    },
+    {
+      "line": "CONSUL",
+      "patterns": [
+        "^(FORD )?CONSUL( |$)"
+      ]
+    },
+    {
+      "line": "CORSAIR",
+      "patterns": [
+        "^(FORD )?CORSAIR( |$)"
+      ]
+    },
+    {
+      "line": "CORTINA",
+      "patterns": [
+        "^(FORD )?CORTINA( |$)"
+      ]
+    },
+    {
+      "line": "COUGAR",
+      "patterns": [
+        "^(FORD )?COUGAR( |$)"
+      ]
+    },
+    {
+      "line": "COURIER",
+      "patterns": [
+        "^(FORD )?COURIER( |$)"
+      ]
+    },
+    {
+      "line": "CROWN VICTORIA",
+      "patterns": [
+        "^(FORD )?CROWN ?VICTORIA( |$)"
+      ]
+    },
+    {
+      "line": "ECOSPORT",
+      "patterns": [
+        "^(FORD )?ECOSPORT( |$)"
+      ]
+    },
+    {
+      "line": "EDGE",
+      "patterns": [
+        "^(FORD )?EDGE( |$)"
+      ]
+    },
+    {
+      "line": "ESCORT",
+      "patterns": [
+        "^(FORD )?ESCORT( |$)"
+      ]
+    },
+    {
+      "line": "EXPLORER",
+      "patterns": [
+        "^(FORD )?EXPLORER( |$)"
+      ],
+      "note": "The UK files the 2024 electric Explorer under EXPLORER and EXPLORER PREMIUM EV; the US Explorer shares the name, so its rows answer listed in GB in the years the electric one was registered."
+    },
+    {
+      "line": "F 150",
+      "patterns": [
+        "^(FORD )?F ?150( |$)"
+      ],
+      "note": "The F-150; the UK register holds personally imported ones under F150.",
+      "names": [
+        "RAPTOR F150"
+      ]
+    },
+    {
+      "line": "FIESTA",
+      "patterns": [
+        "^(FORD )?FIESTA( |$)"
+      ]
+    },
+    {
+      "line": "FOCUS",
+      "patterns": [
+        "^(FORD )?FOCUS( |$)"
+      ]
+    },
+    {
+      "line": "FUSION",
+      "patterns": [
+        "^(FORD )?FUSION( |$)"
+      ]
+    },
+    {
+      "line": "GALAXY",
+      "patterns": [
+        "^(FORD )?GALAXY( |$)"
+      ]
+    },
+    {
+      "line": "GRANADA",
+      "patterns": [
+        "^(FORD )?GRANADA( |$)"
+      ]
+    },
+    {
+      "line": "GRAND C MAX",
+      "patterns": [
+        "^(FORD )?GRAND ?C ?MAX( |$)"
+      ]
+    },
+    {
+      "line": "GT",
+      "patterns": [
+        "^(FORD )?GT( |$)"
+      ]
+    },
+    {
+      "line": "JOURNEY",
+      "patterns": [
+        "^(FORD )?JOURNEY( |$)"
+      ]
+    },
+    {
+      "line": "KA",
+      "patterns": [
+        "^(FORD )?KA\\+?( |$)",
+        "^(FORD )?KA PLUS( |$)",
+        "^(FORD )?SPORTKA( |$)"
+      ]
+    },
+    {
+      "line": "KUGA",
+      "patterns": [
+        "^(FORD )?KUGA( |$)"
+      ]
+    },
+    {
+      "line": "MAVERICK",
+      "patterns": [
+        "^(FORD )?MAVERICK( |$)"
+      ]
+    },
+    {
+      "line": "MONDEO",
+      "patterns": [
+        "^(FORD )?MONDEO( |$)"
+      ]
+    },
+    {
+      "line": "MUSTANG",
+      "patterns": [
+        "^(FORD )?MUSTANG( |$)",
+        "^(FORD )?SHELBY GT ?500"
+      ],
+      "exclude": [
+        "^(FORD )?MUSTANG MACH ?E( |$)"
+      ]
+    },
+    {
+      "line": "MUSTANG MACH E",
+      "patterns": [
+        "^(FORD )?(MUSTANG )?MACH ?E( |$)"
+      ]
+    },
+    {
+      "line": "ORION",
+      "patterns": [
+        "^(FORD )?ORION( |$)"
+      ]
+    },
+    {
+      "line": "POPULAR",
+      "patterns": [
+        "^(FORD )?POPULAR( |$)"
+      ]
+    },
+    {
+      "line": "PREFECT",
+      "patterns": [
+        "^(FORD )?PREFECT( |$)"
+      ]
+    },
+    {
+      "line": "PUMA",
+      "patterns": [
+        "^(FORD )?PUMA( |$)"
+      ]
+    },
+    {
+      "line": "RANGER",
+      "patterns": [
+        "^(FORD )?RANGER( |$)"
+      ]
+    },
+    {
+      "line": "S MAX",
+      "patterns": [
+        "^(FORD )?S ?MAX( |$)"
+      ]
+    },
+    {
+      "line": "SAPPHIRE",
+      "patterns": [
+        "^(FORD )?SAPPHIRE( |$)"
+      ]
+    },
+    {
+      "line": "SCORPIO",
+      "patterns": [
+        "^(FORD )?SCORPIO( |$)"
+      ]
+    },
+    {
+      "line": "SIERRA",
+      "patterns": [
+        "^(FORD )?SIERRA( |$)"
+      ]
+    },
+    {
+      "line": "STREETKA",
+      "patterns": [
+        "^(FORD )?STREET ?KA( |$)"
+      ]
+    },
+    {
+      "line": "TAURUS",
+      "patterns": [
+        "^(FORD )?TAURUS( |$)"
+      ]
+    },
+    {
+      "line": "THUNDERBIRD",
+      "patterns": [
+        "^(FORD )?THUNDERBIRD( |$)"
+      ]
+    },
+    {
+      "line": "TOURNEO",
+      "patterns": [
+        "^(FORD )?TOURNEO( |$)"
+      ],
+      "note": "UK files the Tourneo Connect, Courier and Custom under TOURNEO as well as under generics of their own: one line."
+    },
+    {
+      "line": "TRANSIT",
+      "patterns": [
+        "^(FORD )?(E ?)?TRANSIT( |$)"
+      ],
+      "exclude": [
+        "^(FORD )?TRANSIT ?(CONNECT|CUSTOM|COURIER|TOURNEO)( |$)"
+      ]
+    },
+    {
+      "line": "TRANSIT CONNECT",
+      "patterns": [
+        "^(FORD )?TRANSIT ?CONNECT( |$)"
+      ],
+      "names": [
+        "CONNECT"
+      ]
+    },
+    {
+      "line": "TRANSIT COURIER",
+      "patterns": [
+        "^(FORD )?TRANSIT ?COURIER( |$)"
+      ],
+      "names": [
+        "TRANSI COURIER"
+      ]
+    },
+    {
+      "line": "TRANSIT CUSTOM",
+      "patterns": [
+        "^(FORD )?TRANSIT ?CUSTOM( |$)",
+        "^(FORD )?CUSTOM KASTEN"
+      ]
+    },
+    {
+      "line": "TRANSIT TOURNEO",
+      "patterns": [
+        "^(FORD )?TRANSIT TOURNEO( |$)"
+      ]
+    },
+    {
+      "line": "ZEPHYR",
+      "patterns": [
+        "^(FORD )?ZEPHYR( |$)"
+      ]
+    }
+  ],
+  "own": {
+    "names": [
+      "ADRIA A 70 DK",
+      "ADRIA S 72 DC",
+      "ALLIED",
+      "AUTO SLEEPERS",
+      "AUTO TRAIL",
+      "AUTO TRAIL EXCEL",
+      "AUTO TRAIL EXCEL 620G",
+      "AUTO TRAIL F LINE F60",
+      "AUTO TRAIL F60",
+      "B 750",
+      "BAILEY",
+      "BAILEY ADAMO",
+      "BENIMAR",
+      "BENIMAR OCARSA",
+      "BRONCO",
+      "BRONCO 4WD",
+      "BRONCO BADLANDS",
+      "BRONCO BADLANDS 4WD",
+      "BRONCO BLACK DIAMOND 4WD",
+      "BRONCO OUTER BANKS",
+      "BRONCO OUTER BANKS 4WD",
+      "BRONCO RAPTOR",
+      "BRONCO RAPTOR 4WD",
+      "BRONCO SASQUATCH 4WD",
+      "BRONCO SPORT",
+      "BRONCO SPORT 4WD",
+      "BRONCO SPORT SASQUATCH 4WD",
+      "CAPRON CARADO T338T",
+      "CAR DERIVED VAN",
+      "CARDINAL HEARSE",
+      "CHAUSSON",
+      "CI",
+      "CLASSIC",
+      "COLEMAN MILNE",
+      "CONTOUR",
+      "CUSONA",
+      "DETHLEFFS",
+      "DORCHESTER",
+      "DREAMER",
+      "E 150",
+      "E 250",
+      "E 350",
+      "E 450",
+      "E 550",
+      "ECONOVAN",
+      "ESCAPE",
+      "ESCAPE AWD",
+      "ESCAPE AWD HEV",
+      "ESCAPE FWD",
+      "ESCAPE FWD HEV",
+      "ESCAPE FWD PHEV",
+      "ESCAPE HYBRID",
+      "ESCAPE HYBRIDE",
+      "ESCAPE XLT",
+      "ETRUSCO",
+      "EVEREST",
+      "EXCURSION",
+      "EXECUTIVE",
+      "EXPEDITION",
+      "EXPEDITION 2WD",
+      "EXPEDITION 4WD",
+      "EXPEDITION EL",
+      "EXPEDITION MAX",
+      "EXPEDITION TIMBERLINE AWD",
+      "F 250",
+      "F 250 HARLEY DAVIDSON",
+      "F 250 LARIAT",
+      "F 350",
+      "F 4000",
+      "F 450",
+      "F 550",
+      "F 600",
+      "F 650",
+      "F 750",
+      "F 800",
+      "F MAX",
+      "F SERIES",
+      "F250",
+      "F250 SUPER DUTY",
+      "F350",
+      "FALCON",
+      "FESTIVA",
+      "FIGO",
+      "FIVE HUNDRED",
+      "FLEX",
+      "FREDA",
+      "FREEDOM",
+      "FREESTAR",
+      "FREESTYLE",
+      "GENESIS",
+      "GENESIS 44",
+      "GIOTTILINE",
+      "GRAND FREEDOM RS",
+      "GROSVENOR",
+      "HOBBY",
+      "INDEPENDENCE",
+      "INDEPENDENCE RS",
+      "ITINEO PS700",
+      "ITINEO PS700 AUTOMATIC",
+      "IXION",
+      "LAIKA",
+      "LASER",
+      "MODEL A",
+      "MODEL T",
+      "MONARCH",
+      "MOTORHOME CHASSIS",
+      "NUGGET",
+      "PILOTE A656D ATLAS AUTO",
+      "PROCAB",
+      "RAPIDO",
+      "RIMOR",
+      "ROLLER TEAM",
+      "RS 200",
+      "SUNLIGHT",
+      "SWIFT",
+      "TERRITORY",
+      "TRIGANO",
+      "TRIGANO FD1",
+      "TRIGANO VDL CHAUSSON S695",
+      "U2",
+      "V6",
+      "WELLHOUSE",
+      "WESTFALIA",
+      "WILDAX",
+      "WILDAX METEOR",
+      "WILDAX METEOR AUTOMATIC",
+      "WINDSTAR",
+      "ZX2"
+    ],
+    "patterns": [],
+    "note": "Lines the UK register holds under no other Ford generic: US models (Bronco, Escape, Expedition, Excursion, Flex, F-250 to F-750, E-series, Five Hundred, Freestar), Australian, Asian and Brazilian ones (Falcon, Territory, Everest, Laser, Figo), older models, and motorhome builders the UK files as Ford generic models (Auto-Trail, Bailey, Rimor...). The Escape keeps its own line: only from 2013 is it the Kuga."
+  },
+  "unknown": {
+    "patterns": [
+      "^[0-9]",
+      "^F[A-Z]{2}Y$"
+    ],
+    "names": [
+      "COURIER",
+      "RAPTOR",
+      "RAPTOR SVT",
+      "LINCOLN",
+      "LINCOLN MARK LT",
+      "LINCOLN NAVIGATOR",
+      "LINCOLN TOWN CAR",
+      "AC COBRA",
+      "SHELBY GT",
+      "FCD",
+      "FED",
+      "RBT",
+      "RL2",
+      "EUS",
+      "P10",
+      "CX740L",
+      "BUSINESS VAN",
+      "GESLOTEN 25M3",
+      "OPEN LAADBAK 4M",
+      "TREKKER 35 13 O2",
+      "TREKKER 35 17 O3",
+      "TREKKER 350 O2",
+      "TREKKER O3",
+      "FLASH"
+    ],
+    "note": "Names several Ford lines share (COURIER: the Fiesta-based van, the Transit and Tourneo Courier and the Brazilian pickup; RAPTOR: the F-150 and Ranger Raptor), Lincoln models filed under Ford, type codes of the Dutch register (FACY, FZEY, RL2) and bodybuilders' or body words (GESLOTEN 25M3, OPEN LAADBAK)."
+  }
+}

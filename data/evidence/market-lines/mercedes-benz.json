@@ -1,0 +1,450 @@
+{
+  "make": "MERCEDES-BENZ",
+  "review": {
+    "state": "reviewed",
+    "reviewedAt": "2026-12-02",
+    "years": [
+      2000,
+      2027
+    ],
+    "note": "Lines follow the UK DfT VEH0124 generic models (A CLASS, C CLASS, GLA CLASS...), which hold every version (C 180 AMG LINE, GLA 180 AMG LINE AUTO, GLC 220 AMG LINE D MHEV 4MAT A). A class letter followed by a number, with or without a space (C 300, GLC300 4MATIC, GLE 350), its German or Italian label (C KLASSE, CLASSE C) and its body words (Coupe, Cabriolet, Estate, Wagon) are the class; AMG and Maybach versions are their class (AMG C 63, MAYBACH S 580). The UK also files new versions under generics of their own (CLE 300 PREMIER, GLE 450, E 300 EXCLUSIVE): the class patterns take them. Read with `pnpm run market-lines show MERCEDES-BENZ`: the names left to answer absent in GB are the GLK (never sold in the UK), the T-Class and EQT (not in the UK register), US-only L-series trucks, the Korean-built MB100/MB140 vans, and Malaysian registrations of models years after their production ended."
+  },
+  "lines": [
+    {
+      "line": "A CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?A( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) A$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?A ?[0-9]{2,3}( |[A-Z]|$)"
+      ]
+    },
+    {
+      "line": "B CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?B( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) B$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?B ?[0-9]{2,3}( |[A-Z]|$)"
+      ],
+      "names": [
+        "B CLASS ELECTRIC DRIVE"
+      ]
+    },
+    {
+      "line": "C CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?C( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) C$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?C ?[0-9]{2,3}( |[A-Z]|$)"
+      ],
+      "names": [
+        "C KLASSE 200 D"
+      ]
+    },
+    {
+      "line": "CL CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?CL( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) CL$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?CL ?[0-9]{2,3}( |[A-Z]|$)"
+      ]
+    },
+    {
+      "line": "CLA CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?CLA( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) CLA$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?CLA ?[0-9]{2,3}( |[A-Z]|$)"
+      ],
+      "note": "The CLA Shooting Brake and the 2025 CLA with EQ Technology are the CLA in the UK register (CLA 250 WITH EQ TCH under a generic of its own, merged here)."
+    },
+    {
+      "line": "CLC CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?CLC( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) CLC$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?CLC ?[0-9]{2,3}( |[A-Z]|$)"
+      ]
+    },
+    {
+      "line": "CLE CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?CLE( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) CLE$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?CLE ?[0-9]{2,3}( |[A-Z]|$)"
+      ],
+      "note": "UK files the CLE (2024) under generics named after versions (CLE 200 AMG, CLE 300 PREMIER...)."
+    },
+    {
+      "line": "CLK CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?CLK( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) CLK$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?CLK ?[0-9]{2,3}( |[A-Z]|$)"
+      ]
+    },
+    {
+      "line": "CLS CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?CLS( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) CLS$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?CLS ?[0-9]{2,3}( |[A-Z]|$)"
+      ]
+    },
+    {
+      "line": "E CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?E( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) E$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?E ?[0-9]{2,3}( |[A-Z]|$)"
+      ],
+      "names": [
+        "E CLASS WAGON"
+      ]
+    },
+    {
+      "line": "G CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?G( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) G$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?G ?[0-9]{2,3}( |[A-Z]|$)",
+        "^463 G "
+      ],
+      "note": "463 is the G-Class chassis code."
+    },
+    {
+      "line": "GL CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?GL( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) GL$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?GL ?[0-9]{2,3}( |[A-Z]|$)"
+      ]
+    },
+    {
+      "line": "GLA CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?GLA( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) GLA$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?GLA ?[0-9]{2,3}( |[A-Z]|$)"
+      ]
+    },
+    {
+      "line": "GLB CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?GLB( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) GLB$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?GLB ?[0-9]{2,3}( |[A-Z]|$)"
+      ]
+    },
+    {
+      "line": "GLC CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?GLC( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) GLC$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?GLC ?[0-9]{2,3}( |[A-Z]|$)"
+      ]
+    },
+    {
+      "line": "GLE CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?GLE( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) GLE$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?GLE ?[0-9]{2,3}( |[A-Z]|$)"
+      ]
+    },
+    {
+      "line": "GLK CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?GLK( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) GLK$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?GLK ?[0-9]{2,3}( |[A-Z]|$)"
+      ]
+    },
+    {
+      "line": "GLS CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?GLS( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) GLS$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?GLS ?[0-9]{2,3}( |[A-Z]|$)"
+      ]
+    },
+    {
+      "line": "ML CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?ML( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) ML$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?ML ?[0-9]{2,3}( |[A-Z]|$)",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?M( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) M$",
+        "^163 ML"
+      ],
+      "note": "The M-Class is filed as ML (ML 350) and M CLASS; 163 is its chassis code."
+    },
+    {
+      "line": "R CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?R( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) R$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?R ?[0-9]{2,3}( |[A-Z]|$)"
+      ]
+    },
+    {
+      "line": "S CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?S( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) S$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?S ?[0-9]{2,3}( |[A-Z]|$)"
+      ]
+    },
+    {
+      "line": "SL CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?SL( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) SL$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?SL ?[0-9]{2,3}( |[A-Z]|$)"
+      ]
+    },
+    {
+      "line": "SLK CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?SLK( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) SLK$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?SLK ?[0-9]{2,3}( |[A-Z]|$)",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?SLC( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) SLC$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?SLC ?[0-9]{2,3}( |[A-Z]|$)"
+      ],
+      "note": "The SLK was renamed SLC in 2016; the UK files the SLC under SLC CLASS."
+    },
+    {
+      "line": "SLR",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?SLR( |$)",
+        "^MCLAREN( |$)",
+        "^SLR MCLAREN"
+      ],
+      "note": "UK files the SLR McLaren under a generic MCLAREN."
+    },
+    {
+      "line": "SLS CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?SLS( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) SLS$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?SLS ?[0-9]{2,3}( |[A-Z]|$)"
+      ],
+      "names": [
+        "SLS AMG",
+        "SLS AMG BLACK SERIES",
+        "SLS AMG GT"
+      ]
+    },
+    {
+      "line": "AMG GT",
+      "patterns": [
+        "^(MERCEDES )?(AMG )?GT( |$)",
+        "^(MERCEDES )?AMG GT( |$)",
+        "^AMG GT[0-9]"
+      ],
+      "names": [
+        "AMG CLASS"
+      ],
+      "note": "UK files most AMG models, the AMG GT among them, under a generic AMG CLASS (descriptions AMG GT, AMG C63...), and from 2024 also under AMG GT."
+    },
+    {
+      "line": "EQA",
+      "patterns": [
+        "^EQA( |$)",
+        "^EQA [0-9]",
+        "^EQA[0-9]",
+        "^EQA CLASS"
+      ]
+    },
+    {
+      "line": "EQB",
+      "patterns": [
+        "^EQB( |$)",
+        "^EQB[0-9]"
+      ]
+    },
+    {
+      "line": "EQC",
+      "patterns": [
+        "^EQC( |$)",
+        "^EQC[0-9]"
+      ]
+    },
+    {
+      "line": "EQE",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?EQE( |$)",
+        "^EQE[0-9]"
+      ]
+    },
+    {
+      "line": "EQS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?EQS( |$)",
+        "^EQS[0-9]"
+      ]
+    },
+    {
+      "line": "EQT",
+      "patterns": [
+        "^EQT( |$)"
+      ]
+    },
+    {
+      "line": "EQV",
+      "patterns": [
+        "^EQV( |$)",
+        "^EQV[0-9]"
+      ]
+    },
+    {
+      "line": "V CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?V( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) V$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?V ?[0-9]{2,3}( |[A-Z]|$)",
+        "^MARCO POLO"
+      ]
+    },
+    {
+      "line": "VIANO",
+      "patterns": [
+        "^(MERCEDES )?VIANO( |$)",
+        "^639 VIANO"
+      ],
+      "names": [
+        "VIANOCDI2 2"
+      ]
+    },
+    {
+      "line": "VITO",
+      "patterns": [
+        "^(MERCEDES )?E? ?VITO( |$)",
+        "^639 VITO"
+      ],
+      "names": [
+        "METRIS"
+      ],
+      "note": "Metris is the name of the Vito in the United States."
+    },
+    {
+      "line": "SPRINTER",
+      "patterns": [
+        "^(MERCEDES )?(E ?)?SPRINTER( |$)",
+        "^90[1-6]( |$).* SPRINTER"
+      ],
+      "note": "Sprinter versions are also filed by chassis code (906 KA 30 SPRINTER 311CDI).",
+      "names": [
+        "SRINTER"
+      ]
+    },
+    {
+      "line": "CITAN",
+      "patterns": [
+        "^(E ?)?CITAN( |$)"
+      ]
+    },
+    {
+      "line": "T CLASS",
+      "patterns": [
+        "^T (CLASS|KLASSE)$",
+        "^T [0-9]{3}( |$)"
+      ]
+    },
+    {
+      "line": "VANEO",
+      "patterns": [
+        "^VANEO( |$)",
+        "^414 VANEO"
+      ]
+    },
+    {
+      "line": "X CLASS",
+      "patterns": [
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?X( (CLASS|KLASSE|SERIES|COUPE|CABRIO|CABRIOLET|CONVERTIBLE|ESTATE|T MODELL|ROADSTER|ALL TERRAIN|LIMOUSINE|SEDAN|SALOON|SPORTS TOURER|SHOOTING BRAKE|SUV|SPORTCOUPE|SPORT COUPE|TOURER|WAGON))*$",
+        "^(CLASSE|KLASSE|CLASS) X$",
+        "^(MERCEDES )?(BENZ )?((AMG|MAYBACH) )?X ?[0-9]{2,3}( |[A-Z]|$)"
+      ],
+      "names": [
+        "X CLASS EXY OFF ROAD",
+        "X CLASS EXY URBAN",
+        "X KLASSE XL"
+      ]
+    }
+  ],
+  "own": {
+    "patterns": [
+      "^(ADRIA|HYMER|BURSTNER|CARTHAGO|DETHLEFFS|AUTO SLEEPERS|RAPIDO|MALIBU|KABE|LUNAR|WEINSBERG|WEINBRG|NIESMANN|PILOTE|COLEMAN MILNE|MELLOR|TREMONIA|THEAULT|BOECKER|CHIC|NON CAR DERIVED|C1 ?TOUR|C2 ?TOUR)( |$)",
+      "^L ?P?S?[0-9]{4}$",
+      "^WESTFALIA$"
+    ],
+    "note": "Motorhome and conversion builders the UK register files as Mercedes-Benz generic models. Also the UK's numeric generic models (190, 200, 300...: older cars and vans filed by the first digit), Allied M8, the MB100 and MB140 vans and the US L-series trucks.",
+    "names": [
+      "190",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "M8",
+      "MB100",
+      "MB140"
+    ]
+  },
+  "unknown": {
+    "patterns": [
+      "^[0-9]",
+      "^MB [0-9]",
+      "^(MERCEDES )?E?(ACTROS|AROCS|ANTOS|ATEGO|AXOR|ECONIC|UNIMOG|VARIO|ZETROS|TOURISMO|CITARO|INTOURO|TRAVEGO)( |$)"
+    ],
+    "names": [
+      "AMG",
+      "AMG ONE",
+      "MERCEDES AMGONE",
+      "AMG PURESPEED",
+      "FORFOUR",
+      "FORTWO CABRIO",
+      "FORTWO COUPE",
+      "FORTWO COUPE BRABUS",
+      "FORTWO COUPE MHD",
+      "SMART",
+      "BENZ",
+      "MERCEDES",
+      "CDI",
+      "KOMPRESSOR",
+      "ELECTRIC DRIVE",
+      "E CELL",
+      "F CLASS",
+      "X LINE",
+      "X CAT M",
+      "HUISKAMP E200 D",
+      "HUISKAMP GLASS",
+      "VIO EUROPE E200D",
+      "KENBRI ROSENBAUER AT",
+      "KENBRI ROSENBAUER CT",
+      "BRANDWEER AMSTERDAM PUMPING APPLIANCE",
+      "MULTI CAB ABK 2301",
+      "MULTI CAB ABK 2401",
+      "METAGO PRO",
+      "IGLOOCAR",
+      "RIMOR",
+      "B E TREKKER",
+      "JF DC KST03",
+      "JF DC KST04",
+      "EG BMS001",
+      "DAIMLER 963 0 A ROLFO TV",
+      "DAIMLERCHRYSLER A G",
+      "OPRIJ ACTROS 29 78",
+      "ARCOS 4642",
+      "TN 312 DD",
+      "MERCEDES 963 0 A ESTEPE 6X2 EML ROLFO TA",
+      "MERCEDES 963 4 A ROLFO TVF",
+      "ABK MULTI CAB 1401 EX",
+      "ABK MULTI CAB MBVI",
+      "WESTFALIA JAMES COOK"
+    ],
+    "note": "Chassis, tonnage and van codes (311 CDI, 906 KA 35, 1224 L, 970 22) that the UK files under its numeric buckets or not at all; smart models filed under Mercedes-Benz; limited editions the UK files under AMG generics (AMG ONE, PureSpeed); conversions and bodybuilders' names in the Dutch register; bare words (BENZ, CDI, KOMPRESSOR). Heavy goods vehicles and buses: the UK register files most of them without a model (MODEL MISSING) and the Actros only from 2023, so it is not complete for them."
+  }
+}

@@ -1,0 +1,585 @@
+{
+  "make": "TOYOTA",
+  "review": {
+    "state": "reviewed",
+    "reviewedAt": "2026-12-02",
+    "years": [
+      2000,
+      2027
+    ],
+    "note": "Lines are the UK DfT VEH0124 generic models (COROLLA, YARIS, HILUX, LANDCRUISER, RAV4...), which hold every version (HILUX INVINCIBLE D-4D 4WD DCB, COROLLA GR SPORT). A name that starts with a generic's words, spaces ignored (C HR, CHR), is that line; GR and GRMN versions are their model (GR Yaris, GR Corolla, GR Supra), the 86 names one line (GT86, GR86), the Aygo X is Aygo, the Prado and every Land Cruiser are LANDCRUISER, Kluger is Highlander and Tarago is Previa. Every other name was read and is its own line (`own`) or not linkable (`unknown`). Read with `pnpm run market-lines show TOYOTA`: the names that answer absent in GB are Japanese, Asian and US-market models, the Corolla Cross, and Malaysian or New Zealand registrations of models years after UK sales ended."
+  },
+  "lines": [
+    {
+      "line": "4 RUNNER",
+      "patterns": [
+        "^4 ?RUNNER( |$)"
+      ]
+    },
+    {
+      "line": "ALPHARD",
+      "patterns": [
+        "^ALPHARD( |$)"
+      ]
+    },
+    {
+      "line": "ALTEZZA",
+      "patterns": [
+        "^ALTEZZA( |$)"
+      ]
+    },
+    {
+      "line": "AQUA",
+      "patterns": [
+        "^AQUA( |$)"
+      ]
+    },
+    {
+      "line": "ARISTO",
+      "patterns": [
+        "^ARISTO( |$)"
+      ]
+    },
+    {
+      "line": "AURIS",
+      "patterns": [
+        "^AURIS( |$)"
+      ]
+    },
+    {
+      "line": "AVALON",
+      "patterns": [
+        "^AVALON( |$)"
+      ]
+    },
+    {
+      "line": "AVENSIS",
+      "patterns": [
+        "^AVENSIS( |$)"
+      ]
+    },
+    {
+      "line": "AYGO",
+      "patterns": [
+        "^AYGO( |$)",
+        "^AYGO ?X( |$)"
+      ],
+      "note": "UK files the Aygo X under AYGO as well as AYGO X."
+    },
+    {
+      "line": "BZ4X",
+      "patterns": [
+        "^BZ4X( |$)",
+        "^BZ( |$)"
+      ],
+      "note": "The bZ4X is renamed bZ from model year 2026 in the US."
+    },
+    {
+      "line": "C HR",
+      "patterns": [
+        "^C ?HR( |$)"
+      ]
+    },
+    {
+      "line": "CAMRY",
+      "patterns": [
+        "^CAMRY( |$)"
+      ]
+    },
+    {
+      "line": "CARINA",
+      "patterns": [
+        "^CARINA( |$)"
+      ]
+    },
+    {
+      "line": "CELICA",
+      "patterns": [
+        "^CELICA( |$)"
+      ]
+    },
+    {
+      "line": "CELSIOR",
+      "patterns": [
+        "^CELSIOR( |$)"
+      ]
+    },
+    {
+      "line": "CENTURY",
+      "patterns": [
+        "^CENTURY( |$)"
+      ]
+    },
+    {
+      "line": "COROLLA",
+      "patterns": [
+        "^COROLLA( |$)",
+        "^GR COROLLA( |$)"
+      ],
+      "exclude": [
+        "^COROLLA CROSS( |$)"
+      ],
+      "note": "UK files the GR Corolla under COROLLA (COROLLA GR SPORT is the UK hatchback trim). The Corolla Cross is not in the UK register: its own line."
+    },
+    {
+      "line": "CORONA",
+      "patterns": [
+        "^CORONA( |$)"
+      ]
+    },
+    {
+      "line": "CROWN",
+      "patterns": [
+        "^CROWN( |$)"
+      ]
+    },
+    {
+      "line": "DYNA",
+      "patterns": [
+        "^DYNA( |$)"
+      ]
+    },
+    {
+      "line": "ESTIMA",
+      "patterns": [
+        "^ESTIMA( |$)"
+      ]
+    },
+    {
+      "line": "FJ CRUISER",
+      "patterns": [
+        "^FJ ?CRUISER( |$)",
+        "^FJ$"
+      ]
+    },
+    {
+      "line": "GRANVIA",
+      "patterns": [
+        "^GRANVIA( |$)"
+      ]
+    },
+    {
+      "line": "GT86",
+      "patterns": [
+        "^(GT|GR) ?86( |$)",
+        "^86( |$)",
+        "^86 TOYOTA"
+      ],
+      "note": "The GT86 and its successor GR86 (UK generic models GT86 and GR86) and the bare 86 name some registers use."
+    },
+    {
+      "line": "HARRIER",
+      "patterns": [
+        "^HARRIER( |$)"
+      ]
+    },
+    {
+      "line": "HIACE",
+      "patterns": [
+        "^HIACE( |$)"
+      ]
+    },
+    {
+      "line": "HIGHLANDER",
+      "patterns": [
+        "^HIGHLANDER( |$)"
+      ],
+      "names": [
+        "KLUGER"
+      ],
+      "note": "Kluger is the Australian and New Zealand name of the Highlander."
+    },
+    {
+      "line": "HILUX",
+      "patterns": [
+        "^HI ?LUX( |$)"
+      ]
+    },
+    {
+      "line": "IPSUM",
+      "patterns": [
+        "^IPSUM( |$)"
+      ]
+    },
+    {
+      "line": "IQ",
+      "patterns": [
+        "^IQ[0-9]?( |$)"
+      ]
+    },
+    {
+      "line": "LANDCRUISER",
+      "patterns": [
+        "^LAND ?CRUISER( |$)",
+        "^LAND CRUISER FIRST EDITION",
+        "^LANDCR ",
+        "^HZJ7[0-9]",
+        "^LAND$",
+        "^LANDCRUISER[0-9]"
+      ],
+      "note": "UK files every Land Cruiser, the Prado (LANDCRUISER PRADO, LAND CRUISER) among them, under LANDCRUISER; in 2024 also under a generic LAND CRUISER FIRST EDITION D A.",
+      "names": [
+        "SAHARA"
+      ]
+    },
+    {
+      "line": "LITE ACE",
+      "patterns": [
+        "^LITE ?ACE( |$)"
+      ]
+    },
+    {
+      "line": "MARK II",
+      "patterns": [
+        "^MARK ?II( |$)"
+      ]
+    },
+    {
+      "line": "MIRAI",
+      "patterns": [
+        "^MIRAI( |$)"
+      ]
+    },
+    {
+      "line": "MR2",
+      "patterns": [
+        "^MR2( |$)"
+      ]
+    },
+    {
+      "line": "NOAH",
+      "patterns": [
+        "^NOAH( |$)"
+      ]
+    },
+    {
+      "line": "PASEO",
+      "patterns": [
+        "^PASEO( |$)"
+      ]
+    },
+    {
+      "line": "PICNIC",
+      "patterns": [
+        "^PICNIC( |$)"
+      ]
+    },
+    {
+      "line": "PREVIA",
+      "patterns": [
+        "^PREVIA( |$)"
+      ],
+      "names": [
+        "TARAGO"
+      ],
+      "note": "Tarago is the Australian and New Zealand name of the Previa."
+    },
+    {
+      "line": "PRIUS",
+      "patterns": [
+        "^PRIUS( |$)",
+        "^PRIUS ?(C|V|PLUS|PRIME)( |$)"
+      ]
+    },
+    {
+      "line": "PROACE",
+      "patterns": [
+        "^PROACE( |$)"
+      ]
+    },
+    {
+      "line": "RAV4",
+      "patterns": [
+        "^RAV4( |$)"
+      ]
+    },
+    {
+      "line": "SIENTA",
+      "patterns": [
+        "^SIENTA( |$)"
+      ]
+    },
+    {
+      "line": "SOARER",
+      "patterns": [
+        "^SOARER( |$)"
+      ]
+    },
+    {
+      "line": "SPACE CRUISER",
+      "patterns": [
+        "^SPACE ?CRUISER( |$)"
+      ]
+    },
+    {
+      "line": "SPRINTER",
+      "patterns": [
+        "^SPRINTER( |$)"
+      ]
+    },
+    {
+      "line": "STARLET",
+      "patterns": [
+        "^STARLET( |$)"
+      ]
+    },
+    {
+      "line": "SUPRA",
+      "patterns": [
+        "^SUPRA( |$)",
+        "^GR SUPRA( |$)"
+      ]
+    },
+    {
+      "line": "TERCEL",
+      "patterns": [
+        "^TERCEL( |$)"
+      ]
+    },
+    {
+      "line": "TOWNACE",
+      "patterns": [
+        "^TOWNACE( |$)"
+      ]
+    },
+    {
+      "line": "URBAN CRUISER",
+      "patterns": [
+        "^URBAN ?CRUISER( |$)"
+      ]
+    },
+    {
+      "line": "VELLFIRE",
+      "patterns": [
+        "^VELLFIRE( |$)"
+      ]
+    },
+    {
+      "line": "VERSO",
+      "patterns": [
+        "^VERSO( |$)"
+      ]
+    },
+    {
+      "line": "VISTA",
+      "patterns": [
+        "^VISTA( |$)"
+      ]
+    },
+    {
+      "line": "VITZ",
+      "patterns": [
+        "^VITZ( |$)"
+      ]
+    },
+    {
+      "line": "YARIS",
+      "patterns": [
+        "^YARIS( |$)",
+        "^GR ?YARIS( |$)",
+        "^GRMN YARIS( |$)"
+      ],
+      "note": "UK files the GR Yaris and the Yaris Cross under YARIS."
+    }
+  ],
+  "own": {
+    "patterns": [],
+    "note": "Lines the UK register does not hold under any Toyota generic: Japanese-market models in the New Zealand and Malaysian registers (Allion, Axio, Mark X), US-only models (Tacoma, Tundra, Sequoia, Sienna, Venza, Grand Highlander, Scion), Asian-market models (Innova, Avanza, Vios, Fortuner), the Corolla Cross, and older models the UK holds under their own names (Cressida, Cavalier).",
+    "names": [
+      "1000",
+      "2000",
+      "AE86",
+      "ALLEX",
+      "ALLION",
+      "ALTIS",
+      "AURION",
+      "AVANZA",
+      "AXIO",
+      "BANDEIRANTE",
+      "BB",
+      "BELTA",
+      "BLADE",
+      "BREVIS",
+      "CALDINA",
+      "CAMI",
+      "CARIB",
+      "CASERTA",
+      "CAVALIER",
+      "CHASER",
+      "COASTER",
+      "COMFORT",
+      "COPEN",
+      "COROLLA CROSS",
+      "COROLLA CROSS 4WD",
+      "COROLLA CROSS AWD",
+      "COROLLA CROSS HYBRID AWD",
+      "CORSA",
+      "CRESSIDA",
+      "CRESTA",
+      "DELIBOY",
+      "DUET",
+      "ECHO",
+      "EMINA",
+      "ESQUIRE",
+      "ETIOS",
+      "ETIOS CROSS",
+      "FCHV ADV",
+      "FIELDER",
+      "FORTUNER",
+      "FUN CARGO",
+      "FUNCARGO",
+      "GAIA",
+      "GRACIA",
+      "GRANACE",
+      "GRAND HIGHLANDER",
+      "GRAND HIGHLANDER AWD LE XLE",
+      "GRAND HIGHLANDER AWD LIMITED PLATINUM",
+      "GRAND HIGHLANDER HYBRID",
+      "GRAND HIGHLANDER HYBRID AWD",
+      "GRAND HIGHLANDER HYBRID LIMITED",
+      "GRAND HIGHLANDER LE XLE",
+      "GRAND HIGHLANDER LIMITED",
+      "GRANDE",
+      "INNOVA",
+      "INNOVA CRYSTA",
+      "INNOVA HYCROSS",
+      "INNOVA ZENIX",
+      "ISIS",
+      "IST",
+      "KIJANG",
+      "LEVIN",
+      "LUCIDA",
+      "MAJESTY",
+      "MARK X",
+      "MARKX",
+      "MATRIX",
+      "MEGA CRUISER",
+      "MODEL F",
+      "MR S",
+      "MRS",
+      "NADIA",
+      "OPA",
+      "PASSO",
+      "PIXIS",
+      "PLATZ",
+      "PORTE",
+      "PREMIO",
+      "PROBOX",
+      "PROGRES",
+      "PRONARD",
+      "QUALIS",
+      "RACTIS",
+      "RAIZE",
+      "RAUM",
+      "REGIUS",
+      "REGIUSACE",
+      "ROOMY",
+      "RUKUS",
+      "RUMION",
+      "RUNX",
+      "RUSH",
+      "SAI",
+      "SCION FR S",
+      "SCION IA",
+      "SCION IM",
+      "SCION IQ",
+      "SCION TC",
+      "SCION XA",
+      "SCION XB",
+      "SCION XD",
+      "SEQUOIA",
+      "SEQUOIA 2WD",
+      "SEQUOIA 4WD",
+      "SIENNA",
+      "SIENNA 2WD",
+      "SIENNA AWD",
+      "SIENNA LE",
+      "SOLUNA",
+      "SPACIO",
+      "SPADE",
+      "SPARKY",
+      "SUCCEED",
+      "T3500",
+      "TACOMA",
+      "TACOMA 2WD",
+      "TACOMA 4WD",
+      "TACOMA 4WD D CAB MT TRD ORP PRO",
+      "TACOMA 4WD MT",
+      "TACOMA HYBRID 4WD",
+      "TACOMA SR5 SPORT OFF ROAD LIMITED 4WD",
+      "TACOMA SR5 SPORT PRERUNNER 2WD",
+      "TANK",
+      "TOYOACE",
+      "TRUENO",
+      "TUNDRA",
+      "TUNDRA 2WD",
+      "TUNDRA 2WD TRD PERF",
+      "TUNDRA 4WD",
+      "TUNDRA 4WD PRO",
+      "TUNDRA 4WD TRD PERF",
+      "TUNDRA 4X2",
+      "TUNDRA 4X4",
+      "TUNDRA CREWMAX",
+      "TUNDRA HYBRID",
+      "TUNDRA HYBRID 2WD",
+      "TUNDRA HYBRID 2WD TRD PERF",
+      "TUNDRA HYBRID 4WD",
+      "TUNDRA HYBRID 4WD PRO",
+      "TUNDRA HYBRID 4WD PRO TRD PERF",
+      "TUNDRA HYBRID 4WD TRD PER",
+      "TUNDRA HYBRID TRD PRO",
+      "TUNDRA LTD",
+      "TUNDRA PLATINUM",
+      "TUNDRA PLATINUM CREW CAB",
+      "TUNDRA SR5",
+      "VANGUARD",
+      "VELOZ",
+      "VENZA",
+      "VENZA AWD",
+      "VEROSSA",
+      "VIOS",
+      "VOLTZ",
+      "VOXY",
+      "WALD",
+      "WILL",
+      "WILL VI",
+      "WINDOM",
+      "WISH"
+    ]
+  },
+  "unknown": {
+    "patterns": [
+      "^LEXUS( |$)",
+      "^DAIHATSU "
+    ],
+    "names": [
+      "CT200H",
+      "IS300H",
+      "LX",
+      "HI PULL",
+      "CRUISER",
+      "GRAND",
+      "GT",
+      "COUPE",
+      "COMBI",
+      "P1",
+      "P1F",
+      "CV",
+      "J10",
+      "J12",
+      "A2",
+      "MR",
+      "ODYSSEY",
+      "OPEN DECK",
+      "ORIGIN",
+      "HVS 134",
+      "CTH R F 010",
+      "NX",
+      "RX",
+      "RX350",
+      "URBAN",
+      "Z"
+    ],
+    "note": "Lexus and Daihatsu models the EU register files under Toyota, and fragments that name no single line (GRAND, GT, CRUISER, COUPE, MR) or no Toyota model the reviewer could identify (HVS 134, CTH R F 010)."
+  }
+}

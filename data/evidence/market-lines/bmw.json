@@ -1,0 +1,342 @@
+{
+  "make": "BMW",
+  "review": {
+    "state": "reviewed",
+    "reviewedAt": "2026-12-02",
+    "years": [
+      2000,
+      2027
+    ],
+    "note": "Lines follow the generic models of the UK DfT VEH0124 register, which files every version under its series (320D M SPORT, M340I XDRIVE MHEV AUTO under BMW 3 SERIES). A three-digit version, with or without a leading M (M340i, M550i), its German series label (3ER REIHE, 3 SERIE, SERIE 3) and its US suffixes (xi, xDrive, Gran Coupe) are the series. M cars with their own generic (M2, M3, M4, M5, M6, M8) are their own lines; the M Performance versions of a series (M135i, M240i, M760Li, M850i) are the series. Alpina B7 rows that vPIC files under BMW are the 7 Series. Checked with `pnpm run market-lines show BMW`: every UK generic model from 2000 is in a line or its own line, and the names left to answer absent in GB are US-only models (1M is not; see own) and EU spellings of nothing the UK sold."
+  },
+  "lines": [
+    {
+      "line": "1 SERIES",
+      "patterns": [
+        "^M?1[1-4][0-9][A-Z]*( |$)",
+        "^1 SERIES",
+        "^1ER REIHE",
+        "^SERIE 1$",
+        "^MI 140I",
+        "^1M$",
+        "^ACTIVEE$"
+      ],
+      "names": [
+        "M1",
+        "M1 40I XDRIVE"
+      ],
+      "note": "UK files M135i and M140i under a generic M1 and the 1M Coupe under 1 SERIES (1 SERIES M COUPE). ActiveE was an electric 1 Series Coupe."
+    },
+    {
+      "line": "2 SERIES",
+      "patterns": [
+        "^M?2[1-4][0-9][A-Z]*( |$)",
+        "^2 SERIES",
+        "^2ER REIHE",
+        "^SERIE 2$",
+        "^M2 35 "
+      ]
+    },
+    {
+      "line": "3 SERIES",
+      "patterns": [
+        "^M?3[1-6][0-9][A-Z]*( |$)",
+        "^3 SERIES",
+        "^3 SERIE$",
+        "^3ER",
+        "^3 REIHE",
+        "^SERIE 3$",
+        "^ACTIVEHYBRID 3$",
+        "^3$"
+      ]
+    },
+    {
+      "line": "3 0 CSL",
+      "names": [
+        "3 0 CSL",
+        "30 CSL",
+        "3 0 CS"
+      ],
+      "note": "UK files the 2023 3.0 CSL under both 3 0 CS and 3 0 CSL."
+    },
+    {
+      "line": "4 SERIES",
+      "patterns": [
+        "^M?4[1-4][0-9][A-Z]*( |$)",
+        "^4 SERIES",
+        "^4ER",
+        "^SERIE 4$"
+      ]
+    },
+    {
+      "line": "5 SERIES",
+      "patterns": [
+        "^M?5[1-5][0-9][A-Z]*( |$)",
+        "^M 5[1-5][0-9]",
+        "^5 SERIES",
+        "^5ER",
+        "^5 GRAN TURISMO",
+        "^5 D$",
+        "^SERIE 5$",
+        "^ACTIVEHYBRID ?5$",
+        "^535HI ACTIVEHYBRID5$"
+      ]
+    },
+    {
+      "line": "6 SERIES",
+      "patterns": [
+        "^M?6[2-5][0-9][A-Z]*( |$)",
+        "^6 SERIES",
+        "^6ER",
+        "^6 GRAN TURISMO"
+      ]
+    },
+    {
+      "line": "7 SERIES",
+      "patterns": [
+        "^M?7[2-6][0-9][A-Z]*( |$)",
+        "^7 SERIES",
+        "^7ER",
+        "^SERIE 7$",
+        "^ACTIVEHYBRID ?7",
+        "^M7 SERIES$",
+        "^B7$",
+        "^I7( |$)"
+      ],
+      "note": "vPIC files the Alpina B7 (a 7 Series) under BMW; UK files M760Li under M7 SERIES and the electric i7 under 7 SERIES."
+    },
+    {
+      "line": "8 SERIES",
+      "patterns": [
+        "^M?8[2-5][0-9][A-Z]*( |$)",
+        "^8 SERIES",
+        "^840 CI$"
+      ]
+    },
+    {
+      "line": "M2",
+      "patterns": [
+        "^M2( |$)"
+      ],
+      "exclude": [
+        "^M2 35 "
+      ]
+    },
+    {
+      "line": "M3",
+      "patterns": [
+        "^M3( |$)",
+        "^M3CI$"
+      ]
+    },
+    {
+      "line": "M4",
+      "patterns": [
+        "^M4( |$)"
+      ]
+    },
+    {
+      "line": "M5",
+      "patterns": [
+        "^M5( |$)"
+      ]
+    },
+    {
+      "line": "M6",
+      "patterns": [
+        "^M6( |$)"
+      ]
+    },
+    {
+      "line": "M8",
+      "patterns": [
+        "^M8( |$)"
+      ]
+    },
+    {
+      "line": "X1",
+      "patterns": [
+        "^X1( |$)"
+      ],
+      "names": [
+        "XI SDRIVE18D"
+      ]
+    },
+    {
+      "line": "X2",
+      "patterns": [
+        "^X2( |$)"
+      ]
+    },
+    {
+      "line": "X3",
+      "patterns": [
+        "^X3( |$)"
+      ]
+    },
+    {
+      "line": "X4",
+      "patterns": [
+        "^X4( |$)"
+      ]
+    },
+    {
+      "line": "X5",
+      "patterns": [
+        "^X5( |$)"
+      ]
+    },
+    {
+      "line": "X6",
+      "patterns": [
+        "^X6( |$)",
+        "^ACTIVEHYBRID X6$"
+      ]
+    },
+    {
+      "line": "X7",
+      "patterns": [
+        "^X7( |$)"
+      ]
+    },
+    {
+      "line": "XM",
+      "patterns": [
+        "^XM( |$)"
+      ]
+    },
+    {
+      "line": "Z3",
+      "patterns": [
+        "^Z3( |$)"
+      ]
+    },
+    {
+      "line": "Z4",
+      "patterns": [
+        "^Z4( |$)"
+      ],
+      "names": [
+        "M COUPE",
+        "M ROADSTER"
+      ],
+      "note": "UK files the Z4-based M Roadster and M Coupe of 2006-2008 under Z4 (Z4 M), the earlier Z3-based ones under M ROADSTER and M COUPE."
+    },
+    {
+      "line": "Z8",
+      "patterns": [
+        "^Z8( |$)"
+      ]
+    },
+    {
+      "line": "I3",
+      "patterns": [
+        "^I3S?( |$)"
+      ]
+    },
+    {
+      "line": "I4",
+      "patterns": [
+        "^I4( |$)"
+      ]
+    },
+    {
+      "line": "I5",
+      "patterns": [
+        "^I5( |$)"
+      ]
+    },
+    {
+      "line": "I8",
+      "patterns": [
+        "^I8( |$)"
+      ]
+    },
+    {
+      "line": "IX",
+      "patterns": [
+        "^IX[12]?( |$)"
+      ],
+      "note": "UK files the iX1 and iX2 under the generic IX."
+    },
+    {
+      "line": "IX3",
+      "patterns": [
+        "^IX3( |$)"
+      ]
+    },
+    {
+      "line": "ALPINA",
+      "patterns": [
+        "^ALPINA( |$)"
+      ],
+      "note": "Alpina models the EU and US registers file under BMW; the UK files them under its own ALPINA make and a generic ALPINA under BMW."
+    }
+  ],
+  "own": {
+    "patterns": [
+      "^[0-9]{4}$",
+      "^3 [03] [A-Z]+$",
+      "^M SERIES$",
+      "^Z1( |$)",
+      "^CI$",
+      "^C1( |$)",
+      "^FRASER NASH$",
+      "^ISETTA$",
+      "^IX[45]$",
+      "^Z85$",
+      "^R C$",
+      "^[KR] SERIES$"
+    ],
+    "note": "Classic UK-registered models (1502, 2002, 3.0 CS, 3.3 L), the Z1, the C1 scooter (registered as a car), the UK generic M SERIES, the 2027 iX4/iX5 and leftovers whose rows are their own (Isetta, Z85, R C). The UK holds most of these under the same name."
+  },
+  "unknown": {
+    "names": [
+      "MINI",
+      "MINI COOPER",
+      "MINI COOPER S",
+      "MINI ONE",
+      "ONE",
+      "ONE CABRIO",
+      "ONE D",
+      "COOPER",
+      "COOPER CABRIO",
+      "COOPER CLUBMAN",
+      "COOPER D",
+      "COOPER D COUNTRYMAN",
+      "COOPER S",
+      "COOPER S CABRIO",
+      "COOPER S ROADSTER",
+      "COOPER SD",
+      "COOPER SE",
+      "CLUBMAN",
+      "CLUBMAN COOPER",
+      "CLUBMAN COOPER D",
+      "CLUBMAN COOPER S",
+      "COUNTRYMAN",
+      "COUNTRYMAN COOPER",
+      "COUNTRYMAN COOPER SE ALL4",
+      "COUNTRYMAN JCW ALL4",
+      "JOHN COOPER WORKS",
+      "I",
+      "I REIHE",
+      "I SERIES",
+      "SERIE I",
+      "SERIE X",
+      "SERIJA X",
+      "SERIE Z",
+      "X",
+      "X REIHE",
+      "X RHEIHE",
+      "X SERIES",
+      "XDRIVE",
+      "XDRIVE20D",
+      "Z REIHE",
+      "Z SERIES",
+      "M",
+      "ACTIVEHYBRID",
+      "ACTIVEHYBRIDXREIHE"
+    ],
+    "note": "MINI models filed under BMW by the EU, Dutch and Malaysian registers (the UK files them under MINI), and family labels that name no single line (X REIHE, I SERIES, ACTIVEHYBRID)."
+  }
+}

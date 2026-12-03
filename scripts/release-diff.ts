@@ -16,7 +16,9 @@ import type { CatalogSnapshot, IdentityGraph } from "./identity-types";
 
 export interface ReleaseCatalog extends CatalogSnapshot { vehicleTypes?: { vehicle_type_id: number; vehicle_type_name: string }[] }
 type Graph = Pick<IdentityGraph, "identities" | "aliases" | "catalogLinks" | "evidence"> & Partial<Pick<IdentityGraph, "makeAliases" | "visualCompatibility">>;
-export interface ReleaseSide { version: string; catalog: ReleaseCatalog; graph?: Graph }
+/** Makes whose market line linkage is reviewed, and reviewed market offers (data/evidence/market-lines, market-offers.json). */
+export interface ReleaseMarkets { reviewedMakes: string[]; offers: string[] }
+export interface ReleaseSide { version: string; catalog: ReleaseCatalog; graph?: Graph; markets?: ReleaseMarkets }
 export interface CatalogRow { year: number; make: string; model: string; vehicleType: string; makeId: number; modelId: number; vehicleTypeId: number }
 
 const emptyGraph: Graph = { identities: [], aliases: [], catalogLinks: [], evidence: [], makeAliases: [] };
@@ -97,6 +99,10 @@ export function buildReleaseDiff(before: ReleaseSide, after: ReleaseSide, option
     makeAliases: { added: makeAliases.added.map(makeAlias), removed: makeAliases.removed.map(makeAlias) },
     evidence: { added: evidence.added.map(e => ({ id: e.id, url: e.url })) },
     visualCompatibility: { added: rules.added.map(rule), removed: rules.removed.map(rule) },
+    markets: {
+      reviewedMakes: changes(before.markets?.reviewedMakes ?? [], after.markets?.reviewedMakes ?? [], x => x),
+      offers: changes(before.markets?.offers ?? [], after.markets?.offers ?? [], x => x),
+    },
     requestRefs: collectRequestRefs(options.commitMessages ?? []),
   };
   result.counts = {
@@ -109,6 +115,8 @@ export function buildReleaseDiff(before: ReleaseSide, after: ReleaseSide, option
     makeAliasesAdded: makeAliases.added.length, makeAliasesRemoved: makeAliases.removed.length,
     evidenceAdded: evidence.added.length, evidenceRemoved: evidence.removed.length,
     visualRulesAdded: rules.added.length, visualRulesRemoved: rules.removed.length,
+    marketMakesReviewed: result.markets.reviewedMakes.added.length, marketMakesUnreviewed: result.markets.reviewedMakes.removed.length,
+    marketOffersAdded: result.markets.offers.added.length, marketOffersRemoved: result.markets.offers.removed.length,
     requestRefs: result.requestRefs.length,
   };
   return result;
@@ -125,6 +133,10 @@ export function renderChangelogSection(diff: ReleaseDiff, date: string, limit = 
     `- Evidence: ${n(c.evidenceAdded, "record")} added.`];
   // Listed only when a release touches them, so sections written before the rules existed do not change.
   if (c.visualRulesAdded || c.visualRulesRemoved) lines.push(`- Appearance rules: ${n(c.visualRulesAdded, "allow/deny rule")} added, ${c.visualRulesRemoved} removed.`);
+  if (c.marketMakesReviewed || c.marketMakesUnreviewed || c.marketOffersAdded || c.marketOffersRemoved) {
+    const makes = diff.markets.reviewedMakes.added;
+    lines.push(`- Markets: line linkage reviewed for ${n(c.marketMakesReviewed, "make")}${makes.length ? ` (${makes.join(", ")})` : ""}, ${c.marketMakesUnreviewed} withdrawn; ${n(c.marketOffersAdded, "reviewed offer")} added, ${c.marketOffersRemoved} removed.`);
+  }
   const models = new Map<string, { make: string; model: string; years: number[] }>();
   for (const r of diff.catalog.added) {
     const k = `${r.makeId}:${norm(r.model)}`;
@@ -159,7 +171,18 @@ if (require.main === module) {
   const side = (ref: string | undefined): ReleaseSide => {
     let graph: Graph | undefined;
     try { graph = JSON.parse(read(ref, "data/identity/catalog.json")); } catch { /* releases before the identity graph */ }
-    return { version: JSON.parse(read(ref, "package.json")).version, catalog: JSON.parse(read(ref, "data/compact.json")), graph };
+    // Reviewed market line files and offers; releases before them have none.
+    const listAt = (r: string) => { try { return git("ls-tree", "--name-only", `${r}:data/evidence/market-lines/`).split("\n"); } catch { return []; } };
+    const lineFiles = ref
+      ? listAt(ref).filter(f => f.endsWith(".json")).map(f => `data/evidence/market-lines/${f}`)
+      : fs.existsSync("data/evidence/market-lines") ? fs.readdirSync("data/evidence/market-lines").filter(f => f.endsWith(".json")).map(f => `data/evidence/market-lines/${f}`) : [];
+    const markets: ReleaseMarkets = { reviewedMakes: [], offers: [] };
+    for (const file of lineFiles) {
+      const content = JSON.parse(read(ref, file)) as { make: string; review?: { state?: string } };
+      if (content.review?.state === "reviewed") markets.reviewedMakes.push(content.make);
+    }
+    try { markets.offers = (JSON.parse(read(ref, "data/evidence/market-offers.json")) as { offers: { id: string }[] }).offers.map(o => o.id); } catch { /* no offers yet */ }
+    return { version: JSON.parse(read(ref, "package.json")).version, catalog: JSON.parse(read(ref, "data/compact.json")), graph, markets };
   };
   const after = side(worktree ? undefined : to);
   const parts = (v: string) => /^v?(\d+)\.(\d+)\.(\d+)$/.exec(v)?.slice(1).map(Number);

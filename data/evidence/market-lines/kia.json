@@ -1,0 +1,262 @@
+{
+  "make": "KIA",
+  "review": {
+    "state": "reviewed",
+    "reviewedAt": "2026-12-02",
+    "years": [
+      2000,
+      2027
+    ],
+    "note": "Lines are the UK DfT VEH0124 generic models (CEED, PROCEED, XCEED, NIRO, SPORTAGE, EV6...). A name that starts with a generic, spaces and apostrophes ignored (CEE'D, CEED), is that line; the e-Niro and e-Soul are the Niro and Soul, and other markets' names of UK lines are linked (Carnival to Sedona, Forte to Cerato, Rondo to Carens, Morning to Picanto). Read with `pnpm run market-lines show KIA`: the names that answer absent in GB are US, Korean and Indian models (Telluride, K4, K5, Seltos, Sonet, Carens of India...)."
+  },
+  "lines": [
+    {
+      "line": "CARENS",
+      "patterns": [
+        "^(KIA )?CARENS( |$)",
+        "^(KIA )?RONDO( |$)"
+      ],
+      "note": "Rondo is the US and Canadian name of the Carens."
+    },
+    {
+      "line": "CEED",
+      "patterns": [
+        "^(KIA )?CEE ?D( |$)",
+        "^(KIA )?C EED( |$)"
+      ],
+      "names": [
+        "ED CEE D",
+        "CEEDSW SILBER UVO"
+      ]
+    },
+    {
+      "line": "PROCEED",
+      "patterns": [
+        "^(KIA )?PRO ?_?CEE ?D( |$)"
+      ]
+    },
+    {
+      "line": "XCEED",
+      "patterns": [
+        "^(KIA )?X ?CEE ?D( |$)"
+      ]
+    },
+    {
+      "line": "CERATO",
+      "patterns": [
+        "^(KIA )?CERATO( |$)",
+        "^(KIA )?FORTE( |$)"
+      ],
+      "note": "Forte is the US name of the Cerato."
+    },
+    {
+      "line": "CLARUS",
+      "patterns": [
+        "^(KIA )?CLARUS( |$)"
+      ]
+    },
+    {
+      "line": "EV3",
+      "patterns": [
+        "^(KIA )?EV ?3( |$)"
+      ]
+    },
+    {
+      "line": "EV4",
+      "patterns": [
+        "^(KIA )?EV ?4( |$)"
+      ]
+    },
+    {
+      "line": "EV5",
+      "patterns": [
+        "^(KIA )?EV ?5( |$)"
+      ]
+    },
+    {
+      "line": "EV6",
+      "patterns": [
+        "^(KIA )?EV ?6( |$)"
+      ]
+    },
+    {
+      "line": "EV9",
+      "patterns": [
+        "^(KIA )?EV ?9( |$)"
+      ]
+    },
+    {
+      "line": "MAGENTIS",
+      "patterns": [
+        "^(KIA )?MAGENTIS( |$)"
+      ]
+    },
+    {
+      "line": "MENTOR",
+      "patterns": [
+        "^(KIA )?MENTOR( |$)"
+      ]
+    },
+    {
+      "line": "NIRO",
+      "patterns": [
+        "^(KIA )?(E ?)?NIRO( |$)"
+      ],
+      "note": "The e-Niro is the Niro."
+    },
+    {
+      "line": "OPTIMA",
+      "patterns": [
+        "^(KIA )?OPTIMA( |$)"
+      ]
+    },
+    {
+      "line": "PICANTO",
+      "patterns": [
+        "^(KIA )?PICANTO( |$)",
+        "^(KIA )?MORNING( |$)"
+      ],
+      "note": "Morning is the Korean name of the Picanto."
+    },
+    {
+      "line": "PRIDE",
+      "patterns": [
+        "^(KIA )?PRIDE( |$)"
+      ]
+    },
+    {
+      "line": "PV5",
+      "patterns": [
+        "^(KIA )?PV ?5( |$)"
+      ]
+    },
+    {
+      "line": "RIO",
+      "patterns": [
+        "^(KIA )?RIO( |$)"
+      ],
+      "names": [
+        "JB OD RIO"
+      ]
+    },
+    {
+      "line": "SEDONA",
+      "patterns": [
+        "^(KIA )?SEDONA( |$)",
+        "^(KIA )?CARNIVAL( |$)"
+      ],
+      "note": "The Sedona and the Carnival are one car under two names; the UK sold it as the Sedona."
+    },
+    {
+      "line": "SHUMA",
+      "patterns": [
+        "^(KIA )?SHUMA( |$)"
+      ]
+    },
+    {
+      "line": "SORENTO",
+      "patterns": [
+        "^(KIA )?SORENTO( |$)"
+      ],
+      "names": [
+        "BL OD SORENTO"
+      ]
+    },
+    {
+      "line": "SOUL",
+      "patterns": [
+        "^(KIA )?(E ?)?SOUL( |$)"
+      ]
+    },
+    {
+      "line": "SPORTAGE",
+      "patterns": [
+        "^(KIA )?SPORTAGE( |$)"
+      ],
+      "names": [
+        "KM SPORTAGE"
+      ]
+    },
+    {
+      "line": "STINGER",
+      "patterns": [
+        "^(KIA )?STR?INGER( |$)"
+      ],
+      "note": "UK also files the Stinger as STRINGER."
+    },
+    {
+      "line": "STONIC",
+      "patterns": [
+        "^(KIA )?STONIC( |$)"
+      ]
+    },
+    {
+      "line": "VENGA",
+      "patterns": [
+        "^(KIA )?VENGA( |$)"
+      ]
+    }
+  ],
+  "own": {
+    "names": [
+      "AMANTI",
+      "BESTA",
+      "BONGO",
+      "BORREGO",
+      "CADENZA",
+      "CERES",
+      "CREDOS",
+      "ELAN",
+      "EV2",
+      "JOICE",
+      "K2500",
+      "K2700",
+      "K2900",
+      "K4",
+      "K4 4DR W DMS",
+      "K4 4DR WITH DMS",
+      "K4 HATCHBACK",
+      "K4 WITHOUT DMS",
+      "K5",
+      "K5 AWD",
+      "K5 W STOP START",
+      "K900",
+      "KOUP",
+      "OPIRUS",
+      "PEGAS",
+      "PREGIO",
+      "RETONA",
+      "SELTOS",
+      "SELTOS AWD",
+      "SELTOS FWD",
+      "SEPHIA",
+      "SOLUTO",
+      "SONET",
+      "SPECTRA",
+      "TASMAN",
+      "TELLURIDE",
+      "TELLURIDE AWD",
+      "TELLURIDE FE HYBRID",
+      "TELLURIDE FWD",
+      "TELLURIDE HYBRID AWD",
+      "TELLURIDE HYBRID FWD",
+      "TELLURIDE X PRO"
+    ],
+    "patterns": [],
+    "note": "Lines with no UK generic: US, Korean, Indian, Brazilian and other markets' models (Telluride, K4, K5, K900, Cadenza, Seltos, Sonet, Bongo, Tasman, Pregio...)."
+  },
+  "unknown": {
+    "names": [
+      "ED",
+      "JB",
+      "JC",
+      "SA",
+      "SL",
+      "SLS",
+      "TB",
+      "KM410",
+      "PV5CC"
+    ],
+    "note": "Platform codes the EU and Dutch registers use without a model name (ED, JB, SL...)."
+  }
+}
