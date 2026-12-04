@@ -1,5 +1,6 @@
 [
   {"query":"2018 Chevrolet Cavalier","cohort":"synthetic","options":{"market":"MX","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Cruze","Aveo"]},
+  {"query":"2022 Chevrolet Cavalier","cohort":"synthetic","options":{"market":"MX","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Cruze","Aveo"]},
   {"query":"2024 Toyota Camry","cohort":"synthetic","expectedStatus":"MATCHED"},
   {"query":"2024 Chevrolet Silverado EV","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Silverado","Silverado 1500"]},
   {"query":"2026 Lamborghini Huracan STO","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["Huracan"]},

@@ -6,7 +6,7 @@
     "url": "https://www.kia.com/saudiarabia/en.html",
     "license": "Source attribution (factual product names only)",
     "region": "Saudi Arabia, United States, China and India, Mexico",
-    "retrievedAt": "2026-12-03",
+    "retrievedAt": "2026-12-04",
     "description": "Individually reviewed marketed models and body derivatives with explicit model-year evidence. Evidence URLs and market scopes are retained in data/evidence/manufacturer-reviewed.json. Published Changan/Wuling/Bajaj regional entries are retained for source-filter compatibility; their original evidence is now in data/evidence/manufacturer-catalogs/legacy-regional.json and maintained by refresh:manufacturer-catalogs.",
     "yearBasis": "model-year"
   },
@@ -6841,6 +6841,17 @@
       "market": "MX",
       "url": "https://media.chevrolet.com/Pages/galleries/MX/Chevrolet/Cars/2018/cavalier.html?page=1",
       "note": "Chevrolet Mexico official gallery is explicitly titled Cavalier 2018, tagged GM:2018 and MX/ES/Cars, and contains the 2018 Cavalier sedan. Confirms only this Mexican model year; no inference about adjacent years or equivalence to the earlier US Cavalier. Retrieved 2026-12-03.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2022,
+      "makeId": 467,
+      "make": "CHEVROLET",
+      "model": "Cavalier",
+      "vehicleTypeId": 2,
+      "market": "MX",
+      "url": "https://news.chevrolet.com.mx/newsroom.detail.html/Pages/news/mx/es/2021/sep/2020-09-13-Chevrolet-Cavalier-Turbo-2022.html",
+      "note": "Chevrolet de Mexico newsroom release titled Chevrolet Cavalier Turbo 2022 announces sale in the Mexican Republic from early October 2021 in LS, LT and RS versions. Chevrolet Mexico's official gallery https://media.gm.com/Pages/galleries/MX/Chevrolet/Cars/2022/2022-ChevroletCavalier-Turbo-2022.html is titled 2022 Chevrolet Cavalier Turbo 2022. Turbo is the engine designation, not a separate nameplate; base Cavalier name only. Confirms only this Mexican model year; no inference about adjacent years. Retrieved 2026-12-04.",
       "yearBasis": "model-year"
     },
     {
