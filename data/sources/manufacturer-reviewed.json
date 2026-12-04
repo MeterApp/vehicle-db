@@ -5,7 +5,7 @@
     "url": "https://www.kia.com/saudiarabia/en.html",
     "license": "Source attribution (factual product names only)",
     "region": "Saudi Arabia, United States, China and India, Mexico",
-    "retrievedAt": "2026-12-03",
+    "retrievedAt": "2026-12-04",
     "description": "Individually reviewed marketed models and body derivatives with explicit model-year evidence. Evidence URLs and market scopes are retained in data/evidence/manufacturer-reviewed.json. Published Changan/Wuling/Bajaj regional entries are retained for source-filter compatibility; their original evidence is now in data/evidence/manufacturer-catalogs/legacy-regional.json and maintained by refresh:manufacturer-catalogs.",
     "yearBasis": "model-year"
   },
@@ -123,6 +123,7 @@
     [2019,515,2838211921,23,7],
     [2020,460,1960952569,21,2],
     [2021,460,1960952569,21,2],
+    [2022,467,4124575554,10,2],
     [2022,515,3385515062,24,7],
     [2023,502,1352298313,20,2],
     [2023,444,2889693437,14,7],
