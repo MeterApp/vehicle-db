@@ -18,6 +18,8 @@ describe("Australian Green Vehicle Guide importer", () => {
     // Marked non-current only when the guide was tidied, nine years on: not nine years of sales.
     expect(currentYears({ modelReleaseYear: 2015, nonCurrentOnYear: 2024 }, 2026)).toEqual([2015, 2016, 2017]);
     expect(currentYears({ modelReleaseYear: 2024, nonCurrentOnYear: 0 }, 2026)).toEqual([2024, 2025, 2026]);
+    // Still marked current twelve years on (the McLaren 650S): three years from this entry, not twelve.
+    expect(currentYears({ modelReleaseYear: 2014, nonCurrentOnYear: 0 }, 2026)).toEqual([2014, 2015, 2016]);
     expect(currentYears({ modelReleaseYear: 2027, nonCurrentOnYear: 0 }, 2026)).toEqual([]);
   });
 
