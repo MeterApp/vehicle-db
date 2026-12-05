@@ -6,9 +6,9 @@
 
 <p align="center"><a href="https://carimage.dev/cars/toyota/rav4/2025?ref=catalog"><img src="https://carimage.dev/images/previews/toyota/rav4/2025/silver/front-3-4-600.webp" width="420" alt="2025 Toyota RAV4, front three-quarter view, transparent background, from the Car Image API"></a></p>
 
-An offline, international vehicle make/model catalog for Node.js and TypeScript. The package combines U.S. model-year data, the UK registered fleet, the European Union's new car and van registration register, the daily-updated Dutch vehicle register, Asian-origin vehicles registered in New Zealand, Malaysian registration transactions, Brazil's national vehicle register, an Indian manufacturer catalog, the Brazil-exclusive Hyundai HB20 family, recent U.S. model configurations from FuelEconomy.gov, and reviewed manufacturer body derivatives and Saudi model-year evidence into one small, zero-dependency API. It never makes runtime network requests.
+An offline, international vehicle make/model catalog for Node.js and TypeScript. The package combines U.S. model-year data, the UK registered fleet, the European Union's new car and van registration register, the daily-updated Dutch vehicle register, Asian-origin vehicles registered in New Zealand, Malaysian registration transactions, the new light vehicles offered for sale in Australia (Green Vehicle Guide), Brazil's national vehicle register, an Indian manufacturer catalog, the Brazil-exclusive Hyundai HB20 family, recent U.S. model configurations from FuelEconomy.gov, and reviewed manufacturer body derivatives and Saudi model-year evidence into one small, zero-dependency API. It never makes runtime network requests.
 
-The current snapshot spans **1957–2027** and includes **1,612 makes** and **42,394 models** in **197,489 model years**, from **23 data sources**. Those are distinct vehicles by name, with case, accents and punctuation normalized while preserving the distinct 03+ badge, which is how the [Car Image API](https://carimage.dev/cars?ref=catalog) counts and lists them. The package's own records number more (1,624 makes from `getMakes()`), because sources spell some makes and models more than one way (`MOTO GUZZI` and `MOTO-GUZZI`) and a few makes have no model in these years; see [Snapshot stats](#snapshot-stats).
+The current snapshot spans **1957–2027** and includes **1,613 makes** and **42,460 models** in **198,994 model years**, from **24 data sources**. Those are distinct vehicles by name, with case, accents and punctuation normalized while preserving the distinct 03+ badge, which is how the [Car Image API](https://carimage.dev/cars?ref=catalog) counts and lists them. The package's own records number more (1,625 makes from `getMakes()`), because sources spell some makes and models more than one way (`MOTO GUZZI` and `MOTO-GUZZI`) and a few makes have no model in these years; see [Snapshot stats](#snapshot-stats).
 
 The catalog covers seven vehicle types: **Motorcycle**, **Passenger Car**, **Truck**, **Bus**, **Multipurpose Passenger Vehicle (MPV)**, **Auto Rickshaw**, and **Other Vehicle**. The European source adds continental models from Dacia, Cupra, DS, Lynk & Co, Alpine, and the Chinese brands entering Europe such as BYD, MG, Omoda, Xpeng, and Nio, as sold in the EU rather than the UK or U.S. The Dutch register keeps that coverage current: vehicles first registered this year appear within days, so 2026 models such as the BYD Atto 2 and Renault 5 E-Tech are already listed. The Asia-Pacific sources add Japanese domestic and kei models, Chinese EVs, Indian and Korean vehicles, Southeast Asian makes such as Perodua and Proton, and additional motorcycles and commercial vehicles. The Brazilian register adds the cars and motorcycles that fill Brazil's roads but are rarely sold elsewhere, such as the Fiat Argo, Mobi and Toro, the Volkswagen Gol and Saveiro, the Renault Kwid, and the Honda Biz and Pop.
 
@@ -287,7 +287,7 @@ getMarketCoverage(); // reviewed makes, the registers that can answer absent, re
 
 Registers name the same car differently: the UK register files `BMW 320i`, `330i` and `M340i` under `3 SERIES`, `GLA 180` under `GLA CLASS`, the Evoque under `RANGE ROVER EVOQUE`. Line linkage is reviewed data, one file per make in `data/evidence/market-lines/`, built from the UK register's own model descriptions beside each family label. The first reviewed makes are BMW, Mercedes-Benz, Audi, Toyota, Lexus, Land Rover, Volkswagen, Ford, Chevrolet, Nissan, Kia, Hyundai and Honda (about a third of car, MPV and truck rows since 2015); the rest are backfilled one make per run ([runbook](docs/market-lines.md)).
 
-`getDataSources()` says which market each source proves (`markets`), whether markets are per row (`rowMarkets`, the reviewed manufacturer sources) and where it is complete (`complete`): the UK DfT register for GB (manufacture years 2000–2025), vPIC for US (2000 on), RDW for NL (2005 on) and Malaysia JPJ for MY (2016 on), for cars, trucks and MPVs. New Zealand's register (Asian-origin vehicles only), the Indian and Brazilian catalogs and FuelEconomy.gov prove presence only; the EU register keeps no country per row and proves no single market. Registered is not sold new: a register lists personal imports, so the UK's 4-Runners make the 4Runner `listed` in GB.
+`getDataSources()` says which market each source proves (`markets`), whether markets are per row (`rowMarkets`, the reviewed manufacturer sources) and where it is complete (`complete`): the UK DfT register for GB (manufacture years 2000–2025), vPIC for US (2000 on), RDW for NL (2005 on) and Malaysia JPJ for MY (2016 on), for cars, trucks and MPVs. New Zealand's register (Asian-origin vehicles only), Australia's Green Vehicle Guide (until its line linkage is reviewed), the Indian and Brazilian catalogs and FuelEconomy.gov prove presence only; the EU register keeps no country per row and proves no single market. Registered is not sold new: a register lists personal imports, so the UK's 4-Runners make the 4Runner `listed` in GB.
 
 Markets without a register (Australia, Japan, South Africa, Ireland...) are covered by reviewed offers in `data/evidence/market-offers.json`, verified on the seller's own pages: the Ram 1500, 2500 and 3500 in Australia and New Zealand, the Silverado 1500 and HD in Australia, the F-150 and Tundra in Australia, the GMC Yukon in Australia and New Zealand, and Alpina in Great Britain.
 
@@ -399,6 +399,7 @@ Model results contain `years` and a year-specific `variants` array. Make results
 | [Atul Auto product catalog](https://atulauto.co.in/products/) | Current Indian passenger and cargo auto-rickshaw range; catalog years 2024–2026 | Source attribution; factual product names only |
 | [NZTA Motor Vehicle Register](https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets) | 30,431 Asian-origin car, truck, bus, motorcycle, and moped model-year records from 12 countries of origin; vehicle years 1990–2026 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Malaysia JPJ registration transactions](https://data.gov.my/data-catalogue/registration_transactions_car) | 6,678 passenger car, MPV, jeep, pickup, and window-van model/registration-year records; 2015–2026 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Australian Green Vehicle Guide](https://www.greenvehicleguide.gov.au/) | 9,292 passenger car, SUV, ute and van model/year records for the new light vehicles (up to 3.5 t) offered in Australia, from each model's release until it stopped being current (at most two years on); 1997–2026 | © Commonwealth of Australia ([terms](https://www.infrastructure.gov.au/copyright)); factual make, model and year names only |
 | [EEA CO2 monitoring of new passenger cars and vans](https://www.eea.europa.eu/en/datahub/datahubitem-view/fa8b1229-3db6-495d-b18e-9c9b3267c02b) | 29,939 passenger car (M1) and van (N1) model/registration-year records from 235 makes reported by EU member states, Iceland, and Norway; 2010–2025 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Netherlands RDW vehicle register](https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2) | 73,299 passenger car, commercial vehicle, bus, and motorcycle model/first-admission-year records from 627 makes licensed in the Netherlands; 1990–2026 | [Public domain (RDW Open Data)](https://opendata.rdw.nl/) |
 | [Brazil SENATRAN national vehicle register (RENAVAM)](https://dados.transportes.gov.br/dataset/registro-nacional-de-veiculos-automotores-renavam) | 5,533 car, pickup, van, SUV, minibus, and motorcycle model/manufacture-year records from 45 makes, mapped from Brazil's registered fleet; 1990–2026 | [Public domain (dados.transportes.gov.br)](https://dados.transportes.gov.br/dataset/registro-nacional-de-veiculos-automotores-renavam) |
@@ -409,7 +410,7 @@ Model results contain `years` and a year-specific `variants` array. Make results
 | [Bajaj global country catalogs](https://www.bajajauto.com/global) | Indian and accessible export-market passenger/cargo three-wheelers and four-wheel Qute; observed calendar-year catalog | Source attribution; factual product names only |
 | [Reviewed dated manufacturer market catalogs](https://lynkco.com.vn/en) | Individually documented dated or explicitly retrieved catalog observations in Vietnam, India, China, the United States, the United Kingdom, Germany, South Africa, Mexico, Turkey, Russia and Indonesia; includes regional MPVs, Indian cars, motorcycles, scooters, trucks and buses, and announced Torcal | Source attribution; factual product names only |
 
-Year means the source’s model year for NHTSA, year of manufacture for DfT/DVLA (falling back to year of first use when manufacture year is unavailable), catalog year for Atul Auto, vehicle year for NZTA, registration year for Malaysia JPJ, the reporting (registration) year for the EEA register, the year of first admission (first registration anywhere, so imported used vehicles keep their original year) for the Dutch RDW register, the year of manufacture on the registration certificate (ano de fabricação) for the Brazilian SENATRAN register, the Brazilian model year (ano/modelo) for the Hyundai Motor Brasil line-up, and the U.S. model year for FuelEconomy.gov. From 2007 onward, NZTA vehicle year means the year of first registration in New Zealand or overseas. Registration sources are evidence that a make/model was present in that market and do not guarantee a factory model-year designation. Source filters let applications choose the semantics appropriate for their workflow.
+Year means the source’s model year for NHTSA, year of manufacture for DfT/DVLA (falling back to year of first use when manufacture year is unavailable), catalog year for Atul Auto, vehicle year for NZTA, registration year for Malaysia JPJ, the years a model was current in Australia (from its Australian release) for the Green Vehicle Guide, the reporting (registration) year for the EEA register, the year of first admission (first registration anywhere, so imported used vehicles keep their original year) for the Dutch RDW register, the year of manufacture on the registration certificate (ano de fabricação) for the Brazilian SENATRAN register, the Brazilian model year (ano/modelo) for the Hyundai Motor Brasil line-up, and the U.S. model year for FuelEconomy.gov. From 2007 onward, NZTA vehicle year means the year of first registration in New Zealand or overseas. Registration sources are evidence that a make/model was present in that market and do not guarantee a factory model-year designation. Source filters let applications choose the semantics appropriate for their workflow.
 
 UK source attribution: Contains public sector information licensed under the Open Government Licence v3.0. Source: Department for Transport and Driver and Vehicle Licensing Agency.
 
@@ -460,14 +461,14 @@ New coverage in 2.18.0 adds 112 sourced year/model/type records and four makes (
 | | |
 |---|---:|
 | Years | 1957–2027 |
-| Sources | 23 |
+| Sources | 24 |
 | Vehicle types | 7 |
-| Makes | 1,612 |
-| Models | 42,394 |
-| Model years | 197,489 |
-| Make records (`getMakes()`) | 1,624 |
-| Model records (distinct `modelId`) | 46,916 |
-| Model-year records (`getModels()`) | 218,986 |
+| Makes | 1,613 |
+| Models | 42,460 |
+| Model years | 198,994 |
+| Make records (`getMakes()`) | 1,625 |
+| Model records (distinct `modelId`) | 47,333 |
+| Model-year records (`getModels()`) | 220,638 |
 | Bundled TypeScript data | 7.61 MB |
 
 ## Refreshing and rebuilding
@@ -488,6 +489,7 @@ pnpm run refresh:uk-dft
 pnpm run refresh:nhtsa -- --start-year 2025 --end-year 2027 --merge --cache-dir .cache/nhtsa
 pnpm run refresh:nzta-asia-pacific -- --start-year 1990 --end-year 2027
 pnpm run refresh:malaysia-jpj -- --start-year 2015 --end-year 2026
+pnpm run refresh:au-gvg
 pnpm run refresh:eea-co2 -- --start-year 2010 --end-year 2026
 pnpm run refresh:rdw-nl -- --start-year 1990 --end-year 2026
 pnpm run refresh:senatran-br

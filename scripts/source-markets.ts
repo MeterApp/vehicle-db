@@ -104,4 +104,9 @@ export const SOURCE_MARKETS: Record<string, SourceMarketDeclaration> = {
   "india-passenger-sales-catalog": { markets: ["IN"], rationale: "Indian sales catalogs: presence only." },
   "india-tvs-sales-catalog": { markets: ["IN"], rationale: "Indian sales catalogs: presence only." },
   "india-two-wheelers-sales-catalog": { markets: ["IN"], rationale: "Indian sales catalogs: presence only." },
+  "au-gvg": {
+    markets: ["AU"],
+    rationale:
+      "The Australian Green Vehicle Guide lists the new light vehicles (up to 3.5 t) offered for sale in Australia since 2004, from each model's Australian release until it stopped being current. It is close to complete for those years, but its names are marketing names (\"A3 Sportback\", \"Q5 SUV\"), so until its line linkage is reviewed it proves presence only.",
+  },
 };
