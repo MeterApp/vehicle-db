@@ -154,21 +154,21 @@ export function listedName(makeName: string, modelName: string, known: ReadonlyM
 }
 
 /**
- * How many years after its release a vehicle the guide no longer lists as
- * current is taken to have been on sale. The guide marks entries non-current
- * when it tidies up, sometimes years late (the 2015 DB9 GT in 2024); a model
- * that stayed on sale gets new entries as it is updated, so its later years
- * come from those.
+ * How many years after its release one guide entry is taken to show the model
+ * on sale. The guide's own status lags both ways: it marks entries
+ * non-current when it tidies up, sometimes years late (the 2015 DB9 GT in
+ * 2024), and keeps hundreds of long-gone models current (a 2014 McLaren 650S,
+ * a 2015 Ford Mondeo). A model that stays on sale gets new entries as it is
+ * updated, so its later years come from those.
  */
 export const MAX_YEARS_AFTER_RELEASE = 2;
 
-/** The years a vehicle was current in Australia: from its release to the year it stopped (at most `MAX_YEARS_AFTER_RELEASE` later), or to `lastYear` while still current. */
+/** The years one guide entry shows a model on sale in Australia: from its release to the year it stopped, at most `MAX_YEARS_AFTER_RELEASE` later, current or not. */
 export function currentYears(vehicle: Pick<GvgVehicle, "modelReleaseYear" | "nonCurrentOnYear">, lastYear: number): number[] {
   const from = vehicle.modelReleaseYear;
   if (!Number.isInteger(from) || from < 1990 || from > lastYear) return [];
-  const until = vehicle.nonCurrentOnYear && vehicle.nonCurrentOnYear >= from
-    ? Math.min(vehicle.nonCurrentOnYear, from + MAX_YEARS_AFTER_RELEASE, lastYear)
-    : lastYear;
+  const stopped = vehicle.nonCurrentOnYear && vehicle.nonCurrentOnYear >= from ? vehicle.nonCurrentOnYear : lastYear;
+  const until = Math.min(stopped, from + MAX_YEARS_AFTER_RELEASE, lastYear);
   const years: number[] = [];
   for (let year = from; year <= until; year++) years.push(year);
   return years;
