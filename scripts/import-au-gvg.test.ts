@@ -99,7 +99,8 @@ describe("Australian Green Vehicle Guide importer", () => {
     expect(knownStem("ISUZU", "DMAX", known)).toBe("D-MAX");
     expect(knownStem("KIA", "CERATO HATCH", known)).toBe("CERATO");
     expect(knownStem("FORD", "TERRITORY", known)).toBeNull();
-    const catalog = buildSourceCatalog([vehicle({ make: "Isuzu", model: "D-MAX RG", bodyStyle: "Utility", modelReleaseYear: 2026 })], "2026-12-05", 2026, known);
+    const rows = new Map([["ISUZU|DMAX|2026", [{ spelling: "D-MAX", vehicleTypeId: 3 }]]]);
+    const catalog = buildSourceCatalog([vehicle({ make: "Isuzu", model: "D-MAX RG", bodyStyle: "Utility", modelReleaseYear: 2026 })], "2026-12-05", 2026, known, new Set(), rows);
     expect(catalog.modelNames).toEqual(["D-MAX"]);
   });
 
@@ -109,14 +110,32 @@ describe("Australian Green Vehicle Guide importer", () => {
     expect(compactName("D-Max")).toBe("DMAX");
   });
 
-  it("files a model the catalog holds under a type the catalog already gives it", () => {
-    const known = new Map([["CHERY", new Map([["TIGGO4PRO", "Tiggo 4 Pro"]])]]);
-    const types = new Map([["CHERY|Tiggo 4 Pro", new Set([2])], ["FORD|RANGER", new Set([3, 7])]]);
-    const catalog = buildSourceCatalog([vehicle({ make: "Chery", model: "Tiggo 4 Pro", bodyStyle: "SUV" }), vehicle({ make: "Ford", model: "Ranger", bodyStyle: "Utility" }), vehicle({ make: "Ford", model: "Territory", bodyStyle: "SUV" })], "2026-12-05", 2026, known, new Set(), types);
-    const typeOf = (name: string) => catalog.models.find((row) => catalog.modelNames[row[3]] === name)?.[4];
-    expect(typeOf("Tiggo 4 Pro")).toBe(2);
-    expect(typeOf("RANGER")).toBe(3);
-    expect(typeOf("TERRITORY")).toBe(7);
+  it("lists a model the catalog holds only on the rows the catalog has, in their spelling and type", () => {
+    const known = new Map([["CHERY", new Map([["TIGGO4PRO", "Tiggo 4 Pro"]])], ["MAZDA", new Map([["MX5", "MX-5"]])]]);
+    const rows = new Map([
+      ["CHERY|TIGGO4PRO|2024", [{ spelling: "Tiggo 4 Pro", vehicleTypeId: 2 }]],
+      ["MAZDA|MX5|2024", [{ spelling: "MX-5", vehicleTypeId: 2 }, { spelling: "MX 5", vehicleTypeId: 2 }]],
+    ]);
+    const catalog = buildSourceCatalog(
+      [
+        vehicle({ make: "Chery", model: "Tiggo 4 Pro", bodyStyle: "SUV", modelReleaseYear: 2024 }),
+        vehicle({ make: "Mazda", model: "MX-5", bodyStyle: "Convertible", modelReleaseYear: 2024 }),
+        vehicle({ make: "Ford", model: "Territory", bodyStyle: "SUV", modelReleaseYear: 2024 }),
+      ],
+      "2026-12-05",
+      2026,
+      known,
+      new Set(),
+      rows,
+    );
+    const listed = catalog.models.map((row) => `${row[0]} ${catalog.modelNames[row[3]]} t${row[4]}`).sort();
+    // The SUV joins the catalog's passenger-car row; 2025 and 2026, which the catalog lacks, are not added.
+    expect(listed).toContain("2024 Tiggo 4 Pro t2");
+    expect(listed.filter((row) => row.includes("Tiggo"))).toEqual(["2024 Tiggo 4 Pro t2"]);
+    // The catalog's own first spelling, never a new one.
+    expect(listed.filter((row) => row.includes("MX"))).toEqual(["2024 MX-5 t2"]);
+    // A name the catalog lacks is listed in every year the guide shows it.
+    expect(listed.filter((row) => row.includes("TERRITORY"))).toEqual(["2024 TERRITORY t7", "2025 TERRITORY t7", "2026 TERRITORY t7"]);
   });
 
   it("salts a model ID that would land on one another source already uses", () => {

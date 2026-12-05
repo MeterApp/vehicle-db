@@ -190,17 +190,25 @@ export function knownCatalogNames(compactPath: string): Map<string, Map<string, 
   return readCatalogNames(compactPath).names;
 }
 
-/**
- * The vehicle types the rest of the catalog files each make and model under
- * (`MAKE|SPELLING`, and `MAKE|SPELLING|YEAR` for one year), so a guide vehicle the catalog holds joins its rows
- * instead of adding the same model under another type (the guide's "SUV" is a
- * passenger car to most registers and an MPV to vPIC).
- */
-export function knownCatalogTypes(compactPath: string): Map<string, Set<number>> {
-  return readCatalogNames(compactPath).types;
+/** One row the rest of the catalog already holds for a make and model in a year: its spelling and vehicle type. */
+export interface CatalogRow {
+  spelling: string;
+  vehicleTypeId: number;
 }
 
-function readCatalogNames(compactPath: string): { names: Map<string, Map<string, string>>; types: Map<string, Set<number>> } {
+/**
+ * The car, truck and MPV rows the rest of the catalog holds, keyed
+ * `MAKE|COMPACTNAME|YEAR`. A guide vehicle whose model the catalog already
+ * holds is listed only on these rows: it adds Australian evidence to them,
+ * never a year, a spelling or a type the catalog did not have, so it cannot
+ * change which name a request resolves to (2.109.0 did: "MX 5", "M-CLASS"
+ * in the ML-Class years).
+ */
+export function knownCatalogRows(compactPath: string): Map<string, CatalogRow[]> {
+  return readCatalogNames(compactPath).rows;
+}
+
+function readCatalogNames(compactPath: string): { names: Map<string, Map<string, string>>; rows: Map<string, CatalogRow[]> } {
   const catalog = JSON.parse(fs.readFileSync(compactPath, "utf8")) as {
     sources: { source_id: string }[];
     makes: { make_id: number; make_name: string }[];
@@ -211,7 +219,7 @@ function readCatalogNames(compactPath: string): { names: Map<string, Map<string,
   const ownBit = own >= 0 ? 2 ** own : 0;
   const makeNames = new Map(catalog.makes.map((make) => [make.make_id, make.make_name]));
   const known = new Map<string, Map<string, string>>();
-  const types = new Map<string, Set<number>>();
+  const rows = new Map<string, CatalogRow[]>();
   for (const row of catalog.models) {
     if (ownBit && (row[5] & ~ownBit) === 0) continue;
     const makeName = makeNames.get(row[1]);
@@ -220,20 +228,18 @@ function readCatalogNames(compactPath: string): { names: Map<string, Map<string,
     const spelling = catalog.modelNames[row[3]];
     if (!names.has(compactName(spelling))) names.set(compactName(spelling), spelling);
     known.set(makeName, names);
-    for (const key of [`${makeName}|${names.get(compactName(spelling))}`, `${makeName}|${names.get(compactName(spelling))}|${row[0]}`]) {
-      const set = types.get(key) ?? new Set<number>();
-      set.add(row[4]);
-      types.set(key, set);
-    }
+    if (!TYPES_BY_ID.has(row[4])) continue;
+    const key = `${makeName}|${compactName(spelling)}|${row[0]}`;
+    const list = rows.get(key) ?? [];
+    if (!list.some((r) => r.spelling === spelling && r.vehicleTypeId === row[4])) list.push({ spelling, vehicleTypeId: row[4] });
+    rows.set(key, list);
   }
-  return { names: known, types };
+  return { names: known, rows };
 }
 
-/** The guide's type when the catalog files the model under it too (or holds no car, truck or MPV row of it), else the catalog's lowest of those types. */
-export function catalogType(guideType: { id: number; name: string }, known: ReadonlySet<number> | undefined): { id: number; name: string } {
-  const road = [...(known ?? [])].filter((id) => TYPES_BY_ID.has(id));
-  if (road.length === 0 || road.includes(guideType.id)) return guideType;
-  return TYPES_BY_ID.get(Math.min(...road))!;
+/** The existing row a guide vehicle joins: the one of the guide's type, else the one of the lowest type. */
+export function joinedRow(guideTypeId: number, rows: readonly CatalogRow[]): CatalogRow {
+  return rows.find((row) => row.vehicleTypeId === guideTypeId) ?? [...rows].sort((a, b) => a.vehicleTypeId - b.vehicleTypeId)[0];
 }
 
 /** The model IDs other sources already use in a built `data/compact.json`: this source's hashed IDs must not land on one. */
@@ -257,7 +263,7 @@ export function buildSourceCatalog(
   lastYear = Number(retrievedAt.slice(0, 4)),
   known: ReadonlyMap<string, ReadonlyMap<string, string>> = new Map(),
   takenModelIds: ReadonlySet<number> = new Set(),
-  knownTypes: ReadonlyMap<string, ReadonlySet<number>> = new Map(),
+  knownRows: ReadonlyMap<string, readonly CatalogRow[]> = new Map(),
 ): SourceCatalog {
   const entries = new Map<string, RawEntry>();
   const usedTypes = new Map<number, string>();
@@ -266,12 +272,20 @@ export function buildSourceCatalog(
     const modelName = makeName ? listedName(makeName, vehicle.model ?? "", known) : null;
     if (!modelName) continue;
     const guideType = vehicleTypeOf(vehicle);
+    const heldByCatalog = known.get(makeName)?.has(compactName(modelName)) ?? false;
     for (const year of currentYears(vehicle, lastYear)) {
-      const type = catalogType(guideType, knownTypes.get(`${makeName}|${modelName}|${year}`) ?? knownTypes.get(`${makeName}|${modelName}`));
-      const key = `${year}\u0000${makeName}\u0000${modelName}\u0000${type.id}`;
+      let listed = { modelName, vehicleTypeId: guideType.id };
+      if (heldByCatalog) {
+        const rows = knownRows.get(`${makeName}|${compactName(modelName)}|${year}`);
+        // A year, spelling or type the catalog does not hold for the model would change what a name resolves to.
+        if (!rows?.length) continue;
+        const joined = joinedRow(guideType.id, rows);
+        listed = { modelName: joined.spelling, vehicleTypeId: joined.vehicleTypeId };
+      }
+      const key = `${year}\u0000${makeName}\u0000${listed.modelName}\u0000${listed.vehicleTypeId}`;
       if (entries.has(key)) continue;
-      entries.set(key, { year, makeName, modelName, vehicleTypeId: type.id });
-      usedTypes.set(type.id, type.name);
+      entries.set(key, { year, makeName, modelName: listed.modelName, vehicleTypeId: listed.vehicleTypeId });
+      usedTypes.set(listed.vehicleTypeId, TYPES_BY_ID.get(listed.vehicleTypeId)!.name);
     }
   }
 
@@ -394,7 +408,7 @@ async function main(): Promise<void> {
   const vehicles = input ? readSavedPages(input) : await fetchAll();
   console.log(`${vehicles.length.toLocaleString()} vehicles read`);
   const compactPath = path.join(__dirname, "..", "data", "compact.json");
-  const catalog = writeSnapshot(outPath, buildSourceCatalog(vehicles, undefined, undefined, knownCatalogNames(compactPath), catalogModelIds(compactPath), knownCatalogTypes(compactPath)), prune);
+  const catalog = writeSnapshot(outPath, buildSourceCatalog(vehicles, undefined, undefined, knownCatalogNames(compactPath), catalogModelIds(compactPath), knownCatalogRows(compactPath)), prune);
   console.log("\nDone!");
   console.log(`  Makes:         ${catalog.makes.length.toLocaleString()}`);
   console.log(`  Model names:   ${catalog.modelNames.length.toLocaleString()}`);
