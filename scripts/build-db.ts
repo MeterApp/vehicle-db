@@ -48,6 +48,7 @@ const SOURCE_PRIORITY = [
   "india-passenger-sales-catalog",
   "india-tvs-sales-catalog",
   "india-two-wheelers-sales-catalog",
+  "au-gvg",
 ];
 // Preserve previously shipped make IDs as source coverage expands, so stored
 // selections remain valid even when an earlier-priority source gains a make.

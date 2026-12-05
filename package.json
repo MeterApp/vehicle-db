@@ -1,6 +1,6 @@
 {
   "name": "@meterapp/vehicle-db",
-  "version": "2.108.0",
+  "version": "2.109.0",
   "description": "Offline international database of car, motorcycle, truck and bus makes, models and years (1990-2027, plus individually reviewed earlier vehicles) for vehicle pickers, autocomplete and validation, with transparent car images for every entry through carimage.dev",
   "repository": {
     "type": "git",
@@ -75,6 +75,7 @@
     "refresh:uk-dft": "tsx scripts/import-uk-dft.ts",
     "refresh:nzta-asia-pacific": "tsx scripts/import-nzta-asia-pacific.ts",
     "refresh:malaysia-jpj": "tsx scripts/import-malaysia-jpj.ts",
+    "refresh:au-gvg": "tsx scripts/import-au-gvg.ts",
     "refresh:eea-co2": "tsx scripts/import-eea-co2.ts",
     "refresh:rdw-nl": "tsx scripts/import-rdw-nl.ts",
     "refresh:senatran-br": "tsx scripts/import-senatran-br.ts",

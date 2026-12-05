@@ -134,6 +134,7 @@ describe("getDataSources", () => {
       "india-passenger-sales-catalog",
       "india-tvs-sales-catalog",
       "india-two-wheelers-sales-catalog",
+      "au-gvg",
     ]);
 
     const ukSource = sources.find((source) => source.sourceId === UK_DFT_SOURCE_ID)!;

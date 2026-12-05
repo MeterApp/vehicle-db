@@ -72,6 +72,15 @@ describe("market answers", () => {
     expect(answer("TOYOTA", "TACOMA", 2026, "GB")).toBe("unknown");
   });
 
+  it("reads the Australian Green Vehicle Guide: presence only, never absence", () => {
+    expect(answer("FORD", "FALCON", 2012, "AU")).toBe("listed");
+    expect(answer("HOLDEN", "COMMODORE", 2015, "AU")).toBe("listed");
+    expect(answer("ISUZU", "D-MAX", 2022, "AU")).toBe("listed");
+    expect(getRowMarkets({ ...row("ISUZU", "D-MAX", 2022), markets: ["AU"] })![0].evidence).toContain("au-gvg");
+    // A US-only pickup the guide does not hold stays unknown in Australia: the guide never answers absent.
+    expect(answer("HONDA", "RIDGELINE", 2020, "AU")).toBe("unknown");
+  });
+
   it("reads the Malaysian and New Zealand registers", () => {
     expect(answer("PERODUA", "MYVI", 2022, "MY")).toBe("listed");
     expect(answer("NISSAN", "PATROL", 2020, "NZ")).toBe("listed");
@@ -86,7 +95,8 @@ describe("market answers", () => {
     expect(answer("TOYOTA", "TUNDRA", 2024, "AU")).toBe("listed");
     expect(answer("TOYOTA", "TUNDRA", 2023, "AU")).toBe("unknown");
     expect(answer("FORD", "F-150", 2023, "AU")).toBe("listed");
-    expect(answer("FORD", "F-150", 2022, "AU")).toBe("unknown");
+    // The Australian register lists the 2023 F-150, a year either way; the offer itself is dated from 2023.
+    expect(getRowMarkets({ ...row("FORD", "F-150", 2022), markets: ["AU"] })![0].evidence).toEqual(["au-gvg"]);
     expect(answer("CHEVROLET", "SILVERADO HD", 2019, "AU")).toBe("listed");
     expect(answer("GMC", "YUKON", 2025, "NZ")).toBe("listed");
     expect(answer("GMC", "YUKON", 2024, "AU")).toBe("unknown");
