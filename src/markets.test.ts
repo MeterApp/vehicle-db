@@ -73,7 +73,8 @@ describe("market answers", () => {
   });
 
   it("reads the Australian Green Vehicle Guide: presence only, never absence", () => {
-    expect(answer("FORD", "FALCON", 2012, "AU")).toBe("listed");
+    expect(answer("HOLDEN", "VOLT", 2013, "AU")).toBe("listed");
+    expect(answer("HSV", "GTS", 2016, "AU")).toBe("listed");
     expect(answer("HOLDEN", "COMMODORE", 2015, "AU")).toBe("listed");
     expect(answer("ISUZU", "D-MAX", 2022, "AU")).toBe("listed");
     expect(getRowMarkets({ ...row("ISUZU", "D-MAX", 2022), markets: ["AU"] })![0].evidence).toContain("au-gvg");
