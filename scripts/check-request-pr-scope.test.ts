@@ -8,6 +8,11 @@ const dataRelease = ["CHANGELOG.md", "README.md", "data/compact.json", "data/evi
 test("a data release with a version bump is in scope", () => {
   expect(requestScopeProblems({ headRef: "request/67a61efe-vinfast-vf-5", paths: dataRelease, basePackageJson: pkg(), headPackageJson: pkg({ version: "2.69.0" }) })).toEqual([]);
 });
+test("a release that adds a model name also regenerates src/market-data.ts and stays in scope", () => {
+  // #138: new model names (141, Tiba) shift the name indexes that market-data.ts stores.
+  expect(outOfScopePaths([...dataRelease, "src/market-data.ts"])).toEqual([]);
+  expect(outOfScopePaths(["src/markets.ts", "src/market-data.test.ts"])).toEqual(["src/market-data.test.ts", "src/markets.ts"]);
+});
 test("code, workflows, dependencies and the lockfile are out of scope", () => {
   expect(outOfScopePaths([...dataRelease, ".github/workflows/publish.yml", "scripts/build-db.ts", "src/index.ts", "pnpm-lock.yaml", "src/data.test.ts"]))
     .toEqual([".github/workflows/publish.yml", "pnpm-lock.yaml", "scripts/build-db.ts", "src/data.test.ts", "src/index.ts"]);
