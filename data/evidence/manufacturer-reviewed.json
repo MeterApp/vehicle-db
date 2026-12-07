@@ -8866,6 +8866,17 @@
       "url": "https://www.volkswagen-newsroom.com/en/volkswagen-group-china-4068",
       "note": "Volkswagen Newsroom's Volkswagen Group China page lists the Sagitar in the FAW-Volkswagen Volkswagen-brand line-up (facts 'As of May 2026'); opened 2026-12-07. Calendar year of retrieval only, not model year. Retrieved 2026-12-07.",
       "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2025,
+      "makeId": 448,
+      "make": "TOYOTA",
+      "model": "Avanza",
+      "vehicleTypeId": 7,
+      "market": "PH",
+      "url": "https://web.archive.org/web/20250619023125/https://toyota.com.ph/Avanza",
+      "note": "Toyota Motor Philippines' Avanza model page (Internet Archive capture 2025-06-19) offers the Avanza MPV with its variants in the Philippines. PT Toyota Astra Motor's Indonesian page (https://web.archive.org/web/20250619023139/https://www.toyota.astra.co.id/product/avanza, capture 2025-06-19) offers the same nameplate as 'All New Avanza' with E and G types; 'All New' is marketing text, not part of the name. Calendar year of the dated captures only, not factory model year; continues the TOYOTA AVANZA rows of the Malaysia JPJ register (2015-2024). Retrieved 2026-12-07.",
+      "yearBasis": "catalog-year"
     }
   ],
   "catalogYearMetadata": {
@@ -8873,7 +8884,7 @@
     "name": "Reviewed dated manufacturer market catalogs",
     "url": "https://lynkco.com.vn/en",
     "license": "Source attribution (factual product names only)",
-    "region": "Vietnam, India, China and United States, Germany, United Kingdom, South Africa, Mexico, Turkey, Russia, United Kingdom (Jeep), Croatia and France (Renault, Renault Trucks), Australia (Toyota, Nissan, Ford, Isuzu), Philippines (Kia, Honda), Chile (Chevrolet, Chery, Suzuki, Kia, Great Wall, Maxus), Indonesia (Toyota), South Korea (Hyundai)",
+    "region": "Vietnam, India, China and United States, Germany, United Kingdom, South Africa, Mexico, Turkey, Russia, United Kingdom (Jeep), Croatia and France (Renault, Renault Trucks), Australia (Toyota, Nissan, Ford, Isuzu), Philippines (Kia, Honda, Toyota), Chile (Chevrolet, Chery, Suzuki, Kia, Great Wall, Maxus), Indonesia (Toyota), South Korea (Hyundai)",
     "retrievedAt": "2026-12-03",
     "yearBasis": "catalog-year",
     "description": "Individually reviewed dated sales, portfolio, launch and explicitly retrieved catalog observations. Catalog years are observations, not factory model years. Includes announced Torcal, not delivery-year proof. Per-record sources and scopes remain in data/evidence/manufacturer-reviewed.json."
