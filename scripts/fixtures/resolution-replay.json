@@ -226,5 +226,9 @@
   {"query":"2026 Isuzu D-MAX Space Cab Ute","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["D-MAX","D-MAX Single Cab Chassis","D-MAX Space Cab Chassis","D-MAX Crew Cab Chassis"]},
   {"query":"2021 Isuzu D-MAX Crew Cab Chassis","cohort":"synthetic","options":{"market":"GB","yearBasis":"catalog-year"},"expectedStatus":"SCOPE_UNVERIFIED","forbiddenModelNames":["D-MAX Single Cab Chassis","D-MAX Space Cab Chassis","D-MAX Space Cab Ute"]},
   {"query":"2022 Isuzu D-MAX","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["D-MAX Single Cab Chassis","D-MAX Space Cab Chassis","D-MAX Space Cab Ute","D-MAX Crew Cab Chassis"]},
-  {"query":"2022 Isuzu D-MAX","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"SCOPE_UNVERIFIED","forbiddenModelNames":["D-MAX Single Cab Chassis","D-MAX Space Cab Chassis","D-MAX Space Cab Ute","D-MAX Crew Cab Chassis"]}
+  {"query":"2022 Isuzu D-MAX","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"SCOPE_UNVERIFIED","forbiddenModelNames":["D-MAX Single Cab Chassis","D-MAX Space Cab Chassis","D-MAX Space Cab Ute","D-MAX Crew Cab Chassis"]},
+  {"query":"2025 Fangchengbao BAO 5","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["TAI 3"]},
+  {"query":"2025 Fangchengbao TAI 3","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["BAO 5"]},
+  {"query":"2025 Toyota bZ3X","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["bZ4X","BZ4X"]},
+  {"query":"2025 Toyota bZ4X","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["bZ3X"]}
 ]
