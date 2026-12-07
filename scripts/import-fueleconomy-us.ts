@@ -7,6 +7,10 @@
  * make and model exactly equal a mapped epaModel is published under the
  * derivative's model name for that model year. Observed years and EPA record IDs
  * are written to data/evidence/fueleconomy-us-body-derivatives-observed.json.
+ *
+ * Body families in the same file ("GLE Coupe", "4 Series Gran Coupe") publish one
+ * model per body of a nameplate from the exact EPA names reviewed for it, in the
+ * model years those names appear and no other.
  */
 import fs from "fs";
 import path from "path";
@@ -22,13 +26,20 @@ export interface DerivativeObservation { make: string; model: string; years: num
 export function loadBodyDerivatives(filePath = DERIVATIVES_PATH): BodyDerivative[] {
   return (JSON.parse(fs.readFileSync(filePath, "utf8")) as { derivatives: BodyDerivative[] }).derivatives;
 }
+/** A reviewed body family: every EPA configuration of one body of a nameplate, published as one model named as the maker names the body. */
+/** `modelId` is set only where an earlier release already published this model name from another source: the family keeps that ID in every year. */
+export interface BodyFamily extends BodyDerivative { baseModel: string; modelId?: number }
+export function loadBodyFamilies(filePath = DERIVATIVES_PATH): BodyFamily[] {
+  return (JSON.parse(fs.readFileSync(filePath, "utf8")) as { families?: BodyFamily[] }).families ?? [];
+}
 /** Rows for mapped EPA names, renamed to the derivative model; every year of the feed counts. */
 export function bodyDerivativeRows(rows: Record<string, string>[], derivatives: BodyDerivative[], observations: DerivativeObservation[] = []): Record<string, string>[] {
   const out: Record<string, string>[] = [];
   for (const d of derivatives) {
     const matched = rows.filter(r => r.make.trim() === d.make && d.epaModels.includes(r.model.trim()));
     if (!matched.length) throw new Error(`EPA body derivative ${d.make} ${d.model} matched no configurations`);
-    out.push(...matched.map(r => ({ ...r, model: d.model })));
+    const publishedId = (d as BodyFamily).modelId;
+    out.push(...matched.map(r => ({ ...r, model: d.model, ...(publishedId ? { publishedModelId: String(publishedId) } : {}) })));
     observations.push({ make: d.make, model: d.model, years: [...new Set(matched.map(r => Number(r.year)))].sort((a, b) => a - b), epaIds: matched.map(r => r.id).sort((a, b) => Number(a) - Number(b)) });
   }
   return out;
@@ -75,7 +86,11 @@ export function buildSourceCatalog(rows: Record<string, string>[], retrievedAt: 
     const make = r.make.trim().toUpperCase(), model = r.model.trim(), year = Number(r.year);
     if (!make || !model || !Number.isInteger(year) || year < 1984 || year > 2200 || !/^\d+$/.test(r.id)) throw new Error("Invalid EPA identity");
     const type = epaVehicleType(r.VClass);
-    const tuple: SourceCatalog["models"][number] = [year, makeIds.get(make)!, id(`fueleconomy-us:model:${make}:${model.toUpperCase()}`), names.get(model)!, type];
+    const modelKey = `fueleconomy-us:model:${make}:${model.toUpperCase()}`;
+    let modelId: number;
+    if (r.publishedModelId) { modelId = Number(r.publishedModelId); if (!Number.isSafeInteger(modelId) || modelId <= 0) throw new Error("Invalid published model ID"); assertNoIdCollision(used, modelId, modelKey, "EPA"); }
+    else modelId = id(modelKey);
+    const tuple: SourceCatalog["models"][number] = [year, makeIds.get(make)!, modelId, names.get(model)!, type];
     unique.set(tuple.join(":"), tuple);
   }
   const models = [...unique.values()].sort((a, b) => a[0] - b[0] || a[1] - b[1] || a[3] - b[3] || a[4] - b[4]);
@@ -105,7 +120,7 @@ async function main() {
   const rows = allRows.filter(r => Number(r.year) >= start && Number(r.year) <= end);
   if (!rows.length) throw new Error("EPA returned no rows in requested range");
   const observations: DerivativeObservation[] = [];
-  const derivativeRows = bodyDerivativeRows(allRows, loadBodyDerivatives(), observations);
+  const derivativeRows = bodyDerivativeRows(allRows, [...loadBodyDerivatives(), ...loadBodyFamilies()], observations);
   const retrievedAt = args["retrieved-at"] ?? new Date().toISOString().slice(0, 10);
   fs.writeFileSync(OBSERVED_PATH, `${JSON.stringify({ source: FEED_URL, retrievedAt, sha256: createHash("sha256").update(csv).digest("hex"), derivatives: observations }, null, 2)}\n`);
   if (args["derivatives-only"]) {

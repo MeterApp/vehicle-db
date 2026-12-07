@@ -51,5 +51,315 @@
       "bodyStyle": "Estate",
       "epaModels": ["Legacy Wagon", "Legacy Wagon 4WD", "Legacy Wagon AWD", "Legacy Wagon AWD Turbo"]
     }
+  ],
+  "familiesReviewedAt": "2026-12-07",
+  "familyRule": "A body family is one catalog model per body of a nameplate, named as the maker names that body in the United States (nameplate plus body designation: Mercedes-Benz 'GLE Coupe' and 'C-Class Cabriolet', BMW '4 Series Gran Coupe', Kia 'Niro EV'). A family year is published for every EPA model year with a configuration whose make and model name exactly equal one of the reviewed epaModels, and for no other year. Every epaModel carries the body designation in its own EPA name (Coupe, Convertible, Gran Coupe, Gran Turismo, Sport(s) Wagon, Roadster, Spyder, CrossCabriolet, or Electric for the Kia EV models) and belongs to the family's baseModel nameplate; engine, drivetrain and AMG or M Performance variants of one body share the family, as the E-Class Wagon mapping already does. EPA 'Convertible' is published under the maker's word where the maker uses another one (Mercedes-Benz Cabriolet). Families are mapped only where the body differs from the nameplate's base body, so sedans, the coupe of a coupe-only nameplate (BMW M2, Lamborghini Huracan) and names without a body word are not mapped. A modelId on a family is the ID an earlier release published for that model name from the manufacturer-reviewed source (BMW 4 Series Coupe, Convertible and Gran Coupe, model years 2014, 2024 and 2025); the family keeps it in every year. The exact EPA configuration names stay published one-to-one beside the family. Names reviewed are those in EPA model years 2010-2027; the same exact name in an earlier model year counts. EPA does not name these, so they are not mapped: Mazda MX-5 RF (EPA lists only 'MX-5'), Ford Bronco 2-Door and 4-Door (EPA lists trims, not door counts), Lamborghini Huracan EVO (EPA lists 'Huracan Spyder' without EVO), Nissan Titan XD (above the EPA light-duty labelling weight, not in the feed). Absence of a mapped name in a year is not evidence that the body was not sold.",
+  "families": [
+    {
+      "make": "Mercedes-Benz",
+      "model": "GLE Coupe",
+      "bodyStyle": "Coupe",
+      "baseModel": "GLE",
+      "epaModels": [
+        "AMG GLE43 4matic Coupe", "AMG GLE53 4matic Plus Coupe", "AMG GLE63 S 4matic Plus Coupe", "AMG GLE63 S Coupe", "GLE450 4matic (coupe)",
+        "GLE450 AMG Coupe"
+      ]
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "GLC Coupe",
+      "bodyStyle": "Coupe",
+      "baseModel": "GLC",
+      "epaModels": [
+        "AMG GLC43 4matic Coupe", "AMG GLC53 4matic Plus (coupe)", "AMG GLC63 4matic Coupe", "AMG GLC63 4matic Plus Coupe",
+        "AMG GLC63 S 4matic Coupe", "AMG GLC63 S 4matic Plus Coupe", "AMG GLC63 S E Performance (coupe)", "GLC300 4matic (coupe)",
+        "GLC300 4matic Coupe"
+      ]
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "C-Class Coupe",
+      "bodyStyle": "Coupe",
+      "baseModel": "C-Class",
+      "epaModels": [
+        "AMG C43 4matic Coupe", "AMG C63 Coupe", "AMG C63 S Coupe", "C250 Coupe", "C300 4matic Coupe", "C300 Coupe", "C350 4matic Coupe",
+        "C350 Coupe", "C63 AMG Black Series Coupe", "C63 AMG Coupe"
+      ]
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "C-Class Cabriolet",
+      "bodyStyle": "Convertible",
+      "baseModel": "C-Class",
+      "epaModels": [
+        "AMG C43 4matic Convertible", "AMG C63 Convertible", "AMG C63 S Convertible", "C300 4matic Convertible", "C300 Convertible"
+      ]
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "E-Class Coupe",
+      "bodyStyle": "Coupe",
+      "baseModel": "E-Class",
+      "epaModels": [
+        "AMG E53 4matic Plus Coupe", "E350 4matic Coupe", "E350 Coupe", "E400 4matic Coupe", "E400 Coupe", "E450 4matic Coupe", "E450 Coupe",
+        "E550 Coupe"
+      ]
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "E-Class Cabriolet",
+      "bodyStyle": "Convertible",
+      "baseModel": "E-Class",
+      "epaModels": [
+        "AMG E53 4matic Plus Convertible", "E350 Convertible", "E400 4matic Convertible", "E400 Convertible", "E450 4matic Convertible",
+        "E450 Convertible", "E550 Convertible"
+      ]
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "S-Class Coupe",
+      "bodyStyle": "Coupe",
+      "baseModel": "S-Class",
+      "epaModels": [
+        "AMG S63 4matic Coupe", "AMG S63 4matic Plus Coupe", "AMG S65 Coupe", "S550 4matic Coupe", "S560 4matic Coupe", "S63 AMG 4matic Coupe",
+        "S65 AMG Coupe"
+      ]
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "S-Class Cabriolet",
+      "bodyStyle": "Convertible",
+      "baseModel": "S-Class",
+      "epaModels": [
+        "AMG S63 4matic Convertible", "AMG S63 4matic Plus Convertible", "AMG S65 Convertible", "S550 Convertible", "S560 Convertible",
+        "S65 AMG Convertible"
+      ]
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "CLE Coupe",
+      "bodyStyle": "Coupe",
+      "baseModel": "CLE",
+      "epaModels": [
+        "AMG CLE53 4matic Plus (coupe)", "CLE300 4matic (Coupe)", "CLE450 4matic (Coupe)"
+      ]
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "CLE Cabriolet",
+      "bodyStyle": "Convertible",
+      "baseModel": "CLE",
+      "epaModels": [
+        "AMG CLE53 4matic Plus (convertible)", "CLE300 4matic (Convertible)", "CLE450 4matic (Convertible)"
+      ]
+    },
+    { "make": "BMW", "model": "1 Series Convertible", "bodyStyle": "Convertible", "baseModel": "1 Series", "epaModels": ["128ci Convertible", "135i Convertible"] },
+    {
+      "make": "BMW",
+      "model": "2 Series Coupe",
+      "bodyStyle": "Coupe",
+      "baseModel": "2 Series",
+      "epaModels": [
+        "230i Coupe", "230i xDrive Coupe", "M240i Coupe", "M240i Coupe M Performance", "M240i xDrive Coupe", "M240i xDrive Coupe M Performance"
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "2 Series Convertible",
+      "bodyStyle": "Convertible",
+      "baseModel": "2 Series",
+      "epaModels": [
+        "228i Convertible", "228i xDrive Convertible", "230i Convertible", "230i xDrive Convertible", "M235i Convertible",
+        "M235i xDrive Convertible", "M240i Convertible", "M240i xDrive Convertible"
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "2 Series Gran Coupe",
+      "bodyStyle": "Gran Coupe",
+      "baseModel": "2 Series",
+      "epaModels": [
+        "228 Gran Coupe", "228 xDrive Gran Coupe", "228i Gran Coupe", "228i xDrive Gran Coupe", "M235 xDrive Gran Coupe", "M235i xDrive Gran Coupe"
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "3 Series Coupe",
+      "bodyStyle": "Coupe",
+      "baseModel": "3 Series",
+      "epaModels": [
+        "328i Coupe", "328i Coupe xDrive", "335i Coupe", "335i Coupe xDrive", "335is Coupe"
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "3 Series Convertible",
+      "bodyStyle": "Convertible",
+      "baseModel": "3 Series",
+      "epaModels": [
+        "328ci Convertible", "328i Convertible", "335ci Convertible", "335i Convertible", "335is Convertible"
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "3 Series Gran Turismo",
+      "bodyStyle": "Gran Turismo",
+      "baseModel": "3 Series",
+      "epaModels": [
+        "328i xDrive Gran Turismo", "330i xDrive Gran Turismo", "335i xDrive Gran Turismo", "340i xDrive Gran Turismo"
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "3 Series Sports Wagon",
+      "bodyStyle": "Estate",
+      "baseModel": "3 Series",
+      "epaModels": [
+        "328d xDrive Sports Wagon", "328i Sport Wagon", "328i Sport Wagon xDrive", "328i Sports Wagon", "328i xDrive Sport Wagon",
+        "328i xDrive Sports Wagon", "330i xDrive Sports Wagon"
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "4 Series Coupe",
+      "modelId": 1126006782,
+      "bodyStyle": "Coupe",
+      "baseModel": "4 Series",
+      "epaModels": [
+        "428i Coupe", "428i xDrive Coupe", "430i Coupe", "430i xDrive Coupe", "435i Coupe", "435i xDrive Coupe", "440i Coupe", "440i xDrive Coupe",
+        "M440i Coupe", "M440i xDrive Coupe"
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "4 Series Convertible",
+      "modelId": 2953619411,
+      "bodyStyle": "Convertible",
+      "baseModel": "4 Series",
+      "epaModels": [
+        "428i Convertible", "428i xDrive Convertible", "430i Convertible", "430i xDrive Convertible", "435i Convertible", "435i xDrive Convertible",
+        "440i Convertible", "440i xDrive Convertible", "M440i Convertible", "M440i xDrive Convertible"
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "4 Series Gran Coupe",
+      "modelId": 2889216836,
+      "bodyStyle": "Gran Coupe",
+      "baseModel": "4 Series",
+      "epaModels": [
+        "428i Gran Coupe", "428i xDrive Gran Coupe", "430i Gran Coupe", "430i xDrive Gran Coupe", "435i Gran Coupe", "435i xDrive Gran Coupe",
+        "440i Gran Coupe", "440i xDrive Gran Coupe", "M440i Gran Coupe", "M440i xDrive Gran Coupe"
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "5 Series Gran Turismo",
+      "bodyStyle": "Gran Turismo",
+      "baseModel": "5 Series",
+      "epaModels": [
+        "535i Gran Turismo", "535i xDrive Gran Turismo", "550i Gran Turismo", "550i xDrive Gran Turismo"
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "6 Series Coupe",
+      "bodyStyle": "Coupe",
+      "baseModel": "6 Series",
+      "epaModels": [
+        "640i Coupe", "640i xDrive Coupe", "650i Coupe", "650i Coupe xDrive", "650i xDrive Coupe"
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "6 Series Convertible",
+      "bodyStyle": "Convertible",
+      "baseModel": "6 Series",
+      "epaModels": [
+        "640i Convertible", "640i xDrive Convertible", "650ci Convertible", "650i Convertible", "650i Convertible xDrive", "650i xDrive Convertible"
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "6 Series Gran Coupe",
+      "bodyStyle": "Gran Coupe",
+      "baseModel": "6 Series",
+      "epaModels": [
+        "640i Gran Coupe", "640i xDrive Gran Coupe", "650i Gran Coupe", "650i xDrive Gran Coupe"
+      ]
+    },
+    { "make": "BMW", "model": "6 Series Gran Turismo", "bodyStyle": "Gran Turismo", "baseModel": "6 Series", "epaModels": ["640i xDrive Gran Turismo"] },
+    { "make": "BMW", "model": "8 Series Coupe", "bodyStyle": "Coupe", "baseModel": "8 Series", "epaModels": ["840i Coupe", "840i xDrive Coupe", "M850i xDrive Coupe"] },
+    {
+      "make": "BMW",
+      "model": "8 Series Convertible",
+      "bodyStyle": "Convertible",
+      "baseModel": "8 Series",
+      "epaModels": [
+        "840i Convertible", "840i xDrive Convertible", "M850i xDrive Convertible"
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "8 Series Gran Coupe",
+      "bodyStyle": "Gran Coupe",
+      "baseModel": "8 Series",
+      "epaModels": [
+        "840i Gran Coupe", "840i xDrive Gran Coupe", "M850i xDrive Gran Coupe"
+      ]
+    },
+    { "make": "BMW", "model": "M3 Coupe", "bodyStyle": "Coupe", "baseModel": "M3", "epaModels": ["M3 Coupe"] },
+    { "make": "BMW", "model": "M3 Convertible", "bodyStyle": "Convertible", "baseModel": "M3", "epaModels": ["M3 Convertible"] },
+    {
+      "make": "BMW",
+      "model": "M4 Coupe",
+      "bodyStyle": "Coupe",
+      "baseModel": "M4",
+      "epaModels": [
+        "M4 CS Coupe", "M4 CSL Coupe", "M4 Competition Coupe", "M4 Competition M xDrive Coupe", "M4 Coupe", "M4 Coupe Competition"
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "M4 Convertible",
+      "bodyStyle": "Convertible",
+      "baseModel": "M4",
+      "epaModels": [
+        "M4 Competition M xDrive Convertible", "M4 Convertible", "M4 Convertible Competition"
+      ]
+    },
+    { "make": "BMW", "model": "M6 Coupe", "bodyStyle": "Coupe", "baseModel": "M6", "epaModels": ["M6 Coupe"] },
+    { "make": "BMW", "model": "M6 Convertible", "bodyStyle": "Convertible", "baseModel": "M6", "epaModels": ["M6 Convertible"] },
+    { "make": "BMW", "model": "M6 Gran Coupe", "bodyStyle": "Gran Coupe", "baseModel": "M6", "epaModels": ["M6 Gran Coupe"] },
+    { "make": "BMW", "model": "M8 Coupe", "bodyStyle": "Coupe", "baseModel": "M8", "epaModels": ["M8 Competition Coupe", "M8 Coupe"] },
+    { "make": "BMW", "model": "M8 Convertible", "bodyStyle": "Convertible", "baseModel": "M8", "epaModels": ["M8 Competition Convertible", "M8 Convertible"] },
+    { "make": "BMW", "model": "M8 Gran Coupe", "bodyStyle": "Gran Coupe", "baseModel": "M8", "epaModels": ["M8 Competition Gran Coupe", "M8 Gran Coupe"] },
+    { "make": "BMW", "model": "i8 Coupe", "bodyStyle": "Coupe", "baseModel": "i8", "epaModels": ["I8 Coupe"] },
+    { "make": "BMW", "model": "i8 Roadster", "bodyStyle": "Convertible", "baseModel": "i8", "epaModels": ["I8 Roadster"] },
+    {
+      "make": "Lamborghini",
+      "model": "Huracan Spyder",
+      "bodyStyle": "Convertible",
+      "baseModel": "Huracan",
+      "epaModels": [
+        "Huracan Spyder", "Huracan Spyder 2WD", "Huracan Spyder RWD"
+      ]
+    },
+    {
+      "make": "Lamborghini",
+      "model": "Aventador Roadster",
+      "bodyStyle": "Convertible",
+      "baseModel": "Aventador",
+      "epaModels": [
+        "Aventador Roadster", "Aventador Roadster LP740-4", "Aventador S Roadster"
+      ]
+    },
+    { "make": "Lamborghini", "model": "Gallardo Spyder", "bodyStyle": "Convertible", "baseModel": "Gallardo", "epaModels": ["Gallardo Spyder"] },
+    { "make": "Kia", "model": "Niro EV", "bodyStyle": "Electric", "baseModel": "Niro", "epaModels": ["Niro Electric"] },
+    { "make": "Kia", "model": "Soul EV", "bodyStyle": "Electric", "baseModel": "Soul", "epaModels": ["Soul Electric"] },
+    { "make": "Ford", "model": "Mustang Convertible", "bodyStyle": "Convertible", "baseModel": "Mustang", "epaModels": ["Mustang Convertible", "Mustang HO Convertible"] },
+    { "make": "Nissan", "model": "370Z Roadster", "bodyStyle": "Convertible", "baseModel": "370Z", "epaModels": ["370Z Roadster"] },
+    { "make": "Nissan", "model": "Altima Coupe", "bodyStyle": "Coupe", "baseModel": "Altima", "epaModels": ["Altima Coupe"] },
+    { "make": "Nissan", "model": "Murano CrossCabriolet", "bodyStyle": "Convertible", "baseModel": "Murano", "epaModels": ["Murano CrossCabriolet"] }
   ]
 }
