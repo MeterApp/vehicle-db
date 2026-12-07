@@ -8184,6 +8184,94 @@
       "url": "https://web.archive.org/web/20250118012003/https://www.isuzuute.com.au/d-max/overview",
       "note": "Isuzu UTE Australia's D-MAX overview page lists the cabin variant options per grade: the SX Single Cab Chassis, SX Space Cab Chassis, LS-U Space Cab Ute and SX/LS-M/LS-U Crew Cab Chassis, next to the SX/LS-M/LS-U/LS-U+/X-RIDER Crew Cab Ute (Internet Archive capture 2025-01-18). Calendar year of the dated capture only, not factory model year; covers the space cab ute body (extended cab with integrated load bed) as offered in the Australian D-MAX range at that date. Visually distinct from the crew cab ute and from the existing generic D-MAX rows; no grade, other years, generation-level visual equivalence or image availability asserted. Factual body names only. Retrieved 2026-12-06.",
       "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2023,
+      "makeId": 3304715646,
+      "make": "FANGCHENGBAO",
+      "model": "BAO 5",
+      "vehicleTypeId": 7,
+      "market": "CN",
+      "url": "https://www.xinhuanet.com/auto/20231113/fad6ccaf9a7647198695ffd7f02ec5e8/c.html",
+      "note": "Xinhua (2023-11-13) reports the Fangchengbao 豹5 (Bao 5) launched in Beijing on 2023-11-09 with a price range of 289,800-352,800 yuan. BYD's English release of 2023-08-16 (byd.com/us/news-list/BYD-Launched-BAO-5-under-Its-New-Brand-FANGCHENGBAO-and-the-DMO-Technology) names the brand FANGCHENGBAO and the model BAO 5 (豹5; MIIT bulletin code QCJ2030ST6HEV1, batch 378). Calendar year of the launch only, not model year. Retrieved 2026-12-07.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2024,
+      "makeId": 3304715646,
+      "make": "FANGCHENGBAO",
+      "model": "BAO 5",
+      "vehicleTypeId": 7,
+      "market": "CN",
+      "url": "https://www.autohome.com.cn/news/202409/1300163.html",
+      "note": "Autohome (2024-09-03) reports the 豹5 third OTA upgrade and four versions on sale at 239,800-302,800 yuan. BYD's English release of 2023-08-16 (byd.com/us/news-list/BYD-Launched-BAO-5-under-Its-New-Brand-FANGCHENGBAO-and-the-DMO-Technology) names the brand FANGCHENGBAO and the model BAO 5 (豹5; MIIT bulletin code QCJ2030ST6HEV1, batch 378). Calendar year of the dated on-sale report only, not model year. Retrieved 2026-12-07.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2025,
+      "makeId": 3304715646,
+      "make": "FANGCHENGBAO",
+      "model": "BAO 5",
+      "vehicleTypeId": 7,
+      "market": "CN",
+      "url": "https://www.autohome.com.cn/news/202502/1304222.html",
+      "note": "Autohome (2025-02-21) reports the 豹5 driver-assist edition officially launched on 2025-02-21 in four versions. BYD's English release of 2023-08-16 (byd.com/us/news-list/BYD-Launched-BAO-5-under-Its-New-Brand-FANGCHENGBAO-and-the-DMO-Technology) names the brand FANGCHENGBAO and the model BAO 5 (豹5; MIIT bulletin code QCJ2030ST6HEV1, batch 378). Calendar year of the launch only, not model year. Retrieved 2026-12-07.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 3304715646,
+      "make": "FANGCHENGBAO",
+      "model": "BAO 5",
+      "vehicleTypeId": 7,
+      "market": "CN",
+      "url": "https://www.news.cn/auto/20260515/0abaed6cafe1496aa5e28c1cd52bc443/c.html",
+      "note": "Xinhua (2026-05-15) reports the 豹5 flash-charge edition launched on 2026-05-13 from 259,800 yuan. BYD's English release of 2023-08-16 (byd.com/us/news-list/BYD-Launched-BAO-5-under-Its-New-Brand-FANGCHENGBAO-and-the-DMO-Technology) names the brand FANGCHENGBAO and the model BAO 5 (豹5; MIIT bulletin code QCJ2030ST6HEV1, batch 378). Calendar year of the launch only, not model year. Retrieved 2026-12-07.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2025,
+      "makeId": 3304715646,
+      "make": "FANGCHENGBAO",
+      "model": "TAI 3",
+      "vehicleTypeId": 7,
+      "market": "CN",
+      "url": "https://auto.sina.cn/newcar/2025-04-16/detail-inetkpat4339515.d.html",
+      "note": "Sina Auto (2025-04-16) reports the Fangchengbao 钛3 (Tai 3) launched on 2025-04-16 in five versions; MIIT bulletin code QCJ6460AHBEV3. Calendar year of the launch only, not model year. Retrieved 2026-12-07.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 3304715646,
+      "make": "FANGCHENGBAO",
+      "model": "TAI 3",
+      "vehicleTypeId": 7,
+      "market": "CN",
+      "url": "https://www.news.cn/auto/20260316/43bdb8976676465f8626acdd090f8dd6/c.html",
+      "note": "Xinhua (2026-03-16) reports the 钛3 flash-charge edition launched on 2026-03-13 at 153,800-169,800 yuan with deliveries starting at launch. Calendar year of the launch only, not model year. Retrieved 2026-12-07.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2025,
+      "makeId": 448,
+      "make": "TOYOTA",
+      "model": "bZ3X",
+      "vehicleTypeId": 7,
+      "market": "CN",
+      "url": "https://cnevpost.com/2025/03/07/toyota-launches-bz3x-china/",
+      "note": "CnEVPost (2025-03-07) reports GAC Toyota launched the bZ3X (铂智3X) in China on 2025-03-06 from RMB 109,800. C-NCAP (c-ncap.org.cn/evaluation/06bba8e74cf0d1bdb19b4df10cebaa76) evaluated it in 2025 under MIIT codes GTM64606MGBEV and GTM64606MEBEV. China market only. Calendar year of the launch only, not model year. Retrieved 2026-12-07.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 448,
+      "make": "TOYOTA",
+      "model": "bZ3X",
+      "vehicleTypeId": 7,
+      "market": "CN",
+      "url": "https://chejiahao.m.autohome.com.cn/info/25444993",
+      "note": "Autohome Chejiahao article states the 2026款 Toyota bZ3X (铂智3X) officially launched on 2026-05-08. China market only (GAC Toyota). Model year 2026 as the article names it. Retrieved 2026-12-07.",
+      "yearBasis": "model-year"
     }
   ],
   "catalogYearMetadata": {
