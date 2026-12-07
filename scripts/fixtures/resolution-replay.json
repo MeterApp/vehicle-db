@@ -230,5 +230,11 @@
   {"query":"2025 Fangchengbao BAO 5","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["TAI 3"]},
   {"query":"2025 Fangchengbao TAI 3","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["BAO 5"]},
   {"query":"2025 Toyota bZ3X","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["bZ4X","BZ4X"]},
-  {"query":"2025 Toyota bZ4X","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["bZ3X"]}
+  {"query":"2025 Toyota bZ4X","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["bZ3X"]},
+  {"query":"2012 SAIPA 131","cohort":"synthetic","options":{"market":"IR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["132","Pride"]},
+  {"query":"2012 SAIPA 132","cohort":"synthetic","options":{"market":"IR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["131","Pride"]},
+  {"query":"2012 SAIPA 111","cohort":"synthetic","options":{"market":"IR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["141","Pride"]},
+  {"query":"2012 SAIPA 141","cohort":"synthetic","options":{"market":"IR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["111","Pride"]},
+  {"query":"2012 SAIPA Tiba","cohort":"synthetic","options":{"market":"IR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["132","Pride"]},
+  {"query":"2012 SAIPA Pride","cohort":"synthetic","options":{"market":"IR"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["111","131","132","141","Tiba"]}
 ]

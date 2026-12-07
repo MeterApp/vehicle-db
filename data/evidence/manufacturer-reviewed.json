@@ -8272,6 +8272,61 @@
       "url": "https://chejiahao.m.autohome.com.cn/info/25444993",
       "note": "Autohome Chejiahao article states the 2026款 Toyota bZ3X (铂智3X) officially launched on 2026-05-08. China market only (GAC Toyota). Model year 2026 as the article names it. Retrieved 2026-12-07.",
       "yearBasis": "model-year"
+    },
+    {
+      "year": 2012,
+      "makeId": 3100434934,
+      "make": "SAIPA",
+      "vehicleTypeId": 2,
+      "market": "IR",
+      "model": "111",
+      "url": "https://web.archive.org/web/20121212075435/http://www.saipacorp.com:80/portal/Home/Default.aspx?CategoryID=48c4cd50-9c53-434d-9b41-357f39671289",
+      "note": "SAIPA's official English site (saipacorp.com), SAIPA111 product page (Internet Archive capture 2012-12-12; the page shows the date Wednesday, December 12, 2012), whose Products menu lists the SAIPA cars Tiba, SAIPA131, SAIPA141, SAIPA111 and SAIPA132 (next to Tondar 90, Megan, Maxima, Roniz, Pickup, Qashqai and Teana, the group's Renault and Nissan products). The same menu is on the capture of 2012-05-23 (https://web.archive.org/web/20120523161334/http://www.saipacorp.com:80/portal/Home/Default.aspx?CategoryID=00382562-d808-4fdf-ad3d-982a4c6e3999). SAIPA's history page (capture 2012-12-10, https://web.archive.org/web/20121210233141/http://www.saipacorp.com:80/portal/Home/Default.aspx?CategoryID=2813e2bb-ad71-4a87-9094-d55c17771826) records \"2009: Production of SAIPA 111\". SAIPA is the make and the number is SAIPA's own model designation. Calendar year of the dated capture (catalog year), Iranian market; not a factory model year. No alias, generation, identity or visual equivalence with another SAIPA model, SAIPA Pride (2003) or KIA PRIDE is asserted. Factual product names only. Retrieved 2026-12-05.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2012,
+      "makeId": 3100434934,
+      "make": "SAIPA",
+      "vehicleTypeId": 2,
+      "market": "IR",
+      "model": "131",
+      "url": "https://web.archive.org/web/20120523161208/http://www.saipacorp.com:80/portal/Home/Default.aspx?CategoryID=817a02b9-2b64-4785-aa48-d6c8303a06ee",
+      "note": "SAIPA's official English site (saipacorp.com), Overseas Production Plants page \"Syria\" (Internet Archive capture 2012-05-23; the page shows the date Wednesday, May 23, 2012) lists \"Product(s) : SAIPA131 , SAIPA132\" for the SAIPA SYRIA plant (SIVECO factory, Hassia, Homs), and the \"Iraq\" page of the same date (https://web.archive.org/web/20120523161158/http://www.saipacorp.com:80/portal/Home/Default.aspx?CategoryID=1aad6f3f-617f-4778-8d68-794288612428) lists SAIPA132, SAIPA131 and SAIPA141. Both pages carry the site's Products menu, whose Products menu lists the SAIPA cars Tiba, SAIPA131, SAIPA141, SAIPA111 and SAIPA132 (next to Tondar 90, Megan, Maxima, Roniz, Pickup, Qashqai and Teana, the group's Renault and Nissan products); the same menu is on the capture of 2012-12-10 (https://web.archive.org/web/20121210233141/http://www.saipacorp.com:80/portal/Home/Default.aspx?CategoryID=2813e2bb-ad71-4a87-9094-d55c17771826). No SAIPA131 product page was captured in 2012. SAIPA is the make and the number is SAIPA's own model designation. Calendar year of the dated capture (catalog year), Iranian market; not a factory model year. No alias, generation, identity or visual equivalence with another SAIPA model, SAIPA Pride (2003) or KIA PRIDE is asserted. Factual product names only. Retrieved 2026-12-05.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2012,
+      "makeId": 3100434934,
+      "make": "SAIPA",
+      "vehicleTypeId": 2,
+      "market": "IR",
+      "model": "132",
+      "url": "https://web.archive.org/web/20120523161334/http://www.saipacorp.com:80/portal/Home/Default.aspx?CategoryID=00382562-d808-4fdf-ad3d-982a4c6e3999",
+      "note": "SAIPA's official English site (saipacorp.com), SAIPA132 product page (Internet Archive capture 2012-05-23; the page shows the date Wednesday, May 23, 2012), whose Products menu lists the SAIPA cars Tiba, SAIPA131, SAIPA141, SAIPA111 and SAIPA132 (next to Tondar 90, Megan, Maxima, Roniz, Pickup, Qashqai and Teana, the group's Renault and Nissan products). The Overseas Production Plants pages of the same date list SAIPA131 and SAIPA132 for \"Syria\" (https://web.archive.org/web/20120523161208/http://www.saipacorp.com:80/portal/Home/Default.aspx?CategoryID=817a02b9-2b64-4785-aa48-d6c8303a06ee) and SAIPA132, SAIPA131 and SAIPA141 for \"Iraq\". SAIPA's history page (capture 2012-12-10, https://web.archive.org/web/20121210233141/http://www.saipacorp.com:80/portal/Home/Default.aspx?CategoryID=2813e2bb-ad71-4a87-9094-d55c17771826) records \"2007: Launching SAIPA production line in Syria\" and \"Production of SAIPA 132\". SAIPA is the make and the number is SAIPA's own model designation. Calendar year of the dated capture (catalog year), Iranian market; not a factory model year. No alias, generation, identity or visual equivalence with another SAIPA model, SAIPA Pride (2003) or KIA PRIDE is asserted. Factual product names only. Retrieved 2026-12-05.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2012,
+      "makeId": 3100434934,
+      "make": "SAIPA",
+      "vehicleTypeId": 2,
+      "market": "IR",
+      "model": "141",
+      "url": "https://web.archive.org/web/20120523161236/http://www.saipacorp.com:80/portal/Home/Default.aspx?CategoryID=b34665fd-5cd7-49c1-b1d0-e6d4419ae8c7",
+      "note": "SAIPA's official English site (saipacorp.com), SAIPA141 product page (Internet Archive capture 2012-05-23; the page shows the date Wednesday, May 23, 2012), whose Products menu lists the SAIPA cars Tiba, SAIPA131, SAIPA141, SAIPA111 and SAIPA132 (next to Tondar 90, Megan, Maxima, Roniz, Pickup, Qashqai and Teana, the group's Renault and Nissan products). The \"Iraq\" Overseas Production Plants page of the same date (https://web.archive.org/web/20120523161158/http://www.saipacorp.com:80/portal/Home/Default.aspx?CategoryID=1aad6f3f-617f-4778-8d68-794288612428) lists SAIPA132, SAIPA131 and SAIPA141. SAIPA's history page (capture 2012-12-10, https://web.archive.org/web/20121210233141/http://www.saipacorp.com:80/portal/Home/Default.aspx?CategoryID=2813e2bb-ad71-4a87-9094-d55c17771826) records \"2002: Production of SAIPA 141 a lift back model of Saba\". SAIPA is the make and the number is SAIPA's own model designation. Calendar year of the dated capture (catalog year), Iranian market; not a factory model year. No alias, generation, identity or visual equivalence with another SAIPA model, SAIPA Pride (2003) or KIA PRIDE is asserted. Factual product names only. Retrieved 2026-12-05.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2012,
+      "makeId": 3100434934,
+      "make": "SAIPA",
+      "vehicleTypeId": 2,
+      "market": "IR",
+      "model": "Tiba",
+      "url": "https://web.archive.org/web/20120523161246/http://www.saipacorp.com:80/portal/Home/Default.aspx?CategoryID=f7f38108-0778-41be-a4e3-83dc32d03272",
+      "note": "SAIPA's official English site (saipacorp.com), Tiba product page (Internet Archive capture 2012-05-23; the page shows the date Wednesday, May 23, 2012), whose Products menu lists the SAIPA cars Tiba, SAIPA131, SAIPA141, SAIPA111 and SAIPA132 (next to Tondar 90, Megan, Maxima, Roniz, Pickup, Qashqai and Teana, the group's Renault and Nissan products). SAIPA's history page (capture 2012-12-10, https://web.archive.org/web/20121210233141/http://www.saipacorp.com:80/portal/Home/Default.aspx?CategoryID=2813e2bb-ad71-4a87-9094-d55c17771826) records \"2010: Production of SAIPA's fully indigenous Iranian car Tiba\". Covers the Tiba as SAIPA listed it in 2012; no later Tiba body or name (such as Tiba 2) is asserted. Calendar year of the dated capture (catalog year), Iranian market; not a factory model year. No alias, generation, identity or visual equivalence with another SAIPA model, SAIPA Pride (2003) or KIA PRIDE is asserted. Factual product names only. Retrieved 2026-12-05.",
+      "yearBasis": "catalog-year"
     }
   ],
   "catalogYearMetadata": {
