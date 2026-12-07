@@ -3049,6 +3049,39 @@
       "note": "Official Ford of Britain release dated 2015-03-09 (UK award for the Focus ST, also offered in an estate body style) identifies Focus Estate in the UK market. The page is no longer on media.ford.com; its Internet Archive copy is cited, and the year is the release's own dateline, not the capture date. Calendar marketed year only, not factory model year or visual-generation equivalence. Retrieved 2026-10-31."
     },
     {
+      "year": 2019,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Focus Estate",
+      "vehicleTypeId": 2,
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20190727191854/https://media.ford.com/content/fordmedia/feu/gb/en/news/2019/02/18/all-new-ford-focus-st-blends-track-day-performance--b-road-fun-a1.html",
+      "note": "Official Ford of Britain release dated 2019-02-18, Brentwood, Essex (UK sale of the new Focus ST in five-door and wagon body styles) identifies Focus Estate in the UK market. The page is no longer on media.ford.com; its Internet Archive copy is cited, and the year is the release's own dateline, not the capture date. Calendar marketed year only, not factory model year or visual-generation equivalence. Retrieved 2026-12-07."
+    },
+    {
+      "year": 2021,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Focus Estate",
+      "vehicleTypeId": 2,
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20211031110153/https://media.ford.com/content/fordmedia/feu/gb/en/news/2021/10/14/ford-focus-redefined-with-upgraded-connectivity--energising-elec.html",
+      "note": "Official Ford of Britain release dated 2021-10-14, Dunton, Essex (updated Focus range, including the wagon body style and its loadspace changes) identifies Focus Estate in the UK market. The page is no longer on media.ford.com; its Internet Archive copy is cited, and the year is the release's own dateline, not the capture date. Calendar marketed year only, not factory model year or visual-generation equivalence. Retrieved 2026-12-07."
+    },
+    {
+      "year": 2024,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Focus Estate",
+      "vehicleTypeId": 2,
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20250626081943/https://media.ford.com/content/fordmedia/feu/gb/en/news/2024/04/10/track-ready-focus-st-edition-is-the-most-complete-ford-hot-hatch.html",
+      "note": "Official Ford of Britain release dated 2024-04-10, Dunton, Essex (Focus ST Edition, joining a Focus ST line-up offered in five-door and wagon body styles) identifies Focus Estate in the UK market. The page is no longer on media.ford.com; its Internet Archive copy is cited, and the year is the release's own dateline, not the capture date. Calendar marketed year only, not factory model year or visual-generation equivalence. Retrieved 2026-12-07."
+    },
+    {
       "year": 2006,
       "makeId": 460,
       "make": "FORD",
