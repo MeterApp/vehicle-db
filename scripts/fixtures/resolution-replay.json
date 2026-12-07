@@ -341,5 +341,18 @@
   {"query":"2022 Ford Bronco 2-Door","cohort":"synthetic","expectedStatus":"UNRESOLVED_TOKENS","forbiddenModelNames":["Bronco","BRONCO","Bronco Sport"]},
   {"query":"2022 Ford Bronco 4-Door","cohort":"synthetic","expectedStatus":"UNRESOLVED_TOKENS","forbiddenModelNames":["Bronco","BRONCO","Bronco Sport"]},
   {"query":"2020 Nissan Titan XD","cohort":"synthetic","expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["Titan","TITAN"]},
-  {"query":"2019 Lamborghini Huracan EVO Spyder","cohort":"synthetic","expectedStatus":"UNRESOLVED_TOKENS","forbiddenModelNames":["Huracan","HURACAN","Huracan Spyder"]}
+  {"query":"2019 Lamborghini Huracan EVO Spyder","cohort":"synthetic","expectedStatus":"UNRESOLVED_TOKENS","forbiddenModelNames":["Huracan","HURACAN","Huracan Spyder"]},
+  {"query":"2022 Hyundai Porter II","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Porter","PORTER","H100"]},
+  {"query":"2010 Hyundai Porter II","cohort":"synthetic","expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["Porter","PORTER","H100"]},
+  {"query":"2002 Hyundai Porter","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Porter II","H100","GRACE"]},
+  {"query":"2002 Hyundai Grace","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["H100","Porter"]},
+  {"query":"2026 Hyundai Casper","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":[]},
+  {"query":"2026 Volkswagen Lavida","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Lavida XR","Lavida Pro"]},
+  {"query":"2026 Volkswagen Lavida XR","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Lavida","Lavida Pro"]},
+  {"query":"2026 Volkswagen Lavida Pro","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Lavida","Lavida XR"]},
+  {"query":"2026 Volkswagen Tharu","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Tharu XR"]},
+  {"query":"2026 Volkswagen Tharu XR","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Tharu"]},
+  {"query":"2026 Volkswagen Tavendor","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Tayron","TAYRON"]},
+  {"query":"2026 Volkswagen Magotan","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Passat","PASSAT"]},
+  {"query":"2026 Volkswagen Sagitar","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Jetta","JETTA"]}
 ]
