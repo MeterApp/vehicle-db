@@ -1,379 +1,4488 @@
 [
-  {"query":"2018 Chevrolet Cavalier","cohort":"synthetic","options":{"market":"MX","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Cruze","Aveo"]},
-  {"query":"2022 Chevrolet Cavalier","cohort":"synthetic","options":{"market":"MX","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Cruze","Aveo"]},
-  {"query":"2024 Toyota Camry","cohort":"synthetic","expectedStatus":"MATCHED"},
-  {"query":"2024 Chevrolet Silverado EV","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Silverado","Silverado 1500"]},
-  {"query":"2026 Lamborghini Huracan STO","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["Huracan"]},
-  {"query":"2023 Lamborghini Huracán STO","cohort":"synthetic","options":{"market":"US","depth":"visual"},"expectedStatus":"MATCHED"},
-  {"query":"2024 BMW 4 Series Gran Coupe","cohort":"synthetic","options":{"market":"US","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["4 Series Coupe"]},
-  {"query":"2024 BMW 4 Series Coupe unknown","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"UNRESOLVED_TOKENS"},
-  {"query":"2024 Toyota Camry","cohort":"synthetic","options":{"depth":"visual"},"expectedStatus":"GENERATION_UNRESOLVED"},
-  {"query":"2025 Kia Pegas","cohort":"synthetic","options":{"market":"SA"},"expectedStatus":"MATCHED"},
-  {"query":"2027 BMW i3","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["I3S","i5","iX3"]},
-  {"query":"2018 BMW i3","cohort":"synthetic","expectedStatus":"MATCHED"},
-  {"query":"2027 BMW iX5","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["X5","iX"]},
-  {"query":"2026 BMW iX5","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"YEAR_UNVERIFIED"},
-  {"query":"2027 BMW iX4","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["iX3","iX5","i3","X4"]},
-  {"query":"2026 BMW iX4","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"YEAR_UNVERIFIED"},
-  {"query":"2019 Ford Ranger","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["Ranger Next Gen"]},
-  {"query":"2024 Ford Ranger","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED"},
-  {"query":"2023 Ford Ranger Next Gen","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["Ranger"]},
-  {"query":"2022 Ford Ranger","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"AMBIGUOUS"},
-  {"query":"2021 Ford Ranger","cohort":"synthetic","options":{"market":"US","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["Ranger Next Gen"]},
-  {"query":"2024 Ford Ranger","cohort":"synthetic","options":{"market":"US","depth":"visual"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2019 Ford Ranger","cohort":"synthetic","options":{"market":"AU","depth":"visual"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2019 Ford Ranger","cohort":"synthetic","expectedStatus":"AMBIGUOUS"},
-  {"query":"2019 Ford Ranger","cohort":"synthetic","options":{"vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["Ranger Next Gen"]},
-  {"query":"2013 Toyota HiLux","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["HILUX SW4"]},
-  {"query":"2022 Toyota HiLux","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED"},
-  {"query":"2015 Toyota HiLux","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"AMBIGUOUS"},
-  {"query":"2004 Toyota HiLux","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2015 Toyota HiLux","cohort":"synthetic","options":{"vehicleTypeId":3},"expectedStatus":"MATCHED"},
-  {"query":"2018 Nissan Navara","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["Navara D22","Navara D40","Frontier"]},
-  {"query":"2012 Nissan Navara","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"AMBIGUOUS"},
-  {"query":"2012 Nissan Navara D22","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["Navara D40","NAVARA"]},
-  {"query":"2012 Nissan Navara D40","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["Navara D22","NAVARA"]},
-  {"query":"2012 Nissan Navara D40","cohort":"synthetic","options":{"market":"AU"},"expectedStatus":"MATCHED","forbiddenModelNames":["Navara D22","NAVARA"]},
-  {"query":"2012 Nissan Navara D40","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2012 Nissan Navara D40","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Navara D22","NAVARA"]},
-  {"query":"2012 Toyota LandCruiser 70","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["LANDCRUISER","LANDCRUISER 200"]},
-  {"query":"2023 Toyota LandCruiser 70","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"AMBIGUOUS"},
-  {"query":"2018 Toyota LandCruiser 70","cohort":"synthetic","options":{"market":"AU"},"expectedStatus":"MATCHED","forbiddenModelNames":["LANDCRUISER"]},
-  {"query":"2018 Toyota LandCruiser 70","cohort":"synthetic","options":{"market":"NZ"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2019 Hyundai i30 Tourer","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["i30"]},
-  {"query":"2019 Hyundai i30 Tourer","cohort":"synthetic","options":{"market":"FR"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2019 Mazda 6 Tourer","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["6","Mazda6","6 Sport Wagon"]},
-  {"query":"2012 Mazda 6 Tourer","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["6","Mazda6","6 Sport Wagon"]},
-  {"query":"2023 Mazda 6 Tourer","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["6","Mazda6"]},
-  {"query":"2019 Mazda 6 Tourer","cohort":"synthetic","options":{"market":"FR"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2014 Kia Ceed Sportswagon","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["CEED","CEE'D","CEED SW"]},
-  {"query":"2017 Kia Ceed Sportswagon","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["CEED","CEED SW"]},
-  {"query":"2016 Kia Optima Sportswagon","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["OPTIMA"]},
-  {"query":"2016 Kia Optima Sportswagon","cohort":"synthetic","options":{"market":"FR"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2010 Renault Clio Sport Tourer","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["CLIO","CLIO GRANDTOUR","CLIO R"]},
-  {"query":"2013 Renault Clio Sport Tourer","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["CLIO","CLIO GRANDTOUR"]},
-  {"query":"2010 Renault Clio Sport Tourer","cohort":"synthetic","options":{"market":"FR"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2001 Peugeot 406 Estate","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["406","406 COUPE"]},
-  {"query":"2003 Peugeot 406 Estate","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["406","406 COUPE"]},
-  {"query":"2004 Peugeot 406 Estate","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["406"]},
-  {"query":"2000 Volkswagen Polo Estate","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["POLO","POLO VAN","POLO-CLASSIC"]},
-  {"query":"2002 Volkswagen Polo Estate","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["POLO"]},
-  {"query":"2000 Volkswagen Polo Estate","cohort":"synthetic","options":{"market":"FR"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2003 Mitsubishi Galant Estate","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["GALANT","Galant"]},
-  {"query":"2005 Mitsubishi Galant Estate","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["GALANT","Galant"]},
-  {"query":"2003 Mitsubishi Galant Estate","cohort":"synthetic","options":{"market":"FR"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2001 Vauxhall Omega Estate","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["OMEGA","OMEGA-B-CARAVAN"]},
-  {"query":"2004 Vauxhall Omega Estate","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["OMEGA"]},
-  {"query":"2001 Vauxhall Omega Estate","cohort":"synthetic","options":{"market":"FR"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2013 Ford Focus Estate","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["FOCUS","FOCUS STATION WAGON"]},
-  {"query":"2019 Ford Focus Estate","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["FOCUS","FOCUS STATION WAGON"]},
-  {"query":"2021 Ford Focus Estate","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["FOCUS","FOCUS STATION WAGON"]},
-  {"query":"2024 Ford Focus Estate","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["FOCUS","FOCUS STATION WAGON"]},
-  {"query":"2020 Ford Focus Estate","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["FOCUS","FOCUS STATION WAGON"]},
-  {"query":"2027 Porsche Macan Electric","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Macan","Macan 4 Electric","Macan Turbo Electric"]},
-  {"query":"2028 Porsche Macan Electric","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["Macan"]},
-  {"query":"2027 Honda Civic Hatchback","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"SCOPE_UNVERIFIED","forbiddenModelNames":["Civic","CIVIC","Civic 4Dr","Civic Type R"]},
-  {"query":"2016 Honda Civic Hatchback","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["Civic","CIVIC","Civic 4Dr"]},
-  {"query":"2014 Ford Mondeo Estate","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["MONDEO"]},
-  {"query":"2017 Ford Mondeo Estate","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["MONDEO"]},
-  {"query":"2003 Nissan Primera Estate","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["PRIMERA","PRIMERA 2.0D WAGON","PRIMERA 2.0I WAGON U9"]},
-  {"query":"2005 Nissan Primera Estate","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["PRIMERA"]},
-  {"query":"2003 Nissan Primera Estate","cohort":"synthetic","options":{"market":"FR"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2000 Peugeot 306 Estate","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["306","306 BREAK COMM. 1.9D"]},
-  {"query":"2000 Peugeot 306 Estate","cohort":"synthetic","options":{"market":"FR"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2024 Opel Corsa","cohort":"synthetic","options":{"market":"DE","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["CORSA-E","ASTRA"]},
-  {"query":"2025 Vauxhall Corsa","cohort":"synthetic","options":{"market":"GB","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["CORSA-E","ASTRA"]},
-  {"query":"2023 Opel Corsa","cohort":"synthetic","options":{"market":"DE","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2024 Opel Corsa","cohort":"synthetic","options":{"market":"NL","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2024 Opel Corsa","cohort":"synthetic","expectedStatus":"MATCHED"},
-  {"query":"2024 Vauxhall Corsa","cohort":"synthetic","expectedStatus":"MATCHED"},
-  {"query":"2023 Opel Astra","cohort":"synthetic","options":{"market":"DE","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["CORSA","MOKKA"]},
-  {"query":"2023 Vauxhall Astra","cohort":"synthetic","options":{"market":"GB","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["CORSA","MOKKA"]},
-  {"query":"2022 Opel Mokka","cohort":"synthetic","options":{"market":"DE","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["MOKKA-E","MOKKA X"]},
-  {"query":"2022 Vauxhall Mokka","cohort":"synthetic","options":{"market":"GB","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["MOKKA-E","MOKKA X"]},
-  {"query":"2025 Opel Mokka","cohort":"synthetic","options":{"market":"DE","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2026 Mercedes-Benz GLC","cohort":"synthetic","options":{"market":"GB","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["GLC 400 4MATIC WITH EQ TE","GLC400 4matic electric"]},
-  {"query":"2026 Mercedes-Benz GLC 400 4MATIC WITH EQ TE","cohort":"synthetic","options":{"market":"GB","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["GLC"]},
-  {"query":"2005 Chevrolet Kodiak","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["C4","C5","C6","C7","C8","C SERIES","Silverado","TopKick"]},
-  {"query":"1995 Chevrolet Kodiak","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["C4","C5","C6","C7","C8","C SERIES","Silverado","TopKick"]},
-  {"query":"2005 GMC TopKick","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["C4","C5","C6","C7","C8","C SERIES","Silverado","Kodiak","Sierra"]},
-  {"query":"2000 Chevrolet Kodiak","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"YEAR_UNVERIFIED"},
-  {"query":"1999 Chevrolet Kodiak","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["C4","C5","C6","C7","C8","C SERIES","Silverado","TopKick"]},
-  {"query":"1999 GMC TopKick","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["C4","C5","C6","C7","C8","C SERIES","Silverado","Kodiak","Sierra"]},
-  {"query":"1998 GMC TopKick","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"YEAR_UNVERIFIED"},
-  {"query":"2021 Lexus IS F Sport","cohort":"synthetic","expectedStatus":"UNRESOLVED_TOKENS","forbiddenModelNames":["IS F","IS-F"]},
-  {"query":"2021 Lexus IS F Sport","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"UNRESOLVED_TOKENS","forbiddenModelNames":["IS F","IS-F"]},
-  {"query":"2022 Lexus IS F Sport","cohort":"synthetic","options":{"market":"US","depth":"visual"},"expectedStatus":"UNRESOLVED_TOKENS","forbiddenModelNames":["IS F","IS-F"]},
-  {"query":"2013 Lexus IS F Sport","cohort":"synthetic","expectedStatus":"UNRESOLVED_TOKENS","forbiddenModelNames":["IS F","IS-F"]},
-  {"query":"2021 Lexus IS","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["IS F","IS-F"]},
-  {"query":"2021 Lexus IS","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2022 Lexus IS 350","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["IS F","IS-F"]},
-  {"query":"2010 Lexus IS F","cohort":"synthetic","expectedStatus":"MATCHED"},
-  {"query":"2022 Lexus LX 600","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["LX 600 F Sport"]},
-  {"query":"2022 Lexus LX 600","cohort":"synthetic","options":{"market":"US","depth":"visual"},"expectedStatus":"SCOPE_UNVERIFIED","forbiddenModelNames":["LX 600 F Sport"]},
-  {"query":"2022 Lexus LX 600 F Sport","cohort":"synthetic","options":{"market":"US","depth":"visual"},"expectedStatus":"MATCHED"},
-  {"query":"2012 Lincoln Mark LT","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED"},
-  {"query":"2013 Lincoln Mark LT","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED"},
-  {"query":"2014 Lincoln Mark LT","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED"},
-  {"query":"2011 Lincoln Mark LT","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED","forbiddenModelNames":["F-150","Navigator","Mark VIII"]},
-  {"query":"2010 Lincoln Mark LT","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"YEAR_UNVERIFIED"},
-  {"query":"2013 Lincoln Mark LT","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2008 Lincoln Mark LT","cohort":"synthetic","expectedStatus":"MATCHED"},
-  {"query":"2007 Chevrolet Spark","cohort":"synthetic","options":{"market":"CO"},"expectedStatus":"MATCHED","forbiddenModelNames":["Matiz","Spark GT","Beat"]},
-  {"query":"2011 Chevrolet Sail","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["Spark","Aveo","Onix"]},
-  {"query":"2020 Chevrolet Sail","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["Spark","Aveo","Onix","ONIX PLUS"]},
-  {"query":"2026 Chevrolet Sail","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["Onix","ONIX PLUS"]},
-  {"query":"2012 Chevrolet Sail","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"YEAR_UNVERIFIED"},
-  {"query":"2020 Chevrolet Sail","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2022 Chevrolet Groove","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["Tracker","TRACKER","Trax"]},
-  {"query":"2025 Chevrolet Groove","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["Tracker","TRACKER","Trax"]},
-  {"query":"2019 Chevrolet Groove","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"YEAR_UNVERIFIED"},
-  {"query":"2022 Chery Tiggo 2","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["Tiggo 2 Pro","TIGGO 3","Tiggo 3","Tiggo 4"]},
-  {"query":"2024 Chery Tiggo 2","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["Tiggo 2 Pro","TIGGO 3","Tiggo 3","Tiggo 4"]},
-  {"query":"2025 Chery Tiggo 2","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"YEAR_UNVERIFIED"},
-  {"query":"2023 Chery Tiggo 2","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2024 Suzuki Baleno","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["Swift","SWIFT","Fronx","Dzire","Glanza","GLANZA"]},
-  {"query":"2026 Suzuki Baleno","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["Swift","SWIFT","Fronx","Dzire","Glanza","GLANZA"]},
-  {"query":"2018 Suzuki Dzire","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["Swift","SWIFT","Ciaz","Baleno"]},
-  {"query":"2017 Suzuki Dzire","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"YEAR_UNVERIFIED"},
-  {"query":"2017 Renault Trucks K","cohort":"synthetic","options":{"market":"FR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Kerax","C","T","Master"]},
-  {"query":"2012 Renault Trucks K","cohort":"synthetic","options":{"market":"FR","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["Kerax","C","T","Master"]},
-  {"query":"2024 Kia Soluto","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["Rio","RIO","Pegas","Picanto","Morning"]},
-  {"query":"2025 Kia Soluto","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["Rio","RIO","Pegas","Picanto","Morning"]},
-  {"query":"2023 Kia Soluto","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["Rio","RIO","Pegas","Picanto","Morning"]},
-  {"query":"2022 Kia Soluto","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"YEAR_UNVERIFIED"},
-  {"query":"2025 VinFast VF e34","cohort":"synthetic","options":{"market":"VN"},"expectedStatus":"MATCHED","forbiddenModelNames":["E34","VF 3","VF 5","VF 6"]},
-  {"query":"2025 VinFast VF 3","cohort":"synthetic","options":{"market":"VN"},"expectedStatus":"MATCHED","forbiddenModelNames":["VF 5","VF5","VF 6","VF e34"]},
-  {"query":"2005 Nissan Tsuru","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED","forbiddenModelNames":["Sentra","SENTRA","Sunny","SUNNY","Versa","March","V16"]},
-  {"query":"2012 Nissan Tsuru","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED","forbiddenModelNames":["Sentra","SENTRA","Sunny","SUNNY","Versa","March","V16"]},
-  {"query":"2017 Nissan Tsuru","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED","forbiddenModelNames":["Sentra","SENTRA","Sunny","SUNNY","Versa","March","V16"]},
-  {"query":"2014 Great Wall Voleex C30","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["VOLEEX C10","VOLEEX C20R","C30","C30 R-DESIGN"]},
-  {"query":"2021 Great Wall Voleex C30","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["VOLEEX C10","VOLEEX C20R","C30"]},
-  {"query":"2024 Great Wall Wingle 7","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["WINGLE","POER","STEED"]},
-  {"query":"2026 Great Wall Wingle 7","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["WINGLE","POER","STEED"]},
-  {"query":"2026 Great Wall Poer","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["WINGLE","GWM CANNON","WINGLE 7"]},
-  {"query":"2023 Maxus T60","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["T90","T60 MAX AWD AUTO","T90 EV"]},
-  {"query":"2018 Great Wall Poer","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"YEAR_UNVERIFIED"},
-  {"query":"2025 VinFast VF 5","cohort":"synthetic","options":{"market":"VN"},"expectedStatus":"MATCHED","forbiddenModelNames":["VF 3","VF 6","VF e34","Herio Green"]},
-  {"query":"2026 VinFast VF 5","cohort":"synthetic","options":{"market":"VN"},"expectedStatus":"MATCHED","forbiddenModelNames":["VF 3","VF 6","VF e34","Herio Green"]},
-  {"query":"2026 VinFast Limo Green","cohort":"synthetic","options":{"market":"VN"},"expectedStatus":"MATCHED","forbiddenModelNames":["VF 3","VF 5","VF 6","VF e34","Herio Green","Minio Green"]},
-  {"query":"2024 NETA S","cohort":"synthetic","options":{"market":"CN"},"expectedStatus":"MATCHED","forbiddenModelNames":["V","X","GT","AYA","L"]},
-  {"query":"2018 Ford Ka Sedan","cohort":"synthetic","options":{"market":"BR"},"expectedStatus":"MATCHED","forbiddenModelNames":["KA+","KA+ TREND","KA+ STUDIO","KA+ ZETEC","KA"]},
-  {"query":"2018 Ford Ka+ Sedan","cohort":"synthetic","options":{"market":"BR"},"expectedStatus":"MATCHED","forbiddenModelNames":["KA+","KA+ TREND","KA+ STUDIO","KA+ ZETEC","KA"]},
-  {"query":"2016 Ford Ka Sedan","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["KA+","KA+ TREND","KA+ STUDIO","KA+ ZETEC","KA"]},
-  {"query":"2021 Ford Ka Sedan","cohort":"synthetic","options":{"market":"BR"},"expectedStatus":"MATCHED","forbiddenModelNames":["KA+","KA+ TREND","KA+ STUDIO","KA+ ZETEC","KA"]},
-  {"query":"2018 Ford KA+ TREND","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Ka Sedan"]},
-  {"query":"2018 Ford Ka+ Sedan","cohort":"synthetic","expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2003 SAIPA Pride","cohort":"synthetic","options":{"market":"IR"},"expectedStatus":"MATCHED","forbiddenModelNames":["Rio","Avella"]},
-  {"query":"2003 Kia Pride","cohort":"synthetic","expectedStatus":"YEAR_UNVERIFIED"},
-  {"query":"2014 Mercedes-Benz B-Class Electric Drive","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["B-Class","B CLASS","B 250","ELECTRIC DRIVE"]},
-  {"query":"2017 Mercedes-Benz B-Class Electric Drive","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["B-Class","B CLASS","B 250","ELECTRIC DRIVE"]},
-  {"query":"2026 Aletra L8","cohort":"synthetic","options":{"market":"ID"},"expectedStatus":"MATCHED"},
-  {"query":"2025 Aletra L8","cohort":"synthetic","options":{"market":"ID"},"expectedStatus":"MATCHED"},
-  {"query":"2021 Chevrolet Beat","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED","forbiddenModelNames":["Spark","Aveo","Bolt","Bolt EV","Sail"]},
-  {"query":"2019 Chevrolet Beat Notchback","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED","forbiddenModelNames":["Beat","Aveo","Sail","Onix"]},
-  {"query":"2018 Chevrolet Beat","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED","forbiddenModelNames":["Spark","Aveo","Bolt","Bolt EV","Sail","Beat Notchback"]},
-  {"query":"2022 Chevrolet Beat","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"YEAR_UNVERIFIED"},
-  {"query":"2006 Mazda Isamu Genki","cohort":"synthetic","options":{"market":"TW","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["323","Familia","3"]},
-  {"query":"1957 Chevrolet Nomad","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Bel Air","Jimny Nomade","Vulcan Nomad","Vulcan 1500 Nomad","Vulcan 1600 Nomad","Vulcan 1700 Nomad","Nomade"]},
-  {"query":"1958 Chevrolet Nomad","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"YEAR_UNVERIFIED"},
-  {"query":"1963 Studebaker Avanti","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Avantime","Avanti II","Avanti Convertible","Avanti Coupe"]},
-  {"query":"1964 Studebaker Avanti","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"YEAR_UNVERIFIED"},
-  {"query":"2017 Toyota HiLux Single Cab","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"GENERATION_UNRESOLVED","forbiddenModelNames":["HILUX","HiLux Extra Cab","HILUX SC"]},
-  {"query":"2017 Toyota HiLux Extra Cab","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"GENERATION_UNRESOLVED","forbiddenModelNames":["HILUX","HiLux Single Cab","HILUX XC"]},
-  {"query":"2010 Toyota HiLux Single Cab","cohort":"synthetic","options":{"market":"AU"},"expectedStatus":"MATCHED","forbiddenModelNames":["HILUX","HiLux Extra Cab"]},
-  {"query":"2023 Toyota HiLux Extra Cab","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["HILUX","HiLux Single Cab"]},
-  {"query":"2017 Toyota HiLux","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["HiLux Single Cab","HiLux Extra Cab"]},
-  {"query":"2017 Toyota HiLux Single Cab","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"SCOPE_UNVERIFIED"},
-  {"query":"2021 TOYOTA Agya","cohort":"synthetic","options":{"market":"ID","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["AQUA","AYGO","WIGO"]},
-  {"query":"2016 Toyota HiLux Extra Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["HILUX","HiLux Extra Cab","HiLux Single Cab","HiLux Extra Cab Pick-Up"]},
-  {"query":"2017 Toyota HiLux Extra Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["HILUX","HiLux Extra Cab","HiLux Single Cab","HiLux Extra Cab Pick-Up"]},
-  {"query":"2018 Toyota HiLux Extra Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["HILUX","HiLux Extra Cab","HiLux Single Cab","HiLux Extra Cab Pick-Up"]},
-  {"query":"2017 Toyota HiLux Extra Cab Chassis","cohort":"synthetic","options":{"market":"US","yearBasis":"catalog-year"},"expectedStatus":"SCOPE_UNVERIFIED","forbiddenModelNames":["HILUX","HiLux Extra Cab Pick-Up"]},
-  {"query":"2016 Toyota HiLux Extra Cab Pick-Up","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["HILUX","HiLux Extra Cab","HiLux Single Cab","HiLux Extra Cab Chassis"]},
-  {"query":"2017 Toyota HiLux Extra Cab Pick-Up","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["HILUX","HiLux Extra Cab","HiLux Single Cab","HiLux Extra Cab Chassis"]},
-  {"query":"2018 Toyota HiLux Extra Cab Pick-Up","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["HILUX","HiLux Extra Cab","HiLux Single Cab","HiLux Extra Cab Chassis"]},
-  {"query":"2017 Toyota HiLux Extra Cab Pick-Up","cohort":"synthetic","options":{"market":"US","yearBasis":"catalog-year"},"expectedStatus":"SCOPE_UNVERIFIED","forbiddenModelNames":["HILUX","HiLux Extra Cab Chassis"]},
-  {"query":"2018 Ford Ranger Single Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["RANGER","Ranger","Ranger Next Gen","Ranger Super Cab Chassis","Ranger Super Cab Pick-Up"]},
-  {"query":"2021 Ford Ranger Super Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["RANGER","Ranger","RANGER SUPERCAB 4X4","Ranger Single Cab Chassis","Ranger Super Cab Pick-Up"]},
-  {"query":"2022 Ford Ranger Super Cab Pick-Up","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["RANGER","Ranger","RANGER SUPERCAB 4X4","Ranger Next Gen","Ranger Super Cab Chassis"]},
-  {"query":"2026 Ford Ranger Super Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["RANGER","Ranger","Ranger Next Gen","Ranger Single Cab Chassis","Ranger Super Cab Pick-Up"]},
-  {"query":"2017 Ford Ranger Single Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["RANGER","Ranger","Ranger Next Gen","Ranger Super Cab Chassis","Ranger Super Cab Pick-Up"]},
-  {"query":"2017 Ford Ranger Super Cab Pick-Up","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["RANGER","Ranger","Ranger Next Gen","Ranger Super Cab Chassis","Ranger Single Cab Chassis"]},
-  {"query":"2020 Ford Ranger Super Cab Chassis","cohort":"synthetic","options":{"market":"US","yearBasis":"catalog-year"},"expectedStatus":"SCOPE_UNVERIFIED","forbiddenModelNames":["Ranger Super Cab Pick-Up","Ranger Single Cab Chassis"]},
-  {"query":"2023 Ford Ranger","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["Ranger Single Cab Chassis","Ranger Super Cab Chassis","Ranger Super Cab Pick-Up"]},
-  {"query":"2018 Ford Ranger Double Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["RANGER","Ranger","Ranger Next Gen","RANGER XL 4X4 DCB","Ranger Single Cab Chassis","Ranger Super Cab Chassis","Ranger Super Cab Pick-Up"]},
-  {"query":"2022 Ford Ranger Double Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["RANGER","Ranger","Ranger Next Gen","RANGER XL 4X4 DCB","Ranger Single Cab Chassis","Ranger Super Cab Chassis","Ranger Super Cab Pick-Up"]},
-  {"query":"2026 Ford Ranger Double Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["RANGER","Ranger","Ranger Next Gen","RANGER XL 4X4 DCB","Ranger Single Cab Chassis","Ranger Super Cab Chassis","Ranger Super Cab Pick-Up"]},
-  {"query":"2017 Ford Ranger Double Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["RANGER","Ranger","Ranger Next Gen","RANGER XL 4X4 DCB","Ranger Single Cab Chassis","Ranger Super Cab Chassis","Ranger Super Cab Pick-Up"]},
-  {"query":"2020 Ford Ranger Double Cab Chassis","cohort":"synthetic","options":{"market":"US","yearBasis":"catalog-year"},"expectedStatus":"SCOPE_UNVERIFIED","forbiddenModelNames":["Ranger Super Cab Chassis","Ranger Single Cab Chassis","Ranger Super Cab Pick-Up"]},
-  {"query":"2019 Ford Ranger","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["Ranger Double Cab Chassis","Ranger Single Cab Chassis","Ranger Super Cab Chassis","Ranger Super Cab Pick-Up"]},
-  {"query":"2019 Nissan Navara Single Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara King Cab Chassis","Navara King Cab Pick-Up","Navara Dual Cab Chassis"]},
-  {"query":"2025 Nissan Navara Single Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara King Cab Chassis","Navara King Cab Pick-Up","Navara Dual Cab Chassis"]},
-  {"query":"2019 Nissan Navara King Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara Single Cab Chassis","Navara King Cab Pick-Up","Navara Dual Cab Chassis"]},
-  {"query":"2023 Nissan Navara King Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara Single Cab Chassis","Navara King Cab Pick-Up","Navara Dual Cab Chassis"]},
-  {"query":"2020 Nissan Navara King Cab Pick-Up","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara Single Cab Chassis","Navara King Cab Chassis","Navara Dual Cab Chassis"]},
-  {"query":"2024 Nissan Navara King Cab Pick-Up","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara Single Cab Chassis","Navara King Cab Chassis","Navara Dual Cab Chassis"]},
-  {"query":"2019 Nissan Navara Dual Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara Single Cab Chassis","Navara King Cab Chassis","Navara King Cab Pick-Up"]},
-  {"query":"2022 Nissan Navara Dual Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara Single Cab Chassis","Navara King Cab Chassis","Navara King Cab Pick-Up"]},
-  {"query":"2026 Nissan Navara Dual Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara Single Cab Chassis","Navara King Cab Chassis","Navara King Cab Pick-Up"]},
-  {"query":"2018 Nissan Navara King Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara Single Cab Chassis","Navara King Cab Pick-Up","Navara Dual Cab Chassis"]},
-  {"query":"2025 Nissan Navara King Cab Pick-Up","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara Single Cab Chassis","Navara King Cab Chassis","Navara Dual Cab Chassis"]},
-  {"query":"2026 Nissan Navara Single Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara King Cab Chassis","Navara King Cab Pick-Up","Navara Dual Cab Chassis"]},
-  {"query":"2021 Nissan Navara Dual Cab Chassis","cohort":"synthetic","options":{"market":"GB","yearBasis":"catalog-year"},"expectedStatus":"SCOPE_UNVERIFIED","forbiddenModelNames":["Navara Single Cab Chassis","Navara King Cab Chassis","Navara King Cab Pick-Up"]},
-  {"query":"2019 Nissan Navara","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["Navara Single Cab Chassis","Navara King Cab Chassis","Navara King Cab Pick-Up","Navara Dual Cab Chassis"]},
-  {"query":"2013 Isuzu D-MAX Single Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["D-MAX","D-MAX Space Cab Chassis","D-MAX Space Cab Ute","D-MAX Crew Cab Chassis"]},
-  {"query":"2026 Isuzu D-Max Single Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["D-MAX","D-MAX Space Cab Chassis","D-MAX Space Cab Ute","D-MAX Crew Cab Chassis"]},
-  {"query":"2016 Isuzu D-MAX Space Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["D-MAX","D-MAX Single Cab Chassis","D-MAX Space Cab Ute","D-MAX Crew Cab Chassis"]},
-  {"query":"2026 Isuzu D-MAX Space Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["D-MAX","D-MAX Single Cab Chassis","D-MAX Space Cab Ute","D-MAX Crew Cab Chassis"]},
-  {"query":"2019 Isuzu D-Max Space Cab Ute","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["D-MAX","D-MAX Single Cab Chassis","D-MAX Space Cab Chassis","D-MAX Crew Cab Chassis"]},
-  {"query":"2025 Isuzu D-MAX Space Cab Ute","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["D-MAX","D-MAX Single Cab Chassis","D-MAX Space Cab Chassis","D-MAX Crew Cab Chassis"]},
-  {"query":"2014 Isuzu D-MAX Crew Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["D-MAX","D-MAX Single Cab Chassis","D-MAX Space Cab Chassis","D-MAX Space Cab Ute"]},
-  {"query":"2022 Isuzu D-MAX Crew Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["D-MAX","D-MAX Single Cab Chassis","D-MAX Space Cab Chassis","D-MAX Space Cab Ute"]},
-  {"query":"2012 Isuzu D-MAX Single Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["D-MAX","D-MAX Space Cab Chassis","D-MAX Space Cab Ute","D-MAX Crew Cab Chassis"]},
-  {"query":"2026 Isuzu D-MAX Space Cab Ute","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["D-MAX","D-MAX Single Cab Chassis","D-MAX Space Cab Chassis","D-MAX Crew Cab Chassis"]},
-  {"query":"2021 Isuzu D-MAX Crew Cab Chassis","cohort":"synthetic","options":{"market":"GB","yearBasis":"catalog-year"},"expectedStatus":"SCOPE_UNVERIFIED","forbiddenModelNames":["D-MAX Single Cab Chassis","D-MAX Space Cab Chassis","D-MAX Space Cab Ute"]},
-  {"query":"2022 Isuzu D-MAX","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["D-MAX Single Cab Chassis","D-MAX Space Cab Chassis","D-MAX Space Cab Ute","D-MAX Crew Cab Chassis"]},
-  {"query":"2022 Isuzu D-MAX","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"SCOPE_UNVERIFIED","forbiddenModelNames":["D-MAX Single Cab Chassis","D-MAX Space Cab Chassis","D-MAX Space Cab Ute","D-MAX Crew Cab Chassis"]},
-  {"query":"2025 Fangchengbao BAO 5","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["TAI 3"]},
-  {"query":"2025 Fangchengbao TAI 3","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["BAO 5"]},
-  {"query":"2025 Toyota bZ3X","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["bZ4X","BZ4X"]},
-  {"query":"2025 Toyota bZ4X","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["bZ3X"]},
-  {"query":"2012 SAIPA 131","cohort":"synthetic","options":{"market":"IR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["132","Pride"]},
-  {"query":"2012 SAIPA 132","cohort":"synthetic","options":{"market":"IR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["131","Pride"]},
-  {"query":"2012 SAIPA 111","cohort":"synthetic","options":{"market":"IR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["141","Pride"]},
-  {"query":"2012 SAIPA 141","cohort":"synthetic","options":{"market":"IR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["111","Pride"]},
-  {"query":"2012 SAIPA Tiba","cohort":"synthetic","options":{"market":"IR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["132","Pride"]},
-  {"query":"2012 SAIPA Pride","cohort":"synthetic","options":{"market":"IR"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["111","131","132","141","Tiba"]},
-  {"query":"2013 Nissan Navara Single Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara King Cab Chassis","Navara King Cab Pick-Up","Navara Dual Cab Chassis"]},
-  {"query":"2016 Nissan Navara Single Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara King Cab Chassis","Navara King Cab Pick-Up","Navara Dual Cab Chassis"]},
-  {"query":"2014 Nissan Navara King Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara Single Cab Chassis","Navara King Cab Pick-Up","Navara Dual Cab Chassis"]},
-  {"query":"2017 Nissan Navara King Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara Single Cab Chassis","Navara King Cab Pick-Up","Navara Dual Cab Chassis"]},
-  {"query":"2013 Nissan Navara King Cab Pick-Up","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara Single Cab Chassis","Navara King Cab Chassis","Navara Dual Cab Chassis"]},
-  {"query":"2018 Nissan Navara King Cab Pick-Up","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara Single Cab Chassis","Navara King Cab Chassis","Navara Dual Cab Chassis"]},
-  {"query":"2015 Nissan Navara Dual Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara Single Cab Chassis","Navara King Cab Chassis","Navara King Cab Pick-Up"]},
-  {"query":"2018 Nissan Navara Dual Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara Single Cab Chassis","Navara King Cab Chassis","Navara King Cab Pick-Up"]},
-  {"query":"2012 Nissan Navara Single Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara King Cab Chassis","Navara King Cab Pick-Up","Navara Dual Cab Chassis"]},
-  {"query":"2012 Nissan Navara King Cab Pick-Up","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara Single Cab Chassis","Navara King Cab Chassis","Navara Dual Cab Chassis"]},
-  {"query":"2012 Nissan Navara Dual Cab Chassis","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["NAVARA","Navara D40","Navara D22","NP300 NAVARA","Navara Single Cab Chassis","Navara King Cab Chassis","Navara King Cab Pick-Up"]},
-  {"query":"2016 Nissan Navara","cohort":"synthetic","options":{"market":"AU","yearBasis":"catalog-year","depth":"visual"},"expectedStatus":"MATCHED","forbiddenModelNames":["Navara Single Cab Chassis","Navara King Cab Chassis","Navara King Cab Pick-Up","Navara Dual Cab Chassis"]},
-  {"query":"2022 Mercedes-Benz GLE Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["GLE"]},
-  {"query":"2022 Mercedes-Benz GLC Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["GLC"]},
-  {"query":"2018 Mercedes-Benz C-Class Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["C-Class","C Class","C-CLASS","C CLASS","C-Class Cabriolet"]},
-  {"query":"2020 Mercedes-Benz C-Class Cabriolet","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["C-Class","C Class","C-CLASS","C CLASS","C-Class Coupe"]},
-  {"query":"2017 Mercedes-Benz E-Class Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["E-Class","E Class","E-CLASS","E CLASS","E-Class Cabriolet"]},
-  {"query":"2017 Mercedes-Benz E-Class Cabriolet","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["E-Class","E Class","E-CLASS","E CLASS","E-Class Coupe"]},
-  {"query":"2018 Mercedes-Benz S-Class Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["S-Class","S Class","S-CLASS","S CLASS","S-Class Cabriolet"]},
-  {"query":"2019 Mercedes-Benz S-Class Cabriolet","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["S-Class","S Class","S-CLASS","S CLASS","S-Class Coupe"]},
-  {"query":"2026 Mercedes-Benz CLE Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["CLE","CLE Cabriolet"]},
-  {"query":"2026 Mercedes-Benz CLE Cabriolet","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["CLE","CLE Coupe"]},
-  {"query":"2011 BMW 1 Series Convertible","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["1 Series","1 SERIES"]},
-  {"query":"2022 BMW 2 Series Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["2 Series","2 SERIES","2 Series Convertible","2 Series Gran Coupe"]},
-  {"query":"2018 BMW 2 Series Convertible","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["2 Series","2 SERIES","2 Series Coupe","2 Series Gran Coupe"]},
-  {"query":"2024 BMW 2 Series Gran Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["2 Series","2 SERIES","2 Series Coupe","2 Series Convertible"]},
-  {"query":"2012 BMW 3 Series Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["3 Series","3 SERIES","3 Series Convertible","3 Series Gran Turismo","3 Series Sports Wagon"]},
-  {"query":"2009 BMW 3 Series Convertible","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["3 Series","3 SERIES","3 Series Coupe","3 Series Gran Turismo","3 Series Sports Wagon"]},
-  {"query":"2017 BMW 3 Series Gran Turismo","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["3 Series","3 SERIES","3 Series Coupe","3 Series Convertible","3 Series Sports Wagon"]},
-  {"query":"2014 BMW 3 Series Sports Wagon","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["3 Series","3 SERIES","3 Series Coupe","3 Series Convertible","3 Series Gran Turismo"]},
-  {"query":"2019 BMW 4 Series Coupe","cohort":"synthetic","expectedStatus":"SCOPE_UNVERIFIED","forbiddenModelNames":["4 Series","4 SERIES","4 Series Convertible","4 Series Gran Coupe"]},
-  {"query":"2019 BMW 4 Series Convertible","cohort":"synthetic","expectedStatus":"SCOPE_UNVERIFIED","forbiddenModelNames":["4 Series","4 SERIES","4 Series Coupe","4 Series Gran Coupe"]},
-  {"query":"2019 BMW 4 Series Gran Coupe","cohort":"synthetic","expectedStatus":"SCOPE_UNVERIFIED","forbiddenModelNames":["4 Series","4 SERIES","4 Series Coupe","4 Series Convertible"]},
-  {"query":"2014 BMW 5 Series Gran Turismo","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["5 Series","5 SERIES"]},
-  {"query":"2015 BMW 6 Series Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["6 Series","6 SERIES","6 Series Convertible","6 Series Gran Coupe","6 Series Gran Turismo"]},
-  {"query":"2013 BMW 6 Series Convertible","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["6 Series","6 SERIES","6 Series Coupe","6 Series Gran Coupe","6 Series Gran Turismo"]},
-  {"query":"2016 BMW 6 Series Gran Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["6 Series","6 SERIES","6 Series Coupe","6 Series Convertible","6 Series Gran Turismo"]},
-  {"query":"2019 BMW 6 Series Gran Turismo","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["6 Series","6 SERIES","6 Series Coupe","6 Series Convertible","6 Series Gran Coupe"]},
-  {"query":"2023 BMW 8 Series Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["8 Series","8 SERIES","8 Series Convertible","8 Series Gran Coupe"]},
-  {"query":"2023 BMW 8 Series Convertible","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["8 Series","8 SERIES","8 Series Coupe","8 Series Gran Coupe"]},
-  {"query":"2023 BMW 8 Series Gran Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["8 Series","8 SERIES","8 Series Coupe","8 Series Convertible"]},
-  {"query":"2011 BMW M3 Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["M3","M3 Convertible"]},
-  {"query":"2006 BMW M3 Convertible","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["M3","M3 Coupe"]},
-  {"query":"2021 BMW M4 Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["M4","M4 Convertible"]},
-  {"query":"2022 BMW M4 Convertible","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["M4","M4 Coupe"]},
-  {"query":"2015 BMW M6 Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["M6","M6 Convertible","M6 Gran Coupe"]},
-  {"query":"2013 BMW M6 Convertible","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["M6","M6 Coupe","M6 Gran Coupe"]},
-  {"query":"2016 BMW M6 Gran Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["M6","M6 Coupe","M6 Convertible"]},
-  {"query":"2023 BMW M8 Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["M8","M8 Convertible","M8 Gran Coupe"]},
-  {"query":"2023 BMW M8 Convertible","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["M8","M8 Coupe","M8 Gran Coupe"]},
-  {"query":"2023 BMW M8 Gran Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["M8","M8 Coupe","M8 Convertible"]},
-  {"query":"2020 BMW i8 Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["i8","I8","i8 Roadster"]},
-  {"query":"2020 BMW i8 Roadster","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["i8","I8","i8 Coupe"]},
-  {"query":"2020 Lamborghini Huracan Spyder","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Huracan","HURACAN"]},
-  {"query":"2018 Lamborghini Aventador Roadster","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Aventador","AVENTADOR"]},
-  {"query":"2011 Lamborghini Gallardo Spyder","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Gallardo","GALLARDO"]},
-  {"query":"2023 Kia Niro EV","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Niro","NIRO"]},
-  {"query":"2018 Kia Soul EV","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Soul","SOUL"]},
-  {"query":"2017 Ford Mustang Convertible","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Mustang","MUSTANG"]},
-  {"query":"2015 Nissan 370Z Roadster","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["370Z"]},
-  {"query":"2011 Nissan Altima Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Altima","ALTIMA"]},
-  {"query":"2013 Nissan Murano CrossCabriolet","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Murano","MURANO"]},
-  {"query":"2022 Mercedes-Benz GLE","cohort":"synthetic","expectedStatus":"AMBIGUOUS","forbiddenModelNames":["GLE Coupe"]},
-  {"query":"2022 Mercedes-Benz GLC","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["GLC Coupe"]},
-  {"query":"2018 Mercedes-Benz C-Class","cohort":"synthetic","expectedStatus":"AMBIGUOUS","forbiddenModelNames":["C-Class Coupe","C-Class Cabriolet"]},
-  {"query":"2017 Mercedes-Benz E-Class","cohort":"synthetic","expectedStatus":"AMBIGUOUS","forbiddenModelNames":["E-Class Coupe","E-Class Cabriolet"]},
-  {"query":"2018 Mercedes-Benz S-Class","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["S-Class Coupe","S-Class Cabriolet"]},
-  {"query":"2026 Mercedes-Benz CLE","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["CLE Coupe","CLE Cabriolet"]},
-  {"query":"2011 BMW 1 Series","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["1 Series Convertible"]},
-  {"query":"2022 BMW 2 Series","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["2 Series Coupe","2 Series Convertible","2 Series Gran Coupe"]},
-  {"query":"2012 BMW 3 Series","cohort":"synthetic","expectedStatus":"AMBIGUOUS","forbiddenModelNames":["3 Series Coupe","3 Series Convertible","3 Series Gran Turismo","3 Series Sports Wagon"]},
-  {"query":"2021 BMW 4 Series","cohort":"synthetic","expectedStatus":"KNOWN_DERIVATIVE_UNSUPPORTED","forbiddenModelNames":["4 Series Coupe","4 Series Convertible","4 Series Gran Coupe"]},
-  {"query":"2014 BMW 5 Series","cohort":"synthetic","expectedStatus":"AMBIGUOUS","forbiddenModelNames":["5 Series Gran Turismo"]},
-  {"query":"2015 BMW 6 Series","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["6 Series Coupe","6 Series Convertible","6 Series Gran Coupe","6 Series Gran Turismo"]},
-  {"query":"2023 BMW 8 Series","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["8 Series Coupe","8 Series Convertible","8 Series Gran Coupe"]},
-  {"query":"2011 BMW M3","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["M3 Coupe","M3 Convertible"]},
-  {"query":"2021 BMW M4","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["M4 Coupe","M4 Convertible"]},
-  {"query":"2015 BMW M6","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["M6 Coupe","M6 Convertible","M6 Gran Coupe"]},
-  {"query":"2023 BMW M8","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["M8 Coupe","M8 Convertible","M8 Gran Coupe"]},
-  {"query":"2020 BMW i8","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["i8 Coupe","i8 Roadster"]},
-  {"query":"2020 Lamborghini Huracan","cohort":"synthetic","expectedStatus":"KNOWN_DERIVATIVE_UNSUPPORTED","forbiddenModelNames":["Huracan Spyder"]},
-  {"query":"2018 Lamborghini Aventador","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Aventador Roadster"]},
-  {"query":"2011 Lamborghini Gallardo","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Gallardo Spyder"]},
-  {"query":"2023 Kia Niro","cohort":"synthetic","expectedStatus":"AMBIGUOUS","forbiddenModelNames":["Niro EV"]},
-  {"query":"2018 Kia Soul","cohort":"synthetic","expectedStatus":"AMBIGUOUS","forbiddenModelNames":["Soul EV"]},
-  {"query":"2017 Ford Mustang","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Mustang Convertible"]},
-  {"query":"2015 Nissan 370Z","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["370Z Roadster"]},
-  {"query":"2011 Nissan Altima","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Altima Coupe"]},
-  {"query":"2013 Nissan Murano","cohort":"synthetic","expectedStatus":"AMBIGUOUS","forbiddenModelNames":["Murano CrossCabriolet"]},
-  {"query":"2020 Mercedes-Benz GLE Coupe","cohort":"synthetic","expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["GLE","GLE-Class","GLE CLASS"]},
-  {"query":"2016 Mercedes-Benz C-Class Coupe","cohort":"synthetic","expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["C-Class","C CLASS","C-Class Cabriolet"]},
-  {"query":"2016 Mercedes-Benz C-Class Cabriolet","cohort":"synthetic","expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["C-Class","C CLASS","C-Class Coupe"]},
-  {"query":"2019 BMW 2 Series Gran Coupe","cohort":"synthetic","expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["2 SERIES","2 Series Coupe","2 Series Convertible"]},
-  {"query":"2021 BMW M4 Convertible","cohort":"synthetic","expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["M4","M4 Coupe"]},
-  {"query":"2018 Kia Niro EV","cohort":"synthetic","expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["Niro","NIRO","Niro Electric"]},
-  {"query":"2015 Lamborghini Huracan Spyder","cohort":"synthetic","expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["Huracan","HURACAN","Huracan Coupe"]},
-  {"query":"2019 Mazda MX-5 Miata RF","cohort":"synthetic","expectedStatus":"UNRESOLVED_TOKENS","forbiddenModelNames":["MX-5","MX-5 Miata","MX-5 MIATA"]},
-  {"query":"2022 Ford Bronco 2-Door","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Bronco","BRONCO","Bronco Sport","Bronco 4-Door"]},
-  {"query":"2022 Ford Bronco 4-Door","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Bronco","BRONCO","Bronco Sport","Bronco 2-Door"]},
-  {"query":"2020 Nissan Titan XD","cohort":"synthetic","expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["Titan","TITAN"]},
-  {"query":"2019 Lamborghini Huracan EVO Spyder","cohort":"synthetic","expectedStatus":"UNRESOLVED_TOKENS","forbiddenModelNames":["Huracan","HURACAN","Huracan Spyder"]},
-  {"query":"2022 Hyundai Porter II","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Porter","PORTER","H100"]},
-  {"query":"2010 Hyundai Porter II","cohort":"synthetic","expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["Porter","PORTER","H100"]},
-  {"query":"2002 Hyundai Porter","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Porter II","H100","GRACE"]},
-  {"query":"2002 Hyundai Grace","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["H100","Porter"]},
-  {"query":"2026 Hyundai Casper","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":[]},
-  {"query":"2026 Volkswagen Lavida","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Lavida XR","Lavida Pro"]},
-  {"query":"2026 Volkswagen Lavida XR","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Lavida","Lavida Pro"]},
-  {"query":"2026 Volkswagen Lavida Pro","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Lavida","Lavida XR"]},
-  {"query":"2026 Volkswagen Tharu","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Tharu XR"]},
-  {"query":"2026 Volkswagen Tharu XR","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Tharu"]},
-  {"query":"2026 Volkswagen Tavendor","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Tayron","TAYRON"]},
-  {"query":"2026 Volkswagen Magotan","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Passat","PASSAT"]},
-  {"query":"2026 Volkswagen Sagitar","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Jetta","JETTA"]},
-  {"query":"2025 Toyota Avanza","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Veloz","VELOZ","Venza","Rush"]},
-  {"query":"2020 Suzuki Karimun Wagon R","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["WAGON R","WAGON R+","Wagon R"]},
-  {"query":"2025 Ford Bronco 2-Door","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Bronco","BRONCO","Bronco Sport","Bronco 4-Door"]},
-  {"query":"2025 Ford Bronco 4-Door","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Bronco","BRONCO","Bronco Sport","Bronco 2-Door"]},
-  {"query":"2013 Ford Expedition EL","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Expedition","EXPEDITION","Expedition MAX"]},
-  {"query":"2020 Ford Expedition EL","cohort":"synthetic","expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["Expedition","EXPEDITION","Expedition MAX"]},
-  {"query":"2023 Ford E-350","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["E-450","F-350","Expedition"]},
-  {"query":"2023 Ford E-450","cohort":"synthetic","expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["E-350","F-450"]},
-  {"query":"2020 Ford E-350","cohort":"synthetic","expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["E-450","F-350"]},
-  {"query":"2026 Kia K8","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["K4","K5","K7","Cadenza"]},
-  {"query":"2015 Kia Mohave","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Borrego","Sorento","SORENTO"]},
-  {"query":"2012 Kia Mohave","cohort":"synthetic","expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["Borrego","Sorento","SORENTO"]},
-  {"query":"2022 Kia Ray","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Rio","RIO","Morning","MORNING"]},
-  {"query":"2000 Kia Visto","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Picanto","PICANTO","Morning","MORNING"]},
-  {"query":"2000 Kia Potentia","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Enterprise"]},
-  {"query":"1995 Kia Potentia","cohort":"synthetic","expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["Enterprise"]},
-  {"query":"2000 Kia Enterprise","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Potentia"]}
+  {
+    "query": "2018 Chevrolet Cavalier",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cruze",
+      "Aveo"
+    ]
+  },
+  {
+    "query": "2022 Chevrolet Cavalier",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cruze",
+      "Aveo"
+    ]
+  },
+  {
+    "query": "2024 Toyota Camry",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2024 Chevrolet Silverado EV",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500"
+    ]
+  },
+  {
+    "query": "2026 Lamborghini Huracan STO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Huracan"
+    ]
+  },
+  {
+    "query": "2023 Lamborghini Huracán STO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2024 BMW 4 Series Gran Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "4 Series Coupe"
+    ]
+  },
+  {
+    "query": "2024 BMW 4 Series Coupe unknown",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "UNRESOLVED_TOKENS"
+  },
+  {
+    "query": "2024 Toyota Camry",
+    "cohort": "synthetic",
+    "options": {
+      "depth": "visual"
+    },
+    "expectedStatus": "GENERATION_UNRESOLVED"
+  },
+  {
+    "query": "2025 Kia Pegas",
+    "cohort": "synthetic",
+    "options": {
+      "market": "SA"
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2027 BMW i3",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "I3S",
+      "i5",
+      "iX3"
+    ]
+  },
+  {
+    "query": "2018 BMW i3",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2027 BMW iX5",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "X5",
+      "iX"
+    ]
+  },
+  {
+    "query": "2026 BMW iX5",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "2027 BMW iX4",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "iX3",
+      "iX5",
+      "i3",
+      "X4"
+    ]
+  },
+  {
+    "query": "2026 BMW iX4",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "2019 Ford Ranger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ranger Next Gen"
+    ]
+  },
+  {
+    "query": "2024 Ford Ranger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2023 Ford Ranger Next Gen",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ranger"
+    ]
+  },
+  {
+    "query": "2022 Ford Ranger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "AMBIGUOUS"
+  },
+  {
+    "query": "2021 Ford Ranger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ranger Next Gen"
+    ]
+  },
+  {
+    "query": "2024 Ford Ranger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "depth": "visual"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2019 Ford Ranger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "depth": "visual"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2019 Ford Ranger",
+    "cohort": "synthetic",
+    "expectedStatus": "AMBIGUOUS"
+  },
+  {
+    "query": "2019 Ford Ranger",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ranger Next Gen"
+    ]
+  },
+  {
+    "query": "2013 Toyota HiLux",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HILUX SW4"
+    ]
+  },
+  {
+    "query": "2022 Toyota HiLux",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2015 Toyota HiLux",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "AMBIGUOUS"
+  },
+  {
+    "query": "2004 Toyota HiLux",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2015 Toyota HiLux",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2018 Nissan Navara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Navara D22",
+      "Navara D40",
+      "Frontier"
+    ]
+  },
+  {
+    "query": "2012 Nissan Navara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "AMBIGUOUS"
+  },
+  {
+    "query": "2012 Nissan Navara D22",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Navara D40",
+      "NAVARA"
+    ]
+  },
+  {
+    "query": "2012 Nissan Navara D40",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Navara D22",
+      "NAVARA"
+    ]
+  },
+  {
+    "query": "2012 Nissan Navara D40",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Navara D22",
+      "NAVARA"
+    ]
+  },
+  {
+    "query": "2012 Nissan Navara D40",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2012 Nissan Navara D40",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Navara D22",
+      "NAVARA"
+    ]
+  },
+  {
+    "query": "2012 Toyota LandCruiser 70",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANDCRUISER",
+      "LANDCRUISER 200"
+    ]
+  },
+  {
+    "query": "2023 Toyota LandCruiser 70",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "AMBIGUOUS"
+  },
+  {
+    "query": "2018 Toyota LandCruiser 70",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANDCRUISER"
+    ]
+  },
+  {
+    "query": "2018 Toyota LandCruiser 70",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2019 Hyundai i30 Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "i30"
+    ]
+  },
+  {
+    "query": "2019 Hyundai i30 Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2019 Mazda 6 Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6",
+      "Mazda6",
+      "6 Sport Wagon"
+    ]
+  },
+  {
+    "query": "2012 Mazda 6 Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6",
+      "Mazda6",
+      "6 Sport Wagon"
+    ]
+  },
+  {
+    "query": "2023 Mazda 6 Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "6",
+      "Mazda6"
+    ]
+  },
+  {
+    "query": "2019 Mazda 6 Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2014 Kia Ceed Sportswagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CEED",
+      "CEE'D",
+      "CEED SW"
+    ]
+  },
+  {
+    "query": "2017 Kia Ceed Sportswagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "CEED",
+      "CEED SW"
+    ]
+  },
+  {
+    "query": "2016 Kia Optima Sportswagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "OPTIMA"
+    ]
+  },
+  {
+    "query": "2016 Kia Optima Sportswagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2010 Renault Clio Sport Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CLIO",
+      "CLIO GRANDTOUR",
+      "CLIO R"
+    ]
+  },
+  {
+    "query": "2013 Renault Clio Sport Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "CLIO",
+      "CLIO GRANDTOUR"
+    ]
+  },
+  {
+    "query": "2010 Renault Clio Sport Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2001 Peugeot 406 Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "406",
+      "406 COUPE"
+    ]
+  },
+  {
+    "query": "2003 Peugeot 406 Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "406",
+      "406 COUPE"
+    ]
+  },
+  {
+    "query": "2004 Peugeot 406 Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "406"
+    ]
+  },
+  {
+    "query": "2000 Volkswagen Polo Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "POLO",
+      "POLO VAN",
+      "POLO-CLASSIC"
+    ]
+  },
+  {
+    "query": "2002 Volkswagen Polo Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "POLO"
+    ]
+  },
+  {
+    "query": "2000 Volkswagen Polo Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2003 Mitsubishi Galant Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GALANT",
+      "Galant"
+    ]
+  },
+  {
+    "query": "2005 Mitsubishi Galant Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "GALANT",
+      "Galant"
+    ]
+  },
+  {
+    "query": "2003 Mitsubishi Galant Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2001 Vauxhall Omega Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "OMEGA",
+      "OMEGA-B-CARAVAN"
+    ]
+  },
+  {
+    "query": "2004 Vauxhall Omega Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "OMEGA"
+    ]
+  },
+  {
+    "query": "2001 Vauxhall Omega Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2013 Ford Focus Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FOCUS",
+      "FOCUS STATION WAGON"
+    ]
+  },
+  {
+    "query": "2019 Ford Focus Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FOCUS",
+      "FOCUS STATION WAGON"
+    ]
+  },
+  {
+    "query": "2021 Ford Focus Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FOCUS",
+      "FOCUS STATION WAGON"
+    ]
+  },
+  {
+    "query": "2024 Ford Focus Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FOCUS",
+      "FOCUS STATION WAGON"
+    ]
+  },
+  {
+    "query": "2020 Ford Focus Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "FOCUS",
+      "FOCUS STATION WAGON"
+    ]
+  },
+  {
+    "query": "2027 Porsche Macan Electric",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Macan",
+      "Macan 4 Electric",
+      "Macan Turbo Electric"
+    ]
+  },
+  {
+    "query": "2028 Porsche Macan Electric",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Macan"
+    ]
+  },
+  {
+    "query": "2027 Honda Civic Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Civic",
+      "CIVIC",
+      "Civic 4Dr",
+      "Civic Type R"
+    ]
+  },
+  {
+    "query": "2016 Honda Civic Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Civic",
+      "CIVIC",
+      "Civic 4Dr"
+    ]
+  },
+  {
+    "query": "2014 Ford Mondeo Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MONDEO"
+    ]
+  },
+  {
+    "query": "2017 Ford Mondeo Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "MONDEO"
+    ]
+  },
+  {
+    "query": "2003 Nissan Primera Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PRIMERA",
+      "PRIMERA 2.0D WAGON",
+      "PRIMERA 2.0I WAGON U9"
+    ]
+  },
+  {
+    "query": "2005 Nissan Primera Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "PRIMERA"
+    ]
+  },
+  {
+    "query": "2003 Nissan Primera Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2000 Peugeot 306 Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "306",
+      "306 BREAK COMM. 1.9D"
+    ]
+  },
+  {
+    "query": "2000 Peugeot 306 Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2024 Opel Corsa",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CORSA-E",
+      "ASTRA"
+    ]
+  },
+  {
+    "query": "2025 Vauxhall Corsa",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CORSA-E",
+      "ASTRA"
+    ]
+  },
+  {
+    "query": "2023 Opel Corsa",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2024 Opel Corsa",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2024 Opel Corsa",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2024 Vauxhall Corsa",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2023 Opel Astra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CORSA",
+      "MOKKA"
+    ]
+  },
+  {
+    "query": "2023 Vauxhall Astra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CORSA",
+      "MOKKA"
+    ]
+  },
+  {
+    "query": "2022 Opel Mokka",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOKKA-E",
+      "MOKKA X"
+    ]
+  },
+  {
+    "query": "2022 Vauxhall Mokka",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOKKA-E",
+      "MOKKA X"
+    ]
+  },
+  {
+    "query": "2025 Opel Mokka",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2026 Mercedes-Benz GLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLC 400 4MATIC WITH EQ TE",
+      "GLC400 4matic electric"
+    ]
+  },
+  {
+    "query": "2026 Mercedes-Benz GLC 400 4MATIC WITH EQ TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLC"
+    ]
+  },
+  {
+    "query": "2005 Chevrolet Kodiak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C SERIES",
+      "Silverado",
+      "TopKick"
+    ]
+  },
+  {
+    "query": "1995 Chevrolet Kodiak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C SERIES",
+      "Silverado",
+      "TopKick"
+    ]
+  },
+  {
+    "query": "2005 GMC TopKick",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C SERIES",
+      "Silverado",
+      "Kodiak",
+      "Sierra"
+    ]
+  },
+  {
+    "query": "2000 Chevrolet Kodiak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "1999 Chevrolet Kodiak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C SERIES",
+      "Silverado",
+      "TopKick"
+    ]
+  },
+  {
+    "query": "1999 GMC TopKick",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C SERIES",
+      "Silverado",
+      "Kodiak",
+      "Sierra"
+    ]
+  },
+  {
+    "query": "1998 GMC TopKick",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "2021 Lexus IS F Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "UNRESOLVED_TOKENS",
+    "forbiddenModelNames": [
+      "IS F",
+      "IS-F"
+    ]
+  },
+  {
+    "query": "2021 Lexus IS F Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "UNRESOLVED_TOKENS",
+    "forbiddenModelNames": [
+      "IS F",
+      "IS-F"
+    ]
+  },
+  {
+    "query": "2022 Lexus IS F Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "depth": "visual"
+    },
+    "expectedStatus": "UNRESOLVED_TOKENS",
+    "forbiddenModelNames": [
+      "IS F",
+      "IS-F"
+    ]
+  },
+  {
+    "query": "2013 Lexus IS F Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "UNRESOLVED_TOKENS",
+    "forbiddenModelNames": [
+      "IS F",
+      "IS-F"
+    ]
+  },
+  {
+    "query": "2021 Lexus IS",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "IS F",
+      "IS-F"
+    ]
+  },
+  {
+    "query": "2021 Lexus IS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2022 Lexus IS 350",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "IS F",
+      "IS-F"
+    ]
+  },
+  {
+    "query": "2010 Lexus IS F",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2022 Lexus LX 600",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LX 600 F Sport"
+    ]
+  },
+  {
+    "query": "2022 Lexus LX 600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "depth": "visual"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "LX 600 F Sport"
+    ]
+  },
+  {
+    "query": "2022 Lexus LX 600 F Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2012 Lincoln Mark LT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2013 Lincoln Mark LT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2014 Lincoln Mark LT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2011 Lincoln Mark LT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150",
+      "Navigator",
+      "Mark VIII"
+    ]
+  },
+  {
+    "query": "2010 Lincoln Mark LT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "2013 Lincoln Mark LT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2008 Lincoln Mark LT",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2007 Chevrolet Spark",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Matiz",
+      "Spark GT",
+      "Beat"
+    ]
+  },
+  {
+    "query": "2011 Chevrolet Sail",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Spark",
+      "Aveo",
+      "Onix"
+    ]
+  },
+  {
+    "query": "2020 Chevrolet Sail",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Spark",
+      "Aveo",
+      "Onix",
+      "ONIX PLUS"
+    ]
+  },
+  {
+    "query": "2026 Chevrolet Sail",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Onix",
+      "ONIX PLUS"
+    ]
+  },
+  {
+    "query": "2012 Chevrolet Sail",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "2020 Chevrolet Sail",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2022 Chevrolet Groove",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tracker",
+      "TRACKER",
+      "Trax"
+    ]
+  },
+  {
+    "query": "2025 Chevrolet Groove",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tracker",
+      "TRACKER",
+      "Trax"
+    ]
+  },
+  {
+    "query": "2019 Chevrolet Groove",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "2022 Chery Tiggo 2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tiggo 2 Pro",
+      "TIGGO 3",
+      "Tiggo 3",
+      "Tiggo 4"
+    ]
+  },
+  {
+    "query": "2024 Chery Tiggo 2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tiggo 2 Pro",
+      "TIGGO 3",
+      "Tiggo 3",
+      "Tiggo 4"
+    ]
+  },
+  {
+    "query": "2025 Chery Tiggo 2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "2023 Chery Tiggo 2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2024 Suzuki Baleno",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT",
+      "Fronx",
+      "Dzire",
+      "Glanza",
+      "GLANZA"
+    ]
+  },
+  {
+    "query": "2026 Suzuki Baleno",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT",
+      "Fronx",
+      "Dzire",
+      "Glanza",
+      "GLANZA"
+    ]
+  },
+  {
+    "query": "2018 Suzuki Dzire",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT",
+      "Ciaz",
+      "Baleno"
+    ]
+  },
+  {
+    "query": "2017 Suzuki Dzire",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "2017 Renault Trucks K",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Kerax",
+      "C",
+      "T",
+      "Master"
+    ]
+  },
+  {
+    "query": "2012 Renault Trucks K",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Kerax",
+      "C",
+      "T",
+      "Master"
+    ]
+  },
+  {
+    "query": "2024 Kia Soluto",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rio",
+      "RIO",
+      "Pegas",
+      "Picanto",
+      "Morning"
+    ]
+  },
+  {
+    "query": "2025 Kia Soluto",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rio",
+      "RIO",
+      "Pegas",
+      "Picanto",
+      "Morning"
+    ]
+  },
+  {
+    "query": "2023 Kia Soluto",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rio",
+      "RIO",
+      "Pegas",
+      "Picanto",
+      "Morning"
+    ]
+  },
+  {
+    "query": "2022 Kia Soluto",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "2025 VinFast VF e34",
+    "cohort": "synthetic",
+    "options": {
+      "market": "VN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E34",
+      "VF 3",
+      "VF 5",
+      "VF 6"
+    ]
+  },
+  {
+    "query": "2025 VinFast VF 3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "VN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VF 5",
+      "VF5",
+      "VF 6",
+      "VF e34"
+    ]
+  },
+  {
+    "query": "2005 Nissan Tsuru",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sentra",
+      "SENTRA",
+      "Sunny",
+      "SUNNY",
+      "Versa",
+      "March",
+      "V16"
+    ]
+  },
+  {
+    "query": "2012 Nissan Tsuru",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sentra",
+      "SENTRA",
+      "Sunny",
+      "SUNNY",
+      "Versa",
+      "March",
+      "V16"
+    ]
+  },
+  {
+    "query": "2017 Nissan Tsuru",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sentra",
+      "SENTRA",
+      "Sunny",
+      "SUNNY",
+      "Versa",
+      "March",
+      "V16"
+    ]
+  },
+  {
+    "query": "2014 Great Wall Voleex C30",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VOLEEX C10",
+      "VOLEEX C20R",
+      "C30",
+      "C30 R-DESIGN"
+    ]
+  },
+  {
+    "query": "2021 Great Wall Voleex C30",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VOLEEX C10",
+      "VOLEEX C20R",
+      "C30"
+    ]
+  },
+  {
+    "query": "2024 Great Wall Wingle 7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "WINGLE",
+      "POER",
+      "STEED"
+    ]
+  },
+  {
+    "query": "2026 Great Wall Wingle 7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "WINGLE",
+      "POER",
+      "STEED"
+    ]
+  },
+  {
+    "query": "2026 Great Wall Poer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "WINGLE",
+      "GWM CANNON",
+      "WINGLE 7"
+    ]
+  },
+  {
+    "query": "2023 Maxus T60",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "T90",
+      "T60 MAX AWD AUTO",
+      "T90 EV"
+    ]
+  },
+  {
+    "query": "2018 Great Wall Poer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "2025 VinFast VF 5",
+    "cohort": "synthetic",
+    "options": {
+      "market": "VN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VF 3",
+      "VF 6",
+      "VF e34",
+      "Herio Green"
+    ]
+  },
+  {
+    "query": "2026 VinFast VF 5",
+    "cohort": "synthetic",
+    "options": {
+      "market": "VN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VF 3",
+      "VF 6",
+      "VF e34",
+      "Herio Green"
+    ]
+  },
+  {
+    "query": "2026 VinFast Limo Green",
+    "cohort": "synthetic",
+    "options": {
+      "market": "VN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VF 3",
+      "VF 5",
+      "VF 6",
+      "VF e34",
+      "Herio Green",
+      "Minio Green"
+    ]
+  },
+  {
+    "query": "2024 NETA S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "V",
+      "X",
+      "GT",
+      "AYA",
+      "L"
+    ]
+  },
+  {
+    "query": "2018 Ford Ka Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KA+",
+      "KA+ TREND",
+      "KA+ STUDIO",
+      "KA+ ZETEC",
+      "KA"
+    ]
+  },
+  {
+    "query": "2018 Ford Ka+ Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KA+",
+      "KA+ TREND",
+      "KA+ STUDIO",
+      "KA+ ZETEC",
+      "KA"
+    ]
+  },
+  {
+    "query": "2016 Ford Ka Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KA+",
+      "KA+ TREND",
+      "KA+ STUDIO",
+      "KA+ ZETEC",
+      "KA"
+    ]
+  },
+  {
+    "query": "2021 Ford Ka Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KA+",
+      "KA+ TREND",
+      "KA+ STUDIO",
+      "KA+ ZETEC",
+      "KA"
+    ]
+  },
+  {
+    "query": "2018 Ford KA+ TREND",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ka Sedan"
+    ]
+  },
+  {
+    "query": "2018 Ford Ka+ Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2003 SAIPA Pride",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rio",
+      "Avella"
+    ]
+  },
+  {
+    "query": "2003 Kia Pride",
+    "cohort": "synthetic",
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "2014 Mercedes-Benz B-Class Electric Drive",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B-Class",
+      "B CLASS",
+      "B 250",
+      "ELECTRIC DRIVE"
+    ]
+  },
+  {
+    "query": "2017 Mercedes-Benz B-Class Electric Drive",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B-Class",
+      "B CLASS",
+      "B 250",
+      "ELECTRIC DRIVE"
+    ]
+  },
+  {
+    "query": "2026 Aletra L8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID"
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2025 Aletra L8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID"
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2021 Chevrolet Beat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Spark",
+      "Aveo",
+      "Bolt",
+      "Bolt EV",
+      "Sail"
+    ]
+  },
+  {
+    "query": "2019 Chevrolet Beat Notchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Beat",
+      "Aveo",
+      "Sail",
+      "Onix"
+    ]
+  },
+  {
+    "query": "2018 Chevrolet Beat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Spark",
+      "Aveo",
+      "Bolt",
+      "Bolt EV",
+      "Sail",
+      "Beat Notchback"
+    ]
+  },
+  {
+    "query": "2022 Chevrolet Beat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "2006 Mazda Isamu Genki",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TW",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "323",
+      "Familia",
+      "3"
+    ]
+  },
+  {
+    "query": "1957 Chevrolet Nomad",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bel Air",
+      "Jimny Nomade",
+      "Vulcan Nomad",
+      "Vulcan 1500 Nomad",
+      "Vulcan 1600 Nomad",
+      "Vulcan 1700 Nomad",
+      "Nomade"
+    ]
+  },
+  {
+    "query": "1958 Chevrolet Nomad",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "1963 Studebaker Avanti",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Avantime",
+      "Avanti II",
+      "Avanti Convertible",
+      "Avanti Coupe"
+    ]
+  },
+  {
+    "query": "1964 Studebaker Avanti",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "2017 Toyota HiLux Single Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "GENERATION_UNRESOLVED",
+    "forbiddenModelNames": [
+      "HILUX",
+      "HiLux Extra Cab",
+      "HILUX SC"
+    ]
+  },
+  {
+    "query": "2017 Toyota HiLux Extra Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "GENERATION_UNRESOLVED",
+    "forbiddenModelNames": [
+      "HILUX",
+      "HiLux Single Cab",
+      "HILUX XC"
+    ]
+  },
+  {
+    "query": "2010 Toyota HiLux Single Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HILUX",
+      "HiLux Extra Cab"
+    ]
+  },
+  {
+    "query": "2023 Toyota HiLux Extra Cab",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HILUX",
+      "HiLux Single Cab"
+    ]
+  },
+  {
+    "query": "2017 Toyota HiLux",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HiLux Single Cab",
+      "HiLux Extra Cab"
+    ]
+  },
+  {
+    "query": "2017 Toyota HiLux Single Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED"
+  },
+  {
+    "query": "2021 TOYOTA Agya",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AQUA",
+      "AYGO",
+      "WIGO"
+    ]
+  },
+  {
+    "query": "2016 Toyota HiLux Extra Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "HILUX",
+      "HiLux Extra Cab",
+      "HiLux Single Cab",
+      "HiLux Extra Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2017 Toyota HiLux Extra Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HILUX",
+      "HiLux Extra Cab",
+      "HiLux Single Cab",
+      "HiLux Extra Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2018 Toyota HiLux Extra Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "HILUX",
+      "HiLux Extra Cab",
+      "HiLux Single Cab",
+      "HiLux Extra Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2017 Toyota HiLux Extra Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "HILUX",
+      "HiLux Extra Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2016 Toyota HiLux Extra Cab Pick-Up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "HILUX",
+      "HiLux Extra Cab",
+      "HiLux Single Cab",
+      "HiLux Extra Cab Chassis"
+    ]
+  },
+  {
+    "query": "2017 Toyota HiLux Extra Cab Pick-Up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HILUX",
+      "HiLux Extra Cab",
+      "HiLux Single Cab",
+      "HiLux Extra Cab Chassis"
+    ]
+  },
+  {
+    "query": "2018 Toyota HiLux Extra Cab Pick-Up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "HILUX",
+      "HiLux Extra Cab",
+      "HiLux Single Cab",
+      "HiLux Extra Cab Chassis"
+    ]
+  },
+  {
+    "query": "2017 Toyota HiLux Extra Cab Pick-Up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "HILUX",
+      "HiLux Extra Cab Chassis"
+    ]
+  },
+  {
+    "query": "2018 Ford Ranger Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RANGER",
+      "Ranger",
+      "Ranger Next Gen",
+      "Ranger Super Cab Chassis",
+      "Ranger Super Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2021 Ford Ranger Super Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RANGER",
+      "Ranger",
+      "RANGER SUPERCAB 4X4",
+      "Ranger Single Cab Chassis",
+      "Ranger Super Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2022 Ford Ranger Super Cab Pick-Up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RANGER",
+      "Ranger",
+      "RANGER SUPERCAB 4X4",
+      "Ranger Next Gen",
+      "Ranger Super Cab Chassis"
+    ]
+  },
+  {
+    "query": "2026 Ford Ranger Super Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RANGER",
+      "Ranger",
+      "Ranger Next Gen",
+      "Ranger Single Cab Chassis",
+      "Ranger Super Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2017 Ford Ranger Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "RANGER",
+      "Ranger",
+      "Ranger Next Gen",
+      "Ranger Super Cab Chassis",
+      "Ranger Super Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2017 Ford Ranger Super Cab Pick-Up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "RANGER",
+      "Ranger",
+      "Ranger Next Gen",
+      "Ranger Super Cab Chassis",
+      "Ranger Single Cab Chassis"
+    ]
+  },
+  {
+    "query": "2020 Ford Ranger Super Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Ranger Super Cab Pick-Up",
+      "Ranger Single Cab Chassis"
+    ]
+  },
+  {
+    "query": "2023 Ford Ranger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ranger Single Cab Chassis",
+      "Ranger Super Cab Chassis",
+      "Ranger Super Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2018 Ford Ranger Double Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RANGER",
+      "Ranger",
+      "Ranger Next Gen",
+      "RANGER XL 4X4 DCB",
+      "Ranger Single Cab Chassis",
+      "Ranger Super Cab Chassis",
+      "Ranger Super Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2022 Ford Ranger Double Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RANGER",
+      "Ranger",
+      "Ranger Next Gen",
+      "RANGER XL 4X4 DCB",
+      "Ranger Single Cab Chassis",
+      "Ranger Super Cab Chassis",
+      "Ranger Super Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2026 Ford Ranger Double Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RANGER",
+      "Ranger",
+      "Ranger Next Gen",
+      "RANGER XL 4X4 DCB",
+      "Ranger Single Cab Chassis",
+      "Ranger Super Cab Chassis",
+      "Ranger Super Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2017 Ford Ranger Double Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "RANGER",
+      "Ranger",
+      "Ranger Next Gen",
+      "RANGER XL 4X4 DCB",
+      "Ranger Single Cab Chassis",
+      "Ranger Super Cab Chassis",
+      "Ranger Super Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2020 Ford Ranger Double Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Ranger Super Cab Chassis",
+      "Ranger Single Cab Chassis",
+      "Ranger Super Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2019 Ford Ranger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ranger Double Cab Chassis",
+      "Ranger Single Cab Chassis",
+      "Ranger Super Cab Chassis",
+      "Ranger Super Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2019 Nissan Navara Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara King Cab Chassis",
+      "Navara King Cab Pick-Up",
+      "Navara Dual Cab Chassis"
+    ]
+  },
+  {
+    "query": "2025 Nissan Navara Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara King Cab Chassis",
+      "Navara King Cab Pick-Up",
+      "Navara Dual Cab Chassis"
+    ]
+  },
+  {
+    "query": "2019 Nissan Navara King Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara Single Cab Chassis",
+      "Navara King Cab Pick-Up",
+      "Navara Dual Cab Chassis"
+    ]
+  },
+  {
+    "query": "2023 Nissan Navara King Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara Single Cab Chassis",
+      "Navara King Cab Pick-Up",
+      "Navara Dual Cab Chassis"
+    ]
+  },
+  {
+    "query": "2020 Nissan Navara King Cab Pick-Up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara Single Cab Chassis",
+      "Navara King Cab Chassis",
+      "Navara Dual Cab Chassis"
+    ]
+  },
+  {
+    "query": "2024 Nissan Navara King Cab Pick-Up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara Single Cab Chassis",
+      "Navara King Cab Chassis",
+      "Navara Dual Cab Chassis"
+    ]
+  },
+  {
+    "query": "2019 Nissan Navara Dual Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara Single Cab Chassis",
+      "Navara King Cab Chassis",
+      "Navara King Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2022 Nissan Navara Dual Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara Single Cab Chassis",
+      "Navara King Cab Chassis",
+      "Navara King Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2026 Nissan Navara Dual Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara Single Cab Chassis",
+      "Navara King Cab Chassis",
+      "Navara King Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2018 Nissan Navara King Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara Single Cab Chassis",
+      "Navara King Cab Pick-Up",
+      "Navara Dual Cab Chassis"
+    ]
+  },
+  {
+    "query": "2025 Nissan Navara King Cab Pick-Up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara Single Cab Chassis",
+      "Navara King Cab Chassis",
+      "Navara Dual Cab Chassis"
+    ]
+  },
+  {
+    "query": "2026 Nissan Navara Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara King Cab Chassis",
+      "Navara King Cab Pick-Up",
+      "Navara Dual Cab Chassis"
+    ]
+  },
+  {
+    "query": "2021 Nissan Navara Dual Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Navara Single Cab Chassis",
+      "Navara King Cab Chassis",
+      "Navara King Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2019 Nissan Navara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Navara Single Cab Chassis",
+      "Navara King Cab Chassis",
+      "Navara King Cab Pick-Up",
+      "Navara Dual Cab Chassis"
+    ]
+  },
+  {
+    "query": "2013 Isuzu D-MAX Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "D-MAX",
+      "D-MAX Space Cab Chassis",
+      "D-MAX Space Cab Ute",
+      "D-MAX Crew Cab Chassis"
+    ]
+  },
+  {
+    "query": "2026 Isuzu D-Max Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "D-MAX",
+      "D-MAX Space Cab Chassis",
+      "D-MAX Space Cab Ute",
+      "D-MAX Crew Cab Chassis"
+    ]
+  },
+  {
+    "query": "2016 Isuzu D-MAX Space Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "D-MAX",
+      "D-MAX Single Cab Chassis",
+      "D-MAX Space Cab Ute",
+      "D-MAX Crew Cab Chassis"
+    ]
+  },
+  {
+    "query": "2026 Isuzu D-MAX Space Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "D-MAX",
+      "D-MAX Single Cab Chassis",
+      "D-MAX Space Cab Ute",
+      "D-MAX Crew Cab Chassis"
+    ]
+  },
+  {
+    "query": "2019 Isuzu D-Max Space Cab Ute",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "D-MAX",
+      "D-MAX Single Cab Chassis",
+      "D-MAX Space Cab Chassis",
+      "D-MAX Crew Cab Chassis"
+    ]
+  },
+  {
+    "query": "2025 Isuzu D-MAX Space Cab Ute",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "D-MAX",
+      "D-MAX Single Cab Chassis",
+      "D-MAX Space Cab Chassis",
+      "D-MAX Crew Cab Chassis"
+    ]
+  },
+  {
+    "query": "2014 Isuzu D-MAX Crew Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "D-MAX",
+      "D-MAX Single Cab Chassis",
+      "D-MAX Space Cab Chassis",
+      "D-MAX Space Cab Ute"
+    ]
+  },
+  {
+    "query": "2022 Isuzu D-MAX Crew Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "D-MAX",
+      "D-MAX Single Cab Chassis",
+      "D-MAX Space Cab Chassis",
+      "D-MAX Space Cab Ute"
+    ]
+  },
+  {
+    "query": "2012 Isuzu D-MAX Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "D-MAX",
+      "D-MAX Space Cab Chassis",
+      "D-MAX Space Cab Ute",
+      "D-MAX Crew Cab Chassis"
+    ]
+  },
+  {
+    "query": "2026 Isuzu D-MAX Space Cab Ute",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "D-MAX",
+      "D-MAX Single Cab Chassis",
+      "D-MAX Space Cab Chassis",
+      "D-MAX Crew Cab Chassis"
+    ]
+  },
+  {
+    "query": "2021 Isuzu D-MAX Crew Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "D-MAX Single Cab Chassis",
+      "D-MAX Space Cab Chassis",
+      "D-MAX Space Cab Ute"
+    ]
+  },
+  {
+    "query": "2022 Isuzu D-MAX",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "D-MAX Single Cab Chassis",
+      "D-MAX Space Cab Chassis",
+      "D-MAX Space Cab Ute",
+      "D-MAX Crew Cab Chassis"
+    ]
+  },
+  {
+    "query": "2022 Isuzu D-MAX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "D-MAX Single Cab Chassis",
+      "D-MAX Space Cab Chassis",
+      "D-MAX Space Cab Ute",
+      "D-MAX Crew Cab Chassis"
+    ]
+  },
+  {
+    "query": "2025 Fangchengbao BAO 5",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TAI 3"
+    ]
+  },
+  {
+    "query": "2025 Fangchengbao TAI 3",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BAO 5"
+    ]
+  },
+  {
+    "query": "2025 Toyota bZ3X",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "bZ4X",
+      "BZ4X"
+    ]
+  },
+  {
+    "query": "2025 Toyota bZ4X",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "bZ3X"
+    ]
+  },
+  {
+    "query": "2012 SAIPA 131",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "132",
+      "Pride"
+    ]
+  },
+  {
+    "query": "2012 SAIPA 132",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "131",
+      "Pride"
+    ]
+  },
+  {
+    "query": "2012 SAIPA 111",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "141",
+      "Pride"
+    ]
+  },
+  {
+    "query": "2012 SAIPA 141",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "111",
+      "Pride"
+    ]
+  },
+  {
+    "query": "2012 SAIPA Tiba",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "132",
+      "Pride"
+    ]
+  },
+  {
+    "query": "2012 SAIPA Pride",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IR"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "111",
+      "131",
+      "132",
+      "141",
+      "Tiba"
+    ]
+  },
+  {
+    "query": "2013 Nissan Navara Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara King Cab Chassis",
+      "Navara King Cab Pick-Up",
+      "Navara Dual Cab Chassis"
+    ]
+  },
+  {
+    "query": "2016 Nissan Navara Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara King Cab Chassis",
+      "Navara King Cab Pick-Up",
+      "Navara Dual Cab Chassis"
+    ]
+  },
+  {
+    "query": "2014 Nissan Navara King Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara Single Cab Chassis",
+      "Navara King Cab Pick-Up",
+      "Navara Dual Cab Chassis"
+    ]
+  },
+  {
+    "query": "2017 Nissan Navara King Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara Single Cab Chassis",
+      "Navara King Cab Pick-Up",
+      "Navara Dual Cab Chassis"
+    ]
+  },
+  {
+    "query": "2013 Nissan Navara King Cab Pick-Up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara Single Cab Chassis",
+      "Navara King Cab Chassis",
+      "Navara Dual Cab Chassis"
+    ]
+  },
+  {
+    "query": "2018 Nissan Navara King Cab Pick-Up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara Single Cab Chassis",
+      "Navara King Cab Chassis",
+      "Navara Dual Cab Chassis"
+    ]
+  },
+  {
+    "query": "2015 Nissan Navara Dual Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara Single Cab Chassis",
+      "Navara King Cab Chassis",
+      "Navara King Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2018 Nissan Navara Dual Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara Single Cab Chassis",
+      "Navara King Cab Chassis",
+      "Navara King Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2012 Nissan Navara Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara King Cab Chassis",
+      "Navara King Cab Pick-Up",
+      "Navara Dual Cab Chassis"
+    ]
+  },
+  {
+    "query": "2012 Nissan Navara King Cab Pick-Up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara Single Cab Chassis",
+      "Navara King Cab Chassis",
+      "Navara Dual Cab Chassis"
+    ]
+  },
+  {
+    "query": "2012 Nissan Navara Dual Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "NAVARA",
+      "Navara D40",
+      "Navara D22",
+      "NP300 NAVARA",
+      "Navara Single Cab Chassis",
+      "Navara King Cab Chassis",
+      "Navara King Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2016 Nissan Navara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year",
+      "depth": "visual"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Navara Single Cab Chassis",
+      "Navara King Cab Chassis",
+      "Navara King Cab Pick-Up",
+      "Navara Dual Cab Chassis"
+    ]
+  },
+  {
+    "query": "2022 Mercedes-Benz GLE Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLE"
+    ]
+  },
+  {
+    "query": "2022 Mercedes-Benz GLC Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLC"
+    ]
+  },
+  {
+    "query": "2018 Mercedes-Benz C-Class Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C-Class",
+      "C Class",
+      "C-CLASS",
+      "C CLASS",
+      "C-Class Cabriolet"
+    ]
+  },
+  {
+    "query": "2020 Mercedes-Benz C-Class Cabriolet",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C-Class",
+      "C Class",
+      "C-CLASS",
+      "C CLASS",
+      "C-Class Coupe"
+    ]
+  },
+  {
+    "query": "2017 Mercedes-Benz E-Class Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "E Class",
+      "E-CLASS",
+      "E CLASS",
+      "E-Class Cabriolet"
+    ]
+  },
+  {
+    "query": "2017 Mercedes-Benz E-Class Cabriolet",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "E Class",
+      "E-CLASS",
+      "E CLASS",
+      "E-Class Coupe"
+    ]
+  },
+  {
+    "query": "2018 Mercedes-Benz S-Class Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S-Class",
+      "S Class",
+      "S-CLASS",
+      "S CLASS",
+      "S-Class Cabriolet"
+    ]
+  },
+  {
+    "query": "2019 Mercedes-Benz S-Class Cabriolet",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S-Class",
+      "S Class",
+      "S-CLASS",
+      "S CLASS",
+      "S-Class Coupe"
+    ]
+  },
+  {
+    "query": "2026 Mercedes-Benz CLE Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CLE",
+      "CLE Cabriolet"
+    ]
+  },
+  {
+    "query": "2026 Mercedes-Benz CLE Cabriolet",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CLE",
+      "CLE Coupe"
+    ]
+  },
+  {
+    "query": "2011 BMW 1 Series Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1 Series",
+      "1 SERIES"
+    ]
+  },
+  {
+    "query": "2022 BMW 2 Series Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series",
+      "2 SERIES",
+      "2 Series Convertible",
+      "2 Series Gran Coupe"
+    ]
+  },
+  {
+    "query": "2018 BMW 2 Series Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series",
+      "2 SERIES",
+      "2 Series Coupe",
+      "2 Series Gran Coupe"
+    ]
+  },
+  {
+    "query": "2024 BMW 2 Series Gran Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series",
+      "2 SERIES",
+      "2 Series Coupe",
+      "2 Series Convertible"
+    ]
+  },
+  {
+    "query": "2012 BMW 3 Series Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "3 Series",
+      "3 SERIES",
+      "3 Series Convertible",
+      "3 Series Gran Turismo",
+      "3 Series Sports Wagon"
+    ]
+  },
+  {
+    "query": "2009 BMW 3 Series Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "3 Series",
+      "3 SERIES",
+      "3 Series Coupe",
+      "3 Series Gran Turismo",
+      "3 Series Sports Wagon"
+    ]
+  },
+  {
+    "query": "2017 BMW 3 Series Gran Turismo",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "3 Series",
+      "3 SERIES",
+      "3 Series Coupe",
+      "3 Series Convertible",
+      "3 Series Sports Wagon"
+    ]
+  },
+  {
+    "query": "2014 BMW 3 Series Sports Wagon",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "3 Series",
+      "3 SERIES",
+      "3 Series Coupe",
+      "3 Series Convertible",
+      "3 Series Gran Turismo"
+    ]
+  },
+  {
+    "query": "2019 BMW 4 Series Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "4 Series",
+      "4 SERIES",
+      "4 Series Convertible",
+      "4 Series Gran Coupe"
+    ]
+  },
+  {
+    "query": "2019 BMW 4 Series Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "4 Series",
+      "4 SERIES",
+      "4 Series Coupe",
+      "4 Series Gran Coupe"
+    ]
+  },
+  {
+    "query": "2019 BMW 4 Series Gran Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "4 Series",
+      "4 SERIES",
+      "4 Series Coupe",
+      "4 Series Convertible"
+    ]
+  },
+  {
+    "query": "2014 BMW 5 Series Gran Turismo",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "5 Series",
+      "5 SERIES"
+    ]
+  },
+  {
+    "query": "2015 BMW 6 Series Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6 Series",
+      "6 SERIES",
+      "6 Series Convertible",
+      "6 Series Gran Coupe",
+      "6 Series Gran Turismo"
+    ]
+  },
+  {
+    "query": "2013 BMW 6 Series Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6 Series",
+      "6 SERIES",
+      "6 Series Coupe",
+      "6 Series Gran Coupe",
+      "6 Series Gran Turismo"
+    ]
+  },
+  {
+    "query": "2016 BMW 6 Series Gran Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6 Series",
+      "6 SERIES",
+      "6 Series Coupe",
+      "6 Series Convertible",
+      "6 Series Gran Turismo"
+    ]
+  },
+  {
+    "query": "2019 BMW 6 Series Gran Turismo",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6 Series",
+      "6 SERIES",
+      "6 Series Coupe",
+      "6 Series Convertible",
+      "6 Series Gran Coupe"
+    ]
+  },
+  {
+    "query": "2023 BMW 8 Series Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "8 Series",
+      "8 SERIES",
+      "8 Series Convertible",
+      "8 Series Gran Coupe"
+    ]
+  },
+  {
+    "query": "2023 BMW 8 Series Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "8 Series",
+      "8 SERIES",
+      "8 Series Coupe",
+      "8 Series Gran Coupe"
+    ]
+  },
+  {
+    "query": "2023 BMW 8 Series Gran Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "8 Series",
+      "8 SERIES",
+      "8 Series Coupe",
+      "8 Series Convertible"
+    ]
+  },
+  {
+    "query": "2011 BMW M3 Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M3",
+      "M3 Convertible"
+    ]
+  },
+  {
+    "query": "2006 BMW M3 Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M3",
+      "M3 Coupe"
+    ]
+  },
+  {
+    "query": "2021 BMW M4 Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M4",
+      "M4 Convertible"
+    ]
+  },
+  {
+    "query": "2022 BMW M4 Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M4",
+      "M4 Coupe"
+    ]
+  },
+  {
+    "query": "2015 BMW M6 Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M6",
+      "M6 Convertible",
+      "M6 Gran Coupe"
+    ]
+  },
+  {
+    "query": "2013 BMW M6 Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M6",
+      "M6 Coupe",
+      "M6 Gran Coupe"
+    ]
+  },
+  {
+    "query": "2016 BMW M6 Gran Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M6",
+      "M6 Coupe",
+      "M6 Convertible"
+    ]
+  },
+  {
+    "query": "2023 BMW M8 Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M8 Convertible",
+      "M8 Gran Coupe"
+    ]
+  },
+  {
+    "query": "2023 BMW M8 Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M8 Coupe",
+      "M8 Gran Coupe"
+    ]
+  },
+  {
+    "query": "2023 BMW M8 Gran Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M8 Coupe",
+      "M8 Convertible"
+    ]
+  },
+  {
+    "query": "2020 BMW i8 Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "i8",
+      "I8",
+      "i8 Roadster"
+    ]
+  },
+  {
+    "query": "2020 BMW i8 Roadster",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "i8",
+      "I8",
+      "i8 Coupe"
+    ]
+  },
+  {
+    "query": "2020 Lamborghini Huracan Spyder",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Huracan",
+      "HURACAN"
+    ]
+  },
+  {
+    "query": "2018 Lamborghini Aventador Roadster",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Aventador",
+      "AVENTADOR"
+    ]
+  },
+  {
+    "query": "2011 Lamborghini Gallardo Spyder",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Gallardo",
+      "GALLARDO"
+    ]
+  },
+  {
+    "query": "2023 Kia Niro EV",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Niro",
+      "NIRO"
+    ]
+  },
+  {
+    "query": "2018 Kia Soul EV",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Soul",
+      "SOUL"
+    ]
+  },
+  {
+    "query": "2017 Ford Mustang Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang",
+      "MUSTANG"
+    ]
+  },
+  {
+    "query": "2015 Nissan 370Z Roadster",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "370Z"
+    ]
+  },
+  {
+    "query": "2011 Nissan Altima Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Altima",
+      "ALTIMA"
+    ]
+  },
+  {
+    "query": "2013 Nissan Murano CrossCabriolet",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Murano",
+      "MURANO"
+    ]
+  },
+  {
+    "query": "2022 Mercedes-Benz GLE",
+    "cohort": "synthetic",
+    "expectedStatus": "AMBIGUOUS",
+    "forbiddenModelNames": [
+      "GLE Coupe"
+    ]
+  },
+  {
+    "query": "2022 Mercedes-Benz GLC",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLC Coupe"
+    ]
+  },
+  {
+    "query": "2018 Mercedes-Benz C-Class",
+    "cohort": "synthetic",
+    "expectedStatus": "AMBIGUOUS",
+    "forbiddenModelNames": [
+      "C-Class Coupe",
+      "C-Class Cabriolet"
+    ]
+  },
+  {
+    "query": "2017 Mercedes-Benz E-Class",
+    "cohort": "synthetic",
+    "expectedStatus": "AMBIGUOUS",
+    "forbiddenModelNames": [
+      "E-Class Coupe",
+      "E-Class Cabriolet"
+    ]
+  },
+  {
+    "query": "2018 Mercedes-Benz S-Class",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S-Class Coupe",
+      "S-Class Cabriolet"
+    ]
+  },
+  {
+    "query": "2026 Mercedes-Benz CLE",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CLE Coupe",
+      "CLE Cabriolet"
+    ]
+  },
+  {
+    "query": "2011 BMW 1 Series",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1 Series Convertible"
+    ]
+  },
+  {
+    "query": "2022 BMW 2 Series",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Coupe",
+      "2 Series Convertible",
+      "2 Series Gran Coupe"
+    ]
+  },
+  {
+    "query": "2012 BMW 3 Series",
+    "cohort": "synthetic",
+    "expectedStatus": "AMBIGUOUS",
+    "forbiddenModelNames": [
+      "3 Series Coupe",
+      "3 Series Convertible",
+      "3 Series Gran Turismo",
+      "3 Series Sports Wagon"
+    ]
+  },
+  {
+    "query": "2021 BMW 4 Series",
+    "cohort": "synthetic",
+    "expectedStatus": "KNOWN_DERIVATIVE_UNSUPPORTED",
+    "forbiddenModelNames": [
+      "4 Series Coupe",
+      "4 Series Convertible",
+      "4 Series Gran Coupe"
+    ]
+  },
+  {
+    "query": "2014 BMW 5 Series",
+    "cohort": "synthetic",
+    "expectedStatus": "AMBIGUOUS",
+    "forbiddenModelNames": [
+      "5 Series Gran Turismo"
+    ]
+  },
+  {
+    "query": "2015 BMW 6 Series",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6 Series Coupe",
+      "6 Series Convertible",
+      "6 Series Gran Coupe",
+      "6 Series Gran Turismo"
+    ]
+  },
+  {
+    "query": "2023 BMW 8 Series",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "8 Series Coupe",
+      "8 Series Convertible",
+      "8 Series Gran Coupe"
+    ]
+  },
+  {
+    "query": "2011 BMW M3",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M3 Coupe",
+      "M3 Convertible"
+    ]
+  },
+  {
+    "query": "2021 BMW M4",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M4 Coupe",
+      "M4 Convertible"
+    ]
+  },
+  {
+    "query": "2015 BMW M6",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M6 Coupe",
+      "M6 Convertible",
+      "M6 Gran Coupe"
+    ]
+  },
+  {
+    "query": "2023 BMW M8",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8 Coupe",
+      "M8 Convertible",
+      "M8 Gran Coupe"
+    ]
+  },
+  {
+    "query": "2020 BMW i8",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "i8 Coupe",
+      "i8 Roadster"
+    ]
+  },
+  {
+    "query": "2020 Lamborghini Huracan",
+    "cohort": "synthetic",
+    "expectedStatus": "KNOWN_DERIVATIVE_UNSUPPORTED",
+    "forbiddenModelNames": [
+      "Huracan Spyder"
+    ]
+  },
+  {
+    "query": "2018 Lamborghini Aventador",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Aventador Roadster"
+    ]
+  },
+  {
+    "query": "2011 Lamborghini Gallardo",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Gallardo Spyder"
+    ]
+  },
+  {
+    "query": "2023 Kia Niro",
+    "cohort": "synthetic",
+    "expectedStatus": "AMBIGUOUS",
+    "forbiddenModelNames": [
+      "Niro EV"
+    ]
+  },
+  {
+    "query": "2018 Kia Soul",
+    "cohort": "synthetic",
+    "expectedStatus": "AMBIGUOUS",
+    "forbiddenModelNames": [
+      "Soul EV"
+    ]
+  },
+  {
+    "query": "2017 Ford Mustang",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang Convertible"
+    ]
+  },
+  {
+    "query": "2015 Nissan 370Z",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "370Z Roadster"
+    ]
+  },
+  {
+    "query": "2011 Nissan Altima",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Altima Coupe"
+    ]
+  },
+  {
+    "query": "2013 Nissan Murano",
+    "cohort": "synthetic",
+    "expectedStatus": "AMBIGUOUS",
+    "forbiddenModelNames": [
+      "Murano CrossCabriolet"
+    ]
+  },
+  {
+    "query": "2020 Mercedes-Benz GLE Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "GLE",
+      "GLE-Class",
+      "GLE CLASS"
+    ]
+  },
+  {
+    "query": "2016 Mercedes-Benz C-Class Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "C-Class",
+      "C CLASS",
+      "C-Class Cabriolet"
+    ]
+  },
+  {
+    "query": "2016 Mercedes-Benz C-Class Cabriolet",
+    "cohort": "synthetic",
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "C-Class",
+      "C CLASS",
+      "C-Class Coupe"
+    ]
+  },
+  {
+    "query": "2019 BMW 2 Series Gran Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "2 SERIES",
+      "2 Series Coupe",
+      "2 Series Convertible"
+    ]
+  },
+  {
+    "query": "2021 BMW M4 Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "M4",
+      "M4 Coupe"
+    ]
+  },
+  {
+    "query": "2018 Kia Niro EV",
+    "cohort": "synthetic",
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Niro",
+      "NIRO",
+      "Niro Electric"
+    ]
+  },
+  {
+    "query": "2015 Lamborghini Huracan Spyder",
+    "cohort": "synthetic",
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Huracan",
+      "HURACAN",
+      "Huracan Coupe"
+    ]
+  },
+  {
+    "query": "2019 Mazda MX-5 Miata RF",
+    "cohort": "synthetic",
+    "expectedStatus": "UNRESOLVED_TOKENS",
+    "forbiddenModelNames": [
+      "MX-5",
+      "MX-5 Miata",
+      "MX-5 MIATA"
+    ]
+  },
+  {
+    "query": "2022 Ford Bronco 2-Door",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bronco",
+      "BRONCO",
+      "Bronco Sport",
+      "Bronco 4-Door"
+    ]
+  },
+  {
+    "query": "2022 Ford Bronco 4-Door",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bronco",
+      "BRONCO",
+      "Bronco Sport",
+      "Bronco 2-Door"
+    ]
+  },
+  {
+    "query": "2020 Nissan Titan XD",
+    "cohort": "synthetic",
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Titan",
+      "TITAN"
+    ]
+  },
+  {
+    "query": "2019 Lamborghini Huracan EVO Spyder",
+    "cohort": "synthetic",
+    "expectedStatus": "UNRESOLVED_TOKENS",
+    "forbiddenModelNames": [
+      "Huracan",
+      "HURACAN",
+      "Huracan Spyder"
+    ]
+  },
+  {
+    "query": "2022 Hyundai Porter II",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Porter",
+      "PORTER",
+      "H100"
+    ]
+  },
+  {
+    "query": "2010 Hyundai Porter II",
+    "cohort": "synthetic",
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Porter",
+      "PORTER",
+      "H100"
+    ]
+  },
+  {
+    "query": "2002 Hyundai Porter",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Porter II",
+      "H100",
+      "GRACE"
+    ]
+  },
+  {
+    "query": "2002 Hyundai Grace",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "H100",
+      "Porter"
+    ]
+  },
+  {
+    "query": "2026 Hyundai Casper",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": []
+  },
+  {
+    "query": "2026 Volkswagen Lavida",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lavida XR",
+      "Lavida Pro"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Lavida XR",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lavida",
+      "Lavida Pro"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Lavida Pro",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lavida",
+      "Lavida XR"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Tharu",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tharu XR"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Tharu XR",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tharu"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Tavendor",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tayron",
+      "TAYRON"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Magotan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Passat",
+      "PASSAT"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Sagitar",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Jetta",
+      "JETTA"
+    ]
+  },
+  {
+    "query": "2025 Toyota Avanza",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Veloz",
+      "VELOZ",
+      "Venza",
+      "Rush"
+    ]
+  },
+  {
+    "query": "2020 Suzuki Karimun Wagon R",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "WAGON R",
+      "WAGON R+",
+      "Wagon R"
+    ]
+  },
+  {
+    "query": "2025 Ford Bronco 2-Door",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bronco",
+      "BRONCO",
+      "Bronco Sport",
+      "Bronco 4-Door"
+    ]
+  },
+  {
+    "query": "2025 Ford Bronco 4-Door",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bronco",
+      "BRONCO",
+      "Bronco Sport",
+      "Bronco 2-Door"
+    ]
+  },
+  {
+    "query": "2013 Ford Expedition EL",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Expedition",
+      "EXPEDITION",
+      "Expedition MAX"
+    ]
+  },
+  {
+    "query": "2020 Ford Expedition EL",
+    "cohort": "synthetic",
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Expedition",
+      "EXPEDITION",
+      "Expedition MAX"
+    ]
+  },
+  {
+    "query": "2023 Ford E-350",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-450",
+      "F-350",
+      "Expedition"
+    ]
+  },
+  {
+    "query": "2023 Ford E-450",
+    "cohort": "synthetic",
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "E-350",
+      "F-450"
+    ]
+  },
+  {
+    "query": "2020 Ford E-350",
+    "cohort": "synthetic",
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "E-450",
+      "F-350"
+    ]
+  },
+  {
+    "query": "2026 Kia K8",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "K4",
+      "K5",
+      "K7",
+      "Cadenza"
+    ]
+  },
+  {
+    "query": "2015 Kia Mohave",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Borrego",
+      "Sorento",
+      "SORENTO"
+    ]
+  },
+  {
+    "query": "2012 Kia Mohave",
+    "cohort": "synthetic",
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Borrego",
+      "Sorento",
+      "SORENTO"
+    ]
+  },
+  {
+    "query": "2022 Kia Ray",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rio",
+      "RIO",
+      "Morning",
+      "MORNING"
+    ]
+  },
+  {
+    "query": "2000 Kia Visto",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Picanto",
+      "PICANTO",
+      "Morning",
+      "MORNING"
+    ]
+  },
+  {
+    "query": "2000 Kia Potentia",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Enterprise"
+    ]
+  },
+  {
+    "query": "1995 Kia Potentia",
+    "cohort": "synthetic",
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Enterprise"
+    ]
+  },
+  {
+    "query": "2000 Kia Enterprise",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Potentia"
+    ]
+  },
+  {
+    "query": "2026 Nissan Primastar",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "INTERSTAR",
+      "Interstar",
+      "TOWNSTAR",
+      "Townstar"
+    ]
+  },
+  {
+    "query": "2026 Honda Breeze",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CR-V",
+      "CRV",
+      "Avancier",
+      "AVANCIER"
+    ]
+  },
+  {
+    "query": "2026 Honda UR-V",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HR-V",
+      "HRV",
+      "CR-V",
+      "AVANCIER"
+    ]
+  },
+  {
+    "query": "2026 Honda S7",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S2000",
+      "E:NS1",
+      "e:NS1"
+    ]
+  },
+  {
+    "query": "2025 Honda S7",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S2000",
+      "E:NS1",
+      "e:NS1"
+    ]
+  },
+  {
+    "query": "2026 Honda P7",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E:NP1",
+      "e:NP1",
+      "E:NP2",
+      "e:NP2"
+    ]
+  },
+  {
+    "query": "2022 Lada Xray",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VESTA",
+      "GRANTA",
+      "XRAY Cross"
+    ]
+  },
+  {
+    "query": "2021 Lada XRAY",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VESTA",
+      "GRANTA",
+      "XRAY Cross"
+    ]
+  },
+  {
+    "query": "2022 Lada XRAY Cross",
+    "cohort": "synthetic",
+    "expectedStatus": "UNRESOLVED_TOKENS",
+    "forbiddenModelNames": [
+      "XRAY"
+    ]
+  }
 ]
