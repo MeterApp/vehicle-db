@@ -9218,6 +9218,94 @@
       "url": "https://www.newswire.co.kr/newsRead.php?no=1032784",
       "note": "Kia's Korean press release on the K8 (distributed through Newswire, dated 2026-04-21). Calendar year of the dated source only, not model year. Retrieved 2026-12-08.",
       "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 478,
+      "make": "NISSAN",
+      "model": "PRIMASTAR",
+      "vehicleTypeId": 3,
+      "market": "GB",
+      "url": "https://www.nissan.co.uk/vehicles/new-vehicles/primastar.html",
+      "note": "Nissan UK's current Nissan Primastar (Medium Van) model page, listed in the UK new-vehicle range; opened 2026-12-08. Calendar year of retrieval only, not model year; no grade, body length or generation asserted. Retrieved 2026-12-08.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 474,
+      "make": "HONDA",
+      "model": "Breeze",
+      "vehicleTypeId": 7,
+      "market": "CN",
+      "url": "https://www.ghac.cn/vehicles/breeze",
+      "note": "GAC Honda's current 皓影 BREEZE model page (petrol and hybrid versions, 2026款 prices); opened 2026-12-08. Calendar year of retrieval only, not model year. Retrieved 2026-12-08.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 474,
+      "make": "HONDA",
+      "model": "P7",
+      "vehicleTypeId": 7,
+      "market": "CN",
+      "url": "https://www.ghac.cn/vehicles/p7",
+      "note": "GAC Honda's current P7 electric SUV model page; opened 2026-12-08. Calendar year of retrieval only, not model year. Retrieved 2026-12-08.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 474,
+      "make": "HONDA",
+      "model": "UR-V",
+      "vehicleTypeId": 7,
+      "market": "CN",
+      "url": "https://www.dongfeng-honda.com/ur-v/",
+      "note": "Dongfeng Honda's current UR-V five-seat SUV model page with official guide price; opened 2026-12-08. Calendar year of retrieval only, not model year. Retrieved 2026-12-08.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 474,
+      "make": "HONDA",
+      "model": "S7",
+      "vehicleTypeId": 7,
+      "market": "CN",
+      "url": "https://www.dongfeng-honda.com/S7/",
+      "note": "Dongfeng Honda's current 东风本田S7 electric SUV model page; opened 2026-12-08. Calendar year of retrieval only, not model year. Retrieved 2026-12-08.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2025,
+      "makeId": 474,
+      "make": "HONDA",
+      "model": "S7",
+      "vehicleTypeId": 7,
+      "market": "CN",
+      "url": "https://web.archive.org/web/20251208150202/https://www.dongfeng-honda.com/S7/",
+      "note": "Dongfeng Honda's 东风本田S7 electric SUV model page as archived on 2025-12-08. Calendar year of the capture only, not model year. Retrieved 2026-12-08.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2021,
+      "makeId": 4873797240,
+      "make": "LADA",
+      "model": "XRAY",
+      "vehicleTypeId": 2,
+      "market": "RU",
+      "url": "https://web.archive.org/web/20210720001600/https://www.lada.ru/cars/xray",
+      "note": "LADA's official Russian site, XRAY family page, as archived on 2021-07-20. Calendar year of the capture only, not model year; covers the XRAY only, not the separately named XRAY Cross. Retrieved 2026-12-08.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2022,
+      "makeId": 4873797240,
+      "make": "LADA",
+      "model": "XRAY",
+      "vehicleTypeId": 2,
+      "market": "RU",
+      "url": "https://web.archive.org/web/20220126145249/https://www.lada.ru/cars/xray",
+      "note": "LADA's official Russian site, XRAY family page listing the XRAY (from 826 900 RUB) beside the XRAY Cross, as archived on 2022-01-26. Calendar year of the capture only, not model year; covers the XRAY only. Retrieved 2026-12-08.",
+      "yearBasis": "catalog-year"
     }
   ],
   "catalogYearMetadata": {
