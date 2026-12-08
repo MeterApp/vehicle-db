@@ -5854,6 +5854,39 @@
       "yearBasis": "catalog-year"
     },
     {
+      "year": 2019,
+      "makeId": 509,
+      "make": "SUZUKI",
+      "model": "Karimun Wagon R",
+      "vehicleTypeId": 2,
+      "market": "ID",
+      "url": "https://web.archive.org/web/20190922164244/https://www.suzuki.co.id/automobile/karimun-wagon-r",
+      "note": "PT Suzuki Indomobil's official Indonesian site (suzuki.co.id), 'Karimun Wagon R' automobile model page (Internet Archive capture 2019-09-22, page title 'Karimun Wagon R | PT Suzuki Indomobil Motor'), offering the model with its colour variants, test-drive and price-list links. Suzuki Indonesia writes the name as 'Karimun Wagon R'; the GS variant (separate page karimun-wagon-r-gs) and the GA/GL/GS/AGS and Blind Van price-list versions are trims, not separate models. Calendar year of the dated capture (catalog year), Indonesian market; not a factory model year. No alias, generation, identity or visual equivalence with the published SUZUKI WAGON R or WAGON R+ rows (Dutch, UK and NZ registers) is asserted. Factual product names only. Retrieved 2026-12-08.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2020,
+      "makeId": 509,
+      "make": "SUZUKI",
+      "model": "Karimun Wagon R",
+      "vehicleTypeId": 2,
+      "market": "ID",
+      "url": "https://web.archive.org/web/20200421220501/https://www.suzuki.co.id/automobile/karimun-wagon-r",
+      "note": "PT Suzuki Indomobil's official Indonesian site (suzuki.co.id), 'Karimun Wagon R' automobile model page (Internet Archive capture 2020-04-21, page title 'Karimun Wagon R | Suzuki Indonesia'), offering the model with its colour variants. Suzuki Indonesia's price list of the same year (https://web.archive.org/web/20200110205926/https://www.suzuki.co.id/pricelist, capture 2020-01-10) lists 'Karimun Wagon R' with priced versions (KARIMUN WAGON R GA, GL M/T, GL AGS, GS M/T, Blind Van). Also captured 2020-09-25 (https://web.archive.org/web/20200925193202/https://www.suzuki.co.id/automobile/karimun-wagon-r). Suzuki Indonesia writes the name as 'Karimun Wagon R'; the GS variant (separate page karimun-wagon-r-gs) and the GA/GL/GS/AGS and Blind Van price-list versions are trims, not separate models. Calendar year of the dated capture (catalog year), Indonesian market; not a factory model year. No alias, generation, identity or visual equivalence with the published SUZUKI WAGON R or WAGON R+ rows (Dutch, UK and NZ registers) is asserted. Factual product names only. Retrieved 2026-12-08.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2021,
+      "makeId": 509,
+      "make": "SUZUKI",
+      "model": "Karimun Wagon R",
+      "vehicleTypeId": 2,
+      "market": "ID",
+      "url": "https://web.archive.org/web/20211005231209/https://www.suzuki.co.id/automobile/karimun-wagon-r",
+      "note": "PT Suzuki Indomobil's official Indonesian site (suzuki.co.id), 'Karimun Wagon R' automobile model page (Internet Archive capture 2021-10-05, page title 'Karimun Wagon R - Gear for All | Suzuki Indonesia'), offering the model with its colour variants. Suzuki Indonesia writes the name as 'Karimun Wagon R'; the GS variant (separate page karimun-wagon-r-gs) and the GA/GL/GS/AGS and Blind Van price-list versions are trims, not separate models. Calendar year of the dated capture (catalog year), Indonesian market; not a factory model year. No alias, generation, identity or visual equivalence with the published SUZUKI WAGON R or WAGON R+ rows (Dutch, UK and NZ registers) is asserted. Factual product names only. Retrieved 2026-12-08.",
+      "yearBasis": "catalog-year"
+    },
+    {
       "year": 2025,
       "makeId": 474,
       "make": "HONDA",
@@ -8884,7 +8917,7 @@
     "name": "Reviewed dated manufacturer market catalogs",
     "url": "https://lynkco.com.vn/en",
     "license": "Source attribution (factual product names only)",
-    "region": "Vietnam, India, China and United States, Germany, United Kingdom, South Africa, Mexico, Turkey, Russia, United Kingdom (Jeep), Croatia and France (Renault, Renault Trucks), Australia (Toyota, Nissan, Ford, Isuzu), Philippines (Kia, Honda, Toyota), Chile (Chevrolet, Chery, Suzuki, Kia, Great Wall, Maxus), Indonesia (Toyota), South Korea (Hyundai)",
+    "region": "Vietnam, India, China and United States, Germany, United Kingdom, South Africa, Mexico, Turkey, Russia, United Kingdom (Jeep), Croatia and France (Renault, Renault Trucks), Australia (Toyota, Nissan, Ford, Isuzu), Philippines (Kia, Honda, Toyota), Chile (Chevrolet, Chery, Suzuki, Kia, Great Wall, Maxus), Indonesia (Toyota, Suzuki), South Korea (Hyundai)",
     "retrievedAt": "2026-12-03",
     "yearBasis": "catalog-year",
     "description": "Individually reviewed dated sales, portfolio, launch and explicitly retrieved catalog observations. Catalog years are observations, not factory model years. Includes announced Torcal, not delivery-year proof. Per-record sources and scopes remain in data/evidence/manufacturer-reviewed.json."
