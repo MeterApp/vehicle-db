@@ -355,5 +355,6 @@
   {"query":"2026 Volkswagen Tavendor","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Tayron","TAYRON"]},
   {"query":"2026 Volkswagen Magotan","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Passat","PASSAT"]},
   {"query":"2026 Volkswagen Sagitar","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Jetta","JETTA"]},
-  {"query":"2025 Toyota Avanza","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Veloz","VELOZ","Venza","Rush"]}
+  {"query":"2025 Toyota Avanza","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Veloz","VELOZ","Venza","Rush"]},
+  {"query":"2020 Suzuki Karimun Wagon R","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["WAGON R","WAGON R+","Wagon R"]}
 ]
