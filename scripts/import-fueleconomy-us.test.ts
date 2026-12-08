@@ -44,7 +44,7 @@ test("reviewed convertible derivatives publish each exact EPA convertible name u
 test("reviewed body families map only EPA names that carry the family's body word, each name to one family",()=>{
   const families=loadBodyFamilies();
   expect(families.length).toBeGreaterThan(0);
-  const word:Record<string,RegExp>={Coupe:/coupe\)?( competition| xdrive| m performance)?$/i,Convertible:/(convertible\)?( competition| xdrive)?|roadster( lp740-4)?|spyder( 2wd| rwd)?|crosscabriolet)$/i,"Gran Coupe":/ gran coupe$/i,"Gran Turismo":/ gran turismo$/i,Estate:/ sports? wagon( xdrive)?$/i,Electric:/ electric$/i};
+  const word:Record<string,RegExp>={Coupe:/coupe\)?( competition| xdrive| m performance)?$/i,Convertible:/(convertible\)?( competition| xdrive)?|roadster( lp740-4)?|spyder( 2wd| rwd)?|crosscabriolet)$/i,"Gran Coupe":/ gran coupe$/i,"Gran Turismo":/ gran turismo$/i,Estate:/ sports? wagon( xdrive)?$/i,Electric:/ electric$/i,Hatchback:/ 5dr( sport)?$/i};
   const seen=new Map<string,string>();
   const derivativeModels=new Set(loadBodyDerivatives().map(d=>`${d.make}\u0000${d.model}`));
   for(const f of families){
@@ -79,5 +79,5 @@ test("a family whose name an earlier release published keeps that model ID in ev
   const row={id:"1",make:"BMW",model:"430i Gran Coupe",year:"2018",VClass:"Compact Cars"};
   const catalog=buildSourceCatalog(bodyDerivativeRows([row,{...row,id:"2",year:"2024"}],family),"2026-12-07");
   expect(catalog.models.map(m=>[m[0],m[2]])).toEqual([[2018,2889216836],[2024,2889216836]]);
-  expect(loadBodyFamilies().filter(f=>f.modelId!==undefined).map(f=>f.model).sort()).toEqual(["4 Series Convertible","4 Series Coupe","4 Series Gran Coupe"]);
+  expect(loadBodyFamilies().filter(f=>f.modelId!==undefined).map(f=>f.model).sort()).toEqual(["4 Series Convertible","4 Series Coupe","4 Series Gran Coupe","Civic Hatchback"]);
 });
