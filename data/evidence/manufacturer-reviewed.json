@@ -6,7 +6,7 @@
     "url": "https://www.kia.com/saudiarabia/en.html",
     "license": "Source attribution (factual product names only)",
     "region": "Saudi Arabia, United States, China and India, Mexico",
-    "retrievedAt": "2026-12-04",
+    "retrievedAt": "2026-12-08",
     "description": "Individually reviewed marketed models and body derivatives with explicit model-year evidence. Evidence URLs and market scopes are retained in data/evidence/manufacturer-reviewed.json. Published Changan/Wuling/Bajaj regional entries are retained for source-filter compatibility; their original evidence is now in data/evidence/manufacturer-catalogs/legacy-regional.json and maintained by refresh:manufacturer-catalogs.",
     "yearBasis": "model-year"
   },
@@ -8910,6 +8910,314 @@
       "url": "https://web.archive.org/web/20250619023125/https://toyota.com.ph/Avanza",
       "note": "Toyota Motor Philippines' Avanza model page (Internet Archive capture 2025-06-19) offers the Avanza MPV with its variants in the Philippines. PT Toyota Astra Motor's Indonesian page (https://web.archive.org/web/20250619023139/https://www.toyota.astra.co.id/product/avanza, capture 2025-06-19) offers the same nameplate as 'All New Avanza' with E and G types; 'All New' is marketing text, not part of the name. Calendar year of the dated captures only, not factory model year; continues the TOYOTA AVANZA rows of the Malaysia JPJ register (2015-2024). Retrieved 2026-12-07.",
       "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2010,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Expedition EL",
+      "vehicleTypeId": 7,
+      "market": "US",
+      "url": "https://web.archive.org/web/20100728064043/http://www.fordvehicles.com/suvs/expedition/",
+      "note": "Ford Vehicles' Expedition page (archived 2010-07-28) presents 'The 2010 Expedition EL' beside the standard-length 2010 Expedition. Model year as stated by Ford; the extended-length body, not the standard Expedition. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2013,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Expedition EL",
+      "vehicleTypeId": 7,
+      "market": "US",
+      "url": "https://web.archive.org/web/20130720105531/http://www.ford.com/suvs/expedition/models/",
+      "note": "Ford.com's 2013 Ford Expedition models page (archived 2013-07-20) lists the XL EL, XLT EL, Limited EL and King Ranch EL extended-length models. Model year as stated by Ford; the extended-length body, not the standard Expedition. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2015,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Expedition EL",
+      "vehicleTypeId": 7,
+      "market": "US",
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/menu/model?year=2015&make=Ford",
+      "note": "FuelEconomy.gov's 2015 Ford model menu lists 'Expedition EL 2WD' and 'Expedition EL 4WD' beside 'Expedition 2WD/4WD'. EPA model year. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2021,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Bronco 2-Door",
+      "vehicleTypeId": 7,
+      "market": "US",
+      "url": "https://web.archive.org/web/20220126102853/https://media.ford.com/content/fordmedia/fna/us/en/news/2020/07/13/all-new-2021-bronco-two-door-and-first-ever-four-door-models.html",
+      "note": "Ford Media's 2020-07-13 release (archived 2022-01-26) introduces the 2021 Ford Bronco two-door and four-door models as separate body styles. Model year as stated by Ford; the two-door body. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2021,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Bronco 4-Door",
+      "vehicleTypeId": 7,
+      "market": "US",
+      "url": "https://web.archive.org/web/20220126102853/https://media.ford.com/content/fordmedia/fna/us/en/news/2020/07/13/all-new-2021-bronco-two-door-and-first-ever-four-door-models.html",
+      "note": "Ford Media's 2020-07-13 release (archived 2022-01-26) introduces the 2021 Ford Bronco two-door and four-door models as separate body styles. Model year as stated by Ford; the four-door body. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2022,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Bronco 2-Door",
+      "vehicleTypeId": 7,
+      "market": "US",
+      "url": "https://web.archive.org/web/20220703204026/https://www.ford.com/suvs/bronco/",
+      "note": "Ford.com's 2022 Ford Bronco page (archived 2022-07-03) gives separate 2-door and 4-door figures (ground clearance, seating). Model year as stated by Ford; the two-door body. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2022,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Bronco 4-Door",
+      "vehicleTypeId": 7,
+      "market": "US",
+      "url": "https://web.archive.org/web/20220703204026/https://www.ford.com/suvs/bronco/",
+      "note": "Ford.com's 2022 Ford Bronco page (archived 2022-07-03) gives separate 2-door and 4-door figures (ground clearance, seating). Model year as stated by Ford; the four-door body. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2023,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Bronco 2-Door",
+      "vehicleTypeId": 7,
+      "market": "US",
+      "url": "https://web.archive.org/web/20230716072727/https://www.ford.com/suvs/bronco/",
+      "note": "Ford.com's 2023 Ford Bronco page (archived 2023-07-16) lists models by 2-Door/4-Door body with separate seating. Model year as stated by Ford; the two-door body. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2023,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Bronco 4-Door",
+      "vehicleTypeId": 7,
+      "market": "US",
+      "url": "https://web.archive.org/web/20230716072727/https://www.ford.com/suvs/bronco/",
+      "note": "Ford.com's 2023 Ford Bronco page (archived 2023-07-16) lists models by 2-Door/4-Door body with separate seating. Model year as stated by Ford; the four-door body. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2024,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Bronco 2-Door",
+      "vehicleTypeId": 7,
+      "market": "US",
+      "url": "https://web.archive.org/web/20240625053619/https://www.ford.com/suvs/bronco/",
+      "note": "Ford.com's 2024 Ford Bronco page (archived 2024-06-25) states the Bronco comes in two- and four-door body styles and gives 2-door/4-door seating. Model year as stated by Ford; the two-door body. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2024,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Bronco 4-Door",
+      "vehicleTypeId": 7,
+      "market": "US",
+      "url": "https://web.archive.org/web/20240625053619/https://www.ford.com/suvs/bronco/",
+      "note": "Ford.com's 2024 Ford Bronco page (archived 2024-06-25) states the Bronco comes in two- and four-door body styles and gives 2-door/4-door seating. Model year as stated by Ford; the four-door body. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2025,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Bronco 2-Door",
+      "vehicleTypeId": 7,
+      "market": "US",
+      "url": "https://web.archive.org/web/20250703004257/https://www.ford.com/suvs/bronco/",
+      "note": "Ford.com's 2025 Ford Bronco page (archived 2025-07-03) lists hard-top and seating details separately for the 2-door and 4-door. Model year as stated by Ford; the two-door body. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2025,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Bronco 4-Door",
+      "vehicleTypeId": 7,
+      "market": "US",
+      "url": "https://web.archive.org/web/20250703004257/https://www.ford.com/suvs/bronco/",
+      "note": "Ford.com's 2025 Ford Bronco page (archived 2025-07-03) lists hard-top and seating details separately for the 2-door and 4-door. Model year as stated by Ford; the four-door body. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2026,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Bronco 2-Door",
+      "vehicleTypeId": 7,
+      "market": "US",
+      "url": "https://web.archive.org/web/20260529223811/https://www.ford.com/suvs/bronco/",
+      "note": "Ford.com's 2026 Ford Bronco page (archived 2026-05-29) lists models by body (Base 2-Dr/4-Dr, Big Bend 4-Door, Badlands 2-Dr/4-Dr) with separate 2-door and 4-door dimensions. Model year as stated by Ford; the two-door body. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2026,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Bronco 4-Door",
+      "vehicleTypeId": 7,
+      "market": "US",
+      "url": "https://web.archive.org/web/20260529223811/https://www.ford.com/suvs/bronco/",
+      "note": "Ford.com's 2026 Ford Bronco page (archived 2026-05-29) lists models by body (Base 2-Dr/4-Dr, Big Bend 4-Door, Badlands 2-Dr/4-Dr) with separate 2-door and 4-door dimensions. Model year as stated by Ford; the four-door body. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2018,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "E-350",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://web.archive.org/web/20180322193120/https://www.ford.com/commercial-trucks/e-series-cutaway/",
+      "note": "Ford.com's 2018 Ford E-Series Cutaway page (archived 2018-03-22) lists the E-350 cutaway (SRW and DRW). Model year as stated by Ford; cutaway chassis, not the discontinued E-Series van. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2019,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "E-350",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://web.archive.org/web/20190608060051/https://www.ford.com/commercial-trucks/e-series-cutaway/",
+      "note": "Ford.com's 2019 Ford E-Series Cutaway page (archived 2019-06-08) lists the E-350 cutaway (SRW and DRW). Model year as stated by Ford; cutaway chassis, not the discontinued E-Series van. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2021,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "E-350",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://web.archive.org/web/20200531212918/https://www.ford.com/commercial-trucks/e-series-cutaway/",
+      "note": "Ford.com's 2021 Ford E-Series Cutaway page (archived 2020-05-31) lists the E-350 cutaway (SRW and DRW). Model year as stated by Ford; cutaway chassis, not the discontinued E-Series van. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2022,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "E-350",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://web.archive.org/web/20210601032123/https://www.ford.com/commercial-trucks/e-series-cutaway/",
+      "note": "Ford.com's 2022 Ford E-Series Cutaway page (archived 2021-06-01) lists the E-350 cutaway (SRW and DRW). Model year as stated by Ford; cutaway chassis, not the discontinued E-Series van. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2023,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "E-350",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://web.archive.org/web/20220603100744/https://www.ford.com/commercial-trucks/e-series-cutaway/",
+      "note": "Ford.com's 2023 Ford E-Series Cutaway page (archived 2022-06-03) lists the E-350 cutaway (SRW and DRW). Model year as stated by Ford; cutaway chassis, not the discontinued E-Series van. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2024,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "E-350",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://web.archive.org/web/20230606143423/https://www.ford.com/commercial-trucks/e-series-cutaway/",
+      "note": "Ford.com's 2024 Ford E-Series Cutaway page (archived 2023-06-06) lists the E-350 cutaway (SRW and DRW). Model year as stated by Ford; cutaway chassis, not the discontinued E-Series van. Retrieved 2026-12-08."
+    },
+    {
+      "year": 2026,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "E-350",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://web.archive.org/web/20260124184025/https://www.ford.com/commercial-trucks/e-series-cutaway/",
+      "note": "Ford.com's E-Series Cutaway page (archived 2026-01-24) naming the 2026 Ford E-Series Cutaway E-350 SRW lists the E-350 cutaway (SRW). Model year as stated by Ford; cutaway chassis, not the discontinued E-Series van. Retrieved 2026-12-08."
+    },
+    {
+      "year": 1992,
+      "makeId": 499,
+      "make": "KIA",
+      "model": "Potentia",
+      "vehicleTypeId": 2,
+      "market": "KR",
+      "url": "https://web.archive.org/web/20000510201330/http://www.kia.co.kr:80/aboutkia/company/kia/history/contents.htm",
+      "note": "Kia Motors' Korean corporate history page (기업연혁) as archived on 2000-05-10 lists Potentia (포텐샤) production under 1992; Kia's heritage page (worldwide.kia.com, chapter 2) also dates Potentia to 1992. Calendar year of the dated source only, not model year. Retrieved 2026-12-08.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2000,
+      "makeId": 499,
+      "make": "KIA",
+      "model": "Potentia",
+      "vehicleTypeId": 2,
+      "market": "KR",
+      "url": "https://web.archive.org/web/20000622000336/http://www.kia.co.kr:80/cybermall/car/potentia/price/contents.htm",
+      "note": "Kia Motors' Korean cybermall Potentia (포텐샤) price/specification page as archived on 2000-06-22. Calendar year of the dated source only, not model year. Retrieved 2026-12-08.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2000,
+      "makeId": 499,
+      "make": "KIA",
+      "model": "Enterprise",
+      "vehicleTypeId": 2,
+      "market": "KR",
+      "url": "https://web.archive.org/web/20000303050210/http://www.kia.co.kr:80/cybermall/car/enterprise/price/contents.htm",
+      "note": "Kia Motors' Korean cybermall Enterprise (엔터프라이즈) specification page (V6 2500/3000/3600) as archived on 2000-03-03. Calendar year of the dated source only, not model year. Retrieved 2026-12-08.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2000,
+      "makeId": 499,
+      "make": "KIA",
+      "model": "Visto",
+      "vehicleTypeId": 2,
+      "market": "KR",
+      "url": "https://web.archive.org/web/20000614233607/http://www.kia.co.kr:80/cybermall/car/visto/price/contents.htm",
+      "note": "Kia Motors' Korean cybermall Visto (비스토) price list as archived on 2000-06-14. Calendar year of the dated source only, not model year. Retrieved 2026-12-08.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2015,
+      "makeId": 499,
+      "make": "KIA",
+      "model": "Mohave",
+      "vehicleTypeId": 7,
+      "market": "KR",
+      "url": "https://worldwide.kia.com/asset/files/report/2015%20Annual%20Report.pdf",
+      "note": "Kia Motors' 2015 Annual Report (fiscal 2015), page 123: product line-up entry Mohave; the report's domestic outlook names the refreshed Mohave. Calendar year of the dated source only, not model year. Retrieved 2026-12-08.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2022,
+      "makeId": 499,
+      "make": "KIA",
+      "model": "Ray",
+      "vehicleTypeId": 2,
+      "market": "KR",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=950371",
+      "note": "Kia's Korean press release on the Ray (distributed through Newswire, dated 2022-08-31). Calendar year of the dated source only, not model year. Retrieved 2026-12-08.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 499,
+      "make": "KIA",
+      "model": "Ray",
+      "vehicleTypeId": 2,
+      "market": "KR",
+      "url": "https://www.kia.com/kr/vehicles/ray/features",
+      "note": "Kia Korea's current Ray (레이) model page, opened 2026-12-08. Calendar year of the dated source only, not model year. Retrieved 2026-12-08.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 499,
+      "make": "KIA",
+      "model": "K8",
+      "vehicleTypeId": 2,
+      "market": "KR",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1032784",
+      "note": "Kia's Korean press release on the K8 (distributed through Newswire, dated 2026-04-21). Calendar year of the dated source only, not model year. Retrieved 2026-12-08.",
+      "yearBasis": "catalog-year"
     }
   ],
   "catalogYearMetadata": {
@@ -8917,8 +9225,8 @@
     "name": "Reviewed dated manufacturer market catalogs",
     "url": "https://lynkco.com.vn/en",
     "license": "Source attribution (factual product names only)",
-    "region": "Vietnam, India, China and United States, Germany, United Kingdom, South Africa, Mexico, Turkey, Russia, United Kingdom (Jeep), Croatia and France (Renault, Renault Trucks), Australia (Toyota, Nissan, Ford, Isuzu), Philippines (Kia, Honda, Toyota), Chile (Chevrolet, Chery, Suzuki, Kia, Great Wall, Maxus), Indonesia (Toyota, Suzuki), South Korea (Hyundai)",
-    "retrievedAt": "2026-12-03",
+    "region": "Vietnam, India, China and United States, Germany, United Kingdom, South Africa, Mexico, Turkey, Russia, United Kingdom (Jeep), Croatia and France (Renault, Renault Trucks), Australia (Toyota, Nissan, Ford, Isuzu), Philippines (Kia, Honda, Toyota), Chile (Chevrolet, Chery, Suzuki, Kia, Great Wall, Maxus), Indonesia (Toyota, Suzuki), South Korea (Hyundai, Kia)",
+    "retrievedAt": "2026-12-08",
     "yearBasis": "catalog-year",
     "description": "Individually reviewed dated sales, portfolio, launch and explicitly retrieved catalog observations. Catalog years are observations, not factory model years. Includes announced Torcal, not delivery-year proof. Per-record sources and scopes remain in data/evidence/manufacturer-reviewed.json."
   }
