@@ -30443,6 +30443,16 @@
       ]
     },
     {
+      "identityId": "porsche:macan-electric",
+      "year": 2027,
+      "makeId": 584,
+      "modelId": 1118841964,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "epa:porsche-macan-electric-2027"
+      ]
+    },
+    {
       "identityId": "porsche:macan-turbo-electric",
       "year": 2024,
       "makeId": 584,
@@ -38029,6 +38039,13 @@
       "url": "https://newsroom.porsche.com/en_US/2024/products/porsche_takes_the_all-electric_2024_Macan_to_a_new_level.html",
       "retrievedAt": "2026-11-05",
       "note": "World premiere in Singapore on 25 January 2024 as the all-electric 2024 Macan (US model name Macan, 2024 model year), North American deliveries from the second half of 2024 and European deliveries from mid-2024. Sold beside the combustion Macan (porsche/macan) outside the EU. Bodies: five-door electric compact SUV. Launched 2024-07."
+    },
+    {
+      "id": "epa:porsche-macan-electric-2027",
+      "sourceId": "fueleconomy-us",
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/51052",
+      "retrievedAt": "2026-12-08",
+      "note": "FuelEconomy.gov (U.S. DOE/EPA) record 51052: model year 2027 Porsche Macan Electric, Small Sport Utility Vehicle 2WD, EV; the 2027 feed (last modified 2026-11-20) also lists Macan 4, 4S, GTS and Turbo Electric. Establishes the U.S. 2027 model year of the Macan Electric line only; it states no generation or facelift, so the 2027 row is linked to the line and not to the first generation."
     },
     {
       "id": "oem:porsche-macan-turbo-electric-first",
