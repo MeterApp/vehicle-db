@@ -9132,6 +9132,96 @@
       "note": "Ford.com's E-Series Cutaway page (archived 2026-01-24) naming the 2026 Ford E-Series Cutaway E-350 SRW lists the E-350 cutaway (SRW). Model year as stated by Ford; cutaway chassis, not the discontinued E-Series van. Retrieved 2026-12-08."
     },
     {
+      "year": 2025,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "E-350",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://web.archive.org/web/20240531014721/https://www.ford.com/commercial-trucks/e-series-cutaway/",
+      "note": "Ford.com's 2025 Ford E-Series Cutaway page (archived 2024-05-31) lists the E-350 cutaway (SRW and DRW). Model year as stated by Ford; cutaway chassis, not the discontinued E-Series van. Retrieved 2026-12-09."
+    },
+    {
+      "year": 2018,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "E-450",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://web.archive.org/web/20180322193120/https://www.ford.com/commercial-trucks/e-series-cutaway/",
+      "note": "Ford.com's 2018 Ford E-Series Cutaway page (archived 2018-03-22) lists the E-450 DRW cutaway. Model year as stated by Ford; cutaway chassis, not the discontinued E-Series van. Retrieved 2026-12-09."
+    },
+    {
+      "year": 2019,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "E-450",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://web.archive.org/web/20190608060051/https://www.ford.com/commercial-trucks/e-series-cutaway/",
+      "note": "Ford.com's 2019 Ford E-Series Cutaway page (archived 2019-06-08) lists the E-450 DRW cutaway. Model year as stated by Ford; cutaway chassis, not the discontinued E-Series van. Retrieved 2026-12-09."
+    },
+    {
+      "year": 2021,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "E-450",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://web.archive.org/web/20200531212918/https://www.ford.com/commercial-trucks/e-series-cutaway/",
+      "note": "Ford.com's 2021 Ford E-Series Cutaway page (archived 2020-05-31) lists the E-450 DRW cutaway. Model year as stated by Ford; cutaway chassis, not the discontinued E-Series van. Retrieved 2026-12-09."
+    },
+    {
+      "year": 2022,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "E-450",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://web.archive.org/web/20210601032123/https://www.ford.com/commercial-trucks/e-series-cutaway/",
+      "note": "Ford.com's 2022 Ford E-Series Cutaway page (archived 2021-06-01) lists the E-450 DRW cutaway. Model year as stated by Ford; cutaway chassis, not the discontinued E-Series van. Retrieved 2026-12-09."
+    },
+    {
+      "year": 2023,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "E-450",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://web.archive.org/web/20220603100744/https://www.ford.com/commercial-trucks/e-series-cutaway/",
+      "note": "Ford.com's 2023 Ford E-Series Cutaway page (archived 2022-06-03) lists the E-450 DRW cutaway. Model year as stated by Ford; cutaway chassis, not the discontinued E-Series van. Retrieved 2026-12-09."
+    },
+    {
+      "year": 2024,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "E-450",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://web.archive.org/web/20230606143423/https://www.ford.com/commercial-trucks/e-series-cutaway/",
+      "note": "Ford.com's 2024 Ford E-Series Cutaway page (archived 2023-06-06) lists the E-450 DRW cutaway. Model year as stated by Ford; cutaway chassis, not the discontinued E-Series van. Retrieved 2026-12-09."
+    },
+    {
+      "year": 2025,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "E-450",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://web.archive.org/web/20240531014721/https://www.ford.com/commercial-trucks/e-series-cutaway/",
+      "note": "Ford.com's 2025 Ford E-Series Cutaway page (archived 2024-05-31) lists the E-450 DRW cutaway. Model year as stated by Ford; cutaway chassis, not the discontinued E-Series van. Retrieved 2026-12-09."
+    },
+    {
+      "year": 2026,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "E-450",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://web.archive.org/web/20250210173127/https://www.ford.com/commercial-trucks/e-series-cutaway/",
+      "note": "Ford.com's 2026 Ford E-Series Cutaway page (archived 2025-02-10) lists the E-450 DRW cutaway. Model year as stated by Ford; cutaway chassis, not the discontinued E-Series van. Retrieved 2026-12-09."
+    },
+    {
       "year": 1992,
       "makeId": 499,
       "make": "KIA",
