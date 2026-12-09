@@ -145,8 +145,14 @@ export function renderChangelogSection(diff: ReleaseDiff, date: string, limit = 
   }
   const shown = [...models.values()].slice(0, limit), byMake = new Map<string, string[]>();
   for (const m of shown) {
-    const first = Math.min(...m.years), last = Math.max(...m.years);
-    byMake.set(m.make, [...(byMake.get(m.make) ?? []), `${m.model} (${first === last ? first : `${first}–${last}`})`]);
+    const years = [...new Set(m.years)].sort((a, b) => a - b);
+    const ranges: string[] = [];
+    for (let i = 0; i < years.length; i++) {
+      const first = years[i];
+      while (i + 1 < years.length && years[i + 1] === years[i] + 1) i++;
+      ranges.push(first === years[i] ? String(first) : `${first}–${years[i]}`);
+    }
+    byMake.set(m.make, [...(byMake.get(m.make) ?? []), `${m.model} (${ranges.join(", ")})`]);
   }
   if (shown.length) lines.push("", "Models with added rows:", "", ...[...byMake].map(([make, names]) => `- ${make}: ${names.join(", ")}`));
   if (models.size > shown.length) lines.push(`- …and ${n(models.size - shown.length, "more model")} not listed here; release.json on the GitHub release lists every row.`);

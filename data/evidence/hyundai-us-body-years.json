@@ -1,0 +1,122 @@
+{
+  "source": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+  "retrievedAt": "2026-12-09",
+  "license": "U.S. government public data",
+  "market": "US",
+  "yearBasis": "model-year",
+  "sha256": "b8d177982bdee2decec93e06f83dfbae00bb791fcacb3ecac265447e0c59c23a",
+  "records": [
+    {
+      "id": "32601",
+      "make": "Hyundai",
+      "model": "Elantra GT",
+      "year": "2013",
+      "VClass": "Midsize Cars"
+    },
+    {
+      "id": "32602",
+      "make": "Hyundai",
+      "model": "Elantra GT",
+      "year": "2013",
+      "VClass": "Midsize Cars"
+    },
+    {
+      "id": "34560",
+      "make": "Hyundai",
+      "model": "Elantra GT",
+      "year": "2014",
+      "VClass": "Midsize Cars"
+    },
+    {
+      "id": "34561",
+      "make": "Hyundai",
+      "model": "Elantra GT",
+      "year": "2014",
+      "VClass": "Midsize Cars"
+    },
+    {
+      "id": "35899",
+      "make": "Hyundai",
+      "model": "Elantra GT",
+      "year": "2015",
+      "VClass": "Midsize Cars"
+    },
+    {
+      "id": "35959",
+      "make": "Hyundai",
+      "model": "Elantra GT",
+      "year": "2015",
+      "VClass": "Midsize Cars"
+    },
+    {
+      "id": "36022",
+      "make": "Hyundai",
+      "model": "Elantra GT",
+      "year": "2016",
+      "VClass": "Midsize Cars"
+    },
+    {
+      "id": "36036",
+      "make": "Hyundai",
+      "model": "Elantra GT",
+      "year": "2016",
+      "VClass": "Midsize Cars"
+    },
+    {
+      "id": "40585",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "year": "2019",
+      "VClass": "Small Sport Utility Vehicle 2WD"
+    },
+    {
+      "id": "42089",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "year": "2020",
+      "VClass": "Small Sport Utility Vehicle 2WD"
+    },
+    {
+      "id": "43747",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "year": "2021",
+      "VClass": "Small Sport Utility Vehicle 2WD"
+    },
+    {
+      "id": "47449",
+      "make": "Hyundai",
+      "model": "Kona Electric Long Range",
+      "year": "2024",
+      "VClass": "Small Sport Utility Vehicle 2WD"
+    },
+    {
+      "id": "47831",
+      "make": "Hyundai",
+      "model": "Kona Electric Standard Range",
+      "year": "2024",
+      "VClass": "Small Sport Utility Vehicle 2WD"
+    },
+    {
+      "id": "48357",
+      "make": "Hyundai",
+      "model": "Kona Electric (17 inch Wheels)",
+      "year": "2025",
+      "VClass": "Small Sport Utility Vehicle 2WD"
+    },
+    {
+      "id": "48358",
+      "make": "Hyundai",
+      "model": "Kona Electric (19 inch Wheels)",
+      "year": "2025",
+      "VClass": "Small Sport Utility Vehicle 2WD"
+    },
+    {
+      "id": "48359",
+      "make": "Hyundai",
+      "model": "Kona Electric Standard Range",
+      "year": "2025",
+      "VClass": "Small Sport Utility Vehicle 2WD"
+    }
+  ]
+}

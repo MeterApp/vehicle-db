@@ -120,3 +120,12 @@ test("reports makes whose market lines were reviewed and reviewed offers, only w
   expect(renderChangelogSection(diff, "2026-12-02")).toContain("- Markets: line linkage reviewed for 1 make (KIA), 0 withdrawn; 1 reviewed offer added, 0 removed.");
   expect(renderChangelogSection(buildReleaseDiff(before, { ...before, version: "1.1.0" }, { generatedAt: "2026-12-02T00:00:00.000Z" }), "2026-12-02")).not.toContain("Markets");
 });
+
+test("changelog lists only added years, retaining gaps and deduplicating vehicle types", () => {
+  const diff = buildReleaseDiff(before, after, { generatedAt: "2026-12-09T00:00:00.000Z" });
+  const row = diff.catalog.added[0];
+  diff.catalog.added = [2026, 1986, 2012, 2011, 1998, 2011, 2014].map(year => ({ ...row, year }));
+  const text = renderChangelogSection(diff, "2026-12-09");
+  expect(text).toContain(`${row.model} (1986, 1998, 2011–2012, 2014, 2026)`);
+  expect(text).not.toContain("1986–2026");
+});
