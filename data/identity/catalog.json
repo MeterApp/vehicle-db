@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-03-market-basis",
+  "revision": "2026-12-09-us-catalog-body-lines",
   "identities": [
     {
       "id": "bmw:4",
@@ -211,7 +211,7 @@
       "kind": "line",
       "makeId": 502,
       "vehicleTypeId": 2,
-      "name": "Huracán",
+      "name": "Hurac\u00e1n",
       "names": [
         "Huracan"
       ],
@@ -224,7 +224,7 @@
       "kind": "generation",
       "makeId": 502,
       "vehicleTypeId": 2,
-      "name": "Huracán generation",
+      "name": "Hurac\u00e1n generation",
       "names": [],
       "evidenceIds": [
         "oem:4"
@@ -2436,7 +2436,7 @@
       "parentId": "lexus:lx570:third:suv",
       "specification": {
         "trim": "Peak Special Edition",
-        "rawText": "LX 570 巅峰特别版"
+        "rawText": "LX 570 \u5dc5\u5cf0\u7279\u522b\u7248"
       },
       "bodyStyle": "suv"
     },
@@ -8057,7 +8057,12 @@
         "Kona Electric"
       ],
       "evidenceIds": [
-        "oem:hyundai-kona-electric-first"
+        "oem:hyundai-kona-electric-first",
+        "oem:hyundai-kona-electric-us:2019",
+        "oem:hyundai-kona-electric-us:2020",
+        "oem:hyundai-kona-electric-us:2021",
+        "oem:hyundai-kona-electric-us:2024",
+        "oem:hyundai-kona-electric-us:2025"
       ]
     },
     {
@@ -8069,7 +8074,8 @@
       "names": [],
       "parentId": "hyundai:kona-electric",
       "evidenceIds": [
-        "oem:hyundai-kona-electric-first"
+        "oem:hyundai-kona-electric-first",
+        "oem:hyundai-kona-electric-us:2022-facelift-boundary"
       ],
       "years": [
         2018,
@@ -8082,8 +8088,7 @@
       "yearBasis": "catalog-year",
       "markets": [
         "GB",
-        "NL",
-        "US"
+        "NL"
       ],
       "marketBasis": "registers",
       "codes": [
@@ -8100,7 +8105,8 @@
       "parentId": "hyundai:kona-electric:first",
       "appearanceRevision": "original",
       "evidenceIds": [
-        "oem:hyundai-kona-electric-first"
+        "oem:hyundai-kona-electric-first",
+        "oem:hyundai-kona-electric-us:2022-facelift-boundary"
       ],
       "years": [
         2018,
@@ -8110,8 +8116,7 @@
       "yearBasis": "catalog-year",
       "markets": [
         "GB",
-        "NL",
-        "US"
+        "NL"
       ],
       "marketBasis": "registers"
     },
@@ -8126,7 +8131,8 @@
       "appearanceRevision": "facelift",
       "evidenceIds": [
         "oem:hyundai-kona-electric-first",
-        "oem:hyundai-kona-electric-first-facelift-2021"
+        "oem:hyundai-kona-electric-first-facelift-2021",
+        "oem:hyundai-kona-electric-us:2022-facelift-boundary"
       ],
       "years": [
         2021,
@@ -8136,8 +8142,7 @@
       "yearBasis": "catalog-year",
       "markets": [
         "GB",
-        "NL",
-        "US"
+        "NL"
       ],
       "marketBasis": "registers"
     },
@@ -14733,6 +14738,140 @@
         "BR"
       ],
       "yearBasis": "model-year"
+    },
+    {
+      "id": "mercedes-benz:amg-gt-4-door-coupe:us",
+      "kind": "line",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "AMG GT 4-Door Coupe",
+      "names": [
+        "AMG GT 4-Door Coupe"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "evidenceIds": [
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2019",
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2020",
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2021",
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2022",
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2023",
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2024",
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2025",
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2026"
+      ]
+    },
+    {
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "id": "hyundai:kona-electric:first:us",
+      "kind": "generation",
+      "name": "First generation US model years",
+      "names": [],
+      "parentId": "hyundai:kona-electric",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2019-launch",
+        "oem:hyundai-kona-electric-us:2022-facelift-boundary",
+        "oem:hyundai-kona-electric-us:2024"
+      ]
+    },
+    {
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "id": "hyundai:kona-electric:first:us:original",
+      "kind": "visual",
+      "name": "Hyundai Kona Electric first generation US original",
+      "names": [],
+      "parentId": "hyundai:kona-electric:first:us",
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2019-launch",
+        "oem:hyundai-kona-electric-us:2022-facelift-boundary"
+      ]
+    },
+    {
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "id": "hyundai:kona-electric:first:us:facelift-2022",
+      "kind": "visual",
+      "name": "Hyundai Kona Electric first generation US 2022 facelift",
+      "names": [],
+      "parentId": "hyundai:kona-electric:first:us",
+      "years": [
+        2022,
+        2023
+      ],
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2022-facelift-boundary",
+        "oem:hyundai-kona-electric-us:2024"
+      ]
+    },
+    {
+      "id": "chevrolet:silverado-2500hd",
+      "kind": "line",
+      "makeId": 467,
+      "vehicleTypeId": 3,
+      "name": "Silverado 2500HD",
+      "names": [
+        "Silverado 2500HD"
+      ],
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2015-2019",
+        "gm:silverado-2500hd-name:2020-2024"
+      ]
     }
   ],
   "aliases": [
@@ -14852,6 +14991,31 @@
       "evidenceIds": [
         "ford:ka-sedan-br:2017-01",
         "ford:ka-sedan-br:2017-04"
+      ]
+    },
+    {
+      "text": "Silverado 2500",
+      "targetId": "chevrolet:silverado-2500hd",
+      "kind": "abbreviation",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2015-2019",
+        "gm:silverado-2500hd-name:2020-2024"
       ]
     }
   ],
@@ -35671,6 +35835,286 @@
       "evidenceIds": [
         "ford:ka-sedan-br:2020-09"
       ]
+    },
+    {
+      "identityId": "mercedes-benz:amg-gt-4-door-coupe:us",
+      "year": 2019,
+      "makeId": 449,
+      "modelId": 2791864033,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2019"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:amg-gt-4-door-coupe:us",
+      "year": 2020,
+      "makeId": 449,
+      "modelId": 2840461820,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2020"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:amg-gt-4-door-coupe:us",
+      "year": 2021,
+      "makeId": 449,
+      "modelId": 2840461820,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2021"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:amg-gt-4-door-coupe:us",
+      "year": 2022,
+      "makeId": 449,
+      "modelId": 2840461820,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2022"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:amg-gt-4-door-coupe:us",
+      "year": 2023,
+      "makeId": 449,
+      "modelId": 2840461820,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2023"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:amg-gt-4-door-coupe:us",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 2840461820,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2024"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:amg-gt-4-door-coupe:us",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 2840461820,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2025"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:amg-gt-4-door-coupe:us",
+      "year": 2026,
+      "makeId": 449,
+      "modelId": 2840461820,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2026"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric",
+      "year": 2019,
+      "makeId": 498,
+      "modelId": 3245170421,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2019"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric",
+      "year": 2020,
+      "makeId": 498,
+      "modelId": 3245170421,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2020"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric",
+      "year": 2021,
+      "makeId": 498,
+      "modelId": 3245170421,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2021"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric",
+      "year": 2024,
+      "makeId": 498,
+      "modelId": 3245170421,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric",
+      "year": 2025,
+      "makeId": 498,
+      "modelId": 3245170421,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2025"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric:first:us",
+      "year": 2019,
+      "makeId": 498,
+      "modelId": 3245170421,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2019-launch"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric:first:us",
+      "year": 2020,
+      "makeId": 498,
+      "modelId": 3245170421,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2019-launch"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric:first:us",
+      "year": 2021,
+      "makeId": 498,
+      "modelId": 3245170421,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2019-launch"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric:first:us",
+      "year": 2022,
+      "makeId": 498,
+      "modelId": 4329335125,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2022-facelift-boundary"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric:first:us",
+      "year": 2023,
+      "makeId": 498,
+      "modelId": 4329335125,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2022-facelift-boundary"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2015,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2015-2019"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2016,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2015-2019"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2017,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2015-2019"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2018,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2015-2019"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2019,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2015-2019"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2020,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2020-2024"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2021,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2020-2024"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2022,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2020-2024"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2023,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2020-2024"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2024,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2020-2024"
+      ]
     }
   ],
   "evidence": [
@@ -36407,7 +36851,7 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://www.lexus.com.cn/node/3625",
       "retrievedAt": "2026-10-13",
-      "note": "Lexus China explicitly identifies 2019款 LX570 巅峰特别版 (translated Peak Special Edition), reusing 2018 special edition spindle grille, front/rear bumpers and dark mirrors. Exact China model year; not generic LX570 or a VN official trim."
+      "note": "Lexus China explicitly identifies 2019\u6b3e LX570 \u5dc5\u5cf0\u7279\u522b\u7248 (translated Peak Special Edition), reusing 2018 special edition spindle grille, front/rear bumpers and dark mirrors. Exact China model year; not generic LX570 or a VN official trim."
     },
     {
       "id": "cohort:499:sportage-x-line:2022:VN",
@@ -38584,7 +39028,7 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20241116214013/https://www.media.stellantis.com/em-en/opel/press/new-mokka-from-opel-sister-vauxhall-named-top-gear-s-design-of-the-year",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, Rüsselsheim, 1 December 2021 (Internet Archive capture 2024-11-16): 'The new Mokka from Opel's sister brand Vauxhall' wins Top Gear's Design of the Year. Opel describes the Vauxhall-badged car as 'the Mokka': the Vizor front integrates the LED headlights, the wing signature lights and 'the all-new brand emblem'; 'the new brand logo' is also at the rear with the Mokka lettering across the tailgate. The release is illustrated with the Vauxhall-badged, UK-registered car (the same picture file as the Vauxhall release of 30 November 2021). Quoted designer title: 'Opel/Vauxhall Vice President Design'."
+      "note": "Opel release, R\u00fcsselsheim, 1 December 2021 (Internet Archive capture 2024-11-16): 'The new Mokka from Opel's sister brand Vauxhall' wins Top Gear's Design of the Year. Opel describes the Vauxhall-badged car as 'the Mokka': the Vizor front integrates the LED headlights, the wing signature lights and 'the all-new brand emblem'; 'the new brand logo' is also at the rear with the Mokka lettering across the tailgate. The release is illustrated with the Vauxhall-badged, UK-registered car (the same picture file as the Vauxhall release of 30 November 2021). Quoted designer title: 'Opel/Vauxhall Vice President Design'."
     },
     {
       "id": "oem:vauxhall-mokka-2021",
@@ -38598,14 +39042,14 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20210512111258/https://www.opel.de/fahrzeuge/mokka-modelle/mokka/uebersicht.html",
       "retrievedAt": "2026-11-12",
-      "note": "Opel Deutschland's Mokka model page ('Opel Mokka | Fakten im Überblick | Opel Deutschland', with configurator and price list), Internet Archive captures 2021-05-12, 2022-05-26, 2023-03-21 and 2024-06-02: the Mokka is offered in Germany in each of those calendar years. Opel's launch campaign for the new Mokka began on 1 March 2021 (Opel release of that date). Calendar years of the dated captures, not factory model years."
+      "note": "Opel Deutschland's Mokka model page ('Opel Mokka | Fakten im \u00dcberblick | Opel Deutschland', with configurator and price list), Internet Archive captures 2021-05-12, 2022-05-26, 2023-03-21 and 2024-06-02: the Mokka is offered in Germany in each of those calendar years. Opel's launch campaign for the new Mokka began on 1 March 2021 (Opel release of that date). Calendar years of the dated captures, not factory model years."
     },
     {
       "id": "oem:opel-mokka-2024-facelift",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260710083635/https://www.media.stellantis.com/em-en/opel/press/crisper-more-modern-and-digital-new-opel-mokka-available-from-26-740",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, 23 October 2024 (Internet Archive capture 2026-07-10): the new Opel Mokka, with the new Opel Blitz and a new LED lighting signature, can be ordered from €26,740 (RRP in Germany). The Mokka launched in 2021 is therefore the car in German showrooms until late 2024; 2024 holds both."
+      "note": "Opel release, 23 October 2024 (Internet Archive capture 2026-07-10): the new Opel Mokka, with the new Opel Blitz and a new LED lighting signature, can be ordered from \u20ac26,740 (RRP in Germany). The Mokka launched in 2021 is therefore the car in German showrooms until late 2024; 2024 holds both."
     },
     {
       "id": "oem:vauxhall-mokka-2024-facelift",
@@ -38626,21 +39070,21 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260314140648/https://www.media.stellantis.com/em-en/opel/press/and-the-winners-are-opel-and-vauxhall-collect-numerous-international-awards-in-2023",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, Rüsselsheim, 9 January 2024 (Internet Archive capture 2026-03-14), 'Opel and Vauxhall Collect Numerous International Awards in 2023': Opel counts the awards won in the United Kingdom, where the cars are sold as Vauxhalls, as awards of 'the new Astra' ('Best Car of the Year' from Ireland and the United Kingdom to Portugal) and of 'the new Corsa' ('Best Small Car' in the UK, 'autonis' in Germany), in one list of 'Opel and Vauxhall awards 2023'. Opel treats each as one car under two brands."
+      "note": "Opel release, R\u00fcsselsheim, 9 January 2024 (Internet Archive capture 2026-03-14), 'Opel and Vauxhall Collect Numerous International Awards in 2023': Opel counts the awards won in the United Kingdom, where the cars are sold as Vauxhalls, as awards of 'the new Astra' ('Best Car of the Year' from Ireland and the United Kingdom to Portugal) and of 'the new Corsa' ('Best Small Car' in the UK, 'autonis' in Germany), in one list of 'Opel and Vauxhall awards 2023'. Opel treats each as one car under two brands."
     },
     {
       "id": "oem:opel-vauxhall-corsa-2019-generation",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20250326064930/https://www.media.stellantis.com/em-en/opel/press/first-fully-electric-opel-vauxhall-corsa-will-be-made-in-zaragoza-1632575978",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, Rüsselsheim, 14 February 2018 (Internet Archive capture 2025-03-26): 'the next generation of the Opel/Vauxhall Corsa will be produced exclusively in Zaragoza as of 2019'. Opel names the car of both brands as one model from one plant. The release gives no series code, so none is recorded."
+      "note": "Opel release, R\u00fcsselsheim, 14 February 2018 (Internet Archive capture 2025-03-26): 'the next generation of the Opel/Vauxhall Corsa will be produced exclusively in Zaragoza as of 2019'. Opel names the car of both brands as one model from one plant. The release gives no series code, so none is recorded."
     },
     {
       "id": "oem:opel-corsa-2023-front",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260227022253/https://www.media.stellantis.com/em-en/opel/press/small-car-bestseller-opel-unveils-new-corsa",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, Rüsselsheim, 24 May 2023 (Internet Archive capture 2026-02-27): the new Corsa has the Opel Vizor, which integrates the grille, the LED headlights and the central Opel Blitz in one element, larger optical air inlets in the front bumper, and the Corsa nameplate in the centre of the tailgate; 'coming this year still'. The 2023 changeover year is not dated here."
+      "note": "Opel release, R\u00fcsselsheim, 24 May 2023 (Internet Archive capture 2026-02-27): the new Corsa has the Opel Vizor, which integrates the grille, the LED headlights and the central Opel Blitz in one element, larger optical air inlets in the front bumper, and the Corsa nameplate in the centre of the tailgate; 'coming this year still'. The 2023 changeover year is not dated here."
     },
     {
       "id": "oem:vauxhall-corsa-2023-front",
@@ -38654,14 +39098,14 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20240911123029/https://www.opel.de/fahrzeuge/corsa-modelle/corsa/uebersicht.html",
       "retrievedAt": "2026-11-12",
-      "note": "Opel Deutschland's Corsa model page ('Opel Corsa | Corsa 5-Türer im Überblick | Opel Deutschland', with configurator and price list), Internet Archive capture 2024-09-11: the Corsa is offered in Germany in calendar year 2024."
+      "note": "Opel Deutschland's Corsa model page ('Opel Corsa | Corsa 5-T\u00fcrer im \u00dcberblick | Opel Deutschland', with configurator and price list), Internet Archive capture 2024-09-11: the Corsa is offered in Germany in calendar year 2024."
     },
     {
       "id": "oem:opel-corsa-de-2025",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260616185553/https://www.media.stellantis.com/em-en/opel/press/available-to-order-now-opel-corsa-electric-with-even-more-range",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, 24 March 2025 (Internet Archive capture 2026-06-16): the Corsa Electric with more range can be ordered from €32,485 (RRP in Germany). The Corsa is on sale in Germany in calendar year 2025."
+      "note": "Opel release, 24 March 2025 (Internet Archive capture 2026-06-16): the Corsa Electric with more range can be ordered from \u20ac32,485 (RRP in Germany). The Corsa is on sale in Germany in calendar year 2025."
     },
     {
       "id": "oem:vauxhall-corsa-gb-2024",
@@ -38675,21 +39119,21 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260615134224/https://www.media.stellantis.com/uk-en/vauxhall/press/vauxhall-opens-orders-for-2025-corsa-yes-edition",
       "retrievedAt": "2026-11-12",
-      "note": "Vauxhall release, 5 February 2025 (Internet Archive capture 2026-06-15): orders open for the 2025 Corsa YES Edition, from £18,995. The Corsa is on sale in the United Kingdom in calendar year 2025."
+      "note": "Vauxhall release, 5 February 2025 (Internet Archive capture 2026-06-15): orders open for the 2025 Corsa YES Edition, from \u00a318,995. The Corsa is on sale in the United Kingdom in calendar year 2025."
     },
     {
       "id": "oem:opel-astra-2021-premiere",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260610160241/https://www.media.stellantis.com/em-en/opel/press/new-opel-astra-makes-world-premiere-in-russelsheim",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, Rüsselsheim, 1 September 2021 (Internet Archive capture 2026-06-10): world premiere of 'the all-new sixth generation of the Astra', designed, developed and produced in Rüsselsheim; order books open in October 2021. Opel counts this car as its sixth Astra generation; Vauxhall counts the same car as its eighth."
+      "note": "Opel release, R\u00fcsselsheim, 1 September 2021 (Internet Archive capture 2026-06-10): world premiere of 'the all-new sixth generation of the Astra', designed, developed and produced in R\u00fcsselsheim; order books open in October 2021. Opel counts this car as its sixth Astra generation; Vauxhall counts the same car as its eighth."
     },
     {
       "id": "oem:opel-astra-de-2021-orders",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260606120102/https://www.media.stellantis.com/em-en/opel/press/available-to-order-now-new-opel-astra-from-22-465-in-germany",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, 13 October 2021 (Internet Archive capture 2026-06-06): the new Astra can be ordered from €22,465 (RRP in Germany). Orders in late 2021 are not counted as a year on sale here; the first year dated is 2022."
+      "note": "Opel release, 13 October 2021 (Internet Archive capture 2026-06-06): the new Astra can be ordered from \u20ac22,465 (RRP in Germany). Orders in late 2021 are not counted as a year on sale here; the first year dated is 2022."
     },
     {
       "id": "oem:vauxhall-astra-2021-reveal",
@@ -38759,7 +39203,7 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://global.toyota/jp/newsroom/lexus/34258837.html",
       "retrievedAt": "2026-11-13",
-      "note": "Toyota/Lexus Japan release, 5 November 2020: the new IS goes on sale as a minor change (マイナーチェンジ) of the compact rear-drive sedan, so the 2020 restyle (US model year 2021) stays within the third generation. The F SPORT has an exclusive F mesh spindle grille, rear spoiler, rear bumper lower garnish and staggered 19-inch wheels."
+      "note": "Toyota/Lexus Japan release, 5 November 2020: the new IS goes on sale as a minor change (\u30de\u30a4\u30ca\u30fc\u30c1\u30a7\u30f3\u30b8) of the compact rear-drive sedan, so the 2020 restyle (US model year 2021) stays within the third generation. The F SPORT has an exclusive F mesh spindle grille, rear spoiler, rear bumper lower garnish and staggered 19-inch wheels."
     },
     {
       "id": "oem:lexus-is-fsport-2021-us",
@@ -38794,21 +39238,21 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20151220090836/http://www.ford.com.br:80/carros/ka-mais/compare-as-versoes",
       "retrievedAt": "2026-11-23",
-      "note": "Official Ford Brasil KA+ 'Compare as Versões' page captured 2015-12-20, headed 'Explore o Ford KA+ 2016'. Ford Brasil's KA+ is a four-door sedan (the KA+ technical specifications page captured 2015-09-09 lists a 4,254 mm length and a 445 L boot), not the European five-door Ka+ hatch. Model year 2016."
+      "note": "Official Ford Brasil KA+ 'Compare as Vers\u00f5es' page captured 2015-12-20, headed 'Explore o Ford KA+ 2016'. Ford Brasil's KA+ is a four-door sedan (the KA+ technical specifications page captured 2015-09-09 lists a 4,254 mm length and a 445 L boot), not the European five-door Ka+ hatch. Model year 2016."
     },
     {
       "id": "ford:ka-sedan-br:2017-01",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20170106102247/http://www.ford.com.br/carros/ka-mais/compare-as-versoes",
       "retrievedAt": "2026-11-23",
-      "note": "Official Ford Brasil page titled 'KA+ Sedan: Compare as Versões' captured 2017-01-06, headed 'Explore o Ka+ Sedan 2017'. Model year 2017, Brazil."
+      "note": "Official Ford Brasil page titled 'KA+ Sedan: Compare as Vers\u00f5es' captured 2017-01-06, headed 'Explore o Ka+ Sedan 2017'. Model year 2017, Brazil."
     },
     {
       "id": "ford:ka-sedan-br:2017-04",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20170424125910/http://www.ford.com.br:80/carros/ka-mais/compare-as-versoes",
       "retrievedAt": "2026-11-23",
-      "note": "Official Ford Brasil page titled 'KA+ Sedan: Compare as Versões' captured 2017-04-24, headed 'Explore o Ka+ Sedan 2018'. Model year 2018, Brazil."
+      "note": "Official Ford Brasil page titled 'KA+ Sedan: Compare as Vers\u00f5es' captured 2017-04-24, headed 'Explore o Ka+ Sedan 2018'. Model year 2018, Brazil."
     },
     {
       "id": "ford:ka-sedan-br:2018-08",
@@ -38823,6 +39267,125 @@
       "url": "https://web.archive.org/web/20200923234204/https://www.ford.com.br/carros/ka-sedan/",
       "retrievedAt": "2026-11-23",
       "note": "Official Ford Brasil model page titled 'Ka Sedan 2020' captured 2020-09-23, headed 'Explore o KA SEDAN 2021'. Model years 2020 and 2021, Brazil."
+    },
+    {
+      "id": "oem:mercedes-benz-amg-gt-4-door-coupe-us:2019",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/2019-mercedes-amg-gt-53-4-door-coupe-specifications",
+      "retrievedAt": "2026-12-09",
+      "note": "Mercedes-Benz USA explicitly identifies the AMG GT 4-Door Coupe body family for model year 2019, distinct from the two-door AMG GT. This establishes a model-line name and year only, not visual equivalence among its performance variants. The existing RDW catalog name AMG GT 4-DOOR (COUPE)-CLASS expresses this four-door body family; the US marketing name is linked to that published row rather than adding another 2019 row."
+    },
+    {
+      "id": "oem:mercedes-benz-amg-gt-4-door-coupe-us:2020",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/2020-mercedes-amg-gt-53-4-door-coupe-specifications",
+      "retrievedAt": "2026-12-09",
+      "note": "Mercedes-Benz USA explicitly identifies the AMG GT 4-Door Coupe body family for model year 2020, distinct from the two-door AMG GT. This establishes a model-line name and year only, not visual equivalence among its performance variants."
+    },
+    {
+      "id": "oem:mercedes-benz-amg-gt-4-door-coupe-us:2021",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/new-2021-mercedes-amg-gt-43-4-door-coupe-offers-an-additional-entry-point-to-the-amg-gt-performance-car-family",
+      "retrievedAt": "2026-12-09",
+      "note": "Mercedes-Benz USA explicitly identifies the AMG GT 4-Door Coupe body family for model year 2021, distinct from the two-door AMG GT. This establishes a model-line name and year only, not visual equivalence among its performance variants."
+    },
+    {
+      "id": "oem:mercedes-benz-amg-gt-4-door-coupe-us:2022",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/mercedes-amg-gt-4-door-coupe-receives-updates-and-new-individualization-options",
+      "retrievedAt": "2026-12-09",
+      "note": "Mercedes-Benz USA explicitly identifies the AMG GT 4-Door Coupe body family for model year 2022, distinct from the two-door AMG GT. This establishes a model-line name and year only, not visual equivalence among its performance variants."
+    },
+    {
+      "id": "oem:mercedes-benz-amg-gt-4-door-coupe-us:2023",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/2023-mercedes-benz-model-line-updates",
+      "retrievedAt": "2026-12-09",
+      "note": "Mercedes-Benz USA explicitly identifies the AMG GT 4-Door Coupe body family for model year 2023, distinct from the two-door AMG GT. This establishes a model-line name and year only, not visual equivalence among its performance variants."
+    },
+    {
+      "id": "oem:mercedes-benz-amg-gt-4-door-coupe-us:2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/2024-mercedes-amg-gt-63-s-e-performance-4-door-coupe-quick-reference-guide",
+      "retrievedAt": "2026-12-09",
+      "note": "Mercedes-Benz USA explicitly identifies the AMG GT 4-Door Coupe body family for model year 2024, distinct from the two-door AMG GT. This establishes a model-line name and year only, not visual equivalence among its performance variants."
+    },
+    {
+      "id": "oem:mercedes-benz-amg-gt-4-door-coupe-us:2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/2025-mercedes-benz-model-line-updates",
+      "retrievedAt": "2026-12-09",
+      "note": "Mercedes-Benz USA explicitly identifies the AMG GT 4-Door Coupe body family for model year 2025, distinct from the two-door AMG GT. This establishes a model-line name and year only, not visual equivalence among its performance variants."
+    },
+    {
+      "id": "oem:mercedes-benz-amg-gt-4-door-coupe-us:2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/2026-mercedes-benz-model-line-updates",
+      "retrievedAt": "2026-12-09",
+      "note": "Mercedes-Benz USA explicitly identifies the AMG GT 4-Door Coupe body family for model year 2026, distinct from the two-door AMG GT. This establishes a model-line name and year only, not visual equivalence among its performance variants."
+    },
+    {
+      "id": "oem:hyundai-kona-electric-us:2019",
+      "sourceId": "fueleconomy-us",
+      "url": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+      "retrievedAt": "2026-12-09",
+      "note": "The opened source explicitly names Kona Electric for US model year 2019. This link establishes the model line only; it assigns no generation or visual identity. The exact EPA records opened from this bulk feed are retained in data/evidence/hyundai-us-body-years.json."
+    },
+    {
+      "id": "oem:hyundai-kona-electric-us:2020",
+      "sourceId": "fueleconomy-us",
+      "url": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+      "retrievedAt": "2026-12-09",
+      "note": "The opened source explicitly names Kona Electric for US model year 2020. This link establishes the model line only; it assigns no generation or visual identity. The exact EPA records opened from this bulk feed are retained in data/evidence/hyundai-us-body-years.json."
+    },
+    {
+      "id": "oem:hyundai-kona-electric-us:2021",
+      "sourceId": "fueleconomy-us",
+      "url": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+      "retrievedAt": "2026-12-09",
+      "note": "The opened source explicitly names Kona Electric for US model year 2021. This link establishes the model line only; it assigns no generation or visual identity. The exact EPA records opened from this bulk feed are retained in data/evidence/hyundai-us-body-years.json."
+    },
+    {
+      "id": "oem:hyundai-kona-electric-us:2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.prnewswire.com/news-releases/hyundai-announces-2024-kona-electric-pricing-302010958.html",
+      "retrievedAt": "2026-12-09",
+      "note": "The opened source explicitly names Kona Electric for US model year 2024. This link establishes the model line only; it assigns no generation or visual identity. Hyundai Motor America identifies the 2024 car as the second generation, so it must not inherit the first-generation visual."
+    },
+    {
+      "id": "oem:hyundai-kona-electric-us:2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.hyundaiusa.com/us/en/vehicles/kona-electric",
+      "retrievedAt": "2026-12-09",
+      "note": "The opened source explicitly names Kona Electric for US model year 2025. This link establishes the model line only; it assigns no generation or visual identity."
+    },
+    {
+      "id": "oem:hyundai-kona-electric-us:2022-facelift-boundary",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.prnewswire.com/news-releases/hyundai-reveals-redesigned-2022-kona-and-kona-electric-suvs-301228819.html",
+      "retrievedAt": "2026-12-09",
+      "note": "Hyundai Motor America dates the revised Kona Electric exterior to US model year 2022, while the European facelift is dated calendar year 2021. US first-generation visuals are therefore scoped separately by model year: original 2019\u20132021, facelift 2022\u20132023; model year 2024 begins the second generation."
+    },
+    {
+      "id": "oem:hyundai-kona-electric-us:2019-launch",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.prnewswire.com/news-releases/2019-hyundai-kona-electric-recalibrates-eco-cuv-formula-with-an-impressive-250-miles-of-estimated-range-300620685.html",
+      "retrievedAt": "2026-12-09",
+      "note": "Hyundai Motor America introduces the first US Kona Electric as model year 2019. Its original exterior precedes the separately announced US model-year 2022 restyle. Model-year scope is limited to the first generation before the explicitly new second-generation model year 2024."
+    },
+    {
+      "id": "gm:silverado-2500hd-name:2015-2019",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10160642-9999.pdf",
+      "retrievedAt": "2026-12-09",
+      "note": "GM bulletin PIT5540A explicitly names Chevrolet Silverado 2500/3500 for model years 2015\u20132019 in North America. Chevrolet US brochures for the same years identify the distinct 2500HD and 3500HD series. The abbreviated Silverado 2500 name is scoped only to the 2500HD line and these US model years, never to Silverado 3500HD or the light-duty Silverado."
+    },
+    {
+      "id": "gm:silverado-2500hd-name:2020-2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V060-3862.PDF",
+      "retrievedAt": "2026-12-09",
+      "note": "GM Part 573 report 24V-060 explicitly identifies Chevrolet Silverado 2500/3500 as the HD series for model years 2020\u20132024. Silverado 2500 is the shortened name for the 2500HD series in this US scope; the 3500HD series remains distinct. No cab, bed, equipment or visual equivalence is asserted."
     }
   ],
   "homologation": [],

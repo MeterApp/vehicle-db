@@ -51,7 +51,7 @@
     ]
   },
   {
-    "query": "2023 Lamborghini Huracán STO",
+    "query": "2023 Lamborghini Hurac\u00e1n STO",
     "cohort": "synthetic",
     "options": {
       "market": "US",
@@ -4483,6 +4483,896 @@
     "expectedStatus": "UNRESOLVED_TOKENS",
     "forbiddenModelNames": [
       "XRAY"
+    ]
+  },
+  {
+    "query": "1986 Hyundai Grandeur",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sonata"
+    ]
+  },
+  {
+    "query": "1992 Hyundai Grandeur",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sonata"
+    ]
+  },
+  {
+    "query": "1998 Hyundai Grandeur",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sonata"
+    ]
+  },
+  {
+    "query": "2016 Hyundai Grandeur",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sonata"
+    ]
+  },
+  {
+    "query": "2019 Hyundai Grandeur",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sonata"
+    ]
+  },
+  {
+    "query": "2022 Hyundai Grandeur",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sonata"
+    ]
+  },
+  {
+    "query": "2026 Hyundai Grandeur",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sonata"
+    ]
+  },
+  {
+    "query": "2013 Hyundai Elantra GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elantra"
+    ]
+  },
+  {
+    "query": "2014 Hyundai Elantra GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elantra"
+    ]
+  },
+  {
+    "query": "2015 Hyundai Elantra GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elantra"
+    ]
+  },
+  {
+    "query": "2016 Hyundai Elantra GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elantra"
+    ]
+  },
+  {
+    "query": "2019 Hyundai Kona Electric",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Kona",
+      "Kona FWD",
+      "Kona AWD"
+    ]
+  },
+  {
+    "query": "2020 Hyundai Kona Electric",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Kona",
+      "Kona FWD",
+      "Kona AWD"
+    ]
+  },
+  {
+    "query": "2021 Hyundai Kona Electric",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Kona",
+      "Kona FWD",
+      "Kona AWD"
+    ]
+  },
+  {
+    "query": "2024 Hyundai Kona Electric",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Kona",
+      "Kona FWD",
+      "Kona AWD"
+    ]
+  },
+  {
+    "query": "2025 Hyundai Kona Electric",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Kona",
+      "Kona FWD",
+      "Kona AWD"
+    ]
+  },
+  {
+    "query": "2024 Hyundai Kona Electric",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "depth": "visual"
+    },
+    "expectedStatus": "GENERATION_UNRESOLVED"
+  },
+  {
+    "query": "2025 Hyundai Kona Electric",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "depth": "visual"
+    },
+    "expectedStatus": "GENERATION_UNRESOLVED"
+  },
+  {
+    "query": "2015 Chevrolet Silverado 3500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 2500HD"
+    ]
+  },
+  {
+    "query": "2015 Chevrolet Silverado 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2015 Chevrolet Silverado 2500",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2016 Chevrolet Silverado 3500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 2500HD"
+    ]
+  },
+  {
+    "query": "2016 Chevrolet Silverado 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2016 Chevrolet Silverado 2500",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2017 Chevrolet Silverado 3500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 2500HD"
+    ]
+  },
+  {
+    "query": "2017 Chevrolet Silverado 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2017 Chevrolet Silverado 2500",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2018 Chevrolet Silverado 3500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 2500HD"
+    ]
+  },
+  {
+    "query": "2018 Chevrolet Silverado 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2018 Chevrolet Silverado 2500",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2019 Chevrolet Silverado 3500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 2500HD"
+    ]
+  },
+  {
+    "query": "2019 Chevrolet Silverado 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2019 Chevrolet Silverado 2500",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2020 Chevrolet Silverado 3500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 2500HD"
+    ]
+  },
+  {
+    "query": "2020 Chevrolet Silverado 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2020 Chevrolet Silverado 2500",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2021 Chevrolet Silverado 3500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 2500HD"
+    ]
+  },
+  {
+    "query": "2021 Chevrolet Silverado 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2021 Chevrolet Silverado 2500",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2022 Chevrolet Silverado 3500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 2500HD"
+    ]
+  },
+  {
+    "query": "2022 Chevrolet Silverado 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2022 Chevrolet Silverado 2500",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2023 Chevrolet Silverado 3500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 2500HD"
+    ]
+  },
+  {
+    "query": "2023 Chevrolet Silverado 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2023 Chevrolet Silverado 2500",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2024 Chevrolet Silverado 3500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 2500HD"
+    ]
+  },
+  {
+    "query": "2024 Chevrolet Silverado 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2024 Chevrolet Silverado 2500",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2007 Chevrolet Silverado HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500"
+    ]
+  },
+  {
+    "query": "2008 Chevrolet Silverado HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500"
+    ]
+  },
+  {
+    "query": "2009 Chevrolet Silverado HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500"
+    ]
+  },
+  {
+    "query": "2010 Chevrolet Silverado HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500"
+    ]
+  },
+  {
+    "query": "2011 Chevrolet Silverado HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500"
+    ]
+  },
+  {
+    "query": "2012 Chevrolet Silverado HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500"
+    ]
+  },
+  {
+    "query": "2013 Chevrolet Silverado HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500"
+    ]
+  },
+  {
+    "query": "2014 Chevrolet Silverado HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500"
+    ]
+  },
+  {
+    "query": "2015 Chevrolet Silverado HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500"
+    ]
+  },
+  {
+    "query": "2016 Chevrolet Silverado HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500"
+    ]
+  },
+  {
+    "query": "2017 Chevrolet Silverado HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500"
+    ]
+  },
+  {
+    "query": "2018 Chevrolet Silverado HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500"
+    ]
+  },
+  {
+    "query": "2020 Chevrolet Silverado HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500"
+    ]
+  },
+  {
+    "query": "2021 Chevrolet Silverado HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500"
+    ]
+  },
+  {
+    "query": "2027 Mercedes-Benz GLA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLB 250 Plus",
+      "GLB350 4matic"
+    ]
+  },
+  {
+    "query": "2027 Mercedes-Benz GLB",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLB 250 Plus",
+      "GLB350 4matic"
+    ]
+  },
+  {
+    "query": "2019 Mercedes-Benz AMG GT 4-Door Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG GT",
+      "AMG GT Coupe",
+      "AMG GT Roadster"
+    ]
+  },
+  {
+    "query": "2020 Mercedes-Benz AMG GT 4-Door Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG GT",
+      "AMG GT Coupe",
+      "AMG GT Roadster"
+    ]
+  },
+  {
+    "query": "2021 Mercedes-Benz AMG GT 4-Door Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG GT",
+      "AMG GT Coupe",
+      "AMG GT Roadster"
+    ]
+  },
+  {
+    "query": "2022 Mercedes-Benz AMG GT 4-Door Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG GT",
+      "AMG GT Coupe",
+      "AMG GT Roadster"
+    ]
+  },
+  {
+    "query": "2023 Mercedes-Benz AMG GT 4-Door Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG GT",
+      "AMG GT Coupe",
+      "AMG GT Roadster"
+    ]
+  },
+  {
+    "query": "2024 Mercedes-Benz AMG GT 4-Door Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG GT",
+      "AMG GT Coupe",
+      "AMG GT Roadster"
+    ]
+  },
+  {
+    "query": "2025 Mercedes-Benz AMG GT 4-Door Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG GT",
+      "AMG GT Coupe",
+      "AMG GT Roadster"
+    ]
+  },
+  {
+    "query": "2026 Mercedes-Benz AMG GT 4-Door Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG GT",
+      "AMG GT Coupe",
+      "AMG GT Roadster"
     ]
   }
 ]
