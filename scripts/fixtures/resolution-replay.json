@@ -4301,10 +4301,38 @@
   {
     "query": "2023 Ford E-450",
     "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-350",
+      "F-450"
+    ]
+  },
+  {
+    "query": "2025 Ford E-450",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-350",
+      "F-450",
+      "Transit"
+    ]
+  },
+  {
+    "query": "2020 Ford E-450",
+    "cohort": "synthetic",
     "expectedStatus": "YEAR_UNVERIFIED",
     "forbiddenModelNames": [
       "E-350",
       "F-450"
+    ]
+  },
+  {
+    "query": "2025 Ford E-350",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-450",
+      "F-350"
     ]
   },
   {
