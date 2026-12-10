@@ -127,12 +127,9 @@ function compareCompactModels(a: CompactModel, b: CompactModel): number {
 }
 
 let _modelsByYear: Map<number, CompactModel[]> | null = null;
+const _sortedYears = new Set<number>();
 
-/**
- * The compact rows of each year, already in answer order. A consumer that walks the catalog asks
- * `getModels({ year })` once per year; scanning every row for each of them read the whole table
- * some seventy times over (15 million row checks to return 220,000 rows).
- */
+/** The compact rows of each year, in the table's order: one pass over the table. */
 function getModelsByYear(): Map<number, CompactModel[]> {
   if (!_modelsByYear) {
     _modelsByYear = new Map();
@@ -141,10 +138,25 @@ function getModelsByYear(): Map<number, CompactModel[]> {
       if (rows) rows.push(m);
       else _modelsByYear.set(m[0], [m]);
     }
-    // Array.prototype.sort is stable, so ties keep the table's order, as sorting the answer did.
-    for (const rows of _modelsByYear.values()) rows.sort(compareCompactModels);
   }
   return _modelsByYear;
+}
+
+/**
+ * The compact rows of one year in answer order. A consumer that walks the catalog asks
+ * `getModels({ year })` once per year; scanning every row for each of them read the whole table
+ * some seventy times over (15 million row checks to return 220,000 rows). A year is put in order
+ * the first time it is asked for, so a caller that needs one year does not pay for the rest.
+ */
+function getYearModels(year: number): CompactModel[] {
+  const rows = getModelsByYear().get(year);
+  if (!rows) return [];
+  if (!_sortedYears.has(year)) {
+    // Array.prototype.sort is stable, so ties keep the table's order, as sorting the answer did.
+    rows.sort(compareCompactModels);
+    _sortedYears.add(year);
+  }
+  return rows;
 }
 
 // ---------------------------------------------------------------------------
@@ -225,8 +237,8 @@ export function getModels(options: GetModelsOptions = {}): Model[] {
   const sourceMask = sourceId == null ? undefined : getSourceMaskMap().get(sourceId);
   if (sourceId != null && sourceMask == null) return [];
 
-  // One year: read that year's rows, which are kept in answer order.
-  const yearRows = year == null ? undefined : (getModelsByYear().get(year) ?? []);
+  // One year: read that year's rows, kept in answer order.
+  const yearRows = year == null ? undefined : getYearModels(year);
   const results: Model[] = [];
   for (const m of yearRows ?? data.models) {
     if (makeId != null && m[1] !== makeId) continue;
