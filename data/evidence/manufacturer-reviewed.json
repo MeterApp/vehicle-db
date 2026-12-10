@@ -11024,6 +11024,28 @@
       "yearBasis": "catalog-year",
       "url": "https://web.archive.org/web/20250114121456/https://www.hyundai.com/kr/ko/e/vehicles/grandeur/intro",
       "note": "Hyundai Korea Grandeur highlights page (keywords include GN7). Wayback capture 14 January 2025. Calendar year only, not factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-10."
+    },
+    {
+      "year": 2023,
+      "makeId": 847,
+      "make": "DAIHATSU",
+      "model": "Xenia",
+      "vehicleTypeId": 7,
+      "market": "ID",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20230503091330/https://daihatsu.co.id/product/all-new-xenia/",
+      "note": "Official Daihatsu Indonesia product page (daihatsu.co.id/product/all-new-xenia/, title 'All New Xenia | The Next Level | Daihatsu Indonesia'), captured 2023-05-03 and repeatedly from 2023-01-05 to 2023-05-19, offers Xenia variants (1.3 M MT, 1.3 X MT/CVT, 1.5 R CVT and others; grades, not models) and lists Xenia in the Vehicles menu beside Rocky, Ayla, Sigra, Terios, Sirion, Luxio and Gran Max. 'All New' is the generation label, not part of the model name. Daihatsu Motor Co., Ltd. release of 11 November 2021 (https://www.daihatsu.com/news/2021/20211111-2.html) states that P.T. Astra Daihatsu Motor redesigned the XENIA, a seven-seater compact MPV, launched in Indonesia on 11 November 2021. Capture dates establish the 2023 catalog year; calendar catalog year, not model year. Facts only; no text or images copied. Retrieved 2026-12-10."
+    },
+    {
+      "year": 2023,
+      "makeId": 847,
+      "make": "DAIHATSU",
+      "model": "Luxio",
+      "vehicleTypeId": 7,
+      "market": "ID",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20230526154541/https://daihatsu.co.id/product/luxio/",
+      "note": "Official Daihatsu Indonesia product page (daihatsu.co.id/product/luxio/, title 'Daihatsu Luxio - Sahabat Elegan | Daihatsu Indonesia'), captured 2023-05-26 and also 2023-02-16, 2023-03-03, 2023-03-28 and 2023-08-16, offers Luxio variants (1.5 D M/T, 1.5 X M/T, 1.5 X A/T and others; grades, not models) and lists Luxio in the Vehicles menu beside Xenia, Sigra and Gran Max. Daihatsu Indonesia's article 'Luxio muat berapa orang' (https://daihatsu.co.id/en/tips-and-event/tips-sahabat/detail-content/luxio-muat-berapa-orang/) describes the Luxio as an MPV seating up to eight. Capture dates establish the 2023 catalog year; calendar catalog year, not model year. Facts only; no text or images copied. Retrieved 2026-12-10."
     }
   ],
   "catalogYearMetadata": {
@@ -11031,7 +11053,7 @@
     "name": "Reviewed dated manufacturer market catalogs",
     "url": "https://lynkco.com.vn/en",
     "license": "Source attribution (factual product names only)",
-    "region": "Vietnam, India, China and United States, Germany, United Kingdom, South Africa, Mexico, Turkey, Russia, United Kingdom (Jeep), Croatia and France (Renault, Renault Trucks), Australia (Toyota, Nissan, Ford, Isuzu), Philippines (Kia, Honda, Toyota, Geely), Chile (Chevrolet, Chery, Suzuki, Kia, Great Wall, Maxus), Indonesia (Toyota, Suzuki), South Korea (Hyundai, Kia), Japan (Toyota), Italy (Lamborghini)",
+    "region": "Vietnam, India, China and United States, Germany, United Kingdom, South Africa, Mexico, Turkey, Russia, United Kingdom (Jeep), Croatia and France (Renault, Renault Trucks), Australia (Toyota, Nissan, Ford, Isuzu), Philippines (Kia, Honda, Toyota, Geely), Chile (Chevrolet, Chery, Suzuki, Kia, Great Wall, Maxus), Indonesia (Toyota, Suzuki, Daihatsu), South Korea (Hyundai, Kia), Japan (Toyota), Italy (Lamborghini)",
     "retrievedAt": "2026-12-10",
     "yearBasis": "catalog-year",
     "description": "Individually reviewed dated sales, portfolio, launch and explicitly retrieved catalog observations. Catalog years are observations, not factory model years. Includes announced Torcal, not delivery-year proof. Per-record sources and scopes remain in data/evidence/manufacturer-reviewed.json."
