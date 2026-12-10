@@ -127,3 +127,19 @@ jobs:
           git fetch --quiet --tags --unshallow origin || git fetch --quiet --tags origin
           pnpm run release:diff --to "$GITHUB_SHA" --out release.json
           gh release upload "$PACKAGE_TAG" release.json --clobber
+
+      # The catalog as database files (SQLite, a Postgres load script, CSV) for people who want SQL
+      # instead of the package. After the publish and allowed to fail, like release.json.
+      - name: Attach the database exports to the GitHub release
+        if: steps.state.outputs.npm_exists == 'false'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PACKAGE_TAG: ${{ steps.package.outputs.tag }}
+        run: |
+          pnpm run export:db --out exports
+          cd exports
+          gzip -9 -k vehicle-db.sqlite vehicle-db.postgres.sql
+          tar -czf vehicle-db.csv.tar.gz csv
+          gh release upload "$PACKAGE_TAG" \
+            vehicle-db.sqlite.gz vehicle-db.postgres.sql.gz vehicle-db.csv.tar.gz datapackage.json --clobber
