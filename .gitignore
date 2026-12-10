@@ -5,3 +5,4 @@ dist
 *.db-journal
 .cache
 release.json
+exports

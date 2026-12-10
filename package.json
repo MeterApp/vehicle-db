@@ -1,6 +1,6 @@
 {
   "name": "@meterapp/vehicle-db",
-  "version": "2.131.2",
+  "version": "2.131.3",
   "description": "Offline international database of car, motorcycle, truck and bus makes, models and years (1990-2027, plus individually reviewed earlier vehicles) for vehicle pickers, autocomplete and validation, with transparent car images for every entry through carimage.dev",
   "repository": {
     "type": "git",
@@ -93,6 +93,7 @@
     "refresh:fueleconomy-us": "tsx scripts/import-fueleconomy-us.ts",
     "refresh:reviewed": "tsx scripts/import-reviewed-models.ts data/evidence/manufacturer-reviewed.json",
     "replay": "tsx scripts/replay-catalog.ts",
+    "export:db": "tsx scripts/export-db.ts",
     "release:diff": "tsx scripts/release-diff.ts",
     "changelog": "tsx scripts/release-diff.ts --worktree --changelog",
     "refresh:manufacturer-catalogs": "tsx scripts/import-manufacturer-catalogs.ts",
