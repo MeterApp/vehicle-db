@@ -11662,6 +11662,182 @@
       "url": "https://web.archive.org/web/20230227073535/https://geelyph.com/car/coolray-se/",
       "note": "Geely Philippines' official Coolray SE page (geelyph.com) with a starting price in pesos; covers the Coolray, the SE being its grade, not a separate model, as archived on 2023-02-27. Calendar year of the dated capture only, not factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-10.",
       "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2025,
+      "makeId": 478,
+      "make": "NISSAN",
+      "model": "N7",
+      "vehicleTypeId": 2,
+      "market": "CN",
+      "url": "https://global.nissannews.com/en/releases/nissan-receives-over-17000-orders-for-new-n7-sedan-in-1st-month-of-sales",
+      "note": "Nissan global newsroom release of 2025-06-05 says Dongfeng Nissan's N7 EV sedan went on sale in China on 2025-04-27, with deliveries from 2025-05-15. Calendar catalog year 2025 only, not factory model year; no visual equivalence with any other model asserted. Facts only; no text or images copied. Retrieved 2026-12-10.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 478,
+      "make": "NISSAN",
+      "model": "N7",
+      "vehicleTypeId": 2,
+      "market": "CN",
+      "url": "https://www.dongfeng-nissan.com.cn/",
+      "note": "Dongfeng Nissan's official site (dongfeng-nissan.com.cn), opened 2026-12-10, lists the N7 (menu '\u65b0N7', model page /car/n7) among the cars offered beside the N6, NX7 and NX8. The N7 is a sedan per Nissan's release of 2025-06-05. Calendar catalog year 2026 only; the updated N7 is not asserted to be a different shape or the same shape as the 2025 car. Facts only; no text or images copied. Retrieved 2026-12-10.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 478,
+      "make": "NISSAN",
+      "model": "N6",
+      "vehicleTypeId": 2,
+      "market": "CN",
+      "url": "https://www.dongfeng-nissan.com.cn/",
+      "note": "Dongfeng Nissan's official site (dongfeng-nissan.com.cn), opened 2026-12-10, lists the N6 (model page /car/n6) among the cars offered. Nissan's global release of 2025-10-17 (https://global.nissannews.com/en/releases/dongfeng-nissan-debuts-n6-phev-sedan-and-new-teana-in-china) names it a plug-in hybrid sedan. Calendar catalog year 2026 only; 2025 is not added because no opened source dates its sales start. Facts only; no text or images copied. Retrieved 2026-12-10.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 478,
+      "make": "NISSAN",
+      "model": "NX8",
+      "vehicleTypeId": 7,
+      "market": "CN",
+      "url": "https://global.nissannews.com/en/releases/dongfeng-nissan-launches-the-all-new-nx8-in-china",
+      "note": "Nissan global newsroom release of 2026-04-09 says Dongfeng Nissan launched the NX8, a mid-size electrified SUV for China, with sales starting 2026-04-08; Dongfeng Nissan's site (dongfeng-nissan.com.cn, model page /car/NX8), opened 2026-12-10, lists it. Calendar catalog year 2026 only. Facts only; no text or images copied. Retrieved 2026-12-10.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 478,
+      "make": "NISSAN",
+      "model": "NX7",
+      "vehicleTypeId": 7,
+      "market": "CN",
+      "url": "https://global.nissannews.com/en/releases/dongfeng-nissan-launches-the-all-new-nx7-in-china",
+      "note": "Nissan global newsroom release of 2026-11-27 says Dongfeng Nissan launched the NX7 plug-in hybrid SUV in China at the Guangzhou Auto Show with full pricing; Dongfeng Nissan's site (dongfeng-nissan.com.cn, model page /car/nx7), opened 2026-12-10, lists it as a large-mid SUV. Calendar catalog year 2026 only. Facts only; no text or images copied. Retrieved 2026-12-10.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2017,
+      "makeId": 473,
+      "make": "MAZDA",
+      "model": "MX-5 Miata RF",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "url": "https://web.archive.org/web/20161030053937/https://www.mazdausa.com/vehicles/2017-mx-5-miata-rf",
+      "note": "Mazda USA's model page '2017 Mazda MX-5-Miata RF' (Internet Archive capture 2016-10-30); Mazda USA's release of 2016-11-22 (https://news.mazdausa.com/2016-11-22-2017-mx-5-miata-rf-arrives-two-months-early) says the 2017 MX-5 Miata RF went on sale in the U.S. and that RF stands for Retractable Fastback, a power-operated hard top. U.S. model year 2017. The RF (retractable fastback hard top) is a body of the ND MX-5 distinct from the soft-top MX-5 Miata; no visual equivalence with the roadster asserted. Facts only; no text or images copied. Retrieved 2026-12-10.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2018,
+      "makeId": 473,
+      "make": "MAZDA",
+      "model": "MX-5 Miata RF",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "url": "https://web.archive.org/web/20190329074926/https://www.mazdausa.com/vehicles/2018-mx-5-miata-rf",
+      "note": "Mazda USA's model page '2018 Mazda MX-5 Miata RF Hard Top Convertible' (Internet Archive capture 2019-03-29). U.S. model year 2018. The RF (retractable fastback hard top) is a body of the ND MX-5 distinct from the soft-top MX-5 Miata; no visual equivalence with the roadster asserted. Facts only; no text or images copied. Retrieved 2026-12-10.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2019,
+      "makeId": 473,
+      "make": "MAZDA",
+      "model": "MX-5 Miata RF",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "url": "https://web.archive.org/web/20190205215134/https://www.mazdausa.com/vehicles/mx-5-miata-rf",
+      "note": "Mazda USA's model page '2019 Mazda MX-5 Miata RF Hard Top Convertible' (Internet Archive capture 2019-02-05). U.S. model year 2019. The RF (retractable fastback hard top) is a body of the ND MX-5 distinct from the soft-top MX-5 Miata; no visual equivalence with the roadster asserted. Facts only; no text or images copied. Retrieved 2026-12-10.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2020,
+      "makeId": 473,
+      "make": "MAZDA",
+      "model": "MX-5 Miata RF",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "url": "https://web.archive.org/web/20200411095431/https://www.mazdausa.com/vehicles/2020-mx-5-miata-rf",
+      "note": "Mazda USA's model page '2020 Mazda MX-5 Miata RF Hard Top Convertible' (Internet Archive capture 2020-04-11). U.S. model year 2020. The RF (retractable fastback hard top) is a body of the ND MX-5 distinct from the soft-top MX-5 Miata; no visual equivalence with the roadster asserted. Facts only; no text or images copied. Retrieved 2026-12-10.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2021,
+      "makeId": 473,
+      "make": "MAZDA",
+      "model": "MX-5 Miata RF",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "url": "https://web.archive.org/web/20210116062402/https://www.mazdausa.com/vehicles/2021-mx-5-miata-rf",
+      "note": "Mazda USA's model page '2021 Mazda MX-5 Miata RF Hard Top Convertible' (Internet Archive capture 2021-01-16). U.S. model year 2021. The RF (retractable fastback hard top) is a body of the ND MX-5 distinct from the soft-top MX-5 Miata; no visual equivalence with the roadster asserted. Facts only; no text or images copied. Retrieved 2026-12-10.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2022,
+      "makeId": 473,
+      "make": "MAZDA",
+      "model": "MX-5 Miata RF",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "url": "https://web.archive.org/web/20220218002717/https://www.mazdausa.com/vehicles/mx-5-miata-rf",
+      "note": "Mazda USA's model page '2022 Mazda MX-5 Miata RF Hard Top Convertible' (Internet Archive capture 2022-02-18). U.S. model year 2022. The RF (retractable fastback hard top) is a body of the ND MX-5 distinct from the soft-top MX-5 Miata; no visual equivalence with the roadster asserted. Facts only; no text or images copied. Retrieved 2026-12-10.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2023,
+      "makeId": 473,
+      "make": "MAZDA",
+      "model": "MX-5 Miata RF",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "url": "https://web.archive.org/web/20230126222626/https://www.mazdausa.com/vehicles/mx-5-miata-rf",
+      "note": "Mazda USA's model page '2023 Mazda MX-5 Miata RF Hard Top Convertible' (Internet Archive capture 2023-01-26). U.S. model year 2023. The RF (retractable fastback hard top) is a body of the ND MX-5 distinct from the soft-top MX-5 Miata; no visual equivalence with the roadster asserted. Facts only; no text or images copied. Retrieved 2026-12-10.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2024,
+      "makeId": 473,
+      "make": "MAZDA",
+      "model": "MX-5 Miata RF",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "url": "https://web.archive.org/web/20240405155641/https://www.mazdausa.com/vehicles/mx-5-miata-rf",
+      "note": "Mazda USA's model page '2024 Mazda MX-5 Miata RF Hard Top Convertible' (Internet Archive capture 2024-04-05). U.S. model year 2024. The RF (retractable fastback hard top) is a body of the ND MX-5 distinct from the soft-top MX-5 Miata; no visual equivalence with the roadster asserted. Facts only; no text or images copied. Retrieved 2026-12-10.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2025,
+      "makeId": 473,
+      "make": "MAZDA",
+      "model": "MX-5 Miata RF",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "url": "https://web.archive.org/web/20250109115441/https://www.mazdausa.com/vehicles/mx-5-miata-rf",
+      "note": "Mazda USA's MX-5 Miata RF model page (Internet Archive capture 2025-01-09), titled for the 2025 MX-5 Miata range, offers the 2025 Mazda MX-5 Miata RF throughout. U.S. model year 2025. The RF (retractable fastback hard top) is a body of the ND MX-5 distinct from the soft-top MX-5 Miata; no visual equivalence with the roadster asserted. Facts only; no text or images copied. Retrieved 2026-12-10.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 473,
+      "make": "MAZDA",
+      "model": "MX-5 Miata RF",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "url": "https://web.archive.org/web/20261101192123/https://www.mazdausa.com/vehicles/mx-5-miata-rf",
+      "note": "Mazda USA's model page '2026 Mazda MX-5 Miata RF Hard-Top Convertible' (Internet Archive capture 2026-11-01). U.S. model year 2026. The RF (retractable fastback hard top) is a body of the ND MX-5 distinct from the soft-top MX-5 Miata; no visual equivalence with the roadster asserted. Facts only; no text or images copied. Retrieved 2026-12-10.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 481,
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "vehicleTypeId": 3,
+      "market": "GB",
+      "url": "https://mitsubishi-motors.co.uk/2026/03/pricing-announced-for-latest-generation-mitsubishi-l200-series-7-double-cab-pickup-passenger-and-commercial-models-in-the-uk/",
+      "note": "Mitsubishi Motors UK release dated 2026-02-26 announces UK pricing of the latest-generation L200 Series 7 double cab pickup (passenger and Commercial versions; grades, not models) with vehicles at UK dealers from May 2026. Calendar catalog year 2026 only; no earlier year and no visual equivalence with any other model or name asserted. Facts only; no text or images copied. Retrieved 2026-12-10.",
+      "yearBasis": "catalog-year"
     }
   ],
   "catalogYearMetadata": {
