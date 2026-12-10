@@ -518,4 +518,7 @@ Replay cases contain `query` (or `make`, `model`, `year`), `cohort` (`customer`,
 
 ## License
 
-The package code is ISC licensed. Upstream data remains subject to the terms listed above.
+- **Code** (`src/`, `scripts/`, the compiled JavaScript): [ISC](LICENSE).
+- **Data** (`data/` and the catalog, identity and market data compiled into the package): each upstream record keeps its source's terms ([Data sources](#data-sources)), and this project's compilation, identity graph, aliases, market lines and evidence notes are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). If you redistribute the data, attribute it as [DATA-LICENSE.md](DATA-LICENSE.md) says, with the attribution lines of the sources you use.
+
+Make and model names are trademarks of their owners and are used only to identify vehicles.

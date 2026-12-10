@@ -47,6 +47,11 @@ Broad historical Indian portfolios refresh with `pnpm run refresh:india-history`
    `{ year, make, model, vehicleTypeId }` records. Factual product names only;
    no marketing text or colors. Visually meaningful trims and body derivatives need explicit identity and year/market evidence; specification badges alone do not justify a new vehicle.
 
+   Every new `sourceId` also gets a row in [DATA-LICENSE.md](DATA-LICENSE.md) with its terms
+   and the attribution line its license asks for; a test fails until it has one. Use only
+   sources whose terms allow redistribution, or factual names from a manufacturer's public
+   catalog.
+
 4. **Rebuild and test.**
 
    ```bash
