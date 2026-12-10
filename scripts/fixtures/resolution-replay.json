@@ -5760,5 +5760,240 @@
       "Sonata",
       "AZERA"
     ]
+  },
+  {
+    "query": "2007 LADA Kalina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PRIORA",
+      "GRANTA"
+    ]
+  },
+  {
+    "query": "2010 LADA Kalina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PRIORA",
+      "GRANTA"
+    ]
+  },
+  {
+    "query": "2018 LADA Kalina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PRIORA",
+      "GRANTA",
+      "Kalina Cross"
+    ]
+  },
+  {
+    "query": "2007 LADA Priora",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KALINA",
+      "GRANTA"
+    ]
+  },
+  {
+    "query": "2014 LADA Priora",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KALINA",
+      "GRANTA",
+      "VESTA"
+    ]
+  },
+  {
+    "query": "2018 LADA Priora",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KALINA",
+      "GRANTA",
+      "VESTA"
+    ]
+  },
+  {
+    "query": "2016 Nissan Terrano",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TERRANO II",
+      "Kicks"
+    ]
+  },
+  {
+    "query": "2019 Nissan Terrano",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TERRANO II",
+      "Kicks"
+    ]
+  },
+  {
+    "query": "2015 Nissan Evalia",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV200"
+    ]
+  },
+  {
+    "query": "2026 Nissan Gravite",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Magnite"
+    ]
+  },
+  {
+    "query": "2026 Nissan Tekton",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Magnite",
+      "Terrano"
+    ]
+  },
+  {
+    "query": "2017 BMW 6 Series Gran Turismo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "5 Series Gran Turismo",
+      "6 Series Gran Coupe",
+      "3 Series Gran Turismo"
+    ]
+  },
+  {
+    "query": "2022 BMW 6 Series Gran Turismo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "5 Series Gran Turismo",
+      "6 Series Gran Coupe",
+      "3 Series Gran Turismo"
+    ]
+  },
+  {
+    "query": "2022 BMW 2 Series Active Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Gran Tourer",
+      "2 Series Gran Coupe",
+      "2 SERIES"
+    ]
+  },
+  {
+    "query": "2026 BMW 2 Series Active Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Gran Tourer",
+      "2 Series Gran Coupe",
+      "2 SERIES"
+    ]
+  },
+  {
+    "query": "2010 BMW 3 Series Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "3 SERIES",
+      "3 Series Convertible",
+      "4 Series Coupe"
+    ]
+  },
+  {
+    "query": "2007 BMW 3 Series Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "3 SERIES",
+      "3 Series Convertible",
+      "4 Series Coupe"
+    ]
+  },
+  {
+    "query": "2020 Geely Coolray",
+    "cohort": "synthetic",
+    "options": {
+      "market": "PH"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Azkarra",
+      "Emgrand"
+    ]
+  },
+  {
+    "query": "2023 Geely Coolray",
+    "cohort": "synthetic",
+    "options": {
+      "market": "PH"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Azkarra",
+      "Emgrand"
+    ]
   }
 ]
