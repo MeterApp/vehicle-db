@@ -241,14 +241,14 @@
         "Huracan STO"
       ],
       "evidenceIds": [
-        "oem:4"
+        "oem:4",
+        "oem:lamborghini-huracan-sto-it:2021",
+        "oem:lamborghini-huracan-sto-it:2022",
+        "oem:lamborghini-huracan-sto-it:2024"
       ],
-      "years": [
-        2023
-      ],
-      "yearBasis": "model-year",
       "markets": [
-        "US"
+        "US",
+        "IT"
       ],
       "bodyStyle": "Coupe",
       "parentId": "lamborghini:huracan:first"
@@ -36115,6 +36115,36 @@
       "evidenceIds": [
         "gm:silverado-2500hd-name:2020-2024"
       ]
+    },
+    {
+      "identityId": "lamborghini:huracan:sto",
+      "year": 2021,
+      "makeId": 502,
+      "modelId": 1425496287,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:lamborghini-huracan-sto-it:2021"
+      ]
+    },
+    {
+      "identityId": "lamborghini:huracan:sto",
+      "year": 2022,
+      "makeId": 502,
+      "modelId": 1425496287,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:lamborghini-huracan-sto-it:2022"
+      ]
+    },
+    {
+      "identityId": "lamborghini:huracan:sto",
+      "year": 2024,
+      "makeId": 502,
+      "modelId": 1425496287,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:lamborghini-huracan-sto-it:2024"
+      ]
     }
   ],
   "evidence": [
@@ -39386,6 +39416,27 @@
       "url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V060-3862.PDF",
       "retrievedAt": "2026-12-09",
       "note": "GM Part 573 report 24V-060 explicitly identifies Chevrolet Silverado 2500/3500 as the HD series for model years 2020\u20132024. Silverado 2500 is the shortened name for the 2500HD series in this US scope; the 3500HD series remains distinct. No cab, bed, equipment or visual equivalence is asserted."
+    },
+    {
+      "id": "oem:lamborghini-huracan-sto-it:2021",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20210613050443/https://www.lamborghini.com/en-en/models/huracan/huracan-sto",
+      "retrievedAt": "2026-12-10",
+      "note": "Automobili Lamborghini's own model page for the Huracan STO (title 'Lamborghini Huracan STO'), Internet Archive capture 2021-06-13, offers the STO in the current range. Calendar year of the capture only; the STO is the same Huracan coupe derivative named in the US scope. Links the IT catalog row of that year to the derivative; no new visual identity is asserted."
+    },
+    {
+      "id": "oem:lamborghini-huracan-sto-it:2022",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20220528202453/https://www.lamborghini.com/en-en/models/huracan/huracan-sto",
+      "retrievedAt": "2026-12-10",
+      "note": "Automobili Lamborghini's own model page for the Huracan STO (title 'Lamborghini Huracan STO'), Internet Archive capture 2022-05-28, offers the STO in the current range. Calendar year of the capture only; the STO is the same Huracan coupe derivative named in the US scope. Links the IT catalog row of that year to the derivative; no new visual identity is asserted."
+    },
+    {
+      "id": "oem:lamborghini-huracan-sto-it:2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20240112131843/https://www.lamborghini.com/en-en/models/huracan/huracan-sto",
+      "retrievedAt": "2026-12-10",
+      "note": "Automobili Lamborghini's own model page for the Huracan STO (title 'Lamborghini Huracan STO'), Internet Archive capture 2024-01-12, offers the STO in the current range. Calendar year of the capture only; the STO is the same Huracan coupe derivative named in the US scope. Links the IT catalog row of that year to the derivative; no new visual identity is asserted."
     }
   ],
   "homologation": [],

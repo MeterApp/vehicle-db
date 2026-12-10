@@ -4121,7 +4121,7 @@
     ]
   },
   {
-    "query": "2010 Hyundai Porter II",
+    "query": "2005 Hyundai Porter II",
     "cohort": "synthetic",
     "expectedStatus": "YEAR_UNVERIFIED",
     "forbiddenModelNames": [
@@ -5401,6 +5401,364 @@
       "AMG GT",
       "AMG GT Coupe",
       "AMG GT Roadster"
+    ]
+  },
+  {
+    "query": "2010 Toyota Succeed",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PROBOX"
+    ]
+  },
+  {
+    "query": "2012 Toyota Succeed",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PROBOX"
+    ]
+  },
+  {
+    "query": "2013 Toyota Succeed",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PROBOX"
+    ]
+  },
+  {
+    "query": "2012 Toyota Pixis Epoch",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pixis Van",
+      "PIXIS SPACE"
+    ]
+  },
+  {
+    "query": "2021 Toyota Pixis Epoch",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pixis Van",
+      "PIXIS SPACE"
+    ]
+  },
+  {
+    "query": "2026 Toyota Pixis Epoch",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pixis Van",
+      "PIXIS SPACE"
+    ]
+  },
+  {
+    "query": "2011 Toyota Pixis Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pixis Epoch"
+    ]
+  },
+  {
+    "query": "2026 Toyota Pixis Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pixis Epoch"
+    ]
+  },
+  {
+    "query": "2017 Toyota JPN Taxi",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMFORT",
+      "CROWN COMFORT"
+    ]
+  },
+  {
+    "query": "2026 Toyota JPN Taxi",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMFORT",
+      "CROWN COMFORT"
+    ]
+  },
+  {
+    "query": "2021 Lamborghini Hurac\u00e1n STO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HURACAN",
+      "HURACAN EVO"
+    ]
+  },
+  {
+    "query": "2022 Lamborghini Hurac\u00e1n STO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HURACAN",
+      "HURACAN EVO"
+    ]
+  },
+  {
+    "query": "2024 Lamborghini Hurac\u00e1n STO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HURACAN",
+      "HURACAN EVO"
+    ]
+  },
+  {
+    "query": "2013 Lamborghini Veneno",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Veneno Roadster",
+      "AVENTADOR"
+    ]
+  },
+  {
+    "query": "2014 Lamborghini Veneno Roadster",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Veneno",
+      "AVENTADOR ROADSTER"
+    ]
+  },
+  {
+    "query": "2017 Lamborghini Centenario",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Centenario Roadster",
+      "AVENTADOR"
+    ]
+  },
+  {
+    "query": "2017 Lamborghini Centenario Roadster",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CENTENARIO",
+      "AVENTADOR ROADSTER"
+    ]
+  },
+  {
+    "query": "2007 Lamborghini Revent\u00f3n",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MURCIELAGO",
+      "Reventon Roadster"
+    ]
+  },
+  {
+    "query": "2019 Geely Coolray",
+    "cohort": "synthetic",
+    "options": {
+      "market": "PH"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AZKARRA",
+      "OKAVANGO"
+    ]
+  },
+  {
+    "query": "2000 Hyundai Porter",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Porter II",
+      "H100"
+    ]
+  },
+  {
+    "query": "2008 Hyundai Porter II",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Porter",
+      "PORTER",
+      "H100"
+    ]
+  },
+  {
+    "query": "2010 Hyundai Porter II",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Porter",
+      "PORTER",
+      "H100"
+    ]
+  },
+  {
+    "query": "2017 Hyundai Porter II",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Porter",
+      "PORTER",
+      "H100"
+    ]
+  },
+  {
+    "query": "1999 Hyundai Grandeur",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sonata",
+      "AZERA"
+    ]
+  },
+  {
+    "query": "2012 Hyundai Grandeur",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sonata",
+      "AZERA"
+    ]
+  },
+  {
+    "query": "2014 Hyundai Grandeur",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sonata",
+      "AZERA"
+    ]
+  },
+  {
+    "query": "2015 Hyundai Grandeur",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sonata",
+      "AZERA"
+    ]
+  },
+  {
+    "query": "2020 Hyundai Grandeur",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sonata",
+      "AZERA"
+    ]
+  },
+  {
+    "query": "2023 Hyundai Grandeur",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sonata",
+      "AZERA"
+    ]
+  },
+  {
+    "query": "2025 Hyundai Grandeur",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sonata",
+      "AZERA"
     ]
   }
 ]
