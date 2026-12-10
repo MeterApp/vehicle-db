@@ -10133,6 +10133,39 @@
       "url": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
       "note": "EPA's US model-year feed explicitly lists Kona Electric configurations for 2025 (record IDs 48357, 48358, 48359). Exact source names and vehicle classes are retained in data/evidence/hyundai-us-body-years.json. The generic electric body is named by Hyundai in https://www.prnewswire.com/news-releases/hyundai-announces-2024-kona-electric-pricing-302010958.html and https://www.hyundaiusa.com/us/en/vehicles/kona-electric . Battery-range and wheel-size configurations are evidence inputs only; no equipment, wheel or color model is added.",
       "yearBasis": "model-year"
+    },
+    {
+      "year": 2014,
+      "makeId": 1425731200,
+      "make": "LIFAN",
+      "model": "Solano",
+      "vehicleTypeId": 2,
+      "market": "RU",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20141002153954/http://lifan-car.ru/cars/solano/",
+      "note": "Official Lifan Motors Rus Solano model page (lifan-car.ru/cars/solano/, title 'Solano'), Internet Archive capture 2014-10-02: the '\u041d\u0430\u0448\u0438 \u0410\u0432\u0442\u043e\u043c\u043e\u0431\u0438\u043b\u0438' range lists X60, Cebrium, Solano NEW, Solano, Celliya and Smily, and the page describes the LIFAN Solano sedan; an earlier capture of the same page is dated 2014-04-03. Listed as Solano, separate from the Solano II (launched in Russia in autumn 2016 under its own page, lifan-car.ru/cars/solano_ii/) and from the Solano new derivative listed beside it. Calendar marketed year in Russia only, not factory model year or visual-generation equivalence. Facts only; no text or images copied. Retrieved 2026-12-10."
+    },
+    {
+      "year": 2015,
+      "makeId": 1425731200,
+      "make": "LIFAN",
+      "model": "Solano",
+      "vehicleTypeId": 2,
+      "market": "RU",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20150601005229/http://lifan-car.ru/cars/solano/",
+      "note": "Official Lifan Motors Rus Solano model page (lifan-car.ru/cars/solano/, title 'Solano'), Internet Archive capture 2015-06-01: the range lists X60, Cebrium, Solano new, Solano, Celliya and Smily; monthly captures of the page run through 2015. Listed as Solano, separate from the Solano II (launched in Russia in autumn 2016 under its own page, lifan-car.ru/cars/solano_ii/) and from the Solano new derivative listed beside it. Calendar marketed year in Russia only, not factory model year or visual-generation equivalence. Facts only; no text or images copied. Retrieved 2026-12-10."
+    },
+    {
+      "year": 2016,
+      "makeId": 1425731200,
+      "make": "LIFAN",
+      "model": "Solano",
+      "vehicleTypeId": 2,
+      "market": "RU",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20160414111501/http://lifan-car.ru/cars/solano/",
+      "note": "Official Lifan Motors Rus Solano model page (lifan-car.ru/cars/solano/, title 'Solano'), Internet Archive capture 2016-04-14: the range offers 'Solano \u043e\u0442 404 900 \u0440\u0443\u0431.' beside 'Solano new \u043e\u0442 464 900 \u0440\u0443\u0431.'; the 2016-09-02 capture (https://web.archive.org/web/20160902190726/http://lifan-car.ru/cars/solano/) still offers 'Solano \u043e\u0442 499 900 \u0440\u0443\u0431.' with the sedan's specifications. Listed as Solano, separate from the Solano II (launched in Russia in autumn 2016 under its own page, lifan-car.ru/cars/solano_ii/) and from the Solano new derivative listed beside it. Calendar marketed year in Russia only, not factory model year or visual-generation equivalence. Facts only; no text or images copied. Retrieved 2026-12-10."
     }
   ],
   "catalogYearMetadata": {
