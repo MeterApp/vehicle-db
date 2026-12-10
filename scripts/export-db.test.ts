@@ -21,27 +21,32 @@ describe("database export tables", () => {
     expect(rows.length).toBe(fromPackage);
   });
 
+  // Plain loops and one assertion per check: an expect() per cell of half a million rows takes CI past its timeout.
   it("gives every table a primary key no two rows share and no required cell empty", () => {
+    const problems: string[] = [];
     for (const { name, columns, primaryKey, rows } of tables) {
       const keyIndexes = primaryKey.map((key) => columns.findIndex((candidate) => candidate.name === key));
-      expect(keyIndexes, name).not.toContain(-1);
-      expect(new Set(rows.map((row) => keyIndexes.map((index) => row[index]).join("\u0000"))).size, name).toBe(rows.length);
+      if (keyIndexes.includes(-1)) problems.push(`${name}: a primary key column is not a column`);
+      const keys = new Set<string>();
       for (const row of rows) {
-        expect(row.length, name).toBe(columns.length);
-        columns.forEach((candidate, index) => {
-          if (!candidate.nullable && row[index] === null) throw new Error(`${name}.${candidate.name} is empty in ${JSON.stringify(row)}`);
-        });
+        keys.add(keyIndexes.map((index) => row[index]).join("|"));
+        if (row.length !== columns.length) problems.push(`${name}: a row has ${row.length} cells for ${columns.length} columns`);
+        for (let index = 0; index < columns.length; index++) {
+          if (row[index] === null && !columns[index].nullable) problems.push(`${name}.${columns[index].name} is empty in ${JSON.stringify(row)}`);
+        }
       }
+      if (keys.size !== rows.length) problems.push(`${name}: ${rows.length - keys.size} rows repeat a primary key`);
     }
+    expect(problems).toEqual([]);
   });
 
   it("names a model year in every table that points at one", () => {
     const modelYears = new Set(table("model_years").rows.map((row) => `${row[0]}|${row[1]}|${row[2]}`));
     for (const name of ["model_year_sources", "model_year_markets"]) {
-      for (const row of table(name).rows) expect(modelYears.has(`${row[0]}|${row[1]}|${row[2]}`), name).toBe(true);
+      expect(table(name).rows.filter((row) => !modelYears.has(`${row[0]}|${row[1]}|${row[2]}`)), name).toEqual([]);
     }
     const models = new Set(table("models").rows.map((row) => `${row[0]}|${row[1]}`));
-    for (const row of table("model_years").rows) expect(models.has(`${row[1]}|${row[2]}`)).toBe(true);
+    expect(table("model_years").rows.filter((row) => !models.has(`${row[1]}|${row[2]}`))).toEqual([]);
     const yearCount = table("models").rows.reduce((sum, row) => sum + (row[column("models", "year_count")] as number), 0);
     expect(yearCount).toBe(data.models.length);
   });
