@@ -6,6 +6,7 @@ import {
   getModels,
   getAvailableYears,
 } from "./index";
+import data from "./data";
 
 const AUTO_RICKSHAW_TYPE_ID = 10001;
 const MOTORCYCLE_TYPE_ID = 1;
@@ -594,5 +595,65 @@ describe("getModels", () => {
     expect(models.every((model) => model.sourceIds.includes(UK_DFT_SOURCE_ID))).toBe(true);
     expect(getModels({ sourceId: "not-a-source" })).toEqual([]);
     expect(getMakes({ sourceId: "not-a-source" })).toEqual([]);
+  });
+});
+
+describe("getModels by year", () => {
+  // What getModels answered before it kept the rows of each year: every row of the table checked,
+  // the answer sorted by model name, then vehicle type.
+  const scan = (options: { year: number; makeId?: number; vehicleTypeId?: number; sourceId?: string }) => {
+    const sourceIndex = options.sourceId == null ? -1 : data.sources.findIndex((source) => source.source_id === options.sourceId);
+    const makeNames = new Map(data.makes.map((make) => [make.make_id, make.make_name]));
+    const typeNames = new Map(data.vehicleTypes.map((type) => [type.vehicle_type_id, type.vehicle_type_name]));
+    return data.models
+      .filter(
+        (m) =>
+          m[0] === options.year &&
+          (options.makeId == null || m[1] === options.makeId) &&
+          (options.vehicleTypeId == null || m[4] === options.vehicleTypeId) &&
+          (sourceIndex === -1 || (m[5] & 2 ** sourceIndex) !== 0),
+      )
+      .map((m) => ({
+        modelId: m[2],
+        modelName: data.modelNames[m[3]],
+        makeId: m[1],
+        makeName: makeNames.get(m[1])!,
+        vehicleTypeId: m[4],
+        vehicleTypeName: typeNames.get(m[4])!,
+        sourceIds: data.sources.filter((_, index) => (m[5] & 2 ** index) !== 0).map((source) => source.source_id),
+      }))
+      .sort((a, b) => (a.modelName < b.modelName ? -1 : a.modelName > b.modelName ? 1 : 0) || a.vehicleTypeId - b.vehicleTypeId);
+  };
+
+  it("answers every year exactly as a scan of the whole table does, in the same order", () => {
+    let rows = 0;
+    for (const year of getAvailableYears()) {
+      const models = getModels({ year });
+      expect(models).toEqual(scan({ year }));
+      rows += models.length;
+    }
+    expect(rows).toBe(data.models.length);
+  });
+
+  it("keeps the other filters, and answers nothing for a year the catalog lacks", () => {
+    const toyota = getMakes().find((make) => make.makeName === "TOYOTA")!;
+    expect(getModels({ year: 2024, makeId: toyota.makeId })).toEqual(scan({ year: 2024, makeId: toyota.makeId }));
+    expect(getModels({ year: 2024, vehicleTypeId: 2 })).toEqual(scan({ year: 2024, vehicleTypeId: 2 }));
+    expect(getModels({ year: 2024, sourceId: "nhtsa-vpic" })).toEqual(scan({ year: 2024, sourceId: "nhtsa-vpic" }));
+    expect(getModels({ year: 1800 })).toEqual([]);
+  });
+
+  it("hands each caller its own rows and source lists", () => {
+    const first = getModels({ year: 2024 });
+    first[0].sourceIds.push("mutated");
+    first.length = 0;
+    const second = getModels({ year: 2024 });
+    expect(second.length).toBeGreaterThan(0);
+    expect(second[0].sourceIds).not.toContain("mutated");
+  });
+
+  it("lists the catalog's years without a filter as it does with one that matches every row", () => {
+    const years = new Set(data.models.map((m) => m[0]));
+    expect(getAvailableYears()).toEqual([...years].sort((a, b) => a - b));
   });
 });

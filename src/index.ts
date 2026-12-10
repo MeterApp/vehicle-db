@@ -102,12 +102,49 @@ function getSourceMaskMap(): Map<string, number> {
   return _sourceMaskMap;
 }
 
+const _sourceIds = new Map<number, string[]>();
+
+/** The source ids of a mask, a fresh array each call (callers own what `getModels` returns). */
 function getSourceIds(sourceMask: number): string[] {
-  const sourceIds: string[] = [];
-  for (let index = 0; index < data.sources.length; index++) {
-    if ((sourceMask & 2 ** index) !== 0) sourceIds.push(data.sources[index].source_id);
+  let sourceIds = _sourceIds.get(sourceMask);
+  if (!sourceIds) {
+    sourceIds = [];
+    for (let index = 0; index < data.sources.length; index++) {
+      if ((sourceMask & 2 ** index) !== 0) sourceIds.push(data.sources[index].source_id);
+    }
+    _sourceIds.set(sourceMask, sourceIds);
   }
-  return sourceIds;
+  return sourceIds.slice();
+}
+
+type CompactModel = (typeof data.models)[number];
+
+/** Model name, then vehicle type: the order `getModels` answers in. */
+function compareCompactModels(a: CompactModel, b: CompactModel): number {
+  const an = data.modelNames[a[3]];
+  const bn = data.modelNames[b[3]];
+  return (an < bn ? -1 : an > bn ? 1 : 0) || a[4] - b[4];
+}
+
+let _modelsByYear: Map<number, CompactModel[]> | null = null;
+
+/**
+ * The compact rows of each year, already in answer order. A consumer that walks the catalog asks
+ * `getModels({ year })` once per year; scanning every row for each of them read the whole table
+ * some seventy times over (15 million row checks to return 220,000 rows).
+ */
+function getModelsByYear(): Map<number, CompactModel[]> {
+  if (!_modelsByYear) {
+    _modelsByYear = new Map();
+    for (const m of data.models) {
+      const rows = _modelsByYear.get(m[0]);
+      if (rows) rows.push(m);
+      else _modelsByYear.set(m[0], [m]);
+    }
+    // Array.prototype.sort is stable, so ties keep the table's order, as sorting the answer did.
+    for (const rows of _modelsByYear.values()) rows.sort(compareCompactModels);
+  }
+  return _modelsByYear;
 }
 
 // ---------------------------------------------------------------------------
@@ -188,9 +225,10 @@ export function getModels(options: GetModelsOptions = {}): Model[] {
   const sourceMask = sourceId == null ? undefined : getSourceMaskMap().get(sourceId);
   if (sourceId != null && sourceMask == null) return [];
 
+  // One year: read that year's rows, which are kept in answer order.
+  const yearRows = year == null ? undefined : (getModelsByYear().get(year) ?? []);
   const results: Model[] = [];
-  for (const m of data.models) {
-    if (year != null && m[0] !== year) continue;
+  for (const m of yearRows ?? data.models) {
     if (makeId != null && m[1] !== makeId) continue;
     if (modelId != null && m[2] !== modelId) continue;
     if (vehicleTypeId != null && m[4] !== vehicleTypeId) continue;
@@ -205,6 +243,7 @@ export function getModels(options: GetModelsOptions = {}): Model[] {
       sourceIds: getSourceIds(m[5]),
     });
   }
+  if (yearRows) return results;
 
   return results.sort(
     (a, b) =>
@@ -220,6 +259,10 @@ export function getAvailableYears(options: GetAvailableYearsOptions = {}): numbe
   const { vehicleTypeId, makeId, modelId, sourceId } = options;
   const sourceMask = sourceId == null ? undefined : getSourceMaskMap().get(sourceId);
   if (sourceId != null && sourceMask == null) return [];
+
+  if (makeId == null && modelId == null && vehicleTypeId == null && sourceMask == null) {
+    return [...getModelsByYear().keys()].sort((a, b) => a - b);
+  }
 
   const years = new Set<number>();
   for (const m of data.models) {
