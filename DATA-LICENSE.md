@@ -1,6 +1,6 @@
 # Data license
 
-The code in this repository is under the ISC license (see [LICENSE](LICENSE)). The vehicle data is not:
+The code in this repository (`src/`, `scripts/` and the compiled JavaScript and type declarations in `dist/`, except the data they embed) is under the ISC license (see [LICENSE](LICENSE)). The vehicle data is not:
 it has two layers, each with its own terms.
 
 ## What counts as data
