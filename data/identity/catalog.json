@@ -25568,6 +25568,46 @@
       ]
     },
     {
+      "identityId": "kia:soul-ev",
+      "year": 2020,
+      "makeId": 499,
+      "modelId": 3704920184,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "gov:nrcan-ca-soul-ev-sk3"
+      ]
+    },
+    {
+      "identityId": "kia:soul-ev",
+      "year": 2021,
+      "makeId": 499,
+      "modelId": 1528599224,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "gov:nrcan-ca-soul-ev-sk3"
+      ]
+    },
+    {
+      "identityId": "kia:soul-ev",
+      "year": 2022,
+      "makeId": 499,
+      "modelId": 1528599224,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "gov:nrcan-ca-soul-ev-sk3"
+      ]
+    },
+    {
+      "identityId": "kia:soul-ev",
+      "year": 2023,
+      "makeId": 499,
+      "modelId": 1528599224,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "gov:nrcan-ca-soul-ev-sk3"
+      ]
+    },
+    {
       "identityId": "lexus:rz",
       "year": 2023,
       "makeId": 515,
@@ -38030,6 +38070,13 @@
       "url": "https://prod2-press.kia.com/eu/en/home/media-resouces/press-kits/products/2019/Kia-eSoul-Press-Kit.html",
       "retrievedAt": "2026-11-05",
       "note": "First electric Soul, based on the second-generation (PS) Soul, sold in Korea and Europe from 2014 and in the US for model years 2015-2019. Kia's 5 April 2019 e-Soul press kit says the e-Soul (SK3, a solid panel in place of the grille, a full-width headlight 'brow', strake LED foglamps, wraparound taillights) replaces the Soul EV, was on sale in select European markets from the end of Q1 2019, and that the outgoing Soul EV outsold petrol and diesel Souls in Europe in 2018. 2019 kept in this generation as the customer requested; see doubts. Bodies: five-door boxy hatchback. Launched 2014-04."
+    },
+    {
+      "id": "gov:nrcan-ca-soul-ev-sk3",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/026e45b4-eb63-451f-b34f-d9308ea3a3d9/download/my2012-2025-battery-electric-vehicles.csv",
+      "retrievedAt": "2026-12-11",
+      "note": "Natural Resources Canada fuel consumption ratings for battery-electric vehicles (Government of Canada open data) list the Kia Soul EV (120 Ah and 180 Ah, small station wagon) for Canadian model years 2020-2023, after the earlier Soul EV of 2015-2019; Kia Canada's MY22 and MY23 Soul EV brochures cover those years. Links these catalog rows to the Soul EV line only; no generation is assigned and no visual equivalence with the first generation is asserted. Facts only; no text or images copied."
     },
     {
       "id": "oem:lexus-rz-first",

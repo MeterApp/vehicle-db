@@ -4371,7 +4371,7 @@
   {
     "query": "2012 Kia Mohave",
     "cohort": "synthetic",
-    "expectedStatus": "YEAR_UNVERIFIED",
+    "expectedStatus": "MATCHED",
     "forbiddenModelNames": [
       "Borrego",
       "Sorento",
@@ -6115,6 +6115,206 @@
     "forbiddenModelNames": [
       "TRITON",
       "L200 TRITON"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen ID.7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ID.7 Tourer",
+      "ID.7 TOURER",
+      "ID.7 PRO",
+      "ID.7 GTX"
+    ]
+  },
+  {
+    "query": "2022 Volkswagen T-Roc R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "T-ROC",
+      "T-Roc",
+      "T-ROC R-LINE"
+    ]
+  },
+  {
+    "query": "2019 Volkswagen T-Roc R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "T-ROC",
+      "T-Roc",
+      "T-ROC R-LINE"
+    ]
+  },
+  {
+    "query": "2022 Volkswagen T-Roc",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "T-Roc R"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen T-Roc R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "T-ROC",
+      "T-Roc",
+      "T-ROC R-LINE"
+    ]
+  },
+  {
+    "query": "2022 Kia Soul EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SOUL",
+      "Soul",
+      "Soul Eco dynamics"
+    ]
+  },
+  {
+    "query": "2021 Kia Soul EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SOUL",
+      "Soul",
+      "Soul Eco dynamics"
+    ]
+  },
+  {
+    "query": "2022 Kia Soul",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Soul EV",
+      "SOUL EV"
+    ]
+  },
+  {
+    "query": "2022 Kia Mohave",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Borrego",
+      "Sorento",
+      "SORENTO"
+    ]
+  },
+  {
+    "query": "2010 Kia Mohave",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Borrego",
+      "Sorento",
+      "SORENTO"
+    ]
+  },
+  {
+    "query": "2020 Porsche Panamera Sport Turismo",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Panamera",
+      "PANAMERA",
+      "Panamera 4",
+      "PANAMERA 4"
+    ]
+  },
+  {
+    "query": "2020 Porsche Panamera",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "Panamera Sport Turismo"
+    ]
+  },
+  {
+    "query": "2015 Porsche 911 Cabriolet",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "911",
+      "911 CARRERA",
+      "911 TARGA",
+      "911 Targa"
+    ]
+  },
+  {
+    "query": "2027 Porsche 911 Cabriolet",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "911",
+      "911 Carrera",
+      "911 Targa 4S"
+    ]
+  },
+  {
+    "query": "2019 Porsche 911",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "911 Cabriolet"
+    ]
+  },
+  {
+    "query": "2019 Porsche 911 Targa",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "911 Cabriolet"
+    ]
+  },
+  {
+    "query": "2023 Porsche Taycan Cross Turismo",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taycan",
+      "TAYCAN SPORT TURISMO"
+    ]
+  },
+  {
+    "query": "2023 Porsche Taycan Sport Turismo",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taycan Cross Turismo"
     ]
   }
 ]

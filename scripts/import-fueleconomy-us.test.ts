@@ -44,7 +44,7 @@ test("reviewed convertible derivatives publish each exact EPA convertible name u
 test("reviewed body families map only EPA names that carry the family's body word, each name to one family",()=>{
   const families=loadBodyFamilies();
   expect(families.length).toBeGreaterThan(0);
-  const word:Record<string,RegExp>={Coupe:/coupe\)?( competition| xdrive| m performance)?$/i,Convertible:/(convertible\)?( competition| xdrive)?|roadster( lp740-4)?|spyder( 2wd| rwd)?|crosscabriolet)$/i,"Gran Coupe":/ gran coupe$/i,"Gran Turismo":/ gran turismo$/i,Estate:/ sports? wagon( xdrive)?$/i,Electric:/ electric$/i,Hatchback:/ 5dr( sport)?$/i};
+  const word:Record<string,RegExp>={Coupe:/coupe\)?( competition| xdrive| m performance)?$/i,Convertible:/(convertible\)?( competition| xdrive)?|roadster( lp740-4)?|spyder( 2wd| rwd)?|crosscabriolet| cabriolet)$/i,"Gran Coupe":/ gran coupe$/i,"Gran Turismo":/ gran turismo$/i,Estate:/( sports? wagon( xdrive)?| st| sport turismo| cross turismo)$/i,Electric:/ electric$/i,Hatchback:/ 5dr( sport)?$/i};
   const seen=new Map<string,string>();
   const derivativeModels=new Set(loadBodyDerivatives().map(d=>`${d.make}\u0000${d.model}`));
   for(const f of families){
