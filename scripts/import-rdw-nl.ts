@@ -16,6 +16,7 @@ import { writeEuropeanEvidence } from "./source-evidence";
  *   npx tsx scripts/import-rdw-nl.ts --raw-out rows.json   # keep aggregated rows
  *   npx tsx scripts/import-rdw-nl.ts --input rows.json      # rebuild offline
  *   npx tsx scripts/import-rdw-nl.ts --prune                # drop entries the register no longer lists
+ *   npx tsx scripts/import-rdw-nl.ts --volume-only          # rewrite only the register volume evidence
  *
  * Set RDW_APP_TOKEN to raise the anonymous Socrata rate limit if needed.
  */
@@ -29,6 +30,7 @@ import {
   writeSnapshot,
   type SourceCatalog,
 } from "./catalog-types";
+import { registerVolumePath, VolumeCounter, writeRegisterVolume } from "./register-volume";
 import {
   normalizeMakeName,
   normalizeModelName,
@@ -120,7 +122,7 @@ export async function fetchRows(startYear: number, endYear: number, enriched = f
 
 export function buildSourceCatalog(
   rows: RdwRow[],
-  options: { minCount?: number; retrievedAt?: string } = {},
+  options: { minCount?: number; retrievedAt?: string; volume?: VolumeCounter } = {},
 ): SourceCatalog {
   const minCount = options.minCount ?? DEFAULT_MIN_COUNT;
   const retrievedAt = options.retrievedAt ?? new Date().toISOString().slice(0, 10);
@@ -169,6 +171,7 @@ export function buildSourceCatalog(
   }
 
   const kept = [...entries.values()].filter((entry) => entry.count >= minCount);
+  for (const entry of kept) options.volume?.add(entry.makeName, entry.modelName, entry.vehicleTypeId, entry.count);
   const makeNames = [...new Set(kept.map((entry) => entry.makeName))].sort(compareStrings);
   const modelNames = [...new Set(kept.map((entry) => entry.modelName))].sort(compareStrings);
   const modelNameIndexes = new Map(modelNames.map((name, index) => [name, index]));
@@ -239,6 +242,7 @@ function parseArguments(): {
   endYear: number;
   minCount: number;
   prune: boolean;
+  volumeOnly: boolean;
 } {
   const args = process.argv.slice(2);
   let evidenceOutPath: string | undefined;
@@ -249,6 +253,7 @@ function parseArguments(): {
   let endYear = new Date().getUTCFullYear();
   let minCount = DEFAULT_MIN_COUNT;
   let prune = false;
+  let volumeOnly = false;
 
   for (let index = 0; index < args.length; index++) {
     if (args[index] === "--evidence-out") evidenceOutPath = path.resolve(args[++index]);
@@ -259,6 +264,7 @@ function parseArguments(): {
     else if (args[index] === "--end-year") endYear = Number(args[++index]);
     else if (args[index] === "--min-count") minCount = Number(args[++index]);
     else if (args[index] === "--prune") prune = true;
+    else if (args[index] === "--volume-only") volumeOnly = true;
     else throw new Error(`Unknown argument: ${args[index]}`);
   }
 
@@ -268,11 +274,12 @@ function parseArguments(): {
   if (!Number.isInteger(minCount) || minCount < 1) {
     throw new Error(`Invalid minimum count: ${minCount}`);
   }
-  return { evidenceOutPath, inputPath, rawOutPath, outPath, startYear, endYear, minCount, prune };
+  return { evidenceOutPath, inputPath, rawOutPath, outPath, startYear, endYear, minCount, prune, volumeOnly };
 }
 
 async function main(): Promise<void> {
-  const { evidenceOutPath, inputPath, rawOutPath, outPath, startYear, endYear, minCount, prune } = parseArguments();
+  const { evidenceOutPath, inputPath, rawOutPath, outPath, startYear, endYear, minCount, prune, volumeOnly } =
+    parseArguments();
   const rows = inputPath
     ? (JSON.parse(fs.readFileSync(inputPath, "utf8")) as RdwRow[])
     : await fetchRows(startYear, endYear, !!evidenceOutPath);
@@ -282,7 +289,20 @@ async function main(): Promise<void> {
     fs.writeFileSync(rawOutPath, JSON.stringify(rows));
   }
 
-  const catalog = writeSnapshot(outPath, buildSourceCatalog(rows, { minCount }), prune);
+  const volume = new VolumeCounter();
+  const fresh = buildSourceCatalog(rows, { minCount, volume });
+  writeRegisterVolume(
+    registerVolumePath(outPath),
+    {
+      sourceId: fresh.metadata.id,
+      sourceUrl: SOURCE_PAGE,
+      retrievedAt: fresh.metadata.retrievedAt,
+      basis: `Vehicles licensed in the Netherlands, first admitted ${startYear}–${endYear}`,
+    },
+    volume,
+  );
+  if (volumeOnly) return;
+  const catalog = writeSnapshot(outPath, fresh, prune);
 
   const sizeMb = (fs.statSync(outPath).size / 1024 / 1024).toFixed(2);
   console.log("\nDone!");

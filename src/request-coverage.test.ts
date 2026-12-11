@@ -301,7 +301,8 @@ test("dated UK Mercedes-Benz C-Class Estate observations fill estate years witho
   }
   // The U.S. EPA C-Class Wagon stays its own model, and the parent keeps its first selection.
   expect(searchVehicles("2004 Mercedes-Benz C-Class Wagon", { fuzzy: false }).find(r => r.kind === "model")?.modelName.toUpperCase()).toBe("C-CLASS WAGON");
-  expect(searchVehicles("2016 Mercedes-Benz C-Class", { fuzzy: false }).find(r => r.kind === "model")?.modelName.toUpperCase()).toBe("C CLASS");
+  // The licensed passenger car leads the UK register's few C CLASS goods vehicles and buses of the same name.
+  expect(searchVehicles("2016 Mercedes-Benz C-Class", { fuzzy: false }).find(r => r.kind === "model")).toMatchObject({ modelName: "C-Class", vehicleTypeName: "Passenger Car" });
 });
 
 test("dated South African JAC X200 bodies and electric twin stay separate catalog vehicles", () => {

@@ -23,6 +23,7 @@ import { writeEuropeanEvidence } from "./source-evidence";
  *   npx tsx scripts/import-eea-co2.ts --raw-out rows.json   # keep aggregated rows
  *   npx tsx scripts/import-eea-co2.ts --input rows.json      # rebuild offline
  *   npx tsx scripts/import-eea-co2.ts --prune                # drop entries the registers no longer support
+ *   npx tsx scripts/import-eea-co2.ts --volume-only          # rewrite only the register volume evidence
  */
 import fs from "fs";
 import path from "path";
@@ -34,6 +35,7 @@ import {
   writeSnapshot,
   type SourceCatalog,
 } from "./catalog-types";
+import { registerVolumePath, VolumeCounter, writeRegisterVolume } from "./register-volume";
 import {
   normalizeMakeName,
   normalizeModelName,
@@ -236,7 +238,7 @@ function mergeEntries(entries: Map<string, RawEntry>, entry: RawEntry): void {
 
 export function buildSourceCatalog(
   rows: EeaRow[],
-  options: { minCount?: number; minCountries?: number; retrievedAt?: string } = {},
+  options: { minCount?: number; minCountries?: number; retrievedAt?: string; volume?: VolumeCounter } = {},
 ): SourceCatalog {
   const minCount = options.minCount ?? DEFAULT_MIN_COUNT;
   const minCountries = options.minCountries ?? DEFAULT_MIN_COUNTRIES;
@@ -291,6 +293,7 @@ export function buildSourceCatalog(
       entry.count >= minCount &&
       (entry.countries.size >= minCountries || entry.count >= SINGLE_COUNTRY_TRUST_COUNT),
   );
+  for (const entry of kept) options.volume?.add(entry.makeName, entry.modelName, entry.vehicleTypeId, entry.count);
   const makeNames = [...new Set(kept.map((entry) => entry.makeName))].sort(compareStrings);
   const modelNames = [...new Set(kept.map((entry) => entry.modelName))].sort(compareStrings);
   const modelNameIndexes = new Map(modelNames.map((name, index) => [name, index]));
@@ -362,6 +365,7 @@ function parseArguments(): {
   minCount: number;
   minCountries: number;
   prune: boolean;
+  volumeOnly: boolean;
 } {
   const args = process.argv.slice(2);
   let evidenceOutPath: string | undefined;
@@ -373,6 +377,7 @@ function parseArguments(): {
   let minCount = DEFAULT_MIN_COUNT;
   let minCountries = DEFAULT_MIN_COUNTRIES;
   let prune = false;
+  let volumeOnly = false;
 
   for (let index = 0; index < args.length; index++) {
     if (args[index] === "--evidence-out") evidenceOutPath = path.resolve(args[++index]);
@@ -384,6 +389,7 @@ function parseArguments(): {
     else if (args[index] === "--min-count") minCount = Number(args[++index]);
     else if (args[index] === "--min-countries") minCountries = Number(args[++index]);
     else if (args[index] === "--prune") prune = true;
+    else if (args[index] === "--volume-only") volumeOnly = true;
     else throw new Error(`Unknown argument: ${args[index]}`);
   }
 
@@ -396,11 +402,11 @@ function parseArguments(): {
   if (!Number.isInteger(minCountries) || minCountries < 1) {
     throw new Error(`Invalid minimum countries: ${minCountries}`);
   }
-  return { evidenceOutPath, inputPath, rawOutPath, outPath, startYear, endYear, minCount, minCountries, prune };
+  return { evidenceOutPath, inputPath, rawOutPath, outPath, startYear, endYear, minCount, minCountries, prune, volumeOnly };
 }
 
 async function main(): Promise<void> {
-  const { evidenceOutPath, inputPath, rawOutPath, outPath, startYear, endYear, minCount, minCountries, prune } =
+  const { evidenceOutPath, inputPath, rawOutPath, outPath, startYear, endYear, minCount, minCountries, prune, volumeOnly } =
     parseArguments();
   const rows = inputPath
     ? (JSON.parse(fs.readFileSync(inputPath, "utf8")) as EeaRow[])
@@ -411,7 +417,20 @@ async function main(): Promise<void> {
     fs.writeFileSync(rawOutPath, JSON.stringify(rows));
   }
 
-  const catalog = writeSnapshot(outPath, buildSourceCatalog(rows, { minCount, minCountries }), prune);
+  const volume = new VolumeCounter();
+  const fresh = buildSourceCatalog(rows, { minCount, minCountries, volume });
+  writeRegisterVolume(
+    registerVolumePath(outPath),
+    {
+      sourceId: fresh.metadata.id,
+      sourceUrl: SOURCE_PAGE,
+      retrievedAt: fresh.metadata.retrievedAt,
+      basis: `New passenger cars and vans registered in the reporting countries, ${startYear}–${endYear}`,
+    },
+    volume,
+  );
+  if (volumeOnly) return;
+  const catalog = writeSnapshot(outPath, fresh, prune);
 
   const sizeMb = (fs.statSync(outPath).size / 1024 / 1024).toFixed(2);
   console.log("\nDone!");

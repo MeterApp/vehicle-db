@@ -29,7 +29,15 @@ function referenceSearchIndex(): SearchIndex {
   );
   const makesById = new Map<number, IndexedMake>();
   const makeRowsById = new Map<number, Map<string, IndexedMakeRow>>();
-  for (const make of data.makes) {
+  const makeBuckets = new Map<number, number>();
+  for (let index = 0; index < data.popularity.makes.length; index += 2) {
+    makeBuckets.set(data.popularity.makes[index]!, data.popularity.makes[index + 1]!);
+  }
+  const rowBuckets = new Map<number, number>();
+  for (let index = 0; index < data.popularity.models.length; index += 2) {
+    rowBuckets.set(data.popularity.models[index]!, data.popularity.models[index + 1]!);
+  }
+  for (const [makeIndex, make] of data.makes.entries()) {
     const baseForm = normalizeSearchText(make.make_name);
     const aliases = MAKE_SEARCH_ALIASES.get(baseForm.spaced) ?? [];
     makesById.set(make.make_id, {
@@ -37,12 +45,13 @@ function referenceSearchIndex(): SearchIndex {
       makeName: make.make_name,
       forms: referenceUniqueForms([baseForm, ...aliases.map(normalizeSearchText)]),
       rows: [],
+      popularity: makeBuckets.get(makeIndex) ?? 0,
     });
     makeRowsById.set(make.make_id, new Map());
   }
 
   const modelsByKey = new Map<string, IndexedModel & { modelFormMap: Map<string, SearchText> }>();
-  for (const row of data.models) {
+  for (const [rowIndex, row] of data.models.entries()) {
     const [year, makeId, , modelNameIndex, vehicleTypeId, sourceMask] = row;
     const make = makesById.get(makeId);
     const modelName = data.modelNames[modelNameIndex];
@@ -69,11 +78,13 @@ function referenceSearchIndex(): SearchIndex {
         combinedForms: [],
         modelFormMap: new Map(),
         rows: [],
+        popularity: 0,
       };
       modelsByKey.set(key, model);
     }
     model.modelFormMap.set(`${modelForm.spaced}\u0000${modelForm.compact}`, modelForm);
     model.rows.push(row);
+    model.popularity = Math.max(model.popularity, rowBuckets.get(rowIndex) ?? 0);
   }
 
   for (const make of makesById.values()) {

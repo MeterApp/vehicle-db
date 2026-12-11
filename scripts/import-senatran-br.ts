@@ -15,6 +15,7 @@
  *   npx tsx scripts/import-senatran-br.ts --input frota.zip    # or the extracted .TXT
  *   npx tsx scripts/import-senatran-br.ts --url <resource .zip URL>
  *   npx tsx scripts/import-senatran-br.ts --start-year 1990 --end-year 2026 --min-count 10
+ *   npx tsx scripts/import-senatran-br.ts --volume-only   # rewrite only the register volume evidence
  *   npx tsx scripts/import-senatran-br.ts --prune              # drop entries the register no longer lists
  */
 import fs from "fs";
@@ -32,6 +33,7 @@ import {
   writeSnapshot,
   type SourceCatalog,
 } from "./catalog-types";
+import { registerVolumePath, VolumeCounter, writeRegisterVolume } from "./register-volume";
 import { RENAVAM_MAKES, RENAVAM_MODELS } from "./senatran-br-models";
 
 const SOURCE_PAGE =
@@ -167,7 +169,7 @@ function headerKey(value: string): string {
 
 export async function buildSourceCatalog(
   inputPath: string,
-  options: { startYear?: number; endYear?: number; minCount?: number; retrievedAt?: string } = {},
+  options: { startYear?: number; endYear?: number; minCount?: number; retrievedAt?: string; volume?: VolumeCounter } = {},
 ): Promise<SourceCatalog> {
   const startYear = options.startYear ?? DEFAULT_START_YEAR;
   const endYear = options.endYear ?? new Date().getUTCFullYear();
@@ -238,8 +240,9 @@ export async function buildSourceCatalog(
 
   const entries = [...counts]
     .filter(([, count]) => count >= minCount)
-    .map(([key]) => {
+    .map(([key, count]) => {
       const [makeName, modelName, vehicleTypeId, year] = key.split("\u0000");
+      options.volume?.add(makeName, modelName, Number(vehicleTypeId), count);
       return { makeName, modelName, vehicleTypeId: Number(vehicleTypeId), year: Number(year) };
     })
     .sort(
@@ -352,6 +355,7 @@ function parseArguments(): {
   endYear: number;
   minCount: number;
   prune: boolean;
+  volumeOnly: boolean;
 } {
   const args = process.argv.slice(2);
   let inputPath: string | undefined;
@@ -361,6 +365,7 @@ function parseArguments(): {
   let endYear = new Date().getUTCFullYear();
   let minCount = DEFAULT_MIN_COUNT;
   let prune = false;
+  let volumeOnly = false;
 
   for (let index = 0; index < args.length; index++) {
     if (args[index] === "--input") inputPath = path.resolve(args[++index]);
@@ -370,6 +375,7 @@ function parseArguments(): {
     else if (args[index] === "--end-year") endYear = Number(args[++index]);
     else if (args[index] === "--min-count") minCount = Number(args[++index]);
     else if (args[index] === "--prune") prune = true;
+    else if (args[index] === "--volume-only") volumeOnly = true;
     else throw new Error(`Unknown argument: ${args[index]}`);
   }
 
@@ -379,11 +385,11 @@ function parseArguments(): {
   if (!Number.isInteger(minCount) || minCount < 1) {
     throw new Error(`Invalid minimum count: ${minCount}`);
   }
-  return { inputPath, url, outPath, startYear, endYear, minCount, prune };
+  return { inputPath, url, outPath, startYear, endYear, minCount, prune, volumeOnly };
 }
 
 async function main(): Promise<void> {
-  const { inputPath, url, outPath, startYear, endYear, minCount, prune } = parseArguments();
+  const { inputPath, url, outPath, startYear, endYear, minCount, prune, volumeOnly } = parseArguments();
   let temporaryDirectory: string | undefined;
   let source = inputPath;
 
@@ -394,7 +400,19 @@ async function main(): Promise<void> {
       await download(url ?? (await latestArchiveUrl()), source);
     }
 
-    const fresh = await buildSourceCatalog(source, { startYear, endYear, minCount });
+    const volume = new VolumeCounter();
+    const fresh = await buildSourceCatalog(source, { startYear, endYear, minCount, volume });
+    writeRegisterVolume(
+      registerVolumePath(outPath),
+      {
+        sourceId: fresh.metadata.id,
+        sourceUrl: SOURCE_PAGE,
+        retrievedAt: fresh.metadata.retrievedAt,
+        basis: `Vehicles in Brazil's registered fleet, manufactured ${startYear}–${endYear}`,
+      },
+      volume,
+    );
+    if (volumeOnly) return;
     const catalog = writeSnapshot(outPath, fresh, prune);
 
     const sizeMb = (fs.statSync(outPath).size / 1024 / 1024).toFixed(2);
