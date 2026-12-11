@@ -51,7 +51,7 @@
     ]
   },
   {
-    "query": "2023 Lamborghini Hurac\u00e1n STO",
+    "query": "2023 Lamborghini Huracán STO",
     "cohort": "synthetic",
     "options": {
       "market": "US",
@@ -5522,7 +5522,7 @@
     ]
   },
   {
-    "query": "2021 Lamborghini Hurac\u00e1n STO",
+    "query": "2021 Lamborghini Huracán STO",
     "cohort": "synthetic",
     "options": {
       "market": "IT"
@@ -5534,7 +5534,7 @@
     ]
   },
   {
-    "query": "2022 Lamborghini Hurac\u00e1n STO",
+    "query": "2022 Lamborghini Huracán STO",
     "cohort": "synthetic",
     "options": {
       "market": "IT"
@@ -5546,7 +5546,7 @@
     ]
   },
   {
-    "query": "2024 Lamborghini Hurac\u00e1n STO",
+    "query": "2024 Lamborghini Huracán STO",
     "cohort": "synthetic",
     "options": {
       "market": "IT"
@@ -5606,7 +5606,7 @@
     ]
   },
   {
-    "query": "2007 Lamborghini Revent\u00f3n",
+    "query": "2007 Lamborghini Reventón",
     "cohort": "synthetic",
     "options": {
       "market": "IT"
@@ -6538,5 +6538,230 @@
       "yearBasis": "catalog-year"
     },
     "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "2026 Nissan NP300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NP300 NAVARA",
+      "NP300 PICKUP",
+      "NV200",
+      "Frontier"
+    ]
+  },
+  {
+    "query": "2027 Nissan NP300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NP300 NAVARA",
+      "NP300 PICKUP",
+      "Frontier"
+    ]
+  },
+  {
+    "query": "2026 Audi A2 e-tron",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A2",
+      "E-TRON",
+      "Q4 E-TRON",
+      "e-tron quattro"
+    ]
+  },
+  {
+    "query": "1984 Audi 100",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AUDI 100 QUATTRO",
+      "AUDI 100 AVANT QUATTRO",
+      "A6"
+    ]
+  },
+  {
+    "query": "1988 Audi 100",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AUDI 100 QUATTRO",
+      "AUDI 100 AVANT QUATTRO",
+      "A6"
+    ]
+  },
+  {
+    "query": "1985 Audi quattro",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COUPE QUATTRO",
+      "AUDI COUPE QUATTRO",
+      "AUDI 80 QUATTRO",
+      "AUDI 100 QUATTRO"
+    ]
+  },
+  {
+    "query": "2013 Cadillac Escalade ESV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escalade",
+      "ESCALADE",
+      "ESCALADE EXT",
+      "ESCALADE HYBRID"
+    ]
+  },
+  {
+    "query": "2011 Cadillac Escalade ESV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escalade",
+      "ESCALADE",
+      "ESCALADE EXT"
+    ]
+  },
+  {
+    "query": "2013 Cadillac Escalade",
+    "cohort": "synthetic",
+    "options": {},
+    "expectedStatus": "AMBIGUOUS",
+    "forbiddenModelNames": [
+      "Escalade ESV",
+      "ESCALADE ESV"
+    ]
+  },
+  {
+    "query": "1973 Cadillac Eldorado",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eldorado Convertible",
+      "ELDORADO TOURING COUPE"
+    ]
+  },
+  {
+    "query": "1953 Cadillac Eldorado",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eldorado Convertible"
+    ]
+  },
+  {
+    "query": "1984 Cadillac Eldorado Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eldorado",
+      "ELDORADO"
+    ]
+  },
+  {
+    "query": "2012 Cadillac CTS-V Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CTS-V",
+      "CTS Coupe",
+      "CTS"
+    ]
+  },
+  {
+    "query": "2012 Cadillac CTS Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CTS",
+      "CTS-V Coupe",
+      "CTS Wagon"
+    ]
+  },
+  {
+    "query": "2012 Cadillac CTS-V",
+    "cohort": "synthetic",
+    "options": {},
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CTS-V Coupe"
+    ]
+  },
+  {
+    "query": "2026 Genesis GV80 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GV80",
+      "GV80 AWD",
+      "GV80 RWD",
+      "GV80 MHEV"
+    ]
+  },
+  {
+    "query": "2025 Genesis GV80 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GV80",
+      "GV80 AWD",
+      "GV80 RWD",
+      "GV80 MHEV"
+    ]
+  },
+  {
+    "query": "2026 Genesis GV80",
+    "cohort": "synthetic",
+    "options": {},
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GV80 Coupe"
+    ]
   }
 ]
