@@ -4126,7 +4126,7 @@
   {
     "query": "2005 Hyundai Porter II",
     "cohort": "synthetic",
-    "expectedStatus": "YEAR_UNVERIFIED",
+    "expectedStatus": "MATCHED",
     "forbiddenModelNames": [
       "Porter",
       "PORTER",
@@ -6316,5 +6316,227 @@
     "forbiddenModelNames": [
       "Taycan Cross Turismo"
     ]
+  },
+  {
+    "query": "2005 Hyundai Porter II",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Porter",
+      "PORTER"
+    ]
+  },
+  {
+    "query": "2007 Hyundai Porter II",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Porter",
+      "PORTER"
+    ]
+  },
+  {
+    "query": "2003 Hyundai Porter",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Porter II"
+    ]
+  },
+  {
+    "query": "2000 Hyundai Dynasty",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grandeur",
+      "GRANDEUR"
+    ]
+  },
+  {
+    "query": "2004 Hyundai Libero",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Porter II",
+      "Starex",
+      "STAREX"
+    ]
+  },
+  {
+    "query": "2008 Lamborghini Reventon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Murcielago",
+      "MURCIELAGO",
+      "Murcielago Roadster"
+    ]
+  },
+  {
+    "query": "2010 Lamborghini Reventon Roadster",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Reventon",
+      "Murcielago",
+      "Murcielago Roadster"
+    ]
+  },
+  {
+    "query": "2010 Lamborghini Murcielago",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Reventon",
+      "Reventon Roadster"
+    ]
+  },
+  {
+    "query": "2020 Lamborghini Sian FKP 37",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Aventador",
+      "Aventador Coupe",
+      "Sian Roadster"
+    ]
+  },
+  {
+    "query": "2021 Lamborghini Sian Roadster",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sian FKP 37",
+      "Aventador Roadster",
+      "Aventador"
+    ]
+  },
+  {
+    "query": "2020 Lamborghini Aventador Roadster",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sian Roadster",
+      "Sian FKP 37"
+    ]
+  },
+  {
+    "query": "2000 Mitsubishi Pajero Mini",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero",
+      "PAJERO PININ"
+    ]
+  },
+  {
+    "query": "2010 Mitsubishi Pajero Mini",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero"
+    ]
+  },
+  {
+    "query": "1969 Mitsubishi Colt Galant",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galant",
+      "GALANT"
+    ]
+  },
+  {
+    "query": "1994 Mitsubishi Lancer Evolution",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lancer",
+      "LANCER"
+    ]
+  },
+  {
+    "query": "2026 Tata Sierra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2011 Tata Aria",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Safari",
+      "SAFARI",
+      "Hexa",
+      "HEXA"
+    ]
+  },
+  {
+    "query": "2010 Tata Nano",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Nano EV"
+    ]
+  },
+  {
+    "query": "2019 Tata Nano",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
   }
 ]
