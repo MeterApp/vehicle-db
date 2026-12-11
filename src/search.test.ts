@@ -19,6 +19,36 @@ function firstModel(results: VehicleSearchResult[]): VehicleModelSearchResult {
   return result as VehicleModelSearchResult;
 }
 
+describe("searchVehicles popularity", () => {
+  it("puts the common passenger car first for a partial name shared by several vehicle types", () => {
+    const [first] = searchVehicles("civ");
+    expect(first).toMatchObject({ kind: "model", makeName: "HONDA", modelName: "Civic", vehicleTypeName: "Passenger Car" });
+    expect(first!.popularity).toBeGreaterThan(8);
+  });
+
+  it("orders partial matches by register volume before how much of the name was typed", () => {
+    const results = searchVehicles("to", { limit: 5 });
+    expect(results[0]).toMatchObject({ kind: "make", makeName: "TOYOTA" });
+    const buckets = results.map((result) => result.popularity);
+    expect(buckets).toEqual([...buckets].sort((left, right) => right - left));
+  });
+
+  it("keeps an exact match ahead of a more common partial match", () => {
+    const results = searchVehicles("gol", { vehicleTypeId: PASSENGER_CAR_TYPE_ID });
+    expect(results[0]).toMatchObject({ makeName: "VOLKSWAGEN", modelName: "GOL", matchKind: "exact" });
+    expect(results[1]).toMatchObject({ makeName: "VOLKSWAGEN", modelName: "Golf", matchKind: "prefix" });
+    expect(results[1]!.popularity).toBeGreaterThan(results[0]!.popularity);
+  });
+
+  it("reports 0 for a model no register with counts lists", () => {
+    const catalogOnly = searchVehicles("atul auto elite", { limit: 50 }).filter(
+      (result) => result.kind === "model" && result.sourceIds.join() === "atul-auto-catalog",
+    );
+    expect(catalogOnly.length).toBeGreaterThan(0);
+    expect(catalogOnly.every((result) => result.popularity === 0)).toBe(true);
+  });
+});
+
 describe("searchVehicles", () => {
   it.each([
     [2015, "AXIA"],

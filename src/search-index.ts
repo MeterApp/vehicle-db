@@ -19,6 +19,8 @@ export interface IndexedMake {
   makeName: string;
   forms: SearchText[];
   rows: IndexedMakeRow[];
+  /** Register volume bucket, 0 (not counted by a register) to 15. */
+  popularity: number;
 }
 
 export type IndexedModelRow = (typeof data.models)[number];
@@ -32,6 +34,8 @@ export interface IndexedModel {
   modelForms: SearchText[];
   combinedForms: SearchText[];
   rows: IndexedModelRow[];
+  /** Register volume bucket, 0 (not counted by a register) to 15: the best of the names grouped here. */
+  popularity: number;
 }
 
 export interface SearchIndex {
@@ -93,8 +97,13 @@ export function buildSearchIndex(): SearchIndex {
   });
   const typeCount = data.vehicleTypes.length;
 
+  const makePopularity = new Map<number, number>();
+  for (let index = 0; index < data.popularity.makes.length; index += 2) {
+    makePopularity.set(data.popularity.makes[index]!, data.popularity.makes[index + 1]!);
+  }
+
   const makes = new Map<number, MakeBuild>();
-  for (const make of data.makes) {
+  for (const [makeIndex, make] of data.makes.entries()) {
     const baseForm = normalizeSearchText(make.make_name);
     const aliases = MAKE_SEARCH_ALIASES.get(baseForm.spaced) ?? [];
     makes.set(make.make_id, {
@@ -103,6 +112,7 @@ export function buildSearchIndex(): SearchIndex {
         makeName: make.make_name,
         forms: uniqueForms([baseForm, ...aliases.map(normalizeSearchText)]),
         rows: [],
+        popularity: makePopularity.get(makeIndex) ?? 0,
       },
       rows: new Map(),
       models: new Map(),
@@ -113,7 +123,17 @@ export function buildSearchIndex(): SearchIndex {
   const compactIds = new Map<string, number>();
   const models: ModelBuild[] = [];
 
-  for (const row of data.models) {
+  // Popularity pairs are ordered by row, so one cursor walks them beside the rows.
+  const modelPopularity = data.popularity.models;
+  let popularityCursor = 0;
+
+  for (let rowIndex = 0; rowIndex < data.models.length; rowIndex++) {
+    const row = data.models[rowIndex]!;
+    let bucket = 0;
+    if (modelPopularity[popularityCursor] === rowIndex) {
+      bucket = modelPopularity[popularityCursor + 1]!;
+      popularityCursor += 2;
+    }
     // Indexed reads: destructuring each row took about a third of this loop.
     const year = row[0];
     const makeId = row[1];
@@ -159,6 +179,7 @@ export function buildSearchIndex(): SearchIndex {
           modelForms: [],
           combinedForms: [],
           rows: [],
+          popularity: 0,
         },
         nameIndexes: [],
       };
@@ -174,6 +195,7 @@ export function buildSearchIndex(): SearchIndex {
       nameIndexes.push(modelNameIndex);
     }
     model.model.rows.push(row);
+    if (bucket > model.model.popularity) model.model.popularity = bucket;
   }
 
   for (const make of makes.values()) {

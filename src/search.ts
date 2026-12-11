@@ -29,6 +29,13 @@ interface VehicleSearchResultBase {
   years: number[];
   sourceIds: string[];
   matchKind: VehicleSearchMatchKind;
+  /**
+   * How common the make or model is on the road, from 0 to 15: the vehicles public registers count
+   * under it, against the most counted of the same register (15), one step lower per halving. A
+   * model takes its best register. 0 means no register with counts lists it, which says nothing
+   * about markets without one (the United States among them).
+   */
+  popularity: number;
 }
 
 export interface VehicleMakeSearchResult extends VehicleSearchResultBase {
@@ -99,8 +106,10 @@ let _searchIndex: SearchIndex | null = null;
 /**
  * Finds canonical make and model candidates for a driver-entered query.
  *
- * Matching is deterministic and popularity-neutral: exact, prefix, token,
- * substring, then conservative typo matching. Applications can request a
+ * Matching is deterministic: exact, prefix, token, substring, then
+ * conservative typo matching. Within prefix, token and substring matches the
+ * more common vehicle leads (`popularity`, from public register counts); exact
+ * and typo matches use it only to break ties. Applications can request a
  * larger candidate set and rerank within the returned `matchKind` using local
  * recents or regional telemetry.
  */
@@ -225,6 +234,7 @@ function collectMatches(
         years: availability.years,
         sourceIds: getSourceIds(availability.sourceMask),
         matchKind: match.kind,
+        popularity: make.popularity,
       },
     });
   }
@@ -274,6 +284,7 @@ function collectMatches(
         years: variants.map((variant) => variant.year),
         sourceIds: getSourceIds(combinedSourceMask),
         matchKind: match.kind,
+        popularity: model.popularity,
         variants: variants.map(({ year: variantYear, modelId, sourceIds }) => ({
           year: variantYear,
           modelId,
@@ -538,8 +549,14 @@ function compareRankedResults(left: RankedResult, right: RankedResult): number {
   return (
     left.rank - right.rank ||
     left.interpretationRank - right.interpretationRank ||
+    // A partial match says little about which completion was meant, so the more common one leads;
+    // an exact match and a typo's edit distance are compared on closeness first.
+    (left.rank === MATCH_RANK.exact || left.rank === MATCH_RANK.fuzzy
+      ? 0
+      : right.result.popularity - left.result.popularity) ||
     left.closeness - right.closeness ||
     (left.result.kind === right.result.kind ? 0 : left.result.kind === "make" ? -1 : 1) ||
+    right.result.popularity - left.result.popularity ||
     compareStrings(left.result.makeName, right.result.makeName) ||
     compareStrings(
       left.result.kind === "model" ? left.result.modelName : "",

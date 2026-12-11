@@ -23,6 +23,7 @@ import {
   writeSnapshot,
   type SourceCatalog,
 } from "./catalog-types";
+import { registerVolumePath, VolumeCounter, writeRegisterVolume } from "./register-volume";
 
 const SOURCE_PAGE = "https://data.gov.my/data-catalogue/registration_transactions_car";
 const RAW_URL = (year: number) =>
@@ -72,7 +73,11 @@ async function download(url: string, destination: string): Promise<void> {
   await pipeline(Readable.fromWeb(response.body as never), fs.createWriteStream(destination));
 }
 
-async function readSourceFile(filePath: string, entries: Map<string, RawEntry>): Promise<number> {
+async function readSourceFile(
+  filePath: string,
+  entries: Map<string, RawEntry>,
+  volume?: VolumeCounter,
+): Promise<number> {
   const input = readline.createInterface({
     input: fs.createReadStream(filePath),
     crlfDelay: Infinity,
@@ -104,6 +109,7 @@ async function readSourceFile(filePath: string, entries: Map<string, RawEntry>):
 
     const makeName = normalizeName(make);
     const modelName = normalizeName(model);
+    volume?.add(makeName, modelName, vehicleType.id, 1);
     const key = `${year}\u0000${makeName}\u0000${modelName}\u0000${vehicleType.id}`;
     if (!entries.has(key)) {
       entries.set(key, { year, makeName, modelName, vehicleTypeId: vehicleType.id });
@@ -116,10 +122,11 @@ async function readSourceFile(filePath: string, entries: Map<string, RawEntry>):
 export async function buildSourceCatalog(
   inputPaths: string[],
   retrievedAt = new Date().toISOString().slice(0, 10),
+  volume?: VolumeCounter,
 ): Promise<SourceCatalog> {
   const entries = new Map<string, RawEntry>();
   for (const inputPath of inputPaths) {
-    const added = await readSourceFile(inputPath, entries);
+    const added = await readSourceFile(inputPath, entries, volume);
     console.log(`${path.basename(inputPath)}: ${added.toLocaleString()} unique entries added`);
   }
 
@@ -194,6 +201,7 @@ function parseArguments(): {
   startYear: number;
   endYear: number;
   prune: boolean;
+  volumeOnly: boolean;
 } {
   const args = process.argv.slice(2);
   const inputPaths: string[] = [];
@@ -201,6 +209,7 @@ function parseArguments(): {
   let startYear = DEFAULT_START_YEAR;
   let endYear = new Date().getUTCFullYear();
   let prune = false;
+  let volumeOnly = false;
 
   for (let index = 0; index < args.length; index++) {
     if (args[index] === "--input") inputPaths.push(path.resolve(args[++index]));
@@ -208,17 +217,18 @@ function parseArguments(): {
     else if (args[index] === "--start-year") startYear = Number(args[++index]);
     else if (args[index] === "--end-year") endYear = Number(args[++index]);
     else if (args[index] === "--prune") prune = true;
+    else if (args[index] === "--volume-only") volumeOnly = true;
     else throw new Error(`Unknown argument: ${args[index]}`);
   }
 
   if (!Number.isInteger(startYear) || !Number.isInteger(endYear) || startYear > endYear) {
     throw new Error(`Invalid year range: ${startYear}–${endYear}`);
   }
-  return { inputPaths, outPath, startYear, endYear, prune };
+  return { inputPaths, outPath, startYear, endYear, prune, volumeOnly };
 }
 
 async function main(): Promise<void> {
-  const { inputPaths, outPath, startYear, endYear, prune } = parseArguments();
+  const { inputPaths, outPath, startYear, endYear, prune, volumeOnly } = parseArguments();
   let temporaryDirectory: string | undefined;
   let sources = inputPaths;
 
@@ -233,7 +243,20 @@ async function main(): Promise<void> {
       }
     }
 
-    const catalog = writeSnapshot(outPath, await buildSourceCatalog(sources), prune);
+    const volume = new VolumeCounter();
+    const fresh = await buildSourceCatalog(sources, undefined, volume);
+    writeRegisterVolume(
+      registerVolumePath(outPath),
+      {
+        sourceId: fresh.metadata.id,
+        sourceUrl: SOURCE_PAGE,
+        retrievedAt: fresh.metadata.retrievedAt,
+        basis: `Registration transactions in Malaysia, ${startYear}–${endYear}`,
+      },
+      volume,
+    );
+    if (volumeOnly) return;
+    const catalog = writeSnapshot(outPath, fresh, prune);
 
     const sizeMb = (fs.statSync(outPath).size / 1024 / 1024).toFixed(2);
     console.log("\nDone!");

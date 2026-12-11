@@ -16,6 +16,7 @@
  *   npx tsx scripts/import-uk-dft.ts
  *   npx tsx scripts/import-uk-dft.ts --input data.csv [--input data-2.csv]
  *   npx tsx scripts/import-uk-dft.ts --prune   # drop entries the files no longer list
+ *   npx tsx scripts/import-uk-dft.ts --volume-only   # rewrite only the register volume evidence
  */
 import fs from "fs";
 import os from "os";
@@ -32,6 +33,7 @@ import {
   writeSnapshot,
   type SourceCatalog,
 } from "./catalog-types";
+import { registerVolumePath, VolumeCounter, writeRegisterVolume } from "./register-volume";
 
 export { parseCsvLine } from "./catalog-types";
 
@@ -131,6 +133,12 @@ function rowVehicles(counts: string[]): number {
   return vehicles;
 }
 
+/** Vehicles licensed at the newest snapshot (the first count column); SORN rows are off the road. */
+function licensedVehicles(licenceStatus: string, newest: string): number {
+  if (licenceStatus !== "Licensed") return 0;
+  return newest === "[c]" ? 1 : Number(newest) || 0;
+}
+
 function tokenPattern(token: string): RegExp {
   return new RegExp(`(?:^|\\s)${token.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/ /g, "\\s+")}(?:\\s|$)`);
 }
@@ -142,6 +150,7 @@ async function readSourceFile(
   entries: Map<string, RawEntry>,
   derivatives: { derivative: BodyDerivative; pattern: RegExp }[] = [],
   derivativeCounts: DerivativeCounts = new Map(),
+  volume?: VolumeCounter,
 ): Promise<number> {
   const input = readline.createInterface({
     input: fs.createReadStream(filePath),
@@ -163,7 +172,7 @@ async function readSourceFile(
       throw new Error(`${filePath}:${lineNumber} has ${values.length} columns; expected ${header.length}`);
     }
 
-    const [bodyType, makeName, genericModel, modelDescription, yearFirstUsed, yearManufacture] = values;
+    const [bodyType, makeName, genericModel, modelDescription, yearFirstUsed, yearManufacture, licenceStatus] = values;
     const vehicleType = BODY_TYPE_MAP.get(bodyType);
     if (!vehicleType || !isUsefulName(makeName) || !isUsefulName(genericModel)) continue;
     if (!values.slice(7).some(hasVehicleCount)) continue;
@@ -179,6 +188,8 @@ async function readSourceFile(
     const normalizedMake = normalizeName(makeName);
     const normalizedModel = modelNameWithoutMake(makeName, genericModel);
     if (!isUsefulName(normalizedModel)) continue;
+    const licensed = volume ? licensedVehicles(licenceStatus, values[7]) : 0;
+    volume?.add(normalizedMake, normalizedModel, vehicleType.id, licensed);
 
     if (vehicleType.id === 2) {
       const description = normalizeName(modelDescription ?? "");
@@ -191,6 +202,7 @@ async function readSourceFile(
         observed.vehicles += rowVehicles(values.slice(7));
         observed.descriptions += 1;
         byYear.set(year, observed);
+        volume?.add(derivative.make, derivative.model, 2, licensed);
       }
     }
 
@@ -213,12 +225,13 @@ export async function buildSourceCatalog(
   inputPaths: string[],
   bodyDerivatives: BodyDerivative[] = [],
   observations: DerivativeObservation[] = [],
+  volume?: VolumeCounter,
 ): Promise<SourceCatalog> {
   const entries = new Map<string, RawEntry>();
   const derivatives = bodyDerivatives.map((derivative) => ({ derivative, pattern: tokenPattern(derivative.modelToken) }));
   const derivativeCounts: DerivativeCounts = new Map();
   for (const inputPath of inputPaths) {
-    const added = await readSourceFile(inputPath, entries, derivatives, derivativeCounts);
+    const added = await readSourceFile(inputPath, entries, derivatives, derivativeCounts, volume);
     console.log(`Read ${path.basename(inputPath)}: ${added.toLocaleString()} unique entries added`);
   }
 
@@ -303,22 +316,24 @@ export async function buildSourceCatalog(
   };
 }
 
-function parseArguments(): { inputPaths: string[]; outPath: string; prune: boolean } {
+function parseArguments(): { inputPaths: string[]; outPath: string; prune: boolean; volumeOnly: boolean } {
   const args = process.argv.slice(2);
   const inputPaths: string[] = [];
   let outPath = DEFAULT_OUT_PATH;
   let prune = false;
+  let volumeOnly = false;
   for (let index = 0; index < args.length; index++) {
     if (args[index] === "--input") inputPaths.push(path.resolve(args[++index]));
     else if (args[index] === "--out") outPath = path.resolve(args[++index]);
     else if (args[index] === "--prune") prune = true;
+    else if (args[index] === "--volume-only") volumeOnly = true;
     else throw new Error(`Unknown argument: ${args[index]}`);
   }
-  return { inputPaths, outPath, prune };
+  return { inputPaths, outPath, prune, volumeOnly };
 }
 
 async function main(): Promise<void> {
-  const { inputPaths, outPath, prune } = parseArguments();
+  const { inputPaths, outPath, prune, volumeOnly } = parseArguments();
   let temporaryDirectory: string | undefined;
   let sources = inputPaths;
 
@@ -334,11 +349,21 @@ async function main(): Promise<void> {
     }
 
     const observations: DerivativeObservation[] = [];
-    const catalog = writeSnapshot(
-      outPath,
-      await buildSourceCatalog(sources, loadBodyDerivatives(), observations),
-      prune,
+    const volume = new VolumeCounter();
+    const fresh = await buildSourceCatalog(sources, loadBodyDerivatives(), observations, volume);
+    writeRegisterVolume(
+      registerVolumePath(outPath),
+      {
+        sourceId: fresh.metadata.id,
+        sourceUrl: SOURCE_PAGE,
+        retrievedAt: fresh.metadata.retrievedAt,
+        basis: `Vehicles licensed in the United Kingdom at the newest snapshot of VEH0124, manufactured ${MIN_YEAR}–${MAX_YEAR}`,
+      },
+      volume,
+      fresh,
     );
+    if (volumeOnly) return;
+    const catalog = writeSnapshot(outPath, fresh, prune);
     fs.writeFileSync(OBSERVED_PATH, `${JSON.stringify({ source: SOURCE_PAGE, files: RAW_URLS, derivatives: observations }, null, 2)}\n`);
 
     const sizeMb = (fs.statSync(outPath).size / 1024 / 1024).toFixed(2);

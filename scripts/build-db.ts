@@ -6,6 +6,7 @@
 import fs from "fs";
 import path from "path";
 import { compareStrings, normalizeName, type SourceCatalog } from "./catalog-types";
+import { compilePopularity, loadRegisterVolumes } from "./register-volume";
 import { SOURCE_MARKETS } from "./source-markets";
 
 const SOURCES_DIRECTORY = path.join(__dirname, "..", "data", "sources");
@@ -107,6 +108,12 @@ interface CompactData {
    * `rows` are flat pairs of (index into `models`, index into `sets`), ordered by row.
    */
   reviewedMarkets: { sets: string[][]; rows: number[] };
+  /**
+   * Register volume as a bucket from 1 to 15 (scripts/register-volume.ts); absent means no register
+   * counted it. `models` are flat pairs of (index into `models` of the first row of a make, model
+   * name and vehicle type, bucket), ordered by row; `makes` are flat pairs of (index into `makes`, bucket).
+   */
+  popularity: { models: number[]; makes: number[] };
 }
 
 function loadSources(): SourceCatalog[] {
@@ -329,17 +336,41 @@ function compile(sources: SourceCatalog[]): CompactData {
     };
   });
 
+  const makes = [...makeByNormalizedName.values()]
+    .map((make) => ({ make_id: make.id, make_name: make.name }))
+    .sort((left, right) => compareStrings(left.make_name, right.make_name));
+
+  const popularity = compilePopularity(loadRegisterVolumes(), {
+    makeId: (_sourceId, makeName) => {
+      const normalized = normalizeName(makeName);
+      return makeByNormalizedName.get(MAKE_NAME_ALIASES.get(normalized) ?? normalized)?.id;
+    },
+  });
+  const modelPopularity: number[] = [];
+  const seenPopularityKeys = new Set<string>();
+  for (const [rowIndex, model] of workingModels.entries()) {
+    const key = `${model.makeId}\u0000${normalizeName(model.modelName)}\u0000${model.vehicleTypeId}`;
+    if (seenPopularityKeys.has(key)) continue;
+    seenPopularityKeys.add(key);
+    const bucket = popularity.models.get(key);
+    if (bucket) modelPopularity.push(rowIndex, bucket);
+  }
+  const makePopularity: number[] = [];
+  for (const [makeIndex, make] of makes.entries()) {
+    const bucket = popularity.makes.get(make.make_id);
+    if (bucket) makePopularity.push(makeIndex, bucket);
+  }
+
   return {
     sources: compiledSources,
     vehicleTypes: [...vehicleTypes]
       .sort(([left], [right]) => left - right)
       .map(([id, name]) => ({ vehicle_type_id: id, vehicle_type_name: name })),
-    makes: [...makeByNormalizedName.values()]
-      .map((make) => ({ make_id: make.id, make_name: make.name }))
-      .sort((left, right) => compareStrings(left.make_name, right.make_name)),
+    makes,
     modelNames,
     models,
     reviewedMarkets: { sets: marketSets, rows: marketRows },
+    popularity: { models: modelPopularity, makes: makePopularity },
   };
 }
 
@@ -392,6 +423,8 @@ interface CompactData {
   models: [number, number, number, number, number, number][];
   /** Markets of reviewed manufacturer rows: rows holds (index into models, index into sets) pairs. */
   reviewedMarkets: { sets: string[][]; rows: number[] };
+  /** Register volume buckets (1–15): models holds (index into models, bucket) pairs, makes (index into makes, bucket). */
+  popularity: { models: number[]; makes: number[] };
 }
 
 const data: CompactData = ${json};
@@ -423,6 +456,9 @@ function main(): void {
   console.log(`  Model entries: ${data.models.length.toLocaleString()}`);
   console.log(
     `  Reviewed rows with a market: ${(data.reviewedMarkets.rows.length / 2).toLocaleString()} (${data.reviewedMarkets.sets.length} market sets, ${JSON.stringify(data.reviewedMarkets).length.toLocaleString()} bytes)`,
+  );
+  console.log(
+    `  Popularity:    ${(data.popularity.models.length / 2).toLocaleString()} models, ${(data.popularity.makes.length / 2).toLocaleString()} makes (${JSON.stringify(data.popularity).length.toLocaleString()} bytes)`,
   );
   console.log(`  File size:     ${sizeMb} MB`);
 }
