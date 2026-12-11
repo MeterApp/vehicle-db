@@ -2690,10 +2690,28 @@
         "Nano"
       ],
       "evidenceIds": [
-        "cohort:4217729568:nano:2017:IN"
+        "cohort:4217729568:nano:2009:IN",
+        "cohort:4217729568:nano:2010:IN",
+        "cohort:4217729568:nano:2011:IN",
+        "cohort:4217729568:nano:2012:IN",
+        "cohort:4217729568:nano:2013:IN",
+        "cohort:4217729568:nano:2014:IN",
+        "cohort:4217729568:nano:2015:IN",
+        "cohort:4217729568:nano:2016:IN",
+        "cohort:4217729568:nano:2017:IN",
+        "cohort:4217729568:nano:2018:IN"
       ],
       "years": [
-        2017
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
       ],
       "markets": [
         "IN"
@@ -16400,6 +16418,96 @@
       "vehicleTypeId": 2,
       "evidenceIds": [
         "cohort:4217729568:nano:2017:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nano:catalog-year:IN",
+      "year": 2009,
+      "makeId": 4217729568,
+      "modelId": 3552880357,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:4217729568:nano:2009:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nano:catalog-year:IN",
+      "year": 2010,
+      "makeId": 4217729568,
+      "modelId": 3552880357,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:4217729568:nano:2010:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nano:catalog-year:IN",
+      "year": 2011,
+      "makeId": 4217729568,
+      "modelId": 3552880357,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:4217729568:nano:2011:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nano:catalog-year:IN",
+      "year": 2012,
+      "makeId": 4217729568,
+      "modelId": 3552880357,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:4217729568:nano:2012:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nano:catalog-year:IN",
+      "year": 2013,
+      "makeId": 4217729568,
+      "modelId": 3552880357,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:4217729568:nano:2013:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nano:catalog-year:IN",
+      "year": 2014,
+      "makeId": 4217729568,
+      "modelId": 3552880357,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:4217729568:nano:2014:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nano:catalog-year:IN",
+      "year": 2015,
+      "makeId": 4217729568,
+      "modelId": 3552880357,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:4217729568:nano:2015:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nano:catalog-year:IN",
+      "year": 2016,
+      "makeId": 4217729568,
+      "modelId": 3552880357,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:4217729568:nano:2016:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nano:catalog-year:IN",
+      "year": 2018,
+      "makeId": 4217729568,
+      "modelId": 3552880357,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:4217729568:nano:2018:IN"
       ]
     },
     {
@@ -37013,6 +37121,69 @@
       "url": "https://cv.tatamotors.com/assets/cv/files/investors/2023/10/014.pdf",
       "retrievedAt": "2026-10-13",
       "note": "Manufacturer October 2017 domestic production/sales table explicitly names Nano with nonzero production/sales. Calendar sales year only; year, GenX and transmission/body variant must be supplied for visual selection."
+    },
+    {
+      "id": "cohort:4217729568:nano:2009:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tatamotors.com/wp-content/uploads/2023/10/ar-9-10.pdf",
+      "retrievedAt": "2026-12-11",
+      "note": "Tata Motors' Annual Report 2009-10 states the Nano was rolled out with deliveries from July 2009. Calendar catalog year in that market only, not factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-11."
+    },
+    {
+      "id": "cohort:4217729568:nano:2010:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://web.archive.org/web/20100105203349/http://www.tatanano.com:80/tatamotors/",
+      "retrievedAt": "2026-12-11",
+      "note": "Tata Motors' official Nano site (tatanano.com) with price list, dealer or booking links, showing it on sale. Internet Archive capture 2010-01-05. Calendar catalog year in that market only, not factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-11."
+    },
+    {
+      "id": "cohort:4217729568:nano:2011:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://web.archive.org/web/20111128225613/http://www.tatanano.com:80/tatamotors/home.htm",
+      "retrievedAt": "2026-12-11",
+      "note": "Tata Motors' official Nano site (tatanano.com) with price list, dealer or booking links, showing it on sale. Internet Archive capture 2011-11-28. Calendar catalog year in that market only, not factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-11."
+    },
+    {
+      "id": "cohort:4217729568:nano:2012:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://web.archive.org/web/20120819214014/http://www.tatanano.com:80/price_list.php",
+      "retrievedAt": "2026-12-11",
+      "note": "Tata Motors' official Nano site (tatanano.com) with price list, dealer or booking links, showing it on sale. Internet Archive capture 2012-08-19. Calendar catalog year in that market only, not factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-11."
+    },
+    {
+      "id": "cohort:4217729568:nano:2013:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://web.archive.org/web/20130106163547/http://www.tatanano.com:80/price_list.php",
+      "retrievedAt": "2026-12-11",
+      "note": "Tata Motors' official Nano site (tatanano.com) with price list, dealer or booking links, showing it on sale. Internet Archive capture 2013-01-06. Calendar catalog year in that market only, not factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-11."
+    },
+    {
+      "id": "cohort:4217729568:nano:2014:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://web.archive.org/web/20140113151552/http://www.tatanano.com:80/",
+      "retrievedAt": "2026-12-11",
+      "note": "Tata Motors' official Nano site (tatanano.com) with price list, dealer or booking links, showing it on sale. Internet Archive capture 2014-01-13. Calendar catalog year in that market only, not factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-11."
+    },
+    {
+      "id": "cohort:4217729568:nano:2015:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://web.archive.org/web/20150102203425/http://www.tatanano.com:80/",
+      "retrievedAt": "2026-12-11",
+      "note": "Tata Motors' official Nano site (tatanano.com) with price list, dealer or booking links, showing it on sale. Internet Archive capture 2015-01-02. Calendar catalog year in that market only, not factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-11."
+    },
+    {
+      "id": "cohort:4217729568:nano:2016:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://web.archive.org/web/20160112091010/http://www.tatanano.com:80/current-offers.php",
+      "retrievedAt": "2026-12-11",
+      "note": "Tata Motors' official Nano site (tatanano.com) with price list, dealer or booking links, showing it on sale. Internet Archive capture 2016-01-12. Calendar catalog year in that market only, not factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-11."
+    },
+    {
+      "id": "cohort:4217729568:nano:2018:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tatamotors.com/wp-content/uploads/2023/10/lodr-04jul18.pdf",
+      "retrievedAt": "2026-12-11",
+      "note": "Tata Motors' stock-exchange filing of 4 July 2018 reports positive Nano domestic sales in June 2018. Calendar catalog year in that market only, not factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-11."
     },
     {
       "id": "cohort:474:activa-6g:2020:IN",
