@@ -7010,5 +7010,57 @@
       "MIRA",
       "Mira e:S"
     ]
+  },
+  {
+    "query": "1995 BMW M3 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M3",
+      "M3 CABRIO",
+      "M3 GT COUPE",
+      "M3 CSL"
+    ]
+  },
+  {
+    "query": "2003 BMW M3 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M3",
+      "M3 CABRIO",
+      "M3 GT COUPE",
+      "M3 CSL"
+    ]
+  },
+  {
+    "query": "2003 BMW M3 Cabrio",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M3",
+      "M3 COUPE"
+    ]
+  },
+  {
+    "query": "2003 BMW M3",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M3 COUPE",
+      "M3 CABRIO"
+    ]
   }
 ]

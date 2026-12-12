@@ -17,6 +17,15 @@ import { writeEuropeanEvidence } from "./source-evidence";
  *   npx tsx scripts/import-rdw-nl.ts --input rows.json      # rebuild offline
  *   npx tsx scripts/import-rdw-nl.ts --prune                # drop entries the register no longer lists
  *   npx tsx scripts/import-rdw-nl.ts --volume-only          # rewrite only the register volume evidence
+ *   npx tsx scripts/import-rdw-nl.ts --derivatives-only     # add only the reviewed body derivatives
+ *   npx tsx scripts/import-rdw-nl.ts --body-raw-out body.json / --body-input body.json
+ *
+ * Body derivatives such as "M3 COUPE" are added only through the reviewed
+ * mappings in data/evidence/rdw-nl-body-derivatives.json: passenger cars of a
+ * reviewed commercial name registered with the reviewed body (inrichting) count
+ * towards the derivative for their year of first admission, and a year inside
+ * the reviewed years is kept once it reaches minVehicles. The observed years and
+ * counts are written to data/evidence/rdw-nl-body-derivatives-observed.json.
  *
  * Set RDW_APP_TOKEN to raise the anonymous Socrata rate limit if needed.
  */
@@ -45,6 +54,9 @@ const DEFAULT_OUT_PATH = path.join(__dirname, "..", "data", "sources", "rdw-nl.j
 const DEFAULT_START_YEAR = 1990;
 const DEFAULT_MIN_COUNT = 3;
 const PAGE_SIZE = 50_000;
+const DERIVATIVES_PATH = path.join(__dirname, "..", "data", "evidence", "rdw-nl-body-derivatives.json");
+const OBSERVED_PATH = path.join(__dirname, "..", "data", "evidence", "rdw-nl-body-derivatives-observed.json");
+const PASSENGER_CAR = "Personenauto";
 
 /** RDW vehicle kind (voertuigsoort) to catalog vehicle type. */
 const VEHICLE_TYPE_MAP = new Map<string, { id: number; name: string }>([
@@ -75,6 +87,124 @@ interface RawEntry {
   count: number;
 }
 
+/** A reviewed body derivative read from the RDW body (inrichting) of a commercial name. */
+export interface RdwBodyDerivative {
+  /** Catalog make, after normalizeMakeName. */
+  make: string;
+  /** RDW merk value queried for the body rows. */
+  registerMake: string;
+  /** Commercial names (after normalizeModelName) whose registrations count. */
+  commercialNames: string[];
+  /** RDW inrichting value, e.g. "coupe". */
+  inrichting: string;
+  /** Catalog model name, e.g. "M3 COUPE". */
+  model: string;
+  bodyStyle: string;
+  /** Years of first admission in which the maker's designation applies. */
+  years: { from: number; to: number };
+  minVehicles: number;
+  note?: string;
+}
+
+/** Passenger cars of one make and body, grouped by commercial name and year of first admission. */
+export interface RdwBodyRow {
+  year: number;
+  merk: string | null;
+  handelsbenaming: string | null;
+  inrichting: string | null;
+  n: number | string;
+}
+
+export interface RdwDerivativeObservation {
+  make: string;
+  model: string;
+  inrichting: string;
+  years: { year: number; vehicles: number; commercialNames: number }[];
+}
+
+export function loadBodyDerivatives(filePath = DERIVATIVES_PATH): RdwBodyDerivative[] {
+  const reviewed = JSON.parse(fs.readFileSync(filePath, "utf8")) as { derivatives: RdwBodyDerivative[] };
+  return reviewed.derivatives;
+}
+
+function soqlString(value: string): string {
+  return `'${value.replace(/'/g, "''")}'`;
+}
+
+/** Fetches passenger-car counts per commercial name and year for each reviewed make and body. */
+export async function fetchBodyRows(derivatives: RdwBodyDerivative[]): Promise<RdwBodyRow[]> {
+  const rows: RdwBodyRow[] = [];
+  const groups = new Map<string, RdwBodyDerivative>();
+  for (const derivative of derivatives) groups.set(`${derivative.registerMake}\u0000${derivative.inrichting}`, derivative);
+  for (const { registerMake, inrichting } of groups.values()) {
+    for (let offset = 0; ; offset += PAGE_SIZE) {
+      const url = new URL(RESOURCE_URL);
+      url.searchParams.set("$select", "handelsbenaming,date_extract_y(datum_eerste_toelating_dt) as y,count(*) as n");
+      url.searchParams.set(
+        "$where",
+        `merk = ${soqlString(registerMake)} AND voertuigsoort = ${soqlString(PASSENGER_CAR)} AND inrichting = ${soqlString(inrichting)}`,
+      );
+      url.searchParams.set("$group", "handelsbenaming,y");
+      url.searchParams.set("$order", "y,handelsbenaming");
+      url.searchParams.set("$limit", String(PAGE_SIZE));
+      url.searchParams.set("$offset", String(offset));
+      const page = (await fetchJson(url)) as { handelsbenaming?: string; y?: string; n: string }[];
+      for (const row of page) {
+        rows.push({ year: Number(row.y), merk: registerMake, handelsbenaming: row.handelsbenaming ?? null, inrichting, n: row.n });
+      }
+      if (page.length < PAGE_SIZE) break;
+    }
+    console.log(`${registerMake} ${inrichting}: ${rows.length.toLocaleString()} grouped body rows so far`);
+  }
+  return rows;
+}
+
+/** Years each reviewed derivative is published in, with the register counts behind them. */
+export function observeBodyDerivatives(
+  rows: RdwBodyRow[],
+  derivatives: RdwBodyDerivative[],
+  volume?: VolumeCounter,
+): RdwDerivativeObservation[] {
+  return derivatives.map((derivative) => {
+    const names = new Set(derivative.commercialNames.map((name) => spellingKey(name)));
+    const byYear = new Map<number, { vehicles: number; names: Set<string> }>();
+    for (const row of rows) {
+      const year = Number(row.year);
+      if (!Number.isInteger(year) || year < derivative.years.from || year > derivative.years.to) continue;
+      if ((row.inrichting ?? "").toLowerCase() !== derivative.inrichting.toLowerCase()) continue;
+      const make = normalizeMakeName(row.merk);
+      if (make !== derivative.make) continue;
+      const model = normalizeModelName(row.handelsbenaming, make);
+      if (!model || !names.has(spellingKey(model))) continue;
+      const count = Number(row.n) || 0;
+      const observed = byYear.get(year) ?? { vehicles: 0, names: new Set<string>() };
+      observed.vehicles += count;
+      observed.names.add(model);
+      byYear.set(year, observed);
+      // Rows already named as the derivative are counted by the base import.
+      if (spellingKey(model) !== spellingKey(derivative.model)) volume?.add(derivative.make, derivative.model, 2, count);
+    }
+    const years = [...byYear.entries()]
+      .filter(([, observed]) => observed.vehicles >= derivative.minVehicles)
+      .sort(([left], [right]) => left - right)
+      .map(([year, observed]) => ({ year, vehicles: observed.vehicles, commercialNames: observed.names.size }));
+    return { make: derivative.make, model: derivative.model, inrichting: derivative.inrichting, years };
+  });
+}
+
+async function fetchJson(url: URL): Promise<unknown> {
+  const headers: Record<string, string> = { "User-Agent": "MeterApp-vehicle-db-source-refresh" };
+  if (process.env.RDW_APP_TOKEN) headers["X-App-Token"] = process.env.RDW_APP_TOKEN;
+  for (let attempt = 1; ; attempt++) {
+    const response = await fetch(url, { headers });
+    if (response.ok) return response.json();
+    if (attempt >= 3 || (response.status < 500 && response.status !== 429)) {
+      throw new Error(`HTTP ${response.status} while requesting ${url}`);
+    }
+    await new Promise((resolve) => setTimeout(resolve, 2_000 * attempt));
+  }
+}
+
 async function fetchPage(year: number, offset: number, enriched = false): Promise<RdwRow[]> {
   const kinds = [...VEHICLE_TYPE_MAP.keys()].map((kind) => `"${kind}"`).join(",");
   const url = new URL(RESOURCE_URL);
@@ -89,20 +219,8 @@ async function fetchPage(year: number, offset: number, enriched = false): Promis
   url.searchParams.set("$limit", String(PAGE_SIZE));
   url.searchParams.set("$offset", String(offset));
 
-  const headers: Record<string, string> = { "User-Agent": "MeterApp-vehicle-db-source-refresh" };
-  if (process.env.RDW_APP_TOKEN) headers["X-App-Token"] = process.env.RDW_APP_TOKEN;
-
-  for (let attempt = 1; ; attempt++) {
-    const response = await fetch(url, { headers });
-    if (response.ok) {
-      const rows = (await response.json()) as Omit<RdwRow, "year">[];
-      return rows.map((row) => ({ ...row, year }));
-    }
-    if (attempt >= 3 || (response.status < 500 && response.status !== 429)) {
-      throw new Error(`HTTP ${response.status} while requesting ${url}`);
-    }
-    await new Promise((resolve) => setTimeout(resolve, 2_000 * attempt));
-  }
+  const rows = (await fetchJson(url)) as Omit<RdwRow, "year">[];
+  return rows.map((row) => ({ ...row, year }));
 }
 
 export async function fetchRows(startYear: number, endYear: number, enriched = false): Promise<RdwRow[]> {
@@ -122,7 +240,13 @@ export async function fetchRows(startYear: number, endYear: number, enriched = f
 
 export function buildSourceCatalog(
   rows: RdwRow[],
-  options: { minCount?: number; retrievedAt?: string; volume?: VolumeCounter } = {},
+  options: {
+    minCount?: number;
+    retrievedAt?: string;
+    volume?: VolumeCounter;
+    /** Reviewed body derivative years (observeBodyDerivatives) to publish beside the register rows. */
+    derivatives?: RdwDerivativeObservation[];
+  } = {},
 ): SourceCatalog {
   const minCount = options.minCount ?? DEFAULT_MIN_COUNT;
   const retrievedAt = options.retrievedAt ?? new Date().toISOString().slice(0, 10);
@@ -171,6 +295,16 @@ export function buildSourceCatalog(
   }
 
   const kept = [...entries.values()].filter((entry) => entry.count >= minCount);
+  const keptKeys = new Set(kept.map((entry) => [entry.year, entry.makeName, entry.modelName, entry.vehicleTypeId].join("\u0000")));
+  for (const observation of options.derivatives ?? []) {
+    for (const { year } of observation.years) {
+      const key = [year, observation.make, observation.model, 2].join("\u0000");
+      if (keptKeys.has(key)) continue;
+      keptKeys.add(key);
+      // Counted towards the volume by observeBodyDerivatives, not here.
+      kept.push({ year, makeName: observation.make, modelName: observation.model, vehicleTypeId: 2, count: 0 });
+    }
+  }
   for (const entry of kept) options.volume?.add(entry.makeName, entry.modelName, entry.vehicleTypeId, entry.count);
   const makeNames = [...new Set(kept.map((entry) => entry.makeName))].sort(compareStrings);
   const modelNames = [...new Set(kept.map((entry) => entry.modelName))].sort(compareStrings);
@@ -234,6 +368,9 @@ export function buildSourceCatalog(
 }
 
 function parseArguments(): {
+  bodyInputPath?: string;
+  bodyRawOutPath?: string;
+  derivativesOnly: boolean;
   evidenceOutPath?: string;
   inputPath?: string;
   rawOutPath?: string;
@@ -245,6 +382,9 @@ function parseArguments(): {
   volumeOnly: boolean;
 } {
   const args = process.argv.slice(2);
+  let bodyInputPath: string | undefined;
+  let bodyRawOutPath: string | undefined;
+  let derivativesOnly = false;
   let evidenceOutPath: string | undefined;
   let inputPath: string | undefined;
   let rawOutPath: string | undefined;
@@ -256,7 +396,10 @@ function parseArguments(): {
   let volumeOnly = false;
 
   for (let index = 0; index < args.length; index++) {
-    if (args[index] === "--evidence-out") evidenceOutPath = path.resolve(args[++index]);
+    if (args[index] === "--body-input") bodyInputPath = path.resolve(args[++index]);
+    else if (args[index] === "--body-raw-out") bodyRawOutPath = path.resolve(args[++index]);
+    else if (args[index] === "--derivatives-only") derivativesOnly = true;
+    else if (args[index] === "--evidence-out") evidenceOutPath = path.resolve(args[++index]);
     else if (args[index] === "--input") inputPath = path.resolve(args[++index]);
     else if (args[index] === "--raw-out") rawOutPath = path.resolve(args[++index]);
     else if (args[index] === "--out") outPath = path.resolve(args[++index]);
@@ -274,12 +417,88 @@ function parseArguments(): {
   if (!Number.isInteger(minCount) || minCount < 1) {
     throw new Error(`Invalid minimum count: ${minCount}`);
   }
-  return { evidenceOutPath, inputPath, rawOutPath, outPath, startYear, endYear, minCount, prune, volumeOnly };
+  if (derivativesOnly && (prune || volumeOnly || inputPath)) {
+    throw new Error("--derivatives-only adds the reviewed body derivatives to the current snapshot; it cannot be combined with --prune, --volume-only or --input");
+  }
+  return {
+    bodyInputPath,
+    bodyRawOutPath,
+    derivativesOnly,
+    evidenceOutPath,
+    inputPath,
+    rawOutPath,
+    outPath,
+    startYear,
+    endYear,
+    minCount,
+    prune,
+    volumeOnly,
+  };
+}
+
+async function readBodyRows(
+  derivatives: RdwBodyDerivative[],
+  bodyInputPath: string | undefined,
+  bodyRawOutPath: string | undefined,
+  startYear: number,
+  endYear: number,
+): Promise<RdwBodyRow[]> {
+  const rows = bodyInputPath
+    ? (JSON.parse(fs.readFileSync(bodyInputPath, "utf8")) as RdwBodyRow[])
+    : await fetchBodyRows(derivatives);
+  if (bodyRawOutPath) {
+    fs.mkdirSync(path.dirname(bodyRawOutPath), { recursive: true });
+    fs.writeFileSync(bodyRawOutPath, JSON.stringify(rows));
+  }
+  // The same year window as the register rows.
+  return rows.filter((row) => Number(row.year) >= startYear && Number(row.year) <= endYear);
+}
+
+function writeObservations(observations: RdwDerivativeObservation[]): void {
+  fs.writeFileSync(
+    OBSERVED_PATH,
+    `${JSON.stringify({ source: SOURCE_PAGE, yearBasis: "registration-year", derivatives: observations }, null, 2)}\n`,
+  );
 }
 
 async function main(): Promise<void> {
-  const { evidenceOutPath, inputPath, rawOutPath, outPath, startYear, endYear, minCount, prune, volumeOnly } =
-    parseArguments();
+  const {
+    bodyInputPath,
+    bodyRawOutPath,
+    derivativesOnly,
+    evidenceOutPath,
+    inputPath,
+    rawOutPath,
+    outPath,
+    startYear,
+    endYear,
+    minCount,
+    prune,
+    volumeOnly,
+  } = parseArguments();
+  const bodyDerivatives = loadBodyDerivatives();
+
+  if (derivativesOnly) {
+    // Adds only the reviewed derivative rows; every other published row and the register volume stay as they are.
+    const observations = observeBodyDerivatives(
+      await readBodyRows(bodyDerivatives, bodyInputPath, bodyRawOutPath, startYear, endYear),
+      bodyDerivatives,
+    );
+    const previous = JSON.parse(fs.readFileSync(outPath, "utf8")) as SourceCatalog;
+    const fresh = buildSourceCatalog([], {
+      minCount,
+      retrievedAt: previous.metadata.retrievedAt,
+      derivatives: observations,
+    });
+    const catalog = writeSnapshot(outPath, fresh, false);
+    writeObservations(observations);
+    for (const observation of observations) {
+      console.log(`${observation.make} ${observation.model}: ${observation.years.map((entry) => entry.year).join(", ") || "no year"}`);
+    }
+    console.log(`Model entries: ${catalog.models.length.toLocaleString()} (${outPath})`);
+    return;
+  }
+
   const rows = inputPath
     ? (JSON.parse(fs.readFileSync(inputPath, "utf8")) as RdwRow[])
     : await fetchRows(startYear, endYear, !!evidenceOutPath);
@@ -290,7 +509,12 @@ async function main(): Promise<void> {
   }
 
   const volume = new VolumeCounter();
-  const fresh = buildSourceCatalog(rows, { minCount, volume });
+  const observations = observeBodyDerivatives(
+    await readBodyRows(bodyDerivatives, bodyInputPath, bodyRawOutPath, startYear, endYear),
+    bodyDerivatives,
+    volume,
+  );
+  const fresh = buildSourceCatalog(rows, { minCount, volume, derivatives: observations });
   writeRegisterVolume(
     registerVolumePath(outPath),
     {
@@ -303,6 +527,7 @@ async function main(): Promise<void> {
   );
   if (volumeOnly) return;
   const catalog = writeSnapshot(outPath, fresh, prune);
+  writeObservations(observations);
 
   const sizeMb = (fs.statSync(outPath).size / 1024 / 1024).toFixed(2);
   console.log("\nDone!");
