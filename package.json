@@ -1,6 +1,6 @@
 {
   "name": "@meterapp/vehicle-db",
-  "version": "2.141.0",
+  "version": "2.142.0",
   "description": "Offline international database of car, motorcycle, truck and bus makes, models and years (1990-2027, plus individually reviewed earlier vehicles) for vehicle pickers, autocomplete and validation, with transparent car images for every entry through carimage.dev",
   "repository": {
     "type": "git",
@@ -43,6 +43,11 @@
       "types": "./dist/markets.d.ts",
       "require": "./dist/markets.js",
       "default": "./dist/markets.js"
+    },
+    "./labels": {
+      "types": "./dist/labels.d.ts",
+      "require": "./dist/labels.js",
+      "default": "./dist/labels.js"
     }
   },
   "typesVersions": {
@@ -61,6 +66,9 @@
       ],
       "markets": [
         "dist/markets.d.ts"
+      ],
+      "labels": [
+        "dist/labels.d.ts"
       ]
     }
   },
@@ -71,7 +79,7 @@
   ],
   "scripts": {
     "build:db": "pnpm run build:data",
-    "build:data": "tsx scripts/build-db.ts && tsx scripts/build-identities.ts && tsx scripts/market-lines.ts build",
+    "build:data": "tsx scripts/build-db.ts && tsx scripts/build-identities.ts && tsx scripts/market-lines.ts build && tsx scripts/build-model-labels.ts",
     "refresh:nhtsa": "tsx scripts/import-nhtsa.ts",
     "refresh:uk-dft": "tsx scripts/import-uk-dft.ts",
     "refresh:nzta-asia-pacific": "tsx scripts/import-nzta-asia-pacific.ts",

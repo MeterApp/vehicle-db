@@ -239,6 +239,30 @@ An allow is recorded only when the manufacturer's own material shows the two as 
 
 Raw configuration and homologation evidence stays in build-time sidecars under `data/evidence/`, outside the npm bundle. See [the implementation plan](docs/catalog-update-plan.md) and [source investigation](docs/source-investigation.md).
 
+## What a model label describes
+
+A register can list a family such as Benelli LEONCINO alongside more specific
+catalog models. To find evidence for one selection, pass its IDs and year to
+the optional `@meterapp/vehicle-db/labels` entry point.
+
+```typescript
+import { getModelLabelEvidence } from "@meterapp/vehicle-db/labels";
+
+getModelLabelEvidence({ makeId: 2741930987, modelId: 1057428879, year: 2024, vehicleTypeId: 1 });
+// [{ sourceId: "uk-dft-vehicle-licensing", kind: "model-family" }]
+```
+
+The UK register records multiple distinct model codes under this generic label
+in 2024. A caller can ask for the specific model before selecting a variant.
+Other sources can describe the same selection differently. Pass `sourceId`
+to check only that register. A result of `[]` means no evidence is recorded.
+
+The first set covers selected UK `model-family` observations and vPIC labels
+classified as `make-only`, `vehicle-class`, `body-style`, `incomplete-vehicle`
+or `other-make-prefix` (a model label that starts with another brand).
+These describe source wording. They do not establish visual
+equivalence, imply that a vehicle was sold or change search or resolution.
+
 ## Appearance packages
 
 An appearance package is a factory option that keeps a vehicle's body but changes what its outside looks like (Lexus F SPORT, BMW M Sport, Hyundai N Line). A picture of the base car is not a picture of the package. `@meterapp/vehicle-db/packages` lists the packages offered on a catalog vehicle, so a consumer can ask by the row it already holds:

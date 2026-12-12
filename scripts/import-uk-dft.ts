@@ -16,6 +16,7 @@
  *   npx tsx scripts/import-uk-dft.ts
  *   npx tsx scripts/import-uk-dft.ts --input data.csv [--input data-2.csv]
  *   npx tsx scripts/import-uk-dft.ts --prune   # drop entries the files no longer list
+ *   npx tsx scripts/import-uk-dft.ts --families-only   # rewrite only model family observations
  *   npx tsx scripts/import-uk-dft.ts --volume-only   # rewrite only the register volume evidence
  */
 import fs from "fs";
@@ -33,6 +34,7 @@ import {
   writeSnapshot,
   type SourceCatalog,
 } from "./catalog-types";
+import { FamilyObservations } from "./uk-model-families";
 import { registerVolumePath, VolumeCounter, writeRegisterVolume } from "./register-volume";
 
 export { parseCsvLine } from "./catalog-types";
@@ -151,6 +153,7 @@ async function readSourceFile(
   derivatives: { derivative: BodyDerivative; pattern: RegExp }[] = [],
   derivativeCounts: DerivativeCounts = new Map(),
   volume?: VolumeCounter,
+  families?: FamilyObservations,
 ): Promise<number> {
   const input = readline.createInterface({
     input: fs.createReadStream(filePath),
@@ -188,6 +191,7 @@ async function readSourceFile(
     const normalizedMake = normalizeName(makeName);
     const normalizedModel = modelNameWithoutMake(makeName, genericModel);
     if (!isUsefulName(normalizedModel)) continue;
+    families?.observe(normalizedMake, normalizedModel, vehicleType.id, year, modelDescription ?? "");
     const licensed = volume ? licensedVehicles(licenceStatus, values[7]) : 0;
     volume?.add(normalizedMake, normalizedModel, vehicleType.id, licensed);
 
@@ -226,12 +230,13 @@ export async function buildSourceCatalog(
   bodyDerivatives: BodyDerivative[] = [],
   observations: DerivativeObservation[] = [],
   volume?: VolumeCounter,
+  families?: FamilyObservations,
 ): Promise<SourceCatalog> {
   const entries = new Map<string, RawEntry>();
   const derivatives = bodyDerivatives.map((derivative) => ({ derivative, pattern: tokenPattern(derivative.modelToken) }));
   const derivativeCounts: DerivativeCounts = new Map();
   for (const inputPath of inputPaths) {
-    const added = await readSourceFile(inputPath, entries, derivatives, derivativeCounts, volume);
+    const added = await readSourceFile(inputPath, entries, derivatives, derivativeCounts, volume, families);
     console.log(`Read ${path.basename(inputPath)}: ${added.toLocaleString()} unique entries added`);
   }
 
@@ -316,24 +321,28 @@ export async function buildSourceCatalog(
   };
 }
 
-function parseArguments(): { inputPaths: string[]; outPath: string; prune: boolean; volumeOnly: boolean } {
+function parseArguments(): { inputPaths: string[]; outPath: string; prune: boolean; volumeOnly: boolean; familiesOnly: boolean } {
   const args = process.argv.slice(2);
   const inputPaths: string[] = [];
   let outPath = DEFAULT_OUT_PATH;
   let prune = false;
   let volumeOnly = false;
+  let familiesOnly = false;
   for (let index = 0; index < args.length; index++) {
     if (args[index] === "--input") inputPaths.push(path.resolve(args[++index]));
     else if (args[index] === "--out") outPath = path.resolve(args[++index]);
     else if (args[index] === "--prune") prune = true;
+    else if (args[index] === "--families-only") familiesOnly = true;
     else if (args[index] === "--volume-only") volumeOnly = true;
     else throw new Error(`Unknown argument: ${args[index]}`);
   }
-  return { inputPaths, outPath, prune, volumeOnly };
+  if (volumeOnly && familiesOnly) throw new Error("Choose a single evidence refresh");
+  if (familiesOnly && inputPaths.length) throw new Error("Family observations require the published VEH0124 files");
+  return { inputPaths, outPath, prune, volumeOnly, familiesOnly };
 }
 
 async function main(): Promise<void> {
-  const { inputPaths, outPath, prune, volumeOnly } = parseArguments();
+  const { inputPaths, outPath, prune, volumeOnly, familiesOnly } = parseArguments();
   let temporaryDirectory: string | undefined;
   let sources = inputPaths;
 
@@ -350,7 +359,18 @@ async function main(): Promise<void> {
 
     const observations: DerivativeObservation[] = [];
     const volume = new VolumeCounter();
-    const fresh = await buildSourceCatalog(sources, loadBodyDerivatives(), observations, volume);
+    const families = new FamilyObservations();
+    const fresh = await buildSourceCatalog(sources, loadBodyDerivatives(), observations, volume, families);
+    if (!inputPaths.length && !volumeOnly && (familiesOnly || outPath === DEFAULT_OUT_PATH)) {
+      const evidence = { sourceId: fresh.metadata.id, sourceUrl: SOURCE_PAGE, files: RAW_URLS,
+        retrievedAt: fresh.metadata.retrievedAt, license: fresh.metadata.license,
+        basis: "VEH0124 manufacture year with first use fallback. Distinct reviewed Model codes under one GenModel.",
+      };
+      const rows = families.families().map(row => "    " + JSON.stringify(row));
+      fs.writeFileSync(path.join(__dirname, "../data/evidence/uk-model-families.json"),
+        JSON.stringify(evidence, null, 2).slice(0, -2) + ',\n  "families": [\n' + rows.join(",\n") + "\n  ]\n}\n");
+    }
+    if (familiesOnly) return;
     writeRegisterVolume(
       registerVolumePath(outPath),
       {
