@@ -6763,5 +6763,115 @@
     "forbiddenModelNames": [
       "GV80 Coupe"
     ]
+  },
+  {
+    "query": "1989 Mitsubishi Minica",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Minicab",
+      "MINICAB",
+      "Minica Toppo",
+      "Toppo",
+      "TOPPO"
+    ]
+  },
+  {
+    "query": "1983 Mitsubishi Chariot",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chariot Grandis",
+      "CHARIOT GRANDIS"
+    ]
+  },
+  {
+    "query": "2008 Mitsubishi Toppo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Minica",
+      "MINICA",
+      "Toppo BJ"
+    ]
+  },
+  {
+    "query": "1992 Toyota Corolla Levin",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corolla",
+      "COROLLA",
+      "Sprinter Trueno",
+      "SPRINTER TRUENO",
+      "TRUENO"
+    ]
+  },
+  {
+    "query": "2000 Toyota Sprinter Trueno",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sprinter",
+      "SPRINTER",
+      "Corolla Levin",
+      "COROLLA LEVIN",
+      "LEVIN"
+    ]
+  },
+  {
+    "query": "1986 Ford Bronco II",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bronco",
+      "BRONCO",
+      "Bronco Sport"
+    ]
+  },
+  {
+    "query": "2016 Ford Motorhome Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Commercial Chassis",
+      "F-53",
+      "E-450",
+      "Transit"
+    ]
+  },
+  {
+    "query": "2014 Kia Forte Koup",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forte",
+      "FORTE",
+      "Forte5"
+    ]
   }
 ]
