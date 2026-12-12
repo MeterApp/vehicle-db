@@ -7062,5 +7062,218 @@
       "M3 COUPE",
       "M3 CABRIO"
     ]
+  },
+  {
+    "query": "1984 Toyota MR2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MR-S",
+      "MR2 Spyder",
+      "MR2 SPYDER"
+    ]
+  },
+  {
+    "query": "1989 Toyota MR2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MR-S",
+      "MR2 Spyder",
+      "MR2 SPYDER"
+    ]
+  },
+  {
+    "query": "2006 Toyota Brevis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Progres",
+      "PROGRES",
+      "Crown",
+      "CROWN"
+    ]
+  },
+  {
+    "query": "1993 Toyota Crown Majesta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Crown",
+      "CROWN",
+      "Crown Athlete",
+      "CROWN ATHLETE",
+      "Crown Royal",
+      "CROWN ROYAL"
+    ]
+  },
+  {
+    "query": "2011 Toyota Crown Majesta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Crown",
+      "CROWN",
+      "Crown Hybrid",
+      "CROWN HYBRID"
+    ]
+  },
+  {
+    "query": "1999 Toyota Corolla Spacio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corolla",
+      "COROLLA",
+      "Corolla Wagon",
+      "COROLLA WAGON",
+      "Corolla Fielder",
+      "COROLLA FIELDER"
+    ]
+  },
+  {
+    "query": "2005 Toyota Corolla Spacio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corolla",
+      "COROLLA",
+      "Corolla Fielder",
+      "COROLLA FIELDER"
+    ]
+  },
+  {
+    "query": "2003 Toyota Pronard",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Avalon",
+      "AVALON"
+    ]
+  },
+  {
+    "query": "1996 Toyota Mega Cruiser",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Land Cruiser",
+      "LAND CRUISER",
+      "Land Cruiser Prado",
+      "LAND CRUISER PRADO"
+    ]
+  },
+  {
+    "query": "2023 Honda N-WGN",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "N-BOX",
+      "N-ONE",
+      "N-VAN"
+    ]
+  },
+  {
+    "query": "2026 Honda N-WGN",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "N-BOX",
+      "N-ONE",
+      "N-VAN"
+    ]
+  },
+  {
+    "query": "2000 Honda Life",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Zest",
+      "ZEST",
+      "N-WGN"
+    ]
+  },
+  {
+    "query": "2012 Honda Life",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Zest",
+      "ZEST",
+      "N-WGN"
+    ]
+  },
+  {
+    "query": "1996 Honda Beat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S660"
+    ]
+  },
+  {
+    "query": "1980 Honda Prelude",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Accord",
+      "ACCORD"
+    ]
+  },
+  {
+    "query": "1989 Honda Prelude",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Accord",
+      "ACCORD"
+    ]
   }
 ]
