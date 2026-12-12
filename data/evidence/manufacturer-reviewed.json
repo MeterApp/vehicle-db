@@ -14670,6 +14670,17 @@
       "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=KIA&model=FORTE%20KOUP&modelYear=2015",
       "note": "NHTSA recall records filed by Kia list model year 2015 Kia Forte Koup (campaigns 20V750000). Model year as stated in the filings; the two-door coupe body of the Forte, not the Forte sedan or Forte5. Retrieved 2026-12-12.",
       "yearBasis": "model-year"
+    },
+    {
+      "year": 2019,
+      "makeId": 1356810415,
+      "make": "LUXGEN",
+      "model": "S5 GT",
+      "vehicleTypeId": 2,
+      "market": "TW",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20191206211827id_/https://www.luxgen-motor.com.tw/carModels/s5/",
+      "note": "LUXGEN Taiwan official site (www.luxgen-motor.com.tw), S5 model page, Internet Archive capture 2019-12-06: \"S5 GT/GT225 1.8 GT-經典款，售價69.9萬 1.8 GT-女王款，售價75.9萬 1.8 GT-智能款，售價76.9萬 1.8 GT225-AP賽道智能款，售價89.9萬\" and \"全新S5 GT正式上市\" (the S5 GT four-door sedan offered for sale in Taiwan). The capture of 2019-07-20 (https://web.archive.org/web/20190720133227id_/https://www.luxgen-motor.com.tw/carModels/s5/S5%20GT225) lists S5 GT and S5 GT225 with July 2019 purchase offers. S5 GT is the name Luxgen gives the facelifted S5 sedan; the S5 GT225 performance version is not added here. Calendar sales year in Taiwan (catalog year), not a factory model year. Retrieved 2026-12-12."
     }
   ],
   "catalogYearMetadata": {
