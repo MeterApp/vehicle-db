@@ -33,6 +33,12 @@ UK body derivatives (estates such as `3 SERIES TOURING`) come from the DVLA mode
 
 Netherlands body derivatives (`M3 COUPE`, `M3 CABRIO`) come from the RDW body (`inrichting`) of a commercial name through the reviewed mappings in `data/evidence/rdw-nl-body-derivatives.json`; `pnpm run refresh:rdw-nl --derivatives-only` adds only those rows to the snapshot and writes the observed years and vehicle counts to `data/evidence/rdw-nl-body-derivatives-observed.json`. Years are years of first admission in the Netherlands (registration years), recorded as observed. Map a body only when the model name is the manufacturer's own designation for that body of the nameplate, bound the mapping's `years` to the generations that carry that designation (RDW also records some earlier bodies as `coupe`), and leave out commercial names that are their own catalog models (`M3 GT COUPE`, `M3 CSL`). A year without enough registrations is not evidence the body was absent.
 
+For observations about what a register calls a model, see `data/evidence/vpic-model-labels.json` and `data/evidence/uk-model-families.json`.
+Review exact vPIC make and model wording against `data/sources/nhtsa.json`. The build binds each designation to the model years and types carrying that source.
+For UK families, review the model code patterns in `scripts/uk-model-families.ts` against VEH0124. Count distinct model codes within one make, GenModel, year and vehicle type. A trim or paint variation alone is insufficient.
+The regular UK download writes the observations, or use `pnpm run refresh:uk-dft --families-only` to regenerate just that evidence from the published files.
+Run `pnpm run build:data` to regenerate `src/label-data.ts`. Keep consumer decisions out of this dataset.
+
 Search popularity comes from register volume. The UK DfT, RDW, EEA, SENATRAN and Malaysia JPJ importers write the vehicles they count per make, model and vehicle type to `data/evidence/register-volume/<source>.json` on every refresh (`--volume-only` rewrites that file without touching the snapshot), and `pnpm run build:data` turns them into the 0–15 `popularity` bucket in `data/compact.json` (`scripts/register-volume.ts`). Never hand-edit a count or a bucket; a source without counts (vPIC, FuelEconomy.gov, manufacturer catalogs) contributes none, and no count from a consumer's usage belongs here.
 
 U.S. historical estate and convertible bodies (`CTS Wagon`, `9-5 SportCombi`, `230i Convertible`) come from exact FuelEconomy.gov model names through `data/evidence/fueleconomy-us-body-derivatives.json`. `pnpm run refresh:fueleconomy-us --derivatives-only --input vehicles.csv` merges only those mappings and records observed years and EPA record IDs in `data/evidence/fueleconomy-us-body-derivatives-observed.json`. Map an EPA name only when it carries the manufacturer's estate designation for that nameplate, or the `Convertible` body designation; names that also cover another body (Subaru `Impreza Wagon`, which later labels the 5-door hatchback) stay unmapped. Convertible entries are one-to-one with `bodyStyle: "Convertible"` (`230i Convertible`, `AMG C63 S Convertible`): each exact EPA convertible name is published under that same name, so drivetrain and performance suffixes stay distinct and no convertible year falls back to the coupe or sedan.
@@ -66,7 +72,7 @@ Broad historical Indian portfolios refresh with `pnpm run refresh:india-history`
    ```
 
    CI verifies that the generated catalog is deterministic
-   (`git diff --exit-code -- data/compact.json src/data.ts src/identity-data.ts`).
+   (`git diff --exit-code -- data/compact.json src/data.ts src/identity-data.ts src/market-data.ts src/label-data.ts`).
 
    Compare the rebuilt catalog with the previous release before publishing:
    preserve existing make/model IDs, including the first result for consumers

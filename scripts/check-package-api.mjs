@@ -19,18 +19,20 @@ try {
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
 import { getMakes, getModels } from "@meterapp/vehicle-db";
+import { getModelLabelEvidence } from "@meterapp/vehicle-db/labels";
 import { searchVehicles } from "@meterapp/vehicle-db/search";
 import { resolveVehicle, getVisualCompatibilityRules } from "@meterapp/vehicle-db/resolve";
 import { normalizeIdentityText, evaluateVisualCompatibility } from "@meterapp/vehicle-db/identity";
 import { getAppearancePackages } from "@meterapp/vehicle-db/packages";
 import { getRowMarkets, isOfferedIn, getMarketCoverage } from "@meterapp/vehicle-db/markets";
 const require = createRequire(import.meta.url);
-for (const subpath of ["", "/search", "/resolve", "/identity", "/packages", "/markets", "/package.json"]) assert.ok(Object.keys(require("@meterapp/vehicle-db" + subpath)).length);
+for (const subpath of ["", "/search", "/resolve", "/identity", "/packages", "/markets", "/labels", "/package.json"]) assert.ok(Object.keys(require("@meterapp/vehicle-db" + subpath)).length);
 assert.equal(require("@meterapp/vehicle-db/package.json").version, ${JSON.stringify(manifest.version)});
 globalThis.fetch = () => { throw new Error("Offline catalog must never use the network"); };
 const toyota = getMakes({ year: 2024 }).find(make => make.makeName.toLowerCase() === "toyota");
 assert.ok(toyota);
 assert.ok(getModels({ year: 2024, makeId: toyota.makeId }).some(model => model.modelName.toLowerCase() === "camry"));
+assert.deepEqual(getModelLabelEvidence({ makeId: 505, modelId: 2093, year: 2024, vehicleTypeId: 3 }), [{ sourceId: "nhtsa-vpic", kind: "incomplete-vehicle" }]);
 assert.ok(searchVehicles("2024 Toyota Camry").length);
 assert.equal(resolveVehicle("2024 Toyota Camry").status, "MATCHED");
 // The market of a reviewed row ships in the bundle; a register row has none.
@@ -62,6 +64,7 @@ assert.equal(resolveVehicle("2024 Tesla Cybertruck", { market: "AU" }).marketEvi
   run(process.execPath, [join(work, "consumer.mjs")]);
   const types = `
 import { getMakes, getModels, type Make } from "@meterapp/vehicle-db";
+import { getModelLabelEvidence } from "@meterapp/vehicle-db/labels";
 import { searchVehicles } from "@meterapp/vehicle-db/search";
 import { resolveVehicle, getVisualCompatibilityRules } from "@meterapp/vehicle-db/resolve";
 import { normalizeIdentityText, evaluateVisualCompatibility, type VisualCompatibility } from "@meterapp/vehicle-db/identity";
@@ -76,6 +79,7 @@ void parts;
 const rules: readonly VisualCompatibility[] = getVisualCompatibilityRules();
 void evaluateVisualCompatibility(rules, "a", "b", { year: 2024, market: "DE", yearBasis: "catalog-year" });
 const makes: Make[] = getMakes({year:2024});
+void getModelLabelEvidence({ makeId: 505, modelId: 2093, year: 2024, vehicleTypeId: 3 });
 void [makes, getModels({year:2024}), searchVehicles("2024 Toyota Camry"), resolveVehicle("2024 Toyota Camry"), normalizeIdentityText("Camry")];
 `;
   writeFileSync(join(work, "consumer.ts"), types);

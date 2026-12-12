@@ -2,6 +2,7 @@ import fs from "fs";
 import os from "os";
 import path from "path";
 import { afterEach, describe, expect, it } from "vitest";
+import { FamilyObservations } from "./uk-model-families";
 import { buildSourceCatalog, loadBodyDerivatives, parseCsvLine, type DerivativeObservation } from "./import-uk-dft";
 
 const temporaryDirectories: string[] = [];
@@ -24,6 +25,27 @@ describe("parseCsvLine", () => {
 });
 
 describe("buildSourceCatalog", () => {
+  it("requires distinct reviewed codes in one generic model, year and type", async () => {
+    const directory = fs.mkdtempSync(path.join(os.tmpdir(), "vehicle-db-import-test-"));
+    temporaryDirectories.push(directory);
+    const input = path.join(directory, "families.csv");
+    fs.writeFileSync(input, [
+      "BodyType,Make,GenModel,Model,YearFirstUsed,YearManufacture,LicenceStatus,2025",
+      "Motorcycles,BENELLI,BENELLI LEONCINO,LEONCINO 500,2024,2024,Licensed,5",
+      "Motorcycles,BENELLI,BENELLI LEONCINO,LEONCINO 500 TRAIL,2024,2024,Licensed,7",
+      "Motorcycles,BENELLI,BENELLI LEONCINO,LEONCINO 800,2024,2023,Licensed,4",
+      "Cars,BENELLI,BENELLI LEONCINO,LEONCINO 125,2024,2024,Licensed,2",
+      "Motorcycles,BENELLI,BENELLI LEONCINO,LEONCINO 125,2024,2024,Licensed,0",
+    ].join("\n"));
+    const evidence = new FamilyObservations();
+    await buildSourceCatalog([input], [], [], undefined, evidence);
+    expect(evidence.families()).toEqual([]);
+    evidence.observe("BENELLI", "LEONCINO", 1, 2024, "Leoncino 125");
+    expect(evidence.families()).toEqual([
+      { make: "BENELLI", model: "LEONCINO", vehicleTypeId: 1, year: 2024, codes: ["125", "500"] },
+    ]);
+  });
+
   it("normalizes useful rows, maps body types, and skips missing data", async () => {
     const directory = fs.mkdtempSync(path.join(os.tmpdir(), "vehicle-db-import-test-"));
     temporaryDirectories.push(directory);
