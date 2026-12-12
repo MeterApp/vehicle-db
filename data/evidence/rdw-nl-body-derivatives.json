@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "source": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+  "dataset": "RDW Gekentekende voertuigen: passenger cars (voertuigsoort Personenauto) licensed in the Netherlands by make (merk), commercial name (handelsbenaming), body (inrichting) and date of first admission (datum eerste toelating)",
+  "license": "Public Domain",
+  "reviewedAt": "2026-12-12",
+  "yearBasis": "registration-year",
+  "rule": "A body derivative year is published when passenger cars of the reviewed register make, whose normalized commercial name is one of the reviewed commercial names and whose RDW body (inrichting) is the reviewed body, first admitted in that year and inside the reviewed years, add up to at least minVehicles. Years are years of first admission in the Netherlands as the register reports them, never model years, and never extended beyond what the register shows. A body is mapped only when the catalog model name is the maker's own designation for that body of the nameplate in the reviewed years (BMW M3 Coupé from the E36 on, M3 Cabrio from the E30 on); the years field bounds it to those generations, because RDW also records some bodies of earlier generations under that inrichting. Commercial names that are their own catalog models (M3 GT COUPE, M3 CSL, M3 GTS) are not counted. A year without enough registrations is not evidence the body was absent.",
+  "derivatives": [
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": ["M3", "M3 E2", "M3 3ER REIHE", "M3 COUPE"],
+      "inrichting": "coupe",
+      "model": "M3 COUPE",
+      "bodyStyle": "Coupe",
+      "years": { "from": 1992, "to": 2013 },
+      "minVehicles": 3,
+      "note": "BMW names the two-door M3 of the E36 (1992-1999), E46 (2000-2006) and E92 (2007-2013) generations M3 Coupé; from 2014 the coupe is the M4. The E30 M3 is not a coupe designation, so its coupe-registered years are out of scope."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": ["M3", "M3 3ER REIHE", "M3 CABRIO", "M3 CABRIOLET"],
+      "inrichting": "cabriolet",
+      "model": "M3 CABRIO",
+      "bodyStyle": "Convertible",
+      "years": { "from": 1988, "to": 2013 },
+      "minVehicles": 3,
+      "note": "BMW names the convertible M3 of the E30 (1988-1991), E36 (1994-1999), E46 (2001-2006) and E93 (2008-2013) generations M3 Cabrio (Cabriolet); from 2014 the convertible is the M4. M3 CABRIO is already the register's own commercial name for some of these years."
+    }
+  ]
+}

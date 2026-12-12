@@ -1,0 +1,230 @@
+{
+  "source": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+  "yearBasis": "registration-year",
+  "derivatives": [
+    {
+      "make": "BMW",
+      "model": "M3 COUPE",
+      "inrichting": "coupe",
+      "years": [
+        {
+          "year": 1992,
+          "vehicles": 4,
+          "commercialNames": 2
+        },
+        {
+          "year": 1993,
+          "vehicles": 63,
+          "commercialNames": 3
+        },
+        {
+          "year": 1994,
+          "vehicles": 49,
+          "commercialNames": 3
+        },
+        {
+          "year": 1995,
+          "vehicles": 22,
+          "commercialNames": 3
+        },
+        {
+          "year": 1996,
+          "vehicles": 23,
+          "commercialNames": 2
+        },
+        {
+          "year": 1997,
+          "vehicles": 31,
+          "commercialNames": 3
+        },
+        {
+          "year": 1998,
+          "vehicles": 16,
+          "commercialNames": 3
+        },
+        {
+          "year": 2000,
+          "vehicles": 3,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 134,
+          "commercialNames": 3
+        },
+        {
+          "year": 2002,
+          "vehicles": 147,
+          "commercialNames": 3
+        },
+        {
+          "year": 2003,
+          "vehicles": 83,
+          "commercialNames": 3
+        },
+        {
+          "year": 2004,
+          "vehicles": 63,
+          "commercialNames": 3
+        },
+        {
+          "year": 2005,
+          "vehicles": 27,
+          "commercialNames": 3
+        },
+        {
+          "year": 2006,
+          "vehicles": 10,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 57,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 115,
+          "commercialNames": 2
+        },
+        {
+          "year": 2009,
+          "vehicles": 40,
+          "commercialNames": 2
+        },
+        {
+          "year": 2010,
+          "vehicles": 35,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 27,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 16,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 8,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "M3 CABRIO",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 1990,
+          "vehicles": 5,
+          "commercialNames": 1
+        },
+        {
+          "year": 1991,
+          "vehicles": 6,
+          "commercialNames": 2
+        },
+        {
+          "year": 1992,
+          "vehicles": 3,
+          "commercialNames": 2
+        },
+        {
+          "year": 1994,
+          "vehicles": 13,
+          "commercialNames": 2
+        },
+        {
+          "year": 1995,
+          "vehicles": 23,
+          "commercialNames": 3
+        },
+        {
+          "year": 1996,
+          "vehicles": 23,
+          "commercialNames": 3
+        },
+        {
+          "year": 1997,
+          "vehicles": 14,
+          "commercialNames": 2
+        },
+        {
+          "year": 1998,
+          "vehicles": 15,
+          "commercialNames": 2
+        },
+        {
+          "year": 1999,
+          "vehicles": 7,
+          "commercialNames": 3
+        },
+        {
+          "year": 2001,
+          "vehicles": 41,
+          "commercialNames": 4
+        },
+        {
+          "year": 2002,
+          "vehicles": 96,
+          "commercialNames": 4
+        },
+        {
+          "year": 2003,
+          "vehicles": 56,
+          "commercialNames": 3
+        },
+        {
+          "year": 2004,
+          "vehicles": 27,
+          "commercialNames": 3
+        },
+        {
+          "year": 2005,
+          "vehicles": 21,
+          "commercialNames": 3
+        },
+        {
+          "year": 2006,
+          "vehicles": 12,
+          "commercialNames": 2
+        },
+        {
+          "year": 2008,
+          "vehicles": 64,
+          "commercialNames": 2
+        },
+        {
+          "year": 2009,
+          "vehicles": 27,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 26,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 21,
+          "commercialNames": 2
+        },
+        {
+          "year": 2012,
+          "vehicles": 15,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 5,
+          "commercialNames": 1
+        }
+      ]
+    }
+  ]
+}
