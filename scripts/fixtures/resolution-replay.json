@@ -6885,5 +6885,130 @@
     "forbiddenModelNames": [
       "S5 GT225"
     ]
+  },
+  {
+    "query": "1990 Mitsubishi Minica",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Minicab",
+      "MINICAB",
+      "Minica Toppo",
+      "Toppo",
+      "TOPPO"
+    ]
+  },
+  {
+    "query": "1984 Mitsubishi Chariot",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chariot Grandis",
+      "CHARIOT GRANDIS"
+    ]
+  },
+  {
+    "query": "2022 Nissan Fuga",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cima",
+      "CIMA",
+      "Skyline",
+      "SKYLINE"
+    ]
+  },
+  {
+    "query": "1988 Nissan Bluebird",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Sylphy",
+      "BLUEBIRD SYLPHY",
+      "Sylphy",
+      "SYLPHY"
+    ]
+  },
+  {
+    "query": "1966 Nissan Silvia",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "180SX",
+      "200SX",
+      "Fairlady",
+      "FAIRLADY"
+    ]
+  },
+  {
+    "query": "2011 Daihatsu Atrai Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Atrai",
+      "ATRAI",
+      "Atrai7",
+      "Hijet",
+      "HIJET"
+    ]
+  },
+  {
+    "query": "2017 Daihatsu Atrai Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Atrai",
+      "ATRAI",
+      "Atrai7"
+    ]
+  },
+  {
+    "query": "2010 Daihatsu Mira Cocoa",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mira",
+      "MIRA",
+      "Mira e:S",
+      "Mira Gino",
+      "Move Conte"
+    ]
+  },
+  {
+    "query": "2015 Daihatsu Mira Cocoa",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mira",
+      "MIRA",
+      "Mira e:S"
+    ]
   }
 ]
