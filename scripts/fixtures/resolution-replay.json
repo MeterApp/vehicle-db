@@ -7885,5 +7885,303 @@
       "TIGGO 8",
       "Tiggo 8"
     ]
+  },
+  {
+    "query": "2014 Volkswagen Polo GTI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Polo",
+      "POLO",
+      "Golf GTI",
+      "GOLF GTI",
+      "ID. Polo GTI",
+      "POLO GTI PLUS"
+    ]
+  },
+  {
+    "query": "2019 Volkswagen Polo GTI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Polo",
+      "POLO",
+      "Golf GTI",
+      "GOLF GTI",
+      "ID. Polo GTI",
+      "POLO GTI PLUS"
+    ]
+  },
+  {
+    "query": "2021 Volkswagen Polo GTI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Polo",
+      "POLO",
+      "Golf GTI",
+      "GOLF GTI",
+      "ID. Polo GTI",
+      "POLO GTI PLUS"
+    ]
+  },
+  {
+    "query": "2023 Volkswagen Polo GTI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Polo",
+      "POLO",
+      "Golf GTI",
+      "GOLF GTI",
+      "ID. Polo GTI",
+      "POLO GTI PLUS"
+    ]
+  },
+  {
+    "query": "2025 Volkswagen Polo GTI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Polo",
+      "POLO",
+      "Golf GTI",
+      "GOLF GTI",
+      "ID. Polo GTI",
+      "POLO GTI PLUS"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Polo GTI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "2011 Volkswagen Golf Cabriolet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Golf",
+      "GOLF",
+      "Eos",
+      "EOS",
+      "Golf GTI",
+      "GOLF GTI",
+      "Golf Variant"
+    ]
+  },
+  {
+    "query": "2013 Volkswagen Golf Cabriolet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Golf",
+      "GOLF",
+      "Eos",
+      "EOS",
+      "Golf GTI",
+      "GOLF GTI",
+      "Golf Variant"
+    ]
+  },
+  {
+    "query": "2016 Volkswagen Golf Cabriolet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Golf",
+      "GOLF",
+      "Eos",
+      "EOS",
+      "Golf GTI",
+      "GOLF GTI",
+      "Golf Variant"
+    ]
+  },
+  {
+    "query": "2017 Volkswagen Golf Cabriolet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "2005 Mercedes-Benz SLK55 AMG",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SLK-Class",
+      "SLK CLASS",
+      "SLK350",
+      "SLK 350",
+      "SLK300",
+      "SLK250",
+      "SLK"
+    ]
+  },
+  {
+    "query": "2009 Mercedes-Benz SLK55 AMG",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SLK-Class",
+      "SLK CLASS",
+      "SLK350",
+      "SLK 350",
+      "SLK300",
+      "SLK250",
+      "SLK"
+    ]
+  },
+  {
+    "query": "2013 Mercedes-Benz SLK55 AMG",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SLK-Class",
+      "SLK CLASS",
+      "SLK350",
+      "SLK 350",
+      "SLK300",
+      "SLK250",
+      "SLK"
+    ]
+  },
+  {
+    "query": "2011 Mercedes-Benz SLK55 AMG",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "2009 Chevrolet S10 Cabine Dupla",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S10",
+      "S-10 Pickup",
+      "S10 PICK UP"
+    ]
+  },
+  {
+    "query": "2010 Chevrolet S10 Cabine Dupla",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S10",
+      "S-10 Pickup",
+      "S10 PICK UP"
+    ]
+  },
+  {
+    "query": "2011 Chevrolet S10 Cabine Dupla",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S10",
+      "S-10 Pickup",
+      "S10 PICK UP"
+    ]
+  },
+  {
+    "query": "2007 Chevrolet Vectra GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vectra",
+      "VECTRA",
+      "Astra",
+      "ASTRA"
+    ]
+  },
+  {
+    "query": "2010 Chevrolet Vectra GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vectra",
+      "VECTRA",
+      "Astra",
+      "ASTRA"
+    ]
+  },
+  {
+    "query": "2011 Chevrolet Vectra GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vectra",
+      "VECTRA",
+      "Astra",
+      "ASTRA"
+    ]
+  },
+  {
+    "query": "2010 Chevrolet Vectra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Vectra GT"
+    ]
   }
 ]
