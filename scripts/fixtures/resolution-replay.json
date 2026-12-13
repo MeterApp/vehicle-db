@@ -7595,5 +7595,144 @@
       "PLEO",
       "Chiffon"
     ]
+  },
+  {
+    "query": "2010 Nissan Moco",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "March",
+      "MARCH",
+      "Mocca"
+    ]
+  },
+  {
+    "query": "2015 Nissan Moco",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "March",
+      "MARCH"
+    ]
+  },
+  {
+    "query": "2011 Nissan Roox",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Dayz Roox",
+      "DAYZ ROOX",
+      "Dayz",
+      "DAYZ"
+    ]
+  },
+  {
+    "query": "2022 Nissan Roox",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Dayz Roox",
+      "DAYZ ROOX",
+      "Dayz",
+      "DAYZ",
+      "Rogue",
+      "ROGUE"
+    ]
+  },
+  {
+    "query": "2001 Nissan Crew",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cedric",
+      "CEDRIC",
+      "CW"
+    ]
+  },
+  {
+    "query": "1989 Nissan Pao",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "March",
+      "MARCH",
+      "Be-1"
+    ]
+  },
+  {
+    "query": "2016 Hyundai Solaris",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Solaris Hatchback",
+      "Accent",
+      "ACCENT",
+      "i20",
+      "I20"
+    ]
+  },
+  {
+    "query": "2021 Hyundai Solaris",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Solaris Hatchback",
+      "Accent",
+      "ACCENT",
+      "Creta"
+    ]
+  },
+  {
+    "query": "2015 Hyundai Solaris Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Solaris",
+      "Accent",
+      "ACCENT",
+      "i20",
+      "I20"
+    ]
+  },
+  {
+    "query": "2026 Kia Carens",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Carens Clavis",
+      "CARENS CLAVIS",
+      "Carnival",
+      "CARNIVAL"
+    ]
   }
 ]
