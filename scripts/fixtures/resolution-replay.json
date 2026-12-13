@@ -7734,5 +7734,156 @@
       "Carnival",
       "CARNIVAL"
     ]
+  },
+  {
+    "query": "1999 Mitsubishi Space Gear",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DELICA",
+      "Delica",
+      "Delica D:5",
+      "DELICA D:5",
+      "PAJERO",
+      "Pajero",
+      "Delica Star Wagon"
+    ]
+  },
+  {
+    "query": "2003 Mitsubishi Space Gear",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DELICA",
+      "Delica",
+      "Delica D:5",
+      "DELICA D:5",
+      "PAJERO",
+      "Pajero",
+      "Delica Star Wagon"
+    ]
+  },
+  {
+    "query": "2006 Mitsubishi Space Gear",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DELICA",
+      "Delica",
+      "Delica D:5",
+      "DELICA D:5",
+      "PAJERO",
+      "Pajero",
+      "Delica Star Wagon"
+    ]
+  },
+  {
+    "query": "2019 Toyota Granvia",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIACE",
+      "HiAce",
+      "Hiace",
+      "GRANACE",
+      "Granace",
+      "ALPHARD",
+      "Alphard",
+      "TARAGO",
+      "Tarago"
+    ]
+  },
+  {
+    "query": "2022 Toyota Granvia",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIACE",
+      "HiAce",
+      "Hiace",
+      "GRANACE",
+      "Granace",
+      "ALPHARD",
+      "Alphard",
+      "TARAGO",
+      "Tarago"
+    ]
+  },
+  {
+    "query": "2024 Toyota Granvia",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIACE",
+      "HiAce",
+      "Hiace",
+      "GRANACE",
+      "Granace",
+      "ALPHARD",
+      "Alphard",
+      "TARAGO",
+      "Tarago"
+    ]
+  },
+  {
+    "query": "2025 SOUEAST S06",
+    "cohort": "synthetic",
+    "options": {
+      "market": "SA"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S07",
+      "S09",
+      "S06 DM",
+      "TIGGO 7",
+      "Tiggo 7"
+    ]
+  },
+  {
+    "query": "2025 SOUEAST S07",
+    "cohort": "synthetic",
+    "options": {
+      "market": "SA"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S06",
+      "S09",
+      "TIGGO 7",
+      "Tiggo 7"
+    ]
+  },
+  {
+    "query": "2025 SOUEAST S09",
+    "cohort": "synthetic",
+    "options": {
+      "market": "SA"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S06",
+      "S07",
+      "TIGGO 8",
+      "Tiggo 8"
+    ]
   }
 ]
