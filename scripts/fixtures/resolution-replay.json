@@ -7275,5 +7275,325 @@
       "Accord",
       "ACCORD"
     ]
+  },
+  {
+    "query": "1986 Chevrolet Corvette Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "CORVETTE",
+      "Corvette Stingray",
+      "CORVETTE STINGRAY",
+      "CORVETTE COUPE",
+      "Corvette Z06"
+    ]
+  },
+  {
+    "query": "1990 Chevrolet Corvette Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "CORVETTE",
+      "Corvette Stingray",
+      "CORVETTE STINGRAY",
+      "CORVETTE COUPE",
+      "Corvette Z06"
+    ]
+  },
+  {
+    "query": "2000 Chevrolet Corvette Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "CORVETTE",
+      "Corvette Stingray",
+      "CORVETTE STINGRAY",
+      "CORVETTE COUPE",
+      "Corvette Z06"
+    ]
+  },
+  {
+    "query": "2011 Chevrolet Corvette Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "CORVETTE",
+      "Corvette Stingray",
+      "CORVETTE STINGRAY",
+      "CORVETTE COUPE",
+      "Corvette Z06"
+    ]
+  },
+  {
+    "query": "2016 Chevrolet Corvette Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "CORVETTE",
+      "Corvette Stingray",
+      "CORVETTE STINGRAY",
+      "CORVETTE COUPE",
+      "Corvette Z06"
+    ]
+  },
+  {
+    "query": "2021 Chevrolet Corvette Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "CORVETTE",
+      "Corvette Stingray",
+      "CORVETTE STINGRAY",
+      "CORVETTE COUPE",
+      "Corvette Z06"
+    ]
+  },
+  {
+    "query": "2027 Chevrolet Corvette Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "CORVETTE",
+      "Corvette Stingray",
+      "CORVETTE STINGRAY",
+      "CORVETTE COUPE",
+      "Corvette Z06"
+    ]
+  },
+  {
+    "query": "2014 Chevrolet Corvette Stingray",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "CORVETTE",
+      "Corvette Convertible",
+      "CORVETTE CONVERTIBLE",
+      "Corvette Z06",
+      "Corvette E-Ray",
+      "Corvette ZR1",
+      "Corvette Grand Sport"
+    ]
+  },
+  {
+    "query": "2019 Chevrolet Corvette Stingray",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "CORVETTE",
+      "Corvette Convertible",
+      "CORVETTE CONVERTIBLE",
+      "Corvette Z06",
+      "Corvette E-Ray",
+      "Corvette ZR1",
+      "Corvette Grand Sport"
+    ]
+  },
+  {
+    "query": "2020 Chevrolet Corvette Stingray",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "CORVETTE",
+      "Corvette Convertible",
+      "CORVETTE CONVERTIBLE",
+      "Corvette Z06",
+      "Corvette E-Ray",
+      "Corvette ZR1",
+      "Corvette Grand Sport"
+    ]
+  },
+  {
+    "query": "2026 Chevrolet Corvette Stingray",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "CORVETTE",
+      "Corvette Convertible",
+      "CORVETTE CONVERTIBLE",
+      "Corvette Z06",
+      "Corvette E-Ray",
+      "Corvette ZR1",
+      "Corvette Grand Sport"
+    ]
+  },
+  {
+    "query": "1988 Chevrolet Camaro Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "CAMARO",
+      "CAMARO COUPE",
+      "2-DOOR CAMARO COUPE",
+      "Camaro ZL1"
+    ]
+  },
+  {
+    "query": "1998 Chevrolet Camaro Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "CAMARO",
+      "CAMARO COUPE",
+      "2-DOOR CAMARO COUPE",
+      "Camaro ZL1"
+    ]
+  },
+  {
+    "query": "2020 Chevrolet Camaro Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "CAMARO",
+      "CAMARO COUPE",
+      "2-DOOR CAMARO COUPE",
+      "Camaro ZL1"
+    ]
+  },
+  {
+    "query": "1995 Daihatsu Opti",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MIRA",
+      "Mira",
+      "OPTIMA"
+    ]
+  },
+  {
+    "query": "1990 Daihatsu Atrai",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Atrai Wagon",
+      "HIJET",
+      "Hijet"
+    ]
+  },
+  {
+    "query": "2023 Daihatsu Atrai",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Atrai Wagon",
+      "HIJET",
+      "Hijet"
+    ]
+  },
+  {
+    "query": "2017 Daihatsu Mira Cocoa",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MIRA",
+      "Mira",
+      "Mira Tocot"
+    ]
+  },
+  {
+    "query": "2023 Subaru Rex",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "WRX",
+      "Rocky",
+      "ROCKY"
+    ]
+  },
+  {
+    "query": "2010 Subaru Stella",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pleo",
+      "PLEO",
+      "Move"
+    ]
+  },
+  {
+    "query": "2020 Subaru Stella",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pleo",
+      "PLEO",
+      "Chiffon"
+    ]
   }
 ]
