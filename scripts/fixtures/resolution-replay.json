@@ -8183,5 +8183,25 @@
     "forbiddenModelNames": [
       "Vectra GT"
     ]
+  },
+  {
+    "query": "2021 TVS Apache RTR 160 4V",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Apache RTR 160",
+      "Apache RTR 180",
+      "Apache RTR 200 4V"
+    ]
+  },
+  {
+    "query": "2021 TVS Apache RTR 180",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Apache RTR 160",
+      "Apache RTR 160 4V",
+      "Apache RTR 200 4V"
+    ]
   }
 ]

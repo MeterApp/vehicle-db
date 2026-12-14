@@ -19389,6 +19389,50 @@
       "yearBasis": "model-year",
       "url": "https://web.archive.org/web/20261206175215/https://www.nissan.com.mx/vehiculos/todos/v-drive.html",
       "note": "Nissan Mexico's official V-Drive model page (nissan.com.mx), Internet Archive capture 2026-12-06 (and 2026-07-14, 2026-10-06): titled 'Nuevo Nissan V-Drive 2026' with versions and a peso price. Model year as Nissan Mexico names it, Mexico only. Same nameplate as the published V-DRIVE row; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-14."
+    },
+    {
+      "year": 2021,
+      "makeId": 1837396753,
+      "make": "TVS",
+      "model": "Apache RTR 160",
+      "vehicleTypeId": 1,
+      "market": "IN",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20210306051834/https://www.tvsmotor.com/tvs-apache",
+      "note": "TVS Motor's official Apache series page (tvsmotor.com/tvs-apache), Internet Archive capture 2021-03-06: its RTR Series product range lists TVS Apache RTR 200 4V, RTR 180, RTR 160 4V and RTR 160, each with an ex-showroom Delhi price, displacement and Book Online. Calendar catalog observation for India in 2021 only; not a factory model year. Engine/valve variants stay separate (RTR 160 is the 2V product). No trim or visual-generation inference. Facts only; no text or images copied. Retrieved 2026-12-14."
+    },
+    {
+      "year": 2021,
+      "makeId": 1837396753,
+      "make": "TVS",
+      "model": "Apache RTR 160 4V",
+      "vehicleTypeId": 1,
+      "market": "IN",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20210306051834/https://www.tvsmotor.com/tvs-apache",
+      "note": "TVS Motor's official Apache series page (tvsmotor.com/tvs-apache), Internet Archive capture 2021-03-06: its RTR Series product range lists TVS Apache RTR 200 4V, RTR 180, RTR 160 4V and RTR 160, each with an ex-showroom Delhi price, displacement and Book Online. Calendar catalog observation for India in 2021 only; not a factory model year. Engine/valve variants stay separate (RTR 160 is the 2V product). No trim or visual-generation inference. Facts only; no text or images copied. Retrieved 2026-12-14."
+    },
+    {
+      "year": 2021,
+      "makeId": 1837396753,
+      "make": "TVS",
+      "model": "Apache RTR 180",
+      "vehicleTypeId": 1,
+      "market": "IN",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20210306051834/https://www.tvsmotor.com/tvs-apache",
+      "note": "TVS Motor's official Apache series page (tvsmotor.com/tvs-apache), Internet Archive capture 2021-03-06: its RTR Series product range lists TVS Apache RTR 200 4V, RTR 180, RTR 160 4V and RTR 160, each with an ex-showroom Delhi price, displacement and Book Online. Calendar catalog observation for India in 2021 only; not a factory model year. Engine/valve variants stay separate (RTR 160 is the 2V product). No trim or visual-generation inference. Facts only; no text or images copied. Retrieved 2026-12-14."
+    },
+    {
+      "year": 2021,
+      "makeId": 1837396753,
+      "make": "TVS",
+      "model": "Apache RTR 200 4V",
+      "vehicleTypeId": 1,
+      "market": "IN",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20210306051834/https://www.tvsmotor.com/tvs-apache",
+      "note": "TVS Motor's official Apache series page (tvsmotor.com/tvs-apache), Internet Archive capture 2021-03-06: its RTR Series product range lists TVS Apache RTR 200 4V, RTR 180, RTR 160 4V and RTR 160, each with an ex-showroom Delhi price, displacement and Book Online. Calendar catalog observation for India in 2021 only; not a factory model year. Engine/valve variants stay separate (RTR 160 is the 2V product). No trim or visual-generation inference. Facts only; no text or images copied. Retrieved 2026-12-14."
     }
   ],
   "catalogYearMetadata": {
