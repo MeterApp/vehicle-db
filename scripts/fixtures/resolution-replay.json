@@ -8203,5 +8203,181 @@
       "Apache RTR 160 4V",
       "Apache RTR 200 4V"
     ]
+  },
+  {
+    "query": "2000 Mitsubishi Proudia",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Dignity",
+      "DIGNITY",
+      "Debonair",
+      "DEBONAIR"
+    ]
+  },
+  {
+    "query": "2000 Mitsubishi Dignity",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Proudia",
+      "PROUDIA",
+      "Debonair",
+      "DEBONAIR"
+    ]
+  },
+  {
+    "query": "2014 Mitsubishi Town Box",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Minicab",
+      "MINICAB",
+      "Minicab Van",
+      "MINICAB VAN",
+      "Minicab Truck"
+    ]
+  },
+  {
+    "query": "2023 Mitsubishi Town Box",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Minicab",
+      "MINICAB",
+      "Minicab Van",
+      "MINICAB VAN",
+      "Minicab EV",
+      "MINICAB EV"
+    ]
+  },
+  {
+    "query": "2026 Mitsubishi Town Box",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Minicab",
+      "MINICAB",
+      "Minicab Van",
+      "MINICAB VAN",
+      "Minicab EV",
+      "MINICAB EV"
+    ]
+  },
+  {
+    "query": "1994 Nissan Rasheen",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunny",
+      "SUNNY",
+      "Pulsar",
+      "PULSAR"
+    ]
+  },
+  {
+    "query": "2000 Nissan Rasheen",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunny",
+      "SUNNY",
+      "Pulsar",
+      "PULSAR"
+    ]
+  },
+  {
+    "query": "1989 Nissan Cima",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cedric",
+      "CEDRIC",
+      "Gloria",
+      "GLORIA",
+      "President",
+      "PRESIDENT"
+    ]
+  },
+  {
+    "query": "2022 Nissan Cima",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fuga",
+      "FUGA",
+      "Cedric",
+      "CEDRIC",
+      "President",
+      "PRESIDENT"
+    ]
+  },
+  {
+    "query": "1988 Nissan Leopard",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline",
+      "SKYLINE",
+      "Laurel",
+      "LAUREL"
+    ]
+  },
+  {
+    "query": "1988 Nissan EXA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pulsar",
+      "PULSAR",
+      "Sunny",
+      "SUNNY"
+    ]
+  },
+  {
+    "query": "2026 Nissan Fairlady Z",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fairlady Z Roadster",
+      "FAIRLADY Z ROADSTER",
+      "GT-R"
+    ]
   }
 ]
