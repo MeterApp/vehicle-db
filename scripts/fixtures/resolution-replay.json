@@ -8419,5 +8419,10 @@
     "forbiddenModelNames": [
       "T10X"
     ]
+  },
+  {
+    "query": "2026 DR Dr3",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED"
   }
 ]
