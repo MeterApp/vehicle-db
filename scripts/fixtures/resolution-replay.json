@@ -8387,5 +8387,21 @@
     "forbiddenModelNames": [
       "RE"
     ]
+  },
+  {
+    "query": "2023 TOGG T10X",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "T10F"
+    ]
+  },
+  {
+    "query": "2024 TOGG T10X",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "T10F"
+    ]
   }
 ]
