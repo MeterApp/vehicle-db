@@ -19939,6 +19939,28 @@
       "url": "https://web.archive.org/web/20250512212147/https://www.bajajauto.com/en-np/three-wheelers/re-4s-petrol",
       "note": "Bajaj Auto official Nepal country product page for the RE 4S Petrol passenger three-wheeler (bajajauto.com/en-np/three-wheelers/re-4s-petrol), Internet Archive capture 2025-05-12 (also 2025-07-08 and 2025-09-16; the same product page exists for AE, BD and KE in 2025): titled 'RE 4S Petrol | Bajaj Auto - Nepal' with power, colours and features. Calendar catalog observation for Nepal in 2025 only; not a factory model year. Same nameplate as the published RE 4S row (re-4s-petrol/cng/lpg aggregate to RE 4S). No trim or visual-generation inference. Facts only; no text or images copied. Retrieved 2026-12-15.",
       "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2023,
+      "makeId": 1700531802,
+      "make": "TOGG",
+      "model": "T10X",
+      "vehicleTypeId": 7,
+      "market": "TR",
+      "url": "https://web.archive.org/web/20231011141330/https://www.togg.com.tr/price-list",
+      "note": "Official Togg Türkiye price list (togg.com.tr/price-list), Internet Archive capture 2023-10-11. Togg's official Türkiye site in that year carried a single model, the T10X; its price-list component (togg.com.tr/price-list, app bundle captured with the page) lists three T10X versions (V1 and V2) with TRY turnkey prices (V1 from 1,227,500 TRY); the official T10X catalogue PDF (trumore-cdn.togg.cloud/ToggT10XKatalog.pdf) is also captured 2023-03-14 to 2023-03-21. Joins the existing T10X rows (published from Malaysia JPJ registrations, 2025). Calendar marketed year in Turkey only, not factory model year; no trim, generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-15.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2024,
+      "makeId": 1700531802,
+      "make": "TOGG",
+      "model": "T10X",
+      "vehicleTypeId": 7,
+      "market": "TR",
+      "url": "https://web.archive.org/web/20240523115230/https://www.togg.com.tr/price-list",
+      "note": "Official Togg Türkiye price list (togg.com.tr/price-list), Internet Archive capture 2024-05-23 (also 2024-09-11). Togg's official Türkiye site in that year carried a single model, the T10X; its price-list component (togg.com.tr/price-list, app bundle captured with the page) lists three T10X versions (V1 and V2) with TRY turnkey prices (V1 from 1,432,600 TRY); the official T10X catalogue PDF is also captured 2024-01-21 and 2024-06-05. Joins the existing T10X rows (published from Malaysia JPJ registrations, 2025). Calendar marketed year in Turkey only, not factory model year; no trim, generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-15.",
+      "yearBasis": "catalog-year"
     }
   ],
   "catalogYearMetadata": {
