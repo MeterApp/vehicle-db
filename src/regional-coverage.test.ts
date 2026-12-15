@@ -26,7 +26,10 @@ test("regional additions preserve published makes and use only evidenced years a
     const rows = getModels({ makeId, year: 2026, sourceId }).filter(m => m.modelName === modelName);
     expect(rows).toHaveLength(1);
     expect(rows[0].vehicleTypeId).toBe(vehicleTypeId);
-    expect(getAvailableYears({ makeId, modelId: rows[0].modelId, sourceId })).toEqual([2026]);
+    // BAJAJ RE also has a dated 2025 India catalog observation (Internet Archive
+    // capture of bajajauto.com/three-wheelers/re, 2025-01-17).
+    const evidencedYears = makeName === "BAJAJ" && modelName === "RE" ? [2025, 2026] : [2026];
+    expect(getAvailableYears({ makeId, modelId: rows[0].modelId, sourceId })).toEqual(evidencedYears);
   }
 });
 

@@ -8387,5 +8387,13 @@
     "forbiddenModelNames": [
       "RE"
     ]
+  },
+  {
+    "query": "2025 BAJAJ RE",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RE 4S"
+    ]
   }
 ]
