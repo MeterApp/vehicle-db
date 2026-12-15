@@ -19939,6 +19939,17 @@
       "url": "https://web.archive.org/web/20250512212147/https://www.bajajauto.com/en-np/three-wheelers/re-4s-petrol",
       "note": "Bajaj Auto official Nepal country product page for the RE 4S Petrol passenger three-wheeler (bajajauto.com/en-np/three-wheelers/re-4s-petrol), Internet Archive capture 2025-05-12 (also 2025-07-08 and 2025-09-16; the same product page exists for AE, BD and KE in 2025): titled 'RE 4S Petrol | Bajaj Auto - Nepal' with power, colours and features. Calendar catalog observation for Nepal in 2025 only; not a factory model year. Same nameplate as the published RE 4S row (re-4s-petrol/cng/lpg aggregate to RE 4S). No trim or visual-generation inference. Facts only; no text or images copied. Retrieved 2026-12-15.",
       "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2025,
+      "makeId": 2485975730,
+      "make": "BAJAJ",
+      "vehicleTypeId": 10001,
+      "yearBasis": "catalog-year",
+      "model": "RE",
+      "market": "IN",
+      "url": "https://web.archive.org/web/20250117212236/https://www.bajajauto.com/three-wheelers/re",
+      "note": "Bajaj Auto official Indian product page for the RE passenger auto rickshaw (bajajauto.com/three-wheelers/re), Internet Archive capture 2025-01-17 (also 2025-05-12 /specifications): titled 'Bajaj RE - Price, Mileage, Features, Colours | Bajaj Three Wheelers', presenting the RE 4-stroke auto for sale in India. Calendar catalog observation for India in 2025 only; not a factory model year. Same nameplate as the published RE row; fuel options do not create models. No trim or visual-generation inference. Facts only; no text or images copied. Retrieved 2026-12-15."
     }
   ],
   "catalogYearMetadata": {
