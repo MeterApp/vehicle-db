@@ -19961,6 +19961,28 @@
       "url": "https://web.archive.org/web/20240523115230/https://www.togg.com.tr/price-list",
       "note": "Official Togg Türkiye price list (togg.com.tr/price-list), Internet Archive capture 2024-05-23 (also 2024-09-11). Togg's official Türkiye site in that year carried a single model, the T10X; its price-list component (togg.com.tr/price-list, app bundle captured with the page) lists three T10X versions (V1 and V2) with TRY turnkey prices (V1 from 1,432,600 TRY); the official T10X catalogue PDF is also captured 2024-01-21 and 2024-06-05. Joins the existing T10X rows (published from Malaysia JPJ registrations, 2025). Calendar marketed year in Turkey only, not factory model year; no trim, generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-15.",
       "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2025,
+      "makeId": 1700531802,
+      "make": "TOGG",
+      "model": "T10F",
+      "vehicleTypeId": 7,
+      "market": "TR",
+      "url": "https://web.archive.org/web/20250915103130/https://www.togg.com.tr/t10f-price-list",
+      "note": "Official Togg Türkiye T10F price list (togg.com.tr/t10f-price-list), Internet Archive capture 2025-09-15 (also 2025-10-12): titled 'Togg T10F Fiyat Listesi', lists T10F versions V1 RWD Standart Menzil, V1 RWD Uzun Menzil and V2 RWD Uzun Menzil (V2 4More added by the 2025-10-12 capture) with TRY turnkey prices valid from 15/09/2025. The T10F is Togg's sedan, a separate body from the T10X SUV; it is a new model row, not a T10X trim. Calendar marketed year in Turkey only, not factory model year; no trim, generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-15.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 1700531802,
+      "make": "TOGG",
+      "model": "T10F",
+      "vehicleTypeId": 7,
+      "market": "TR",
+      "url": "https://web.archive.org/web/20260114065338/https://www.togg.com.tr/t10f-price-list",
+      "note": "Official Togg Türkiye T10F price list (togg.com.tr/t10f-price-list), Internet Archive capture 2026-01-14 (also monthly to 2026-12-04, and the live page on 2026-12-15): titled 'Togg T10F Fiyat Listesi', lists T10F versions V1 RWD Standart Menzil, V1 RWD Uzun Menzil, V2 RWD Uzun Menzil and V2 4More with TRY turnkey prices valid from 07/01/2026 (15/06/2026 in later captures). The T10F is Togg's sedan, a separate body from the T10X SUV; it is a new model row, not a T10X trim. Calendar marketed year in Turkey only, not factory model year; no trim, generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-15.",
+      "yearBasis": "catalog-year"
     }
   ],
   "catalogYearMetadata": {
