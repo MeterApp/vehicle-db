@@ -8379,5 +8379,13 @@
       "FAIRLADY Z ROADSTER",
       "GT-R"
     ]
+  },
+  {
+    "query": "2025 BAJAJ RE 4S",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RE"
+    ]
   }
 ]
