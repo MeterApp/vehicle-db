@@ -19994,6 +19994,17 @@
       "url": "https://web.archive.org/web/20260131143942/https://drautomobiles.com/modelli/dr-3/",
       "note": "DR Automobiles official Italian DR 3 model page (drautomobiles.com/modelli/dr-3), Internet Archive capture 2026-01-31 (also live on 2026-12-15): titled 'DR 3 - DR Automobiles', lists the DR 3 in the current Modelli range (DR 1.0 EV, DR 3, DR 5, DR 6, DR PK8) with 1.5 MT and 1.5 CVT versions (1498 cc, petrol and petrol/LPG) and EUR list prices. Joins the published DR3 rows (EEA CO2 monitoring 2019-2022); DR3.0 (2023-2025) is unchanged. Calendar marketed year in Italy only, not factory model year; no trim, generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-15.",
       "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2012,
+      "makeId": 467,
+      "make": "CHEVROLET",
+      "model": "N200",
+      "vehicleTypeId": 7,
+      "market": "PE",
+      "url": "https://web.archive.org/web/20120109033851/http://www.chevrolet.com.pe:80/content_data/LAAM/PE/es/GBPPE/001/BRANDSITE/site/vehiculos/VAN/N200/N200-ficha-tecnica.html",
+      "note": "Chevrolet Perú's official N200 specifications page (chevrolet.com.pe, Vehículos > Van > N200), Internet Archive capture 2012-01-09, titled 'PASAJEROS N200 - AUTOS CHEVROLET - ESPECIFICACIONES TÉCNICAS'; the showroom menu lists the N200 under VAN beside the N300 Max with a USD/PEN 'Desde' price. A second capture of the N200 exterior gallery on 2012-03-02 (https://web.archive.org/web/20120302210842/http://www.chevrolet.com.pe:80/content_data/LAAM/PE/es/GBPPE/001/BRANDSITE/site/vehiculos/VAN/N200/N200-N200-fotos-exterior.html) lists it again with a revised price. Passenger minivan (Pasajeros). Calendar catalog year in Peru only, not factory model year; N300 Max is not added and no other year is claimed here; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-16.",
+      "yearBasis": "catalog-year"
     }
   ],
   "catalogYearMetadata": {
