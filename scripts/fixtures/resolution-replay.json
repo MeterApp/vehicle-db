@@ -8701,5 +8701,71 @@
       "Tiggo 7",
       "TIGGO 7"
     ]
+  },
+  {
+    "query": "2015 MAZDA Mazda3 Hatchback",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mazda3",
+      "3",
+      "Mazda3 Sedan",
+      "3 4-Door"
+    ]
+  },
+  {
+    "query": "2021 MAZDA Mazda3 Hatchback",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mazda3",
+      "3",
+      "Mazda3 Sedan",
+      "3 4-Door"
+    ]
+  },
+  {
+    "query": "2026 MAZDA Mazda3 Hatchback",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mazda3",
+      "3",
+      "Mazda3 Sedan",
+      "3 4-Door"
+    ]
+  },
+  {
+    "query": "2016 MAZDA Mazda3 Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mazda3",
+      "3",
+      "Mazda3 Hatchback",
+      "3 5-Door"
+    ]
+  },
+  {
+    "query": "2020 MAZDA Mazda3 Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mazda3",
+      "3",
+      "Mazda3 Hatchback",
+      "3 5-Door"
+    ]
+  },
+  {
+    "query": "2008 PEUGEOT 407 SW",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "407",
+      "407 SR",
+      "407 S",
+      "407 SPORT SW"
+    ]
   }
 ]
