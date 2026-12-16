@@ -8424,5 +8424,10 @@
     "query": "2026 DR Dr3",
     "cohort": "synthetic",
     "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2012 CHEVROLET N200",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED"
   }
 ]
