@@ -722,6 +722,17 @@
       "year": 2026,
       "makeId": 11366,
       "make": "VINFAST",
+      "model": "Feliz II",
+      "vehicleTypeId": 1,
+      "market": "VN",
+      "url": "https://static-cms-prod.vinfastauto.com/11022026-thong-bao-chinh-sach-uu-dai-dat-coc-som-dong-xe-may-dien-vinfast-feliz-ii-va-viper.pdf",
+      "note": "VinFast Vietnam notice 20260211_ThongbaoCSuudaiDatcocsomdongXMDVFFelizIIvaViper offers a nationwide early-deposit promotion (March 1 to May 31, 2026) on 'Xe may dien Feliz II' produced from 2026, with a recommended retail price table for FELIZ II. VinFast writes the name 'Feliz II'. Electric scooter; catalog year of sale only, not MY2026 proof.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 11366,
+      "make": "VINFAST",
       "model": "VF 5",
       "vehicleTypeId": 7,
       "market": "VN",

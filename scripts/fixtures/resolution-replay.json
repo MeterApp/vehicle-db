@@ -1791,6 +1791,19 @@
     ]
   },
   {
+    "query": "2026 VinFast Feliz II",
+    "cohort": "synthetic",
+    "options": {
+      "market": "VN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VF 3",
+      "VF 5",
+      "Limo Green"
+    ]
+  },
+  {
     "query": "2024 NETA S",
     "cohort": "synthetic",
     "options": {
