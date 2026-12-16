@@ -8429,5 +8429,16 @@
     "query": "2012 CHEVROLET N200",
     "cohort": "synthetic",
     "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2024 MITSUBISHI Montero Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pajero Sport",
+      "PAJERO SPORT",
+      "Montero",
+      "MONTERO"
+    ]
   }
 ]
