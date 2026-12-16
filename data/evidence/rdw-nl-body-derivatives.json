@@ -28,6 +28,17 @@
       "years": { "from": 1988, "to": 2013 },
       "minVehicles": 3,
       "note": "BMW names the convertible M3 of the E30 (1988-1991), E36 (1994-1999), E46 (2001-2006) and E93 (2008-2013) generations M3 Cabrio (Cabriolet); from 2014 the convertible is the M4. M3 CABRIO is already the register's own commercial name for some of these years."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": ["407", "407SW", "407 SW"],
+      "inrichting": "stationwagen",
+      "model": "407 SW",
+      "bodyStyle": "Estate",
+      "years": { "from": 2004, "to": 2011 },
+      "minVehicles": 3,
+      "note": "Peugeot names the estate body of the 407 (2004-2011, one generation) the 407 SW: Peugeot Nederland model page 'Peugeot 407 SW' (https://web.archive.org/web/20081216072447/http://www.peugeot.nl:80/showroom/407/sw/, Internet Archive capture 2008-12-16, retrieved 2026-12-16). Joins the existing 407 SW row; the estate, not the 407 saloon or the 407 Coupe."
     }
   ]
 }

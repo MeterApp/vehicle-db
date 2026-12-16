@@ -54,7 +54,7 @@
         },
         {
           "year": 2002,
-          "vehicles": 147,
+          "vehicles": 146,
           "commercialNames": 3
         },
         {
@@ -222,6 +222,53 @@
         {
           "year": 2013,
           "vehicles": 5,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "PEUGEOT",
+      "model": "407 SW",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 2004,
+          "vehicles": 35,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 388,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 310,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 208,
+          "commercialNames": 2
+        },
+        {
+          "year": 2008,
+          "vehicles": 211,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 78,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 35,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 20,
           "commercialNames": 1
         }
       ]
