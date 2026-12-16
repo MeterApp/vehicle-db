@@ -8560,5 +8560,128 @@
       "CTS-V Wagon",
       "CTS"
     ]
+  },
+  {
+    "query": "2017 HONDA Civic Si",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "Civic Sedan",
+      "Civic Coupe",
+      "Civic Type R"
+    ]
+  },
+  {
+    "query": "2013 HONDA Civic Si",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "Civic Sedan",
+      "Civic Coupe"
+    ]
+  },
+  {
+    "query": "2015 HONDA Civic Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "Civic Coupe",
+      "Civic Hatchback",
+      "Civic Si"
+    ]
+  },
+  {
+    "query": "1985 HONDA Civic Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "Civic Wagon",
+      "Civic Hatchback",
+      "CRX"
+    ]
+  },
+  {
+    "query": "2016 HONDA Accord Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Accord",
+      "Accord Sedan",
+      "Accord Crosstour"
+    ]
+  },
+  {
+    "query": "1992 HONDA Accord Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Accord",
+      "Accord Sedan",
+      "Accord Wagon"
+    ]
+  },
+  {
+    "query": "2022 CHEVROLET Camaro SS",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro ZL1",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "2024 CHEVROLET Camaro SS",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro ZL1",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1977 CHEVROLET El Camino",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevelle",
+      "Malibu",
+      "Monte Carlo"
+    ]
+  },
+  {
+    "query": "1987 CHEVROLET El Camino",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevelle",
+      "Malibu",
+      "Monte Carlo"
+    ]
+  },
+  {
+    "query": "2021 CHEVROLET Low Cab Forward 5500 XD",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Low Cab Forward 4500",
+      "Silverado 5500HD",
+      "Silverado"
+    ]
+  },
+  {
+    "query": "2017 CHEVROLET Low Cab Forward 4500",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Low Cab Forward 5500 XD",
+      "Silverado",
+      "Silverado 3500HD"
+    ]
   }
 ]
