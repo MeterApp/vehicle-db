@@ -1,7 +1,7 @@
 {
   "sourceId": "senatran-br-renavam",
   "sourceUrl": "https://dados.transportes.gov.br/dataset/registro-nacional-de-veiculos-automotores-renavam",
-  "retrievedAt": "2026-12-11",
+  "retrievedAt": "2026-12-16",
   "basis": "Vehicles in Brazil's registered fleet, manufactured 1990–2026",
   "models": [
     ["AUDI","A3",2,93773],
@@ -42,7 +42,8 @@
     ["CHERY","TIGGO 2",7,20477],
     ["CHERY","TIGGO 3X",7,8394],
     ["CHERY","TIGGO 5X",7,113685],
-    ["CHERY","TIGGO 7",7,116675],
+    ["CHERY","TIGGO 7",7,81998],
+    ["CHERY","TIGGO 7 PRO",7,34671],
     ["CHERY","TIGGO 8",7,69827],
     ["CHEVROLET","AGILE",2,249459],
     ["CHEVROLET","ASTRA",2,524981],
