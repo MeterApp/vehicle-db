@@ -8440,5 +8440,112 @@
       "Montero",
       "MONTERO"
     ]
+  },
+  {
+    "query": "2022 TOYOTA AXIO",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COROLLA",
+      "Corolla",
+      "COROLLA FIELDER",
+      "FIELDER"
+    ]
+  },
+  {
+    "query": "2025 TOYOTA AXIO",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COROLLA",
+      "Corolla",
+      "COROLLA FIELDER",
+      "FIELDER"
+    ]
+  },
+  {
+    "query": "1989 TOYOTA SOARER",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SUPRA",
+      "Supra"
+    ]
+  },
+  {
+    "query": "1986 TOYOTA MR2",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MR2 SPYDER",
+      "MR-2 GT",
+      "MR 2 LIMITED"
+    ]
+  },
+  {
+    "query": "2022 CADILLAC CT4-V Blackwing",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CT4",
+      "CT4 V",
+      "CT4 V AWD",
+      "CT5-V Blackwing"
+    ]
+  },
+  {
+    "query": "2026 CADILLAC CT4-V Blackwing",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CT4",
+      "CT4 V",
+      "CT4 V AWD",
+      "CT5-V Blackwing"
+    ]
+  },
+  {
+    "query": "2022 CADILLAC CT5-V Blackwing",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CT5",
+      "CT5 V",
+      "CT5 V AWD",
+      "CT4-V Blackwing"
+    ]
+  },
+  {
+    "query": "2025 CADILLAC CT5-V Blackwing",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CT5",
+      "CT5 V",
+      "CT5 V AWD",
+      "CT4-V Blackwing"
+    ]
+  },
+  {
+    "query": "2013 CADILLAC CTS-V Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CTS-V",
+      "CTS Coupe",
+      "CTS-V Wagon",
+      "CTS"
+    ]
+  },
+  {
+    "query": "2011 CADILLAC CTS-V Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CTS-V",
+      "CTS Coupe",
+      "CTS-V Wagon",
+      "CTS"
+    ]
   }
 ]
