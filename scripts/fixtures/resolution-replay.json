@@ -8683,5 +8683,23 @@
       "Silverado",
       "Silverado 3500HD"
     ]
+  },
+  {
+    "query": "2023 Chery Tiggo 7 Pro",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tiggo 7",
+      "TIGGO 7"
+    ]
+  },
+  {
+    "query": "2022 Chery Tiggo 7 Pro",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tiggo 7",
+      "TIGGO 7"
+    ]
   }
 ]

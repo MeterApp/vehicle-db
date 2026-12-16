@@ -411,6 +411,8 @@ export const RENAVAM_MODELS: [string, string, number, string[]?][] = [
   ["CHERY", "TIGGO 3X", 7, ["TIGGO3X"]],
   ["CHERY", "TIGGO 5X", 7, ["TIGGO5X", "TIGGO 5X"]],
   ["CHERY", "TIGGO 7", 7, ["TIGGO7"]],
+  // The Tiggo 7 Pro ("CAOACHERY/TIGGO7 PRO16TA") is a restyled body, not a Tiggo 7 trim.
+  ["CHERY", "TIGGO 7 PRO", 7, ["TIGGO7 PRO", "TIGGO 7 PRO"]],
   ["CHERY", "TIGGO 8", 7, ["TIGGO8"]],
   ["CHERY", "QQ", 2, ["QQ", "QQ3"]],
   ["CHERY", "FACE", 2],
