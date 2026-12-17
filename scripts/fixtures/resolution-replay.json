@@ -8767,5 +8767,147 @@
       "407 S",
       "407 SPORT SW"
     ]
+  },
+  {
+    "query": "1981 CHEVROLET Chevette",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cavalier",
+      "Citation",
+      "Vega"
+    ]
+  },
+  {
+    "query": "1984 CHEVROLET Chevette",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cavalier",
+      "Citation",
+      "Spectrum"
+    ]
+  },
+  {
+    "query": "1973 CHEVROLET Vega",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Monza",
+      "Nova",
+      "Chevette"
+    ]
+  },
+  {
+    "query": "1977 CHEVROLET Vega",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Monza",
+      "Nova",
+      "Chevette"
+    ]
+  },
+  {
+    "query": "1981 CHEVROLET Citation",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cavalier",
+      "Celebrity",
+      "Chevette"
+    ]
+  },
+  {
+    "query": "1970 CHEVROLET Nova",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevelle",
+      "Camaro",
+      "Vega"
+    ]
+  },
+  {
+    "query": "1977 CHEVROLET Nova",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevelle",
+      "Monza",
+      "Vega"
+    ]
+  },
+  {
+    "query": "1984 CHEVROLET Cavalier",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Citation",
+      "Chevette",
+      "Celebrity"
+    ]
+  },
+  {
+    "query": "1989 CHEVROLET Cavalier",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Citation",
+      "Corsica",
+      "Beretta"
+    ]
+  },
+  {
+    "query": "1988 CHEVROLET Spectrum",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sprint",
+      "Nova",
+      "Chevette"
+    ]
+  },
+  {
+    "query": "2015 GMC Sierra HD",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra Limited"
+    ]
+  },
+  {
+    "query": "2020 GMC Sierra HD",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra Limited"
+    ]
+  },
+  {
+    "query": "2020 HONDA Civic Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "Civic Hatchback",
+      "Civic Si",
+      "Civic Type R"
+    ]
+  },
+  {
+    "query": "2024 HONDA Civic Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "Civic Hatchback",
+      "Civic Si",
+      "Civic Type R"
+    ]
   }
 ]
