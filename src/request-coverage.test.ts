@@ -419,6 +419,23 @@ test("dated Fiat Türkiye Egea pages add the 2026 Tipo for Turkey without changi
   expect(searchVehicles("2026 Fiat Egea Cross", { fuzzy: false }).find(r => r.kind === "model" && r.modelName.toUpperCase().includes("EGEA"))).toBeUndefined();
 });
 
+test("dated Fiat Türkiye pages add the Egea Hatchback 2016-2023 without flattening it to the Tipo", () => {
+  for (const year of [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023]) {
+    const hit = searchVehicles(`${year} Fiat Egea Hatchback`, { fuzzy: false }).find(r => r.kind === "model");
+    expect(hit).toMatchObject({ makeId: 492, matchKind: "exact" });
+    expect(hit?.modelName.toUpperCase()).toBe("EGEA HATCHBACK");
+    expect(hit?.years).toContain(year);
+  }
+  // Only years with a dated Fiat Türkiye page count: 2015 predates the car, 2024-2026 pages list no hatchback.
+  for (const year of [2015, 2024, 2025, 2026]) {
+    const hit = searchVehicles(`${year} Fiat Egea Hatchback`, { fuzzy: false }).find(r => r.kind === "model" && r.modelName.toUpperCase() === "EGEA HATCHBACK");
+    expect(hit?.years ?? []).not.toContain(year);
+  }
+  // The Tipo and the UK Tipo Station Wagon are unchanged.
+  expect(searchVehicles("2026 Fiat Tipo", { fuzzy: false }).find(r => r.kind === "model")?.modelName.toUpperCase()).toBe("TIPO");
+  expect(searchVehicles("2018 Fiat Tipo Station Wagon", { fuzzy: false }).find(r => r.kind === "model")?.modelName.toUpperCase()).toBe("TIPO STATION WAGON");
+});
+
 test("dated Porsche Germany pages add the Cayenne Turbo E-Hybrid Coupe with GT Package without replacing the coupe", () => {
   for (const year of [2026, 2027]) {
     const hit = searchVehicles(`${year} Porsche Cayenne Turbo E-Hybrid Coupe with GT Package`, { fuzzy: false }).find(r => r.kind === "model");

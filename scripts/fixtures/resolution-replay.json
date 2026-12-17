@@ -9049,5 +9049,50 @@
       "Jetta",
       "JETTA"
     ]
+  },
+  {
+    "query": "2016 Fiat Egea Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tipo",
+      "TIPO",
+      "Tipo Station Wagon",
+      "TIPO EASY"
+    ]
+  },
+  {
+    "query": "2021 Fiat Egea Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tipo",
+      "TIPO",
+      "Tipo Station Wagon",
+      "TIPO EASY"
+    ]
+  },
+  {
+    "query": "2023 Fiat Egea Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tipo",
+      "TIPO",
+      "Tipo Station Wagon",
+      "TIPO EASY"
+    ]
   }
 ]
