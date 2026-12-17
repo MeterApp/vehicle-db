@@ -9094,5 +9094,161 @@
       "Tipo Station Wagon",
       "TIPO EASY"
     ]
+  },
+  {
+    "query": "2022 MAZDA Flair",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair Wagon",
+      "Flair Crossover",
+      "FLAIR 920"
+    ]
+  },
+  {
+    "query": "2026 MAZDA Flair",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair Wagon",
+      "Flair Crossover"
+    ]
+  },
+  {
+    "query": "2026 MAZDA Flair Wagon",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "Flair Crossover"
+    ]
+  },
+  {
+    "query": "2013 MAZDA Flair Wagon",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "Flair Crossover"
+    ]
+  },
+  {
+    "query": "2026 MAZDA Flair Crossover",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "Flair Wagon"
+    ]
+  },
+  {
+    "query": "2000 MAZDA Scrum",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Scrum Wagon",
+      "Scrum Truck"
+    ]
+  },
+  {
+    "query": "2022 MAZDA Scrum",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Scrum Wagon",
+      "Scrum Truck"
+    ]
+  },
+  {
+    "query": "2010 MAZDA Scrum",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Scrum Wagon",
+      "Scrum Truck"
+    ]
+  },
+  {
+    "query": "2024 MAZDA Scrum Wagon",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Scrum",
+      "SCRUM",
+      "Scrum Truck"
+    ]
+  },
+  {
+    "query": "2026 MAZDA Scrum Truck",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Scrum",
+      "SCRUM",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "2026 MAZDA Bongo Brawny Van",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bongo",
+      "BONGO",
+      "BONGO FRIENDEE A"
+    ]
+  },
+  {
+    "query": "2019 MAZDA Bongo Brawny Van",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bongo",
+      "BONGO",
+      "BONGO FRIENDEE A"
+    ]
+  },
+  {
+    "query": "2022 KIA Carens",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Carens Clavis",
+      "Seltos",
+      "Sonet"
+    ]
+  },
+  {
+    "query": "2024 KIA Carens",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Carens Clavis",
+      "Seltos",
+      "Sonet"
+    ]
+  },
+  {
+    "query": "2026 KIA Syros",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sonet",
+      "Seltos",
+      "Syros EV"
+    ]
+  },
+  {
+    "query": "2025 KIA Syros",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sonet",
+      "Seltos",
+      "Syros EV"
+    ]
   }
 ]
