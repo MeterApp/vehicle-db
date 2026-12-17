@@ -8909,5 +8909,59 @@
       "Civic Si",
       "Civic Type R"
     ]
+  },
+  {
+    "query": "2003 MITSUBISHI Eclipse Spyder",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclipse",
+      "ECLIPSE",
+      "Eclipse Convertible",
+      "Eclipse Cross"
+    ]
+  },
+  {
+    "query": "2010 MITSUBISHI Eclipse Spyder",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclipse",
+      "ECLIPSE",
+      "Eclipse Cross",
+      "Spyder"
+    ]
+  },
+  {
+    "query": "1997 MITSUBISHI Eclipse Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclipse",
+      "ECLIPSE",
+      "Eclipse Spyder"
+    ]
+  },
+  {
+    "query": "1994 LINCOLN Mark VIII",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mark VII",
+      "Mark LT",
+      "MARK LT",
+      "Continental"
+    ]
+  },
+  {
+    "query": "1998 LINCOLN Mark VIII",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mark VII",
+      "Mark LT",
+      "MARK LT",
+      "Town Car"
+    ]
   }
 ]
