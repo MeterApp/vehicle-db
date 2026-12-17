@@ -8963,5 +8963,91 @@
       "MARK LT",
       "Town Car"
     ]
+  },
+  {
+    "query": "2004 GMC Envoy XL",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Envoy",
+      "Envoy XUV",
+      "Envoy Denali"
+    ]
+  },
+  {
+    "query": "2006 GMC Envoy XL",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Envoy",
+      "Envoy XUV"
+    ]
+  },
+  {
+    "query": "2007 GMC Envoy XL",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Envoy"
+    ]
+  },
+  {
+    "query": "2005 GMC Envoy XUV",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Envoy",
+      "Envoy XL"
+    ]
+  },
+  {
+    "query": "2003 CHEVROLET TrailBlazer Ext",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Trailblazer",
+      "TRAILBLAZER",
+      "TrailBlazer EXT SS"
+    ]
+  },
+  {
+    "query": "2015 KIA Forte5",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forte",
+      "Forte Koup",
+      "Forte FE",
+      "Forte Eco"
+    ]
+  },
+  {
+    "query": "2017 KIA Forte5",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forte",
+      "Forte Koup",
+      "Forte FE"
+    ]
+  },
+  {
+    "query": "2019 VOLKSWAGEN Jetta GLI",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Jetta",
+      "JETTA",
+      "GLI"
+    ]
+  },
+  {
+    "query": "2020 VOLKSWAGEN Jetta GLI",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Jetta",
+      "JETTA"
+    ]
   }
 ]
