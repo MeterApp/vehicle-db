@@ -9690,5 +9690,115 @@
       "Taliant",
       "TALIANT"
     ]
+  },
+  {
+    "query": "2019 Nissan Terrano",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Terrano II",
+      "Qashqai",
+      "Juke"
+    ]
+  },
+  {
+    "query": "2022 Nissan Terrano",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Terrano II",
+      "Qashqai",
+      "Juke"
+    ]
+  },
+  {
+    "query": "2018 Nissan Tiida",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TW",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sentra",
+      "Latio",
+      "Pulsar"
+    ]
+  },
+  {
+    "query": "2022 Nissan Tiida",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TW",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sentra",
+      "Latio",
+      "Pulsar"
+    ]
+  },
+  {
+    "query": "2021 Suzuki Lapin",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alto",
+      "Alto Works"
+    ]
+  },
+  {
+    "query": "2026 Suzuki Lapin",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alto",
+      "Alto Works"
+    ]
+  },
+  {
+    "query": "2022 Suzuki Alto",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lapin",
+      "Alto Works",
+      "Alto K10"
+    ]
+  },
+  {
+    "query": "2025 Suzuki Alto",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lapin",
+      "Alto Works",
+      "Alto K10"
+    ]
   }
 ]
