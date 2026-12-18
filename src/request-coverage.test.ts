@@ -419,6 +419,21 @@ test("dated Fiat Türkiye Egea pages add the 2026 Tipo for Turkey without changi
   expect(searchVehicles("2026 Fiat Egea Cross", { fuzzy: false }).find(r => r.kind === "model" && r.modelName.toUpperCase().includes("EGEA"))).toBeUndefined();
 });
 
+test("dated Renault Türkiye pages add the Symbol 2013-2020 under the existing Symbol model", () => {
+  const before = searchVehicles("2012 Renault Symbol", { fuzzy: false }).find(r => r.kind === "model");
+  for (const year of [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021]) {
+    const hit = searchVehicles(`${year} Renault Symbol`, { fuzzy: false }).find(r => r.kind === "model");
+    expect(hit).toMatchObject({ makeId: 13647, matchKind: "exact", vehicleTypeId: 2 });
+    expect(hit?.modelName.toUpperCase()).toBe("SYMBOL");
+    expect(hit?.years).toContain(year);
+    // The same model row as the earlier years: not the Thalia, Clio Symbol or Symbioz.
+    expect(hit?.modelId).toBe(before?.modelId);
+  }
+  // The Symbol left the Renault Türkiye list in mid-2021: 2022 stays unclaimed.
+  const later = searchVehicles("2022 Renault Symbol", { fuzzy: false, sourceId: "manufacturer-reviewed-catalog" });
+  expect(later.some(r => r.kind === "model" && r.modelName.toUpperCase() === "SYMBOL" && (r.years ?? []).includes(2022))).toBe(false);
+});
+
 test("dated Fiat Türkiye pages add the Egea Hatchback 2016-2023 without flattening it to the Tipo", () => {
   for (const year of [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023]) {
     const hit = searchVehicles(`${year} Fiat Egea Hatchback`, { fuzzy: false }).find(r => r.kind === "model");
