@@ -9630,5 +9630,65 @@
       "CX-50",
       "CX-60"
     ]
+  },
+  {
+    "query": "2013 Renault Symbol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Thalia",
+      "THALIA",
+      "Thalia ou Symbol",
+      "Clio Symbol",
+      "CLIO SYMBOL",
+      "Symbioz",
+      "SYMBIOZ",
+      "Taliant",
+      "TALIANT"
+    ]
+  },
+  {
+    "query": "2017 Renault Symbol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Thalia",
+      "THALIA",
+      "Thalia ou Symbol",
+      "Clio Symbol",
+      "CLIO SYMBOL",
+      "Symbioz",
+      "SYMBIOZ",
+      "Taliant",
+      "TALIANT"
+    ]
+  },
+  {
+    "query": "2020 Renault Symbol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Thalia",
+      "THALIA",
+      "Thalia ou Symbol",
+      "Clio Symbol",
+      "CLIO SYMBOL",
+      "Symbioz",
+      "SYMBIOZ",
+      "Taliant",
+      "TALIANT"
+    ]
   }
 ]
