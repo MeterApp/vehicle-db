@@ -9250,5 +9250,219 @@
       "Seltos",
       "Syros EV"
     ]
+  },
+  {
+    "query": "2007 MAZDA MAZDASPEED3",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MAZDA3",
+      "3",
+      "MAZDASPEED6"
+    ]
+  },
+  {
+    "query": "2010 MAZDA Mazdaspeed3",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MAZDA3",
+      "3",
+      "MAZDASPEED6"
+    ]
+  },
+  {
+    "query": "2006 MAZDA MAZDASPEED6",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MAZDA6",
+      "6",
+      "MAZDASPEED3"
+    ]
+  },
+  {
+    "query": "2010 MAZDA MAZDA3",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MAZDASPEED3"
+    ]
+  },
+  {
+    "query": "2006 MAZDA MAZDA6",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MAZDASPEED6"
+    ]
+  },
+  {
+    "query": "2004 ACURA RSX Type-S",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RSX"
+    ]
+  },
+  {
+    "query": "2006 ACURA RSX Type S",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RSX"
+    ]
+  },
+  {
+    "query": "2004 ACURA RSX",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RSX Type-S"
+    ]
+  },
+  {
+    "query": "2024 ACURA Integra Type S",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Integra",
+      "Integra A-Spec"
+    ]
+  },
+  {
+    "query": "2024 ACURA Integra",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Integra Type S"
+    ]
+  },
+  {
+    "query": "2017 FORD Grand Tourneo Connect",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TOURNEO CONNECT",
+      "GRAND C-MAX"
+    ]
+  },
+  {
+    "query": "2024 FORD GRAND TOURNEO CONNECT",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TOURNEO CONNECT",
+      "TOURNEO CUSTOM"
+    ]
+  },
+  {
+    "query": "2025 BYD Song L EV",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SONG L DM-I",
+      "SONG PLUS",
+      "SONG PRO"
+    ]
+  },
+  {
+    "query": "2025 BYD Song L DM-i",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SONG L EV",
+      "SONG PLUS",
+      "SONG PRO"
+    ]
+  },
+  {
+    "query": "2025 BYD Qin PLUS DM-i",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "QIN PLUS EV",
+      "KING",
+      "HAN"
+    ]
+  },
+  {
+    "query": "2026 BYD Qin PLUS EV",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "QIN PLUS DM-I",
+      "KING",
+      "HAN"
+    ]
+  },
+  {
+    "query": "2013 MAZDA MAZDASPEED3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MAZDA3",
+      "3"
+    ]
+  },
+  {
+    "query": "2007 MAZDA MAZDASPEED6",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MAZDA6",
+      "6"
+    ]
+  },
+  {
+    "query": "2024 FORD Tourneo Connect",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GRAND TOURNEO CONNECT"
+    ]
+  },
+  {
+    "query": "2022 FORD Grand Tourneo Connect",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TOURNEO CONNECT"
+    ]
+  },
+  {
+    "query": "2005 ACURA RSX Type-S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RSX"
+    ]
+  },
+  {
+    "query": "2026 BYD Qin PLUS DM-i",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "QIN PLUS EV",
+      "KING"
+    ]
   }
 ]
