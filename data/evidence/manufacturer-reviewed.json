@@ -24207,6 +24207,182 @@
       "yearBasis": "catalog-year",
       "url": "https://www.byd.com/cn",
       "note": "BYD China's official site (byd.com/cn), opened 2026-12-18, lists '秦PLUS EV' (the battery-electric Qin PLUS sedan). Calendar catalog year 2026 only. No visual equivalence with any other BYD model (including Brazil's BYD KING) asserted. Facts only; no text or images copied. Retrieved 2026-12-18."
+    },
+    {
+      "year": 2017,
+      "makeId": 478,
+      "make": "NISSAN",
+      "model": "TITAN XD",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://usa.nissannews.com/en-US/releases/release-cde6f9f18c3d4135adf730a92ac072f6-us-2017-nissan-titan-xd-press-kit",
+      "note": "Nissan North America's '2017 Nissan TITAN XD Press Kit' (overview dated 2017-02-14): 'For the 2017 model year, TITAN XD continues'. Model year 2017. The heavy-duty TITAN XD pickup, a model of its own with its own longer frame and body, not the TITAN; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-18."
+    },
+    {
+      "year": 2018,
+      "makeId": 478,
+      "make": "NISSAN",
+      "model": "TITAN XD",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://usa.nissannews.com/en-US/releases/release-de3ca75de54443ef809fa8c4d2d59613-us-2018-nissan-titan-xd-press-kit",
+      "note": "Nissan North America's '2018 Nissan TITAN XD Press Kit' (2017-12-21): 'Now in its third year, the 2018 TITAN XD'. Model year 2018. The heavy-duty TITAN XD pickup, a model of its own with its own longer frame and body, not the TITAN; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-18."
+    },
+    {
+      "year": 2019,
+      "makeId": 478,
+      "make": "NISSAN",
+      "model": "TITAN XD",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://usa.nissannews.com/en-US/releases/release-715fb77451e5418b807f5e39ffa996df-us-2019-nissan-titan-xd-press-kit",
+      "note": "Nissan North America's '2019 Nissan TITAN XD Press Kit' (2018-09-27): the 2019 TITAN XD lineup in Crew Cab, King Cab and Single Cab. Model year 2019. The heavy-duty TITAN XD pickup, a model of its own with its own longer frame and body, not the TITAN; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-18."
+    },
+    {
+      "year": 2020,
+      "makeId": 478,
+      "make": "NISSAN",
+      "model": "TITAN XD",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://usa.nissannews.com/en-US/releases/2020-nissan-titan-press-kit",
+      "note": "Nissan North America's '2020 Nissan TITAN Press Kit' (2019-11-12): 'The 2020 TITAN XD remains the heavy hauler of the TITAN family', offered as Crew Cab 4x4. Model year 2020. The heavy-duty TITAN XD pickup, a model of its own with its own longer frame and body, not the TITAN; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-18."
+    },
+    {
+      "year": 2021,
+      "makeId": 478,
+      "make": "NISSAN",
+      "model": "TITAN XD",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://usa.nissannews.com/en-US/releases/2021-nissan-titan-press-kit",
+      "note": "Nissan North America's '2021 Nissan TITAN Press Kit' (2020-08-20): buyers can step up to the 2021 TITAN XD. Model year 2021. The heavy-duty TITAN XD pickup, a model of its own with its own longer frame and body, not the TITAN; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-18."
+    },
+    {
+      "year": 2022,
+      "makeId": 478,
+      "make": "NISSAN",
+      "model": "TITAN XD",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://usa.nissannews.com/en-US/releases/nissan-announces-us-pricing-for-2022-titan",
+      "note": "Nissan North America's release 'Nissan announces U.S. pricing for 2022 TITAN' (2022-01-28): U.S. pricing for the 2022 Nissan TITAN XD Crew Cab 4x4. Model year 2022. The heavy-duty TITAN XD pickup, a model of its own with its own longer frame and body, not the TITAN; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-18."
+    },
+    {
+      "year": 2023,
+      "makeId": 478,
+      "make": "NISSAN",
+      "model": "TITAN XD",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://usa.nissannews.com/en-US/releases/2023-nissan-titan-pricing-starts-at-39950",
+      "note": "Nissan North America's release '2023 Nissan TITAN pricing starts at $39,950' (2022-08-10): U.S. pricing for the 2023 Nissan TITAN XD Crew Cab 4x4. Model year 2023. The heavy-duty TITAN XD pickup, a model of its own with its own longer frame and body, not the TITAN; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-18."
+    },
+    {
+      "year": 2024,
+      "makeId": 478,
+      "make": "NISSAN",
+      "model": "TITAN XD",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://usa.nissannews.com/en-US/releases/2024-nissan-titan-pricing-starts-at-45770",
+      "note": "Nissan North America's release '2024 Nissan TITAN pricing starts at $45,770' (2023-08-02): U.S. pricing for the 2024 Nissan TITAN XD; nissanusa.com's discontinued TITAN page names 2024 the final year of production. Model year 2024. The heavy-duty TITAN XD pickup, a model of its own with its own longer frame and body, not the TITAN; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-18."
+    },
+    {
+      "year": 2026,
+      "makeId": 473,
+      "make": "MAZDA",
+      "model": "EZ-60",
+      "vehicleTypeId": 7,
+      "market": "CN",
+      "yearBasis": "catalog-year",
+      "url": "https://www.changan-mazda.com.cn/",
+      "note": "Changan Mazda's live China site, opened 2026-12-18: the homepage presents the MAZDA EZ-60 SUV with order ('即刻下订') and test-drive booking, and its model list names MAZDA EZ-60 beside EZ-6, CX-50, CX-5 and CX-30. Mazda's newsroom (CX-6e release, 2026-01-12) says the EZ-60 was unveiled at Auto Shanghai 2025. 2026 only. Calendar catalog year in China only, not factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-18."
+    },
+    {
+      "year": 1992,
+      "makeId": 452,
+      "make": "BMW",
+      "model": "3 Series Coupe",
+      "vehicleTypeId": 2,
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-463-0.bmw-3-series-coupe-e36.html",
+      "note": "BMW Group Classic page 'BMW 3 Series Coupé (E36)': the two-door coupé of the third 3 Series generation, 'launched in the marketplace in 1992 and was discontinued in 1998' (production 10/1990-04/1999). BMW AG's German media information '50 Jahre BMW 3er Reihe' (07/2025, newsroom.bmwgroup.com) dates the first BMW 3er Coupé to the start of 1992 and its successor to April 1999. Calendar year 1992 within BMW's stated 1992-1998 market period; not factory model year. The coupé body, not the 3 Series saloon, Touring or Cabrio; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-18."
+    },
+    {
+      "year": 1993,
+      "makeId": 452,
+      "make": "BMW",
+      "model": "3 Series Coupe",
+      "vehicleTypeId": 2,
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-463-0.bmw-3-series-coupe-e36.html",
+      "note": "BMW Group Classic page 'BMW 3 Series Coupé (E36)': the two-door coupé of the third 3 Series generation, 'launched in the marketplace in 1992 and was discontinued in 1998' (production 10/1990-04/1999). BMW AG's German media information '50 Jahre BMW 3er Reihe' (07/2025, newsroom.bmwgroup.com) dates the first BMW 3er Coupé to the start of 1992 and its successor to April 1999. Calendar year 1993 within BMW's stated 1992-1998 market period; not factory model year. The coupé body, not the 3 Series saloon, Touring or Cabrio; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-18."
+    },
+    {
+      "year": 1994,
+      "makeId": 452,
+      "make": "BMW",
+      "model": "3 Series Coupe",
+      "vehicleTypeId": 2,
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-463-0.bmw-3-series-coupe-e36.html",
+      "note": "BMW Group Classic page 'BMW 3 Series Coupé (E36)': the two-door coupé of the third 3 Series generation, 'launched in the marketplace in 1992 and was discontinued in 1998' (production 10/1990-04/1999). BMW AG's German media information '50 Jahre BMW 3er Reihe' (07/2025, newsroom.bmwgroup.com) dates the first BMW 3er Coupé to the start of 1992 and its successor to April 1999. Calendar year 1994 within BMW's stated 1992-1998 market period; not factory model year. The coupé body, not the 3 Series saloon, Touring or Cabrio; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-18."
+    },
+    {
+      "year": 1995,
+      "makeId": 452,
+      "make": "BMW",
+      "model": "3 Series Coupe",
+      "vehicleTypeId": 2,
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-463-0.bmw-3-series-coupe-e36.html",
+      "note": "BMW Group Classic page 'BMW 3 Series Coupé (E36)': the two-door coupé of the third 3 Series generation, 'launched in the marketplace in 1992 and was discontinued in 1998' (production 10/1990-04/1999). BMW AG's German media information '50 Jahre BMW 3er Reihe' (07/2025, newsroom.bmwgroup.com) dates the first BMW 3er Coupé to the start of 1992 and its successor to April 1999. Calendar year 1995 within BMW's stated 1992-1998 market period; not factory model year. The coupé body, not the 3 Series saloon, Touring or Cabrio; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-18."
+    },
+    {
+      "year": 1996,
+      "makeId": 452,
+      "make": "BMW",
+      "model": "3 Series Coupe",
+      "vehicleTypeId": 2,
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-463-0.bmw-3-series-coupe-e36.html",
+      "note": "BMW Group Classic page 'BMW 3 Series Coupé (E36)': the two-door coupé of the third 3 Series generation, 'launched in the marketplace in 1992 and was discontinued in 1998' (production 10/1990-04/1999). BMW AG's German media information '50 Jahre BMW 3er Reihe' (07/2025, newsroom.bmwgroup.com) dates the first BMW 3er Coupé to the start of 1992 and its successor to April 1999. Calendar year 1996 within BMW's stated 1992-1998 market period; not factory model year. The coupé body, not the 3 Series saloon, Touring or Cabrio; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-18."
+    },
+    {
+      "year": 1997,
+      "makeId": 452,
+      "make": "BMW",
+      "model": "3 Series Coupe",
+      "vehicleTypeId": 2,
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-463-0.bmw-3-series-coupe-e36.html",
+      "note": "BMW Group Classic page 'BMW 3 Series Coupé (E36)': the two-door coupé of the third 3 Series generation, 'launched in the marketplace in 1992 and was discontinued in 1998' (production 10/1990-04/1999). BMW AG's German media information '50 Jahre BMW 3er Reihe' (07/2025, newsroom.bmwgroup.com) dates the first BMW 3er Coupé to the start of 1992 and its successor to April 1999. Calendar year 1997 within BMW's stated 1992-1998 market period; not factory model year. The coupé body, not the 3 Series saloon, Touring or Cabrio; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-18."
+    },
+    {
+      "year": 1998,
+      "makeId": 452,
+      "make": "BMW",
+      "model": "3 Series Coupe",
+      "vehicleTypeId": 2,
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-463-0.bmw-3-series-coupe-e36.html",
+      "note": "BMW Group Classic page 'BMW 3 Series Coupé (E36)': the two-door coupé of the third 3 Series generation, 'launched in the marketplace in 1992 and was discontinued in 1998' (production 10/1990-04/1999). BMW AG's German media information '50 Jahre BMW 3er Reihe' (07/2025, newsroom.bmwgroup.com) dates the first BMW 3er Coupé to the start of 1992 and its successor to April 1999. Calendar year 1998 within BMW's stated 1992-1998 market period; not factory model year. The coupé body, not the 3 Series saloon, Touring or Cabrio; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-18."
     }
   ],
   "catalogYearMetadata": {

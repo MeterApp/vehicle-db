@@ -4110,7 +4110,7 @@
   {
     "query": "2020 Nissan Titan XD",
     "cohort": "synthetic",
-    "expectedStatus": "YEAR_UNVERIFIED",
+    "expectedStatus": "MATCHED",
     "forbiddenModelNames": [
       "Titan",
       "TITAN"
@@ -9463,6 +9463,172 @@
     "forbiddenModelNames": [
       "QIN PLUS EV",
       "KING"
+    ]
+  },
+  {
+    "query": "2018 MERCEDES-BENZ AMG GT Roadster",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG GT",
+      "AMG GT C Roadster",
+      "AMG GT C",
+      "MERCEDES-AMG GT"
+    ]
+  },
+  {
+    "query": "2021 Mercedes-Benz AMG GT Roadster",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG GT",
+      "AMG GT C Roadster",
+      "AMG GT R Roadster"
+    ]
+  },
+  {
+    "query": "2019 MERCEDES-BENZ AMG GT C Roadster",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG GT C",
+      "AMG GT Roadster",
+      "AMG GT",
+      "MERCEDES-AMG GT C"
+    ]
+  },
+  {
+    "query": "2020 Mercedes-Benz AMG GT R Roadster",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG GT R",
+      "AMG GT C Roadster",
+      "AMG GT Roadster"
+    ]
+  },
+  {
+    "query": "2019 MERCEDES-BENZ AMG GT C",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG GT C Roadster"
+    ]
+  },
+  {
+    "query": "2019 MERCEDES-BENZ AMG GT",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG GT Roadster"
+    ]
+  },
+  {
+    "query": "2006 NISSAN 350Z Roadster",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350Z",
+      "370Z Roadster"
+    ]
+  },
+  {
+    "query": "2004 Nissan 350Z Roadster",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350Z"
+    ]
+  },
+  {
+    "query": "2006 NISSAN 350Z",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350Z Roadster"
+    ]
+  },
+  {
+    "query": "2021 NISSAN TITAN XD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TITAN",
+      "Titan 2WD",
+      "Titan 4WD"
+    ]
+  },
+  {
+    "query": "2017 Nissan Titan XD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TITAN",
+      "Titan 2WD",
+      "Titan 4WD"
+    ]
+  },
+  {
+    "query": "2024 NISSAN TITAN XD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TITAN",
+      "Titan 2WD",
+      "Titan 4WD",
+      "Titan 4WD PRO4X"
+    ]
+  },
+  {
+    "query": "2021 NISSAN TITAN",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TITAN XD"
+    ]
+  },
+  {
+    "query": "1996 BMW 3 Series Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "3 SERIES",
+      "3ER REIHE",
+      "3 SERIES TOURING",
+      "3 Series Convertible"
+    ]
+  },
+  {
+    "query": "1996 BMW 3 SERIES",
+    "cohort": "synthetic",
+    "expectedStatus": "AMBIGUOUS",
+    "forbiddenModelNames": [
+      "3 Series Coupe"
+    ]
+  },
+  {
+    "query": "2026 MAZDA EZ-60",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "EZ-6",
+      "CX-50",
+      "CX-60"
     ]
   }
 ]
