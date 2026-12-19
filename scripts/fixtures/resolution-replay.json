@@ -10051,5 +10051,200 @@
       "Montero Sport",
       "Triton"
     ]
+  },
+  {
+    "query": "1988 Aston Martin Virage",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Virage Volante",
+      "VIRAGE VOLANTE",
+      "V8",
+      "V8 Vantage"
+    ]
+  },
+  {
+    "query": "1989 Aston Martin Virage",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Virage Volante",
+      "VIRAGE VOLANTE",
+      "V8",
+      "V8 Vantage"
+    ]
+  },
+  {
+    "query": "1992 Aston Martin Virage Volante",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Virage",
+      "VIRAGE",
+      "V8",
+      "V8 Vantage"
+    ]
+  },
+  {
+    "query": "1994 Aston Martin Virage Volante",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Virage",
+      "VIRAGE",
+      "V8",
+      "V8 Vantage"
+    ]
+  },
+  {
+    "query": "1996 Aston Martin Virage Volante",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Virage",
+      "VIRAGE",
+      "V8",
+      "V8 Vantage"
+    ]
+  },
+  {
+    "query": "1982 Toyota Camry",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Corona",
+      "Camry Hybrid",
+      "Celica Camry"
+    ]
+  },
+  {
+    "query": "1986 Toyota Camry",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Corona",
+      "Camry Hybrid",
+      "Celica Camry"
+    ]
+  },
+  {
+    "query": "1989 Toyota Camry",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Corona",
+      "Camry Hybrid",
+      "Celica Camry"
+    ]
+  },
+  {
+    "query": "1970 Toyota Celica",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camry",
+      "Supra",
+      "Celica Supra",
+      "Corona"
+    ]
+  },
+  {
+    "query": "1977 Toyota Celica",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camry",
+      "Supra",
+      "Celica Supra",
+      "Corona"
+    ]
+  },
+  {
+    "query": "1981 Toyota Celica",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camry",
+      "Supra",
+      "Celica Supra",
+      "Corona"
+    ]
+  },
+  {
+    "query": "2023 Honda BR-V",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "WR-V",
+      "HR-V",
+      "CR-V",
+      "Mobilio"
+    ]
+  },
+  {
+    "query": "2026 Honda BR-V",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "WR-V",
+      "HR-V",
+      "CR-V",
+      "Mobilio"
+    ]
   }
 ]
