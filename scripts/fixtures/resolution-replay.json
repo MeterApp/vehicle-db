@@ -9800,5 +9800,101 @@
       "Alto Works",
       "Alto K10"
     ]
+  },
+  {
+    "query": "2019 Toyota Quantum",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "vehicleTypeId": 5
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Hiace",
+      "HIACE"
+    ]
+  },
+  {
+    "query": "2026 Toyota Quantum",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "vehicleTypeId": 5
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Hiace",
+      "HIACE"
+    ]
+  },
+  {
+    "query": "2022 Toyota Starlet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Starlet Cross",
+      "Baleno",
+      "BALENO"
+    ]
+  },
+  {
+    "query": "2026 Toyota Starlet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Starlet Cross",
+      "Baleno",
+      "BALENO"
+    ]
+  },
+  {
+    "query": "2018 Volkswagen Teramont",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Teramont X",
+      "Atlas",
+      "ATLAS"
+    ]
+  },
+  {
+    "query": "2022 Volkswagen Teramont",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Teramont X",
+      "Atlas",
+      "ATLAS"
+    ]
+  },
+  {
+    "query": "2010 Lexus LFA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LX",
+      "LS",
+      "LC"
+    ]
   }
 ]

@@ -24724,6 +24724,171 @@
       "yearBasis": "catalog-year",
       "url": "https://www.suzuki.co.jp/car/alto/",
       "note": "Official Suzuki Japan Alto model page (suzuki.co.jp/car/alto/), read live 2026-12-18: current model page with quote and test-drive links. Suzuki's kei-car Alto hatchback. Calendar marketed year in Japan only, not factory model year or visual-generation equivalence with other markets' Alto rows. The Alto Lapin/Lapin and Alto Works are not claimed. Facts only; no text or images copied. Retrieved 2026-12-18."
+    },
+    {
+      "year": 2019,
+      "makeId": 448,
+      "make": "TOYOTA",
+      "model": "Quantum",
+      "vehicleTypeId": 5,
+      "market": "ZA",
+      "url": "https://www.toyota.co.za/connect/article/new-models-2019",
+      "note": "Toyota South Africa Connect article 'New Models 2019' dated 2019-09-18: introduces the all-new, new-generation Toyota Quantum, available in bus and panel van derivatives. Toyota South Africa's Quantum minibus (bus) and panel van, the 300-series body Toyota SA sells as Quantum beside the older Hiace Ses'fikile. Calendar marketed year in South Africa only, not factory model year or visual-generation equivalence with other markets' Hiace rows. The Hiace Ses'fikile is not claimed. Facts only; no text or images copied. Retrieved 2026-12-19.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2021,
+      "makeId": 448,
+      "make": "TOYOTA",
+      "model": "Quantum",
+      "vehicleTypeId": 5,
+      "market": "ZA",
+      "url": "https://www.toyota.co.za/connect/article/toyota-hiace-and-quantum-models-upgraded",
+      "note": "Toyota South Africa Connect article 'Toyota Hiace and Quantum models upgraded' dated 2021-01-18: the Quantum range gains comfort, convenience and exterior upgrades on selected models, with bus derivative prices. Toyota South Africa's Quantum minibus (bus) and panel van, the 300-series body Toyota SA sells as Quantum beside the older Hiace Ses'fikile. Calendar marketed year in South Africa only, not factory model year or visual-generation equivalence with other markets' Hiace rows. The Hiace Ses'fikile is not claimed. Facts only; no text or images copied. Retrieved 2026-12-19.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2022,
+      "makeId": 448,
+      "make": "TOYOTA",
+      "model": "Quantum",
+      "vehicleTypeId": 5,
+      "market": "ZA",
+      "url": "https://www.toyota.co.za/connect/article/6-seater-toyota-quantum",
+      "note": "Toyota South Africa Connect article dated 2022-07-07 featuring the six-seater Quantum VX Premium and the 9-seater Quantum VX. Toyota South Africa's Quantum minibus (bus) and panel van, the 300-series body Toyota SA sells as Quantum beside the older Hiace Ses'fikile. Calendar marketed year in South Africa only, not factory model year or visual-generation equivalence with other markets' Hiace rows. The Hiace Ses'fikile is not claimed. Facts only; no text or images copied. Retrieved 2026-12-19.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2024,
+      "makeId": 448,
+      "make": "TOYOTA",
+      "model": "Quantum",
+      "vehicleTypeId": 5,
+      "market": "ZA",
+      "url": "https://web.archive.org/web/20240223212836/https://www.toyota.co.za/vehicles/quantum-bus",
+      "note": "Official Toyota South Africa Quantum Bus model page (toyota.co.za/vehicles/quantum-bus), Internet Archive capture 2024-02-23: Quantum Bus range page with Quantum VX gallery and derivatives. The capture date establishes the page was live in that calendar year; the cited copy is the Internet Archive's. Toyota South Africa's Quantum minibus (bus) and panel van, the 300-series body Toyota SA sells as Quantum beside the older Hiace Ses'fikile. Calendar marketed year in South Africa only, not factory model year or visual-generation equivalence with other markets' Hiace rows. The Hiace Ses'fikile is not claimed. Facts only; no text or images copied. Retrieved 2026-12-19.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2025,
+      "makeId": 448,
+      "make": "TOYOTA",
+      "model": "Quantum",
+      "vehicleTypeId": 5,
+      "market": "ZA",
+      "url": "https://web.archive.org/web/20250718094546/https://www.toyota.co.za/vehicles/quantum-bus",
+      "note": "Official Toyota South Africa Quantum Bus model page, Internet Archive capture 2025-07-18: lists derivatives such as Quantum 2.8 LWB GL 11-s and Quantum 2.8 SLWB GL 14-s. The capture date establishes the page was live in that calendar year; the cited copy is the Internet Archive's. Toyota South Africa's Quantum minibus (bus) and panel van, the 300-series body Toyota SA sells as Quantum beside the older Hiace Ses'fikile. Calendar marketed year in South Africa only, not factory model year or visual-generation equivalence with other markets' Hiace rows. The Hiace Ses'fikile is not claimed. Facts only; no text or images copied. Retrieved 2026-12-19.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 448,
+      "make": "TOYOTA",
+      "model": "Quantum",
+      "vehicleTypeId": 5,
+      "market": "ZA",
+      "url": "https://www.toyota.co.za/vehicles/quantum-bus",
+      "note": "Official Toyota South Africa Quantum Bus model page, read live 2026-12-19: current range with Quantum 2.8 LWB GL 11-s, LWB VX 6-s and 9-s, SLWB GL 14-s derivatives. Toyota South Africa's Quantum minibus (bus) and panel van, the 300-series body Toyota SA sells as Quantum beside the older Hiace Ses'fikile. Calendar marketed year in South Africa only, not factory model year or visual-generation equivalence with other markets' Hiace rows. The Hiace Ses'fikile is not claimed. Facts only; no text or images copied. Retrieved 2026-12-19.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2020,
+      "makeId": 448,
+      "make": "TOYOTA",
+      "model": "Starlet",
+      "vehicleTypeId": 2,
+      "market": "ZA",
+      "url": "https://www.toyota.co.za/connect/article/a-new-chapter-the-toyota-starlet",
+      "note": "Toyota South Africa Connect article 'A new chapter - the Toyota Starlet' dated 2020-10-12: introduces the new Toyota Starlet, the first vehicle of the Toyota-Suzuki collaboration; the 2022-06-07 article dates its launch to September 2020. Toyota South Africa's Starlet five-door hatchback (built with Suzuki). Calendar marketed year in South Africa only, not factory model year or visual-generation equivalence with other markets' rows; no twin relationship with the Suzuki Baleno is asserted here. The Starlet Cross is a separate model and is not claimed. Facts only; no text or images copied. Retrieved 2026-12-19.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2022,
+      "makeId": 448,
+      "make": "TOYOTA",
+      "model": "Starlet",
+      "vehicleTypeId": 2,
+      "market": "ZA",
+      "url": "https://www.toyota.co.za/connect/article/the-all-new-toyota-starlet",
+      "note": "Toyota South Africa Connect article 'The all-new Toyota Starlet shines bright' dated 2022-06-07: the new Starlet with revised front and rear styling is on the road, replacing the Starlet launched in September 2020. Both shapes were marketed in calendar 2022; one catalog row by year, no generation asserted. Toyota South Africa's Starlet five-door hatchback (built with Suzuki). Calendar marketed year in South Africa only, not factory model year or visual-generation equivalence with other markets' rows; no twin relationship with the Suzuki Baleno is asserted here. The Starlet Cross is a separate model and is not claimed. Facts only; no text or images copied. Retrieved 2026-12-19.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2026,
+      "makeId": 448,
+      "make": "TOYOTA",
+      "model": "Starlet",
+      "vehicleTypeId": 2,
+      "market": "ZA",
+      "url": "https://www.toyota.co.za/vehicles/starlet",
+      "note": "Official Toyota South Africa Starlet model page, read live 2026-12-19: current range with Starlet 1.5 Neo XS, Neo XS AT, Neo XR and Neo XR AT derivatives. Toyota South Africa's Starlet five-door hatchback (built with Suzuki). Calendar marketed year in South Africa only, not factory model year or visual-generation equivalence with other markets' rows; no twin relationship with the Suzuki Baleno is asserted here. The Starlet Cross is a separate model and is not claimed. Facts only; no text or images copied. Retrieved 2026-12-19.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2018,
+      "makeId": 482,
+      "make": "VOLKSWAGEN",
+      "model": "Teramont",
+      "vehicleTypeId": 7,
+      "market": "RU",
+      "url": "https://web.archive.org/web/20180702233332/https://www.volkswagen.ru/ru/models/teramont.html",
+      "note": "Official Volkswagen Russia Teramont model page (volkswagen.ru/ru/models/teramont.html), Internet Archive capture 2018-07-02: Teramont offered in four equipment levels with a four-year warranty. Volkswagen Russia's seven-seat Teramont SUV (the 2021 update is the facelifted body, 'в новом кузове'). The capture date establishes the page was live in that calendar year; the cited copy is the Internet Archive's. Calendar marketed year in Russia only, not factory model year or visual-generation equivalence with other markets' rows. The Teramont X and the Atlas rows are not claimed. Facts only; no text or images copied. Retrieved 2026-12-19.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2019,
+      "makeId": 482,
+      "make": "VOLKSWAGEN",
+      "model": "Teramont",
+      "vehicleTypeId": 7,
+      "market": "RU",
+      "url": "https://web.archive.org/web/20190329112820/https://www.volkswagen.ru/ru/models/teramont.html",
+      "note": "Official Volkswagen Russia Teramont model page, Internet Archive capture 2019-03-29: buy page for the Teramont 2018/2019 with equipment levels in stock. Volkswagen Russia's seven-seat Teramont SUV (the 2021 update is the facelifted body, 'в новом кузове'). The capture date establishes the page was live in that calendar year; the cited copy is the Internet Archive's. Calendar marketed year in Russia only, not factory model year or visual-generation equivalence with other markets' rows. The Teramont X and the Atlas rows are not claimed. Facts only; no text or images copied. Retrieved 2026-12-19.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2020,
+      "makeId": 482,
+      "make": "VOLKSWAGEN",
+      "model": "Teramont",
+      "vehicleTypeId": 7,
+      "market": "RU",
+      "url": "https://web.archive.org/web/20200606010040/https://www.volkswagen.ru/ru/models/teramont.html",
+      "note": "Official Volkswagen Russia Teramont model page, Internet Archive capture 2020-06-06: Teramont online showroom with equipment levels and from-prices in roubles. Volkswagen Russia's seven-seat Teramont SUV (the 2021 update is the facelifted body, 'в новом кузове'). The capture date establishes the page was live in that calendar year; the cited copy is the Internet Archive's. Calendar marketed year in Russia only, not factory model year or visual-generation equivalence with other markets' rows. The Teramont X and the Atlas rows are not claimed. Facts only; no text or images copied. Retrieved 2026-12-19.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2021,
+      "makeId": 482,
+      "make": "VOLKSWAGEN",
+      "model": "Teramont",
+      "vehicleTypeId": 7,
+      "market": "RU",
+      "url": "https://web.archive.org/web/20210304114422/https://www.volkswagen.ru/ru/models/teramont-new.html",
+      "note": "Official Volkswagen Russia page for the new Teramont 2021 (volkswagen.ru/ru/models/teramont-new.html), Internet Archive capture 2021-03-04. Volkswagen Russia's seven-seat Teramont SUV (the 2021 update is the facelifted body, 'в новом кузове'). The capture date establishes the page was live in that calendar year; the cited copy is the Internet Archive's. Calendar marketed year in Russia only, not factory model year or visual-generation equivalence with other markets' rows. The Teramont X and the Atlas rows are not claimed. Facts only; no text or images copied. Retrieved 2026-12-19.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2022,
+      "makeId": 482,
+      "make": "VOLKSWAGEN",
+      "model": "Teramont",
+      "vehicleTypeId": 7,
+      "market": "RU",
+      "url": "https://web.archive.org/web/20220219145846/https://www.volkswagen.ru/ru/models/teramont-new.html",
+      "note": "Official Volkswagen Russia new Teramont page, Internet Archive capture 2022-02-19: equipment levels and prices ('Комплектации и цены'); the 2022-12-07 capture of teramont.html still lists it with a from-price. Volkswagen Russia's seven-seat Teramont SUV (the 2021 update is the facelifted body, 'в новом кузове'). The capture date establishes the page was live in that calendar year; the cited copy is the Internet Archive's. Calendar marketed year in Russia only, not factory model year or visual-generation equivalence with other markets' rows. The Teramont X and the Atlas rows are not claimed. Facts only; no text or images copied. Retrieved 2026-12-19.",
+      "yearBasis": "catalog-year"
+    },
+    {
+      "year": 2010,
+      "makeId": 515,
+      "make": "LEXUS",
+      "model": "LFA",
+      "vehicleTypeId": 2,
+      "market": "JP",
+      "url": "https://global.toyota/en/detail/308263",
+      "note": "Toyota Motor Corporation press release 'Lexus Debuts LFA', Tokyo, 2009-10-21: the two-seat LFA supercar, 500 units worldwide, price approx. 37.5 million yen in Japan, production/sales period December 2010 to December 2012 (tentative sales outline). Calendar year 2010 is the stated start of sales; Japan is the market whose price the release gives. Not factory model year; no market other than Japan is claimed (European-market specifications are listed but no European market is named). Facts only; no text or images copied. Retrieved 2026-12-19.",
+      "yearBasis": "catalog-year"
     }
   ],
   "catalogYearMetadata": {
