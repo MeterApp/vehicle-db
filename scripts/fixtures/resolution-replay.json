@@ -9896,5 +9896,160 @@
       "LS",
       "LC"
     ]
+  },
+  {
+    "query": "2023 Genesis Electrified GV70",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GV70",
+      "GV70 AWD",
+      "GV60",
+      "GV80"
+    ]
+  },
+  {
+    "query": "2020 Subaru WRX STI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "WRX",
+      "Impreza",
+      "BRZ"
+    ]
+  },
+  {
+    "query": "2015 Subaru WRX STI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "WRX",
+      "Impreza"
+    ]
+  },
+  {
+    "query": "2018 Subaru Impreza 4-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impreza 5-Door",
+      "Impreza Sport 5-Door",
+      "WRX",
+      "Crosstrek"
+    ]
+  },
+  {
+    "query": "2016 Subaru Impreza 4-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impreza 5-Door",
+      "WRX STI",
+      "WRX"
+    ]
+  },
+  {
+    "query": "2017 Volkswagen Beetle Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Beetle",
+      "BEETLE",
+      "Golf Cabriolet",
+      "Eos"
+    ]
+  },
+  {
+    "query": "2013 Volkswagen Beetle Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Beetle",
+      "BEETLE"
+    ]
+  },
+  {
+    "query": "2022 Mitsubishi Attrage",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TH",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mirage",
+      "Mirage G4",
+      "Lancer"
+    ]
+  },
+  {
+    "query": "2026 Mitsubishi Attrage",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TH",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mirage",
+      "Mirage G4",
+      "Xpander"
+    ]
+  },
+  {
+    "query": "2016 Mitsubishi Pajero Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TH",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pajero",
+      "Montero Sport",
+      "Triton"
+    ]
+  },
+  {
+    "query": "2026 Mitsubishi Pajero Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TH",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pajero",
+      "Montero Sport",
+      "Triton"
+    ]
   }
 ]
