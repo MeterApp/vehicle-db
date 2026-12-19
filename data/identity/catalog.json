@@ -24317,6 +24317,28 @@
     },
     {
       "identityId": "genesis:electrified-gv70",
+      "year": 2023,
+      "makeId": 5083,
+      "modelId": 3023423525,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first",
+        "oem:genesis-electrified-gv70-us-2023"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-gv70:first",
+      "year": 2023,
+      "makeId": 5083,
+      "modelId": 3023423525,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first",
+        "oem:genesis-electrified-gv70-us-2023"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-gv70",
       "year": 2024,
       "makeId": 5083,
       "modelId": 2632523205,
@@ -38080,6 +38102,13 @@
       "url": "https://newsroom.genesis.com/genesis-premieres-the-electric-model-of-gv70-at-auto-guangzhou-2021/",
       "retrievedAt": "2026-11-05",
       "note": "Premiered at Auto Guangzhou on 19 November 2021; Korean sales from March 2022 (Genesis, 2 December 2024); US model year 2023, built in Montgomery, Alabama. Genesis revealed the redesign on 2 December 2024 for Korean sales in Q1 2025; US pricing for the 2026 GV70 came in March 2025. This slug's 2024-2025 rows are US model years of the original front. Bodies: five-door midsize luxury SUV. Launched 2022-03."
+    },
+    {
+      "id": "oem:genesis-electrified-gv70-us-2023",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://prnewswire.com/news-releases/genesis-electrified-gv70-assembled-in-usa-now-arriving-at-us-retailers-301776944.html",
+      "retrievedAt": "2026-12-19",
+      "note": "Genesis Motor America release of 21 March 2023: the 2023 Electrified GV70, assembled in Montgomery, Alabama, arrives at U.S. retailers. US model year 2023 of the original front."
     },
     {
       "id": "oem:genesis-electrified-gv70-first-facelift-2026",
