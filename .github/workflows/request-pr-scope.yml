@@ -19,6 +19,8 @@ permissions:
 jobs:
   scope:
     name: Request PR scope
+    # Match REQUEST_BRANCH_PREFIX before allocating a runner or installing dependencies.
+    if: startsWith(github.event.pull_request.head.ref, 'request/')
     runs-on: ubuntu-latest
     steps:
       - name: Checkout the base branch
