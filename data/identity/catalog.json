@@ -15252,6 +15252,256 @@
     },
     {
       "identityId": "toyota:prado",
+      "year": 1990,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 1991,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 1992,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 1993,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 1994,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 1995,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 1996,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 1997,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 1998,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 1999,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2000,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2001,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2002,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2003,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2004,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2005,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2006,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2007,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2008,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2009,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2010,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2011,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2012,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2013,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2014,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
       "year": 2015,
       "makeId": 448,
       "modelId": 4481618588,
@@ -39684,6 +39934,13 @@
       "url": "https://web.archive.org/web/20240112131843/https://www.lamborghini.com/en-en/models/huracan/huracan-sto",
       "retrievedAt": "2026-12-10",
       "note": "Automobili Lamborghini's own model page for the Huracan STO (title 'Lamborghini Huracan STO'), Internet Archive capture 2024-01-12, offers the STO in the current range. Calendar year of the capture only; the STO is the same Huracan coupe derivative named in the US scope. Links the IT catalog row of that year to the derivative; no new visual identity is asserted."
+    },
+    {
+      "id": "oem:toyota-prado-jp-ucar",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-LAND_CRUISER_PRADO/",
+      "retrievedAt": "2026-12-20",
+      "note": "Toyota Japan used-car catalog page for the Land Cruiser Prado lists the Japanese generations with their sale periods: 1990/4-1996/5, 1996/5-2002/10, 2002/10-2009/9 and 2009/9-2024/4, after which Japan sells the successor as Land Cruiser 250. Calendar years on sale in Japan; links the JP rows to the Prado line only, no generation or visual equivalence asserted."
     }
   ],
   "homologation": [],

@@ -10246,5 +10246,187 @@
       "CR-V",
       "Mobilio"
     ]
+  },
+  {
+    "query": "2018 MINI Cooper Hardtop 4 Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cooper Hardtop 2 door",
+      "Cooper S Hardtop 4 door",
+      "Clubman",
+      "Countryman"
+    ]
+  },
+  {
+    "query": "2016 MINI Cooper Hardtop 4 Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cooper Hardtop 2 door",
+      "Hardtop",
+      "Cooper"
+    ]
+  },
+  {
+    "query": "2020 MINI Cooper Hardtop 2 Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cooper Hardtop 4 door",
+      "Cooper Convertible",
+      "Cooper S Hardtop 2 door"
+    ]
+  },
+  {
+    "query": "2019 MINI Cooper S Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cooper Convertible",
+      "Cooper S Hardtop 2 door",
+      "John Cooper Works Convertible"
+    ]
+  },
+  {
+    "query": "2018 MINI John Cooper Works Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cooper S Convertible",
+      "John Cooper Works Hardtop 2 door",
+      "Cooper Convertible"
+    ]
+  },
+  {
+    "query": "2005 Toyota Land Cruiser Prado",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Land Cruiser",
+      "FJ Cruiser",
+      "4Runner"
+    ]
+  },
+  {
+    "query": "1993 Toyota Land Cruiser Prado",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Land Cruiser",
+      "Hilux Surf"
+    ]
+  },
+  {
+    "query": "1995 Toyota Corolla Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corolla",
+      "Corolla Fielder",
+      "Corolla Touring Sports",
+      "Corolla Van"
+    ]
+  },
+  {
+    "query": "2019 Nissan Titan XD Crew Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Titan Crew Cab",
+      "TITAN XD",
+      "Titan",
+      "Titan XD King Cab"
+    ]
+  },
+  {
+    "query": "2019 Nissan Titan Crew Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Titan XD Crew Cab",
+      "Titan King Cab",
+      "Titan"
+    ]
+  },
+  {
+    "query": "2015 Nissan Titan Crew Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Titan King Cab",
+      "Titan"
+    ]
+  },
+  {
+    "query": "2013 Nissan Frontier King Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Frontier Crew Cab",
+      "Frontier",
+      "Navara King Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2020 Nissan Frontier Crew Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Frontier King Cab",
+      "Frontier"
+    ]
   }
 ]
