@@ -26453,6 +26453,17 @@
       "note": "Nissan USA newsroom release '2026 Nissan Frontier Press Kit' (newsroom date August 18, 2025); it lists the Crew Cab body for the MY2026 Frontier in the US (beside the King Cab). The body is the four-door crew cab pickup, not the King Cab. US model year only; no grade, generation or visual equivalence asserted. Factual body names only; no text or images copied. Retrieved 2026-12-20."
     },
     {
+      "year": 2027,
+      "makeId": 478,
+      "make": "NISSAN",
+      "model": "Frontier Crew Cab",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://usa.nissannews.com/en-US/releases/2027-nissan-frontier-sport-press-kit",
+      "yearBasis": "model-year",
+      "note": "Nissan USA newsroom '2027 Nissan Frontier Press Kit' (release dated May 15, 2026); it lists the Crew Cab body for the MY2027 Frontier in the US (beside the King Cab), confirmed by the release '2027 Nissan Frontier pricing starts at $32,790' (June 15, 2026, https://usa.nissannews.com/en-US/releases/2027-nissan-frontier-pricing-starts-at-32790). The body is the four-door crew cab pickup, not the King Cab. US model year only; no grade, generation or visual equivalence asserted. Factual body names only; no text or images copied. Retrieved 2026-12-21."
+    },
+    {
       "year": 2005,
       "makeId": 478,
       "make": "NISSAN",
@@ -26693,6 +26704,17 @@
       "url": "https://usa.nissannews.com/en-US/releases/2026-nissan-frontier-press-kit",
       "yearBasis": "model-year",
       "note": "Nissan USA newsroom release '2026 Nissan Frontier Press Kit' (newsroom date August 18, 2025); it lists the King Cab body for the MY2026 Frontier in the US (beside the Crew Cab). The body is the extended King Cab pickup, not the Crew Cab. US model year only; no grade, generation or visual equivalence asserted. Factual body names only; no text or images copied. Retrieved 2026-12-20."
+    },
+    {
+      "year": 2027,
+      "makeId": 478,
+      "make": "NISSAN",
+      "model": "Frontier King Cab",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://usa.nissannews.com/en-US/releases/2027-nissan-frontier-sport-press-kit",
+      "yearBasis": "model-year",
+      "note": "Nissan USA newsroom '2027 Nissan Frontier Press Kit' (release dated May 15, 2026); it lists the King Cab body for the MY2027 Frontier in the US (beside the Crew Cab), confirmed by the release '2027 Nissan Frontier pricing starts at $32,790' (June 15, 2026, https://usa.nissannews.com/en-US/releases/2027-nissan-frontier-pricing-starts-at-32790). The body is the extended King Cab pickup, not the Crew Cab. US model year only; no grade, generation or visual equivalence asserted. Factual body names only; no text or images copied. Retrieved 2026-12-21."
     },
     {
       "year": 2004,

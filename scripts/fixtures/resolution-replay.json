@@ -10430,6 +10430,33 @@
     ]
   },
   {
+    "query": "2027 Nissan Frontier King Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Frontier Crew Cab",
+      "Frontier",
+      "Navara King Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2027 Nissan Frontier Crew Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Frontier King Cab",
+      "Frontier"
+    ]
+  },
+  {
     "query": "2019 Vento Cyclone 150",
     "cohort": "synthetic",
     "options": {
