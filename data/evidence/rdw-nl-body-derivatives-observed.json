@@ -738,6 +738,82 @@
           "commercialNames": 6
         }
       ]
+    },
+    {
+      "make": "AUDI",
+      "model": "RS4 AVANT",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 2001,
+          "vehicles": 4,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "AUDI",
+      "model": "TTS COUPE",
+      "inrichting": "coupe",
+      "years": [
+        {
+          "year": 2008,
+          "vehicles": 51,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 42,
+          "commercialNames": 2
+        },
+        {
+          "year": 2010,
+          "vehicles": 17,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 11,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 10,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "AUDI",
+      "model": "TTS ROADSTER",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 2008,
+          "vehicles": 30,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 29,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 19,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 13,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 3,
+          "commercialNames": 1
+        }
+      ]
     }
   ]
 }
