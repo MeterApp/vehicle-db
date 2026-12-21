@@ -72,6 +72,39 @@
       "years": { "from": 1991, "to": 2026 },
       "minVehicles": 3,
       "note": "BMW names every estate body of the 5 Series the BMW 5 Series Touring: BMW Group newsroom release ‘More variety in the BMW 5 Series: Market launch of the new BMW 5 Series Touring and the first BMW i5 Touring’ (2024-05-29, https://newsroom.bmwgroup.com/global/more-variety-in-the-bmw-5-series-market-launch-of-the-new-bmw-5-series-touring-and-the-first-bmw-i5-touring-additional-plug-in-hybrid-and-diesel-models-will-follow, retrieved 2026-12-21) dates the G61 and calls it the sixth generation of the 5 Series Touring. The register lists 5 Series estates under the series name and under engine designations (520I, 530E, 540I XDRIVE…) with inrichting stationwagen; Gran Turismo, the i5 Touring and the M5 Touring are their own catalog models and are not counted. Joins the existing 5 SERIES TOURING row (UK DfT)."
+    },
+    {
+      "make": "AUDI",
+      "registerMake": "AUDI",
+      "commercialNames": ["RS4", "AUDI RS4", "QUATTRO AUDI RS4", "RS4 AVANT", "RS4 AVANT QUATTRO", "QUATTRO RS4 AVANT"],
+      "inrichting": "stationwagen",
+      "model": "RS4 AVANT",
+      "bodyStyle": "Estate",
+      "years": { "from": 1999, "to": 2008 },
+      "minVehicles": 3,
+      "note": "Audi names the estate RS 4 the RS 4 Avant: Audi MediaCenter's 'Legendary: The History' page of 'On a Different Level: The Audi RS 4 Avant' (https://www.audi-mediacenter.com/en/on-a-different-level-the-audi-rs-4-avant-14951/legendary-the-history-14958, published 2022-07-10, retrieved 2026-12-21) dates the first RS 4 Avant from 1999 and the second-generation RS 4 from 2005 as sedan and Avant, later also cabriolet. The years field covers those two generations (1999-2008); the third generation (from 2012) is already published under the register's own RS 4 AVANT names. Every RS4 that RDW records as stationwagen in these years is the RS 4 Avant (the first generation was built only as an Avant; the sedan and cabriolet of the second are recorded as sedan and cabriolet and are not counted). With minVehicles 3 the register supports only 2001 (four cars); 2000 and 2006-2008 show one or two cars a year and are not published. Retrieved 2026-12-21."
+    },
+    {
+      "make": "AUDI",
+      "registerMake": "AUDI",
+      "commercialNames": ["TTS", "AUDI TTS", "TTS QUATRO", "TTS QUATTRO"],
+      "inrichting": "coupe",
+      "model": "TTS COUPE",
+      "bodyStyle": "Coupe",
+      "years": { "from": 2008, "to": 2014 },
+      "minVehicles": 3,
+      "note": "Audi names the coupe TTS the TTS Coupé: Audi MediaCenter's media release 'A timeless design icon: The Audi TT turns 25' (https://www.audi-mediacenter.com/en/press-releases/a-timeless-design-icon-the-audi-tt-turns-25-15317, 2023-05-02, retrieved 2026-12-21) dates the second-generation TT from 2006 (Coupé) and 2007 (Roadster) and the TTS from 2008; Audi MediaCenter's 'Dimensions TTS Coupé' publication (https://www.audi-mediacenter.com/en/publications/dimensions/dimensions-tts-coupe-1438) names the body. The years field bounds the mapping to the second-generation TTS (2008-2014); the third generation is published under the register's own TTS COUPE names. Not the TTS Roadster or the TT RS. Retrieved 2026-12-21."
+    },
+    {
+      "make": "AUDI",
+      "registerMake": "AUDI",
+      "commercialNames": ["TTS", "AUDI TTS", "TTS QUATRO", "TTS QUATTRO"],
+      "inrichting": "cabriolet",
+      "model": "TTS ROADSTER",
+      "bodyStyle": "Convertible",
+      "years": { "from": 2008, "to": 2014 },
+      "minVehicles": 3,
+      "note": "Audi names the open TTS the TTS Roadster: Audi MediaCenter's media release 'A timeless design icon: The Audi TT turns 25' (https://www.audi-mediacenter.com/en/press-releases/a-timeless-design-icon-the-audi-tt-turns-25-15317, 2023-05-02, retrieved 2026-12-21) dates the second-generation TT Roadster from 2007 and the TTS from 2008; the RDW register itself uses TTS ROADSTER for the open TTS from 2008. The years field bounds the mapping to the second-generation TTS (2008-2014); later years are published under the register's own TTS ROADSTER names. Not the TTS Coupé or the TT RS. Retrieved 2026-12-21."
     }
   ]
 }

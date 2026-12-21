@@ -10855,5 +10855,237 @@
       "Skyhawk",
       "Somerset"
     ]
+  },
+  {
+    "query": "2027 Lexus GX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GX 550",
+      "GX550",
+      "GX 460"
+    ]
+  },
+  {
+    "query": "2005 Lexus GX 470",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GX",
+      "GX 460",
+      "LX 470"
+    ]
+  },
+  {
+    "query": "2008 Lexus GX 470",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GX",
+      "GX 460",
+      "LX 470"
+    ]
+  },
+  {
+    "query": "2015 Lexus GX 460",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GX",
+      "GX 470",
+      "GX 550"
+    ]
+  },
+  {
+    "query": "2018 Lexus RX L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RX",
+      "RX 350",
+      "RX350",
+      "RX 450",
+      "RX350L",
+      "RX450HL"
+    ]
+  },
+  {
+    "query": "2021 Lexus RX L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RX",
+      "RX 350",
+      "RX350",
+      "RX 450",
+      "RX350L",
+      "RX450HL"
+    ]
+  },
+  {
+    "query": "2021 Lexus LC 500 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LC 500",
+      "LC500",
+      "LC",
+      "LC 500h"
+    ]
+  },
+  {
+    "query": "1987 Toyota Celica",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica Camry",
+      "Supra",
+      "Celica XX"
+    ]
+  },
+  {
+    "query": "1985 Toyota Corolla",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corolla FX",
+      "Corolla Levin",
+      "Corolla Wagon",
+      "Sprinter"
+    ]
+  },
+  {
+    "query": "1968 Toyota Corolla",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corolla FX",
+      "Corolla Levin",
+      "Sprinter"
+    ]
+  },
+  {
+    "query": "1990 Toyota Corolla FX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corolla",
+      "COROLLA",
+      "Corolla Levin",
+      "Corolla Wagon"
+    ]
+  },
+  {
+    "query": "1931 Chevrolet Independence",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Master",
+      "Deluxe"
+    ]
+  },
+  {
+    "query": "1948 Chevrolet Fleetmaster",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fleetline",
+      "Stylemaster"
+    ]
+  },
+  {
+    "query": "2009 Chevrolet HHR SS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HHR",
+      "HHR AT",
+      "HHR MT",
+      "Cobalt SS"
+    ]
+  },
+  {
+    "query": "2001 Audi RS4 Avant",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RS4",
+      "A4 AVANT",
+      "S4 AVANT",
+      "RS 4"
+    ]
+  },
+  {
+    "query": "2010 Audi TTS Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TTS",
+      "TTS ROADSTER",
+      "TT Coupe",
+      "TT RS"
+    ]
+  },
+  {
+    "query": "2009 Audi TTS Roadster",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TTS",
+      "TTS COUPE",
+      "TT Roadster",
+      "TT RS"
+    ]
   }
 ]
