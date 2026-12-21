@@ -3,7 +3,7 @@
   "source": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
   "dataset": "RDW Gekentekende voertuigen: passenger cars (voertuigsoort Personenauto) licensed in the Netherlands by make (merk), commercial name (handelsbenaming), body (inrichting) and date of first admission (datum eerste toelating)",
   "license": "Public Domain",
-  "reviewedAt": "2026-12-12",
+  "reviewedAt": "2026-12-21",
   "yearBasis": "registration-year",
   "rule": "A body derivative year is published when passenger cars of the reviewed register make, whose normalized commercial name is one of the reviewed commercial names and whose RDW body (inrichting) is the reviewed body, first admitted in that year and inside the reviewed years, add up to at least minVehicles. Years are years of first admission in the Netherlands as the register reports them, never model years, and never extended beyond what the register shows. A body is mapped only when the catalog model name is the maker's own designation for that body of the nameplate in the reviewed years (BMW M3 Coupé from the E36 on, M3 Cabrio from the E30 on); the years field bounds it to those generations, because RDW also records some bodies of earlier generations under that inrichting. Commercial names that are their own catalog models (M3 GT COUPE, M3 CSL, M3 GTS) are not counted. A year without enough registrations is not evidence the body was absent.",
   "derivatives": [
@@ -39,6 +39,39 @@
       "years": { "from": 2004, "to": 2011 },
       "minVehicles": 3,
       "note": "Peugeot names the estate body of the 407 (2004-2011, one generation) the 407 SW: Peugeot Nederland model page 'Peugeot 407 SW' (https://web.archive.org/web/20081216072447/http://www.peugeot.nl:80/showroom/407/sw/, Internet Archive capture 2008-12-16, retrieved 2026-12-16). Joins the existing 407 SW row; the estate, not the 407 saloon or the 407 Coupe."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": ["M3", "BMW M3", "M3 SEDAN", "M3 LIMOUSINE", "M3 3ER REIHE", "M3, 3ER REIHE", "M3 AUTOMAAT", "M3 3.2 I", "M3 COMPETITION", "M3 COMPETITION M XDRIVE", "M3 COMPETITION M  XDRIVE"],
+      "inrichting": "sedan",
+      "model": "M3 SEDAN",
+      "bodyStyle": "Sedan",
+      "years": { "from": 2008, "to": 2026 },
+      "minVehicles": 3,
+      "note": "BMW names the four-door M3 the BMW M3 Sedan: the BMW Group newsroom article ‘40 years of the BMW M3’ (https://newsroom.bmwgroup.com/global/40-years-of-the-bmw-m3, published 2026-10-09, retrieved 2026-12-21) dates a four-door sedan beside the coupe and convertible in the second generation (from 1992), the fifth generation from 2014 as sedan only and the sixth from 2020, and names the current car BMW M3 Sedan / M3 Competition Sedan; NHTSA recall 19V472000 (https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=M3&modelYear=2010, retrieved 2026-12-21) names the 2008-2011 M3 Sedan of the fourth generation. The years field starts at 2008, the fourth generation: the first-generation (E30) M3 is a two-door car that RDW records as sedan, the third generation (2000-2006) had no sedan although a few cars are registered as one, and the second-generation sedan years (1995-1998) are left to the register's own M3 SEDAN name. M3 CS, M3 CRT, M3 GTS and the M3 Touring are their own catalog models or bodies and are not counted. Joins the existing M3 SEDAN row (1995)."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": ["3 SERIE", "3 SERIE TOURING", "3 SERIE TOURING U9", "3 SERIES", "3-SERIE", "3-SERIE TOURING", "316 I", "316D", "316I", "316I TOURING", "316I TOURING AUT U9", "316I TOURING U9", "318", "318 I", "318 I TOURING", "318D", "318D XDRIVE", "318I", "318I TOURING", "318I TOURING AUT U9", "318I TOURING AUTOMAAT U9", "318I TOURING U9", "320", "320 I", "320 I TOURING", "320D", "320D EFFICIENT DYNAMICS", "320D TOURING", "320D XDRIVE", "320E", "320E XDRIVE", "320ED", "320I", "320I TOURING", "320I TOURING AUTOMAAT K6", "320I TOURING AUTOMAAT U9", "320I TOURING K6", "320I TOURING U9", "320I XDRIVE", "323I", "323I TOURING", "324TD", "324TD TOURING", "324TD TOURING AUTOMAAT", "325", "325 I", "325 I TOURING", "325 XI", "325 XI TOURING", "325D", "325I", "325I TOURING", "325I TOURING AUTOMAAT", "325I TOURING AUTOMAAT K6", "325I TOURING AUTOMAAT U9", "325I TOURING K6", "325I TOURING U9", "325I XDRIVE", "325IX TOURING", "325IX TOURING AUTOMAAT", "325IX TOURING AUTOMAAT U9", "325IX TOURING K6", "325IX TOURING U9", "325XI", "325XI TOURING", "328 I", "328 XI", "328I", "328I TOURING", "328I XDRIVE", "328XI", "330 D", "330 I", "330 I TOURING", "330 XI", "330 XI TOURING", "330D", "330D XDRIVE", "330E", "330E XDRIVE", "330I", "330I TOURING", "330I XDRIVE", "330XD", "330XI", "330XI TOURING", "335D", "335D XDRIVE", "335I", "335I TOURING", "335I XDRIVE", "335I XDRIVE T", "335XI TOURING", "340I", "340I XDRIVE", "3ER REIHE", "BMW 318D", "BMW 318I", "BMW 320D", "BMW 320I", "BMW 320I TOURING", "BMW 325I", "BMW 325I TOURING", "BMW 325XI TOURING", "BMW 328I", "BMW 330I TOURING", "BMW 330XI", "BMW 330XI TOURING", "M340D XDRIVE", "M340I XDRIVE"],
+      "inrichting": "stationwagen",
+      "model": "3 SERIES TOURING",
+      "bodyStyle": "Estate",
+      "years": { "from": 1988, "to": 2026 },
+      "minVehicles": 3,
+      "note": "BMW names every estate body of the 3 Series the BMW 3 Series Touring: BMW Group PressClub press kit ‘The new BMW 3 Series Touring’ (G21, 2019-06-12, market launch 28 September 2019: https://web.archive.org/web/20260130132104/https://www.press.bmwgroup.com/global/article/detail/T0296372DE/the-new-bmw-3-series-touring?language=en) calls it the sixth generation of the 3 Series Touring, first launched 32 years earlier; BMW UK press release ‘The new BMW 3 Series Saloon and the new BMW 3 Series Touring’ (2024-05-29, https://web.archive.org/web/20240812005617/https://www.press.bmwgroup.com/united-kingdom/article/detail/T0442576EN_GB/) dates the 2024 update. Both retrieved 2026-12-21. The register lists 3 Series estates under the series name and under engine designations (318I, 320D, 330E, M340I XDRIVE…) with inrichting stationwagen; Compact, Gran Turismo and the M3 Touring names are not counted. Joins the existing 3 SERIES TOURING row (UK DfT)."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": ["5 SERIE", "5 SERIES", "518D", "518I", "518I TOURING", "518I TOURING E2", "520 D", "520 I", "520D", "520D X DRIVE", "520D XDRIVE", "520E", "520I", "520I TOURING", "520I TOURING AUT E2", "520I TOURING AUT U9", "520I TOURING AUT.U9", "520I TOURING E2", "520I TOURING U9", "523I", "523I TOURING", "525", "525 I", "525 IX TOURING AUT. U9", "525 TDS TOURING", "525 TDS TOURING AUT.", "525D", "525D TOURING", "525D XDRIVE", "525I", "525I TOURING", "525I TOURING AUT E2", "525I TOURING AUT U9", "525I TOURING E2", "525I TOURING U9", "525IX TOURING AUT E2", "525TD TOURING", "525TDS", "525TDS TOURING", "525TDS TOURING AUT", "525TDS TOURING KAT AUT", "525XI", "525XI TOURING", "528I", "528I TOURING", "528I XDRIVE", "530", "530 D", "530 I", "530 I TOURING", "530 TOURING", "530 XI", "530 XI TOURING", "530D", "530D TOURING", "530D XDRIVE", "530E", "530E XDRIVE", "530I", "530I TOURING", "530I TOURING AUT", "530I TOURING AUT U9", "530I TOURING U9", "530I XDRIVE", "530XI", "530XI TOURING", "535", "535 D", "535D", "535D XDRIVE", "535I", "535I TOURING", "535I XDRIVE", "535I XRIVE", "535XI", "540D XDRIVE", "540I", "540I TOURING", "540I TOURING AUT. E2", "540I TOURING E2", "540I XDRIVE", "545I", "545I TOURING", "550E XDRIVE", "550I", "550I TOURING", "5ER REIHE", "BMW 520D", "BMW 520I", "BMW 525I TOURING", "BMW 530I TOURING", "BMW 530XI TOURING", "BMW 540I TOURING", "BMW 550I TOURING"],
+      "inrichting": "stationwagen",
+      "model": "5 SERIES TOURING",
+      "bodyStyle": "Estate",
+      "years": { "from": 1991, "to": 2026 },
+      "minVehicles": 3,
+      "note": "BMW names every estate body of the 5 Series the BMW 5 Series Touring: BMW Group newsroom release ‘More variety in the BMW 5 Series: Market launch of the new BMW 5 Series Touring and the first BMW i5 Touring’ (2024-05-29, https://newsroom.bmwgroup.com/global/more-variety-in-the-bmw-5-series-market-launch-of-the-new-bmw-5-series-touring-and-the-first-bmw-i5-touring-additional-plug-in-hybrid-and-diesel-models-will-follow, retrieved 2026-12-21) dates the G61 and calls it the sixth generation of the 5 Series Touring. The register lists 5 Series estates under the series name and under engine designations (520I, 530E, 540I XDRIVE…) with inrichting stationwagen; Gran Turismo, the i5 Touring and the M5 Touring are their own catalog models and are not counted. Joins the existing 5 SERIES TOURING row (UK DfT)."
     }
   ]
 }

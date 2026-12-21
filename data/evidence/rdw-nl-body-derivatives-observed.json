@@ -54,7 +54,7 @@
         },
         {
           "year": 2002,
-          "vehicles": 146,
+          "vehicles": 147,
           "commercialNames": 3
         },
         {
@@ -64,7 +64,7 @@
         },
         {
           "year": 2004,
-          "vehicles": 63,
+          "vehicles": 62,
           "commercialNames": 3
         },
         {
@@ -84,7 +84,7 @@
         },
         {
           "year": 2008,
-          "vehicles": 115,
+          "vehicles": 116,
           "commercialNames": 2
         },
         {
@@ -238,7 +238,7 @@
         },
         {
           "year": 2005,
-          "vehicles": 388,
+          "vehicles": 383,
           "commercialNames": 1
         },
         {
@@ -248,12 +248,12 @@
         },
         {
           "year": 2007,
-          "vehicles": 208,
+          "vehicles": 207,
           "commercialNames": 2
         },
         {
           "year": 2008,
-          "vehicles": 211,
+          "vehicles": 210,
           "commercialNames": 1
         },
         {
@@ -270,6 +270,472 @@
           "year": 2011,
           "vehicles": 20,
           "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "M3 SEDAN",
+      "inrichting": "sedan",
+      "years": [
+        {
+          "year": 2008,
+          "vehicles": 37,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 15,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 10,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 9,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 33,
+          "commercialNames": 2
+        },
+        {
+          "year": 2015,
+          "vehicles": 49,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 52,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 72,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 34,
+          "commercialNames": 2
+        },
+        {
+          "year": 2019,
+          "vehicles": 7,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 6,
+          "commercialNames": 2
+        },
+        {
+          "year": 2021,
+          "vehicles": 116,
+          "commercialNames": 3
+        },
+        {
+          "year": 2022,
+          "vehicles": 109,
+          "commercialNames": 3
+        },
+        {
+          "year": 2023,
+          "vehicles": 48,
+          "commercialNames": 2
+        },
+        {
+          "year": 2024,
+          "vehicles": 19,
+          "commercialNames": 2
+        },
+        {
+          "year": 2025,
+          "vehicles": 29,
+          "commercialNames": 2
+        },
+        {
+          "year": 2026,
+          "vehicles": 17,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "3 SERIES TOURING",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 1990,
+          "vehicles": 112,
+          "commercialNames": 24
+        },
+        {
+          "year": 1991,
+          "vehicles": 71,
+          "commercialNames": 18
+        },
+        {
+          "year": 1992,
+          "vehicles": 50,
+          "commercialNames": 13
+        },
+        {
+          "year": 1993,
+          "vehicles": 80,
+          "commercialNames": 14
+        },
+        {
+          "year": 1994,
+          "vehicles": 61,
+          "commercialNames": 11
+        },
+        {
+          "year": 1995,
+          "vehicles": 58,
+          "commercialNames": 5
+        },
+        {
+          "year": 1996,
+          "vehicles": 91,
+          "commercialNames": 5
+        },
+        {
+          "year": 1997,
+          "vehicles": 145,
+          "commercialNames": 9
+        },
+        {
+          "year": 1998,
+          "vehicles": 150,
+          "commercialNames": 6
+        },
+        {
+          "year": 1999,
+          "vehicles": 160,
+          "commercialNames": 10
+        },
+        {
+          "year": 2000,
+          "vehicles": 375,
+          "commercialNames": 24
+        },
+        {
+          "year": 2001,
+          "vehicles": 645,
+          "commercialNames": 23
+        },
+        {
+          "year": 2002,
+          "vehicles": 626,
+          "commercialNames": 23
+        },
+        {
+          "year": 2003,
+          "vehicles": 617,
+          "commercialNames": 22
+        },
+        {
+          "year": 2004,
+          "vehicles": 601,
+          "commercialNames": 14
+        },
+        {
+          "year": 2005,
+          "vehicles": 797,
+          "commercialNames": 22
+        },
+        {
+          "year": 2006,
+          "vehicles": 2336,
+          "commercialNames": 24
+        },
+        {
+          "year": 2007,
+          "vehicles": 1776,
+          "commercialNames": 14
+        },
+        {
+          "year": 2008,
+          "vehicles": 1829,
+          "commercialNames": 22
+        },
+        {
+          "year": 2009,
+          "vehicles": 2114,
+          "commercialNames": 10
+        },
+        {
+          "year": 2010,
+          "vehicles": 1918,
+          "commercialNames": 24
+        },
+        {
+          "year": 2011,
+          "vehicles": 1553,
+          "commercialNames": 21
+        },
+        {
+          "year": 2012,
+          "vehicles": 1381,
+          "commercialNames": 17
+        },
+        {
+          "year": 2013,
+          "vehicles": 3679,
+          "commercialNames": 20
+        },
+        {
+          "year": 2014,
+          "vehicles": 2419,
+          "commercialNames": 22
+        },
+        {
+          "year": 2015,
+          "vehicles": 2109,
+          "commercialNames": 27
+        },
+        {
+          "year": 2016,
+          "vehicles": 1631,
+          "commercialNames": 21
+        },
+        {
+          "year": 2017,
+          "vehicles": 1858,
+          "commercialNames": 18
+        },
+        {
+          "year": 2018,
+          "vehicles": 1855,
+          "commercialNames": 19
+        },
+        {
+          "year": 2019,
+          "vehicles": 2500,
+          "commercialNames": 18
+        },
+        {
+          "year": 2020,
+          "vehicles": 3183,
+          "commercialNames": 17
+        },
+        {
+          "year": 2021,
+          "vehicles": 4049,
+          "commercialNames": 18
+        },
+        {
+          "year": 2022,
+          "vehicles": 3704,
+          "commercialNames": 19
+        },
+        {
+          "year": 2023,
+          "vehicles": 2435,
+          "commercialNames": 17
+        },
+        {
+          "year": 2024,
+          "vehicles": 2148,
+          "commercialNames": 17
+        },
+        {
+          "year": 2025,
+          "vehicles": 1471,
+          "commercialNames": 13
+        },
+        {
+          "year": 2026,
+          "vehicles": 1098,
+          "commercialNames": 8
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "5 SERIES TOURING",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 1992,
+          "vehicles": 26,
+          "commercialNames": 11
+        },
+        {
+          "year": 1993,
+          "vehicles": 31,
+          "commercialNames": 14
+        },
+        {
+          "year": 1994,
+          "vehicles": 46,
+          "commercialNames": 17
+        },
+        {
+          "year": 1995,
+          "vehicles": 59,
+          "commercialNames": 17
+        },
+        {
+          "year": 1996,
+          "vehicles": 37,
+          "commercialNames": 10
+        },
+        {
+          "year": 1997,
+          "vehicles": 130,
+          "commercialNames": 7
+        },
+        {
+          "year": 1998,
+          "vehicles": 177,
+          "commercialNames": 9
+        },
+        {
+          "year": 1999,
+          "vehicles": 201,
+          "commercialNames": 11
+        },
+        {
+          "year": 2000,
+          "vehicles": 217,
+          "commercialNames": 15
+        },
+        {
+          "year": 2001,
+          "vehicles": 355,
+          "commercialNames": 14
+        },
+        {
+          "year": 2002,
+          "vehicles": 378,
+          "commercialNames": 15
+        },
+        {
+          "year": 2003,
+          "vehicles": 259,
+          "commercialNames": 11
+        },
+        {
+          "year": 2004,
+          "vehicles": 632,
+          "commercialNames": 15
+        },
+        {
+          "year": 2005,
+          "vehicles": 838,
+          "commercialNames": 21
+        },
+        {
+          "year": 2006,
+          "vehicles": 752,
+          "commercialNames": 20
+        },
+        {
+          "year": 2007,
+          "vehicles": 608,
+          "commercialNames": 20
+        },
+        {
+          "year": 2008,
+          "vehicles": 718,
+          "commercialNames": 13
+        },
+        {
+          "year": 2009,
+          "vehicles": 592,
+          "commercialNames": 7
+        },
+        {
+          "year": 2010,
+          "vehicles": 915,
+          "commercialNames": 14
+        },
+        {
+          "year": 2011,
+          "vehicles": 1809,
+          "commercialNames": 15
+        },
+        {
+          "year": 2012,
+          "vehicles": 1540,
+          "commercialNames": 22
+        },
+        {
+          "year": 2013,
+          "vehicles": 1673,
+          "commercialNames": 20
+        },
+        {
+          "year": 2014,
+          "vehicles": 1244,
+          "commercialNames": 18
+        },
+        {
+          "year": 2015,
+          "vehicles": 1076,
+          "commercialNames": 17
+        },
+        {
+          "year": 2016,
+          "vehicles": 948,
+          "commercialNames": 18
+        },
+        {
+          "year": 2017,
+          "vehicles": 2017,
+          "commercialNames": 21
+        },
+        {
+          "year": 2018,
+          "vehicles": 2390,
+          "commercialNames": 13
+        },
+        {
+          "year": 2019,
+          "vehicles": 1485,
+          "commercialNames": 13
+        },
+        {
+          "year": 2020,
+          "vehicles": 1227,
+          "commercialNames": 14
+        },
+        {
+          "year": 2021,
+          "vehicles": 1910,
+          "commercialNames": 14
+        },
+        {
+          "year": 2022,
+          "vehicles": 2045,
+          "commercialNames": 15
+        },
+        {
+          "year": 2023,
+          "vehicles": 1147,
+          "commercialNames": 13
+        },
+        {
+          "year": 2024,
+          "vehicles": 930,
+          "commercialNames": 12
+        },
+        {
+          "year": 2025,
+          "vehicles": 1712,
+          "commercialNames": 9
+        },
+        {
+          "year": 2026,
+          "vehicles": 1006,
+          "commercialNames": 6
         }
       ]
     }
