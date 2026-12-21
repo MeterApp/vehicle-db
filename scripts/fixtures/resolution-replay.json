@@ -10653,5 +10653,207 @@
       "ATS Coupe",
       "ATS-V"
     ]
+  },
+  {
+    "query": "2014 Ford C-MAX Energi",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C-MAX",
+      "C-Max",
+      "C-MAX TITANIUM"
+    ]
+  },
+  {
+    "query": "2017 Ford C-MAX Energi",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C-MAX",
+      "C-Max",
+      "C-MAX TITANIUM"
+    ]
+  },
+  {
+    "query": "1988 Ford Courier",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ranger",
+      "Bronco II"
+    ]
+  },
+  {
+    "query": "2024 Ford Police Interceptor Utility",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer",
+      "Explorer AWD"
+    ]
+  },
+  {
+    "query": "2017 Audi A3 Sportback e-tron",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A3",
+      "A3 SPORTBACK",
+      "A3 SEDAN",
+      "A3 E-TRON S-A"
+    ]
+  },
+  {
+    "query": "2004 Audi TT Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TT",
+      "TT Roadster",
+      "TTS",
+      "TT RS"
+    ]
+  },
+  {
+    "query": "2010 Audi TT Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TT",
+      "TT Roadster",
+      "TTS",
+      "TT RS"
+    ]
+  },
+  {
+    "query": "2009 Audi TT Roadster",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TT",
+      "TT Coupe",
+      "TTS",
+      "TT RS"
+    ]
+  },
+  {
+    "query": "1963 Buick Riviera",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Roadmaster",
+      "Electra"
+    ]
+  },
+  {
+    "query": "1977 Buick Riviera",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Roadmaster",
+      "Electra"
+    ]
+  },
+  {
+    "query": "1960 Buick Electra",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Electra 225",
+      "LeSabre"
+    ]
+  },
+  {
+    "query": "1964 Buick Electra 225",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Electra"
+    ]
+  },
+  {
+    "query": "1981 Buick Electra",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Electra 225",
+      "Park Avenue",
+      "LeSabre"
+    ]
+  },
+  {
+    "query": "1953 Buick Skylark",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Roadmaster",
+      "Super"
+    ]
+  },
+  {
+    "query": "1986 Buick Skyhawk",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skylark",
+      "Somerset"
+    ]
+  },
+  {
+    "query": "1985 Buick Skylark",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyhawk",
+      "Somerset"
+    ]
   }
 ]
