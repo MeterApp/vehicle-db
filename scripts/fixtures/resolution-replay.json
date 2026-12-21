@@ -10454,5 +10454,204 @@
       "Cyclone 150",
       "VENTO"
     ]
+  },
+  {
+    "query": "2021 BMW 3 Series Touring",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "3 SERIES",
+      "3ER REIHE",
+      "320I",
+      "330E",
+      "M3",
+      "M3 TOURING"
+    ]
+  },
+  {
+    "query": "2026 BMW 3 Series Touring",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "3 SERIES",
+      "3ER REIHE",
+      "320I",
+      "330E",
+      "M3",
+      "M3 TOURING"
+    ]
+  },
+  {
+    "query": "2026 BMW 5 Series Touring",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "5 SERIES",
+      "5ER REIHE",
+      "520I",
+      "530E",
+      "I5 TOURING",
+      "M5 TOURING"
+    ]
+  },
+  {
+    "query": "2024 BMW 5 Series Touring",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "5 SERIES",
+      "5ER REIHE",
+      "520I",
+      "530E",
+      "I5 TOURING",
+      "M5 TOURING"
+    ]
+  },
+  {
+    "query": "2010 BMW M3 Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M3",
+      "M3 COUPE",
+      "M3 CABRIO",
+      "M3 CRT",
+      "M3 GTS"
+    ]
+  },
+  {
+    "query": "2016 BMW M3 Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M3",
+      "M3 COUPE",
+      "M3 CABRIO",
+      "M3 CS",
+      "M4"
+    ]
+  },
+  {
+    "query": "2010 BMW M3 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M3",
+      "M3 SEDAN",
+      "M3 CABRIO"
+    ]
+  },
+  {
+    "query": "1977 Cadillac Seville",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eldorado",
+      "DeVille",
+      "Deville"
+    ]
+  },
+  {
+    "query": "1985 Cadillac Seville",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eldorado",
+      "DeVille",
+      "Deville"
+    ]
+  },
+  {
+    "query": "2005 Cadillac CTS-V",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CTS",
+      "STS",
+      "CTS-V Coupe",
+      "CTS-V Wagon"
+    ]
+  },
+  {
+    "query": "2009 Cadillac CTS-V",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CTS",
+      "CTS-V Coupe",
+      "CTS-V Wagon",
+      "CTS Wagon"
+    ]
+  },
+  {
+    "query": "2012 Cadillac CTS-V Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CTS-V",
+      "CTS Coupe",
+      "CTS"
+    ]
+  },
+  {
+    "query": "2016 Cadillac ATS Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATS",
+      "ATS-V",
+      "CTS Coupe"
+    ]
+  },
+  {
+    "query": "2016 Cadillac ATS",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATS Coupe",
+      "ATS-V"
+    ]
   }
 ]
