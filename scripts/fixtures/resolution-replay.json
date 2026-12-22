@@ -2050,6 +2050,30 @@
     ]
   },
   {
+    "query": "1962 Studebaker Lark Daytona",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Avanti"
+    ]
+  },
+  {
+    "query": "1963 Studebaker Lark Daytona",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Avanti"
+    ]
+  },
+  {
     "query": "1964 Studebaker Avanti",
     "cohort": "synthetic",
     "options": {
