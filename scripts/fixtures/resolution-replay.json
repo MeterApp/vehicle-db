@@ -12043,5 +12043,72 @@
       "Cooper S Paceman",
       "JOHN COOPER WORKS COUNTRYMAN"
     ]
+  },
+  {
+    "query": "2022 Honda CB650R",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CB",
+      "CBR650R",
+      "CB650RA"
+    ]
+  },
+  {
+    "query": "2019 Honda CB500F",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CB",
+      "CBR500R",
+      "CB500X",
+      "CB500FA"
+    ]
+  },
+  {
+    "query": "2024 Honda CB500F",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CB",
+      "CB500X",
+      "CBR500R"
+    ]
+  },
+  {
+    "query": "2025 Honda CB650R",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CB",
+      "CBR650R",
+      "CB650RA"
+    ]
+  },
+  {
+    "query": "2025 Honda CB650R",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1,
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CB",
+      "CBR650R",
+      "CB650RA"
+    ]
   }
 ]
