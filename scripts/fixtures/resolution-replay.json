@@ -11713,5 +11713,335 @@
       "Gold Wing",
       "GL1800DA"
     ]
+  },
+  {
+    "query": "2026 Toyota Land Cruiser FJ",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Land Cruiser",
+      "LAND CRUISER",
+      "FJ Cruiser",
+      "Land Cruiser 300",
+      "LAND CRUISER PRADO"
+    ]
+  },
+  {
+    "query": "2026 Toyota Probox",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SUCCEED",
+      "Succeed"
+    ]
+  },
+  {
+    "query": "1999 Toyota Crown Athlete",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CROWN",
+      "Crown",
+      "Crown Majesta",
+      "CROWN MAJESTA"
+    ]
+  },
+  {
+    "query": "2010 Toyota Crown Athlete",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CROWN",
+      "Crown",
+      "Crown Majesta",
+      "CROWN MAJESTA"
+    ]
+  },
+  {
+    "query": "2018 Toyota Crown Athlete",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CROWN",
+      "Crown",
+      "Crown Majesta",
+      "CROWN MAJESTA"
+    ]
+  },
+  {
+    "query": "1976 BMW 3 Series",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "3 SERIES TOURING",
+      "3 Series Convertible",
+      "M3",
+      "M3 CABRIO"
+    ]
+  },
+  {
+    "query": "1985 BMW 3 Series",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "3 SERIES TOURING",
+      "3 Series Convertible",
+      "M3",
+      "M3 CABRIO",
+      "5 Series"
+    ]
+  },
+  {
+    "query": "1989 BMW 3 Series Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "3 Series",
+      "3 SERIES",
+      "M3 CABRIO",
+      "3 SERIES TOURING"
+    ]
+  },
+  {
+    "query": "1989 BMW 3 Series Touring",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "3 Series",
+      "3 SERIES",
+      "3 Series Convertible"
+    ]
+  },
+  {
+    "query": "1975 BMW 5 Series",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M5",
+      "3 Series"
+    ]
+  },
+  {
+    "query": "1986 BMW 5 Series",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M5",
+      "3 Series"
+    ]
+  },
+  {
+    "query": "1987 BMW M3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "3 Series",
+      "M3 CABRIO",
+      "M5"
+    ]
+  },
+  {
+    "query": "1986 BMW M5",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "5 Series",
+      "M3"
+    ]
+  },
+  {
+    "query": "1980 BMW M1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M135",
+      "M135I",
+      "M1 40I XDRIVE",
+      "3 Series"
+    ]
+  },
+  {
+    "query": "2020 Mercedes-Benz C-Class Estate",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C-Class",
+      "C-CLASS",
+      "C-Class Coupe",
+      "C-Class Cabriolet",
+      "CLA"
+    ]
+  },
+  {
+    "query": "1989 Mercedes-Benz 300 SE",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 SEL",
+      "300SEL",
+      "SL",
+      "S-Class"
+    ]
+  },
+  {
+    "query": "1988 Mercedes-Benz 300 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 SE",
+      "300SE",
+      "SL",
+      "S-Class"
+    ]
+  },
+  {
+    "query": "2009 MINI John Cooper Works Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cooper Convertible",
+      "Cooper S Convertible",
+      "JCW CLUBMAN"
+    ]
+  },
+  {
+    "query": "2012 MINI John Cooper Works Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cooper Convertible",
+      "Cooper S Convertible",
+      "JCW CLUBMAN"
+    ]
+  },
+  {
+    "query": "2014 MINI John Cooper Works Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cooper Convertible",
+      "Cooper S Convertible",
+      "JCW CLUBMAN"
+    ]
+  },
+  {
+    "query": "2016 MINI Cooper Paceman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Paceman",
+      "Cooper S Paceman",
+      "John Cooper Works Paceman",
+      "Countryman"
+    ]
+  },
+  {
+    "query": "2016 MINI Cooper S Paceman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Paceman",
+      "Cooper Paceman",
+      "John Cooper Works Paceman"
+    ]
+  },
+  {
+    "query": "2016 MINI John Cooper Works Paceman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Paceman",
+      "Cooper Paceman",
+      "Cooper S Paceman",
+      "JOHN COOPER WORKS COUNTRYMAN"
+    ]
   }
 ]
