@@ -2744,9 +2744,7 @@
       "makeId": 474,
       "vehicleTypeId": 1,
       "name": "CB650R",
-      "names": [
-        "CB650R"
-      ],
+      "names": [],
       "evidenceIds": [
         "cohort:474:cb650r:2025:IN"
       ],
