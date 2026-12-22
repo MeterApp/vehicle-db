@@ -11495,5 +11495,223 @@
       "Q60",
       "Q60 Convertible"
     ]
+  },
+  {
+    "query": "2026 Leapmotor B01",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B10",
+      "B05",
+      "C01"
+    ]
+  },
+  {
+    "query": "2026 Leapmotor C01",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B01",
+      "C10",
+      "C11"
+    ]
+  },
+  {
+    "query": "2024 Leapmotor C11",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C10",
+      "C01",
+      "C16"
+    ]
+  },
+  {
+    "query": "2026 Leapmotor C16",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C10",
+      "C11"
+    ]
+  },
+  {
+    "query": "2026 Leapmotor D19",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "D99",
+      "C16"
+    ]
+  },
+  {
+    "query": "2026 Leapmotor D99",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "D19"
+    ]
+  },
+  {
+    "query": "2021 Leapmotor T03",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "T03D",
+      "C11"
+    ]
+  },
+  {
+    "query": "2026 Toyota Frontlander",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corolla Cross",
+      "Highlander"
+    ]
+  },
+  {
+    "query": "2026 Toyota bZ5",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "bZ",
+      "bZ3X",
+      "bZ4X",
+      "bZ7"
+    ]
+  },
+  {
+    "query": "2026 Toyota bZ7",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "bZ",
+      "bZ3X",
+      "bZ4X",
+      "bZ5"
+    ]
+  },
+  {
+    "query": "2026 Toyota Levin",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corolla",
+      "Corolla Levin"
+    ]
+  },
+  {
+    "query": "2009 Honda Civic Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "Civic Sedan",
+      "Civic Hatchback",
+      "Civic Si"
+    ]
+  },
+  {
+    "query": "2015 Honda Civic Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "Civic Sedan",
+      "Civic Hatchback",
+      "Civic Si"
+    ]
+  },
+  {
+    "query": "2018 Honda Civic Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "Civic Sedan",
+      "Civic Hatchback",
+      "Civic Si"
+    ]
+  },
+  {
+    "query": "2020 Honda Civic Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "Civic Sedan",
+      "Civic Hatchback",
+      "Civic Si"
+    ]
+  },
+  {
+    "query": "2024 Honda Gold Wing",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Gold Wing Tour",
+      "GL1800DA"
+    ]
+  },
+  {
+    "query": "2024 Honda Gold Wing Tour",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Gold Wing",
+      "GL1800DA"
+    ]
   }
 ]
