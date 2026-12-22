@@ -6635,6 +6635,28 @@
       "note": "Studebaker Corporation 1963 US full-line sales brochure (scan): cover '63 Avanti Lark Cruiser Hawk, Studebaker Corporation'; page 2 'No other word describes the 1963 cars from Studebaker ... the sophisticated, performance and safety leader - AVANTI'; page 3 presents the Avanti two-door coupe ('ample room for four adults'). 1963 US model year only; the 1964 Studebaker Avanti and the later Avanti Motor Corporation cars (make AVANTI) are not added here. Make ID is stableSourceId('manufacturer-reviewed:make:STUDEBAKER'), a new make. Retrieved 2026-12-01."
     },
     {
+      "year": 1962,
+      "makeId": 3941313254,
+      "make": "STUDEBAKER",
+      "model": "Lark Daytona",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://auto.howstuffworks.com/1962-1964-studebaker-lark-daytona-hardtop-convertible.htm",
+      "note": "Consumer Guide's page on the Studebaker Lark Daytona hardtop and convertible (read in the Internet Archive's 2024 copy) says the model was introduced for 1962 and gives 1962 production by body; Mac's Motor City Garage (https://macsmotorcitygarage.com/whats-in-a-name-1962-66-studebaker-daytona/) also dates its launch to 1962, as a two-door hardtop or a convertible. Model year 1962, United States. The model is offered only as a two-door hardtop or convertible with its own name, apart from the Lark sedans and wagons; this record asserts no single body, generation or visual equivalence. Facts only; no text or images copied. Retrieved 2026-12-22."
+    },
+    {
+      "year": 1963,
+      "makeId": 3941313254,
+      "make": "STUDEBAKER",
+      "model": "Lark Daytona",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://www.auto-brochures.com/makes/Studebaker/Studebaker_US%201963.pdf",
+      "note": "Studebaker Corporation 1963 US full-line sales brochure (scan): page 8 is headed 'The LARK DAYTONA' and offers it as a hardtop or convertible; the specification pages list Lark Daytona beside Lark Regal, Lark Custom and Cruiser. Model year 1963, United States. 1964 is not claimed: the Lark name was being dropped that year. The model is offered only as a two-door hardtop or convertible with its own name, apart from the Lark sedans and wagons; this record asserts no single body, generation or visual equivalence. Facts only; no text or images copied. Retrieved 2026-12-22."
+    },
+    {
       "year": 2024,
       "makeId": 474,
       "make": "HONDA",
