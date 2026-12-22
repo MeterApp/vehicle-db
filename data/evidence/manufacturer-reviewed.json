@@ -26717,6 +26717,17 @@
       "note": "Nissan USA newsroom '2027 Nissan Frontier Press Kit' (release dated May 15, 2026); it lists the King Cab body for the MY2027 Frontier in the US (beside the Crew Cab), confirmed by the release '2027 Nissan Frontier pricing starts at $32,790' (June 15, 2026, https://usa.nissannews.com/en-US/releases/2027-nissan-frontier-pricing-starts-at-32790). The body is the extended King Cab pickup, not the Crew Cab. US model year only; no grade, generation or visual equivalence asserted. Factual body names only; no text or images copied. Retrieved 2026-12-21."
     },
     {
+      "year": 2027,
+      "makeId": 478,
+      "make": "NISSAN",
+      "model": "Rogue Hybrid",
+      "vehicleTypeId": 7,
+      "market": "US",
+      "url": "https://usa.nissannews.com/en-US/releases/2027-nissan-rogue-hybrid-press-kit",
+      "yearBasis": "model-year",
+      "note": "Nissan USA newsroom '2027 Nissan Rogue Hybrid Press Kit' (September 21, 2026) names the all-new 2027 Rogue Hybrid as a US model, on sale from fall 2026. Published as its own model beside the 2027 Rogue. US model year 2027 only; no earlier year, grade, generation or visual equivalence asserted. Factual names only; no text or images copied. Retrieved 2026-12-22."
+    },
+    {
       "year": 2004,
       "makeId": 478,
       "make": "NISSAN",
