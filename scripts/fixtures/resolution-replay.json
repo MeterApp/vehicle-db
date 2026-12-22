@@ -10457,6 +10457,32 @@
     ]
   },
   {
+    "query": "2027 Nissan Rogue Hybrid",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rogue",
+      "Rogue AWD",
+      "Rogue FWD",
+      "Rogue AWD Rock Creek"
+    ]
+  },
+  {
+    "query": "2027 Nissan Rogue",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rogue Hybrid"
+    ]
+  },
+  {
     "query": "2019 Vento Cyclone 150",
     "cohort": "synthetic",
     "options": {
