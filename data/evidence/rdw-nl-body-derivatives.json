@@ -3,7 +3,7 @@
   "source": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
   "dataset": "RDW Gekentekende voertuigen: passenger cars (voertuigsoort Personenauto) licensed in the Netherlands by make (merk), commercial name (handelsbenaming), body (inrichting) and date of first admission (datum eerste toelating)",
   "license": "Public Domain",
-  "reviewedAt": "2026-12-21",
+  "reviewedAt": "2026-12-22",
   "yearBasis": "registration-year",
   "rule": "A body derivative year is published when passenger cars of the reviewed register make, whose normalized commercial name is one of the reviewed commercial names and whose RDW body (inrichting) is the reviewed body, first admitted in that year and inside the reviewed years, add up to at least minVehicles. Years are years of first admission in the Netherlands as the register reports them, never model years, and never extended beyond what the register shows. A body is mapped only when the catalog model name is the maker's own designation for that body of the nameplate in the reviewed years (BMW M3 Coupé from the E36 on, M3 Cabrio from the E30 on); the years field bounds it to those generations, because RDW also records some bodies of earlier generations under that inrichting. Commercial names that are their own catalog models (M3 GT COUPE, M3 CSL, M3 GTS) are not counted. A year without enough registrations is not evidence the body was absent.",
   "derivatives": [
@@ -105,6 +105,17 @@
       "years": { "from": 2008, "to": 2014 },
       "minVehicles": 3,
       "note": "Audi names the open TTS the TTS Roadster: Audi MediaCenter's media release 'A timeless design icon: The Audi TT turns 25' (https://www.audi-mediacenter.com/en/press-releases/a-timeless-design-icon-the-audi-tt-turns-25-15317, 2023-05-02, retrieved 2026-12-21) dates the second-generation TT Roadster from 2007 and the TTS from 2008; the RDW register itself uses TTS ROADSTER for the open TTS from 2008. The years field bounds the mapping to the second-generation TTS (2008-2014); later years are published under the register's own TTS ROADSTER names. Not the TTS Coupé or the TT RS. Retrieved 2026-12-21."
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "registerMake": "MERCEDES-BENZ",
+      "commercialNames": ["C 160", "C 180", "C 180 BLUETEC", "C 180 CDI", "C 180 CGI", "C 180 D", "C 180 KOMPRESSOR", "C 200", "C 200 4MATIC", "C 200 BLUETEC", "C 200 CDI", "C 200 CGI", "C 200 D", "C 200 KOMPRESSOR", "C 220 BLUETEC", "C 220 CDI", "C 220 CDI 4MATIC", "C 220 D", "C 220 D 4MATIC", "C 230", "C 230 KOMPRESSOR", "C 250", "C 250 BLUETEC", "C 250 BLUETEC 4MATIC", "C 250 CDI", "C 250 CDI 4MATIC", "C 250 CGI", "C 250 D", "C 250 D 4MATIC", "C 280", "C 280 4MATIC", "C 300", "C 300 4MATIC", "C 300 BLUETEC HYBRID", "C 300 CDI 4MATIC", "C 300 D", "C 300 D 4MATIC", "C 300 DE", "C 300 DE 4MATIC", "C 300 E", "C 300 H", "C 320", "C 320 CDI", "C 320 CDI 4MATIC", "C 350", "C 350 4MATIC", "C 350 CDI", "C 350 CDI 4MATIC", "C 350 E", "C 400 4MATIC", "C-CLASS", "C-KLASSE"],
+      "inrichting": "stationwagen",
+      "model": "C-CLASS ESTATE",
+      "bodyStyle": "Estate",
+      "years": { "from": 2006, "to": 2026 },
+      "minVehicles": 3,
+      "note": "Mercedes-Benz names the estate body of the C-Class the C-Class Estate: its UK price list effective 2006-04-01 (https://web.archive.org/web/20060723081846/http://www2.mercedes-benz.co.uk/, already cited for the reviewed C-Class Estate rows) and its UK media releases to 2026-08-17 (https://mercedes-benz-media.co.uk/releases/1702). The register lists C-Class estates under engine designations (C 180, C 220 D, C 300 E…) with inrichting stationwagen. AMG, C 450 and All-Terrain names are not counted, nor are CLA, CLS and CITAN. Bounded from 2006, the first year with a reviewed C-Class Estate row; the 2002-2005 estate already has the U.S. C-Class Wagon row. Retrieved 2026-12-22."
     }
   ]
 }
