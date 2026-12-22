@@ -11114,5 +11114,336 @@
       "TT Roadster",
       "TT RS"
     ]
+  },
+  {
+    "query": "2020 Mercedes-Benz E450 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "E450 Convertible",
+      "E450 4matic",
+      "E450 4matic Coupe",
+      "E 450 4MATIC"
+    ]
+  },
+  {
+    "query": "2021 Mercedes-Benz E450 4matic Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E450 4matic Coupe",
+      "E450 4matic",
+      "E450 Convertible"
+    ]
+  },
+  {
+    "query": "2022 Mercedes-Benz A-Class Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A-Class",
+      "A-CLASS",
+      "CLA-Class",
+      "A220"
+    ]
+  },
+  {
+    "query": "2016 Mercedes-Benz Sprinter Cargo Van",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sprinter",
+      "Sprinter Passenger Van",
+      "Sprinter Crew Van"
+    ]
+  },
+  {
+    "query": "2017 Mercedes-Benz Sprinter Passenger Van",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sprinter",
+      "Sprinter Cargo Van",
+      "Sprinter Crew Van"
+    ]
+  },
+  {
+    "query": "2015 Mercedes-Benz Sprinter Crew Van",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sprinter",
+      "Sprinter Cargo Van",
+      "Sprinter Passenger Van"
+    ]
+  },
+  {
+    "query": "1989 Mercedes-Benz SL",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SL-Class",
+      "SLC",
+      "SLK",
+      "SEL"
+    ]
+  },
+  {
+    "query": "1978 Mercedes-Benz SL",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SL-Class",
+      "SLC",
+      "SEL"
+    ]
+  },
+  {
+    "query": "1949 Cadillac Series 62",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Series 61",
+      "60 Special",
+      "Eldorado"
+    ]
+  },
+  {
+    "query": "1951 Cadillac Series 62",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Series 61",
+      "60 Special",
+      "Eldorado"
+    ]
+  },
+  {
+    "query": "1950 Cadillac Series 61",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Series 62",
+      "60 Special"
+    ]
+  },
+  {
+    "query": "1973 Cadillac Calais",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Deville",
+      "DE VILLE",
+      "Fleetwood",
+      "Eldorado"
+    ]
+  },
+  {
+    "query": "2018 Cadillac ATS-V Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATS-V",
+      "ATS Coupe",
+      "ATS",
+      "ATS-V Sedan",
+      "CTS-V Coupe"
+    ]
+  },
+  {
+    "query": "2016 Cadillac ATS-V Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATS-V",
+      "ATS",
+      "ATS-V Coupe",
+      "ATS Coupe",
+      "CTS-V"
+    ]
+  },
+  {
+    "query": "1936 Ford Model 68",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MODEL A",
+      "MODEL T"
+    ]
+  },
+  {
+    "query": "2027 Ford Bronco 4-Door",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bronco",
+      "Bronco 2-Door",
+      "Bronco Sport 4WD"
+    ]
+  },
+  {
+    "query": "2027 Ford Bronco 2-Door",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bronco",
+      "Bronco 4-Door",
+      "Bronco Sport 4WD"
+    ]
+  },
+  {
+    "query": "2026 Ford F-150 SuperCrew",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150",
+      "F-150 SuperCab",
+      "F-150 Regular Cab",
+      "F-150 Lightning"
+    ]
+  },
+  {
+    "query": "2014 Ford F-150 SuperCrew",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150",
+      "F-150 SuperCab",
+      "F-150 Regular Cab"
+    ]
+  },
+  {
+    "query": "2021 Ford F-150 SuperCab",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150",
+      "F-150 SuperCrew",
+      "F-150 Regular Cab"
+    ]
+  },
+  {
+    "query": "2018 Ford F-150 Regular Cab",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150",
+      "F-150 SuperCrew",
+      "F-150 SuperCab"
+    ]
+  },
+  {
+    "query": "2009 Infiniti G37 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G37",
+      "G37 Coupe",
+      "G35"
+    ]
+  },
+  {
+    "query": "2008 Infiniti G37 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G37",
+      "G37 Convertible",
+      "G35"
+    ]
+  },
+  {
+    "query": "2014 Infiniti Q60 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q60",
+      "Q60 Coupe"
+    ]
+  },
+  {
+    "query": "2014 Infiniti Q60 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q60",
+      "Q60 Convertible"
+    ]
   }
 ]
