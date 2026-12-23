@@ -927,10 +927,12 @@
       "name": "Cayenne Electric generation",
       "names": [],
       "evidenceIds": [
-        "coverage:porsche:cayenne"
+        "coverage:porsche:cayenne",
+        "oem:porsche-cayenne-electric-2027"
       ],
       "years": [
-        2026
+        2026,
+        2027
       ],
       "markets": [
         "US"
@@ -15826,6 +15828,16 @@
       "vehicleTypeId": 7,
       "evidenceIds": [
         "coverage:porsche:cayenne"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:2026:distinct",
+      "year": 2027,
+      "makeId": 584,
+      "modelId": 1040654207,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-electric-2027"
       ]
     },
     {
@@ -36803,6 +36815,13 @@
       "url": "https://newsroom.porsche.com/en_US/2025/products/new-porsche-all-rounder-Cayenne-nameplate-expands-portfolio-to-include-electrification-41132.html",
       "retrievedAt": "2026-10-12",
       "note": "Porsche USA explicitly introduces the 2026 Cayenne Electric SUV alongside separate combustion and plug-in hybrid variants."
+    },
+    {
+      "id": "oem:porsche-cayenne-electric-2027",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en_US/2026/products/more-colors-and-features-for-the-2027-porsche-cayenne-electric-43257.html",
+      "retrievedAt": "2026-12-22",
+      "note": "Porsche Cars North America's 2027 model year release for the all-electric Cayenne names new paint, interior and electric-door options and no body change, so the 2027 car continues the 2026 generation."
     },
     {
       "id": "coverage:bmw-g60",

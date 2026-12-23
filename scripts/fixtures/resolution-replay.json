@@ -12419,5 +12419,91 @@
       "Minicab Van",
       "Minicab"
     ]
-  }
+  },
+ {
+  "query": "2027 Porsche Cayenne Electric",
+  "cohort": "synthetic",
+  "options": {
+   "market": "US"
+  },
+  "expectedStatus": "MATCHED",
+  "forbiddenModelNames": [
+   "Cayenne",
+   "Cayenne Coupe",
+   "Cayenne Coupe Electric"
+  ]
+ },
+ {
+  "query": "2027 Porsche Cayenne Coupe Electric",
+  "cohort": "synthetic",
+  "options": {
+   "market": "US"
+  },
+  "expectedStatus": "MATCHED",
+  "forbiddenModelNames": [
+   "Cayenne",
+   "Cayenne Coupe",
+   "Cayenne Electric"
+  ]
+ },
+ {
+  "query": "2027 Porsche Cayenne Turbo Electric",
+  "cohort": "synthetic",
+  "options": {
+   "market": "US"
+  },
+  "expectedStatus": "MATCHED",
+  "forbiddenModelNames": [
+   "Cayenne",
+   "Cayenne Electric",
+   "Cayenne Turbo Coupe Electric"
+  ]
+ },
+ {
+  "query": "2027 Porsche Cayenne S Coupe Electric",
+  "cohort": "synthetic",
+  "options": {
+   "market": "US"
+  },
+  "expectedStatus": "MATCHED",
+  "forbiddenModelNames": [
+   "Cayenne S Coupe",
+   "Cayenne S Electric",
+   "Cayenne Coupe Electric"
+  ]
+ },
+ {
+  "query": "2027 Mazda MX-5 Miata RF",
+  "cohort": "synthetic",
+  "options": {
+   "market": "US"
+  },
+  "expectedStatus": "MATCHED",
+  "forbiddenModelNames": [
+   "MX-5"
+  ]
+ },
+ {
+  "query": "2026 Dodge Charger 4-Door",
+  "cohort": "synthetic",
+  "options": {
+   "market": "US"
+  },
+  "expectedStatus": "MATCHED",
+  "forbiddenModelNames": [
+   "Charger",
+   "Charger R/T AWD"
+  ]
+ },
+ {
+  "query": "2027 Dodge Charger 4-Door",
+  "cohort": "synthetic",
+  "options": {
+   "market": "US"
+  },
+  "expectedStatus": "MATCHED",
+  "forbiddenModelNames": [
+   "Charger"
+  ]
+ }
 ]
