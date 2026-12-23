@@ -14890,6 +14890,19 @@
         "gm:silverado-2500hd-name:2015-2019",
         "gm:silverado-2500hd-name:2020-2024"
       ]
+    },
+    {
+      "id": "suzuki:lapin:jp",
+      "kind": "line",
+      "makeId": 509,
+      "vehicleTypeId": 2,
+      "name": "Lapin",
+      "names": [
+        "Lapin"
+      ],
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
     }
   ],
   "aliases": [
@@ -15034,6 +15047,14 @@
       "evidenceIds": [
         "gm:silverado-2500hd-name:2015-2019",
         "gm:silverado-2500hd-name:2020-2024"
+      ]
+    },
+    {
+      "text": "Alto Lapin",
+      "targetId": "suzuki:lapin:jp",
+      "kind": "marketing-name",
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
       ]
     }
   ],
@@ -36575,6 +36596,256 @@
       "evidenceIds": [
         "oem:lamborghini-huracan-sto-it:2024"
       ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2002,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2003,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2004,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2005,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2006,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2007,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2008,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2009,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2010,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2011,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2012,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2013,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2014,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2015,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2016,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2017,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2018,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2019,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2020,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2021,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2022,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2023,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2024,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2025,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "suzuki:lapin:jp",
+      "year": 2026,
+      "makeId": 509,
+      "modelId": 3053528978,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "suzuki:lapin-name:jp"
+      ]
     }
   ],
   "evidence": [
@@ -39958,6 +40229,13 @@
       "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-LAND_CRUISER_PRADO/",
       "retrievedAt": "2026-12-20",
       "note": "Toyota Japan used-car catalog page for the Land Cruiser Prado lists the Japanese generations with their sale periods: 1990/4-1996/5, 1996/5-2002/10, 2002/10-2009/9 and 2009/9-2024/4, after which Japan sells the successor as Land Cruiser 250. Calendar years on sale in Japan; links the JP rows to the Prado line only, no generation or visual equivalence asserted."
+    },
+    {
+      "id": "suzuki:lapin-name:jp",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.suzuki.co.jp/suzuki_digital_library/1_auto/altolapin.html",
+      "retrievedAt": "2026-12-23",
+      "note": "Suzuki's Digital Library lists one car, the Alto Lapin, in three generations from 2002, 2008 and 2015; Suzuki's Japanese model page (suzuki.co.jp/car/lapin/) names the same car Lapin. Two names of one car, sold in Japan only, not the Alto."
     }
   ],
   "homologation": [],
