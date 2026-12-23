@@ -1,7 +1,7 @@
 {
   "name": "@meterapp/vehicle-db",
-  "version": "2.187.0",
-  "description": "Offline international database of car, motorcycle, truck and bus makes, models and years (1990-2027, plus individually reviewed earlier vehicles) for vehicle pickers, autocomplete and validation, with transparent car images for every entry through carimage.dev",
+  "version": "2.188.0",
+  "description": "Free offline car make, model and year database for Node.js, not only for US cars: year/make/model dropdowns by country, autocomplete and validation for cars, motorcycles, trucks and buses from US, UK, EU, Brazilian, Australian, New Zealand and Malaysian public data",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/MeterApp/vehicle-db.git"
@@ -17,6 +17,11 @@
       "types": "./dist/index.d.ts",
       "require": "./dist/index.js",
       "default": "./dist/index.js"
+    },
+    "./picker": {
+      "types": "./dist/picker.d.ts",
+      "require": "./dist/picker.js",
+      "default": "./dist/picker.js"
     },
     "./search": {
       "types": "./dist/search.d.ts",
@@ -47,6 +52,9 @@
   },
   "typesVersions": {
     "*": {
+      "picker": [
+        "dist/picker.d.ts"
+      ],
       "search": [
         "dist/search.d.ts"
       ],
@@ -134,6 +142,13 @@
     "vehicle-api",
     "car-database",
     "vehicle-picker",
+    "year-make-model",
+    "car-makes",
+    "car-models",
+    "car-dropdown",
+    "germany",
+    "uk",
+    "australia",
     "automotive",
     "transparent-png"
   ],

@@ -19,19 +19,24 @@ try {
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
 import { getMakes, getModels } from "@meterapp/vehicle-db";
+import { getPickerYears, getPickerMakes, getPickerModels } from "@meterapp/vehicle-db/picker";
 import { searchVehicles } from "@meterapp/vehicle-db/search";
 import { resolveVehicle, getVisualCompatibilityRules } from "@meterapp/vehicle-db/resolve";
 import { normalizeIdentityText, evaluateVisualCompatibility } from "@meterapp/vehicle-db/identity";
 import { getAppearancePackages } from "@meterapp/vehicle-db/packages";
 import { getRowMarkets, isOfferedIn, getMarketCoverage } from "@meterapp/vehicle-db/markets";
 const require = createRequire(import.meta.url);
-for (const subpath of ["", "/search", "/resolve", "/identity", "/packages", "/markets", "/package.json"]) assert.ok(Object.keys(require("@meterapp/vehicle-db" + subpath)).length);
+for (const subpath of ["", "/picker", "/search", "/resolve", "/identity", "/packages", "/markets", "/package.json"]) assert.ok(Object.keys(require("@meterapp/vehicle-db" + subpath)).length);
 assert.equal(require("@meterapp/vehicle-db/package.json").version, ${JSON.stringify(manifest.version)});
 globalThis.fetch = () => { throw new Error("Offline catalog must never use the network"); };
 const toyota = getMakes({ year: 2024 }).find(make => make.makeName.toLowerCase() === "toyota");
 assert.ok(toyota);
 assert.ok(getModels({ year: 2024, makeId: toyota.makeId }).some(model => model.modelName.toLowerCase() === "camry"));
 assert.ok(searchVehicles("2024 Toyota Camry").length);
+assert.ok(getPickerYears().includes(2024));
+const fiat = getPickerMakes({ year: 2022, country: "BR" }).find(make => make.makeName === "FIAT");
+assert.equal(fiat.availability, "country");
+assert.ok(getPickerModels({ year: 2022, makeId: fiat.makeId, country: "BR" }).some(model => /^argo$/i.test(model.modelName)));
 assert.equal(resolveVehicle("2024 Toyota Camry").status, "MATCHED");
 // The market of a reviewed row ships in the bundle; a register row has none.
 assert.equal(resolveVehicle("2012 Nissan Navara D40", { market: "AU" }).status, "MATCHED");
@@ -62,6 +67,7 @@ assert.equal(resolveVehicle("2024 Tesla Cybertruck", { market: "AU" }).marketEvi
   run(process.execPath, [join(work, "consumer.mjs")]);
   const types = `
 import { getMakes, getModels, type Make } from "@meterapp/vehicle-db";
+import { getPickerModels, type PickerModel } from "@meterapp/vehicle-db/picker";
 import { searchVehicles } from "@meterapp/vehicle-db/search";
 import { resolveVehicle, getVisualCompatibilityRules } from "@meterapp/vehicle-db/resolve";
 import { normalizeIdentityText, evaluateVisualCompatibility, type VisualCompatibility } from "@meterapp/vehicle-db/identity";
@@ -70,6 +76,8 @@ import { getRowMarkets, type MarketAnswer, type RowMarketAnswer } from "@meterap
 const marketAnswers: RowMarketAnswer[] | null = getRowMarkets({ makeId: 452, modelId: 1, year: 2020 });
 const marketAnswer: MarketAnswer | undefined = marketAnswers?.[0]?.answer;
 void marketAnswer;
+const pickerModels: PickerModel[] = getPickerModels({ year: 2022, makeId: 1, country: "DE" });
+void pickerModels;
 const packages: AppearancePackage[] = getAppearancePackages({ makeId: 515, modelId: 2184, year: 2022, market: "US" });
 const parts: ExteriorDifference[] = packages.flatMap(p => p.exteriorDifferences);
 void parts;
