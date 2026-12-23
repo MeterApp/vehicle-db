@@ -80,7 +80,8 @@ describe("picker", () => {
       writeFileSync(join(dir, "server.mjs"), code);
       const check = (args: string[]) => new Promise<number | null>((done) => spawn(process.execPath, args).on("close", done));
       expect(await check(["--check", join(dir, "server.mjs")])).toBe(0);
-      const script = /<script>([\s\S]*?)<\/script>/.exec(code)![1];
+      const script = code.slice(code.indexOf("<script>") + "<script>".length, code.lastIndexOf("</script>"));
+      expect(script).toContain("/api/years");
       expect(() => new Function(script)).not.toThrow();
     } finally {
       rmSync(dir, { recursive: true, force: true });
