@@ -12505,5 +12505,451 @@
   "forbiddenModelNames": [
    "Charger"
   ]
- }
+ },
+  {
+    "query": "2021 Volvo XC40 Recharge",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XC40",
+      "C40 Recharge",
+      "EX40"
+    ]
+  },
+  {
+    "query": "2022 Volvo XC40 Recharge",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XC40",
+      "C40 Recharge",
+      "EX40"
+    ]
+  },
+  {
+    "query": "2023 Volvo XC40 Recharge",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XC40",
+      "C40 Recharge",
+      "EX40"
+    ]
+  },
+  {
+    "query": "2022 Volvo C40 Recharge",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XC40",
+      "XC40 Recharge",
+      "EC40"
+    ]
+  },
+  {
+    "query": "2023 Volvo C40 Recharge",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XC40",
+      "XC40 Recharge",
+      "EC40"
+    ]
+  },
+  {
+    "query": "2003 Kia Opirus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Amanti",
+      "K9"
+    ]
+  },
+  {
+    "query": "2009 Kia Opirus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Amanti",
+      "K9"
+    ]
+  },
+  {
+    "query": "2012 Kia Opirus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Amanti",
+      "K9"
+    ]
+  },
+  {
+    "query": "2009 Kia K7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cadenza",
+      "K5",
+      "K9",
+      "K8"
+    ]
+  },
+  {
+    "query": "2015 Kia K7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cadenza",
+      "K5",
+      "K9",
+      "K8"
+    ]
+  },
+  {
+    "query": "2021 Kia K7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cadenza",
+      "K5",
+      "K9",
+      "K8"
+    ]
+  },
+  {
+    "query": "2012 Kia K9",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "K900",
+      "K7",
+      "K5"
+    ]
+  },
+  {
+    "query": "2018 Kia K9",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "K900",
+      "K7",
+      "K5"
+    ]
+  },
+  {
+    "query": "2026 Kia K9",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "K900",
+      "K7",
+      "K5"
+    ]
+  },
+  {
+    "query": "1987 Nissan Maxima",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MAXIMA QX",
+      "Bluebird"
+    ]
+  },
+  {
+    "query": "1988 Nissan Maxima",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MAXIMA QX",
+      "Bluebird"
+    ]
+  },
+  {
+    "query": "1989 Nissan Maxima",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MAXIMA QX",
+      "Bluebird"
+    ]
+  },
+  {
+    "query": "1957 Nissan Skyline",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline GT-R",
+      "SKYLINE GT-R"
+    ]
+  },
+  {
+    "query": "1964 Nissan Skyline",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline GT-R",
+      "SKYLINE GT-R"
+    ]
+  },
+  {
+    "query": "1970 Nissan Skyline",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline GT-R",
+      "SKYLINE GT-R"
+    ]
+  },
+  {
+    "query": "1975 Nissan Skyline",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline GT-R",
+      "SKYLINE GT-R"
+    ]
+  },
+  {
+    "query": "1980 Nissan Skyline",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline GT-R",
+      "SKYLINE GT-R"
+    ]
+  },
+  {
+    "query": "1984 Nissan Skyline",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline GT-R",
+      "SKYLINE GT-R"
+    ]
+  },
+  {
+    "query": "1989 Nissan Skyline",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline GT-R",
+      "SKYLINE GT-R"
+    ]
+  },
+  {
+    "query": "1969 Nissan Skyline GT-R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline",
+      "SKYLINE"
+    ]
+  },
+  {
+    "query": "1973 Nissan Skyline GT-R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline",
+      "SKYLINE"
+    ]
+  },
+  {
+    "query": "1989 Nissan Skyline GT-R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline",
+      "SKYLINE"
+    ]
+  },
+  {
+    "query": "2002 Nissan Skyline GT-R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline",
+      "SKYLINE"
+    ]
+  },
+  {
+    "query": "2018 Honda Forza",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NSS 750 T",
+      "NSS"
+    ]
+  },
+  {
+    "query": "2021 Honda Forza",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NSS 750 T",
+      "NSS"
+    ]
+  },
+  {
+    "query": "2023 Honda Forza",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NSS 750 T",
+      "NSS"
+    ]
+  },
+  {
+    "query": "2025 Honda Forza",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NSS 750 T",
+      "NSS"
+    ]
+  },
+  {
+    "query": "1995 Honda Integra Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "INTEGRA",
+      "Integra"
+    ]
+  },
+  {
+    "query": "2001 Honda Integra Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "INTEGRA",
+      "Integra"
+    ]
+  },
+  {
+    "query": "2004 Honda Integra Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "INTEGRA",
+      "Integra"
+    ]
+  },
+  {
+    "query": "2006 Honda Integra Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "INTEGRA",
+      "Integra"
+    ]
+  }
 ]
