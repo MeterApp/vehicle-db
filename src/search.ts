@@ -8,6 +8,7 @@ import {
   type SearchText,
 } from "./search-index";
 import { tokenPrefixCloseness } from "./search-token";
+import { allowedEdits, editDistance, typoTokenDistance } from "./search-typo";
 
 export type VehicleSearchMatchKind = "exact" | "prefix" | "token" | "contains" | "fuzzy";
 
@@ -376,11 +377,11 @@ function nonFuzzyMatch(query: SearchText, target: SearchText): LexicalMatch | un
 function fuzzyMatch(query: SearchText, target: SearchText): LexicalMatch | undefined {
   const fullLimit = allowedEdits(query.compact.length);
   if (fullLimit > 0 && Math.abs(query.compact.length - target.compact.length) <= fullLimit) {
-    const distance = damerauLevenshtein(query.compact, target.compact, fullLimit);
+    const distance = editDistance(query.compact, target.compact, fullLimit);
     if (distance <= fullLimit) return lexicalMatch("fuzzy", distance);
   }
 
-  const tokenDistance = fuzzyTokenDistance(query.tokens, target.tokens);
+  const tokenDistance = typoTokenDistance(query.tokens, target.tokens);
   return tokenDistance == null ? undefined : lexicalMatch("fuzzy", tokenDistance);
 }
 
@@ -390,73 +391,6 @@ function lexicalMatch(kind: VehicleSearchMatchKind, closeness: number): LexicalM
 
 function compareMatches(left: LexicalMatch, right: LexicalMatch): number {
   return left.rank - right.rank || left.closeness - right.closeness;
-}
-
-function fuzzyTokenDistance(queryTokens: string[], targetTokens: string[]): number | undefined {
-  if (queryTokens.length === 0 || queryTokens.length > targetTokens.length) return undefined;
-
-  const unused = new Set(targetTokens.map((_, index) => index));
-  let totalDistance = 0;
-  for (const queryToken of [...queryTokens].sort((left, right) => right.length - left.length)) {
-    const limit = allowedEdits(queryToken.length);
-    if (limit === 0) return undefined;
-
-    let bestIndex: number | undefined;
-    let bestDistance = Number.MAX_SAFE_INTEGER;
-    for (const index of unused) {
-      const targetToken = targetTokens[index];
-      if (Math.abs(queryToken.length - targetToken.length) > limit) continue;
-      const distance = damerauLevenshtein(queryToken, targetToken, limit);
-      if (distance < bestDistance) {
-        bestDistance = distance;
-        bestIndex = index;
-      }
-    }
-    if (bestIndex == null || bestDistance > limit) return undefined;
-    unused.delete(bestIndex);
-    totalDistance += bestDistance;
-  }
-  return totalDistance;
-}
-
-function allowedEdits(length: number): number {
-  if (length < 4) return 0;
-  return length < 6 ? 1 : 2;
-}
-
-function damerauLevenshtein(left: string, right: string, maximum: number): number {
-  if (Math.abs(left.length - right.length) > maximum) return maximum + 1;
-
-  let previousPrevious = new Array<number>(right.length + 1).fill(0);
-  let previous = Array.from({ length: right.length + 1 }, (_, index) => index);
-
-  for (let leftIndex = 1; leftIndex <= left.length; leftIndex++) {
-    const current = new Array<number>(right.length + 1).fill(0);
-    current[0] = leftIndex;
-
-    for (let rightIndex = 1; rightIndex <= right.length; rightIndex++) {
-      const substitutionCost = left[leftIndex - 1] === right[rightIndex - 1] ? 0 : 1;
-      current[rightIndex] = Math.min(
-        previous[rightIndex] + 1,
-        current[rightIndex - 1] + 1,
-        previous[rightIndex - 1] + substitutionCost,
-      );
-
-      if (
-        leftIndex > 1 &&
-        rightIndex > 1 &&
-        left[leftIndex - 1] === right[rightIndex - 2] &&
-        left[leftIndex - 2] === right[rightIndex - 1]
-      ) {
-        current[rightIndex] = Math.min(current[rightIndex], previousPrevious[rightIndex - 2] + 1);
-      }
-    }
-
-    previousPrevious = previous;
-    previous = current;
-  }
-
-  return previous[right.length];
 }
 
 function selectMakeAvailability(
