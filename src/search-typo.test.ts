@@ -3,7 +3,7 @@ import data from "./data";
 import { normalizeSearchText } from "./search-index";
 import { editDistance, typoTokenDistance } from "./search-typo";
 
-// The matcher of 2.182.0, kept as the reference.
+// The matcher of 2.187.0, kept as the reference.
 function fuzzyTokenDistance(queryTokens: string[], targetTokens: string[]): number | undefined {
   if (queryTokens.length === 0 || queryTokens.length > targetTokens.length) return undefined;
 
@@ -89,7 +89,7 @@ function mistyped(text: string): string {
 const names = Array.from({ length: 1_500 }, () => normalizeSearchText(data.modelNames[random(data.modelNames.length)]));
 
 describe("editDistance", () => {
-  it("answers as the 2.182.0 matcher, up to the maximum", () => {
+  it("answers as the 2.187.0 matcher, up to the maximum", () => {
     for (const { compact } of names) {
       let typed = compact;
       for (let edits = 0; edits < 4; edits++) {
@@ -111,7 +111,7 @@ describe("editDistance", () => {
 });
 
 describe("typoTokenDistance", () => {
-  it("answers as the 2.182.0 matcher", () => {
+  it("answers as the 2.187.0 matcher", () => {
     for (let round = 0; round < 60; round++) {
       const query = names[random(names.length)].tokens.map((token) => (random(2) ? mistyped(token) : token)).filter(Boolean);
       for (const { tokens } of names) {

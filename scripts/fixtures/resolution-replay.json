@@ -12043,5 +12043,1336 @@
       "Cooper S Paceman",
       "JOHN COOPER WORKS COUNTRYMAN"
     ]
+  },
+  {
+    "query": "2022 Honda CB650R",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CB",
+      "CBR650R",
+      "CB650RA"
+    ]
+  },
+  {
+    "query": "2019 Honda CB500F",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CB",
+      "CBR500R",
+      "CB500X",
+      "CB500FA"
+    ]
+  },
+  {
+    "query": "2024 Honda CB500F",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CB",
+      "CB500X",
+      "CBR500R"
+    ]
+  },
+  {
+    "query": "2025 Honda CB650R",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CB",
+      "CBR650R",
+      "CB650RA"
+    ]
+  },
+  {
+    "query": "2025 Honda CB650R",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1,
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CB",
+      "CBR650R",
+      "CB650RA"
+    ]
+  },
+  {
+    "query": "2014 BMW 2 Series Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Convertible",
+      "2 Series Gran Coupe",
+      "2 SERIES"
+    ]
+  },
+  {
+    "query": "2015 BMW 2 Series Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Convertible",
+      "2 Series Gran Coupe",
+      "2 SERIES"
+    ]
+  },
+  {
+    "query": "2016 BMW 2 Series Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Convertible",
+      "2 Series Gran Coupe",
+      "2 SERIES"
+    ]
+  },
+  {
+    "query": "2027 BMW 3 Series",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "i3",
+      "330 Sedan",
+      "4 Series Gran Coupe"
+    ]
+  },
+  {
+    "query": "2027 BMW M350 xDrive Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "330 xDrive Sedan",
+      "330 Sedan",
+      "M340i xDrive Sedan",
+      "3 Series"
+    ]
+  },
+  {
+    "query": "2027 Thor Motor Coach Sequence 20L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sequence 20U",
+      "Sequence 20Y",
+      "Tellaro 20L"
+    ]
+  },
+  {
+    "query": "2026 Thor Motor Coach Sequence 20U",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sequence 20L",
+      "Tellaro 20U"
+    ]
+  },
+  {
+    "query": "2027 Thor Motor Coach Sequence 20Y",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sequence 20L",
+      "Sequence 20U",
+      "Tellaro 20Y"
+    ]
+  },
+  {
+    "query": "2027 Thor Motor Coach Tellaro 20L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tellaro 20U",
+      "Tellaro 20Y",
+      "Sequence 20L"
+    ]
+  },
+  {
+    "query": "2027 Thor Motor Coach Scope 18M",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Scope 18Z",
+      "Scope 18G"
+    ]
+  },
+  {
+    "query": "2026 Thor Motor Coach Scope 18G",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Scope 18M"
+    ]
+  },
+  {
+    "query": "2027 Thor Motor Coach Palladium 1930",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Palladium 1920"
+    ]
+  },
+  {
+    "query": "2026 Thor Motor Coach Gemini AWD 22MT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Gemini AWD 23TW",
+      "Gemini AWD 24JG",
+      "Gemini AWD 24KB"
+    ]
+  },
+  {
+    "query": "2027 Thor Motor Coach Gemini AWD 23XT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Gemini AWD 22MT",
+      "Gemini AWD 23TW"
+    ]
+  },
+  {
+    "query": "2026 Thor Motor Coach Riviera 34SD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Riviera 38RB",
+      "Riviera 39BH"
+    ]
+  },
+  {
+    "query": "2027 Thor Motor Coach Riviera 39BH",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Riviera 34SD",
+      "Riviera 38RB"
+    ]
+  },
+  {
+    "query": "1982 Mitsubishi Starion",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cordia",
+      "Eclipse",
+      "GTO"
+    ]
+  },
+  {
+    "query": "1986 Mitsubishi Starion",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cordia",
+      "Eclipse",
+      "GTO"
+    ]
+  },
+  {
+    "query": "1989 Mitsubishi Starion",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cordia",
+      "Eclipse",
+      "GTO"
+    ]
+  },
+  {
+    "query": "1991 Mitsubishi Minicab Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MINICAB",
+      "Minicab Van",
+      "Minicab"
+    ]
+  },
+  {
+    "query": "1995 Mitsubishi Minicab Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MINICAB",
+      "Minicab Van",
+      "Minicab"
+    ]
+  },
+  {
+    "query": "2000 Mitsubishi Minicab Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MINICAB",
+      "Minicab Van",
+      "Minicab"
+    ]
+  },
+  {
+    "query": "2005 Mitsubishi Minicab Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MINICAB",
+      "Minicab Van",
+      "Minicab"
+    ]
+  },
+  {
+    "query": "2010 Mitsubishi Minicab Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MINICAB",
+      "Minicab Van",
+      "Minicab"
+    ]
+  },
+ {
+  "query": "2027 Porsche Cayenne Electric",
+  "cohort": "synthetic",
+  "options": {
+   "market": "US"
+  },
+  "expectedStatus": "MATCHED",
+  "forbiddenModelNames": [
+   "Cayenne",
+   "Cayenne Coupe",
+   "Cayenne Coupe Electric"
+  ]
+ },
+ {
+  "query": "2027 Porsche Cayenne Coupe Electric",
+  "cohort": "synthetic",
+  "options": {
+   "market": "US"
+  },
+  "expectedStatus": "MATCHED",
+  "forbiddenModelNames": [
+   "Cayenne",
+   "Cayenne Coupe",
+   "Cayenne Electric"
+  ]
+ },
+ {
+  "query": "2027 Porsche Cayenne Turbo Electric",
+  "cohort": "synthetic",
+  "options": {
+   "market": "US"
+  },
+  "expectedStatus": "MATCHED",
+  "forbiddenModelNames": [
+   "Cayenne",
+   "Cayenne Electric",
+   "Cayenne Turbo Coupe Electric"
+  ]
+ },
+ {
+  "query": "2027 Porsche Cayenne S Coupe Electric",
+  "cohort": "synthetic",
+  "options": {
+   "market": "US"
+  },
+  "expectedStatus": "MATCHED",
+  "forbiddenModelNames": [
+   "Cayenne S Coupe",
+   "Cayenne S Electric",
+   "Cayenne Coupe Electric"
+  ]
+ },
+ {
+  "query": "2027 Mazda MX-5 Miata RF",
+  "cohort": "synthetic",
+  "options": {
+   "market": "US"
+  },
+  "expectedStatus": "MATCHED",
+  "forbiddenModelNames": [
+   "MX-5"
+  ]
+ },
+ {
+  "query": "2026 Dodge Charger 4-Door",
+  "cohort": "synthetic",
+  "options": {
+   "market": "US"
+  },
+  "expectedStatus": "MATCHED",
+  "forbiddenModelNames": [
+   "Charger",
+   "Charger R/T AWD"
+  ]
+ },
+ {
+  "query": "2027 Dodge Charger 4-Door",
+  "cohort": "synthetic",
+  "options": {
+   "market": "US"
+  },
+  "expectedStatus": "MATCHED",
+  "forbiddenModelNames": [
+   "Charger"
+  ]
+ },
+  {
+    "query": "2021 Volvo XC40 Recharge",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XC40",
+      "C40 Recharge",
+      "EX40"
+    ]
+  },
+  {
+    "query": "2022 Volvo XC40 Recharge",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XC40",
+      "C40 Recharge",
+      "EX40"
+    ]
+  },
+  {
+    "query": "2023 Volvo XC40 Recharge",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XC40",
+      "C40 Recharge",
+      "EX40"
+    ]
+  },
+  {
+    "query": "2022 Volvo C40 Recharge",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XC40",
+      "XC40 Recharge",
+      "EC40"
+    ]
+  },
+  {
+    "query": "2023 Volvo C40 Recharge",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XC40",
+      "XC40 Recharge",
+      "EC40"
+    ]
+  },
+  {
+    "query": "2003 Kia Opirus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Amanti",
+      "K9"
+    ]
+  },
+  {
+    "query": "2009 Kia Opirus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Amanti",
+      "K9"
+    ]
+  },
+  {
+    "query": "2012 Kia Opirus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Amanti",
+      "K9"
+    ]
+  },
+  {
+    "query": "2009 Kia K7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cadenza",
+      "K5",
+      "K9",
+      "K8"
+    ]
+  },
+  {
+    "query": "2015 Kia K7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cadenza",
+      "K5",
+      "K9",
+      "K8"
+    ]
+  },
+  {
+    "query": "2021 Kia K7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cadenza",
+      "K5",
+      "K9",
+      "K8"
+    ]
+  },
+  {
+    "query": "2012 Kia K9",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "K900",
+      "K7",
+      "K5"
+    ]
+  },
+  {
+    "query": "2018 Kia K9",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "K900",
+      "K7",
+      "K5"
+    ]
+  },
+  {
+    "query": "2026 Kia K9",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "K900",
+      "K7",
+      "K5"
+    ]
+  },
+  {
+    "query": "1987 Nissan Maxima",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MAXIMA QX",
+      "Bluebird"
+    ]
+  },
+  {
+    "query": "1988 Nissan Maxima",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MAXIMA QX",
+      "Bluebird"
+    ]
+  },
+  {
+    "query": "1989 Nissan Maxima",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MAXIMA QX",
+      "Bluebird"
+    ]
+  },
+  {
+    "query": "1957 Nissan Skyline",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline GT-R",
+      "SKYLINE GT-R"
+    ]
+  },
+  {
+    "query": "1964 Nissan Skyline",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline GT-R",
+      "SKYLINE GT-R"
+    ]
+  },
+  {
+    "query": "1970 Nissan Skyline",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline GT-R",
+      "SKYLINE GT-R"
+    ]
+  },
+  {
+    "query": "1975 Nissan Skyline",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline GT-R",
+      "SKYLINE GT-R"
+    ]
+  },
+  {
+    "query": "1980 Nissan Skyline",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline GT-R",
+      "SKYLINE GT-R"
+    ]
+  },
+  {
+    "query": "1984 Nissan Skyline",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline GT-R",
+      "SKYLINE GT-R"
+    ]
+  },
+  {
+    "query": "1989 Nissan Skyline",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline GT-R",
+      "SKYLINE GT-R"
+    ]
+  },
+  {
+    "query": "1969 Nissan Skyline GT-R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline",
+      "SKYLINE"
+    ]
+  },
+  {
+    "query": "1973 Nissan Skyline GT-R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline",
+      "SKYLINE"
+    ]
+  },
+  {
+    "query": "1989 Nissan Skyline GT-R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline",
+      "SKYLINE"
+    ]
+  },
+  {
+    "query": "2002 Nissan Skyline GT-R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline",
+      "SKYLINE"
+    ]
+  },
+  {
+    "query": "2018 Honda Forza",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NSS 750 T",
+      "NSS"
+    ]
+  },
+  {
+    "query": "2021 Honda Forza",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NSS 750 T",
+      "NSS"
+    ]
+  },
+  {
+    "query": "2023 Honda Forza",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NSS 750 T",
+      "NSS"
+    ]
+  },
+  {
+    "query": "2025 Honda Forza",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NSS 750 T",
+      "NSS"
+    ]
+  },
+  {
+    "query": "1995 Honda Integra Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "INTEGRA",
+      "Integra"
+    ]
+  },
+  {
+    "query": "2001 Honda Integra Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "INTEGRA",
+      "Integra"
+    ]
+  },
+  {
+    "query": "2004 Honda Integra Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "INTEGRA",
+      "Integra"
+    ]
+  },
+  {
+    "query": "2006 Honda Integra Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "INTEGRA",
+      "Integra"
+    ]
+  },
+  {
+    "query": "1993 Suzuki Jimny Sierra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Jimny",
+      "JIMNY",
+      "Sierra",
+      "SIERRA",
+      "Jimny Wide"
+    ]
+  },
+  {
+    "query": "1997 Suzuki Jimny Sierra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Jimny",
+      "JIMNY",
+      "Sierra",
+      "SIERRA",
+      "Jimny Wide"
+    ]
+  },
+  {
+    "query": "2002 Suzuki Jimny Sierra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Jimny",
+      "JIMNY",
+      "Sierra",
+      "SIERRA",
+      "Jimny Wide"
+    ]
+  },
+  {
+    "query": "2010 Suzuki Jimny Sierra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Jimny",
+      "JIMNY",
+      "Sierra",
+      "SIERRA",
+      "Jimny Wide"
+    ]
+  },
+  {
+    "query": "2018 Suzuki Jimny Sierra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Jimny",
+      "JIMNY",
+      "Sierra",
+      "SIERRA",
+      "Jimny Wide"
+    ]
+  },
+  {
+    "query": "1998 Suzuki Jimny Wide",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Jimny",
+      "JIMNY",
+      "Jimny Sierra"
+    ]
+  },
+  {
+    "query": "2001 Suzuki Jimny Wide",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Jimny",
+      "JIMNY",
+      "Jimny Sierra"
+    ]
+  },
+  {
+    "query": "2025 Suzuki Jimny Nomade",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Jimny",
+      "JIMNY",
+      "Jimny Sierra",
+      "JIMNY SIERRA"
+    ]
+  },
+  {
+    "query": "2003 Suzuki MR Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "WAGON R",
+      "WAGON R+"
+    ]
+  },
+  {
+    "query": "2006 Suzuki MR Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "WAGON R",
+      "WAGON R+"
+    ]
+  },
+  {
+    "query": "2011 Suzuki MR Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "WAGON R",
+      "WAGON R+"
+    ]
+  },
+  {
+    "query": "2016 Suzuki MR Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "WAGON R",
+      "WAGON R+"
+    ]
+  },
+  {
+    "query": "2002 Suzuki Lapin",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alto",
+      "ALTO",
+      "Alto Works"
+    ]
+  },
+  {
+    "query": "2008 Suzuki Lapin",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alto",
+      "ALTO",
+      "Alto Works"
+    ]
+  },
+  {
+    "query": "2015 Suzuki Lapin",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alto",
+      "ALTO",
+      "Alto Works"
+    ]
+  },
+  {
+    "query": "2020 Suzuki Lapin",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alto",
+      "ALTO",
+      "Alto Works"
+    ]
+  },
+  {
+    "query": "2002 Suzuki Alto Lapin",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alto",
+      "ALTO",
+      "Alto Works"
+    ]
+  },
+  {
+    "query": "2010 Suzuki Alto Lapin",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alto",
+      "ALTO",
+      "Alto Works"
+    ]
+  },
+  {
+    "query": "2018 Suzuki Alto Lapin",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alto",
+      "ALTO",
+      "Alto Works"
+    ]
+  },
+  {
+    "query": "2026 Suzuki Alto Lapin",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alto",
+      "ALTO",
+      "Alto Works"
+    ]
+  },
+  {
+    "query": "2018 Hyundai Porter II",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Porter",
+      "PORTER",
+      "H100"
+    ]
+  },
+  {
+    "query": "2007 Hyundai Grand Starex",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "H-1",
+      "STARIA",
+      "H1"
+    ]
+  },
+  {
+    "query": "2010 Hyundai Grand Starex",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "H-1",
+      "STARIA",
+      "H1"
+    ]
+  },
+  {
+    "query": "2014 Hyundai Grand Starex",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "H-1",
+      "STARIA",
+      "H1"
+    ]
+  },
+  {
+    "query": "1998 Volkswagen New Beetle",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Beetle",
+      "BEETLE"
+    ]
+  },
+  {
+    "query": "2000 Volkswagen New Beetle",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Beetle",
+      "BEETLE"
+    ]
+  },
+  {
+    "query": "2002 Volkswagen New Beetle",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Beetle",
+      "BEETLE"
+    ]
+  },
+  {
+    "query": "2013 Dacia Sandero Stepway",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sandero",
+      "SANDERO"
+    ]
+  },
+  {
+    "query": "2018 Dacia Sandero Stepway",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sandero",
+      "SANDERO"
+    ]
+  },
+  {
+    "query": "2022 Dacia Sandero Stepway",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sandero",
+      "SANDERO"
+    ]
+  },
+  {
+    "query": "2026 Dacia Sandero Stepway",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sandero",
+      "SANDERO"
+    ]
+  },
+  {
+    "query": "2005 Suzuki Alto Lapin",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alto",
+      "ALTO",
+      "Alto Works"
+    ]
+  },
+  {
+    "query": "2014 Suzuki Alto Lapin",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alto",
+      "ALTO",
+      "Alto Works"
+    ]
   }
 ]

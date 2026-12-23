@@ -9,7 +9,7 @@ export function allowedEdits(length: number): number {
 /**
  * Sum of the edits that turn each query token into an unused target token,
  * longest query tokens first, each taking its closest; undefined when a token
- * has none within `allowedEdits`. The test keeps the 2.182.0 matcher as the
+ * has none within `allowedEdits`. The test keeps the 2.187.0 matcher as the
  * reference.
  *
  * The catalog repeats a few thousand distinct words across every name, so a
