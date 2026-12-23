@@ -13374,5 +13374,65 @@
       "ALTO",
       "Alto Works"
     ]
+  },
+  {
+    "query": "2024 Ford Mustang Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang",
+      "MUSTANG",
+      "Mustang GTD"
+    ]
+  },
+  {
+    "query": "2025 Ford Mustang Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang",
+      "MUSTANG",
+      "Mustang GTD"
+    ]
+  },
+  {
+    "query": "2026 Ford Mustang Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang",
+      "MUSTANG",
+      "Mustang GTD"
+    ]
+  },
+  {
+    "query": "2027 Ford Mustang Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang",
+      "MUSTANG",
+      "Mustang GTD"
+    ]
+  },
+  {
+    "query": "2027 Ford Mustang",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang Convertible"
+    ]
   }
 ]

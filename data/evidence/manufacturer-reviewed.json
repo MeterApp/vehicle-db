@@ -37242,6 +37242,50 @@
       "yearBasis": "catalog-year",
       "url": "https://www.dacia.co.uk/vehicles/sandero-stepway.html",
       "note": "Dacia UK's current Sandero Stepway model page with UK prices, opened 2026-12-23. Calendar year in the UK, not a factory model year. The raised Stepway body with cladding and roof bars, not the plain Sandero. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-23."
+    },
+    {
+      "year": 2024,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Mustang Convertible",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/order-guides/2024_Ford_Mustang_Order_Guide.pdf",
+      "note": "Ford's U.S. 2024 Mustang order guide lists body codes P8U (Convertible) for the EcoBoost and EcoBoost Premium and P8F (Convertible) for the GT Premium. U.S. model year 2024. The convertible (soft-top) body of the Mustang, not the fastback; no grade, generation or visual equivalence asserted. No text or images copied. Facts only. Retrieved 2026-12-23."
+    },
+    {
+      "year": 2025,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Mustang Convertible",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025_Mustang_Technical_Specs.pdf",
+      "note": "Ford's U.S. technical specifications for the 2025 Mustang give the body styles fastback coupe and convertible for the EcoBoost and GT; Ford's 2025 model page (https://www.ford.com/cars/mustang/2025/models/) names the EcoBoost, EcoBoost Premium and GT Premium Convertible. U.S. model year 2025. The convertible (soft-top) body of the Mustang, not the fastback; no grade, generation or visual equivalence asserted. No text or images copied. Facts only. Retrieved 2026-12-23."
+    },
+    {
+      "year": 2026,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Mustang Convertible",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/specs/2026_Mustang_Technical_Specs.pdf",
+      "note": "Ford's U.S. technical specifications for the 2026 Mustang give the body styles fastback and convertible; Ford's model page (https://www.ford.com/cars/mustang/models/) names the 2026 EcoBoost, EcoBoost Premium and GT Premium Convertible. U.S. model year 2026. The convertible (soft-top) body of the Mustang, not the fastback; no grade, generation or visual equivalence asserted. No text or images copied. Facts only. Retrieved 2026-12-23."
+    },
+    {
+      "year": 2027,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Mustang Convertible",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://www.fromtheroad.ford.com/us/en/product-info-and-specs",
+      "note": "Ford's U.S. media site lists the Mustang Dark Horse SC Convertible under '2027 Model Year Vehicles', and its article (https://www.fromtheroad.ford.com/us/en/articles/2026/ford-mustang-dark-horse-sc-convertible-specs-features) dates orders to fall 2026 and deliveries to spring 2027. U.S. model year 2027. Ford's page names no other 2027 convertible grade. The convertible (soft-top) body of the Mustang, not the fastback; no grade, generation or visual equivalence asserted. No text or images copied. Facts only. Retrieved 2026-12-23."
     }
   ],
   "catalogYearMetadata": {
