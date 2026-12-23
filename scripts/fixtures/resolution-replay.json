@@ -13434,5 +13434,329 @@
     "forbiddenModelNames": [
       "Mustang Convertible"
     ]
+  },
+  {
+    "query": "2020 Ford Taurus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "SA"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus X"
+    ]
+  },
+  {
+    "query": "2022 Ford Taurus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "SA"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus X"
+    ]
+  },
+  {
+    "query": "2023 Ford Taurus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "SA"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus X"
+    ]
+  },
+  {
+    "query": "2026 Ford Taurus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "SA"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus X"
+    ]
+  },
+  {
+    "query": "2020 Mitsubishi L300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "PH"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "L300 10 SEATER",
+      "DELICA"
+    ]
+  },
+  {
+    "query": "2022 Mitsubishi L300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "PH"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "L300 10 SEATER",
+      "DELICA"
+    ]
+  },
+  {
+    "query": "2026 Mitsubishi L300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "PH"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "L300 10 SEATER",
+      "DELICA"
+    ]
+  },
+  {
+    "query": "2023 Buick Electra E4",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Electra",
+      "Electra E5"
+    ]
+  },
+  {
+    "query": "2024 Buick Electra E4",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Electra",
+      "Electra E5"
+    ]
+  },
+  {
+    "query": "2025 Buick Electra E4",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Electra",
+      "Electra E5"
+    ]
+  },
+  {
+    "query": "2023 Buick Electra E5",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Electra",
+      "Electra E4"
+    ]
+  },
+  {
+    "query": "2024 Buick Electra E5",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Electra",
+      "Electra E4"
+    ]
+  },
+  {
+    "query": "2025 Buick Electra E5",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Electra",
+      "Electra E4"
+    ]
+  },
+  {
+    "query": "2026 Buick Electra E5",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Electra",
+      "Electra E4"
+    ]
+  },
+  {
+    "query": "2007 Buick Park Avenue",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PARK AVENUE U9"
+    ]
+  },
+  {
+    "query": "2010 Buick Park Avenue",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PARK AVENUE U9"
+    ]
+  },
+  {
+    "query": "2013 Buick Park Avenue",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PARK AVENUE U9"
+    ]
+  },
+  {
+    "query": "2006 Saab 9-3 SportCombi",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "9-3",
+      "9-3X",
+      "9-3 Convertible",
+      "9-5 SportCombi"
+    ]
+  },
+  {
+    "query": "2006 Saab 9-3 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "9-3",
+      "9-3 SportCombi"
+    ]
+  },
+  {
+    "query": "2007 Saab 9-3 SportCombi",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "9-3",
+      "9-3X",
+      "9-3 Convertible",
+      "9-5 SportCombi"
+    ]
+  },
+  {
+    "query": "2007 Saab 9-3 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "9-3",
+      "9-3 SportCombi"
+    ]
+  },
+  {
+    "query": "2010 Saab 9-3 SportCombi",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "9-3",
+      "9-3X",
+      "9-3 Convertible",
+      "9-5 SportCombi"
+    ]
+  },
+  {
+    "query": "2010 Saab 9-3 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "9-3",
+      "9-3 SportCombi"
+    ]
+  },
+  {
+    "query": "2012 Saab 9-3 SportCombi",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "9-3",
+      "9-3X",
+      "9-3 Convertible",
+      "9-5 SportCombi"
+    ]
+  },
+  {
+    "query": "2012 Saab 9-3 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "9-3",
+      "9-3 SportCombi"
+    ]
+  },
+  {
+    "query": "2011 Saab 9-3X",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "9-3",
+      "9-3 SportCombi",
+      "9-4x"
+    ]
+  },
+  {
+    "query": "2010 Saab 9-3",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "9-3 SportCombi",
+      "9-3 Convertible",
+      "9-3X"
+    ]
   }
 ]
