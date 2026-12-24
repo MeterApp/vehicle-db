@@ -13758,5 +13758,18 @@
       "9-3 Convertible",
       "9-3X"
     ]
+  },
+  {
+    "query": "2025 Acura TLX",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2026 Acura TLX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
   }
 ]
