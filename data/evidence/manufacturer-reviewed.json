@@ -38254,6 +38254,17 @@
       "yearBasis": "model-year",
       "url": "https://mexico.nissannews.com/es-MX/releases/nissan-x-trail-2027-ya-esta-a-la-venta-en-mexico-con-una-propuesta-renovada-en-diseno-y-conectividad",
       "note": "Nissan Mexicana press release dated 2026-06-02 announces the start of sales of the Nissan X-Trail 2027 in Mexico and names the 2027 model year ('año modelo 2027'). Nissan Mexico's and Nissan Chile's model pages (nissan.com.mx/vehiculos/todos/x-trail.html, nissan.cl/vehiculos/nuevos/x-trail.html) are also titled X-Trail 2027. The published X-TRAIL nameplate; the separately marketed X-Trail e-POWER is not claimed. No generation or visual equivalence with other markets asserted. Facts only; no text or images copied. Retrieved 2026-12-24."
+    },
+    {
+      "year": 2026,
+      "makeId": 2041541100,
+      "make": "FOXTRON",
+      "model": "Bria",
+      "vehicleTypeId": 7,
+      "market": "TW",
+      "yearBasis": "catalog-year",
+      "url": "https://www.foxtronev.com/models/explore/bria",
+      "note": "Foxtron Vehicle Technologies' official Taiwan site offers the FOXTRON BRIA (\"Electric Crossover SUV\") for order and test drive, retrieved 2026-12-24; the site content also names a 2026 Taiwan Car Of The Year award for the BRIA and a purchase offer to the end of July. The same model page address was captured by the Internet Archive on 2026-02-06, 2026-04-11, 2026-05-24, 2026-06-13, 2026-08-12 and 2026-09-16. Independent check: Taiwanese registration reporting (https://cars.tvbs.com.tw/car-news/301367) describes customer deliveries planned for early 2026 after a December 2025 launch, with the first registrations mostly dealer and company cars, so 2025 is not claimed. Calendar sales year in Taiwan only, not a factory model year. The Elegant, Emerge and Pioneer grades are not separate models; the Mitsubishi ASX VR-e is not claimed. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-24."
     }
   ],
   "catalogYearMetadata": {
@@ -38261,7 +38272,7 @@
     "name": "Reviewed dated manufacturer market catalogs",
     "url": "https://lynkco.com.vn/en",
     "license": "Source attribution (factual product names only)",
-    "region": "Vietnam, India, China and United States, Germany, United Kingdom, South Africa, Mexico, Turkey, Russia, United Kingdom (Jeep), Croatia and France (Renault, Renault Trucks), Australia (Toyota, Nissan, Ford, Isuzu), Philippines (Kia, Honda, Toyota, Geely, Mitsubishi), Chile (Chevrolet, Chery, Suzuki, Kia, Great Wall, Maxus), Indonesia (Toyota, Suzuki, Daihatsu), South Korea (Hyundai, Kia, Genesis), India (Tata), Japan (Toyota, Mitsubishi, Nissan, Daihatsu), Italy (Lamborghini), Saudi Arabia (SOUEAST, Ford), Brazil (Chevrolet), Thailand (Mitsubishi)",
+    "region": "Vietnam, India, China and United States, Germany, United Kingdom, South Africa, Mexico, Turkey, Russia, United Kingdom (Jeep), Croatia and France (Renault, Renault Trucks), Australia (Toyota, Nissan, Ford, Isuzu), Philippines (Kia, Honda, Toyota, Geely, Mitsubishi), Chile (Chevrolet, Chery, Suzuki, Kia, Great Wall, Maxus), Indonesia (Toyota, Suzuki, Daihatsu), South Korea (Hyundai, Kia, Genesis), India (Tata), Japan (Toyota, Mitsubishi, Nissan, Daihatsu), Italy (Lamborghini), Saudi Arabia (SOUEAST, Ford), Brazil (Chevrolet), Thailand (Mitsubishi), Taiwan (Foxtron)",
     "retrievedAt": "2026-12-24",
     "yearBasis": "catalog-year",
     "description": "Individually reviewed dated sales, portfolio, launch and explicitly retrieved catalog observations. Catalog years are observations, not factory model years. Includes announced Torcal, not delivery-year proof. Per-record sources and scopes remain in data/evidence/manufacturer-reviewed.json."
