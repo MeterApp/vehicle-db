@@ -15101,5 +15101,347 @@
       "Corvette",
       "Chevelle"
     ]
+  },
+  {
+    "query": "2007 GMC Sierra 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra HD",
+      "Sierra 3500HD"
+    ]
+  },
+  {
+    "query": "2011 GMC Sierra 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra HD",
+      "Sierra 3500HD"
+    ]
+  },
+  {
+    "query": "2013 GMC Sierra 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra HD",
+      "Sierra 3500HD"
+    ]
+  },
+  {
+    "query": "2020 GMC Sierra 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra HD",
+      "Sierra 3500HD"
+    ]
+  },
+  {
+    "query": "2026 GMC Sierra 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra HD",
+      "Sierra 3500HD"
+    ]
+  },
+  {
+    "query": "2007 GMC Sierra 3500HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra HD",
+      "Sierra 2500HD"
+    ]
+  },
+  {
+    "query": "2017 GMC Sierra 3500HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra HD",
+      "Sierra 2500HD"
+    ]
+  },
+  {
+    "query": "2026 GMC Sierra 3500HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra HD",
+      "Sierra 2500HD"
+    ]
+  },
+  {
+    "query": "2001 GMC Sierra 1500HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra 2500HD"
+    ]
+  },
+  {
+    "query": "2003 GMC Sierra 1500HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra 2500HD"
+    ]
+  },
+  {
+    "query": "2005 GMC Sierra 1500HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra 2500HD"
+    ]
+  },
+  {
+    "query": "2006 GMC Sierra 1500HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra 2500HD"
+    ]
+  },
+  {
+    "query": "2012 Nissan NV Passenger",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV",
+      "NV200",
+      "NV350"
+    ]
+  },
+  {
+    "query": "2015 Nissan NV Passenger",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV",
+      "NV200",
+      "NV350"
+    ]
+  },
+  {
+    "query": "2018 Nissan NV Passenger",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV",
+      "NV200",
+      "NV350"
+    ]
+  },
+  {
+    "query": "2021 Nissan NV Passenger",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV",
+      "NV200",
+      "NV350"
+    ]
+  },
+  {
+    "query": "2013 Nissan Juke NISMO",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Juke",
+      "JUKE"
+    ]
+  },
+  {
+    "query": "2015 Nissan Juke NISMO",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Juke",
+      "JUKE"
+    ]
+  },
+  {
+    "query": "2017 Nissan Juke NISMO",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Juke",
+      "JUKE"
+    ]
+  },
+  {
+    "query": "1985 Bentley Turbo R",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Turbo",
+      "Mulsanne",
+      "Brooklands",
+      "Eight",
+      "CONTINENTAL R"
+    ]
+  },
+  {
+    "query": "1992 Bentley Turbo R",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Turbo",
+      "Mulsanne",
+      "Brooklands",
+      "Eight",
+      "CONTINENTAL R"
+    ]
+  },
+  {
+    "query": "1994 Bentley Turbo R",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Turbo",
+      "Mulsanne",
+      "Brooklands",
+      "Eight",
+      "CONTINENTAL R"
+    ]
+  },
+  {
+    "query": "1997 Bentley Turbo R",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Turbo",
+      "Mulsanne",
+      "Brooklands",
+      "Eight",
+      "CONTINENTAL R"
+    ]
+  },
+  {
+    "query": "2020 Aston Martin Vantage Roadster",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vantage",
+      "VANTAGE S ROADSTER",
+      "V12 VANTAGE ROADSTER",
+      "V8 VANTAGE ROADSTER",
+      "VANTAGE ROADSTER F1 EDITION"
+    ]
+  },
+  {
+    "query": "2026 Aston Martin Vantage Roadster",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vantage",
+      "VANTAGE S ROADSTER",
+      "V12 VANTAGE ROADSTER",
+      "V8 VANTAGE ROADSTER",
+      "VANTAGE ROADSTER F1 EDITION"
+    ]
   }
 ]

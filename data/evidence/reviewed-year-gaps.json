@@ -104,6 +104,15 @@
       ],
       "reason": "Sold as the DR 3.0 in these years, which the catalog carries as its own model, DR3.0.",
       "url": "https://web.archive.org/web/20240105133858/https://drautomobiles.com/modelli/dr3/"
+    },
+    {
+      "make": "GMC",
+      "model": "Sierra 1500HD",
+      "years": [
+        2004
+      ],
+      "reason": "GMC sold the truck as the Sierra 2500 for the 2004 model year and brought the 1500HD name back for 2005.",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation)"
     }
   ]
 }
