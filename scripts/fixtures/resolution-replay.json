@@ -14432,5 +14432,13 @@
       "PLUS SIX",
       "SuperSport"
     ]
+  },
+  {
+    "query": "2027 Nissan X-Trail",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rogue"
+    ]
   }
 ]
