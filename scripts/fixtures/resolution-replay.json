@@ -14449,5 +14449,413 @@
       "ASX",
       "S5 GT"
     ]
+  },
+  {
+    "query": "2015 BMW M2 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M2 CS",
+      "M2 COMPETITION",
+      "2 SERIES",
+      "M240I"
+    ]
+  },
+  {
+    "query": "2018 BMW M2 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M2 CS",
+      "M2 COMPETITION",
+      "2 SERIES",
+      "M240I"
+    ]
+  },
+  {
+    "query": "2021 BMW M2 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M2 CS",
+      "M2 COMPETITION",
+      "2 SERIES",
+      "M240I"
+    ]
+  },
+  {
+    "query": "2007 BMW 325i Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "325I",
+      "325I TOURING",
+      "325I CABRIO",
+      "3 SERIES"
+    ]
+  },
+  {
+    "query": "2009 BMW 325i Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "325I",
+      "325I TOURING",
+      "325I CABRIO",
+      "3 SERIES"
+    ]
+  },
+  {
+    "query": "2013 BMW 325i Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "325I",
+      "325I TOURING",
+      "325I CABRIO",
+      "3 SERIES"
+    ]
+  },
+  {
+    "query": "1988 BMW 325i Touring",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "325I",
+      "325I COUPE",
+      "325XI TOURING",
+      "325IX TOURING U9",
+      "3 SERIES"
+    ]
+  },
+  {
+    "query": "1989 BMW 325i Touring",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "325I",
+      "325I COUPE",
+      "325XI TOURING",
+      "325IX TOURING U9",
+      "3 SERIES"
+    ]
+  },
+  {
+    "query": "2001 BMW 325i Touring",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "325I",
+      "325I COUPE",
+      "325XI TOURING",
+      "325IX TOURING U9",
+      "3 SERIES"
+    ]
+  },
+  {
+    "query": "2009 BMW 325i Touring",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "325I",
+      "325I COUPE",
+      "325XI TOURING",
+      "325IX TOURING U9",
+      "3 SERIES"
+    ]
+  },
+  {
+    "query": "2012 BMW 325i Touring",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "325I",
+      "325I COUPE",
+      "325XI TOURING",
+      "325IX TOURING U9",
+      "3 SERIES"
+    ]
+  },
+  {
+    "query": "2019 BMW M8 Gran Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M8 Coupe",
+      "M8 COMPETITION",
+      "M850I XDRIVE"
+    ]
+  },
+  {
+    "query": "2021 BMW M8 Gran Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M8 Coupe",
+      "M8 COMPETITION",
+      "M850I XDRIVE"
+    ]
+  },
+  {
+    "query": "2008 Audi S3 Sportback",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S3",
+      "A3 SPORTBACK",
+      "A3"
+    ]
+  },
+  {
+    "query": "2011 Audi S3 Sportback",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S3",
+      "A3 SPORTBACK",
+      "A3"
+    ]
+  },
+  {
+    "query": "2000 Audi A6 Avant",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A6",
+      "A6 ALLROAD",
+      "A6 ALLROAD QUATTRO",
+      "S6 AVANT"
+    ]
+  },
+  {
+    "query": "2004 Audi A6 Avant",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A6",
+      "A6 ALLROAD",
+      "A6 ALLROAD QUATTRO",
+      "S6 AVANT"
+    ]
+  },
+  {
+    "query": "2009 Audi A6 Avant",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A6",
+      "A6 ALLROAD",
+      "A6 ALLROAD QUATTRO",
+      "S6 AVANT"
+    ]
+  },
+  {
+    "query": "2009 Audi S6 Avant",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S6",
+      "A6 AVANT",
+      "RS6"
+    ]
+  },
+  {
+    "query": "2026 Audi SQ6 Sportback e-tron",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SQ6",
+      "SQ6 SUV E-TRON",
+      "Q6 SB E-TRON",
+      "Q6 SPORTBACK E-TRON"
+    ]
+  },
+  {
+    "query": "2026 Audi Q6 Sportback e-tron",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q6",
+      "Q6 SUV E-TRON",
+      "SQ6 SB E-TRON"
+    ]
+  },
+  {
+    "query": "2026 Audi A6 Avant e-tron",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A6 AVANT",
+      "A6",
+      "A6 SB E-TRON"
+    ]
+  },
+  {
+    "query": "2026 Audi S6 Avant e-tron",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S6 SB E-TRON",
+      "A6 AV E-TRON"
+    ]
+  },
+  {
+    "query": "2026 Audi A6 Sportback e-tron",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A6",
+      "A6 AV E-TRON"
+    ]
+  },
+  {
+    "query": "2026 Audi S6 Sportback e-tron",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S6 AV E-TRON",
+      "A6 SB E-TRON"
+    ]
+  },
+  {
+    "query": "2015 Mercedes-Benz CLA Shooting Brake",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CLA",
+      "CLA CLASS",
+      "CLA-Class",
+      "CLA 200"
+    ]
+  },
+  {
+    "query": "2019 Mercedes-Benz CLA Shooting Brake",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CLA",
+      "CLA CLASS",
+      "CLA-Class",
+      "CLA 200"
+    ]
+  },
+  {
+    "query": "2024 Mercedes-Benz CLA Shooting Brake",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CLA",
+      "CLA CLASS",
+      "CLA-Class",
+      "CLA 200"
+    ]
+  },
+  {
+    "query": "2026 Mercedes-Benz CLA Shooting Brake",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CLA",
+      "CLA CLASS",
+      "CLA-Class",
+      "CLA 200"
+    ]
+  },
+  {
+    "query": "1982 Mercedes-Benz 190",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "190E",
+      "190D",
+      "200"
+    ]
+  },
+  {
+    "query": "1986 Mercedes-Benz 190",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "190E",
+      "190D",
+      "200"
+    ]
   }
 ]

@@ -171,7 +171,7 @@
         },
         {
           "year": 2002,
-          "vehicles": 96,
+          "vehicles": 97,
           "commercialNames": 4
         },
         {
@@ -201,7 +201,7 @@
         },
         {
           "year": 2009,
-          "vehicles": 27,
+          "vehicles": 28,
           "commercialNames": 1
         },
         {
@@ -238,7 +238,7 @@
         },
         {
           "year": 2005,
-          "vehicles": 383,
+          "vehicles": 382,
           "commercialNames": 1
         },
         {
@@ -248,7 +248,7 @@
         },
         {
           "year": 2007,
-          "vehicles": 207,
+          "vehicles": 204,
           "commercialNames": 2
         },
         {
@@ -350,7 +350,7 @@
         },
         {
           "year": 2024,
-          "vehicles": 19,
+          "vehicles": 20,
           "commercialNames": 2
         },
         {
@@ -427,32 +427,32 @@
         },
         {
           "year": 2001,
-          "vehicles": 645,
+          "vehicles": 643,
           "commercialNames": 23
         },
         {
           "year": 2002,
-          "vehicles": 626,
+          "vehicles": 625,
           "commercialNames": 23
         },
         {
           "year": 2003,
-          "vehicles": 617,
+          "vehicles": 616,
           "commercialNames": 22
         },
         {
           "year": 2004,
-          "vehicles": 601,
+          "vehicles": 599,
           "commercialNames": 14
         },
         {
           "year": 2005,
-          "vehicles": 797,
+          "vehicles": 796,
           "commercialNames": 22
         },
         {
           "year": 2006,
-          "vehicles": 2336,
+          "vehicles": 2334,
           "commercialNames": 24
         },
         {
@@ -467,7 +467,7 @@
         },
         {
           "year": 2009,
-          "vehicles": 2114,
+          "vehicles": 2112,
           "commercialNames": 10
         },
         {
@@ -487,7 +487,7 @@
         },
         {
           "year": 2013,
-          "vehicles": 3678,
+          "vehicles": 3677,
           "commercialNames": 20
         },
         {
@@ -502,7 +502,7 @@
         },
         {
           "year": 2016,
-          "vehicles": 1631,
+          "vehicles": 1632,
           "commercialNames": 21
         },
         {
@@ -527,7 +527,7 @@
         },
         {
           "year": 2021,
-          "vehicles": 4049,
+          "vehicles": 4052,
           "commercialNames": 18
         },
         {
@@ -537,7 +537,7 @@
         },
         {
           "year": 2023,
-          "vehicles": 2436,
+          "vehicles": 2441,
           "commercialNames": 17
         },
         {
@@ -547,12 +547,12 @@
         },
         {
           "year": 2025,
-          "vehicles": 1471,
+          "vehicles": 1472,
           "commercialNames": 13
         },
         {
           "year": 2026,
-          "vehicles": 1100,
+          "vehicles": 1107,
           "commercialNames": 8
         }
       ]
@@ -639,7 +639,7 @@
         },
         {
           "year": 2007,
-          "vehicles": 608,
+          "vehicles": 609,
           "commercialNames": 20
         },
         {
@@ -659,12 +659,12 @@
         },
         {
           "year": 2011,
-          "vehicles": 1809,
+          "vehicles": 1808,
           "commercialNames": 15
         },
         {
           "year": 2012,
-          "vehicles": 1540,
+          "vehicles": 1539,
           "commercialNames": 22
         },
         {
@@ -679,17 +679,17 @@
         },
         {
           "year": 2015,
-          "vehicles": 1076,
+          "vehicles": 1075,
           "commercialNames": 17
         },
         {
           "year": 2016,
-          "vehicles": 948,
+          "vehicles": 947,
           "commercialNames": 18
         },
         {
           "year": 2017,
-          "vehicles": 2017,
+          "vehicles": 2016,
           "commercialNames": 21
         },
         {
@@ -714,7 +714,7 @@
         },
         {
           "year": 2022,
-          "vehicles": 2045,
+          "vehicles": 2047,
           "commercialNames": 15
         },
         {
@@ -729,12 +729,12 @@
         },
         {
           "year": 2025,
-          "vehicles": 1712,
+          "vehicles": 1713,
           "commercialNames": 9
         },
         {
           "year": 2026,
-          "vehicles": 1012,
+          "vehicles": 1028,
           "commercialNames": 6
         }
       ]
@@ -837,7 +837,7 @@
         },
         {
           "year": 2009,
-          "vehicles": 1332,
+          "vehicles": 1331,
           "commercialNames": 17
         },
         {
@@ -857,12 +857,12 @@
         },
         {
           "year": 2013,
-          "vehicles": 767,
+          "vehicles": 768,
           "commercialNames": 13
         },
         {
           "year": 2014,
-          "vehicles": 1007,
+          "vehicles": 1006,
           "commercialNames": 17
         },
         {
@@ -877,7 +877,7 @@
         },
         {
           "year": 2017,
-          "vehicles": 1900,
+          "vehicles": 1899,
           "commercialNames": 18
         },
         {
@@ -907,12 +907,12 @@
         },
         {
           "year": 2023,
-          "vehicles": 1271,
+          "vehicles": 1275,
           "commercialNames": 15
         },
         {
           "year": 2024,
-          "vehicles": 648,
+          "vehicles": 649,
           "commercialNames": 11
         },
         {
@@ -924,6 +924,559 @@
           "year": 2026,
           "vehicles": 365,
           "commercialNames": 3
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "M2 COUPE",
+      "inrichting": "coupe",
+      "years": [
+        {
+          "year": 2015,
+          "vehicles": 8,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 74,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 151,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 144,
+          "commercialNames": 2
+        },
+        {
+          "year": 2019,
+          "vehicles": 97,
+          "commercialNames": 2
+        },
+        {
+          "year": 2020,
+          "vehicles": 84,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 5,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "325I COUPE",
+      "inrichting": "coupe",
+      "years": [
+        {
+          "year": 2007,
+          "vehicles": 6,
+          "commercialNames": 2
+        },
+        {
+          "year": 2010,
+          "vehicles": 25,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 41,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 24,
+          "commercialNames": 2
+        },
+        {
+          "year": 2013,
+          "vehicles": 25,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "325I TOURING",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 1990,
+          "vehicles": 24,
+          "commercialNames": 5
+        },
+        {
+          "year": 1991,
+          "vehicles": 19,
+          "commercialNames": 4
+        },
+        {
+          "year": 1992,
+          "vehicles": 10,
+          "commercialNames": 3
+        },
+        {
+          "year": 2001,
+          "vehicles": 9,
+          "commercialNames": 2
+        },
+        {
+          "year": 2002,
+          "vehicles": 17,
+          "commercialNames": 3
+        },
+        {
+          "year": 2003,
+          "vehicles": 8,
+          "commercialNames": 2
+        },
+        {
+          "year": 2004,
+          "vehicles": 6,
+          "commercialNames": 2
+        },
+        {
+          "year": 2005,
+          "vehicles": 41,
+          "commercialNames": 2
+        },
+        {
+          "year": 2006,
+          "vehicles": 23,
+          "commercialNames": 3
+        },
+        {
+          "year": 2007,
+          "vehicles": 8,
+          "commercialNames": 3
+        },
+        {
+          "year": 2008,
+          "vehicles": 9,
+          "commercialNames": 4
+        },
+        {
+          "year": 2009,
+          "vehicles": 3,
+          "commercialNames": 2
+        },
+        {
+          "year": 2010,
+          "vehicles": 54,
+          "commercialNames": 4
+        },
+        {
+          "year": 2011,
+          "vehicles": 47,
+          "commercialNames": 3
+        },
+        {
+          "year": 2012,
+          "vehicles": 6,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "M8 GRAN COUPE",
+      "inrichting": "sedan",
+      "years": [
+        {
+          "year": 2019,
+          "vehicles": 4,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 24,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 12,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 6,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 7,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 5,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "AUDI",
+      "model": "S3 SPORTBACK",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 2008,
+          "vehicles": 29,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 80,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 32,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 32,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 12,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "AUDI",
+      "model": "A6 AVANT",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 1994,
+          "vehicles": 5,
+          "commercialNames": 3
+        },
+        {
+          "year": 1995,
+          "vehicles": 15,
+          "commercialNames": 3
+        },
+        {
+          "year": 1996,
+          "vehicles": 28,
+          "commercialNames": 2
+        },
+        {
+          "year": 1997,
+          "vehicles": 19,
+          "commercialNames": 2
+        },
+        {
+          "year": 1998,
+          "vehicles": 57,
+          "commercialNames": 2
+        },
+        {
+          "year": 1999,
+          "vehicles": 95,
+          "commercialNames": 3
+        },
+        {
+          "year": 2000,
+          "vehicles": 102,
+          "commercialNames": 2
+        },
+        {
+          "year": 2001,
+          "vehicles": 76,
+          "commercialNames": 3
+        },
+        {
+          "year": 2002,
+          "vehicles": 82,
+          "commercialNames": 3
+        },
+        {
+          "year": 2003,
+          "vehicles": 72,
+          "commercialNames": 2
+        },
+        {
+          "year": 2004,
+          "vehicles": 106,
+          "commercialNames": 3
+        },
+        {
+          "year": 2005,
+          "vehicles": 561,
+          "commercialNames": 3
+        },
+        {
+          "year": 2006,
+          "vehicles": 661,
+          "commercialNames": 3
+        },
+        {
+          "year": 2007,
+          "vehicles": 571,
+          "commercialNames": 3
+        },
+        {
+          "year": 2008,
+          "vehicles": 559,
+          "commercialNames": 2
+        },
+        {
+          "year": 2009,
+          "vehicles": 557,
+          "commercialNames": 2
+        },
+        {
+          "year": 2010,
+          "vehicles": 581,
+          "commercialNames": 2
+        },
+        {
+          "year": 2011,
+          "vehicles": 718,
+          "commercialNames": 3
+        },
+        {
+          "year": 2012,
+          "vehicles": 1428,
+          "commercialNames": 2
+        },
+        {
+          "year": 2013,
+          "vehicles": 1045,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "AUDI",
+      "model": "S6 AVANT",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 1999,
+          "vehicles": 8,
+          "commercialNames": 4
+        },
+        {
+          "year": 2000,
+          "vehicles": 52,
+          "commercialNames": 3
+        },
+        {
+          "year": 2001,
+          "vehicles": 26,
+          "commercialNames": 3
+        },
+        {
+          "year": 2002,
+          "vehicles": 19,
+          "commercialNames": 2
+        },
+        {
+          "year": 2003,
+          "vehicles": 6,
+          "commercialNames": 2
+        },
+        {
+          "year": 2006,
+          "vehicles": 85,
+          "commercialNames": 3
+        },
+        {
+          "year": 2007,
+          "vehicles": 75,
+          "commercialNames": 3
+        },
+        {
+          "year": 2008,
+          "vehicles": 27,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 12,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 7,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "AUDI",
+      "model": "SQ6 SPORTBACK E-TRON",
+      "inrichting": "hatchback",
+      "years": [
+        {
+          "year": 2026,
+          "vehicles": 14,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "AUDI",
+      "model": "Q6 SPORTBACK E-TRON",
+      "inrichting": "hatchback",
+      "years": [
+        {
+          "year": 2025,
+          "vehicles": 465,
+          "commercialNames": 3
+        },
+        {
+          "year": 2026,
+          "vehicles": 360,
+          "commercialNames": 3
+        }
+      ]
+    },
+    {
+      "make": "AUDI",
+      "model": "S6 SPORTBACK E-TRON",
+      "inrichting": "hatchback",
+      "years": [
+        {
+          "year": 2025,
+          "vehicles": 27,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 5,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "AUDI",
+      "model": "A6 SPORTBACK E-TRON",
+      "inrichting": "hatchback",
+      "years": [
+        {
+          "year": 2025,
+          "vehicles": 890,
+          "commercialNames": 3
+        },
+        {
+          "year": 2026,
+          "vehicles": 307,
+          "commercialNames": 3
+        }
+      ]
+    },
+    {
+      "make": "AUDI",
+      "model": "A6 AVANT E-TRON",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 2025,
+          "vehicles": 1693,
+          "commercialNames": 3
+        },
+        {
+          "year": 2026,
+          "vehicles": 573,
+          "commercialNames": 3
+        }
+      ]
+    },
+    {
+      "make": "AUDI",
+      "model": "S6 AVANT E-TRON",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 2025,
+          "vehicles": 63,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 33,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "CLA SHOOTING BRAKE",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 2015,
+          "vehicles": 1098,
+          "commercialNames": 11
+        },
+        {
+          "year": 2016,
+          "vehicles": 1140,
+          "commercialNames": 12
+        },
+        {
+          "year": 2017,
+          "vehicles": 1135,
+          "commercialNames": 11
+        },
+        {
+          "year": 2018,
+          "vehicles": 823,
+          "commercialNames": 10
+        },
+        {
+          "year": 2019,
+          "vehicles": 827,
+          "commercialNames": 11
+        },
+        {
+          "year": 2020,
+          "vehicles": 1303,
+          "commercialNames": 13
+        },
+        {
+          "year": 2021,
+          "vehicles": 1563,
+          "commercialNames": 10
+        },
+        {
+          "year": 2022,
+          "vehicles": 1333,
+          "commercialNames": 10
+        },
+        {
+          "year": 2023,
+          "vehicles": 951,
+          "commercialNames": 7
+        },
+        {
+          "year": 2024,
+          "vehicles": 633,
+          "commercialNames": 3
+        },
+        {
+          "year": 2025,
+          "vehicles": 505,
+          "commercialNames": 3
+        },
+        {
+          "year": 2026,
+          "vehicles": 865,
+          "commercialNames": 6
         }
       ]
     }
