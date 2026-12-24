@@ -38265,6 +38265,138 @@
       "yearBasis": "catalog-year",
       "url": "https://www.foxtronev.com/models/explore/bria",
       "note": "Foxtron Vehicle Technologies' official Taiwan site offers the FOXTRON BRIA (\"Electric Crossover SUV\") for order and test drive, retrieved 2026-12-24; the site content also names a 2026 Taiwan Car Of The Year award for the BRIA and a purchase offer to the end of July. The same model page address was captured by the Internet Archive on 2026-02-06, 2026-04-11, 2026-05-24, 2026-06-13, 2026-08-12 and 2026-09-16. Independent check: Taiwanese registration reporting (https://cars.tvbs.com.tw/car-news/301367) describes customer deliveries planned for early 2026 after a December 2025 launch, with the first registrations mostly dealer and company cars, so 2025 is not claimed. Calendar sales year in Taiwan only, not a factory model year. The Elegant, Emerge and Pioneer grades are not separate models; the Mitsubishi ASX VR-e is not claimed. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-24."
+    },
+    {
+      "year": 2008,
+      "makeId": 452,
+      "make": "BMW",
+      "model": "325I COUPE",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year",
+      "market": "NL",
+      "url": "https://web.archive.org/web/20080504013100/http://www.bmw.nl:80/nl/nl/newvehicles/3series/coupe/2006/allfacts/engine_data.html",
+      "note": "BMW Netherlands' 3 Series Coupé technical data page, Internet Archive capture 2008-05-04, lists the 325i among the Coupé's models. Calendar year of the dated page only, not a factory model year. The two-door coupe, not the 325i saloon, Touring or Cabrio. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-24."
+    },
+    {
+      "year": 2009,
+      "makeId": 452,
+      "make": "BMW",
+      "model": "325I COUPE",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year",
+      "market": "DE",
+      "url": "https://www.press.bmwgroup.com/deutschland/article/attachment/T0011870DE/16319",
+      "note": "BMW Group PressClub Germany technical data for the 3 Series Coupé, dated March 2009, lists the BMW 325i Coupé. Calendar year of the dated page only, not a factory model year. The two-door coupe, not the 325i saloon, Touring or Cabrio. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-24."
+    },
+    {
+      "year": 1988,
+      "makeId": 452,
+      "make": "BMW",
+      "model": "325I TOURING",
+      "vehicleTypeId": 2,
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-878-1.bmw-325i-touring-e30.html",
+      "note": "BMW Group Classic: the 325i Touring (E30), a five-door estate, was produced 1988-1993. The Dutch RDW register agrees, with first admissions in 1988. Calendar year 1988 within the period BMW states, not a factory model year; not the 325i saloon. Continues the row the catalog carries from 1990. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-24."
+    },
+    {
+      "year": 1989,
+      "makeId": 452,
+      "make": "BMW",
+      "model": "325I TOURING",
+      "vehicleTypeId": 2,
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-878-1.bmw-325i-touring-e30.html",
+      "note": "BMW Group Classic: the 325i Touring (E30), a five-door estate, was produced 1988-1993. The Dutch RDW register agrees, with first admissions in 1989. Calendar year 1989 within the period BMW states, not a factory model year; not the 325i saloon. Continues the row the catalog carries from 1990. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-24."
+    },
+    {
+      "year": 1982,
+      "makeId": 449,
+      "make": "MERCEDES-BENZ",
+      "model": "190",
+      "vehicleTypeId": 2,
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "url": "https://www.automotiveworld.com/news/35-years-ago-mercedes-benz-w-201-marked-first-chapter-history-c-class-compact-revolution-field-safety/",
+      "note": "Mercedes-Benz release on the 35th anniversary of the W 201, reproduced by Automotive World (2017-11-28): the 190 and 190 E saloons of model series 201 were built 1982-1993; Mercedes-Benz presented them on 1982-12-08 (https://emercedesbenz.com/tag/190). The Dutch RDW register agrees, with first admissions in 1982. Calendar year 1982 within the stated period, not a factory model year; not the 190 of the 1950s and 1960s. Continues the row the catalog carries from 1990. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-24."
+    },
+    {
+      "year": 1983,
+      "makeId": 449,
+      "make": "MERCEDES-BENZ",
+      "model": "190",
+      "vehicleTypeId": 2,
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "url": "https://www.automotiveworld.com/news/35-years-ago-mercedes-benz-w-201-marked-first-chapter-history-c-class-compact-revolution-field-safety/",
+      "note": "Mercedes-Benz release on the 35th anniversary of the W 201, reproduced by Automotive World (2017-11-28): the 190 and 190 E saloons of model series 201 were built 1982-1993; Mercedes-Benz presented them on 1982-12-08 (https://emercedesbenz.com/tag/190). The Dutch RDW register agrees, with first admissions in 1983. Calendar year 1983 within the stated period, not a factory model year; not the 190 of the 1950s and 1960s. Continues the row the catalog carries from 1990. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-24."
+    },
+    {
+      "year": 1984,
+      "makeId": 449,
+      "make": "MERCEDES-BENZ",
+      "model": "190",
+      "vehicleTypeId": 2,
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "url": "https://www.automotiveworld.com/news/35-years-ago-mercedes-benz-w-201-marked-first-chapter-history-c-class-compact-revolution-field-safety/",
+      "note": "Mercedes-Benz release on the 35th anniversary of the W 201, reproduced by Automotive World (2017-11-28): the 190 and 190 E saloons of model series 201 were built 1982-1993; Mercedes-Benz presented them on 1982-12-08 (https://emercedesbenz.com/tag/190). The Dutch RDW register agrees, with first admissions in 1984. Calendar year 1984 within the stated period, not a factory model year; not the 190 of the 1950s and 1960s. Continues the row the catalog carries from 1990. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-24."
+    },
+    {
+      "year": 1985,
+      "makeId": 449,
+      "make": "MERCEDES-BENZ",
+      "model": "190",
+      "vehicleTypeId": 2,
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "url": "https://www.automotiveworld.com/news/35-years-ago-mercedes-benz-w-201-marked-first-chapter-history-c-class-compact-revolution-field-safety/",
+      "note": "Mercedes-Benz release on the 35th anniversary of the W 201, reproduced by Automotive World (2017-11-28): the 190 and 190 E saloons of model series 201 were built 1982-1993; Mercedes-Benz presented them on 1982-12-08 (https://emercedesbenz.com/tag/190). The Dutch RDW register agrees, with first admissions in 1985. Calendar year 1985 within the stated period, not a factory model year; not the 190 of the 1950s and 1960s. Continues the row the catalog carries from 1990. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-24."
+    },
+    {
+      "year": 1986,
+      "makeId": 449,
+      "make": "MERCEDES-BENZ",
+      "model": "190",
+      "vehicleTypeId": 2,
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "url": "https://www.automotiveworld.com/news/35-years-ago-mercedes-benz-w-201-marked-first-chapter-history-c-class-compact-revolution-field-safety/",
+      "note": "Mercedes-Benz release on the 35th anniversary of the W 201, reproduced by Automotive World (2017-11-28): the 190 and 190 E saloons of model series 201 were built 1982-1993; Mercedes-Benz presented them on 1982-12-08 (https://emercedesbenz.com/tag/190). The Dutch RDW register agrees, with first admissions in 1986. Calendar year 1986 within the stated period, not a factory model year; not the 190 of the 1950s and 1960s. Continues the row the catalog carries from 1990. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-24."
+    },
+    {
+      "year": 1987,
+      "makeId": 449,
+      "make": "MERCEDES-BENZ",
+      "model": "190",
+      "vehicleTypeId": 2,
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "url": "https://www.automotiveworld.com/news/35-years-ago-mercedes-benz-w-201-marked-first-chapter-history-c-class-compact-revolution-field-safety/",
+      "note": "Mercedes-Benz release on the 35th anniversary of the W 201, reproduced by Automotive World (2017-11-28): the 190 and 190 E saloons of model series 201 were built 1982-1993; Mercedes-Benz presented them on 1982-12-08 (https://emercedesbenz.com/tag/190). The Dutch RDW register agrees, with first admissions in 1987. Calendar year 1987 within the stated period, not a factory model year; not the 190 of the 1950s and 1960s. Continues the row the catalog carries from 1990. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-24."
+    },
+    {
+      "year": 1988,
+      "makeId": 449,
+      "make": "MERCEDES-BENZ",
+      "model": "190",
+      "vehicleTypeId": 2,
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "url": "https://www.automotiveworld.com/news/35-years-ago-mercedes-benz-w-201-marked-first-chapter-history-c-class-compact-revolution-field-safety/",
+      "note": "Mercedes-Benz release on the 35th anniversary of the W 201, reproduced by Automotive World (2017-11-28): the 190 and 190 E saloons of model series 201 were built 1982-1993; Mercedes-Benz presented them on 1982-12-08 (https://emercedesbenz.com/tag/190). The Dutch RDW register agrees, with first admissions in 1988. Calendar year 1988 within the stated period, not a factory model year; not the 190 of the 1950s and 1960s. Continues the row the catalog carries from 1990. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-24."
+    },
+    {
+      "year": 1989,
+      "makeId": 449,
+      "make": "MERCEDES-BENZ",
+      "model": "190",
+      "vehicleTypeId": 2,
+      "market": "DE",
+      "yearBasis": "catalog-year",
+      "url": "https://www.automotiveworld.com/news/35-years-ago-mercedes-benz-w-201-marked-first-chapter-history-c-class-compact-revolution-field-safety/",
+      "note": "Mercedes-Benz release on the 35th anniversary of the W 201, reproduced by Automotive World (2017-11-28): the 190 and 190 E saloons of model series 201 were built 1982-1993; Mercedes-Benz presented them on 1982-12-08 (https://emercedesbenz.com/tag/190). The Dutch RDW register agrees, with first admissions in 1989. Calendar year 1989 within the stated period, not a factory model year; not the 190 of the 1950s and 1960s. Continues the row the catalog carries from 1990. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-24."
     }
   ],
   "catalogYearMetadata": {
