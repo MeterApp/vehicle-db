@@ -1,4 +1,109 @@
 {
   "$comment": "Years between two carried years in which a model was not sold, for rows added by hand (scripts/year-coverage.ts check). Each entry: make, model, years, reason, url.",
-  "gaps": []
+  "gaps": [
+    {
+      "make": "CHEVROLET",
+      "model": "El Camino",
+      "years": [
+        1961,
+        1962,
+        1963
+      ],
+      "reason": "Chevrolet built no El Camino between the 1960 and 1964 model years: GM's Vehicle Information Kits list 1959, 1960 and every year from 1964 to 1987, none for 1961 to 1963.",
+      "url": "https://www.gm.com/heritage/archive/vehicle-information-kits"
+    },
+    {
+      "make": "BUICK",
+      "model": "Skyhawk",
+      "years": [
+        1981
+      ],
+      "reason": "The first Skyhawk ran from 1975 to 1980 and its successor is a 1982 model. vPIC names a Skyhawk for 1981, but no U.S. model of that year was sold.",
+      "url": "https://en.wikipedia.org/wiki/Buick_Skyhawk"
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic Si",
+      "years": [
+        2016,
+        2021
+      ],
+      "reason": "Between Si generations: American Honda's Civic Si channel has specifications for 2015 and 2017 and for 2020 and 2022, none for 2016 or 2021.",
+      "url": "https://hondanews.com/en-US/honda-automobiles/channels/honda-civic-si?selectedTabId=honda-civic-si-specs"
+    },
+    {
+      "make": "BUICK",
+      "model": "Park Avenue",
+      "years": [
+        2006
+      ],
+      "reason": "The U.S. Park Avenue ended with model year 2005 (vPIC lists none for 2006) and the Chinese one is dated from 2007.",
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/buick/modelyear/2006?format=json"
+    },
+    {
+      "make": "KIA",
+      "model": "Carens",
+      "years": [
+        2021
+      ],
+      "reason": "The earlier Carens is last registered in 2020 and Kia says the next one goes on sale from the first quarter of 2022.",
+      "url": "https://www.autocarpro.in/news-national/kia-reveals-carens--its-fifth-model-for-india-80691"
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Eclipse Spyder",
+      "years": [
+        2006
+      ],
+      "reason": "The redesigned Eclipse was sold only as a coupe in model year 2006: EPA lists the Eclipse Spyder for 2005 and 2007 and only the Eclipse for 2006.",
+      "url": "https://web.archive.org/web/20261129155802/https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip"
+    },
+    {
+      "make": "CADILLAC",
+      "model": "CTS-V",
+      "years": [
+        2008
+      ],
+      "reason": "Between CTS-V generations: EPA lists the CTS-V for 2007 and only the redesigned CTS for 2008; the next CTS-V is a 2009 model.",
+      "url": "https://web.archive.org/web/20261129155802/https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip"
+    },
+    {
+      "make": "NISSAN",
+      "model": "Titan Crew Cab",
+      "years": [
+        2016
+      ],
+      "reason": "Only the Titan XD, its own model, was sold for 2016; Nissan introduced the new half-ton Titan as a 2017 model.",
+      "url": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-titan-crew-cab-v8"
+    },
+    {
+      "make": "NISSAN",
+      "model": "Titan King Cab",
+      "years": [
+        2016
+      ],
+      "reason": "Only the Titan XD, its own model, was sold for 2016; Nissan dates the new half-ton King Cab to spring 2017.",
+      "url": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-titan-crew-cab-v8"
+    },
+    {
+      "make": "MINI",
+      "model": "John Cooper Works Convertible",
+      "years": [
+        2016
+      ],
+      "reason": "Between convertible generations: EPA lists the John Cooper Works Convertible for 2015 and 2017 and none for 2016; MINI USA prices the new one as a 2017 model.",
+      "url": "https://web.archive.org/web/20261129155802/https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip"
+    },
+    {
+      "make": "DR",
+      "model": "DR3",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "reason": "Sold as the DR 3.0 in these years, which the catalog carries as its own model, DR3.0.",
+      "url": "https://web.archive.org/web/20240105133858/https://drautomobiles.com/modelli/dr3/"
+    }
+  ]
 }

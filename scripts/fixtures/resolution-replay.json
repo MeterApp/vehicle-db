@@ -14857,5 +14857,249 @@
       "190D",
       "200"
     ]
+  },
+  {
+    "query": "2002 Ford F-150 SuperCrew",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150",
+      "F-150 SuperCab",
+      "F-150 Regular Cab"
+    ]
+  },
+  {
+    "query": "2004 Ford F-150 SuperCab",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150",
+      "F-150 SuperCrew",
+      "F-150 Regular Cab"
+    ]
+  },
+  {
+    "query": "2004 Ford F-150 Regular Cab",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150",
+      "F-150 SuperCrew",
+      "F-150 SuperCab"
+    ]
+  },
+  {
+    "query": "2007 Audi TT Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TT",
+      "TT ROADSTER",
+      "TTS"
+    ]
+  },
+  {
+    "query": "2007 Audi TT Roadster",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TT",
+      "TT COUPE",
+      "TTS"
+    ]
+  },
+  {
+    "query": "1994 BMW 3 Series Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "3 Series",
+      "3 Series Coupe"
+    ]
+  },
+  {
+    "query": "2018 Mazda Scrum Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SCRUM",
+      "Scrum Truck"
+    ]
+  },
+  {
+    "query": "2016 Mazda Scrum Truck",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SCRUM",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "2019 Mazda Flair Crossover",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FLAIR",
+      "Flair Wagon"
+    ]
+  },
+  {
+    "query": "2019 Mazda Flair Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FLAIR",
+      "Flair Crossover"
+    ]
+  },
+  {
+    "query": "2010 Honda Civic Si",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "Civic Hybrid"
+    ]
+  },
+  {
+    "query": "2017 Chevrolet Camaro SS",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro ZL1"
+    ]
+  },
+  {
+    "query": "2019 Lexus RX L",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RX",
+      "RX 350"
+    ]
+  },
+  {
+    "query": "2015 MINI John Cooper Works Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cooper Convertible",
+      "John Cooper Works"
+    ]
+  },
+  {
+    "query": "2014 Honda CB500F",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CB500X",
+      "CBR500R"
+    ]
+  },
+  {
+    "query": "2018 Ford Grand Tourneo Connect",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TOURNEO CONNECT",
+      "Transit Connect"
+    ]
+  },
+  {
+    "query": "2017 GMC Sierra HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500"
+    ]
+  },
+  {
+    "query": "2019 Chevrolet Low Cab Forward 5500 XD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Low Cab Forward 4500",
+      "Silverado"
+    ]
+  },
+  {
+    "query": "1971 Nissan Skyline GT-R",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline"
+    ]
+  },
+  {
+    "query": "1988 Chevrolet Chevette",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Chevelle"
+    ]
   }
 ]
