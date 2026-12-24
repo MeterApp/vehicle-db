@@ -1,0 +1,101 @@
+{
+  "$comment": "Names a vehicle register records that are not the maker's model name. A published row stays for good, so each is left out before its first release (scripts/catalog-types.ts, withoutReviewedNames).",
+  "exclusions": [
+    {
+      "sourceId": "rdw-nl-vehicle-register",
+      "make": "DS",
+      "model": "N?7",
+      "reason": "The register's encoding of N°7, which the catalog spells separately."
+    },
+    {
+      "sourceId": "rdw-nl-vehicle-register",
+      "make": "RENAULT",
+      "model": "YWINGO E-TECH ELECTRIC",
+      "reason": "Misspelling of Twingo E-Tech electric."
+    },
+    {
+      "sourceId": "rdw-nl-vehicle-register",
+      "make": "SKODA",
+      "model": "EPIC",
+      "reason": "Misspelling of Epiq."
+    },
+    {
+      "sourceId": "rdw-nl-vehicle-register",
+      "make": "RENAULT",
+      "model": "INFOWHEELS",
+      "reason": "A converter's name, not a Renault model."
+    },
+    {
+      "sourceId": "rdw-nl-vehicle-register",
+      "make": "RENAULT",
+      "model": "ANTILOPE F5",
+      "reason": "A bodybuilder's name, not a Renault model."
+    },
+    {
+      "sourceId": "rdw-nl-vehicle-register",
+      "make": "RENAULT",
+      "model": "T, C, K",
+      "reason": "Three Renault Trucks ranges in one field."
+    },
+    {
+      "sourceId": "rdw-nl-vehicle-register",
+      "make": "HYUNDAI",
+      "model": "KONA, KAUAI",
+      "reason": "Two market names of the Kona in one field; the Kona is its own row."
+    },
+    {
+      "sourceId": "rdw-nl-vehicle-register",
+      "make": "HYUNDAI",
+      "model": "TUCSON,IX35",
+      "reason": "Two names in one field; the Tucson is its own row."
+    },
+    {
+      "sourceId": "rdw-nl-vehicle-register",
+      "make": "CADILLAC",
+      "model": "XT5 (HEARSE)",
+      "reason": "A coachbuilder's conversion."
+    },
+    {
+      "sourceId": "rdw-nl-vehicle-register",
+      "make": "DAF",
+      "model": "KENBRI - EUROGV WW",
+      "reason": "A bodybuilder's name."
+    },
+    {
+      "sourceId": "rdw-nl-vehicle-register",
+      "make": "SCANIA",
+      "model": "KENBRI-EUROGV WW",
+      "reason": "A bodybuilder's name."
+    },
+    {
+      "sourceId": "rdw-nl-vehicle-register",
+      "make": "MERCEDES-BENZ",
+      "model": "KENBRI-ROSENBAUER AT",
+      "reason": "A bodybuilder's name."
+    },
+    {
+      "sourceId": "rdw-nl-vehicle-register",
+      "make": "HARLEY DAVIDSON",
+      "model": "HARLEY-DAVIDSON SPRINT",
+      "reason": "The make repeated in the model name."
+    },
+    {
+      "sourceId": "rdw-nl-vehicle-register",
+      "make": "MERCEDES-BENZ",
+      "model": "MERCEDES-MAYBACH S",
+      "reason": "Truncated name of the Mercedes-Maybach S-Class."
+    },
+    {
+      "sourceId": "rdw-nl-vehicle-register",
+      "make": "RAM",
+      "model": "LARAMIE 4X4",
+      "reason": "An equipment grade without its model."
+    },
+    {
+      "sourceId": "rdw-nl-vehicle-register",
+      "make": "VOLVO",
+      "model": "GT TRAILERS",
+      "reason": "A trailer maker's name."
+    }
+  ]
+}
