@@ -60,6 +60,7 @@ jobs:
           fi
           echo "Checking published selections against $BASE_REF"
           pnpm run check:compatibility "$BASE_REF"
+          pnpm run years check "$BASE_REF"
 
       - name: Replay identity assertions
         run: pnpm run replay

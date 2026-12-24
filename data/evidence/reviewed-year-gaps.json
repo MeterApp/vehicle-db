@@ -1,0 +1,4 @@
+{
+  "$comment": "Years between two carried years in which a model was not sold, for rows added by hand (scripts/year-coverage.ts check). Each entry: make, model, years, reason, url.",
+  "gaps": []
+}

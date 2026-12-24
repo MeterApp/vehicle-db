@@ -18,6 +18,7 @@ import { writeEuropeanEvidence } from "./source-evidence";
  *   npx tsx scripts/import-rdw-nl.ts --prune                # drop entries the register no longer lists
  *   npx tsx scripts/import-rdw-nl.ts --volume-only          # rewrite only the register volume evidence
  *   npx tsx scripts/import-rdw-nl.ts --derivatives-only     # add only the reviewed body derivatives
+ *   npx tsx scripts/import-rdw-nl.ts --start-year 2026 --rows-only   # add one window's rows; register volume and body evidence stay whole
  *   npx tsx scripts/import-rdw-nl.ts --body-raw-out body.json / --body-input body.json
  *
  * Body derivatives such as "M3 COUPE" are added only through the reviewed
@@ -36,6 +37,7 @@ import {
   compareStrings,
   normalizeName,
   stableSourceId,
+  withoutReviewedNames,
   writeSnapshot,
   type SourceCatalog,
 } from "./catalog-types";
@@ -380,6 +382,7 @@ function parseArguments(): {
   minCount: number;
   prune: boolean;
   volumeOnly: boolean;
+  rowsOnly: boolean;
 } {
   const args = process.argv.slice(2);
   let bodyInputPath: string | undefined;
@@ -394,6 +397,7 @@ function parseArguments(): {
   let minCount = DEFAULT_MIN_COUNT;
   let prune = false;
   let volumeOnly = false;
+  let rowsOnly = false;
 
   for (let index = 0; index < args.length; index++) {
     if (args[index] === "--body-input") bodyInputPath = path.resolve(args[++index]);
@@ -408,6 +412,7 @@ function parseArguments(): {
     else if (args[index] === "--min-count") minCount = Number(args[++index]);
     else if (args[index] === "--prune") prune = true;
     else if (args[index] === "--volume-only") volumeOnly = true;
+    else if (args[index] === "--rows-only") rowsOnly = true;
     else throw new Error(`Unknown argument: ${args[index]}`);
   }
 
@@ -419,6 +424,9 @@ function parseArguments(): {
   }
   if (derivativesOnly && (prune || volumeOnly || inputPath)) {
     throw new Error("--derivatives-only adds the reviewed body derivatives to the current snapshot; it cannot be combined with --prune, --volume-only or --input");
+  }
+  if (rowsOnly && (prune || volumeOnly || derivativesOnly)) {
+    throw new Error("--rows-only adds a year window's rows; it cannot be combined with --prune, --volume-only or --derivatives-only");
   }
   return {
     bodyInputPath,
@@ -433,6 +441,7 @@ function parseArguments(): {
     minCount,
     prune,
     volumeOnly,
+    rowsOnly,
   };
 }
 
@@ -475,6 +484,7 @@ async function main(): Promise<void> {
     minCount,
     prune,
     volumeOnly,
+    rowsOnly,
   } = parseArguments();
   const bodyDerivatives = loadBodyDerivatives();
 
@@ -508,13 +518,20 @@ async function main(): Promise<void> {
     fs.writeFileSync(rawOutPath, JSON.stringify(rows));
   }
 
+  if (rowsOnly) {
+    // Volume and body evidence describe the whole register: a partial window must not overwrite them.
+    const catalog = writeSnapshot(outPath, withoutReviewedNames(buildSourceCatalog(rows, { minCount })), false);
+    console.log(`Model entries: ${catalog.models.length.toLocaleString()} (${outPath})`);
+    return;
+  }
+
   const volume = new VolumeCounter();
   const observations = observeBodyDerivatives(
     await readBodyRows(bodyDerivatives, bodyInputPath, bodyRawOutPath, startYear, endYear),
     bodyDerivatives,
     volume,
   );
-  const fresh = buildSourceCatalog(rows, { minCount, volume, derivatives: observations });
+  const fresh = withoutReviewedNames(buildSourceCatalog(rows, { minCount, volume, derivatives: observations }));
   writeRegisterVolume(
     registerVolumePath(outPath),
     {

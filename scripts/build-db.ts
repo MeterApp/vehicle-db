@@ -5,6 +5,7 @@
  */
 import fs from "fs";
 import path from "path";
+import { MAKE_NAME_ALIASES } from "./make-names";
 import { compareStrings, normalizeName, type SourceCatalog } from "./catalog-types";
 import { compilePopularity, loadRegisterVolumes } from "./register-volume";
 import { SOURCE_MARKETS } from "./source-markets";
@@ -53,24 +54,9 @@ const SOURCE_PRIORITY = [
 ];
 // Preserve previously shipped make IDs as source coverage expands, so stored
 // selections remain valid even when an earlier-priority source gains a make.
-const LEGACY_MAKE_IDS = new Map<string, number>([
-  ["BORGWARD", 3026144727],
-  ["VAUXHALL", 100101],
-  ["CITROEN", 100102],
-  ["MAXUS", 100103],
-  ["IVECO", 100104],
-  ["SKODA", 100105],
-  ["DACIA", 100106],
-  ["RANGE ROVER", 100107],
-  ["MG", 100108],
-]);
-const MAKE_NAME_ALIASES = new Map<string, string>([
-  ["DONG FENG", "DONGFENG"],
-  ["HARLEY DAVIDSON", "HARLEY-DAVIDSON"],
-  ["MERCEDES", "MERCEDES-BENZ"],
-  ["MERCEDES BENZ", "MERCEDES-BENZ"],
-  ["ROLLS ROYCE", "ROLLS-ROYCE"],
-]);
+const LEGACY_MAKE_IDS = new Map<string, number>(
+  Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data", "make-id-compatibility.json"), "utf8")) as Record<string, number>),
+);
 
 interface CompiledSource {
   source_id: string;
