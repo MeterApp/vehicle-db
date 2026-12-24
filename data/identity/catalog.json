@@ -24518,6 +24518,46 @@
     },
     {
       "identityId": "genesis:electrified-g80",
+      "year": 2021,
+      "makeId": 5083,
+      "modelId": 1547991358,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-g80:first",
+      "year": 2021,
+      "makeId": 5083,
+      "modelId": 1547991358,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-g80",
+      "year": 2022,
+      "makeId": 5083,
+      "modelId": 1547991358,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-g80:first",
+      "year": 2022,
+      "makeId": 5083,
+      "modelId": 1547991358,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-g80",
       "year": 2023,
       "makeId": 5083,
       "modelId": 5152664608,

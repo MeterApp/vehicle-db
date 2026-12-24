@@ -4030,7 +4030,7 @@
   {
     "query": "2020 Mercedes-Benz GLE Coupe",
     "cohort": "synthetic",
-    "expectedStatus": "YEAR_UNVERIFIED",
+    "expectedStatus": "MATCHED",
     "forbiddenModelNames": [
       "GLE",
       "GLE-Class",
@@ -13771,5 +13771,666 @@
       "market": "US"
     },
     "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "2021 Genesis Electrified G80",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G80",
+      "G80 AWD",
+      "Electrified GV70"
+    ]
+  },
+  {
+    "query": "2022 Genesis Electrified G80",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G80",
+      "G80 AWD",
+      "Electrified GV70"
+    ]
+  },
+  {
+    "query": "2023 Genesis Electrified G80",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G80",
+      "G80 AWD",
+      "Electrified GV70"
+    ]
+  },
+  {
+    "query": "2024 Genesis Electrified G80",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G80",
+      "G80 AWD",
+      "Electrified GV70"
+    ]
+  },
+  {
+    "query": "2025 Genesis Electrified G80",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G80",
+      "G80 AWD",
+      "Electrified GV70"
+    ]
+  },
+  {
+    "query": "2026 Genesis Electrified G80",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G80",
+      "G80 AWD",
+      "Electrified GV70"
+    ]
+  },
+  {
+    "query": "2015 Mercedes-Benz GLE Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLE",
+      "GLE CLASS",
+      "GLE-Class",
+      "GLC Coupe"
+    ]
+  },
+  {
+    "query": "2016 Mercedes-Benz GLE Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLE",
+      "GLE CLASS",
+      "GLE-Class",
+      "GLC Coupe"
+    ]
+  },
+  {
+    "query": "2020 Mercedes-Benz GLE Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLE",
+      "GLE CLASS",
+      "GLE-Class",
+      "GLC Coupe"
+    ]
+  },
+  {
+    "query": "2021 Mercedes-Benz GLE Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLE",
+      "GLE CLASS",
+      "GLE-Class",
+      "GLC Coupe"
+    ]
+  },
+  {
+    "query": "2022 Mercedes-Benz GLE Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLE",
+      "GLE CLASS",
+      "GLE-Class",
+      "GLC Coupe"
+    ]
+  },
+  {
+    "query": "2023 Mercedes-Benz GLE Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLE",
+      "GLE CLASS",
+      "GLE-Class",
+      "GLC Coupe"
+    ]
+  },
+  {
+    "query": "2024 Mercedes-Benz GLE Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLE",
+      "GLE CLASS",
+      "GLE-Class",
+      "GLC Coupe"
+    ]
+  },
+  {
+    "query": "2025 Mercedes-Benz GLE Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLE",
+      "GLE CLASS",
+      "GLE-Class",
+      "GLC Coupe"
+    ]
+  },
+  {
+    "query": "2026 Mercedes-Benz GLE Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLE",
+      "GLE CLASS",
+      "GLE-Class",
+      "GLC Coupe"
+    ]
+  },
+  {
+    "query": "2019 Mercedes-Benz GLC Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLC",
+      "GLC CLASS",
+      "GLC-Class",
+      "GLE Coupe"
+    ]
+  },
+  {
+    "query": "2020 Mercedes-Benz GLC Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLC",
+      "GLC CLASS",
+      "GLC-Class",
+      "GLE Coupe"
+    ]
+  },
+  {
+    "query": "2021 Mercedes-Benz GLC Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLC",
+      "GLC CLASS",
+      "GLC-Class",
+      "GLE Coupe"
+    ]
+  },
+  {
+    "query": "2022 Mercedes-Benz GLC Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLC",
+      "GLC CLASS",
+      "GLC-Class",
+      "GLE Coupe"
+    ]
+  },
+  {
+    "query": "2023 Mercedes-Benz GLC Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLC",
+      "GLC CLASS",
+      "GLC-Class",
+      "GLE Coupe"
+    ]
+  },
+  {
+    "query": "2024 Mercedes-Benz GLC Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLC",
+      "GLC CLASS",
+      "GLC-Class",
+      "GLE Coupe"
+    ]
+  },
+  {
+    "query": "2025 Mercedes-Benz GLC Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLC",
+      "GLC CLASS",
+      "GLC-Class",
+      "GLE Coupe"
+    ]
+  },
+  {
+    "query": "2026 Mercedes-Benz GLC Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLC",
+      "GLC CLASS",
+      "GLC-Class",
+      "GLE Coupe"
+    ]
+  },
+  {
+    "query": "2026 Mercedes-Benz VLE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "V-CLASS",
+      "EQV",
+      "GLE"
+    ]
+  },
+  {
+    "query": "2023 Chevrolet Corvette Z06 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Convertible",
+      "CORVETTE CONVERTIBLE",
+      "Corvette Z06",
+      "Corvette E-RAY"
+    ]
+  },
+  {
+    "query": "2024 Chevrolet Corvette Z06 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Convertible",
+      "CORVETTE CONVERTIBLE",
+      "Corvette Z06",
+      "Corvette E-RAY"
+    ]
+  },
+  {
+    "query": "2025 Chevrolet Corvette Z06 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Convertible",
+      "CORVETTE CONVERTIBLE",
+      "Corvette Z06",
+      "Corvette E-RAY"
+    ]
+  },
+  {
+    "query": "2026 Chevrolet Corvette Z06 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Convertible",
+      "CORVETTE CONVERTIBLE",
+      "Corvette Z06",
+      "Corvette E-RAY"
+    ]
+  },
+  {
+    "query": "2027 Chevrolet Corvette Z06 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Convertible",
+      "CORVETTE CONVERTIBLE",
+      "Corvette Z06",
+      "Corvette E-RAY"
+    ]
+  },
+  {
+    "query": "2024 Chevrolet Corvette E-Ray Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Convertible",
+      "CORVETTE CONVERTIBLE",
+      "Corvette E-Ray",
+      "Corvette E-RAY"
+    ]
+  },
+  {
+    "query": "2025 Chevrolet Corvette E-Ray Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Convertible",
+      "CORVETTE CONVERTIBLE",
+      "Corvette E-Ray",
+      "Corvette E-RAY"
+    ]
+  },
+  {
+    "query": "2026 Chevrolet Corvette E-Ray Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Convertible",
+      "CORVETTE CONVERTIBLE",
+      "Corvette E-Ray",
+      "Corvette E-RAY"
+    ]
+  },
+  {
+    "query": "2025 Chevrolet Corvette ZR1 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Convertible",
+      "CORVETTE CONVERTIBLE",
+      "Corvette ZR1",
+      "Corvette E-RAY"
+    ]
+  },
+  {
+    "query": "2026 Chevrolet Corvette ZR1 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Convertible",
+      "CORVETTE CONVERTIBLE",
+      "Corvette ZR1",
+      "Corvette E-RAY"
+    ]
+  },
+  {
+    "query": "2027 Chevrolet Corvette ZR1 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Convertible",
+      "CORVETTE CONVERTIBLE",
+      "Corvette ZR1",
+      "Corvette E-RAY"
+    ]
+  },
+  {
+    "query": "2026 Chevrolet Corvette ZR1X Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Convertible",
+      "CORVETTE CONVERTIBLE",
+      "Corvette ZR1X",
+      "Corvette E-RAY"
+    ]
+  },
+  {
+    "query": "2027 Chevrolet Corvette ZR1X Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Convertible",
+      "CORVETTE CONVERTIBLE",
+      "Corvette ZR1X",
+      "Corvette E-RAY"
+    ]
+  },
+  {
+    "query": "2027 Chevrolet Corvette Grand Sport Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Convertible",
+      "CORVETTE CONVERTIBLE",
+      "Corvette Grand Sport",
+      "Corvette E-RAY"
+    ]
+  },
+  {
+    "query": "2027 Chevrolet Corvette Grand Sport X Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Convertible",
+      "CORVETTE CONVERTIBLE",
+      "Corvette Grand Sport X",
+      "Corvette E-RAY"
+    ]
+  },
+  {
+    "query": "2024 Chevrolet Corvette Z06",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette Z06 Convertible",
+      "Corvette Convertible"
+    ]
+  },
+  {
+    "query": "2025 Chevrolet Corvette E-Ray",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette E-Ray Convertible",
+      "Corvette Convertible"
+    ]
+  },
+  {
+    "query": "2025 Chevrolet Corvette ZR1",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette ZR1 Convertible",
+      "Corvette Convertible"
+    ]
+  },
+  {
+    "query": "2022 Morgan Super 3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PLUS 4",
+      "PLUS FOUR",
+      "Plus Four",
+      "PLUS 6",
+      "PLUS SIX",
+      "SuperSport"
+    ]
+  },
+  {
+    "query": "2023 Morgan Super 3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PLUS 4",
+      "PLUS FOUR",
+      "Plus Four",
+      "PLUS 6",
+      "PLUS SIX",
+      "SuperSport"
+    ]
+  },
+  {
+    "query": "2024 Morgan Super 3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PLUS 4",
+      "PLUS FOUR",
+      "Plus Four",
+      "PLUS 6",
+      "PLUS SIX",
+      "SuperSport"
+    ]
+  },
+  {
+    "query": "2025 Morgan Super 3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PLUS 4",
+      "PLUS FOUR",
+      "Plus Four",
+      "PLUS 6",
+      "PLUS SIX",
+      "SuperSport"
+    ]
+  },
+  {
+    "query": "2026 Morgan Super 3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PLUS 4",
+      "PLUS FOUR",
+      "Plus Four",
+      "PLUS 6",
+      "PLUS SIX",
+      "SuperSport"
+    ]
   }
 ]
