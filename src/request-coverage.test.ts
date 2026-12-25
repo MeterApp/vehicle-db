@@ -455,6 +455,27 @@ test("Mazda's U.S. B-Series, Acura's Canadian sedans, the European Santana and H
   expect(years("HOLDEN", "Ute")).toEqual(run(2000, 2017));
 });
 
+test("Volkswagen's R and GTI models, JAC's Chinese pickups and the Dutch Talbots keep to their dated years", () => {
+  const years = (make: string, model: string, type?: number) =>
+    getAvailableYears().filter(year => getModels({ year }).some(r => r.makeName.toUpperCase() === make && r.modelName.toUpperCase() === model.toUpperCase() && (type === undefined || r.vehicleTypeId === type))).sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("VOLKSWAGEN", "Tiguan R")).toEqual(run(2020, 2024));
+  expect(years("VOLKSWAGEN", "Lupo GTI")).toEqual(run(2000, 2005));
+  expect(years("VOLKSWAGEN", "Golf GTI Clubsport")).toEqual(run(2020, 2026));
+  expect(years("VOLKSWAGEN", "Golf R Variant")).toEqual(run(2019, 2026));
+  expect(years("VOLKSWAGEN", "Arteon R")).toEqual(run(2020, 2023));
+  expect(years("VOLKSWAGEN", "Arteon R Shooting Brake")).toEqual(run(2020, 2025));
+  expect(years("VOLKSWAGEN", "UP GTI")).toEqual(run(2018, 2022));
+  expect(years("JAC", "T6")).toEqual(run(2015, 2026));
+  expect(years("JAC", "T8")).toEqual(run(2019, 2021));
+  expect(years("JAC", "T8 PRO")).toEqual(run(2020, 2026));
+  expect(years("TALBOT", "Samba")).toEqual(run(1982, 1985));
+  expect(years("TALBOT", "Samba Cabriolet")).toEqual(run(1982, 1986));
+  expect(years("TALBOT", "Horizon", 2)).toEqual(run(1980, 1985));
+  expect(years("TALBOT", "Solara", 2)).toEqual(run(1980, 1985));
+  expect(years("TALBOT", "Tagora")).toEqual(run(1981, 1984));
+});
+
 test("dated Renault Türkiye pages add the Symbol 2013-2020 under the existing Symbol model", () => {
   const before = searchVehicles("2012 Renault Symbol", { fuzzy: false }).find(r => r.kind === "model");
   for (const year of [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021]) {
