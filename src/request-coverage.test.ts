@@ -412,11 +412,31 @@ test("dated Fiat Türkiye Egea pages add the 2026 Tipo for Turkey without changi
   // Reviewed catalog rows carry their own per-source model ID (as for the C-Elysee); 2025 keeps its register rows.
   expect(tipo2025?.modelName.toUpperCase()).toBe("TIPO");
   expect(tipo2025?.sourceIds).not.toContain("manufacturer-reviewed-catalog");
-  // Only the dated 2026 Turkish pages count: no 2027, and no Egea Cross.
+  // Only the dated 2026 Turkish pages count: no 2027. The Egea Cross is its own model, never the Tipo.
   const reviewed = searchVehicles("2026 Fiat Tipo", { fuzzy: false, sourceId: "manufacturer-reviewed-catalog" }).find(r => r.kind === "model");
   expect(reviewed?.years).toEqual([2026]);
   expect(searchVehicles("2027 Fiat Tipo", { fuzzy: false }).find(r => r.kind === "model")?.years ?? []).not.toContain(2027);
-  expect(searchVehicles("2026 Fiat Egea Cross", { fuzzy: false }).find(r => r.kind === "model" && r.modelName.toUpperCase().includes("EGEA"))).toBeUndefined();
+  const cross = searchVehicles("2026 Fiat Egea Cross", { fuzzy: false }).find(r => r.kind === "model");
+  expect(cross).toMatchObject({ makeId: 492, modelName: "Egea Cross", matchKind: "exact" });
+});
+
+test("Tacoma and Tundra cabs, the Egea Cross bodies and Renault Korea's cars keep to the years their sources date", () => {
+  const years = (make: string, model: string) =>
+    getAvailableYears().filter(year => getModels({ year }).some(r => r.makeName.toUpperCase() === make && r.modelName.toUpperCase() === model.toUpperCase())).sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("TOYOTA", "Tacoma Double Cab")).toEqual(run(2001, 2027));
+  expect(years("TOYOTA", "Tacoma Access Cab")).toEqual(run(2005, 2023));
+  expect(years("TOYOTA", "Tacoma XtraCab")).toEqual(run(2024, 2027));
+  expect(years("TOYOTA", "Tacoma Regular Cab")).toEqual(run(2004, 2014));
+  expect(years("TOYOTA", "Tundra CrewMax")).toEqual(run(2007, 2027));
+  expect(years("TOYOTA", "Tundra Double Cab")).toEqual(run(2004, 2027));
+  expect(years("TOYOTA", "Tundra Access Cab")).toEqual(run(2000, 2006));
+  expect(years("TOYOTA", "Tundra Regular Cab")).toEqual(run(2002, 2017));
+  expect(years("PORSCHE", "968 Cabriolet")).toEqual(run(1992, 1995));
+  expect(years("FIAT", "Egea Cross")).toEqual(run(2021, 2026));
+  expect(years("FIAT", "Egea Cross Wagon")).toEqual(run(2022, 2024));
+  expect(years("RENAULT", "Grand Koleos")).toEqual(run(2024, 2026));
+  expect(years("RENAULT", "Filante")).toEqual([2026]);
 });
 
 test("dated Renault Türkiye pages add the Symbol 2013-2020 under the existing Symbol model", () => {

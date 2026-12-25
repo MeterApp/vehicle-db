@@ -26600,5 +26600,682 @@
       "Alto",
       "CERVO"
     ]
+  },
+  {
+    "query": "2001 Toyota Tacoma Double Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tacoma",
+      "Tacoma Access Cab",
+      "Tacoma XtraCab",
+      "Tacoma Regular Cab"
+    ]
+  },
+  {
+    "query": "2005 Toyota Tacoma Double Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tacoma",
+      "Tacoma Access Cab",
+      "Tacoma XtraCab",
+      "Tacoma Regular Cab"
+    ]
+  },
+  {
+    "query": "2010 Toyota Tacoma Double Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tacoma",
+      "Tacoma Access Cab",
+      "Tacoma XtraCab",
+      "Tacoma Regular Cab"
+    ]
+  },
+  {
+    "query": "2012 Toyota Tacoma Double Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tacoma",
+      "Tacoma Access Cab",
+      "Tacoma XtraCab",
+      "Tacoma Regular Cab"
+    ]
+  },
+  {
+    "query": "2018 Toyota Tacoma Double Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tacoma",
+      "Tacoma Access Cab",
+      "Tacoma XtraCab",
+      "Tacoma Regular Cab"
+    ]
+  },
+  {
+    "query": "2023 Toyota Tacoma Double Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tacoma",
+      "Tacoma Access Cab",
+      "Tacoma XtraCab",
+      "Tacoma Regular Cab"
+    ]
+  },
+  {
+    "query": "2024 Toyota Tacoma Double Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tacoma",
+      "Tacoma Access Cab",
+      "Tacoma XtraCab",
+      "Tacoma Regular Cab"
+    ]
+  },
+  {
+    "query": "2027 Toyota Tacoma Double Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tacoma",
+      "Tacoma Access Cab",
+      "Tacoma XtraCab",
+      "Tacoma Regular Cab"
+    ]
+  },
+  {
+    "query": "2005 Toyota Tacoma Access Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tacoma",
+      "Tacoma Double Cab",
+      "Tacoma XtraCab",
+      "Tacoma Regular Cab"
+    ]
+  },
+  {
+    "query": "2010 Toyota Tacoma Access Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tacoma",
+      "Tacoma Double Cab",
+      "Tacoma XtraCab",
+      "Tacoma Regular Cab"
+    ]
+  },
+  {
+    "query": "2023 Toyota Tacoma Access Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tacoma",
+      "Tacoma Double Cab",
+      "Tacoma XtraCab",
+      "Tacoma Regular Cab"
+    ]
+  },
+  {
+    "query": "2024 Toyota Tacoma XtraCab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tacoma",
+      "Tacoma Double Cab",
+      "Tacoma Access Cab",
+      "Tacoma Regular Cab"
+    ]
+  },
+  {
+    "query": "2027 Toyota Tacoma XtraCab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tacoma",
+      "Tacoma Double Cab",
+      "Tacoma Access Cab",
+      "Tacoma Regular Cab"
+    ]
+  },
+  {
+    "query": "2004 Toyota Tacoma Regular Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tacoma",
+      "Tacoma Double Cab",
+      "Tacoma Access Cab",
+      "Tacoma XtraCab"
+    ]
+  },
+  {
+    "query": "2014 Toyota Tacoma Regular Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tacoma",
+      "Tacoma Double Cab",
+      "Tacoma Access Cab",
+      "Tacoma XtraCab"
+    ]
+  },
+  {
+    "query": "2007 Toyota Tundra CrewMax",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tundra",
+      "Tundra Double Cab",
+      "Tundra Access Cab",
+      "Tundra Regular Cab"
+    ]
+  },
+  {
+    "query": "2008 Toyota Tundra CrewMax",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tundra",
+      "Tundra Double Cab",
+      "Tundra Access Cab",
+      "Tundra Regular Cab"
+    ]
+  },
+  {
+    "query": "2010 Toyota Tundra CrewMax",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tundra",
+      "Tundra Double Cab",
+      "Tundra Access Cab",
+      "Tundra Regular Cab"
+    ]
+  },
+  {
+    "query": "2015 Toyota Tundra CrewMax",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tundra",
+      "Tundra Double Cab",
+      "Tundra Access Cab",
+      "Tundra Regular Cab"
+    ]
+  },
+  {
+    "query": "2021 Toyota Tundra CrewMax",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tundra",
+      "Tundra Double Cab",
+      "Tundra Access Cab",
+      "Tundra Regular Cab"
+    ]
+  },
+  {
+    "query": "2022 Toyota Tundra CrewMax",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tundra",
+      "Tundra Double Cab",
+      "Tundra Access Cab",
+      "Tundra Regular Cab"
+    ]
+  },
+  {
+    "query": "2026 Toyota Tundra CrewMax",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tundra",
+      "Tundra Double Cab",
+      "Tundra Access Cab",
+      "Tundra Regular Cab"
+    ]
+  },
+  {
+    "query": "2027 Toyota Tundra CrewMax",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tundra",
+      "Tundra Double Cab",
+      "Tundra Access Cab",
+      "Tundra Regular Cab"
+    ]
+  },
+  {
+    "query": "2004 Toyota Tundra Double Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tundra",
+      "Tundra CrewMax",
+      "Tundra Access Cab",
+      "Tundra Regular Cab"
+    ]
+  },
+  {
+    "query": "2007 Toyota Tundra Double Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tundra",
+      "Tundra CrewMax",
+      "Tundra Access Cab",
+      "Tundra Regular Cab"
+    ]
+  },
+  {
+    "query": "2010 Toyota Tundra Double Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tundra",
+      "Tundra CrewMax",
+      "Tundra Access Cab",
+      "Tundra Regular Cab"
+    ]
+  },
+  {
+    "query": "2019 Toyota Tundra Double Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tundra",
+      "Tundra CrewMax",
+      "Tundra Access Cab",
+      "Tundra Regular Cab"
+    ]
+  },
+  {
+    "query": "2027 Toyota Tundra Double Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tundra",
+      "Tundra CrewMax",
+      "Tundra Access Cab",
+      "Tundra Regular Cab"
+    ]
+  },
+  {
+    "query": "2000 Toyota Tundra Access Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tundra",
+      "Tundra CrewMax",
+      "Tundra Double Cab",
+      "Tundra Regular Cab"
+    ]
+  },
+  {
+    "query": "2006 Toyota Tundra Access Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tundra",
+      "Tundra CrewMax",
+      "Tundra Double Cab",
+      "Tundra Regular Cab"
+    ]
+  },
+  {
+    "query": "2002 Toyota Tundra Regular Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tundra",
+      "Tundra CrewMax",
+      "Tundra Double Cab",
+      "Tundra Access Cab"
+    ]
+  },
+  {
+    "query": "2010 Toyota Tundra Regular Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tundra",
+      "Tundra CrewMax",
+      "Tundra Double Cab",
+      "Tundra Access Cab"
+    ]
+  },
+  {
+    "query": "2017 Toyota Tundra Regular Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tundra",
+      "Tundra CrewMax",
+      "Tundra Double Cab",
+      "Tundra Access Cab"
+    ]
+  },
+  {
+    "query": "1992 Porsche 968 Cabriolet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "968",
+      "968 COUPE"
+    ]
+  },
+  {
+    "query": "1993 Porsche 968 Cabriolet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "968",
+      "968 COUPE"
+    ]
+  },
+  {
+    "query": "1995 Porsche 968 Cabriolet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "968",
+      "968 COUPE"
+    ]
+  },
+  {
+    "query": "2021 Fiat Egea Cross",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Egea Hatchback",
+      "Egea Cross Wagon",
+      "TIPO",
+      "Tipo Station Wagon"
+    ]
+  },
+  {
+    "query": "2024 Fiat Egea Cross",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Egea Hatchback",
+      "Egea Cross Wagon",
+      "TIPO",
+      "Tipo Station Wagon"
+    ]
+  },
+  {
+    "query": "2025 Fiat Egea Cross",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Egea Hatchback",
+      "Egea Cross Wagon",
+      "TIPO",
+      "Tipo Station Wagon"
+    ]
+  },
+  {
+    "query": "2026 Fiat Egea Cross",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Egea Hatchback",
+      "Egea Cross Wagon",
+      "TIPO",
+      "Tipo Station Wagon"
+    ]
+  },
+  {
+    "query": "2022 Fiat Egea Cross Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Egea Hatchback",
+      "Egea Cross",
+      "TIPO",
+      "Tipo Station Wagon"
+    ]
+  },
+  {
+    "query": "2024 Fiat Egea Cross Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Egea Hatchback",
+      "Egea Cross",
+      "TIPO",
+      "Tipo Station Wagon"
+    ]
+  },
+  {
+    "query": "2024 Renault Grand Koleos",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KOLEOS",
+      "KOLEOS 4X4"
+    ]
+  },
+  {
+    "query": "2025 Renault Grand Koleos",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KOLEOS",
+      "KOLEOS 4X4"
+    ]
+  },
+  {
+    "query": "2026 Renault Grand Koleos",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KOLEOS",
+      "KOLEOS 4X4"
+    ]
+  },
+  {
+    "query": "2026 Renault Filante",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Koleos",
+      "KOLEOS",
+      "ARKANA"
+    ]
   }
 ]
