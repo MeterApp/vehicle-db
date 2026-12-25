@@ -493,6 +493,24 @@ test("EXEED's Kazakh range, Geely's UAE range and the 2026 CUPRA Leons keep to t
   expect(years("CUPRA", "Leon SP")).toEqual(run(2021, 2026));
 });
 
+test("U.S. vans, wagons and small trucks of the 1980s, the Jetta GLI, the Versa Hatchback and Hyundai's Chinese Mufasa keep to their dated years", () => {
+  const years = (make: string, model: string) =>
+    getAvailableYears().filter(year => getModels({ year }).some(r => r.makeName.toUpperCase() === make && r.modelName.toUpperCase() === model.toUpperCase())).sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("CHEVROLET", "Astro Van")).toEqual(run(1985, 2005));
+  expect(years("CHEVROLET", "Sport Van G30")).toEqual(run(1984, 1995));
+  expect(years("CHEVROLET", "Sport Van G10/20")).toEqual(run(1984, 1995));
+  expect(years("CHEVROLET", "Celebrity Wagon")).toEqual(run(1984, 1990));
+  expect(years("CHEVROLET", "Cavalier Wagon")).toEqual(run(1984, 1994));
+  expect(years("CHEVROLET", "S-10 Pickup")).toEqual(run(1984, 2005));
+  expect(years("NISSAN", "Truck Cab Chassis")).toEqual(run(1985, 1989));
+  expect(years("NISSAN", "Versa Hatchback")).toEqual(run(2007, 2012));
+  // Volkswagen names a 2006 car; no opened source dates 1993-2005 or 2007-2011 under this name.
+  expect(years("VOLKSWAGEN", "Jetta GLI")).toEqual([...run(1986, 1992), 2006, ...run(2012, 2027)]);
+  expect(years("HYUNDAI", "Mufasa")).toEqual(run(2023, 2026));
+  expect(years("HYUNDAI", "IONIQ V")).toEqual([2026]);
+});
+
 test("dated Renault Türkiye pages add the Symbol 2013-2020 under the existing Symbol model", () => {
   const before = searchVehicles("2012 Renault Symbol", { fuzzy: false }).find(r => r.kind === "model");
   for (const year of [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021]) {
