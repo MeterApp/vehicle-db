@@ -21969,5 +21969,4636 @@
       "IMPREZA",
       "XV"
     ]
+  },
+  {
+    "query": "1994 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "1995 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "1996 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "1997 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "1998 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "1999 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2000 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2001 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2002 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2003 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2004 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2005 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2006 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2007 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2008 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2009 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2010 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2011 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2012 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2013 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2014 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2015 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2016 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2017 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2018 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2019 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2020 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2021 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2022 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2023 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2024 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2025 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "2026 Renault LUTECIA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TWINGO",
+      "Twingo",
+      "MEGANE",
+      "Megane",
+      "CAPTUR"
+    ]
+  },
+  {
+    "query": "1999 Renault MEGANE CABRIOLET",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane",
+      "MEGANE COUPE"
+    ]
+  },
+  {
+    "query": "2000 Renault MEGANE CABRIOLET",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane",
+      "MEGANE COUPE"
+    ]
+  },
+  {
+    "query": "2001 Renault MEGANE CABRIOLET",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane",
+      "MEGANE COUPE"
+    ]
+  },
+  {
+    "query": "2002 Renault MEGANE CABRIOLET",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane",
+      "MEGANE COUPE"
+    ]
+  },
+  {
+    "query": "2003 Renault MEGANE CABRIOLET",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane",
+      "MEGANE COUPE"
+    ]
+  },
+  {
+    "query": "2005 Renault MEGANE CABRIOLET",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane",
+      "MEGANE COUPE"
+    ]
+  },
+  {
+    "query": "2006 Renault MEGANE CABRIOLET",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane",
+      "MEGANE COUPE"
+    ]
+  },
+  {
+    "query": "2007 Renault MEGANE CABRIOLET",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane",
+      "MEGANE COUPE"
+    ]
+  },
+  {
+    "query": "2008 Renault MEGANE CABRIOLET",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane",
+      "MEGANE COUPE"
+    ]
+  },
+  {
+    "query": "2009 Renault MEGANE CABRIOLET",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane",
+      "MEGANE COUPE"
+    ]
+  },
+  {
+    "query": "2010 Renault MEGANE CABRIOLET",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane",
+      "MEGANE COUPE"
+    ]
+  },
+  {
+    "query": "2012 Renault Megane Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane",
+      "MEGANE ESTATE VAN"
+    ]
+  },
+  {
+    "query": "2013 Renault Megane Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane",
+      "MEGANE ESTATE VAN"
+    ]
+  },
+  {
+    "query": "2014 Renault Megane Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane",
+      "MEGANE ESTATE VAN"
+    ]
+  },
+  {
+    "query": "2015 Renault Megane Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane",
+      "MEGANE ESTATE VAN"
+    ]
+  },
+  {
+    "query": "2016 Renault Megane Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane",
+      "MEGANE ESTATE VAN"
+    ]
+  },
+  {
+    "query": "2017 Renault Megane Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane",
+      "MEGANE ESTATE VAN"
+    ]
+  },
+  {
+    "query": "2017 Renault MEGANE SPORT TOURER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane"
+    ]
+  },
+  {
+    "query": "2018 Renault MEGANE SPORT TOURER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane"
+    ]
+  },
+  {
+    "query": "2019 Renault MEGANE SPORT TOURER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane"
+    ]
+  },
+  {
+    "query": "2020 Renault MEGANE SPORT TOURER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane"
+    ]
+  },
+  {
+    "query": "2021 Renault MEGANE SPORT TOURER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane"
+    ]
+  },
+  {
+    "query": "2022 Renault MEGANE SPORT TOURER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane"
+    ]
+  },
+  {
+    "query": "2023 Renault MEGANE SPORT TOURER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "Megane"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 560 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "560 SEC",
+      "560 SE",
+      "560SEC"
+    ]
+  },
+  {
+    "query": "1986 Mercedes-Benz 560 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "560 SEC",
+      "560 SE",
+      "560SEC"
+    ]
+  },
+  {
+    "query": "1987 Mercedes-Benz 560 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "560 SEC",
+      "560 SE",
+      "560SEC"
+    ]
+  },
+  {
+    "query": "1988 Mercedes-Benz 560 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "560 SEC",
+      "560 SE",
+      "560SEC"
+    ]
+  },
+  {
+    "query": "1989 Mercedes-Benz 560 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "560 SEC",
+      "560 SE",
+      "560SEC"
+    ]
+  },
+  {
+    "query": "1990 Mercedes-Benz 560 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "560 SEC",
+      "560 SE",
+      "560SEC"
+    ]
+  },
+  {
+    "query": "1991 Mercedes-Benz 560 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "560 SEC",
+      "560 SE",
+      "560SEC"
+    ]
+  },
+  {
+    "query": "1980 Mercedes-Benz 380 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SEL",
+      "380 SEC"
+    ]
+  },
+  {
+    "query": "1981 Mercedes-Benz 380 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SEL",
+      "380 SEC"
+    ]
+  },
+  {
+    "query": "1982 Mercedes-Benz 380 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SEL",
+      "380 SEC"
+    ]
+  },
+  {
+    "query": "1983 Mercedes-Benz 380 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SEL",
+      "380 SEC"
+    ]
+  },
+  {
+    "query": "1984 Mercedes-Benz 380 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SEL",
+      "380 SEC"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 380 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SEL",
+      "380 SEC"
+    ]
+  },
+  {
+    "query": "1980 Mercedes-Benz 380 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SE",
+      "380 SEC"
+    ]
+  },
+  {
+    "query": "1981 Mercedes-Benz 380 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SE",
+      "380 SEC"
+    ]
+  },
+  {
+    "query": "1982 Mercedes-Benz 380 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SE",
+      "380 SEC"
+    ]
+  },
+  {
+    "query": "1983 Mercedes-Benz 380 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SE",
+      "380 SEC"
+    ]
+  },
+  {
+    "query": "1984 Mercedes-Benz 380 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SE",
+      "380 SEC"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 380 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SE",
+      "380 SEC"
+    ]
+  },
+  {
+    "query": "1981 Mercedes-Benz 380 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SE",
+      "380 SEL"
+    ]
+  },
+  {
+    "query": "1982 Mercedes-Benz 380 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SE",
+      "380 SEL"
+    ]
+  },
+  {
+    "query": "1983 Mercedes-Benz 380 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SE",
+      "380 SEL"
+    ]
+  },
+  {
+    "query": "1984 Mercedes-Benz 380 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SE",
+      "380 SEL"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 380 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SE",
+      "380 SEL"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 420 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SEL",
+      "420 SEC"
+    ]
+  },
+  {
+    "query": "1986 Mercedes-Benz 420 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SEL",
+      "420 SEC"
+    ]
+  },
+  {
+    "query": "1987 Mercedes-Benz 420 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SEL",
+      "420 SEC"
+    ]
+  },
+  {
+    "query": "1988 Mercedes-Benz 420 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SEL",
+      "420 SEC"
+    ]
+  },
+  {
+    "query": "1989 Mercedes-Benz 420 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SEL",
+      "420 SEC"
+    ]
+  },
+  {
+    "query": "1990 Mercedes-Benz 420 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SEL",
+      "420 SEC"
+    ]
+  },
+  {
+    "query": "1991 Mercedes-Benz 420 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SEL",
+      "420 SEC"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 420 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SE",
+      "420 SEC"
+    ]
+  },
+  {
+    "query": "1986 Mercedes-Benz 420 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SE",
+      "420 SEC"
+    ]
+  },
+  {
+    "query": "1987 Mercedes-Benz 420 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SE",
+      "420 SEC"
+    ]
+  },
+  {
+    "query": "1988 Mercedes-Benz 420 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SE",
+      "420 SEC"
+    ]
+  },
+  {
+    "query": "1989 Mercedes-Benz 420 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SE",
+      "420 SEC"
+    ]
+  },
+  {
+    "query": "1990 Mercedes-Benz 420 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SE",
+      "420 SEC"
+    ]
+  },
+  {
+    "query": "1991 Mercedes-Benz 420 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SE",
+      "420 SEC"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 420 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SE",
+      "420 SEL"
+    ]
+  },
+  {
+    "query": "1986 Mercedes-Benz 420 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SE",
+      "420 SEL"
+    ]
+  },
+  {
+    "query": "1987 Mercedes-Benz 420 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SE",
+      "420 SEL"
+    ]
+  },
+  {
+    "query": "1988 Mercedes-Benz 420 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SE",
+      "420 SEL"
+    ]
+  },
+  {
+    "query": "1989 Mercedes-Benz 420 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SE",
+      "420 SEL"
+    ]
+  },
+  {
+    "query": "1990 Mercedes-Benz 420 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SE",
+      "420 SEL"
+    ]
+  },
+  {
+    "query": "1991 Mercedes-Benz 420 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SE",
+      "420 SEL"
+    ]
+  },
+  {
+    "query": "1980 Mercedes-Benz 500 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SEL",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1981 Mercedes-Benz 500 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SEL",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1982 Mercedes-Benz 500 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SEL",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1983 Mercedes-Benz 500 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SEL",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1984 Mercedes-Benz 500 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SEL",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 500 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SEL",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1986 Mercedes-Benz 500 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SEL",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1987 Mercedes-Benz 500 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SEL",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1988 Mercedes-Benz 500 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SEL",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1989 Mercedes-Benz 500 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SEL",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1990 Mercedes-Benz 500 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SEL",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1991 Mercedes-Benz 500 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SEL",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1980 Mercedes-Benz 500 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1981 Mercedes-Benz 500 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1982 Mercedes-Benz 500 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1983 Mercedes-Benz 500 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1984 Mercedes-Benz 500 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 500 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1986 Mercedes-Benz 500 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1987 Mercedes-Benz 500 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1988 Mercedes-Benz 500 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1989 Mercedes-Benz 500 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1990 Mercedes-Benz 500 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1991 Mercedes-Benz 500 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1981 Mercedes-Benz 500 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEL"
+    ]
+  },
+  {
+    "query": "1982 Mercedes-Benz 500 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEL"
+    ]
+  },
+  {
+    "query": "1983 Mercedes-Benz 500 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEL"
+    ]
+  },
+  {
+    "query": "1984 Mercedes-Benz 500 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEL"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 500 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEL"
+    ]
+  },
+  {
+    "query": "1986 Mercedes-Benz 500 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEL"
+    ]
+  },
+  {
+    "query": "1987 Mercedes-Benz 500 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEL"
+    ]
+  },
+  {
+    "query": "1988 Mercedes-Benz 500 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEL"
+    ]
+  },
+  {
+    "query": "1989 Mercedes-Benz 500 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEL"
+    ]
+  },
+  {
+    "query": "1990 Mercedes-Benz 500 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEL"
+    ]
+  },
+  {
+    "query": "1991 Mercedes-Benz 500 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SE",
+      "500 SEL"
+    ]
+  },
+  {
+    "query": "1988 Mercedes-Benz 560 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "560 SEL",
+      "560 SEC"
+    ]
+  },
+  {
+    "query": "1989 Mercedes-Benz 560 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "560 SEL",
+      "560 SEC"
+    ]
+  },
+  {
+    "query": "1990 Mercedes-Benz 560 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "560 SEL",
+      "560 SEC"
+    ]
+  },
+  {
+    "query": "1991 Mercedes-Benz 560 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "560 SEL",
+      "560 SEC"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 560 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "560 SE",
+      "560 SEL"
+    ]
+  },
+  {
+    "query": "1986 Mercedes-Benz 560 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "560 SE",
+      "560 SEL"
+    ]
+  },
+  {
+    "query": "1987 Mercedes-Benz 560 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "560 SE",
+      "560 SEL"
+    ]
+  },
+  {
+    "query": "1988 Mercedes-Benz 560 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "560 SE",
+      "560 SEL"
+    ]
+  },
+  {
+    "query": "1989 Mercedes-Benz 560 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "560 SE",
+      "560 SEL"
+    ]
+  },
+  {
+    "query": "1990 Mercedes-Benz 560 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "560 SE",
+      "560 SEL"
+    ]
+  },
+  {
+    "query": "1991 Mercedes-Benz 560 SEC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "560 SE",
+      "560 SEL"
+    ]
+  },
+  {
+    "query": "2016 Daihatsu MOVE CANBUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "TANTO"
+    ]
+  },
+  {
+    "query": "2017 Daihatsu MOVE CANBUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "TANTO"
+    ]
+  },
+  {
+    "query": "2018 Daihatsu MOVE CANBUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "TANTO"
+    ]
+  },
+  {
+    "query": "2019 Daihatsu MOVE CANBUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "TANTO"
+    ]
+  },
+  {
+    "query": "2020 Daihatsu MOVE CANBUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "TANTO"
+    ]
+  },
+  {
+    "query": "2021 Daihatsu MOVE CANBUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "TANTO"
+    ]
+  },
+  {
+    "query": "2022 Daihatsu MOVE CANBUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "TANTO"
+    ]
+  },
+  {
+    "query": "2023 Daihatsu MOVE CANBUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "TANTO"
+    ]
+  },
+  {
+    "query": "2024 Daihatsu MOVE CANBUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "TANTO"
+    ]
+  },
+  {
+    "query": "2025 Daihatsu MOVE CANBUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "TANTO"
+    ]
+  },
+  {
+    "query": "2026 Daihatsu MOVE CANBUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "TANTO"
+    ]
+  },
+  {
+    "query": "1999 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2000 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2001 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2002 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2003 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2004 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2005 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2006 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2007 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2008 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2009 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2010 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2011 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2012 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2013 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2014 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2015 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2016 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2017 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2018 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2019 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2020 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2021 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2022 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2023 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2024 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2025 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "2026 Daihatsu Hijet Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Truck",
+      "Hijet Deck Van",
+      "Atrai",
+      "ATRAI",
+      "Atrai Wagon"
+    ]
+  },
+  {
+    "query": "1999 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2000 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2001 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2002 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2003 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2004 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2005 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2006 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2007 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2008 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2009 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2010 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2011 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2012 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2013 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2014 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2015 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2016 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2017 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2018 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2019 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2020 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2021 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2022 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2023 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2024 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2025 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "2026 Daihatsu Hijet Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Deck Van"
+    ]
+  },
+  {
+    "query": "1989 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "1990 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "1991 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "1992 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "1993 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "1994 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "1995 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "1996 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "1997 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "1998 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2000 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2001 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2002 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2003 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2004 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2005 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2006 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2007 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2008 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2009 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2010 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2011 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2012 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2013 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2014 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2015 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2016 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2017 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2018 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2019 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2020 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2021 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2022 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2023 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2024 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2025 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "2026 Daihatsu Hijet Deck Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIJET",
+      "Hijet Cargo",
+      "Hijet Truck"
+    ]
+  },
+  {
+    "query": "1999 Daihatsu Atrai Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATRAI",
+      "Atrai",
+      "Hijet Cargo"
+    ]
+  },
+  {
+    "query": "2000 Daihatsu Atrai Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATRAI",
+      "Atrai",
+      "Hijet Cargo"
+    ]
+  },
+  {
+    "query": "2001 Daihatsu Atrai Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATRAI",
+      "Atrai",
+      "Hijet Cargo"
+    ]
+  },
+  {
+    "query": "2002 Daihatsu Atrai Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATRAI",
+      "Atrai",
+      "Hijet Cargo"
+    ]
+  },
+  {
+    "query": "2003 Daihatsu Atrai Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATRAI",
+      "Atrai",
+      "Hijet Cargo"
+    ]
+  },
+  {
+    "query": "2004 Daihatsu Atrai Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATRAI",
+      "Atrai",
+      "Hijet Cargo"
+    ]
+  },
+  {
+    "query": "2003 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2004 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2005 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2006 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2007 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2008 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2009 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2010 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2011 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2012 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2013 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2014 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2015 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2016 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2017 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2018 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2019 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2020 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2021 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2022 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2023 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2024 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2025 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2026 Daihatsu TANTO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "Move",
+      "MOVE CANBUS"
+    ]
+  },
+  {
+    "query": "2003 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2004 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2005 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2006 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2007 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2008 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2009 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2010 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2011 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2012 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2013 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2014 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2015 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2016 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2017 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2018 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2019 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2020 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2021 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2022 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2023 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2024 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2025 Suzuki SWIFT SPORT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "1988 Suzuki ALTO WORKS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto"
+    ]
+  },
+  {
+    "query": "1989 Suzuki ALTO WORKS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto"
+    ]
+  },
+  {
+    "query": "1990 Suzuki ALTO WORKS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto"
+    ]
+  },
+  {
+    "query": "1991 Suzuki ALTO WORKS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto"
+    ]
+  },
+  {
+    "query": "1992 Suzuki ALTO WORKS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto"
+    ]
+  },
+  {
+    "query": "1993 Suzuki ALTO WORKS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto"
+    ]
+  },
+  {
+    "query": "1994 Suzuki ALTO WORKS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto"
+    ]
+  },
+  {
+    "query": "1995 Suzuki ALTO WORKS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto"
+    ]
+  },
+  {
+    "query": "1996 Suzuki ALTO WORKS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto"
+    ]
+  },
+  {
+    "query": "1997 Suzuki ALTO WORKS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto"
+    ]
+  },
+  {
+    "query": "1998 Suzuki ALTO WORKS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto"
+    ]
+  },
+  {
+    "query": "1999 Suzuki ALTO WORKS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto"
+    ]
+  },
+  {
+    "query": "2000 Suzuki ALTO WORKS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto"
+    ]
+  },
+  {
+    "query": "2015 Suzuki ALTO WORKS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto"
+    ]
+  },
+  {
+    "query": "2016 Suzuki ALTO WORKS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto"
+    ]
+  },
+  {
+    "query": "2017 Suzuki ALTO WORKS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto"
+    ]
+  },
+  {
+    "query": "2018 Suzuki ALTO WORKS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto"
+    ]
+  },
+  {
+    "query": "2019 Suzuki ALTO WORKS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto"
+    ]
+  },
+  {
+    "query": "2020 Suzuki ALTO WORKS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto"
+    ]
+  },
+  {
+    "query": "2021 Suzuki ALTO WORKS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto"
+    ]
+  },
+  {
+    "query": "1998 Suzuki KEI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "WAGON R"
+    ]
+  },
+  {
+    "query": "1999 Suzuki KEI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "WAGON R"
+    ]
+  },
+  {
+    "query": "2000 Suzuki KEI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "WAGON R"
+    ]
+  },
+  {
+    "query": "2001 Suzuki KEI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "WAGON R"
+    ]
+  },
+  {
+    "query": "2002 Suzuki KEI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "WAGON R"
+    ]
+  },
+  {
+    "query": "2003 Suzuki KEI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "WAGON R"
+    ]
+  },
+  {
+    "query": "2004 Suzuki KEI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "WAGON R"
+    ]
+  },
+  {
+    "query": "2005 Suzuki KEI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "WAGON R"
+    ]
+  },
+  {
+    "query": "2006 Suzuki KEI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "WAGON R"
+    ]
+  },
+  {
+    "query": "2007 Suzuki KEI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "WAGON R"
+    ]
+  },
+  {
+    "query": "2008 Suzuki KEI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "WAGON R"
+    ]
+  },
+  {
+    "query": "2009 Suzuki KEI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "WAGON R"
+    ]
+  },
+  {
+    "query": "1988 Suzuki CERVO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "Cervo Mode"
+    ]
+  },
+  {
+    "query": "1989 Suzuki CERVO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "Cervo Mode"
+    ]
+  },
+  {
+    "query": "1990 Suzuki CERVO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "Cervo Mode"
+    ]
+  },
+  {
+    "query": "2006 Suzuki CERVO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "Cervo Mode"
+    ]
+  },
+  {
+    "query": "2007 Suzuki CERVO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "Cervo Mode"
+    ]
+  },
+  {
+    "query": "2008 Suzuki CERVO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "Cervo Mode"
+    ]
+  },
+  {
+    "query": "2009 Suzuki CERVO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "Cervo Mode"
+    ]
+  },
+  {
+    "query": "2010 Suzuki CERVO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "Cervo Mode"
+    ]
+  },
+  {
+    "query": "2011 Suzuki CERVO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "Cervo Mode"
+    ]
+  },
+  {
+    "query": "1990 Suzuki Cervo Mode",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "CERVO"
+    ]
+  },
+  {
+    "query": "1991 Suzuki Cervo Mode",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "CERVO"
+    ]
+  },
+  {
+    "query": "1992 Suzuki Cervo Mode",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "CERVO"
+    ]
+  },
+  {
+    "query": "1993 Suzuki Cervo Mode",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "CERVO"
+    ]
+  },
+  {
+    "query": "1994 Suzuki Cervo Mode",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "CERVO"
+    ]
+  },
+  {
+    "query": "1995 Suzuki Cervo Mode",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "CERVO"
+    ]
+  },
+  {
+    "query": "1996 Suzuki Cervo Mode",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "CERVO"
+    ]
+  },
+  {
+    "query": "1997 Suzuki Cervo Mode",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "CERVO"
+    ]
+  },
+  {
+    "query": "1998 Suzuki Cervo Mode",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALTO",
+      "Alto",
+      "CERVO"
+    ]
   }
 ]

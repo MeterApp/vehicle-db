@@ -165,6 +165,24 @@
       ],
       "reason": "Between two Type R generations in Japan: Carsensor's model catalogue dates one to August 2005 and the next from March 2007.",
       "url": "https://www.carsensor.net/catalog/honda/civic_type_r/"
+    },
+    {
+      "make": "RENAULT",
+      "model": "MEGANE CABRIOLET",
+      "years": [
+        2004
+      ],
+      "reason": "Between two generations: Carsensor's Japanese model catalogue dates one to September 2003 and the next from January 2005.",
+      "url": "https://www.carsensor.net/catalog/renault/megane_cabriolet/"
+    },
+    {
+      "make": "DAIHATSU",
+      "model": "Hijet Deck Van",
+      "years": [
+        1999
+      ],
+      "reason": "Between two generations in Japan: Carsensor's model catalogue dates one to December 1998 and the next from February 2000.",
+      "url": "https://www.carsensor.net/catalog/daihatsu/hijet_deck_van/"
     }
   ]
 }
