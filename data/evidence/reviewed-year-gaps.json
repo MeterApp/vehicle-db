@@ -156,6 +156,15 @@
       ],
       "reason": "Between two cars of the name: Acura's Type S timeline dates the TL Type S to 2002-2003 and 2007-2008 only.",
       "url": "https://acuranews.com/en-US/releases/acura-type-s-timeline-and-milestones"
+    },
+    {
+      "make": "HONDA",
+      "model": "CIVIC TYPE R",
+      "years": [
+        2006
+      ],
+      "reason": "Between two Type R generations in Japan: Carsensor's model catalogue dates one to August 2005 and the next from March 2007.",
+      "url": "https://www.carsensor.net/catalog/honda/civic_type_r/"
     }
   ]
 }
