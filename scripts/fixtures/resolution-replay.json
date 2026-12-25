@@ -28012,5 +28012,647 @@
       "CREWMAN",
       "ONE TONNER"
     ]
+  },
+  {
+    "query": "2020 Volkswagen Tiguan R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TIGUAN",
+      "TIGUAN R-LINE",
+      "TIGUAN ALLSPACE"
+    ]
+  },
+  {
+    "query": "2022 Volkswagen Tiguan R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TIGUAN",
+      "TIGUAN R-LINE",
+      "TIGUAN ALLSPACE"
+    ]
+  },
+  {
+    "query": "2024 Volkswagen Tiguan R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TIGUAN",
+      "TIGUAN R-LINE",
+      "TIGUAN ALLSPACE"
+    ]
+  },
+  {
+    "query": "2020 Volkswagen Arteon R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ARTEON",
+      "ARTEON R-LINE",
+      "Arteon R Shooting Brake"
+    ]
+  },
+  {
+    "query": "2022 Volkswagen Arteon R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ARTEON",
+      "ARTEON R-LINE",
+      "Arteon R Shooting Brake"
+    ]
+  },
+  {
+    "query": "2023 Volkswagen Arteon R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ARTEON",
+      "ARTEON R-LINE",
+      "Arteon R Shooting Brake"
+    ]
+  },
+  {
+    "query": "2020 Volkswagen Arteon R Shooting Brake",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ARTEON",
+      "Arteon R",
+      "ARTEON SHOOTING BRAKE"
+    ]
+  },
+  {
+    "query": "2023 Volkswagen Arteon R Shooting Brake",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ARTEON",
+      "Arteon R",
+      "ARTEON SHOOTING BRAKE"
+    ]
+  },
+  {
+    "query": "2025 Volkswagen Arteon R Shooting Brake",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ARTEON",
+      "Arteon R",
+      "ARTEON SHOOTING BRAKE"
+    ]
+  },
+  {
+    "query": "2019 Volkswagen Golf R Variant",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF R",
+      "GOLF VARIANT",
+      "GOLF"
+    ]
+  },
+  {
+    "query": "2023 Volkswagen Golf R Variant",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF R",
+      "GOLF VARIANT",
+      "GOLF"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Golf R Variant",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF R",
+      "GOLF VARIANT",
+      "GOLF"
+    ]
+  },
+  {
+    "query": "2020 Volkswagen Golf GTI Clubsport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF GTI",
+      "GOLF",
+      "GOLF R"
+    ]
+  },
+  {
+    "query": "2022 Volkswagen Golf GTI Clubsport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF GTI",
+      "GOLF",
+      "GOLF R"
+    ]
+  },
+  {
+    "query": "2024 Volkswagen Golf GTI Clubsport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF GTI",
+      "GOLF",
+      "GOLF R"
+    ]
+  },
+  {
+    "query": "2021 Volkswagen Golf GTI Clubsport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF GTI",
+      "GOLF",
+      "GOLF R"
+    ]
+  },
+  {
+    "query": "2025 Volkswagen Golf GTI Clubsport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF GTI",
+      "GOLF",
+      "GOLF R"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Golf GTI Clubsport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AT",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF GTI",
+      "GOLF",
+      "GOLF R"
+    ]
+  },
+  {
+    "query": "2020 Volkswagen up GTI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "UP",
+      "E-UP"
+    ]
+  },
+  {
+    "query": "2021 Volkswagen up GTI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "UP",
+      "E-UP"
+    ]
+  },
+  {
+    "query": "2022 Volkswagen up GTI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "UP",
+      "E-UP"
+    ]
+  },
+  {
+    "query": "2000 Volkswagen Lupo GTI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LUPO"
+    ]
+  },
+  {
+    "query": "2003 Volkswagen Lupo GTI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LUPO"
+    ]
+  },
+  {
+    "query": "2005 Volkswagen Lupo GTI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LUPO"
+    ]
+  },
+  {
+    "query": "2015 JAC T6",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "T8",
+      "T8 PRO",
+      "T9"
+    ]
+  },
+  {
+    "query": "2021 JAC T6",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "T8",
+      "T8 PRO",
+      "T9"
+    ]
+  },
+  {
+    "query": "2026 JAC T6",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "T8",
+      "T8 PRO",
+      "T9"
+    ]
+  },
+  {
+    "query": "2019 JAC T8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "T6",
+      "T8 PRO",
+      "8 PRO"
+    ]
+  },
+  {
+    "query": "2020 JAC T8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "T6",
+      "T8 PRO",
+      "8 PRO"
+    ]
+  },
+  {
+    "query": "2021 JAC T8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "T6",
+      "T8 PRO",
+      "8 PRO"
+    ]
+  },
+  {
+    "query": "2020 JAC T8 PRO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "T8",
+      "T6",
+      "8 PRO"
+    ]
+  },
+  {
+    "query": "2023 JAC T8 PRO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "T8",
+      "T6",
+      "8 PRO"
+    ]
+  },
+  {
+    "query": "2026 JAC T8 PRO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "T8",
+      "T6",
+      "8 PRO"
+    ]
+  },
+  {
+    "query": "1982 Talbot Samba",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Samba Cabriolet",
+      "HORIZON"
+    ]
+  },
+  {
+    "query": "1984 Talbot Samba",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Samba Cabriolet",
+      "HORIZON"
+    ]
+  },
+  {
+    "query": "1985 Talbot Samba",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Samba Cabriolet",
+      "HORIZON"
+    ]
+  },
+  {
+    "query": "1982 Talbot Samba Cabriolet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Samba"
+    ]
+  },
+  {
+    "query": "1984 Talbot Samba Cabriolet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Samba"
+    ]
+  },
+  {
+    "query": "1986 Talbot Samba Cabriolet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Samba"
+    ]
+  },
+  {
+    "query": "1980 Talbot HORIZON",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SOLARA",
+      "Samba"
+    ]
+  },
+  {
+    "query": "1983 Talbot HORIZON",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SOLARA",
+      "Samba"
+    ]
+  },
+  {
+    "query": "1985 Talbot HORIZON",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SOLARA",
+      "Samba"
+    ]
+  },
+  {
+    "query": "1980 Talbot SOLARA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HORIZON",
+      "Tagora"
+    ]
+  },
+  {
+    "query": "1983 Talbot SOLARA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HORIZON",
+      "Tagora"
+    ]
+  },
+  {
+    "query": "1985 Talbot SOLARA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HORIZON",
+      "Tagora"
+    ]
+  },
+  {
+    "query": "1981 Talbot Tagora",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SOLARA"
+    ]
+  },
+  {
+    "query": "1983 Talbot Tagora",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SOLARA"
+    ]
+  },
+  {
+    "query": "1984 Talbot Tagora",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SOLARA"
+    ]
   }
 ]
