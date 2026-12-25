@@ -800,3 +800,19 @@ test("Daihatsu's Indonesian Ayla, Ford's Puma ST and Fiesta ST and Ligier's ligh
   expect(years("LIGIER", "JS60")).toEqual(run(2020, 2026));
   expect(years("LIGIER", "Myli")).toEqual(run(2023, 2026));
 });
+
+test("LADA's Russian classics, 110 family and Samara, Germany's Nissan Evalia and the Aiways U6 keep to their dated years", () => {
+  const years = (make: string, model: string) =>
+    getAvailableYears().filter(year => getModels({ year }).some(r => r.makeName.toUpperCase() === make && r.modelName.toUpperCase() === model.toUpperCase())).sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("LADA", "2107")).toEqual(run(2007, 2013));
+  expect(years("LADA", "2105")).toEqual([...run(1992, 1994), ...run(2007, 2011)]);
+  expect(years("LADA", "110")).toEqual(run(2007, 2009));
+  expect(years("LADA", "111")).toEqual(run(2007, 2009));
+  // The 2009 range page lists the 112 only as the Coupe.
+  expect(years("LADA", "112")).toEqual(run(2007, 2008));
+  expect(years("LADA", "112 Coupe")).toEqual(run(2007, 2009));
+  expect(years("LADA", "Samara")).toEqual([...run(1990, 1997), ...run(2007, 2013)]);
+  expect(years("NISSAN", "Evalia")).toEqual(run(2010, 2016));
+  expect(years("AIWAYS", "U6")).toEqual(run(2022, 2024));
+});

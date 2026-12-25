@@ -31545,5 +31545,496 @@
       "JS50 L",
       "Myli"
     ]
+  },
+  {
+    "query": "2007 LADA 2107",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2105",
+      "RIVA"
+    ]
+  },
+  {
+    "query": "2008 LADA 2107",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2105",
+      "RIVA"
+    ]
+  },
+  {
+    "query": "2009 LADA 2107",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2105",
+      "RIVA"
+    ]
+  },
+  {
+    "query": "2010 LADA 2107",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2105",
+      "RIVA"
+    ]
+  },
+  {
+    "query": "2011 LADA 2107",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2105",
+      "RIVA"
+    ]
+  },
+  {
+    "query": "2012 LADA 2107",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2105",
+      "RIVA"
+    ]
+  },
+  {
+    "query": "2013 LADA 2107",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2105",
+      "RIVA"
+    ]
+  },
+  {
+    "query": "2007 LADA 2105",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2107",
+      "RIVA"
+    ]
+  },
+  {
+    "query": "2008 LADA 2105",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2107",
+      "RIVA"
+    ]
+  },
+  {
+    "query": "2009 LADA 2105",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2107",
+      "RIVA"
+    ]
+  },
+  {
+    "query": "2010 LADA 2105",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2107",
+      "RIVA"
+    ]
+  },
+  {
+    "query": "2011 LADA 2105",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2107",
+      "RIVA"
+    ]
+  },
+  {
+    "query": "2007 LADA 110",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "111",
+      "112"
+    ]
+  },
+  {
+    "query": "2008 LADA 110",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "111",
+      "112"
+    ]
+  },
+  {
+    "query": "2009 LADA 110",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "111",
+      "112"
+    ]
+  },
+  {
+    "query": "2007 LADA 111",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "110",
+      "112"
+    ]
+  },
+  {
+    "query": "2008 LADA 111",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "110",
+      "112"
+    ]
+  },
+  {
+    "query": "2009 LADA 111",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "110",
+      "112"
+    ]
+  },
+  {
+    "query": "2007 LADA 112",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "110",
+      "111",
+      "112 Coupe"
+    ]
+  },
+  {
+    "query": "2008 LADA 112",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "110",
+      "111",
+      "112 Coupe"
+    ]
+  },
+  {
+    "query": "2007 LADA 112 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "110",
+      "111",
+      "112"
+    ]
+  },
+  {
+    "query": "2008 LADA 112 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "110",
+      "111",
+      "112"
+    ]
+  },
+  {
+    "query": "2009 LADA 112 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "110",
+      "111",
+      "112"
+    ]
+  },
+  {
+    "query": "2007 LADA Samara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KALINA"
+    ]
+  },
+  {
+    "query": "2008 LADA Samara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KALINA"
+    ]
+  },
+  {
+    "query": "2009 LADA Samara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KALINA"
+    ]
+  },
+  {
+    "query": "2010 LADA Samara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KALINA"
+    ]
+  },
+  {
+    "query": "2011 LADA Samara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KALINA"
+    ]
+  },
+  {
+    "query": "2012 LADA Samara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KALINA"
+    ]
+  },
+  {
+    "query": "2013 LADA Samara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KALINA"
+    ]
+  },
+  {
+    "query": "2010 Nissan Evalia",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV200",
+      "E-NV200"
+    ]
+  },
+  {
+    "query": "2011 Nissan Evalia",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV200",
+      "E-NV200"
+    ]
+  },
+  {
+    "query": "2012 Nissan Evalia",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV200",
+      "E-NV200"
+    ]
+  },
+  {
+    "query": "2013 Nissan Evalia",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV200",
+      "E-NV200"
+    ]
+  },
+  {
+    "query": "2014 Nissan Evalia",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV200",
+      "E-NV200"
+    ]
+  },
+  {
+    "query": "2015 Nissan Evalia",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV200",
+      "E-NV200"
+    ]
+  },
+  {
+    "query": "2016 Nissan Evalia",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV200",
+      "E-NV200"
+    ]
+  },
+  {
+    "query": "2022 Aiways U6",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "U5"
+    ]
   }
 ]
