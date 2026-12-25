@@ -20044,5 +20044,1930 @@
       "TIIDA",
       "Tiida"
     ]
+  },
+  {
+    "query": "1997 Honda Civic Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "CIVIC",
+      "Civic Si",
+      "Integra Type R"
+    ]
+  },
+  {
+    "query": "1998 Honda Civic Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "CIVIC",
+      "Civic Si",
+      "Integra Type R"
+    ]
+  },
+  {
+    "query": "1999 Honda Civic Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "CIVIC",
+      "Civic Si",
+      "Integra Type R"
+    ]
+  },
+  {
+    "query": "2000 Honda Civic Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "CIVIC",
+      "Civic Si",
+      "Integra Type R"
+    ]
+  },
+  {
+    "query": "2001 Honda Civic Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "CIVIC",
+      "Civic Si",
+      "Integra Type R"
+    ]
+  },
+  {
+    "query": "2002 Honda Civic Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "CIVIC",
+      "Civic Si",
+      "Integra Type R"
+    ]
+  },
+  {
+    "query": "2003 Honda Civic Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "CIVIC",
+      "Civic Si",
+      "Integra Type R"
+    ]
+  },
+  {
+    "query": "2004 Honda Civic Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "CIVIC",
+      "Civic Si",
+      "Integra Type R"
+    ]
+  },
+  {
+    "query": "2005 Honda Civic Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "CIVIC",
+      "Civic Si",
+      "Integra Type R"
+    ]
+  },
+  {
+    "query": "2007 Honda Civic Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "CIVIC",
+      "Civic Si",
+      "Integra Type R"
+    ]
+  },
+  {
+    "query": "2008 Honda Civic Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "CIVIC",
+      "Civic Si",
+      "Integra Type R"
+    ]
+  },
+  {
+    "query": "2009 Honda Civic Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "CIVIC",
+      "Civic Si",
+      "Integra Type R"
+    ]
+  },
+  {
+    "query": "2010 Honda Civic Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "CIVIC",
+      "Civic Si",
+      "Integra Type R"
+    ]
+  },
+  {
+    "query": "2015 Honda Civic Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "CIVIC",
+      "Civic Si",
+      "Integra Type R"
+    ]
+  },
+  {
+    "query": "2016 Honda Civic Type R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Civic",
+      "CIVIC",
+      "Civic Si",
+      "Integra Type R"
+    ]
+  },
+  {
+    "query": "1989 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "1990 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "1991 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "1992 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "1993 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "1994 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "1995 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "1996 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "1997 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "1998 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "1999 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2000 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2001 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2002 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2003 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2004 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2005 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2006 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2007 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2008 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2009 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2010 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2011 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2012 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2013 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2014 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2015 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2016 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2017 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2018 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2019 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2020 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2021 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2022 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2023 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2024 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2025 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2026 Mazda Carol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Flair",
+      "FLAIR",
+      "AZ-Wagon",
+      "Spiano"
+    ]
+  },
+  {
+    "query": "2003 Mazda Axela Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AXELA",
+      "Mazda3",
+      "Mazda3 Sedan"
+    ]
+  },
+  {
+    "query": "2004 Mazda Axela Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AXELA",
+      "Mazda3",
+      "Mazda3 Sedan"
+    ]
+  },
+  {
+    "query": "2005 Mazda Axela Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AXELA",
+      "Mazda3",
+      "Mazda3 Sedan"
+    ]
+  },
+  {
+    "query": "2006 Mazda Axela Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AXELA",
+      "Mazda3",
+      "Mazda3 Sedan"
+    ]
+  },
+  {
+    "query": "2007 Mazda Axela Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AXELA",
+      "Mazda3",
+      "Mazda3 Sedan"
+    ]
+  },
+  {
+    "query": "2008 Mazda Axela Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AXELA",
+      "Mazda3",
+      "Mazda3 Sedan"
+    ]
+  },
+  {
+    "query": "2009 Mazda Axela Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AXELA",
+      "Mazda3",
+      "Mazda3 Sedan"
+    ]
+  },
+  {
+    "query": "2010 Mazda Axela Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AXELA",
+      "Mazda3",
+      "Mazda3 Sedan"
+    ]
+  },
+  {
+    "query": "2011 Mazda Axela Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AXELA",
+      "Mazda3",
+      "Mazda3 Sedan"
+    ]
+  },
+  {
+    "query": "2012 Mazda Axela Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AXELA",
+      "Mazda3",
+      "Mazda3 Sedan"
+    ]
+  },
+  {
+    "query": "2013 Mazda Axela Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AXELA",
+      "Mazda3",
+      "Mazda3 Sedan"
+    ]
+  },
+  {
+    "query": "2019 Mazda Axela Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AXELA",
+      "Mazda3",
+      "Mazda3 Sedan"
+    ]
+  },
+  {
+    "query": "2002 Mazda Atenza Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATENZA",
+      "Mazda6",
+      "6 Sport Wagon"
+    ]
+  },
+  {
+    "query": "2003 Mazda Atenza Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATENZA",
+      "Mazda6",
+      "6 Sport Wagon"
+    ]
+  },
+  {
+    "query": "2004 Mazda Atenza Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATENZA",
+      "Mazda6",
+      "6 Sport Wagon"
+    ]
+  },
+  {
+    "query": "2005 Mazda Atenza Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATENZA",
+      "Mazda6",
+      "6 Sport Wagon"
+    ]
+  },
+  {
+    "query": "2006 Mazda Atenza Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATENZA",
+      "Mazda6",
+      "6 Sport Wagon"
+    ]
+  },
+  {
+    "query": "2007 Mazda Atenza Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATENZA",
+      "Mazda6",
+      "6 Sport Wagon"
+    ]
+  },
+  {
+    "query": "2008 Mazda Atenza Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATENZA",
+      "Mazda6",
+      "6 Sport Wagon"
+    ]
+  },
+  {
+    "query": "2009 Mazda Atenza Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATENZA",
+      "Mazda6",
+      "6 Sport Wagon"
+    ]
+  },
+  {
+    "query": "2010 Mazda Atenza Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATENZA",
+      "Mazda6",
+      "6 Sport Wagon"
+    ]
+  },
+  {
+    "query": "2011 Mazda Atenza Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATENZA",
+      "Mazda6",
+      "6 Sport Wagon"
+    ]
+  },
+  {
+    "query": "2012 Mazda Atenza Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATENZA",
+      "Mazda6",
+      "6 Sport Wagon"
+    ]
+  },
+  {
+    "query": "1994 Mazda AZ-Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "FLAIR",
+      "Flair Wagon",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "1995 Mazda AZ-Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "FLAIR",
+      "Flair Wagon",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "1996 Mazda AZ-Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "FLAIR",
+      "Flair Wagon",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "1997 Mazda AZ-Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "FLAIR",
+      "Flair Wagon",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "1998 Mazda AZ-Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "FLAIR",
+      "Flair Wagon",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "1999 Mazda AZ-Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "FLAIR",
+      "Flair Wagon",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "2000 Mazda AZ-Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "FLAIR",
+      "Flair Wagon",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "2001 Mazda AZ-Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "FLAIR",
+      "Flair Wagon",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "2002 Mazda AZ-Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "FLAIR",
+      "Flair Wagon",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "2003 Mazda AZ-Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "FLAIR",
+      "Flair Wagon",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "2004 Mazda AZ-Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "FLAIR",
+      "Flair Wagon",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "2005 Mazda AZ-Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "FLAIR",
+      "Flair Wagon",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "2006 Mazda AZ-Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "FLAIR",
+      "Flair Wagon",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "2007 Mazda AZ-Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "FLAIR",
+      "Flair Wagon",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "2008 Mazda AZ-Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "FLAIR",
+      "Flair Wagon",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "2009 Mazda AZ-Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "FLAIR",
+      "Flair Wagon",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "2010 Mazda AZ-Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "FLAIR",
+      "Flair Wagon",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "2011 Mazda AZ-Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "FLAIR",
+      "Flair Wagon",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "2012 Mazda AZ-Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "FLAIR",
+      "Flair Wagon",
+      "Scrum Wagon"
+    ]
+  },
+  {
+    "query": "1999 Mazda Laputa",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "AZ-Wagon"
+    ]
+  },
+  {
+    "query": "2000 Mazda Laputa",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "AZ-Wagon"
+    ]
+  },
+  {
+    "query": "2001 Mazda Laputa",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "AZ-Wagon"
+    ]
+  },
+  {
+    "query": "2002 Mazda Laputa",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "AZ-Wagon"
+    ]
+  },
+  {
+    "query": "2003 Mazda Laputa",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "AZ-Wagon"
+    ]
+  },
+  {
+    "query": "2004 Mazda Laputa",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "AZ-Wagon"
+    ]
+  },
+  {
+    "query": "2005 Mazda Laputa",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "AZ-Wagon"
+    ]
+  },
+  {
+    "query": "2006 Mazda Laputa",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "AZ-Wagon"
+    ]
+  },
+  {
+    "query": "2002 Mazda Spiano",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "Laputa"
+    ]
+  },
+  {
+    "query": "2003 Mazda Spiano",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "Laputa"
+    ]
+  },
+  {
+    "query": "2004 Mazda Spiano",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "Laputa"
+    ]
+  },
+  {
+    "query": "2005 Mazda Spiano",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "Laputa"
+    ]
+  },
+  {
+    "query": "2006 Mazda Spiano",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "Laputa"
+    ]
+  },
+  {
+    "query": "2007 Mazda Spiano",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "Laputa"
+    ]
+  },
+  {
+    "query": "2008 Mazda Spiano",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CAROL",
+      "Laputa"
+    ]
+  },
+  {
+    "query": "2012 Renault Scala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pulse",
+      "FLUENCE"
+    ]
+  },
+  {
+    "query": "2013 Renault Scala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pulse",
+      "FLUENCE"
+    ]
+  },
+  {
+    "query": "2014 Renault Scala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pulse",
+      "FLUENCE"
+    ]
+  },
+  {
+    "query": "2015 Renault Scala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pulse",
+      "FLUENCE"
+    ]
+  },
+  {
+    "query": "2016 Renault Scala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pulse",
+      "FLUENCE"
+    ]
+  },
+  {
+    "query": "2017 Renault Scala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pulse",
+      "FLUENCE"
+    ]
+  },
+  {
+    "query": "2012 Renault Pulse",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Scala",
+      "KWID"
+    ]
+  },
+  {
+    "query": "2013 Renault Pulse",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Scala",
+      "KWID"
+    ]
+  },
+  {
+    "query": "2014 Renault Pulse",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Scala",
+      "KWID"
+    ]
+  },
+  {
+    "query": "2015 Renault Pulse",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Scala",
+      "KWID"
+    ]
+  },
+  {
+    "query": "2016 Renault Pulse",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Scala",
+      "KWID"
+    ]
+  },
+  {
+    "query": "2017 Renault Pulse",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Scala",
+      "KWID"
+    ]
+  },
+  {
+    "query": "2015 Renault Lodgy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Triber",
+      "LODGY STEPWAY"
+    ]
+  },
+  {
+    "query": "2016 Renault Lodgy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Triber",
+      "LODGY STEPWAY"
+    ]
+  },
+  {
+    "query": "2017 Renault Lodgy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Triber",
+      "LODGY STEPWAY"
+    ]
+  },
+  {
+    "query": "2018 Renault Lodgy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Triber",
+      "LODGY STEPWAY"
+    ]
+  },
+  {
+    "query": "2019 Renault Lodgy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Triber",
+      "LODGY STEPWAY"
+    ]
+  },
+  {
+    "query": "2015 Renault Kwid",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-KWID",
+      "Pulse",
+      "KIGER"
+    ]
+  },
+  {
+    "query": "2016 Renault Kwid",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-KWID",
+      "Pulse",
+      "KIGER"
+    ]
+  },
+  {
+    "query": "2019 Renault Triber",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lodgy",
+      "KIGER"
+    ]
+  },
+  {
+    "query": "2020 Renault Triber",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lodgy",
+      "KIGER"
+    ]
+  },
+  {
+    "query": "2021 Renault Triber",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lodgy",
+      "KIGER"
+    ]
+  },
+  {
+    "query": "2021 Renault Kiger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Triber",
+      "KWID",
+      "DUSTER"
+    ]
+  },
+  {
+    "query": "2022 Renault Triber",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lodgy",
+      "KIGER"
+    ]
+  },
+  {
+    "query": "2023 Renault Triber",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lodgy",
+      "KIGER"
+    ]
+  },
+  {
+    "query": "2024 Renault Triber",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lodgy",
+      "KIGER"
+    ]
+  },
+  {
+    "query": "2022 Renault Kiger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Triber",
+      "KWID",
+      "DUSTER"
+    ]
+  },
+  {
+    "query": "2023 Renault Kiger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Triber",
+      "KWID",
+      "DUSTER"
+    ]
+  },
+  {
+    "query": "2024 Renault Kiger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Triber",
+      "KWID",
+      "DUSTER"
+    ]
+  },
+  {
+    "query": "2025 Renault Kiger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Triber",
+      "KWID",
+      "DUSTER"
+    ]
+  },
+  {
+    "query": "2026 Renault Kiger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Triber",
+      "KWID",
+      "DUSTER"
+    ]
+  },
+  {
+    "query": "2010 Subaru Impreza XV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impreza",
+      "IMPREZA",
+      "XV"
+    ]
+  },
+  {
+    "query": "2011 Subaru Impreza XV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impreza",
+      "IMPREZA",
+      "XV"
+    ]
+  },
+  {
+    "query": "2010 Subaru Impreza XV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impreza",
+      "IMPREZA",
+      "XV"
+    ]
+  },
+  {
+    "query": "2011 Subaru Impreza XV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impreza",
+      "IMPREZA",
+      "XV"
+    ]
   }
 ]
