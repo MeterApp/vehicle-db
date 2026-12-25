@@ -27277,5 +27277,740 @@
       "KOLEOS",
       "ARKANA"
     ]
+  },
+  {
+    "query": "1986 Mazda B2000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2200",
+      "B2600",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1987 Mazda B2000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2200",
+      "B2600",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1987 Mazda B2200",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2600",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1993 Mazda B2200",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2600",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1987 Mazda B2600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2200",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1989 Mazda B2600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2200",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1994 Mazda B2300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2500",
+      "B3000",
+      "B4000",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1997 Mazda B2300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2500",
+      "B3000",
+      "B4000",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "2001 Mazda B2300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2500",
+      "B3000",
+      "B4000",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "2009 Mazda B2300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2500",
+      "B3000",
+      "B4000",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1998 Mazda B2500",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2300",
+      "B3000",
+      "B4000",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "2000 Mazda B2500",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2300",
+      "B3000",
+      "B4000",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "2001 Mazda B2500",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2300",
+      "B3000",
+      "B4000",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1994 Mazda B3000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2300",
+      "B2500",
+      "B4000",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1998 Mazda B3000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2300",
+      "B2500",
+      "B4000",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1999 Mazda B3000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2300",
+      "B2500",
+      "B4000",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "2000 Mazda B3000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2300",
+      "B2500",
+      "B4000",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "2001 Mazda B3000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2300",
+      "B2500",
+      "B4000",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "2002 Mazda B3000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2300",
+      "B2500",
+      "B4000",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "2003 Mazda B3000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2300",
+      "B2500",
+      "B4000",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "2008 Mazda B3000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2300",
+      "B2500",
+      "B4000",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1994 Mazda B4000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2300",
+      "B2500",
+      "B3000",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "2000 Mazda B4000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2300",
+      "B2500",
+      "B3000",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "2009 Mazda B4000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2300",
+      "B2500",
+      "B3000",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1997 Acura 1.6EL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ILX",
+      "TSX",
+      "RSX",
+      "Integra",
+      "TL",
+      "CL"
+    ]
+  },
+  {
+    "query": "2000 Acura 1.6EL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ILX",
+      "TSX",
+      "RSX",
+      "Integra",
+      "TL",
+      "CL"
+    ]
+  },
+  {
+    "query": "2001 Acura 1.7EL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ILX",
+      "TSX",
+      "RSX",
+      "Integra",
+      "TL",
+      "CL"
+    ]
+  },
+  {
+    "query": "2005 Acura 1.7EL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ILX",
+      "TSX",
+      "RSX",
+      "Integra",
+      "TL",
+      "CL"
+    ]
+  },
+  {
+    "query": "2006 Acura CSX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ILX",
+      "TSX",
+      "RSX",
+      "Integra",
+      "TL",
+      "CL"
+    ]
+  },
+  {
+    "query": "2007 Acura CSX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ILX",
+      "TSX",
+      "RSX",
+      "Integra",
+      "TL",
+      "CL"
+    ]
+  },
+  {
+    "query": "2008 Acura CSX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ILX",
+      "TSX",
+      "RSX",
+      "Integra",
+      "TL",
+      "CL"
+    ]
+  },
+  {
+    "query": "2009 Acura CSX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ILX",
+      "TSX",
+      "RSX",
+      "Integra",
+      "TL",
+      "CL"
+    ]
+  },
+  {
+    "query": "2010 Acura CSX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ILX",
+      "TSX",
+      "RSX",
+      "Integra",
+      "TL",
+      "CL"
+    ]
+  },
+  {
+    "query": "2011 Acura CSX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ILX",
+      "TSX",
+      "RSX",
+      "Integra",
+      "TL",
+      "CL"
+    ]
+  },
+  {
+    "query": "1981 Volkswagen Santana",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PASSAT",
+      "QUANTUM"
+    ]
+  },
+  {
+    "query": "1983 Volkswagen Santana",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PASSAT",
+      "QUANTUM"
+    ]
+  },
+  {
+    "query": "1982 Volkswagen Santana",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PASSAT",
+      "QUANTUM"
+    ]
+  },
+  {
+    "query": "1983 Volkswagen Santana",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PASSAT",
+      "QUANTUM"
+    ]
+  },
+  {
+    "query": "1985 Volkswagen Santana",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PASSAT",
+      "QUANTUM"
+    ]
+  },
+  {
+    "query": "2006 Holden Barina Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BARINA",
+      "Barina Spark",
+      "CRUZE"
+    ]
+  },
+  {
+    "query": "2009 Holden Barina Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BARINA",
+      "Barina Spark",
+      "CRUZE"
+    ]
+  },
+  {
+    "query": "2012 Holden Barina Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BARINA",
+      "Barina Spark",
+      "CRUZE"
+    ]
+  },
+  {
+    "query": "2016 Holden Barina Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BARINA",
+      "Barina Spark",
+      "CRUZE"
+    ]
+  },
+  {
+    "query": "2000 Holden Ute",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMMODORE",
+      "COLORADO",
+      "CREWMAN",
+      "ONE TONNER"
+    ]
+  },
+  {
+    "query": "2006 Holden Ute",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMMODORE",
+      "COLORADO",
+      "CREWMAN",
+      "ONE TONNER"
+    ]
+  },
+  {
+    "query": "2010 Holden Ute",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMMODORE",
+      "COLORADO",
+      "CREWMAN",
+      "ONE TONNER"
+    ]
+  },
+  {
+    "query": "2013 Holden Ute",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMMODORE",
+      "COLORADO",
+      "CREWMAN",
+      "ONE TONNER"
+    ]
+  },
+  {
+    "query": "2014 Holden Ute",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMMODORE",
+      "COLORADO",
+      "CREWMAN",
+      "ONE TONNER"
+    ]
+  },
+  {
+    "query": "2017 Holden Ute",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMMODORE",
+      "COLORADO",
+      "CREWMAN",
+      "ONE TONNER"
+    ]
   }
 ]

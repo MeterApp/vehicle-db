@@ -183,6 +183,45 @@
       ],
       "reason": "Between two generations in Japan: Carsensor's model catalogue dates one to December 1998 and the next from February 2000.",
       "url": "https://www.carsensor.net/catalog/daihatsu/hijet_deck_van/"
+    },
+    {
+      "make": "MAZDA",
+      "model": "B2300",
+      "years": [
+        1998,
+        1999,
+        2000
+      ],
+      "reason": "The four-cylinder B-Series was the B2500 in these model years: FuelEconomy.gov lists B2300 to 1997 and from 2001, and B2500 (2000: '2500') from 1998 to 2001.",
+      "url": "https://web.archive.org/web/20261129155802id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip"
+    },
+    {
+      "make": "MAZDA",
+      "model": "B3000",
+      "years": [
+        2009
+      ],
+      "reason": "FuelEconomy.gov's last B3000 is model year 2008; its 2009 Mazda pickups are the B2300 and B4000. The 2010 row is a New Zealand registration year.",
+      "url": "https://web.archive.org/web/20261129155802id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip"
+    },
+    {
+      "make": "MAZDA",
+      "model": "B2000",
+      "years": [
+        1988,
+        1989
+      ],
+      "reason": "FuelEconomy.gov's last U.S. B2000 is model year 1987; its 1988 and 1989 Mazda pickups are the B2200 and B2600. The 1990 row is a New Zealand registration year.",
+      "url": "https://web.archive.org/web/20261129155802id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip"
+    },
+    {
+      "make": "MAZDA",
+      "model": "B2500",
+      "years": [
+        2002
+      ],
+      "reason": "FuelEconomy.gov's last U.S. B2500 is model year 2001; the 2002 four-cylinder truck is the B2300. The 2003 row is an Australian and New Zealand year.",
+      "url": "https://web.archive.org/web/20261129155802id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip"
     }
   ]
 }

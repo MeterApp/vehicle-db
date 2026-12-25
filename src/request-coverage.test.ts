@@ -439,6 +439,22 @@ test("Tacoma and Tundra cabs, the Egea Cross bodies and Renault Korea's cars kee
   expect(years("RENAULT", "Filante")).toEqual([2026]);
 });
 
+test("Mazda's U.S. B-Series, Acura's Canadian sedans, the European Santana and Holden's Ute and Barina Sedan keep to their dated years", () => {
+  const years = (make: string, model: string) =>
+    getAvailableYears().filter(year => getModels({ year }).some(r => r.makeName.toUpperCase() === make && r.modelName.toUpperCase() === model.toUpperCase())).sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("MAZDA", "B2300")).toEqual([...run(1994, 1997), ...run(2001, 2009)]);
+  // 2010 is a New Zealand registration year of an earlier release; EPA names no U.S. B3000 after 2008.
+  expect(years("MAZDA", "B3000")).toEqual([...run(1994, 2008), 2010]);
+  expect(years("MAZDA", "B4000")).toEqual(run(1994, 2009));
+  expect(years("ACURA", "1.6EL")).toEqual(run(1997, 2000));
+  expect(years("ACURA", "1.7EL")).toEqual(run(2001, 2005));
+  expect(years("ACURA", "CSX")).toEqual(run(2006, 2011));
+  expect(years("VOLKSWAGEN", "Santana").slice(0, 4)).toEqual(run(1981, 1984));
+  expect(years("HOLDEN", "Barina Sedan")).toEqual(run(2006, 2016));
+  expect(years("HOLDEN", "Ute")).toEqual(run(2000, 2017));
+});
+
 test("dated Renault Türkiye pages add the Symbol 2013-2020 under the existing Symbol model", () => {
   const before = searchVehicles("2012 Renault Symbol", { fuzzy: false }).find(r => r.kind === "model");
   for (const year of [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021]) {
