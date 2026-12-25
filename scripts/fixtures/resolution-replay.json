@@ -33042,5 +33042,452 @@
       "Sei3",
       "J3"
     ]
+  },
+  {
+    "query": "2022 HONDA e:NP1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e:NP2",
+      "e:NS1",
+      "e:NS2",
+      "E:NY1",
+      "P7"
+    ]
+  },
+  {
+    "query": "2023 HONDA e:NP1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e:NP2",
+      "e:NS1",
+      "e:NS2",
+      "E:NY1",
+      "P7"
+    ]
+  },
+  {
+    "query": "2024 HONDA e:NP1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e:NP2",
+      "e:NS1",
+      "e:NS2",
+      "E:NY1",
+      "P7"
+    ]
+  },
+  {
+    "query": "2025 HONDA e:NP1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e:NP2",
+      "e:NS1",
+      "e:NS2",
+      "E:NY1",
+      "P7"
+    ]
+  },
+  {
+    "query": "2024 HONDA e:NP2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e:NP1",
+      "e:NS1",
+      "e:NS2",
+      "E:NY1",
+      "P7"
+    ]
+  },
+  {
+    "query": "2025 HONDA e:NP2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e:NP1",
+      "e:NS1",
+      "e:NS2",
+      "E:NY1",
+      "P7"
+    ]
+  },
+  {
+    "query": "2026 HONDA e:NP2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e:NP1",
+      "e:NS1",
+      "e:NS2",
+      "E:NY1",
+      "P7"
+    ]
+  },
+  {
+    "query": "2022 HONDA e:NS1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e:NS2",
+      "e:NP1",
+      "e:NP2",
+      "E:NY1",
+      "S7"
+    ]
+  },
+  {
+    "query": "2023 HONDA e:NS1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e:NS2",
+      "e:NP1",
+      "e:NP2",
+      "E:NY1",
+      "S7"
+    ]
+  },
+  {
+    "query": "2024 HONDA e:NS1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e:NS2",
+      "e:NP1",
+      "e:NP2",
+      "E:NY1",
+      "S7"
+    ]
+  },
+  {
+    "query": "2025 HONDA e:NS1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e:NS2",
+      "e:NP1",
+      "e:NP2",
+      "E:NY1",
+      "S7"
+    ]
+  },
+  {
+    "query": "2024 HONDA e:NS2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e:NS1",
+      "e:NP1",
+      "e:NP2",
+      "E:NY1",
+      "S7"
+    ]
+  },
+  {
+    "query": "2025 HONDA e:NS2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e:NS1",
+      "e:NP1",
+      "e:NP2",
+      "E:NY1",
+      "S7"
+    ]
+  },
+  {
+    "query": "2026 HONDA e:NS2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e:NS1",
+      "e:NP1",
+      "e:NP2",
+      "E:NY1",
+      "S7"
+    ]
+  },
+  {
+    "query": "2025 HONDA P7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e:NP1",
+      "e:NP2",
+      "S7"
+    ]
+  },
+  {
+    "query": "2013 TOYOTA Agya",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AQUA",
+      "AYGO",
+      "WIGO",
+      "Ayla"
+    ]
+  },
+  {
+    "query": "2014 TOYOTA Agya",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AQUA",
+      "AYGO",
+      "WIGO",
+      "Ayla"
+    ]
+  },
+  {
+    "query": "2015 TOYOTA Agya",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AQUA",
+      "AYGO",
+      "WIGO",
+      "Ayla"
+    ]
+  },
+  {
+    "query": "2016 TOYOTA Agya",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AQUA",
+      "AYGO",
+      "WIGO",
+      "Ayla"
+    ]
+  },
+  {
+    "query": "2017 TOYOTA Agya",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AQUA",
+      "AYGO",
+      "WIGO",
+      "Ayla"
+    ]
+  },
+  {
+    "query": "2018 TOYOTA Agya",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AQUA",
+      "AYGO",
+      "WIGO",
+      "Ayla"
+    ]
+  },
+  {
+    "query": "2019 TOYOTA Agya",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AQUA",
+      "AYGO",
+      "WIGO",
+      "Ayla"
+    ]
+  },
+  {
+    "query": "2020 TOYOTA Agya",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AQUA",
+      "AYGO",
+      "WIGO",
+      "Ayla"
+    ]
+  },
+  {
+    "query": "2022 TOYOTA Agya",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AQUA",
+      "AYGO",
+      "WIGO",
+      "Ayla"
+    ]
+  },
+  {
+    "query": "2023 TOYOTA Agya",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AQUA",
+      "AYGO",
+      "WIGO",
+      "Ayla"
+    ]
+  },
+  {
+    "query": "2024 TOYOTA Agya",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AQUA",
+      "AYGO",
+      "WIGO",
+      "Ayla"
+    ]
+  },
+  {
+    "query": "2025 TOYOTA Agya",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AQUA",
+      "AYGO",
+      "WIGO",
+      "Ayla"
+    ]
+  },
+  {
+    "query": "2026 TOYOTA Agya",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AQUA",
+      "AYGO",
+      "WIGO",
+      "Ayla"
+    ]
+  },
+  {
+    "query": "2026 ALFA ROMEO 33 Stradale",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "33",
+      "4C",
+      "8C"
+    ]
   }
 ]
