@@ -29933,5 +29933,757 @@
       "IONIQ 5",
       "IONIQ 6"
     ]
+  },
+  {
+    "query": "1984 Dodge Caravan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Caravan",
+      "Ram Van"
+    ]
+  },
+  {
+    "query": "1989 Dodge Caravan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Caravan",
+      "Ram Van"
+    ]
+  },
+  {
+    "query": "1987 Dodge Grand Caravan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Caravan",
+      "Ram Van"
+    ]
+  },
+  {
+    "query": "1989 Dodge Grand Caravan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Caravan"
+    ]
+  },
+  {
+    "query": "1986 Dodge Grand Caravan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Caravan"
+    ]
+  },
+  {
+    "query": "2021 Dodge Durango SRT Hellcat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Durango",
+      "Durango SRT AWD",
+      "Durango R/T"
+    ]
+  },
+  {
+    "query": "2023 Dodge Durango SRT Hellcat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Durango",
+      "Durango SRT AWD",
+      "Durango R/T"
+    ]
+  },
+  {
+    "query": "2024 Dodge Durango SRT Hellcat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Durango",
+      "Durango SRT AWD",
+      "Durango R/T"
+    ]
+  },
+  {
+    "query": "2025 Dodge Durango SRT Hellcat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Durango",
+      "Durango SRT AWD",
+      "Durango R/T"
+    ]
+  },
+  {
+    "query": "2026 Dodge Durango SRT Hellcat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Durango",
+      "Durango SRT AWD",
+      "Durango R/T"
+    ]
+  },
+  {
+    "query": "2022 Dodge Durango SRT Hellcat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Durango",
+      "Durango SRT AWD"
+    ]
+  },
+  {
+    "query": "2021 Dodge Durango",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Durango SRT Hellcat"
+    ]
+  },
+  {
+    "query": "1984 Toyota Pick-Up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cab/Chassis",
+      "T100",
+      "Hilux"
+    ]
+  },
+  {
+    "query": "1989 Toyota Pick-Up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cab/Chassis",
+      "T100",
+      "Hilux"
+    ]
+  },
+  {
+    "query": "1984 Toyota Cab/Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pick-Up",
+      "Hilux"
+    ]
+  },
+  {
+    "query": "1993 Toyota Cab/Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pick-Up",
+      "T100",
+      "Hilux"
+    ]
+  },
+  {
+    "query": "1994 Toyota Cab/Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Pick-Up",
+      "T100"
+    ]
+  },
+  {
+    "query": "1984 Toyota 4Runner",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pick-Up",
+      "Land Cruiser"
+    ]
+  },
+  {
+    "query": "1989 Toyota 4Runner",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pick-Up",
+      "Land Cruiser"
+    ]
+  },
+  {
+    "query": "1984 Toyota Land Cruiser",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "4Runner",
+      "Land Cruiser Prado"
+    ]
+  },
+  {
+    "query": "1989 Toyota Land Cruiser",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "4Runner",
+      "Land Cruiser Prado"
+    ]
+  },
+  {
+    "query": "1984 Toyota Cargo Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Van",
+      "Previa"
+    ]
+  },
+  {
+    "query": "1989 Toyota Cargo Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Van",
+      "Previa"
+    ]
+  },
+  {
+    "query": "1984 Toyota Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cargo Van",
+      "Previa"
+    ]
+  },
+  {
+    "query": "1989 Toyota Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cargo Van",
+      "Previa"
+    ]
+  },
+  {
+    "query": "1984 Toyota Cressida Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cressida"
+    ]
+  },
+  {
+    "query": "1987 Toyota Cressida Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cressida"
+    ]
+  },
+  {
+    "query": "1988 Toyota Cressida Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Cressida"
+    ]
+  },
+  {
+    "query": "1986 Toyota Cressida",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cressida Wagon"
+    ]
+  },
+  {
+    "query": "1984 Toyota Tercel Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tercel"
+    ]
+  },
+  {
+    "query": "1988 Toyota Tercel Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tercel"
+    ]
+  },
+  {
+    "query": "1989 Toyota Tercel Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Tercel"
+    ]
+  },
+  {
+    "query": "1986 Toyota Tercel",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tercel Wagon"
+    ]
+  },
+  {
+    "query": "2014 Roush Performance F-150",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150 Raptor",
+      "Stage 3 F-150"
+    ]
+  },
+  {
+    "query": "2015 Roush Performance F-150",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150 Raptor",
+      "Stage 3 F-150"
+    ]
+  },
+  {
+    "query": "2020 Roush Performance F-150",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150 Raptor",
+      "Stage 3 F-150"
+    ]
+  },
+  {
+    "query": "2014 Roush Performance F-150 Raptor",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150"
+    ]
+  },
+  {
+    "query": "2006 Roush Performance Stage 3 F-150",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150",
+      "Stage 3 F-150 Regular Cab"
+    ]
+  },
+  {
+    "query": "2008 Roush Performance Stage 3 F-150",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150",
+      "Stage 3 F-150 Regular Cab"
+    ]
+  },
+  {
+    "query": "2006 Roush Performance Stage 3 F-150 Super Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Stage 3 F-150 Super Crew",
+      "Stage 3 F-150 Regular Cab"
+    ]
+  },
+  {
+    "query": "2008 Roush Performance Stage 3 F-150 Super Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Stage 3 F-150 Super Crew",
+      "Stage 3 F-150 Regular Cab"
+    ]
+  },
+  {
+    "query": "2006 Roush Performance Stage 3 F-150 Super Crew",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Stage 3 F-150 Super Cab",
+      "Stage 3 F-150 Regular Cab"
+    ]
+  },
+  {
+    "query": "2008 Roush Performance Stage 3 F-150 Super Crew",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Stage 3 F-150 Super Cab",
+      "Stage 3 F-150 Regular Cab"
+    ]
+  },
+  {
+    "query": "2007 Roush Performance Stage 3 F-150 Regular Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Stage 3 F-150",
+      "Stage 3 F-150 Super Cab"
+    ]
+  },
+  {
+    "query": "2008 Roush Performance Stage 3 F-150 Regular Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Stage 3 F-150",
+      "Stage 3 F-150 Super Cab"
+    ]
+  },
+  {
+    "query": "2001 Roush Performance Stage 3 Mustang",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang"
+    ]
+  },
+  {
+    "query": "2004 Roush Performance Stage 3 Mustang",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang"
+    ]
+  },
+  {
+    "query": "2006 Roush Performance Stage 3 Mustang",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang"
+    ]
+  },
+  {
+    "query": "2015 Roush Performance Stage 3 Mustang",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang"
+    ]
+  },
+  {
+    "query": "2017 Roush Performance Stage 3 Mustang",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang"
+    ]
+  },
+  {
+    "query": "2019 Roush Performance Stage 3 Mustang",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang"
+    ]
+  },
+  {
+    "query": "2020 Roush Performance Stage 3 Mustang",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang"
+    ]
+  },
+  {
+    "query": "2005 Roush Performance Stage 3 Mustang",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Mustang"
+    ]
+  },
+  {
+    "query": "2018 Roush Performance Stage 3 Mustang",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Mustang"
+    ]
+  },
+  {
+    "query": "2021 Roush Performance Mustang",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Stage 3 Mustang"
+    ]
+  },
+  {
+    "query": "2015 Ford F-150",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Stage 3 F-150"
+    ]
+  },
+  {
+    "query": "2022 Bugatti Centodieci",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chiron",
+      "EB110",
+      "Divo"
+    ]
+  },
+  {
+    "query": "2021 Bugatti Centodieci",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Chiron",
+      "EB110",
+      "Divo"
+    ]
+  },
+  {
+    "query": "2020 Bugatti Divo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chiron",
+      "Centodieci"
+    ]
   }
 ]
