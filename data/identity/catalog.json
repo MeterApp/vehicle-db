@@ -211,7 +211,7 @@
       "kind": "line",
       "makeId": 502,
       "vehicleTypeId": 2,
-      "name": "Hurac\u00e1n",
+      "name": "Huracán",
       "names": [
         "Huracan"
       ],
@@ -224,7 +224,7 @@
       "kind": "generation",
       "makeId": 502,
       "vehicleTypeId": 2,
-      "name": "Hurac\u00e1n generation",
+      "name": "Huracán generation",
       "names": [],
       "evidenceIds": [
         "oem:4"
@@ -570,9 +570,27 @@
         "Dzire"
       ],
       "evidenceIds": [
-        "coverage:16"
+        "coverage:16",
+        "cohort:3233934283:dzire:2017:IN",
+        "cohort:3233934283:dzire:2018:IN",
+        "cohort:3233934283:dzire:2019:IN",
+        "cohort:3233934283:dzire:2020:IN",
+        "cohort:3233934283:dzire:2021:IN",
+        "cohort:3233934283:dzire:2022:IN",
+        "cohort:3233934283:dzire:2023:IN",
+        "cohort:3233934283:dzire:2024:IN",
+        "cohort:3233934283:dzire:2025:IN"
       ],
       "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
         2026
       ],
       "markets": [
@@ -590,9 +608,23 @@
         "S-Presso"
       ],
       "evidenceIds": [
-        "coverage:17"
+        "coverage:17",
+        "cohort:3233934283:s-presso:2019:IN",
+        "cohort:3233934283:s-presso:2020:IN",
+        "cohort:3233934283:s-presso:2021:IN",
+        "cohort:3233934283:s-presso:2022:IN",
+        "cohort:3233934283:s-presso:2023:IN",
+        "cohort:3233934283:s-presso:2024:IN",
+        "cohort:3233934283:s-presso:2025:IN"
       ],
       "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
         2026
       ],
       "markets": [
@@ -610,9 +642,17 @@
         "Brezza"
       ],
       "evidenceIds": [
-        "coverage:18"
+        "coverage:18",
+        "cohort:3233934283:brezza:2022:IN",
+        "cohort:3233934283:brezza:2023:IN",
+        "cohort:3233934283:brezza:2024:IN",
+        "cohort:3233934283:brezza:2025:IN"
       ],
       "years": [
+        2022,
+        2023,
+        2024,
+        2025,
         2026
       ],
       "markets": [
@@ -630,9 +670,27 @@
         "Ertiga"
       ],
       "evidenceIds": [
-        "coverage:19"
+        "coverage:19",
+        "cohort:3233934283:ertiga:2017:IN",
+        "cohort:3233934283:ertiga:2018:IN",
+        "cohort:3233934283:ertiga:2019:IN",
+        "cohort:3233934283:ertiga:2020:IN",
+        "cohort:3233934283:ertiga:2021:IN",
+        "cohort:3233934283:ertiga:2022:IN",
+        "cohort:3233934283:ertiga:2023:IN",
+        "cohort:3233934283:ertiga:2024:IN",
+        "cohort:3233934283:ertiga:2025:IN"
       ],
       "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
         2026
       ],
       "markets": [
@@ -650,9 +708,23 @@
         "XL6"
       ],
       "evidenceIds": [
-        "coverage:20"
+        "coverage:20",
+        "cohort:3233934283:xl6:2019:IN",
+        "cohort:3233934283:xl6:2020:IN",
+        "cohort:3233934283:xl6:2021:IN",
+        "cohort:3233934283:xl6:2022:IN",
+        "cohort:3233934283:xl6:2023:IN",
+        "cohort:3233934283:xl6:2024:IN",
+        "cohort:3233934283:xl6:2025:IN"
       ],
       "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
         2026
       ],
       "markets": [
@@ -2438,7 +2510,7 @@
       "parentId": "lexus:lx570:third:suv",
       "specification": {
         "trim": "Peak Special Edition",
-        "rawText": "LX 570 \u5dc5\u5cf0\u7279\u522b\u7248"
+        "rawText": "LX 570 巅峰特别版"
       },
       "bodyStyle": "suv"
     },
@@ -2652,9 +2724,17 @@
         "Alto K10"
       ],
       "evidenceIds": [
-        "cohort:3233934283:alto-k10:2026:IN"
+        "cohort:3233934283:alto-k10:2026:IN",
+        "cohort:3233934283:alto-k10:2022:IN",
+        "cohort:3233934283:alto-k10:2023:IN",
+        "cohort:3233934283:alto-k10:2024:IN",
+        "cohort:3233934283:alto-k10:2025:IN"
       ],
       "years": [
+        2022,
+        2023,
+        2024,
+        2025,
         2026
       ],
       "markets": [
@@ -2672,9 +2752,25 @@
         "Ciaz"
       ],
       "evidenceIds": [
-        "cohort:3233934283:ciaz:2025:IN"
+        "cohort:3233934283:ciaz:2025:IN",
+        "cohort:3233934283:ciaz:2017:IN",
+        "cohort:3233934283:ciaz:2018:IN",
+        "cohort:3233934283:ciaz:2019:IN",
+        "cohort:3233934283:ciaz:2020:IN",
+        "cohort:3233934283:ciaz:2021:IN",
+        "cohort:3233934283:ciaz:2022:IN",
+        "cohort:3233934283:ciaz:2023:IN",
+        "cohort:3233934283:ciaz:2024:IN"
       ],
       "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
         2025
       ],
       "markets": [
@@ -36953,6 +37049,486 @@
       "evidenceIds": [
         "suzuki:lapin-name:jp"
       ]
+    },
+    {
+      "identityId": "catalog:3233934283:dzire",
+      "year": 2017,
+      "makeId": 3233934283,
+      "modelId": 2021639177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:dzire:2017:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:dzire",
+      "year": 2018,
+      "makeId": 3233934283,
+      "modelId": 2021639177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:dzire:2018:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:dzire",
+      "year": 2019,
+      "makeId": 3233934283,
+      "modelId": 2021639177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:dzire:2019:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:dzire",
+      "year": 2020,
+      "makeId": 3233934283,
+      "modelId": 2021639177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:dzire:2020:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:dzire",
+      "year": 2021,
+      "makeId": 3233934283,
+      "modelId": 2021639177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:dzire:2021:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:dzire",
+      "year": 2022,
+      "makeId": 3233934283,
+      "modelId": 2021639177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:dzire:2022:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:dzire",
+      "year": 2023,
+      "makeId": 3233934283,
+      "modelId": 2021639177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:dzire:2023:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:dzire",
+      "year": 2024,
+      "makeId": 3233934283,
+      "modelId": 2021639177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:dzire:2024:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:dzire",
+      "year": 2025,
+      "makeId": 3233934283,
+      "modelId": 2021639177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:dzire:2025:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:s-presso",
+      "year": 2019,
+      "makeId": 3233934283,
+      "modelId": 1194879807,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:s-presso:2019:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:s-presso",
+      "year": 2020,
+      "makeId": 3233934283,
+      "modelId": 1194879807,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:s-presso:2020:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:s-presso",
+      "year": 2021,
+      "makeId": 3233934283,
+      "modelId": 1194879807,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:s-presso:2021:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:s-presso",
+      "year": 2022,
+      "makeId": 3233934283,
+      "modelId": 1194879807,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:s-presso:2022:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:s-presso",
+      "year": 2023,
+      "makeId": 3233934283,
+      "modelId": 1194879807,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:s-presso:2023:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:s-presso",
+      "year": 2024,
+      "makeId": 3233934283,
+      "modelId": 1194879807,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:s-presso:2024:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:s-presso",
+      "year": 2025,
+      "makeId": 3233934283,
+      "modelId": 1194879807,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:s-presso:2025:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:brezza",
+      "year": 2022,
+      "makeId": 3233934283,
+      "modelId": 3546204113,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:brezza:2022:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:brezza",
+      "year": 2023,
+      "makeId": 3233934283,
+      "modelId": 3546204113,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:brezza:2023:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:brezza",
+      "year": 2024,
+      "makeId": 3233934283,
+      "modelId": 3546204113,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:brezza:2024:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:brezza",
+      "year": 2025,
+      "makeId": 3233934283,
+      "modelId": 3546204113,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:brezza:2025:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:ertiga",
+      "year": 2017,
+      "makeId": 3233934283,
+      "modelId": 1035954311,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:ertiga:2017:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:ertiga",
+      "year": 2018,
+      "makeId": 3233934283,
+      "modelId": 1035954311,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:ertiga:2018:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:ertiga",
+      "year": 2019,
+      "makeId": 3233934283,
+      "modelId": 1035954311,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:ertiga:2019:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:ertiga",
+      "year": 2020,
+      "makeId": 3233934283,
+      "modelId": 1035954311,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:ertiga:2020:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:ertiga",
+      "year": 2021,
+      "makeId": 3233934283,
+      "modelId": 1035954311,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:ertiga:2021:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:ertiga",
+      "year": 2022,
+      "makeId": 3233934283,
+      "modelId": 1035954311,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:ertiga:2022:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:ertiga",
+      "year": 2023,
+      "makeId": 3233934283,
+      "modelId": 1035954311,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:ertiga:2023:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:ertiga",
+      "year": 2024,
+      "makeId": 3233934283,
+      "modelId": 1035954311,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:ertiga:2024:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:ertiga",
+      "year": 2025,
+      "makeId": 3233934283,
+      "modelId": 1035954311,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:ertiga:2025:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:xl6",
+      "year": 2019,
+      "makeId": 3233934283,
+      "modelId": 3945721295,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:xl6:2019:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:xl6",
+      "year": 2020,
+      "makeId": 3233934283,
+      "modelId": 3945721295,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:xl6:2020:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:xl6",
+      "year": 2021,
+      "makeId": 3233934283,
+      "modelId": 3945721295,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:xl6:2021:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:xl6",
+      "year": 2022,
+      "makeId": 3233934283,
+      "modelId": 3945721295,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:xl6:2022:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:xl6",
+      "year": 2023,
+      "makeId": 3233934283,
+      "modelId": 3945721295,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:xl6:2023:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:xl6",
+      "year": 2024,
+      "makeId": 3233934283,
+      "modelId": 3945721295,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:xl6:2024:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:xl6",
+      "year": 2025,
+      "makeId": 3233934283,
+      "modelId": 3945721295,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:xl6:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:alto-k10:catalog-year:IN",
+      "year": 2022,
+      "makeId": 3233934283,
+      "modelId": 2940401595,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:alto-k10:2022:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:alto-k10:catalog-year:IN",
+      "year": 2023,
+      "makeId": 3233934283,
+      "modelId": 2940401595,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:alto-k10:2023:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:alto-k10:catalog-year:IN",
+      "year": 2024,
+      "makeId": 3233934283,
+      "modelId": 2940401595,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:alto-k10:2024:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:alto-k10:catalog-year:IN",
+      "year": 2025,
+      "makeId": 3233934283,
+      "modelId": 2940401595,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:alto-k10:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:ciaz:catalog-year:IN",
+      "year": 2017,
+      "makeId": 3233934283,
+      "modelId": 2910038416,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:ciaz:2017:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:ciaz:catalog-year:IN",
+      "year": 2018,
+      "makeId": 3233934283,
+      "modelId": 2910038416,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:ciaz:2018:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:ciaz:catalog-year:IN",
+      "year": 2019,
+      "makeId": 3233934283,
+      "modelId": 2910038416,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:ciaz:2019:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:ciaz:catalog-year:IN",
+      "year": 2020,
+      "makeId": 3233934283,
+      "modelId": 2910038416,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:ciaz:2020:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:ciaz:catalog-year:IN",
+      "year": 2021,
+      "makeId": 3233934283,
+      "modelId": 2910038416,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:ciaz:2021:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:ciaz:catalog-year:IN",
+      "year": 2022,
+      "makeId": 3233934283,
+      "modelId": 2910038416,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:ciaz:2022:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:ciaz:catalog-year:IN",
+      "year": 2023,
+      "makeId": 3233934283,
+      "modelId": 2910038416,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:ciaz:2023:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:ciaz:catalog-year:IN",
+      "year": 2024,
+      "makeId": 3233934283,
+      "modelId": 2910038416,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:ciaz:2024:IN"
+      ]
     }
   ],
   "evidence": [
@@ -37696,7 +38272,7 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://www.lexus.com.cn/node/3625",
       "retrievedAt": "2026-10-13",
-      "note": "Lexus China explicitly identifies 2019\u6b3e LX570 \u5dc5\u5cf0\u7279\u522b\u7248 (translated Peak Special Edition), reusing 2018 special edition spindle grille, front/rear bumpers and dark mirrors. Exact China model year; not generic LX570 or a VN official trim."
+      "note": "Lexus China explicitly identifies 2019款 LX570 巅峰特别版 (translated Peak Special Edition), reusing 2018 special edition spindle grille, front/rear bumpers and dark mirrors. Exact China model year; not generic LX570 or a VN official trim."
     },
     {
       "id": "cohort:499:sportage-x-line:2022:VN",
@@ -39950,7 +40526,7 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20241116214013/https://www.media.stellantis.com/em-en/opel/press/new-mokka-from-opel-sister-vauxhall-named-top-gear-s-design-of-the-year",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, R\u00fcsselsheim, 1 December 2021 (Internet Archive capture 2024-11-16): 'The new Mokka from Opel's sister brand Vauxhall' wins Top Gear's Design of the Year. Opel describes the Vauxhall-badged car as 'the Mokka': the Vizor front integrates the LED headlights, the wing signature lights and 'the all-new brand emblem'; 'the new brand logo' is also at the rear with the Mokka lettering across the tailgate. The release is illustrated with the Vauxhall-badged, UK-registered car (the same picture file as the Vauxhall release of 30 November 2021). Quoted designer title: 'Opel/Vauxhall Vice President Design'."
+      "note": "Opel release, Rüsselsheim, 1 December 2021 (Internet Archive capture 2024-11-16): 'The new Mokka from Opel's sister brand Vauxhall' wins Top Gear's Design of the Year. Opel describes the Vauxhall-badged car as 'the Mokka': the Vizor front integrates the LED headlights, the wing signature lights and 'the all-new brand emblem'; 'the new brand logo' is also at the rear with the Mokka lettering across the tailgate. The release is illustrated with the Vauxhall-badged, UK-registered car (the same picture file as the Vauxhall release of 30 November 2021). Quoted designer title: 'Opel/Vauxhall Vice President Design'."
     },
     {
       "id": "oem:vauxhall-mokka-2021",
@@ -39964,14 +40540,14 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20210512111258/https://www.opel.de/fahrzeuge/mokka-modelle/mokka/uebersicht.html",
       "retrievedAt": "2026-11-12",
-      "note": "Opel Deutschland's Mokka model page ('Opel Mokka | Fakten im \u00dcberblick | Opel Deutschland', with configurator and price list), Internet Archive captures 2021-05-12, 2022-05-26, 2023-03-21 and 2024-06-02: the Mokka is offered in Germany in each of those calendar years. Opel's launch campaign for the new Mokka began on 1 March 2021 (Opel release of that date). Calendar years of the dated captures, not factory model years."
+      "note": "Opel Deutschland's Mokka model page ('Opel Mokka | Fakten im Überblick | Opel Deutschland', with configurator and price list), Internet Archive captures 2021-05-12, 2022-05-26, 2023-03-21 and 2024-06-02: the Mokka is offered in Germany in each of those calendar years. Opel's launch campaign for the new Mokka began on 1 March 2021 (Opel release of that date). Calendar years of the dated captures, not factory model years."
     },
     {
       "id": "oem:opel-mokka-2024-facelift",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260710083635/https://www.media.stellantis.com/em-en/opel/press/crisper-more-modern-and-digital-new-opel-mokka-available-from-26-740",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, 23 October 2024 (Internet Archive capture 2026-07-10): the new Opel Mokka, with the new Opel Blitz and a new LED lighting signature, can be ordered from \u20ac26,740 (RRP in Germany). The Mokka launched in 2021 is therefore the car in German showrooms until late 2024; 2024 holds both."
+      "note": "Opel release, 23 October 2024 (Internet Archive capture 2026-07-10): the new Opel Mokka, with the new Opel Blitz and a new LED lighting signature, can be ordered from €26,740 (RRP in Germany). The Mokka launched in 2021 is therefore the car in German showrooms until late 2024; 2024 holds both."
     },
     {
       "id": "oem:vauxhall-mokka-2024-facelift",
@@ -39992,21 +40568,21 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260314140648/https://www.media.stellantis.com/em-en/opel/press/and-the-winners-are-opel-and-vauxhall-collect-numerous-international-awards-in-2023",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, R\u00fcsselsheim, 9 January 2024 (Internet Archive capture 2026-03-14), 'Opel and Vauxhall Collect Numerous International Awards in 2023': Opel counts the awards won in the United Kingdom, where the cars are sold as Vauxhalls, as awards of 'the new Astra' ('Best Car of the Year' from Ireland and the United Kingdom to Portugal) and of 'the new Corsa' ('Best Small Car' in the UK, 'autonis' in Germany), in one list of 'Opel and Vauxhall awards 2023'. Opel treats each as one car under two brands."
+      "note": "Opel release, Rüsselsheim, 9 January 2024 (Internet Archive capture 2026-03-14), 'Opel and Vauxhall Collect Numerous International Awards in 2023': Opel counts the awards won in the United Kingdom, where the cars are sold as Vauxhalls, as awards of 'the new Astra' ('Best Car of the Year' from Ireland and the United Kingdom to Portugal) and of 'the new Corsa' ('Best Small Car' in the UK, 'autonis' in Germany), in one list of 'Opel and Vauxhall awards 2023'. Opel treats each as one car under two brands."
     },
     {
       "id": "oem:opel-vauxhall-corsa-2019-generation",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20250326064930/https://www.media.stellantis.com/em-en/opel/press/first-fully-electric-opel-vauxhall-corsa-will-be-made-in-zaragoza-1632575978",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, R\u00fcsselsheim, 14 February 2018 (Internet Archive capture 2025-03-26): 'the next generation of the Opel/Vauxhall Corsa will be produced exclusively in Zaragoza as of 2019'. Opel names the car of both brands as one model from one plant. The release gives no series code, so none is recorded."
+      "note": "Opel release, Rüsselsheim, 14 February 2018 (Internet Archive capture 2025-03-26): 'the next generation of the Opel/Vauxhall Corsa will be produced exclusively in Zaragoza as of 2019'. Opel names the car of both brands as one model from one plant. The release gives no series code, so none is recorded."
     },
     {
       "id": "oem:opel-corsa-2023-front",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260227022253/https://www.media.stellantis.com/em-en/opel/press/small-car-bestseller-opel-unveils-new-corsa",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, R\u00fcsselsheim, 24 May 2023 (Internet Archive capture 2026-02-27): the new Corsa has the Opel Vizor, which integrates the grille, the LED headlights and the central Opel Blitz in one element, larger optical air inlets in the front bumper, and the Corsa nameplate in the centre of the tailgate; 'coming this year still'. The 2023 changeover year is not dated here."
+      "note": "Opel release, Rüsselsheim, 24 May 2023 (Internet Archive capture 2026-02-27): the new Corsa has the Opel Vizor, which integrates the grille, the LED headlights and the central Opel Blitz in one element, larger optical air inlets in the front bumper, and the Corsa nameplate in the centre of the tailgate; 'coming this year still'. The 2023 changeover year is not dated here."
     },
     {
       "id": "oem:vauxhall-corsa-2023-front",
@@ -40020,14 +40596,14 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20240911123029/https://www.opel.de/fahrzeuge/corsa-modelle/corsa/uebersicht.html",
       "retrievedAt": "2026-11-12",
-      "note": "Opel Deutschland's Corsa model page ('Opel Corsa | Corsa 5-T\u00fcrer im \u00dcberblick | Opel Deutschland', with configurator and price list), Internet Archive capture 2024-09-11: the Corsa is offered in Germany in calendar year 2024."
+      "note": "Opel Deutschland's Corsa model page ('Opel Corsa | Corsa 5-Türer im Überblick | Opel Deutschland', with configurator and price list), Internet Archive capture 2024-09-11: the Corsa is offered in Germany in calendar year 2024."
     },
     {
       "id": "oem:opel-corsa-de-2025",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260616185553/https://www.media.stellantis.com/em-en/opel/press/available-to-order-now-opel-corsa-electric-with-even-more-range",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, 24 March 2025 (Internet Archive capture 2026-06-16): the Corsa Electric with more range can be ordered from \u20ac32,485 (RRP in Germany). The Corsa is on sale in Germany in calendar year 2025."
+      "note": "Opel release, 24 March 2025 (Internet Archive capture 2026-06-16): the Corsa Electric with more range can be ordered from €32,485 (RRP in Germany). The Corsa is on sale in Germany in calendar year 2025."
     },
     {
       "id": "oem:vauxhall-corsa-gb-2024",
@@ -40041,21 +40617,21 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260615134224/https://www.media.stellantis.com/uk-en/vauxhall/press/vauxhall-opens-orders-for-2025-corsa-yes-edition",
       "retrievedAt": "2026-11-12",
-      "note": "Vauxhall release, 5 February 2025 (Internet Archive capture 2026-06-15): orders open for the 2025 Corsa YES Edition, from \u00a318,995. The Corsa is on sale in the United Kingdom in calendar year 2025."
+      "note": "Vauxhall release, 5 February 2025 (Internet Archive capture 2026-06-15): orders open for the 2025 Corsa YES Edition, from £18,995. The Corsa is on sale in the United Kingdom in calendar year 2025."
     },
     {
       "id": "oem:opel-astra-2021-premiere",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260610160241/https://www.media.stellantis.com/em-en/opel/press/new-opel-astra-makes-world-premiere-in-russelsheim",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, R\u00fcsselsheim, 1 September 2021 (Internet Archive capture 2026-06-10): world premiere of 'the all-new sixth generation of the Astra', designed, developed and produced in R\u00fcsselsheim; order books open in October 2021. Opel counts this car as its sixth Astra generation; Vauxhall counts the same car as its eighth."
+      "note": "Opel release, Rüsselsheim, 1 September 2021 (Internet Archive capture 2026-06-10): world premiere of 'the all-new sixth generation of the Astra', designed, developed and produced in Rüsselsheim; order books open in October 2021. Opel counts this car as its sixth Astra generation; Vauxhall counts the same car as its eighth."
     },
     {
       "id": "oem:opel-astra-de-2021-orders",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260606120102/https://www.media.stellantis.com/em-en/opel/press/available-to-order-now-new-opel-astra-from-22-465-in-germany",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, 13 October 2021 (Internet Archive capture 2026-06-06): the new Astra can be ordered from \u20ac22,465 (RRP in Germany). Orders in late 2021 are not counted as a year on sale here; the first year dated is 2022."
+      "note": "Opel release, 13 October 2021 (Internet Archive capture 2026-06-06): the new Astra can be ordered from €22,465 (RRP in Germany). Orders in late 2021 are not counted as a year on sale here; the first year dated is 2022."
     },
     {
       "id": "oem:vauxhall-astra-2021-reveal",
@@ -40125,7 +40701,7 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://global.toyota/jp/newsroom/lexus/34258837.html",
       "retrievedAt": "2026-11-13",
-      "note": "Toyota/Lexus Japan release, 5 November 2020: the new IS goes on sale as a minor change (\u30de\u30a4\u30ca\u30fc\u30c1\u30a7\u30f3\u30b8) of the compact rear-drive sedan, so the 2020 restyle (US model year 2021) stays within the third generation. The F SPORT has an exclusive F mesh spindle grille, rear spoiler, rear bumper lower garnish and staggered 19-inch wheels."
+      "note": "Toyota/Lexus Japan release, 5 November 2020: the new IS goes on sale as a minor change (マイナーチェンジ) of the compact rear-drive sedan, so the 2020 restyle (US model year 2021) stays within the third generation. The F SPORT has an exclusive F mesh spindle grille, rear spoiler, rear bumper lower garnish and staggered 19-inch wheels."
     },
     {
       "id": "oem:lexus-is-fsport-2021-us",
@@ -40160,21 +40736,21 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20151220090836/http://www.ford.com.br:80/carros/ka-mais/compare-as-versoes",
       "retrievedAt": "2026-11-23",
-      "note": "Official Ford Brasil KA+ 'Compare as Vers\u00f5es' page captured 2015-12-20, headed 'Explore o Ford KA+ 2016'. Ford Brasil's KA+ is a four-door sedan (the KA+ technical specifications page captured 2015-09-09 lists a 4,254 mm length and a 445 L boot), not the European five-door Ka+ hatch. Model year 2016."
+      "note": "Official Ford Brasil KA+ 'Compare as Versões' page captured 2015-12-20, headed 'Explore o Ford KA+ 2016'. Ford Brasil's KA+ is a four-door sedan (the KA+ technical specifications page captured 2015-09-09 lists a 4,254 mm length and a 445 L boot), not the European five-door Ka+ hatch. Model year 2016."
     },
     {
       "id": "ford:ka-sedan-br:2017-01",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20170106102247/http://www.ford.com.br/carros/ka-mais/compare-as-versoes",
       "retrievedAt": "2026-11-23",
-      "note": "Official Ford Brasil page titled 'KA+ Sedan: Compare as Vers\u00f5es' captured 2017-01-06, headed 'Explore o Ka+ Sedan 2017'. Model year 2017, Brazil."
+      "note": "Official Ford Brasil page titled 'KA+ Sedan: Compare as Versões' captured 2017-01-06, headed 'Explore o Ka+ Sedan 2017'. Model year 2017, Brazil."
     },
     {
       "id": "ford:ka-sedan-br:2017-04",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20170424125910/http://www.ford.com.br:80/carros/ka-mais/compare-as-versoes",
       "retrievedAt": "2026-11-23",
-      "note": "Official Ford Brasil page titled 'KA+ Sedan: Compare as Vers\u00f5es' captured 2017-04-24, headed 'Explore o Ka+ Sedan 2018'. Model year 2018, Brazil."
+      "note": "Official Ford Brasil page titled 'KA+ Sedan: Compare as Versões' captured 2017-04-24, headed 'Explore o Ka+ Sedan 2018'. Model year 2018, Brazil."
     },
     {
       "id": "ford:ka-sedan-br:2018-08",
@@ -40286,7 +40862,7 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://www.prnewswire.com/news-releases/hyundai-reveals-redesigned-2022-kona-and-kona-electric-suvs-301228819.html",
       "retrievedAt": "2026-12-09",
-      "note": "Hyundai Motor America dates the revised Kona Electric exterior to US model year 2022, while the European facelift is dated calendar year 2021. US first-generation visuals are therefore scoped separately by model year: original 2019\u20132021, facelift 2022\u20132023; model year 2024 begins the second generation."
+      "note": "Hyundai Motor America dates the revised Kona Electric exterior to US model year 2022, while the European facelift is dated calendar year 2021. US first-generation visuals are therefore scoped separately by model year: original 2019–2021, facelift 2022–2023; model year 2024 begins the second generation."
     },
     {
       "id": "oem:hyundai-kona-electric-us:2019-launch",
@@ -40307,14 +40883,14 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10160642-9999.pdf",
       "retrievedAt": "2026-12-09",
-      "note": "GM bulletin PIT5540A explicitly names Chevrolet Silverado 2500/3500 for model years 2015\u20132019 in North America. Chevrolet US brochures for the same years identify the distinct 2500HD and 3500HD series. The abbreviated Silverado 2500 name is scoped only to the 2500HD line and these US model years, never to Silverado 3500HD or the light-duty Silverado."
+      "note": "GM bulletin PIT5540A explicitly names Chevrolet Silverado 2500/3500 for model years 2015–2019 in North America. Chevrolet US brochures for the same years identify the distinct 2500HD and 3500HD series. The abbreviated Silverado 2500 name is scoped only to the 2500HD line and these US model years, never to Silverado 3500HD or the light-duty Silverado."
     },
     {
       "id": "gm:silverado-2500hd-name:2020-2024",
       "sourceId": "manufacturer-reviewed",
       "url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V060-3862.PDF",
       "retrievedAt": "2026-12-09",
-      "note": "GM Part 573 report 24V-060 explicitly identifies Chevrolet Silverado 2500/3500 as the HD series for model years 2020\u20132024. Silverado 2500 is the shortened name for the 2500HD series in this US scope; the 3500HD series remains distinct. No cab, bed, equipment or visual equivalence is asserted."
+      "note": "GM Part 573 report 24V-060 explicitly identifies Chevrolet Silverado 2500/3500 as the HD series for model years 2020–2024. Silverado 2500 is the shortened name for the 2500HD series in this US scope; the 3500HD series remains distinct. No cab, bed, equipment or visual equivalence is asserted."
     },
     {
       "id": "oem:lamborghini-huracan-sto-it:2021",
@@ -40350,6 +40926,342 @@
       "url": "https://www.suzuki.co.jp/suzuki_digital_library/1_auto/altolapin.html",
       "retrievedAt": "2026-12-23",
       "note": "Suzuki's Digital Library lists one car, the Alto Lapin, in three generations from 2002, 2008 and 2015; Suzuki's Japanese model page (suzuki.co.jp/car/lapin/) names the same car Lapin. Two names of one car, sold in Japan only, not the Alto."
+    },
+    {
+      "id": "cohort:3233934283:dzire:2017:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/CorpAttachment/2018/4/329434bc-2b95-40cd-aef3-9a4ad5ea387e.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2018 sales release names the model in a category with positive domestic sales for March 2017 (comparison column). The sedan; not the Swift. Calendar catalog year 2017, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:dzire:2018:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/CorpAttachment/2018/4/329434bc-2b95-40cd-aef3-9a4ad5ea387e.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Manufacturer March 2018 sales press release filed with BSE on April 1, 2018 explicitly includes the model in the Compact category with positive March 2018 sales. Calendar catalog year of marketed range, not model year; existing Maruti make ID preserved."
+    },
+    {
+      "id": "cohort:3233934283:dzire:2019:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/f03800ff-7d2e-4579-bab9-931200012b79.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Manufacturer March 2019 sales press release filed with BSE on April 1, 2019 explicitly includes the model in the Compact category with positive March 2019 sales. Calendar catalog year of marketed range, not model year; existing Maruti make ID preserved."
+    },
+    {
+      "id": "cohort:3233934283:dzire:2020:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/3b4d6cb6-9777-4619-a255-e0b0cfc4a7e7.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "The same April 1, 2021 manufacturer release reports that Compact category (WagonR, Swift, Celerio, Ignis, Baleno, Dzire, Tour S) with positive March 2020 sales. Calendar catalog year of marketed range, not model year; existing Maruti make ID preserved."
+    },
+    {
+      "id": "cohort:3233934283:dzire:2021:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/3b4d6cb6-9777-4619-a255-e0b0cfc4a7e7.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Manufacturer March 2021 sales press release filed with BSE on April 1, 2021 explicitly includes the model in the Compact category with positive March 2021 sales. Calendar catalog year of marketed range, not model year; existing Maruti make ID preserved."
+    },
+    {
+      "id": "cohort:3233934283:dzire:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/950432ff-8674-4140-944b-bce89224afd1.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Manufacturer March 2022 sales press release filed with BSE on April 1, 2022 explicitly includes the model in the Compact category with positive March 2022 sales. Calendar catalog year of marketed range, not model year; existing Maruti make ID preserved."
+    },
+    {
+      "id": "cohort:3233934283:dzire:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2023/april/Press_Release_-_Maruti_Suzuki_sales_in_March_2023_and_FY_2022-23.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Manufacturer March 2023 sales table (April 1, 2023) explicitly includes the model in the Compact category with positive March 2023 sales. Calendar catalog year of marketed range, not model year; existing Maruti make ID preserved."
+    },
+    {
+      "id": "cohort:3233934283:dzire:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/83aec808-0653-49a3-97de-520b89f4e40b.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Manufacturer March 2024 sales press release filed with BSE on April 1, 2024 explicitly includes the model in the Compact category with positive March 2024 sales. Calendar catalog year of marketed range, not model year; existing Maruti make ID preserved."
+    },
+    {
+      "id": "cohort:3233934283:dzire:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/april/PressRelease-Maruti_Suzuki_sales_in_March_2025_and_FY_2024-25.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Manufacturer March 2025 sales table (April 1, 2025) explicitly includes the model in the Compact category with positive March 2025 sales. Calendar catalog year of marketed range, not model year; existing Maruti make ID preserved."
+    },
+    {
+      "id": "cohort:3233934283:s-presso:2019:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2019/september/maruti-suzuki-brews-its-mini-suv-s-presso-ahead-of-the-festive-season",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's release of September 2019 launches the S-Presso. Calendar catalog year 2019, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:s-presso:2020:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/3b4d6cb6-9777-4619-a255-e0b0cfc4a7e7.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2021 sales release names the model in a category with positive domestic sales for March 2020 (comparison column). Calendar catalog year 2020, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:s-presso:2021:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/3b4d6cb6-9777-4619-a255-e0b0cfc4a7e7.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2021 sales release names the model in a category with positive domestic sales for March 2021. Calendar catalog year 2021, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:s-presso:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/950432ff-8674-4140-944b-bce89224afd1.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2022 sales release names the model in a category with positive domestic sales for March 2022. Calendar catalog year 2022, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:s-presso:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2023/april/Press_Release_-_Maruti_Suzuki_sales_in_March_2023_and_FY_2022-23.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2023 sales release names the model in a category with positive domestic sales for March 2023. Calendar catalog year 2023, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:s-presso:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/83aec808-0653-49a3-97de-520b89f4e40b.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2024 sales release names the model in a category with positive domestic sales for March 2024. Calendar catalog year 2024, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:s-presso:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/april/PressRelease-Maruti_Suzuki_sales_in_March_2025_and_FY_2024-25.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2025 sales release names the model in a category with positive domestic sales for March 2025. Calendar catalog year 2025, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:brezza:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2022/june/indias-most-admired-suv-now-in-a-hot-and-techy-avatar",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's release of June 2022 launches the All New Brezza. Not the earlier Vitara Brezza. Calendar catalog year 2022, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:brezza:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2023/april/Press_Release_-_Maruti_Suzuki_sales_in_March_2023_and_FY_2022-23.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2023 sales release names the model in a category with positive domestic sales for March 2023. Not the earlier Vitara Brezza. Calendar catalog year 2023, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:brezza:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/83aec808-0653-49a3-97de-520b89f4e40b.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2024 sales release names the model in a category with positive domestic sales for March 2024. Not the earlier Vitara Brezza. Calendar catalog year 2024, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:brezza:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/april/PressRelease-Maruti_Suzuki_sales_in_March_2025_and_FY_2024-25.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2025 sales release names the model in a category with positive domestic sales for March 2025. Not the earlier Vitara Brezza. Calendar catalog year 2025, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ertiga:2017:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/CorpAttachment/2018/4/329434bc-2b95-40cd-aef3-9a4ad5ea387e.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2018 sales release names the model in a category with positive domestic sales for March 2017 (comparison column). Calendar catalog year 2017, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ertiga:2018:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/CorpAttachment/2018/4/329434bc-2b95-40cd-aef3-9a4ad5ea387e.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2018 sales release names the model in a category with positive domestic sales for March 2018. Calendar catalog year 2018, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ertiga:2019:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/f03800ff-7d2e-4579-bab9-931200012b79.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2019 sales release names the model in a category with positive domestic sales for March 2019. Calendar catalog year 2019, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ertiga:2020:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/3b4d6cb6-9777-4619-a255-e0b0cfc4a7e7.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2021 sales release names the model in a category with positive domestic sales for March 2020 (comparison column). Calendar catalog year 2020, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ertiga:2021:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/3b4d6cb6-9777-4619-a255-e0b0cfc4a7e7.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2021 sales release names the model in a category with positive domestic sales for March 2021. Calendar catalog year 2021, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ertiga:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/950432ff-8674-4140-944b-bce89224afd1.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2022 sales release names the model in a category with positive domestic sales for March 2022. Calendar catalog year 2022, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ertiga:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2023/april/Press_Release_-_Maruti_Suzuki_sales_in_March_2023_and_FY_2022-23.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2023 sales release names the model in a category with positive domestic sales for March 2023. Calendar catalog year 2023, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ertiga:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/83aec808-0653-49a3-97de-520b89f4e40b.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2024 sales release names the model in a category with positive domestic sales for March 2024. Calendar catalog year 2024, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ertiga:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/april/PressRelease-Maruti_Suzuki_sales_in_March_2025_and_FY_2024-25.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2025 sales release names the model in a category with positive domestic sales for March 2025. Calendar catalog year 2025, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:xl6:2019:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2019/august/introducing-maruti-suzuki-nexas-new-premium-mpv-the-xl6",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's release of August 2019 launches the XL6. Calendar catalog year 2019, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:xl6:2020:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/3b4d6cb6-9777-4619-a255-e0b0cfc4a7e7.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2021 sales release names the model in a category with positive domestic sales for March 2020 (comparison column). Calendar catalog year 2020, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:xl6:2021:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/3b4d6cb6-9777-4619-a255-e0b0cfc4a7e7.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2021 sales release names the model in a category with positive domestic sales for March 2021. Calendar catalog year 2021, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:xl6:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/950432ff-8674-4140-944b-bce89224afd1.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2022 sales release names the model in a category with positive domestic sales for March 2022. Calendar catalog year 2022, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:xl6:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2023/april/Press_Release_-_Maruti_Suzuki_sales_in_March_2023_and_FY_2022-23.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2023 sales release names the model in a category with positive domestic sales for March 2023. Calendar catalog year 2023, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:xl6:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/83aec808-0653-49a3-97de-520b89f4e40b.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2024 sales release names the model in a category with positive domestic sales for March 2024. Calendar catalog year 2024, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:xl6:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/april/PressRelease-Maruti_Suzuki_sales_in_March_2025_and_FY_2024-25.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2025 sales release names the model in a category with positive domestic sales for March 2025. Calendar catalog year 2025, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:alto-k10:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2022/august/introducing-the-maruti-suzuki-all-new-alto-k10",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's release of August 2022 launches the All-New Alto K10. Calendar catalog year 2022, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:alto-k10:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://web.archive.org/web/20230207143020/https://www.marutisuzuki.com/alto-k10",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's Indian Alto K10 page, archived 2023-02-07, offers the model. Calendar catalog year 2023, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:alto-k10:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://web.archive.org/web/20240117131044/https://www.marutisuzuki.com/alto-k10",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's Indian Alto K10 page, archived 2024-01-17, offers the model. Calendar catalog year 2024, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:alto-k10:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://web.archive.org/web/20250107095234/https://www.marutisuzuki.com/alto-k10",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's Indian Alto K10 page, archived 2025-01-07, offers the model. Calendar catalog year 2025, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ciaz:2017:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/CorpAttachment/2018/4/329434bc-2b95-40cd-aef3-9a4ad5ea387e.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2018 sales release names the model in a category with positive domestic sales for March 2017 (comparison column). Calendar catalog year 2017, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ciaz:2018:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/CorpAttachment/2018/4/329434bc-2b95-40cd-aef3-9a4ad5ea387e.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2018 sales release names the model in a category with positive domestic sales for March 2018. Calendar catalog year 2018, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ciaz:2019:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/f03800ff-7d2e-4579-bab9-931200012b79.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2019 sales release names the model in a category with positive domestic sales for March 2019. Calendar catalog year 2019, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ciaz:2020:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/3b4d6cb6-9777-4619-a255-e0b0cfc4a7e7.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2021 sales release names the model in a category with positive domestic sales for March 2020 (comparison column). Calendar catalog year 2020, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ciaz:2021:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/3b4d6cb6-9777-4619-a255-e0b0cfc4a7e7.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2021 sales release names the model in a category with positive domestic sales for March 2021. Calendar catalog year 2021, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ciaz:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/950432ff-8674-4140-944b-bce89224afd1.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2022 sales release names the model in a category with positive domestic sales for March 2022. Calendar catalog year 2022, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ciaz:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Press_Release_Maruti_Suzuki_sales_in_January_2024.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "January 2024 monthly manufacturer sales report, page 1, individual Mid-Size Ciaz row: 1000 domestic sales in January 2023. Calendar-year sales presence only; fiscal YTD totals and combined-model rows are not split. Official PDF was verified through the web reader; direct fetch currently returns HTML, so this reviewed fact is not an automated refresh claim."
+    },
+    {
+      "id": "cohort:3233934283:ciaz:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Press_Release_Maruti_Suzuki_sales_in_January_2024.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "January 2024 monthly manufacturer sales report, page 1, individual Mid-Size Ciaz row: 363 domestic sales in January 2024. Calendar-year sales presence only; fiscal YTD totals and combined-model rows are not split. Official PDF was verified through the web reader; direct fetch currently returns HTML, so this reviewed fact is not an automated refresh claim."
     }
   ],
   "homologation": [],
