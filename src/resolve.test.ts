@@ -292,8 +292,9 @@ describe("the market of reviewed manufacturer rows", () => {
       expect([...set].sort()).toEqual(set);
       if (i) expect(rows[i]).toBeGreaterThan(rows[i - 2]);
     }
-    // About 9 bytes per reviewed row: room for roughly 3,600 rows, twice the 2.155.0 count (1,864).
-    expect(JSON.stringify(catalogData.reviewedMarkets).length).toBeLessThan(32768);
+    // About 9 bytes per reviewed row: 2.201.0 carries 33.8 kB beside 8 MB of data. Room for roughly 5,300 rows;
+    // past that, store row numbers as differences instead of raising this again.
+    expect(JSON.stringify(catalogData.reviewedMarkets).length).toBeLessThan(49152);
   });
   test("an isolated resolver reads the mask, a linked scoped identity and neither", () => {
     const graph = fixture();
