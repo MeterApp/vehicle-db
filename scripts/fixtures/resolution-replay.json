@@ -19160,5 +19160,315 @@
       "Travato 59G",
       "Adventurer"
     ]
+  },
+  {
+    "query": "2021 Ford Mustang Mach-E GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MUSTANG MACH-E",
+      "Mustang Mach-E",
+      "Mustang Mach-E GT Performance",
+      "Mustang"
+    ]
+  },
+  {
+    "query": "2021 Acura TLX Type-S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TLX"
+    ]
+  },
+  {
+    "query": "2001 Acura CL Type-S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CL"
+    ]
+  },
+  {
+    "query": "2002 Acura CL Type-S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CL"
+    ]
+  },
+  {
+    "query": "2003 Acura CL Type-S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CL"
+    ]
+  },
+  {
+    "query": "2002 Acura TL Type-S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TL",
+      "CL Type-S",
+      "TLX"
+    ]
+  },
+  {
+    "query": "2003 Acura TL Type-S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TL",
+      "CL Type-S",
+      "TLX"
+    ]
+  },
+  {
+    "query": "2007 Acura TL Type-S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TL",
+      "CL Type-S",
+      "TLX"
+    ]
+  },
+  {
+    "query": "2008 Acura TL Type-S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TL",
+      "CL Type-S",
+      "TLX"
+    ]
+  },
+  {
+    "query": "2022 Acura NSX Type S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NSX",
+      "NSX Hybrid"
+    ]
+  },
+  {
+    "query": "2018 Kia Niro Plug-in Hybrid",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Niro",
+      "NIRO",
+      "Niro EV",
+      "Niro Electric",
+      "Niro FE"
+    ]
+  },
+  {
+    "query": "2019 Kia Niro Plug-in Hybrid",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Niro",
+      "NIRO",
+      "Niro EV",
+      "Niro Electric",
+      "Niro FE"
+    ]
+  },
+  {
+    "query": "2020 Kia Niro Plug-in Hybrid",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Niro",
+      "NIRO",
+      "Niro EV",
+      "Niro Electric",
+      "Niro FE"
+    ]
+  },
+  {
+    "query": "2021 Kia Niro Plug-in Hybrid",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Niro",
+      "NIRO",
+      "Niro EV",
+      "Niro Electric",
+      "Niro FE"
+    ]
+  },
+  {
+    "query": "2024 Kia Niro Plug-in Hybrid",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Niro",
+      "NIRO",
+      "Niro EV",
+      "Niro Electric",
+      "Niro FE"
+    ]
+  },
+  {
+    "query": "2019 Kia Optima PHEV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Optima",
+      "OPTIMA",
+      "Optima Hybrid"
+    ]
+  },
+  {
+    "query": "2020 Kia Optima PHEV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Optima",
+      "OPTIMA",
+      "Optima Hybrid"
+    ]
+  },
+  {
+    "query": "2024 Audi RS 6 Avant performance",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RS 6 Avant",
+      "RS6 AVANT",
+      "RS 6 GT AVANT",
+      "RS6"
+    ]
+  },
+  {
+    "query": "2024 Audi RS7 Sportback performance",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RS 7",
+      "RS7",
+      "RS 7 SPORTBACK",
+      "RS7 SPORTBACK",
+      "RS 6 Avant performance"
+    ]
+  },
+  {
+    "query": "2025 Audi RS 6 Avant performance",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RS 6 Avant",
+      "RS6 AVANT",
+      "RS 6 GT AVANT",
+      "RS6"
+    ]
+  },
+  {
+    "query": "2025 Audi RS7 Sportback performance",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RS 7",
+      "RS7",
+      "RS 7 SPORTBACK",
+      "RS7 SPORTBACK",
+      "RS 6 Avant performance"
+    ]
+  },
+  {
+    "query": "2026 Audi RS 6 Avant performance",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RS 6 Avant",
+      "RS6 AVANT",
+      "RS 6 GT AVANT",
+      "RS6"
+    ]
+  },
+  {
+    "query": "2026 Audi RS7 Sportback performance",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RS 7",
+      "RS7",
+      "RS 7 SPORTBACK",
+      "RS7 SPORTBACK",
+      "RS 6 Avant performance"
+    ]
   }
 ]
