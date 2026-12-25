@@ -32036,5 +32036,1011 @@
     "forbiddenModelNames": [
       "U5"
     ]
+  },
+  {
+    "query": "1995 MITSUBISHI LANCER EVOLUTION III",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANCER EVO IV"
+    ]
+  },
+  {
+    "query": "1997 MITSUBISHI LANCER EVOLUTION IV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANCER EVO V",
+      "LANCER EVOLUTION VI"
+    ]
+  },
+  {
+    "query": "2000 MITSUBISHI LANCER EVOLUTION VI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANCER EVO V",
+      "LANCER EVO VII"
+    ]
+  },
+  {
+    "query": "2002 MITSUBISHI LANCER EVO VII",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANCER EVOLUTION VI",
+      "LANCER EVOLUTION VIII"
+    ]
+  },
+  {
+    "query": "2003 MITSUBISHI LANCER EVO VII",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANCER EVOLUTION VI",
+      "LANCER EVOLUTION VIII"
+    ]
+  },
+  {
+    "query": "2004 MITSUBISHI LANCER EVOLUTION VIII",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANCER EVO VII",
+      "LANCER EVOLUTION VI"
+    ]
+  },
+  {
+    "query": "2005 MITSUBISHI LANCER EVOLUTION VIII",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANCER EVO VII",
+      "LANCER EVOLUTION VI"
+    ]
+  },
+  {
+    "query": "1991 ALPINE A610",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "V6 GT",
+      "A110"
+    ]
+  },
+  {
+    "query": "1992 ALPINE A610",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "V6 GT",
+      "A110"
+    ]
+  },
+  {
+    "query": "1993 ALPINE A610",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "V6 GT",
+      "A110"
+    ]
+  },
+  {
+    "query": "1994 ALPINE A610",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "V6 GT",
+      "A110"
+    ]
+  },
+  {
+    "query": "1995 ALPINE A610",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "V6 GT",
+      "A110"
+    ]
+  },
+  {
+    "query": "1972 ALPINE A310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A610",
+      "A110",
+      "V6 GT"
+    ]
+  },
+  {
+    "query": "1973 ALPINE A310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A610",
+      "A110",
+      "V6 GT"
+    ]
+  },
+  {
+    "query": "1974 ALPINE A310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A610",
+      "A110",
+      "V6 GT"
+    ]
+  },
+  {
+    "query": "1975 ALPINE A310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A610",
+      "A110",
+      "V6 GT"
+    ]
+  },
+  {
+    "query": "1976 ALPINE A310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A610",
+      "A110",
+      "V6 GT"
+    ]
+  },
+  {
+    "query": "1977 ALPINE A310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A610",
+      "A110",
+      "V6 GT"
+    ]
+  },
+  {
+    "query": "1978 ALPINE A310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A610",
+      "A110",
+      "V6 GT"
+    ]
+  },
+  {
+    "query": "1979 ALPINE A310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A610",
+      "A110",
+      "V6 GT"
+    ]
+  },
+  {
+    "query": "1980 ALPINE A310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A610",
+      "A110",
+      "V6 GT"
+    ]
+  },
+  {
+    "query": "1981 ALPINE A310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A610",
+      "A110",
+      "V6 GT"
+    ]
+  },
+  {
+    "query": "1982 ALPINE A310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A610",
+      "A110",
+      "V6 GT"
+    ]
+  },
+  {
+    "query": "1983 ALPINE A310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A610",
+      "A110",
+      "V6 GT"
+    ]
+  },
+  {
+    "query": "1984 ALPINE A310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A610",
+      "A110",
+      "V6 GT"
+    ]
+  },
+  {
+    "query": "1985 ALPINE A310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A610",
+      "A110",
+      "V6 GT"
+    ]
+  },
+  {
+    "query": "1985 ALPINE V6 GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "A610"
+    ]
+  },
+  {
+    "query": "1986 ALPINE V6 GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "A610"
+    ]
+  },
+  {
+    "query": "1987 ALPINE V6 GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "A610"
+    ]
+  },
+  {
+    "query": "1988 ALPINE V6 GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "A610"
+    ]
+  },
+  {
+    "query": "1989 ALPINE V6 GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "A610"
+    ]
+  },
+  {
+    "query": "1990 ALPINE V6 GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "A610"
+    ]
+  },
+  {
+    "query": "1991 ALPINE V6 GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "A610"
+    ]
+  },
+  {
+    "query": "1968 ALPINE A110",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "A610",
+      "A110R"
+    ]
+  },
+  {
+    "query": "1969 ALPINE A110",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "A610",
+      "A110R"
+    ]
+  },
+  {
+    "query": "1970 ALPINE A110",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "A610",
+      "A110R"
+    ]
+  },
+  {
+    "query": "1971 ALPINE A110",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "A610",
+      "A110R"
+    ]
+  },
+  {
+    "query": "1972 ALPINE A110",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "A610",
+      "A110R"
+    ]
+  },
+  {
+    "query": "1973 ALPINE A110",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "A610",
+      "A110R"
+    ]
+  },
+  {
+    "query": "1974 ALPINE A110",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "A610",
+      "A110R"
+    ]
+  },
+  {
+    "query": "1975 ALPINE A110",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "A610",
+      "A110R"
+    ]
+  },
+  {
+    "query": "1976 ALPINE A110",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "A610",
+      "A110R"
+    ]
+  },
+  {
+    "query": "1977 ALPINE A110",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A310",
+      "A610",
+      "A110R"
+    ]
+  },
+  {
+    "query": "1990 SKODA Forman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FAVORIT",
+      "Pick-up"
+    ]
+  },
+  {
+    "query": "1991 SKODA Forman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FAVORIT",
+      "Pick-up"
+    ]
+  },
+  {
+    "query": "1992 SKODA Forman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FAVORIT",
+      "Pick-up"
+    ]
+  },
+  {
+    "query": "1993 SKODA Forman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FAVORIT",
+      "Pick-up"
+    ]
+  },
+  {
+    "query": "1994 SKODA Forman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FAVORIT",
+      "Pick-up"
+    ]
+  },
+  {
+    "query": "1995 SKODA Forman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FAVORIT",
+      "Pick-up"
+    ]
+  },
+  {
+    "query": "1991 SKODA Pick-up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FAVORIT",
+      "Forman"
+    ]
+  },
+  {
+    "query": "1992 SKODA Pick-up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FAVORIT",
+      "Forman"
+    ]
+  },
+  {
+    "query": "1993 SKODA Pick-up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FAVORIT",
+      "Forman"
+    ]
+  },
+  {
+    "query": "1994 SKODA Pick-up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FAVORIT",
+      "Forman"
+    ]
+  },
+  {
+    "query": "1995 SKODA Pick-up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FAVORIT",
+      "Forman"
+    ]
+  },
+  {
+    "query": "1988 SKODA FAVORIT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forman",
+      "Pick-up"
+    ]
+  },
+  {
+    "query": "1989 SKODA FAVORIT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forman",
+      "Pick-up"
+    ]
+  },
+  {
+    "query": "2017 JAC Sei2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sei3",
+      "Sei4",
+      "Sei7"
+    ]
+  },
+  {
+    "query": "2018 JAC Sei2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sei3",
+      "Sei4",
+      "Sei7"
+    ]
+  },
+  {
+    "query": "2019 JAC Sei2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sei3",
+      "Sei4",
+      "Sei7"
+    ]
+  },
+  {
+    "query": "2020 JAC Sei2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sei3",
+      "Sei4",
+      "Sei7"
+    ]
+  },
+  {
+    "query": "2017 JAC Sei3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sei2",
+      "Sei4",
+      "Sei7"
+    ]
+  },
+  {
+    "query": "2018 JAC Sei3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sei2",
+      "Sei4",
+      "Sei7"
+    ]
+  },
+  {
+    "query": "2019 JAC Sei3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sei2",
+      "Sei4",
+      "Sei7"
+    ]
+  },
+  {
+    "query": "2020 JAC Sei3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sei2",
+      "Sei4",
+      "Sei7"
+    ]
+  },
+  {
+    "query": "2019 JAC Sei4",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sei2",
+      "Sei3",
+      "Sei7",
+      "E-JS4"
+    ]
+  },
+  {
+    "query": "2020 JAC Sei4",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sei2",
+      "Sei3",
+      "Sei7",
+      "E-JS4"
+    ]
+  },
+  {
+    "query": "2019 JAC Sei7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sei2",
+      "Sei3",
+      "Sei4"
+    ]
+  },
+  {
+    "query": "2020 JAC Sei7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sei2",
+      "Sei3",
+      "Sei4"
+    ]
+  },
+  {
+    "query": "2018 JAC J4",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "J3",
+      "J6",
+      "Sei4"
+    ]
+  },
+  {
+    "query": "2019 JAC J4",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "J3",
+      "J6",
+      "Sei4"
+    ]
+  },
+  {
+    "query": "2020 JAC J4",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "J3",
+      "J6",
+      "Sei4"
+    ]
+  },
+  {
+    "query": "1996 SKODA Forman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CZ"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "FAVORIT",
+      "Forman"
+    ]
+  },
+  {
+    "query": "1990 ALPINE A610",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "A310",
+      "V6 GT",
+      "A610"
+    ]
+  },
+  {
+    "query": "2016 JAC Sei3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Sei2",
+      "Sei3",
+      "J3"
+    ]
   }
 ]
