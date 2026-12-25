@@ -15443,5 +15443,363 @@
       "V8 VANTAGE ROADSTER",
       "VANTAGE ROADSTER F1 EDITION"
     ]
+  },
+  {
+    "query": "2001 Chevrolet Silverado 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 1500HD",
+      "Silverado 3500"
+    ]
+  },
+  {
+    "query": "2001 Chevrolet Silverado 3500",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 1500HD",
+      "Silverado 2500HD"
+    ]
+  },
+  {
+    "query": "2002 Chevrolet Silverado 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 1500HD",
+      "Silverado 3500"
+    ]
+  },
+  {
+    "query": "2002 Chevrolet Silverado 3500",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 1500HD",
+      "Silverado 2500HD"
+    ]
+  },
+  {
+    "query": "2003 Chevrolet Silverado 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 1500HD",
+      "Silverado 3500"
+    ]
+  },
+  {
+    "query": "2003 Chevrolet Silverado 3500",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 1500HD",
+      "Silverado 2500HD"
+    ]
+  },
+  {
+    "query": "2004 Chevrolet Silverado 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 1500HD",
+      "Silverado 3500"
+    ]
+  },
+  {
+    "query": "2004 Chevrolet Silverado 3500",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 1500HD",
+      "Silverado 2500HD"
+    ]
+  },
+  {
+    "query": "2005 Chevrolet Silverado 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 1500HD",
+      "Silverado 3500"
+    ]
+  },
+  {
+    "query": "2005 Chevrolet Silverado 3500",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 1500HD",
+      "Silverado 2500HD"
+    ]
+  },
+  {
+    "query": "2006 Chevrolet Silverado 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 1500HD",
+      "Silverado 3500"
+    ]
+  },
+  {
+    "query": "2006 Chevrolet Silverado 3500",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500",
+      "Silverado 1500HD",
+      "Silverado 2500HD"
+    ]
+  },
+  {
+    "query": "2001 GMC Sierra 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra 1500HD",
+      "Sierra 3500"
+    ]
+  },
+  {
+    "query": "2001 GMC Sierra 3500",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra 1500HD",
+      "Sierra 2500HD"
+    ]
+  },
+  {
+    "query": "2002 GMC Sierra 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra 1500HD",
+      "Sierra 3500"
+    ]
+  },
+  {
+    "query": "2002 GMC Sierra 3500",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra 1500HD",
+      "Sierra 2500HD"
+    ]
+  },
+  {
+    "query": "2003 GMC Sierra 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra 1500HD",
+      "Sierra 3500"
+    ]
+  },
+  {
+    "query": "2003 GMC Sierra 3500",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra 1500HD",
+      "Sierra 2500HD"
+    ]
+  },
+  {
+    "query": "2004 GMC Sierra 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra 1500HD",
+      "Sierra 3500"
+    ]
+  },
+  {
+    "query": "2004 GMC Sierra 3500",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra 1500HD",
+      "Sierra 2500HD"
+    ]
+  },
+  {
+    "query": "2005 GMC Sierra 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra 1500HD",
+      "Sierra 3500"
+    ]
+  },
+  {
+    "query": "2005 GMC Sierra 3500",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra 1500HD",
+      "Sierra 2500HD"
+    ]
+  },
+  {
+    "query": "2006 GMC Sierra 2500HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra 1500HD",
+      "Sierra 3500"
+    ]
+  },
+  {
+    "query": "2006 GMC Sierra 3500",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500",
+      "Sierra 1500HD",
+      "Sierra 2500HD"
+    ]
+  },
+  {
+    "query": "2004 Chevrolet Silverado 2500",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Silverado 2500HD"
+    ]
+  },
+  {
+    "query": "2004 GMC Sierra 2500",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "UNRESOLVED_TOKENS",
+    "forbiddenModelNames": [
+      "Sierra 2500HD"
+    ]
   }
 ]
