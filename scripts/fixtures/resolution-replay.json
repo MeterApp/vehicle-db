@@ -15801,5 +15801,334 @@
     "forbiddenModelNames": [
       "Sierra 2500HD"
     ]
+  },
+  {
+    "query": "2009 Infiniti G37 Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G37",
+      "G37 Coupe",
+      "G37 Convertible",
+      "G25"
+    ]
+  },
+  {
+    "query": "2011 Infiniti G37 Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G37",
+      "G37 Coupe",
+      "G37 Convertible",
+      "G25"
+    ]
+  },
+  {
+    "query": "2013 Infiniti G37 Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G37",
+      "G37 Coupe",
+      "G37 Convertible",
+      "G25"
+    ]
+  },
+  {
+    "query": "2003 Infiniti G35 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G35",
+      "G35 Sedan",
+      "G37 Coupe"
+    ]
+  },
+  {
+    "query": "2007 Infiniti G35 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G35",
+      "G35 Sedan",
+      "G37 Coupe"
+    ]
+  },
+  {
+    "query": "2003 Infiniti G35 Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G35",
+      "G35 Coupe",
+      "G37 Coupe"
+    ]
+  },
+  {
+    "query": "2008 Infiniti G35 Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G35",
+      "G35 Coupe",
+      "G37 Coupe"
+    ]
+  },
+  {
+    "query": "1991 Vauxhall Lotus Carlton",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CARLTON",
+      "Carlton"
+    ]
+  },
+  {
+    "query": "1992 Vauxhall Lotus Carlton",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CARLTON",
+      "Carlton"
+    ]
+  },
+  {
+    "query": "1993 Vauxhall Lotus Carlton",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CARLTON",
+      "Carlton"
+    ]
+  },
+  {
+    "query": "1983 Subaru Domingo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SAMBAR",
+      "SUMO"
+    ]
+  },
+  {
+    "query": "1992 Subaru Domingo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SAMBAR",
+      "SUMO"
+    ]
+  },
+  {
+    "query": "1998 Subaru Domingo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SAMBAR",
+      "SUMO"
+    ]
+  },
+  {
+    "query": "1984 Subaru Justy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G3X JUSTY",
+      "JUSTY G3X",
+      "REX",
+      "Rex"
+    ]
+  },
+  {
+    "query": "1986 Subaru Justy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G3X JUSTY",
+      "JUSTY G3X",
+      "REX",
+      "Rex"
+    ]
+  },
+  {
+    "query": "2018 Subaru Justy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G3X JUSTY",
+      "JUSTY G3X",
+      "REX",
+      "Rex"
+    ]
+  },
+  {
+    "query": "2026 Subaru Justy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G3X JUSTY",
+      "JUSTY G3X",
+      "REX",
+      "Rex"
+    ]
+  },
+  {
+    "query": "2004 Subaru R1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "R2"
+    ]
+  },
+  {
+    "query": "2004 Subaru R2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "R1"
+    ]
+  },
+  {
+    "query": "2010 Subaru R1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "R2"
+    ]
+  },
+  {
+    "query": "2010 Subaru R2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "R1"
+    ]
+  },
+  {
+    "query": "2024 Fiat Topolino",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500",
+      "500E",
+      "600",
+      "Topolino Dolcevita"
+    ]
+  },
+  {
+    "query": "2024 Fiat Topolino Dolcevita",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500",
+      "Topolino"
+    ]
+  },
+  {
+    "query": "2026 Fiat Topolino",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500",
+      "500E",
+      "600",
+      "Topolino Dolcevita"
+    ]
+  },
+  {
+    "query": "2026 Fiat Topolino Dolcevita",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500",
+      "Topolino"
+    ]
   }
 ]

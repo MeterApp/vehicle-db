@@ -113,6 +113,17 @@
       ],
       "reason": "GMC sold the truck as the Sierra 2500 for the 2004 model year and brought the 1500HD name back for 2005.",
       "url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation)"
+    },
+    {
+      "make": "SUBARU",
+      "model": "Justy",
+      "years": [
+        2013,
+        2014,
+        2015
+      ],
+      "reason": "Between two cars of the name: the Justy sold in Europe is last registered new in 2012, and in Japan the catalog lists no Justy between the first, which ended in 1994, and the current one, from November 2016.",
+      "url": "https://www.carsensor.net/catalog/subaru/justy/"
     }
   ]
 }
