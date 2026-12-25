@@ -476,6 +476,23 @@ test("Volkswagen's R and GTI models, JAC's Chinese pickups and the Dutch Talbots
   expect(years("TALBOT", "Tagora")).toEqual(run(1981, 1984));
 });
 
+test("EXEED's Kazakh range, Geely's UAE range and the 2026 CUPRA Leons keep to their dated years", () => {
+  const years = (make: string, model: string) =>
+    getAvailableYears().filter(year => getModels({ year }).some(r => r.makeName.toUpperCase() === make && r.modelName.toUpperCase() === model.toUpperCase())).sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  for (const model of ["LX", "TXL", "VX"]) expect(years("EXEED", model)).toEqual(run(2022, 2026));
+  expect(years("EXEED", "RX")).toEqual(run(2023, 2026));
+  expect(years("EXEED", "ET")).toEqual([2026]);
+  expect(years("EXEED", "MX")).toEqual([2026]);
+  for (const model of ["Monjaro", "Emgrand", "Geometry C"]) expect(years("GEELY", model)).toEqual(run(2023, 2026));
+  for (const model of ["Okavango", "Preface"]) expect(years("GEELY", model)).toEqual(run(2024, 2026));
+  expect(years("GEELY", "Tugella")).toEqual(run(2023, 2025));
+  expect(years("GEELY", "GX3 Pro")).toEqual([2025, 2026]);
+  expect(years("GEELY", "Coolray")).toEqual(run(2019, 2026));
+  expect(years("CUPRA", "Leon")).toEqual(run(2020, 2026));
+  expect(years("CUPRA", "Leon SP")).toEqual(run(2021, 2026));
+});
+
 test("dated Renault Türkiye pages add the Symbol 2013-2020 under the existing Symbol model", () => {
   const before = searchVehicles("2012 Renault Symbol", { fuzzy: false }).find(r => r.kind === "model");
   for (const year of [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021]) {
