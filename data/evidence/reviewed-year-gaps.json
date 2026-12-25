@@ -145,6 +145,17 @@
       ],
       "reason": "Audi's RS 6 history: the second RS 6 closed with the plus lines of 2010 and the third generation, an Avant only, came in 2013. Toyota Japan's used-car catalogue dates the end of the second to 2010-09.",
       "url": "https://www.audi.com/en/the-audi-rs-6-avant-and-the-new-audi-rs-6-avant-performance-12345/history-12358"
+    },
+    {
+      "make": "ACURA",
+      "model": "TL Type-S",
+      "years": [
+        2004,
+        2005,
+        2006
+      ],
+      "reason": "Between two cars of the name: Acura's Type S timeline dates the TL Type S to 2002-2003 and 2007-2008 only.",
+      "url": "https://acuranews.com/en-US/releases/acura-type-s-timeline-and-milestones"
     }
   ]
 }
