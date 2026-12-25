@@ -12420,92 +12420,92 @@
       "Minicab"
     ]
   },
- {
-  "query": "2027 Porsche Cayenne Electric",
-  "cohort": "synthetic",
-  "options": {
-   "market": "US"
+  {
+    "query": "2027 Porsche Cayenne Electric",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne",
+      "Cayenne Coupe",
+      "Cayenne Coupe Electric"
+    ]
   },
-  "expectedStatus": "MATCHED",
-  "forbiddenModelNames": [
-   "Cayenne",
-   "Cayenne Coupe",
-   "Cayenne Coupe Electric"
-  ]
- },
- {
-  "query": "2027 Porsche Cayenne Coupe Electric",
-  "cohort": "synthetic",
-  "options": {
-   "market": "US"
+  {
+    "query": "2027 Porsche Cayenne Coupe Electric",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne",
+      "Cayenne Coupe",
+      "Cayenne Electric"
+    ]
   },
-  "expectedStatus": "MATCHED",
-  "forbiddenModelNames": [
-   "Cayenne",
-   "Cayenne Coupe",
-   "Cayenne Electric"
-  ]
- },
- {
-  "query": "2027 Porsche Cayenne Turbo Electric",
-  "cohort": "synthetic",
-  "options": {
-   "market": "US"
+  {
+    "query": "2027 Porsche Cayenne Turbo Electric",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne",
+      "Cayenne Electric",
+      "Cayenne Turbo Coupe Electric"
+    ]
   },
-  "expectedStatus": "MATCHED",
-  "forbiddenModelNames": [
-   "Cayenne",
-   "Cayenne Electric",
-   "Cayenne Turbo Coupe Electric"
-  ]
- },
- {
-  "query": "2027 Porsche Cayenne S Coupe Electric",
-  "cohort": "synthetic",
-  "options": {
-   "market": "US"
+  {
+    "query": "2027 Porsche Cayenne S Coupe Electric",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne S Coupe",
+      "Cayenne S Electric",
+      "Cayenne Coupe Electric"
+    ]
   },
-  "expectedStatus": "MATCHED",
-  "forbiddenModelNames": [
-   "Cayenne S Coupe",
-   "Cayenne S Electric",
-   "Cayenne Coupe Electric"
-  ]
- },
- {
-  "query": "2027 Mazda MX-5 Miata RF",
-  "cohort": "synthetic",
-  "options": {
-   "market": "US"
+  {
+    "query": "2027 Mazda MX-5 Miata RF",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MX-5"
+    ]
   },
-  "expectedStatus": "MATCHED",
-  "forbiddenModelNames": [
-   "MX-5"
-  ]
- },
- {
-  "query": "2026 Dodge Charger 4-Door",
-  "cohort": "synthetic",
-  "options": {
-   "market": "US"
+  {
+    "query": "2026 Dodge Charger 4-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Charger",
+      "Charger R/T AWD"
+    ]
   },
-  "expectedStatus": "MATCHED",
-  "forbiddenModelNames": [
-   "Charger",
-   "Charger R/T AWD"
-  ]
- },
- {
-  "query": "2027 Dodge Charger 4-Door",
-  "cohort": "synthetic",
-  "options": {
-   "market": "US"
+  {
+    "query": "2027 Dodge Charger 4-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Charger"
+    ]
   },
-  "expectedStatus": "MATCHED",
-  "forbiddenModelNames": [
-   "Charger"
-  ]
- },
   {
     "query": "2021 Volvo XC40 Recharge",
     "cohort": "synthetic",
@@ -16457,6 +16457,417 @@
       "Outlander Sport",
       "ECLIPSE CROSS",
       "Eclipse Cross"
+    ]
+  },
+  {
+    "query": "1980 Volkswagen Gol",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF",
+      "VOYAGE",
+      "PARATI",
+      "SAVEIRO"
+    ]
+  },
+  {
+    "query": "1984 Volkswagen Gol",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF",
+      "VOYAGE",
+      "PARATI",
+      "SAVEIRO"
+    ]
+  },
+  {
+    "query": "1989 Volkswagen Gol",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF",
+      "VOYAGE",
+      "PARATI",
+      "SAVEIRO"
+    ]
+  },
+  {
+    "query": "1981 Volkswagen Voyage",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOL",
+      "PARATI",
+      "SANTANA"
+    ]
+  },
+  {
+    "query": "1988 Volkswagen Voyage",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOL",
+      "PARATI",
+      "SANTANA"
+    ]
+  },
+  {
+    "query": "1996 Volkswagen Voyage",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOL",
+      "PARATI",
+      "SANTANA"
+    ]
+  },
+  {
+    "query": "1984 Volkswagen Santana",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "QUANTUM",
+      "PASSAT",
+      "VOYAGE"
+    ]
+  },
+  {
+    "query": "1988 Volkswagen Santana",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "QUANTUM",
+      "PASSAT",
+      "VOYAGE"
+    ]
+  },
+  {
+    "query": "1985 Volkswagen Quantum",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SANTANA",
+      "PARATI"
+    ]
+  },
+  {
+    "query": "2003 Volkswagen Quantum",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SANTANA",
+      "PARATI"
+    ]
+  },
+  {
+    "query": "1985 Volkswagen Parati",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOL",
+      "VOYAGE",
+      "QUANTUM"
+    ]
+  },
+  {
+    "query": "1985 Volkswagen Saveiro",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOL",
+      "PARATI"
+    ]
+  },
+  {
+    "query": "2017 Volkswagen Delivery 11.180",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DELIVERY",
+      "DELIVERY VAN"
+    ]
+  },
+  {
+    "query": "2024 Volkswagen Delivery 11.180",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DELIVERY",
+      "DELIVERY VAN"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Delivery 11.180",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DELIVERY",
+      "DELIVERY VAN"
+    ]
+  },
+  {
+    "query": "1985 Renault Express",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KANGOO",
+      "KANGOO EXPRESS",
+      "EXPRESS 1.6D BESTEL"
+    ]
+  },
+  {
+    "query": "1989 Renault Express",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KANGOO",
+      "KANGOO EXPRESS",
+      "EXPRESS 1.6D BESTEL"
+    ]
+  },
+  {
+    "query": "2000 Renault Express",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KANGOO",
+      "KANGOO EXPRESS",
+      "EXPRESS 1.6D BESTEL"
+    ]
+  },
+  {
+    "query": "2010 Renault Megane III R.S.",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "MEGANE III",
+      "MEGANE COUPE",
+      "Megane R.S."
+    ]
+  },
+  {
+    "query": "2014 Renault Megane III R.S.",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "MEGANE III",
+      "MEGANE COUPE",
+      "Megane R.S."
+    ]
+  },
+  {
+    "query": "2016 Renault Megane III R.S.",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "MEGANE III",
+      "MEGANE COUPE",
+      "Megane R.S."
+    ]
+  },
+  {
+    "query": "2018 Renault Megane R.S.",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "MEGANE IV",
+      "Megane III R.S."
+    ]
+  },
+  {
+    "query": "2022 Renault Megane R.S.",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "MEGANE IV",
+      "Megane III R.S."
+    ]
+  },
+  {
+    "query": "1964 Ford Mustang Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MUSTANG",
+      "MUSTANG GT",
+      "MUSTANG COUPE",
+      "MUSTANG CABRIOLET"
+    ]
+  },
+  {
+    "query": "1983 Ford Mustang Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MUSTANG",
+      "MUSTANG GT",
+      "MUSTANG COUPE",
+      "MUSTANG CABRIOLET"
+    ]
+  },
+  {
+    "query": "1991 Ford Mustang Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MUSTANG",
+      "MUSTANG GT",
+      "MUSTANG COUPE",
+      "MUSTANG CABRIOLET"
+    ]
+  },
+  {
+    "query": "2000 Ford Mustang Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MUSTANG",
+      "MUSTANG GT",
+      "MUSTANG COUPE",
+      "MUSTANG CABRIOLET"
+    ]
+  },
+  {
+    "query": "2004 Ford Mustang Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MUSTANG",
+      "MUSTANG GT",
+      "MUSTANG COUPE",
+      "MUSTANG CABRIOLET"
+    ]
+  },
+  {
+    "query": "2008 Ford Mustang Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MUSTANG",
+      "MUSTANG GT",
+      "MUSTANG COUPE",
+      "MUSTANG CABRIOLET"
+    ]
+  },
+  {
+    "query": "2024 Ford Mustang GT Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MUSTANG",
+      "MUSTANG GT",
+      "Mustang Convertible",
+      "Mustang GTD"
+    ]
+  },
+  {
+    "query": "2026 Ford Mustang GT Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MUSTANG",
+      "MUSTANG GT",
+      "Mustang Convertible",
+      "Mustang GTD"
     ]
   }
 ]
