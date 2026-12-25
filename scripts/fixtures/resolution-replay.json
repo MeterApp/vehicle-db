@@ -8009,7 +8009,7 @@
     "options": {
       "market": "DE"
     },
-    "expectedStatus": "YEAR_UNVERIFIED"
+    "expectedStatus": "SCOPE_UNVERIFIED"
   },
   {
     "query": "2011 Volkswagen Golf Cabriolet",
@@ -17228,6 +17228,484 @@
     "forbiddenModelNames": [
       "Fenomeno",
       "Revuelto"
+    ]
+  },
+  {
+    "query": "2017 Toyota Yaris ATIV",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "YARIS",
+      "YARIS CROSS",
+      "VIOS",
+      "GR YARIS"
+    ]
+  },
+  {
+    "query": "2021 Toyota Yaris ATIV",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "YARIS",
+      "YARIS CROSS",
+      "VIOS",
+      "GR YARIS"
+    ]
+  },
+  {
+    "query": "2024 Toyota Yaris ATIV",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "YARIS",
+      "YARIS CROSS",
+      "VIOS",
+      "GR YARIS"
+    ]
+  },
+  {
+    "query": "2026 Toyota Yaris ATIV",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "YARIS",
+      "YARIS CROSS",
+      "VIOS",
+      "GR YARIS"
+    ]
+  },
+  {
+    "query": "2023 Toyota Hilux Champ",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HILUX",
+      "Tamaraw",
+      "HiLux Single Cab",
+      "HiLux Extra Cab"
+    ]
+  },
+  {
+    "query": "2024 Toyota Hilux Champ",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HILUX",
+      "Tamaraw",
+      "HiLux Single Cab",
+      "HiLux Extra Cab"
+    ]
+  },
+  {
+    "query": "2026 Toyota Hilux Champ",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HILUX",
+      "Tamaraw",
+      "HiLux Single Cab",
+      "HiLux Extra Cab"
+    ]
+  },
+  {
+    "query": "2024 Geely Xingyuan",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "EX2",
+      "EX5",
+      "E2",
+      "E5"
+    ]
+  },
+  {
+    "query": "2025 Geely Xingyuan",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "EX2",
+      "EX5",
+      "E2",
+      "E5"
+    ]
+  },
+  {
+    "query": "2026 Geely Xingyuan",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "EX2",
+      "EX5",
+      "E2",
+      "E5"
+    ]
+  },
+  {
+    "query": "2022 Geely Geometry E",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E2",
+      "E5",
+      "EX5"
+    ]
+  },
+  {
+    "query": "2025 Geely Geometry E",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E2",
+      "E5",
+      "EX5"
+    ]
+  },
+  {
+    "query": "2023 Geely Galaxy L7",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galaxy L6",
+      "Galaxy E8"
+    ]
+  },
+  {
+    "query": "2025 Geely Galaxy L6",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galaxy L7",
+      "Galaxy E8"
+    ]
+  },
+  {
+    "query": "2024 Geely Galaxy E8",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galaxy L6",
+      "Galaxy L7",
+      "E5"
+    ]
+  },
+  {
+    "query": "2025 Geely Galaxy A7",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galaxy M9",
+      "Galaxy L7"
+    ]
+  },
+  {
+    "query": "2025 Geely Galaxy M9",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galaxy A7",
+      "Galaxy L7"
+    ]
+  },
+  {
+    "query": "2025 Geely Galaxy Xingyao 8",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galaxy Xingyao 6"
+    ]
+  },
+  {
+    "query": "2026 Geely Galaxy Xingyao 8",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galaxy Xingyao 6"
+    ]
+  },
+  {
+    "query": "2025 Geely Galaxy Xingyao 6",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galaxy Xingyao 8"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Polo GTI",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "POLO",
+      "ID. Polo GTI",
+      "ID. POLO",
+      "Golf GTI"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen ID. Polo GTI",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "POLO",
+      "Polo GTI",
+      "POLO GTI",
+      "ID. POLO"
+    ]
+  },
+  {
+    "query": "2020 Can-Am Ryker",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SPYDER",
+      "Spyder F3",
+      "Spyder RT",
+      "Canyon"
+    ]
+  },
+  {
+    "query": "2020 Can-Am Spyder F3",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SPYDER",
+      "Spyder RT",
+      "Ryker"
+    ]
+  },
+  {
+    "query": "2020 Can-Am Spyder RT",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SPYDER",
+      "Spyder F3",
+      "Ryker"
+    ]
+  },
+  {
+    "query": "2023 Can-Am Ryker",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SPYDER",
+      "Spyder F3",
+      "Spyder RT",
+      "Canyon"
+    ]
+  },
+  {
+    "query": "2023 Can-Am Spyder F3",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SPYDER",
+      "Spyder RT",
+      "Ryker"
+    ]
+  },
+  {
+    "query": "2023 Can-Am Spyder RT",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SPYDER",
+      "Spyder F3",
+      "Ryker"
+    ]
+  },
+  {
+    "query": "2027 Can-Am Ryker",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SPYDER",
+      "Spyder F3",
+      "Spyder RT",
+      "Canyon"
+    ]
+  },
+  {
+    "query": "2027 Can-Am Spyder F3",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SPYDER",
+      "Spyder RT",
+      "Ryker"
+    ]
+  },
+  {
+    "query": "2027 Can-Am Spyder RT",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SPYDER",
+      "Spyder F3",
+      "Ryker"
+    ]
+  },
+  {
+    "query": "2025 Can-Am Canyon",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ryker",
+      "Spyder F3",
+      "Spyder RT"
+    ]
+  },
+  {
+    "query": "2027 Can-Am Canyon",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ryker",
+      "Spyder F3",
+      "Spyder RT"
+    ]
+  },
+  {
+    "query": "2025 Can-Am Pulse",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Origin"
+    ]
+  },
+  {
+    "query": "2025 Can-Am Origin",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pulse"
+    ]
+  },
+  {
+    "query": "2026 Can-Am Pulse",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Origin"
+    ]
+  },
+  {
+    "query": "2026 Can-Am Origin",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pulse"
     ]
   }
 ]
