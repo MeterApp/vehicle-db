@@ -840,3 +840,17 @@ test("Mitsubishi's Evolutions, Alpine's coupes, the Skoda Favorit family and JAC
   expect(years("JAC", "Sei7")).toEqual(run(2019, 2020));
   expect(years("JAC", "J4")).toEqual(run(2018, 2020));
 });
+
+test("Honda's Chinese e:N cars, Indonesia's Toyota Agya and the new Alfa Romeo 33 Stradale keep to their dated years", () => {
+  const years = (make: string, model: string) =>
+    getAvailableYears().filter(year => getModels({ year }).some(r => r.makeName.toUpperCase() === make && r.modelName.toUpperCase() === model.toUpperCase())).sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("HONDA", "e:NP1")).toEqual(run(2022, 2025));
+  // Dongfeng Honda took the e:NS1 off its site during 2025.
+  expect(years("HONDA", "e:NS1")).toEqual(run(2022, 2025));
+  expect(years("HONDA", "e:NP2")).toEqual(run(2024, 2026));
+  expect(years("HONDA", "e:NS2")).toEqual(run(2024, 2026));
+  expect(years("HONDA", "P7")).toEqual(run(2025, 2026));
+  expect(years("TOYOTA", "Agya")).toEqual(run(2013, 2026));
+  expect(years("ALFA ROMEO", "33 Stradale")).toEqual([2026]);
+});
