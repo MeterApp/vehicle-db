@@ -785,3 +785,18 @@ test("dated Vauxhall UK Omega pages add the Omega Estate for 1996-2003 without r
   const omega = getModels({ makeId: 100101, year: 2001 }).find(r => r.modelName.toUpperCase() === "OMEGA");
   expect(omega?.modelId).toBe(1151091187);
 });
+
+test("Daihatsu's Indonesian Ayla, Ford's Puma ST and Fiesta ST and Ligier's light quadricycles keep to their dated years", () => {
+  const years = (make: string, model: string) =>
+    getAvailableYears().filter(year => getModels({ year }).some(r => r.makeName.toUpperCase() === make && r.modelName.toUpperCase() === model.toUpperCase())).sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("DAIHATSU", "Ayla")).toEqual(run(2013, 2026));
+  expect(years("DAIHATSU", "Sigra")).toEqual(run(2016, 2026));
+  expect(years("FORD", "Puma ST")).toEqual(run(2020, 2026));
+  // Ford Australia's 2023 page only announces the end of the car.
+  expect(years("FORD", "Fiesta ST")).toEqual([2005, ...run(2013, 2022)]);
+  expect(years("LIGIER", "JS50")).toEqual(run(2013, 2026));
+  expect(years("LIGIER", "JS50 L")).toEqual(run(2014, 2022));
+  expect(years("LIGIER", "JS60")).toEqual(run(2020, 2026));
+  expect(years("LIGIER", "Myli")).toEqual(run(2023, 2026));
+});
