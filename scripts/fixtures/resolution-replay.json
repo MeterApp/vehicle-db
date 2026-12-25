@@ -18328,5 +18328,501 @@
       "Tourrider Business",
       "TOURISMO RHD"
     ]
+  },
+  {
+    "query": "1982 Nissan March",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Micra",
+      "MICRA",
+      "March Box"
+    ]
+  },
+  {
+    "query": "1988 Nissan March",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Micra",
+      "MICRA",
+      "March Box"
+    ]
+  },
+  {
+    "query": "1990 Nissan March",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Micra",
+      "MICRA",
+      "March Box"
+    ]
+  },
+  {
+    "query": "1982 Nissan Prairie",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Prairie Joy"
+    ]
+  },
+  {
+    "query": "1989 Nissan Prairie",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Prairie Joy"
+    ]
+  },
+  {
+    "query": "1996 Nissan Prairie Joy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PRAIRIE",
+      "Prairie",
+      "LIBERTY"
+    ]
+  },
+  {
+    "query": "2009 Nissan NV200 Vanette Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV200",
+      "VANETTE",
+      "E-NV200"
+    ]
+  },
+  {
+    "query": "2016 Nissan NV200 Vanette Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV200",
+      "VANETTE",
+      "E-NV200"
+    ]
+  },
+  {
+    "query": "2026 Nissan NV200 Vanette Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV200",
+      "VANETTE",
+      "E-NV200"
+    ]
+  },
+  {
+    "query": "2002 Audi RS 6 Avant",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RS6",
+      "RS 6",
+      "S6 AVANT",
+      "S6",
+      "RS 6 AVANT PERFORMANCE"
+    ]
+  },
+  {
+    "query": "2004 Audi RS 6 Avant",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RS6",
+      "RS 6",
+      "S6 AVANT",
+      "S6",
+      "RS 6 AVANT PERFORMANCE"
+    ]
+  },
+  {
+    "query": "2009 Audi RS 6 Avant",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RS6",
+      "RS 6",
+      "S6 AVANT",
+      "S6",
+      "RS 6 AVANT PERFORMANCE"
+    ]
+  },
+  {
+    "query": "2010 Audi RS 6 Avant",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RS6",
+      "RS 6",
+      "S6 AVANT",
+      "S6",
+      "RS 6 AVANT PERFORMANCE"
+    ]
+  },
+  {
+    "query": "2003 Audi RS 6",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RS 6 Avant",
+      "RS 6 AVANT"
+    ]
+  },
+  {
+    "query": "2023 Audi RS 6 Avant performance",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RS 6 Avant",
+      "RS 6 AVANT",
+      "RS6 AVANT",
+      "RS 6 GT AVANT",
+      "RS6"
+    ]
+  },
+  {
+    "query": "2025 Audi RS 6 Avant performance",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RS 6 Avant",
+      "RS 6 AVANT",
+      "RS6 AVANT",
+      "RS 6 GT AVANT",
+      "RS6"
+    ]
+  },
+  {
+    "query": "1955 Toyota Crown",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Crown Station Wagon",
+      "CROWN COMFORT",
+      "Crown Majesta"
+    ]
+  },
+  {
+    "query": "1979 Toyota Crown",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Crown Station Wagon",
+      "CROWN COMFORT",
+      "Crown Majesta"
+    ]
+  },
+  {
+    "query": "1989 Toyota Crown",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Crown Station Wagon",
+      "CROWN COMFORT",
+      "Crown Majesta"
+    ]
+  },
+  {
+    "query": "1995 Toyota Crown Station Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Crown",
+      "CROWN",
+      "Crown Estate",
+      "Crown Majesta"
+    ]
+  },
+  {
+    "query": "2002 Toyota Crown Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Crown",
+      "CROWN",
+      "Crown Athlete",
+      "Crown Station Wagon",
+      "Crown Sport",
+      "Crown Signia"
+    ]
+  },
+  {
+    "query": "2025 Toyota Crown Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Crown",
+      "CROWN",
+      "Crown Athlete",
+      "Crown Station Wagon",
+      "Crown Sport",
+      "Crown Signia"
+    ]
+  },
+  {
+    "query": "2024 Toyota Crown Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Crown",
+      "CROWN",
+      "Crown Estate",
+      "Crown Signia",
+      "Crown AWD"
+    ]
+  },
+  {
+    "query": "2022 Toyota Fielder",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COROLLA",
+      "Corolla",
+      "AXIO",
+      "Corolla Touring Sports"
+    ]
+  },
+  {
+    "query": "2025 Toyota Fielder",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COROLLA",
+      "Corolla",
+      "AXIO",
+      "Corolla Touring Sports"
+    ]
+  },
+  {
+    "query": "1995 Toyota HiAce Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIACE",
+      "Hiace",
+      "REGIUS"
+    ]
+  },
+  {
+    "query": "2005 Toyota HiAce Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIACE",
+      "Hiace",
+      "REGIUS"
+    ]
+  },
+  {
+    "query": "2015 Toyota HiAce Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIACE",
+      "Hiace",
+      "REGIUS"
+    ]
+  },
+  {
+    "query": "2026 Toyota HiAce Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIACE",
+      "Hiace",
+      "REGIUS"
+    ]
+  },
+  {
+    "query": "2011 Cadillac CTS Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CTS",
+      "CTS-V Coupe",
+      "CTS Wagon",
+      "CTS-V"
+    ]
+  },
+  {
+    "query": "2013 Cadillac CTS Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CTS",
+      "CTS-V Coupe",
+      "CTS Wagon",
+      "CTS-V"
+    ]
+  },
+  {
+    "query": "2014 Cadillac CTS Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CTS",
+      "CTS-V Coupe",
+      "CTS Wagon",
+      "CTS-V"
+    ]
+  },
+  {
+    "query": "2007 Cadillac Escalade ESV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escalade",
+      "ESCALADE",
+      "ESCALADE EXT",
+      "Escalade EXT"
+    ]
+  },
+  {
+    "query": "2002 Cadillac Escalade EXT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escalade",
+      "ESCALADE",
+      "Escalade ESV",
+      "ESCALADE HYBRID"
+    ]
+  },
+  {
+    "query": "2007 Cadillac Escalade EXT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escalade",
+      "ESCALADE",
+      "Escalade ESV",
+      "ESCALADE HYBRID"
+    ]
+  },
+  {
+    "query": "2012 Cadillac Escalade EXT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escalade",
+      "ESCALADE",
+      "Escalade ESV",
+      "ESCALADE HYBRID"
+    ]
   }
 ]
