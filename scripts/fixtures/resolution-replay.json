@@ -17707,5 +17707,626 @@
     "forbiddenModelNames": [
       "Pulse"
     ]
+  },
+  {
+    "query": "2018 Audi Q2L",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q2",
+      "SQ2"
+    ]
+  },
+  {
+    "query": "2018 Audi Q5L",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q5",
+      "SQ5",
+      "Q5L Sportback",
+      "Q5 SPORTBACK"
+    ]
+  },
+  {
+    "query": "2021 Audi Q2L",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q2",
+      "SQ2"
+    ]
+  },
+  {
+    "query": "2021 Audi Q5L",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q5",
+      "SQ5",
+      "Q5L Sportback",
+      "Q5 SPORTBACK"
+    ]
+  },
+  {
+    "query": "2026 Audi Q2L",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q2",
+      "SQ2"
+    ]
+  },
+  {
+    "query": "2026 Audi Q5L",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q5",
+      "SQ5",
+      "Q5L Sportback",
+      "Q5 SPORTBACK"
+    ]
+  },
+  {
+    "query": "2021 Audi Q5L Sportback",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q5",
+      "Q5L",
+      "Q5 SPORTBACK",
+      "SQ5 Sportback"
+    ]
+  },
+  {
+    "query": "2026 Audi Q5L Sportback",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q5",
+      "Q5L",
+      "Q5 SPORTBACK",
+      "SQ5 Sportback"
+    ]
+  },
+  {
+    "query": "2022 Audi Q5 e-tron",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q5",
+      "Q5L",
+      "Q4 E-TRON",
+      "Q5 e",
+      "E-TRON"
+    ]
+  },
+  {
+    "query": "2022 Audi Q6 Roadjet",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q6",
+      "Q6L e-tron",
+      "Q6 E-TRON"
+    ]
+  },
+  {
+    "query": "2022 Audi A7L",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A7",
+      "A7 SPORTBACK",
+      "A8L"
+    ]
+  },
+  {
+    "query": "2026 Audi Q5 e-tron",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q5",
+      "Q5L",
+      "Q4 E-TRON",
+      "Q5 e",
+      "E-TRON"
+    ]
+  },
+  {
+    "query": "2026 Audi Q6 Roadjet",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q6",
+      "Q6L e-tron",
+      "Q6 E-TRON"
+    ]
+  },
+  {
+    "query": "2026 Audi A7L",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A7",
+      "A7 SPORTBACK",
+      "A8L"
+    ]
+  },
+  {
+    "query": "2025 Audi E5 Sportback",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A5 SPORTBACK",
+      "A5L Sportback"
+    ]
+  },
+  {
+    "query": "2026 Audi E5 Sportback",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A5 SPORTBACK",
+      "A5L Sportback"
+    ]
+  },
+  {
+    "query": "2026 Audi E7X",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q7",
+      "E-TRON"
+    ]
+  },
+  {
+    "query": "2022 Audi A3L",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A3",
+      "A3 SEDAN",
+      "A3 LIMOUSINE",
+      "A3 SPORTBACK"
+    ]
+  },
+  {
+    "query": "2020 Audi A4L",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A4",
+      "A4 LIMOUSINE",
+      "A4 AVANT"
+    ]
+  },
+  {
+    "query": "2025 Audi A5L",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A5",
+      "A5L Sportback",
+      "A5 SPORTBACK"
+    ]
+  },
+  {
+    "query": "2026 Audi A5L Sportback",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A5",
+      "A5L",
+      "A5 SPORTBACK"
+    ]
+  },
+  {
+    "query": "2020 Audi A6L",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A6",
+      "A6 LIMOUSINE",
+      "A6 AVANT"
+    ]
+  },
+  {
+    "query": "2026 Audi A6L e-tron",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A6",
+      "A6L",
+      "A6 E-TRON"
+    ]
+  },
+  {
+    "query": "2025 Audi Q6L e-tron",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q6",
+      "Q6L Sportback e-tron",
+      "Q6 E-TRON"
+    ]
+  },
+  {
+    "query": "2025 Audi Q6L Sportback e-tron",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q6",
+      "Q6L e-tron",
+      "Q6 E-TRON"
+    ]
+  },
+  {
+    "query": "2000 Ford Focus Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Focus",
+      "Focus Estate",
+      "Focus Hatchback",
+      "Focus Coupe",
+      "Focus Station Wagon"
+    ]
+  },
+  {
+    "query": "2002 Ford Focus Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Focus",
+      "Focus Estate",
+      "Focus Hatchback",
+      "Focus Coupe",
+      "Focus Station Wagon"
+    ]
+  },
+  {
+    "query": "2007 Ford Focus Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Focus",
+      "Focus Estate",
+      "Focus Hatchback",
+      "Focus Coupe",
+      "Focus Station Wagon"
+    ]
+  },
+  {
+    "query": "2012 Ford Focus Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Focus",
+      "Focus Estate",
+      "Focus Hatchback",
+      "Focus Coupe",
+      "Focus Station Wagon"
+    ]
+  },
+  {
+    "query": "2014 Ford Focus Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Focus",
+      "Focus Estate",
+      "Focus Hatchback",
+      "Focus Coupe",
+      "Focus Station Wagon"
+    ]
+  },
+  {
+    "query": "2018 Ford Focus Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Focus",
+      "Focus Estate",
+      "Focus Hatchback",
+      "Focus Coupe",
+      "Focus Station Wagon"
+    ]
+  },
+  {
+    "query": "2009 Ford Focus Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Focus",
+      "Focus Sedan",
+      "FOCUS CC-1"
+    ]
+  },
+  {
+    "query": "2014 Ford Focus Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Focus",
+      "Focus Sedan",
+      "Focus Estate"
+    ]
+  },
+  {
+    "query": "2016 Isuzu NPR-HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NPR",
+      "NPR-XD",
+      "NPR/NPR-HD",
+      "NQR"
+    ]
+  },
+  {
+    "query": "2020 Isuzu NPR-HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NPR",
+      "NPR-XD",
+      "NPR/NPR-HD",
+      "NQR"
+    ]
+  },
+  {
+    "query": "2025 Isuzu NPR-HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NPR",
+      "NPR-XD",
+      "NPR/NPR-HD",
+      "NQR"
+    ]
+  },
+  {
+    "query": "2027 Isuzu NPR-HD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NPR",
+      "NPR-XD",
+      "NPR/NPR-HD",
+      "NQR"
+    ]
+  },
+  {
+    "query": "2024 Isuzu NPR-XD",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NPR",
+      "NPR-HD",
+      "NQR"
+    ]
+  },
+  {
+    "query": "2021 Isuzu NPR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NPR-HD",
+      "NPR-XD"
+    ]
+  },
+  {
+    "query": "2024 Isuzu NQR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NRR",
+      "NPR-HD"
+    ]
+  },
+  {
+    "query": "2024 Isuzu NRR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NQR",
+      "NPR-HD"
+    ]
+  },
+  {
+    "query": "2022 Isuzu FTR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FVR",
+      "NRR"
+    ]
+  },
+  {
+    "query": "2025 Isuzu FVR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FTR"
+    ]
+  },
+  {
+    "query": "2022 Mercedes-Benz Tourrider Business",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 5
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tourrider Premium",
+      "TOURISMO RHD"
+    ]
+  },
+  {
+    "query": "2026 Mercedes-Benz Tourrider Business",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 5
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tourrider Premium",
+      "TOURISMO RHD"
+    ]
+  },
+  {
+    "query": "2022 Mercedes-Benz Tourrider Premium",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 5
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tourrider Business",
+      "TOURISMO RHD"
+    ]
+  },
+  {
+    "query": "2026 Mercedes-Benz Tourrider Premium",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 5
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tourrider Business",
+      "TOURISMO RHD"
+    ]
   }
 ]
