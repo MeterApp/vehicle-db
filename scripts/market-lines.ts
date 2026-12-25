@@ -111,7 +111,7 @@ export interface Compact {
   makes: { make_id: number; make_name: string }[];
   modelNames: string[];
   models: [number, number, number, number, number, number][];
-  reviewedMarkets: { sets: string[][]; rows: number[] };
+  reviewedMarkets: { sets: string[][]; rows?: number[]; steps?: number[] };
 }
 
 /** Upper case, accents dropped, anything but letters and digits a single space. */

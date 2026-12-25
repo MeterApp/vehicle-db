@@ -29286,5 +29286,652 @@
       "LEON",
       "LEON E-HYBRID150"
     ]
+  },
+  {
+    "query": "1985 Chevrolet Astro Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy Van",
+      "Sport Van G30",
+      "Sport Van G10/20"
+    ]
+  },
+  {
+    "query": "1989 Chevrolet Astro Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy Van",
+      "Sport Van G30",
+      "Sport Van G10/20"
+    ]
+  },
+  {
+    "query": "1984 Chevrolet Chevy Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Astro Van",
+      "Sport Van G30",
+      "Sport Van G10/20"
+    ]
+  },
+  {
+    "query": "1989 Chevrolet Chevy Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Astro Van",
+      "Sport Van G30",
+      "Sport Van G10/20"
+    ]
+  },
+  {
+    "query": "1984 Chevrolet Sport Van G10/20",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sport Van G30",
+      "Chevy Van",
+      "Astro Van"
+    ]
+  },
+  {
+    "query": "1995 Chevrolet Sport Van G10/20",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sport Van G30",
+      "Chevy Van",
+      "Astro Van"
+    ]
+  },
+  {
+    "query": "1984 Chevrolet Sport Van G30",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sport Van G10/20",
+      "Chevy Van",
+      "Astro Van"
+    ]
+  },
+  {
+    "query": "1995 Chevrolet Sport Van G30",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sport Van G10/20",
+      "Chevy Van",
+      "Astro Van"
+    ]
+  },
+  {
+    "query": "1984 Chevrolet Celebrity Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celebrity"
+    ]
+  },
+  {
+    "query": "1990 Chevrolet Celebrity Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celebrity"
+    ]
+  },
+  {
+    "query": "1988 Chevrolet Celebrity",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celebrity Wagon"
+    ]
+  },
+  {
+    "query": "1984 Chevrolet Cavalier Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cavalier"
+    ]
+  },
+  {
+    "query": "1994 Chevrolet Cavalier Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cavalier"
+    ]
+  },
+  {
+    "query": "1988 Chevrolet Cavalier",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cavalier Wagon"
+    ]
+  },
+  {
+    "query": "1984 Chevrolet Caprice Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Caprice"
+    ]
+  },
+  {
+    "query": "1996 Chevrolet Caprice Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Caprice"
+    ]
+  },
+  {
+    "query": "1988 Chevrolet Caprice",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Caprice Wagon"
+    ]
+  },
+  {
+    "query": "1984 Chevrolet S-10 Pickup",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S-10 Cab Chassis",
+      "S-10 Blazer",
+      "Blazer"
+    ]
+  },
+  {
+    "query": "1989 Chevrolet S-10 Pickup",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S-10 Cab Chassis",
+      "S-10 Blazer",
+      "Blazer"
+    ]
+  },
+  {
+    "query": "1984 Chevrolet S-10 Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S-10 Pickup",
+      "S-10 Blazer"
+    ]
+  },
+  {
+    "query": "1991 Chevrolet S-10 Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S-10 Pickup",
+      "S-10 Blazer"
+    ]
+  },
+  {
+    "query": "1984 Nissan Pickup",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Truck Cab Chassis",
+      "Frontier"
+    ]
+  },
+  {
+    "query": "1989 Nissan Pickup",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Truck Cab Chassis",
+      "Frontier"
+    ]
+  },
+  {
+    "query": "1985 Nissan Truck Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pickup",
+      "Frontier"
+    ]
+  },
+  {
+    "query": "1989 Nissan Truck Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pickup",
+      "Frontier"
+    ]
+  },
+  {
+    "query": "1984 Nissan Sentra Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sentra"
+    ]
+  },
+  {
+    "query": "1990 Nissan Sentra Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sentra"
+    ]
+  },
+  {
+    "query": "1987 Nissan Sentra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sentra Wagon"
+    ]
+  },
+  {
+    "query": "1984 Nissan Maxima Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maxima"
+    ]
+  },
+  {
+    "query": "1988 Nissan Maxima Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maxima"
+    ]
+  },
+  {
+    "query": "1987 Nissan Maxima",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maxima Wagon"
+    ]
+  },
+  {
+    "query": "1986 Nissan Stanza Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Stanza"
+    ]
+  },
+  {
+    "query": "1988 Nissan Stanza Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Stanza"
+    ]
+  },
+  {
+    "query": "1987 Nissan Stanza",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Stanza Wagon"
+    ]
+  },
+  {
+    "query": "2007 Nissan Versa Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Versa",
+      "Versa Note"
+    ]
+  },
+  {
+    "query": "2009 Nissan Versa Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Versa",
+      "Versa Note"
+    ]
+  },
+  {
+    "query": "2012 Nissan Versa Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Versa",
+      "Versa Note"
+    ]
+  },
+  {
+    "query": "2013 Nissan Versa Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Versa",
+      "Versa Note"
+    ]
+  },
+  {
+    "query": "1986 Volkswagen Jetta GLI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Jetta",
+      "GLI",
+      "Jetta SportWagen"
+    ]
+  },
+  {
+    "query": "1992 Volkswagen Jetta GLI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Jetta",
+      "GLI",
+      "Jetta SportWagen"
+    ]
+  },
+  {
+    "query": "2006 Volkswagen Jetta GLI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Jetta",
+      "GLI",
+      "Jetta SportWagen"
+    ]
+  },
+  {
+    "query": "2012 Volkswagen Jetta GLI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Jetta",
+      "GLI",
+      "Jetta SportWagen"
+    ]
+  },
+  {
+    "query": "2018 Volkswagen Jetta GLI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Jetta",
+      "GLI",
+      "Jetta SportWagen"
+    ]
+  },
+  {
+    "query": "2010 Volkswagen Jetta GLI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Jetta",
+      "Jetta SportWagen"
+    ]
+  },
+  {
+    "query": "1988 Volkswagen Jetta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Jetta GLI"
+    ]
+  },
+  {
+    "query": "2023 Hyundai Mufasa",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ix35",
+      "Tucson"
+    ]
+  },
+  {
+    "query": "2024 Hyundai Mufasa",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ix35",
+      "Tucson"
+    ]
+  },
+  {
+    "query": "2026 Hyundai Mufasa",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ix35",
+      "Tucson"
+    ]
+  },
+  {
+    "query": "2022 Hyundai Mufasa",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "ix35",
+      "Tucson"
+    ]
+  },
+  {
+    "query": "2026 Hyundai IONIQ V",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "IONIQ",
+      "IONIQ 5",
+      "IONIQ 6"
+    ]
   }
 ]

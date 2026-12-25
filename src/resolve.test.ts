@@ -4,6 +4,7 @@ import { evaluateVisualCompatibility, type IdentityGraph, type VisualCompatibili
 import { validateIdentityGraph } from "../scripts/identity-types";
 import graphData from "./identity-data";
 import catalogData from "./data";
+import { reviewedMarketRows, toReviewedSteps } from "./reviewed-markets";
 const evidence = [{ id:"ev", sourceId:"fixture", url:"https://example.com/fixture", retrievedAt:"2026-09-24", note:"Synthetic test fixture, not production vehicle evidence" }];
 const catalog = { makes:[{make_id:1,make_name:"Example"}], modelNames:["Car","Car Sport"], sources:[{source_id:"fixture"}], models:[[2024,1,10,0,2,1],[2025,1,10,0,2,1],[2024,1,11,1,2,1]] };
 function fixture(): IdentityGraph {
@@ -280,21 +281,26 @@ describe("the market of reviewed manufacturer rows", () => {
     expect(resolveVehicle("2012 Nissan Navara D40")).toMatchObject({ status: "MATCHED", selection: { depth: "catalog", visualIdentityIds: [] } });
   });
   test("the bundle carries one sorted market set per reviewed row", () => {
-    const { sets, rows } = catalogData.reviewedMarkets;
-    expect(rows.length % 2).toBe(0);
-    expect(rows.length / 2).toBeGreaterThan(400);
+    const rows = reviewedMarketRows(catalogData.reviewedMarkets);
+    expect(catalogData.reviewedMarkets.steps.length).toBe(rows.length * 2);
+    expect(rows.length).toBeGreaterThan(400);
     const reviewedSources = ["manufacturer-reviewed", "manufacturer-reviewed-catalog"].map(id => 2 ** catalogData.sources.findIndex(s => s.source_id === id));
-    for (let i = 0; i < rows.length; i += 2) {
-      const row = catalogData.models[rows[i]], set = sets[rows[i + 1]];
+    for (const [i, [index, set]] of rows.entries()) {
+      const row = catalogData.models[index];
       expect(reviewedSources.some(bit => (row[5] & bit) !== 0)).toBe(true);
       expect(set.length).toBeGreaterThan(0);
       expect(set.every(market => /^[A-Z]{2}$/.test(market))).toBe(true);
       expect([...set].sort()).toEqual(set);
-      if (i) expect(rows[i]).toBeGreaterThan(rows[i - 2]);
+      if (i) expect(index).toBeGreaterThan(rows[i - 1][0]);
     }
-    // About 9 bytes per reviewed row: 2.201.0 carries 33.8 kB beside 8 MB of data. Room for roughly 5,300 rows;
-    // past that, store row numbers as differences instead of raising this again.
+    // Row numbers are stored as differences from 2.215.0 on, which took 49.6 kB to 27.8 kB.
     expect(JSON.stringify(catalogData.reviewedMarkets).length).toBeLessThan(49152);
+  });
+  test("both forms of the mask read the same rows", () => {
+    const sets = [["AU"], ["US"]], rows = [3, 0, 4, 1, 900, 0];
+    expect(toReviewedSteps(rows)).toEqual([3, 0, 1, 1, 896, 0]);
+    expect(reviewedMarketRows({ sets, steps: toReviewedSteps(rows) })).toEqual(reviewedMarketRows({ sets, rows }));
+    expect(reviewedMarketRows({ sets, rows })).toEqual([[3, ["AU"]], [4, ["US"]], [900, ["AU"]]]);
   });
   test("an isolated resolver reads the mask, a linked scoped identity and neither", () => {
     const graph = fixture();

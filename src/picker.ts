@@ -1,4 +1,5 @@
 import data from "./data";
+import { reviewedMarketRows } from "./reviewed-markets";
 
 /**
  * Year → make → model lists ready for a form: one entry per name (sources spell and classify the same car
@@ -124,8 +125,7 @@ function scopeOf(country: string): Scope {
   if (!scope) {
     const sources = sourcesFor(country);
     const reviewed = new Set<Row>();
-    const { sets, rows } = data.reviewedMarkets;
-    for (let i = 0; i + 1 < rows.length; i += 2) if (sets[rows[i + 1]]?.includes(country)) reviewed.add(data.models[rows[i]]);
+    for (const [row, markets] of reviewedMarketRows(data.reviewedMarkets)) if (markets.includes(country)) reviewed.add(data.models[row]);
     scope = { country: maskOf(sources.countrySourceIds), region: maskOf(sources.regionSourceIds), reviewed };
     // Codes come from callers' input: only remember countries that some source covers.
     if (scope.country || scope.region || reviewed.size) scopes.set(country, scope);
