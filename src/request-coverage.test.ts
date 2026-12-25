@@ -511,6 +511,27 @@ test("U.S. vans, wagons and small trucks of the 1980s, the Jetta GLI, the Versa 
   expect(years("HYUNDAI", "IONIQ V")).toEqual([2026]);
 });
 
+test("U.S. Dodge minivans, Toyota trucks and wagons of the 1980s, Roush's own vehicles and Bugatti's coachbuilt cars keep to their dated years", () => {
+  const years = (make: string, model: string) =>
+    getAvailableYears().filter(year => getModels({ year }).some(r => r.makeName.toUpperCase() === make && r.modelName.toUpperCase() === model.toUpperCase())).sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("DODGE", "Caravan").slice(0, 7)).toEqual(run(1984, 1990));
+  expect(years("DODGE", "Grand Caravan")[0]).toBe(1987);
+  // Built for 2021 only, then brought back for 2023.
+  expect(years("DODGE", "Durango SRT Hellcat")).toEqual([2021, ...run(2023, 2026)]);
+  expect(years("TOYOTA", "Pick-Up")).toEqual(run(1984, 1995));
+  expect(years("TOYOTA", "Cab/Chassis")).toEqual(run(1984, 1993));
+  expect(years("TOYOTA", "Cargo Van")).toEqual(run(1984, 1989));
+  expect(years("TOYOTA", "Cressida Wagon")).toEqual(run(1984, 1987));
+  expect(years("TOYOTA", "Tercel Wagon")).toEqual(run(1984, 1988));
+  expect(years("ROUSH PERFORMANCE", "F-150")).toEqual(run(2014, 2020));
+  // Roush built no Stage 3 Mustang for 2005 or 2018.
+  expect(years("ROUSH PERFORMANCE", "Stage 3 Mustang")).toEqual([...run(2001, 2004), ...run(2006, 2017), 2019, 2020]);
+  expect(years("ROUSH PERFORMANCE", "Stage 3 F-150 Super Crew")).toEqual(run(2006, 2008));
+  expect(years("BUGATTI", "Centodieci")).toEqual([2022]);
+  expect(years("BUGATTI", "Divo")).toEqual([2020, 2021]);
+});
+
 test("dated Renault Türkiye pages add the Symbol 2013-2020 under the existing Symbol model", () => {
   const before = searchVehicles("2012 Renault Symbol", { fuzzy: false }).find(r => r.kind === "model");
   for (const year of [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021]) {

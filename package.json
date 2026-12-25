@@ -1,6 +1,6 @@
 {
   "name": "@meterapp/vehicle-db",
-  "version": "2.215.0",
+  "version": "2.216.0",
   "description": "Free offline car make, model and year database for Node.js, not only for US cars: year/make/model dropdowns by country, autocomplete and validation for cars, motorcycles, trucks and buses from US, UK, EU, Brazilian, Australian, New Zealand and Malaysian public data",
   "repository": {
     "type": "git",
