@@ -19470,5 +19470,579 @@
       "RS7 SPORTBACK",
       "RS 6 Avant performance"
     ]
+  },
+  {
+    "query": "2016 Land Rover Range Rover Evoque Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Range Rover Evoque",
+      "RANGE ROVER EVOQUE",
+      "Range Rover Evoque Coupe",
+      "RANGE ROVER EVOQUE COUPE"
+    ]
+  },
+  {
+    "query": "2017 Land Rover Range Rover Evoque Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Range Rover Evoque",
+      "RANGE ROVER EVOQUE",
+      "Range Rover Evoque Coupe",
+      "RANGE ROVER EVOQUE COUPE"
+    ]
+  },
+  {
+    "query": "2018 Land Rover Range Rover Evoque Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Range Rover Evoque",
+      "RANGE ROVER EVOQUE",
+      "Range Rover Evoque Coupe",
+      "RANGE ROVER EVOQUE COUPE"
+    ]
+  },
+  {
+    "query": "2019 Land Rover Range Rover Evoque Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Range Rover Evoque",
+      "RANGE ROVER EVOQUE",
+      "Range Rover Evoque Coupe",
+      "RANGE ROVER EVOQUE COUPE"
+    ]
+  },
+  {
+    "query": "2012 Land Rover Range Rover Evoque Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Range Rover Evoque",
+      "RANGE ROVER EVOQUE",
+      "Range Rover Evoque Convertible"
+    ]
+  },
+  {
+    "query": "2013 Land Rover Range Rover Evoque Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Range Rover Evoque",
+      "RANGE ROVER EVOQUE",
+      "Range Rover Evoque Convertible"
+    ]
+  },
+  {
+    "query": "2014 Land Rover Range Rover Evoque Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Range Rover Evoque",
+      "RANGE ROVER EVOQUE",
+      "Range Rover Evoque Convertible"
+    ]
+  },
+  {
+    "query": "2015 Land Rover Range Rover Evoque Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Range Rover Evoque",
+      "RANGE ROVER EVOQUE",
+      "Range Rover Evoque Convertible"
+    ]
+  },
+  {
+    "query": "2016 Land Rover Range Rover Evoque Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Range Rover Evoque",
+      "RANGE ROVER EVOQUE",
+      "Range Rover Evoque Convertible"
+    ]
+  },
+  {
+    "query": "2004 MINI Cooper S Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COOPER S",
+      "Cooper",
+      "COOPER",
+      "Cooper Convertible",
+      "COOPER S ROADSTER"
+    ]
+  },
+  {
+    "query": "2005 MINI Cooper S Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COOPER S",
+      "Cooper",
+      "COOPER",
+      "Cooper Convertible",
+      "COOPER S ROADSTER"
+    ]
+  },
+  {
+    "query": "2006 MINI Cooper S Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COOPER S",
+      "Cooper",
+      "COOPER",
+      "Cooper Convertible",
+      "COOPER S ROADSTER"
+    ]
+  },
+  {
+    "query": "2007 MINI Cooper S Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COOPER S",
+      "Cooper",
+      "COOPER",
+      "Cooper Convertible",
+      "COOPER S ROADSTER"
+    ]
+  },
+  {
+    "query": "2008 MINI Cooper S Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COOPER S",
+      "Cooper",
+      "COOPER",
+      "Cooper Convertible",
+      "COOPER S ROADSTER"
+    ]
+  },
+  {
+    "query": "2009 MINI Cooper S Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COOPER S",
+      "Cooper",
+      "COOPER",
+      "Cooper Convertible",
+      "COOPER S ROADSTER"
+    ]
+  },
+  {
+    "query": "2010 MINI Cooper S Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COOPER S",
+      "Cooper",
+      "COOPER",
+      "Cooper Convertible",
+      "COOPER S ROADSTER"
+    ]
+  },
+  {
+    "query": "2011 MINI Cooper S Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COOPER S",
+      "Cooper",
+      "COOPER",
+      "Cooper Convertible",
+      "COOPER S ROADSTER"
+    ]
+  },
+  {
+    "query": "2012 MINI Cooper S Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COOPER S",
+      "Cooper",
+      "COOPER",
+      "Cooper Convertible",
+      "COOPER S ROADSTER"
+    ]
+  },
+  {
+    "query": "2013 MINI Cooper S Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COOPER S",
+      "Cooper",
+      "COOPER",
+      "Cooper Convertible",
+      "COOPER S ROADSTER"
+    ]
+  },
+  {
+    "query": "2014 MINI Cooper S Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COOPER S",
+      "Cooper",
+      "COOPER",
+      "Cooper Convertible",
+      "COOPER S ROADSTER"
+    ]
+  },
+  {
+    "query": "2015 MINI Cooper S Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COOPER S",
+      "Cooper",
+      "COOPER",
+      "Cooper Convertible",
+      "COOPER S ROADSTER"
+    ]
+  },
+  {
+    "query": "2025 Mitsubishi Destinator",
+    "cohort": "synthetic",
+    "options": {
+      "market": "VN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XFORCE",
+      "XPANDER",
+      "Outlander"
+    ]
+  },
+  {
+    "query": "2026 Mitsubishi Destinator",
+    "cohort": "synthetic",
+    "options": {
+      "market": "VN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XFORCE",
+      "XPANDER",
+      "Outlander"
+    ]
+  },
+  {
+    "query": "2025 Mitsubishi Destinator",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XFORCE",
+      "XPANDER",
+      "Outlander"
+    ]
+  },
+  {
+    "query": "2026 Mitsubishi Destinator",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XFORCE",
+      "XPANDER",
+      "Outlander"
+    ]
+  },
+  {
+    "query": "2025 Mitsubishi Destinator",
+    "cohort": "synthetic",
+    "options": {
+      "market": "PH"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XFORCE",
+      "XPANDER",
+      "Outlander"
+    ]
+  },
+  {
+    "query": "2026 Mitsubishi Destinator",
+    "cohort": "synthetic",
+    "options": {
+      "market": "PH"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XFORCE",
+      "XPANDER",
+      "Outlander"
+    ]
+  },
+  {
+    "query": "2023 Mitsubishi Xforce",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Destinator",
+      "XPANDER",
+      "Outlander Sport"
+    ]
+  },
+  {
+    "query": "2024 Mitsubishi Xforce",
+    "cohort": "synthetic",
+    "options": {
+      "market": "VN"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Destinator",
+      "XPANDER",
+      "Outlander Sport"
+    ]
+  },
+  {
+    "query": "2025 Mitsubishi Xforce",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Destinator",
+      "XPANDER",
+      "Outlander Sport"
+    ]
+  },
+  {
+    "query": "2002 Nissan Platina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Aprio",
+      "Sentra",
+      "Tsuru"
+    ]
+  },
+  {
+    "query": "2003 Nissan Platina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Aprio",
+      "Sentra",
+      "Tsuru"
+    ]
+  },
+  {
+    "query": "2004 Nissan Platina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Aprio",
+      "Sentra",
+      "Tsuru"
+    ]
+  },
+  {
+    "query": "2005 Nissan Platina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Aprio",
+      "Sentra",
+      "Tsuru"
+    ]
+  },
+  {
+    "query": "2006 Nissan Platina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Aprio",
+      "Sentra",
+      "Tsuru"
+    ]
+  },
+  {
+    "query": "2007 Nissan Platina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Aprio",
+      "Sentra",
+      "Tsuru"
+    ]
+  },
+  {
+    "query": "2008 Nissan Platina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Aprio",
+      "Sentra",
+      "Tsuru"
+    ]
+  },
+  {
+    "query": "2009 Nissan Platina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Aprio",
+      "Sentra",
+      "Tsuru"
+    ]
+  },
+  {
+    "query": "2010 Nissan Platina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Aprio",
+      "Sentra",
+      "Tsuru"
+    ]
+  },
+  {
+    "query": "2008 Nissan Aprio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Platina",
+      "TIIDA",
+      "Tiida"
+    ]
+  },
+  {
+    "query": "2009 Nissan Aprio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Platina",
+      "TIIDA",
+      "Tiida"
+    ]
+  },
+  {
+    "query": "2010 Nissan Aprio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Platina",
+      "TIIDA",
+      "Tiida"
+    ]
   }
 ]
