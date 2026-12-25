@@ -28654,5 +28654,637 @@
     "forbiddenModelNames": [
       "SOLARA"
     ]
+  },
+  {
+    "query": "2022 EXEED LX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TXL",
+      "RX",
+      "VX"
+    ]
+  },
+  {
+    "query": "2023 EXEED LX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TXL",
+      "RX",
+      "VX"
+    ]
+  },
+  {
+    "query": "2024 EXEED LX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TXL",
+      "RX",
+      "VX"
+    ]
+  },
+  {
+    "query": "2025 EXEED LX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TXL",
+      "RX",
+      "VX"
+    ]
+  },
+  {
+    "query": "2026 EXEED LX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TXL",
+      "RX",
+      "VX"
+    ]
+  },
+  {
+    "query": "2022 EXEED TXL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LX",
+      "RX",
+      "VX"
+    ]
+  },
+  {
+    "query": "2023 EXEED TXL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LX",
+      "RX",
+      "VX"
+    ]
+  },
+  {
+    "query": "2024 EXEED TXL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LX",
+      "RX",
+      "VX"
+    ]
+  },
+  {
+    "query": "2025 EXEED TXL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LX",
+      "RX",
+      "VX"
+    ]
+  },
+  {
+    "query": "2026 EXEED TXL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LX",
+      "RX",
+      "VX"
+    ]
+  },
+  {
+    "query": "2022 EXEED VX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TXL",
+      "RX"
+    ]
+  },
+  {
+    "query": "2023 EXEED VX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TXL",
+      "RX"
+    ]
+  },
+  {
+    "query": "2024 EXEED VX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TXL",
+      "RX"
+    ]
+  },
+  {
+    "query": "2025 EXEED VX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TXL",
+      "RX"
+    ]
+  },
+  {
+    "query": "2026 EXEED VX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TXL",
+      "RX"
+    ]
+  },
+  {
+    "query": "2023 EXEED RX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TXL",
+      "VX"
+    ]
+  },
+  {
+    "query": "2024 EXEED RX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TXL",
+      "VX"
+    ]
+  },
+  {
+    "query": "2025 EXEED RX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TXL",
+      "VX"
+    ]
+  },
+  {
+    "query": "2026 EXEED RX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TXL",
+      "VX"
+    ]
+  },
+  {
+    "query": "2026 EXEED ET",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RX",
+      "VX"
+    ]
+  },
+  {
+    "query": "2026 EXEED MX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TXL",
+      "RX"
+    ]
+  },
+  {
+    "query": "2023 Geely Monjaro",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Okavango",
+      "STARRAY",
+      "MONJARO EM-I"
+    ]
+  },
+  {
+    "query": "2024 Geely Monjaro",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Okavango",
+      "STARRAY",
+      "MONJARO EM-I"
+    ]
+  },
+  {
+    "query": "2025 Geely Monjaro",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Okavango",
+      "STARRAY",
+      "MONJARO EM-I"
+    ]
+  },
+  {
+    "query": "2026 Geely Monjaro",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Okavango",
+      "STARRAY",
+      "MONJARO EM-I"
+    ]
+  },
+  {
+    "query": "2023 Geely Tugella",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Monjaro"
+    ]
+  },
+  {
+    "query": "2024 Geely Tugella",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Monjaro"
+    ]
+  },
+  {
+    "query": "2025 Geely Tugella",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Monjaro"
+    ]
+  },
+  {
+    "query": "2024 Geely Okavango",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Monjaro"
+    ]
+  },
+  {
+    "query": "2025 Geely Okavango",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Monjaro"
+    ]
+  },
+  {
+    "query": "2026 Geely Okavango",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Monjaro"
+    ]
+  },
+  {
+    "query": "2024 Geely Preface",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Emgrand"
+    ]
+  },
+  {
+    "query": "2025 Geely Preface",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Emgrand"
+    ]
+  },
+  {
+    "query": "2026 Geely Preface",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Emgrand"
+    ]
+  },
+  {
+    "query": "2023 Geely Emgrand",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Preface"
+    ]
+  },
+  {
+    "query": "2024 Geely Emgrand",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Preface"
+    ]
+  },
+  {
+    "query": "2025 Geely Emgrand",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Preface"
+    ]
+  },
+  {
+    "query": "2026 Geely Emgrand",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Preface"
+    ]
+  },
+  {
+    "query": "2023 Geely Geometry C",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Geometry E"
+    ]
+  },
+  {
+    "query": "2024 Geely Geometry C",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Geometry E"
+    ]
+  },
+  {
+    "query": "2025 Geely Geometry C",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Geometry E"
+    ]
+  },
+  {
+    "query": "2026 Geely Geometry C",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Geometry E"
+    ]
+  },
+  {
+    "query": "2025 Geely GX3 Pro",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COOLRAY"
+    ]
+  },
+  {
+    "query": "2026 Geely GX3 Pro",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COOLRAY"
+    ]
+  },
+  {
+    "query": "2026 Geely COOLRAY",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CITYRAY",
+      "GX3 Pro"
+    ]
+  },
+  {
+    "query": "2026 Geely CITYRAY",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COOLRAY",
+      "STARRAY"
+    ]
+  },
+  {
+    "query": "2026 Geely STARRAY",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "STARRAY EM-I",
+      "Monjaro"
+    ]
+  },
+  {
+    "query": "2026 CUPRA LEON",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LEON SP",
+      "LEON SPORTSTOURER"
+    ]
+  },
+  {
+    "query": "2026 CUPRA LEON SP",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LEON",
+      "LEON E-HYBRID150"
+    ]
   }
 ]
