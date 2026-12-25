@@ -14871,6 +14871,12 @@
         "Silverado 2500HD"
       ],
       "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
         2015,
         2016,
         2017,
@@ -14887,6 +14893,7 @@
       ],
       "yearBasis": "model-year",
       "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006",
         "gm:silverado-2500hd-name:2015-2019",
         "gm:silverado-2500hd-name:2020-2024"
       ]
@@ -36509,6 +36516,66 @@
     },
     {
       "identityId": "chevrolet:silverado-2500hd",
+      "year": 2001,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2002,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2003,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2004,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2005,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2006,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
       "year": 2015,
       "makeId": 467,
       "modelId": 2286227581,
@@ -40227,6 +40294,13 @@
       "url": "https://www.prnewswire.com/news-releases/2019-hyundai-kona-electric-recalibrates-eco-cuv-formula-with-an-impressive-250-miles-of-estimated-range-300620685.html",
       "retrievedAt": "2026-12-09",
       "note": "Hyundai Motor America introduces the first US Kona Electric as model year 2019. Its original exterior precedes the separately announced US model-year 2022 restyle. Model-year scope is limited to the first generation before the explicitly new second-generation model year 2024."
+    },
+    {
+      "id": "gm:silverado-2500hd-name:2001-2006",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/heritage/archive/vehicle-information-kits",
+      "retrievedAt": "2026-12-24",
+      "note": "GM's Heritage Archive Vehicle Information Kits for the 2001, 2002, 2003, 2004, 2005 and 2006 Chevrolet Silverado each name the 2500HD series. Through 2005 a light-duty 2500 was sold beside it, so the bare name 'Silverado 2500' is not an abbreviation of the 2500HD in these years."
     },
     {
       "id": "gm:silverado-2500hd-name:2015-2019",
