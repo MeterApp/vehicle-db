@@ -16869,5 +16869,365 @@
       "Mustang Convertible",
       "Mustang GTD"
     ]
+  },
+  {
+    "query": "2005 Fiat Grande Punto",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PUNTO",
+      "PUNTO EVO",
+      "PUNTO ABARTH"
+    ]
+  },
+  {
+    "query": "2007 Fiat Grande Punto",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PUNTO",
+      "PUNTO EVO",
+      "PUNTO ABARTH"
+    ]
+  },
+  {
+    "query": "2009 Fiat Grande Punto",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PUNTO",
+      "PUNTO EVO",
+      "PUNTO ABARTH"
+    ]
+  },
+  {
+    "query": "2006 Koenigsegg CCX",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CCR",
+      "CCXR",
+      "Agera",
+      "Koenigsegg Automotive"
+    ]
+  },
+  {
+    "query": "2008 Koenigsegg CCX",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CCR",
+      "CCXR",
+      "Agera",
+      "Koenigsegg Automotive"
+    ]
+  },
+  {
+    "query": "2010 Koenigsegg CCX",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CCR",
+      "CCXR",
+      "Agera",
+      "Koenigsegg Automotive"
+    ]
+  },
+  {
+    "query": "2008 Koenigsegg CCXR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CCX",
+      "CCR",
+      "Agera"
+    ]
+  },
+  {
+    "query": "2003 Koenigsegg CC8S",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CCR",
+      "CCX"
+    ]
+  },
+  {
+    "query": "2005 Koenigsegg CCR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CC8S",
+      "CCX",
+      "CCXR",
+      "Koenigsegg Automotive"
+    ]
+  },
+  {
+    "query": "2021 Genesis G70 Shooting Brake",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G70",
+      "G70 AWD",
+      "G70 RWD"
+    ]
+  },
+  {
+    "query": "2023 Genesis G70 Shooting Brake",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G70",
+      "G70 AWD",
+      "G70 RWD"
+    ]
+  },
+  {
+    "query": "2026 Genesis G70 Shooting Brake",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G70",
+      "G70 AWD",
+      "G70 RWD"
+    ]
+  },
+  {
+    "query": "1974 Lamborghini Countach",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Diablo",
+      "Aventador Countach",
+      "AVENTADOR (COUNTACH)"
+    ]
+  },
+  {
+    "query": "1982 Lamborghini Countach",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Diablo",
+      "Aventador Countach",
+      "AVENTADOR (COUNTACH)"
+    ]
+  },
+  {
+    "query": "1990 Lamborghini Countach",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Diablo",
+      "Aventador Countach",
+      "AVENTADOR (COUNTACH)"
+    ]
+  },
+  {
+    "query": "1970 Lamborghini Miura",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Espada",
+      "Jarama",
+      "Islero"
+    ]
+  },
+  {
+    "query": "1972 Lamborghini Espada",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Jarama",
+      "Miura",
+      "400 GT"
+    ]
+  },
+  {
+    "query": "1968 Lamborghini 400 GT",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Islero",
+      "Espada",
+      "350 GT"
+    ]
+  },
+  {
+    "query": "1965 Lamborghini 350 GT",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "400 GT"
+    ]
+  },
+  {
+    "query": "1969 Lamborghini Islero",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "400 GT",
+      "Espada",
+      "Miura"
+    ]
+  },
+  {
+    "query": "1973 Lamborghini Jarama",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Espada",
+      "Miura"
+    ]
+  },
+  {
+    "query": "1976 Lamborghini Urraco",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silhouette",
+      "JALPA",
+      "COUNTACH"
+    ]
+  },
+  {
+    "query": "1978 Lamborghini Silhouette",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Urraco",
+      "JALPA",
+      "COUNTACH"
+    ]
+  },
+  {
+    "query": "1986 Lamborghini Jalpa",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silhouette",
+      "Urraco",
+      "COUNTACH"
+    ]
+  },
+  {
+    "query": "1990 Lamborghini LM 002",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "URUS",
+      "Diablo"
+    ]
+  },
+  {
+    "query": "2025 Lamborghini Fenomeno",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Revuelto",
+      "Fenomeno Roadster"
+    ]
+  },
+  {
+    "query": "2026 Lamborghini Fenomeno",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Revuelto",
+      "Fenomeno Roadster"
+    ]
+  },
+  {
+    "query": "2026 Lamborghini Fenomeno Roadster",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fenomeno",
+      "Revuelto"
+    ]
   }
 ]
