@@ -124,6 +124,27 @@
       ],
       "reason": "Between two cars of the name: the Justy sold in Europe is last registered new in 2012, and in Japan the catalog lists no Justy between the first, which ended in 1994, and the current one, from November 2016.",
       "url": "https://www.carsensor.net/catalog/subaru/justy/"
+    },
+    {
+      "make": "AUDI",
+      "model": "RS 6 Avant",
+      "years": [
+        2005,
+        2006,
+        2007
+      ],
+      "reason": "Audi's RS 6 history: the first RS 6 ended with the C5 line, shortly after the RS 6 plus of 2004, and the second came in 2008.",
+      "url": "https://www.audi.com/en/the-audi-rs-6-avant-and-the-new-audi-rs-6-avant-performance-12345/history-12358"
+    },
+    {
+      "make": "AUDI",
+      "model": "RS 6 Avant",
+      "years": [
+        2011,
+        2012
+      ],
+      "reason": "Audi's RS 6 history: the second RS 6 closed with the plus lines of 2010 and the third generation, an Avant only, came in 2013. Toyota Japan's used-car catalogue dates the end of the second to 2010-09.",
+      "url": "https://www.audi.com/en/the-audi-rs-6-avant-and-the-new-audi-rs-6-avant-performance-12345/history-12358"
     }
   ]
 }
