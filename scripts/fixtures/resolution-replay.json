@@ -16130,5 +16130,333 @@
       "500",
       "Topolino"
     ]
+  },
+  {
+    "query": "2025 Renault Megane GrandCoupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "MEGANE E-TECH ELECTRIC",
+      "MEGANE CONQUEST"
+    ]
+  },
+  {
+    "query": "2024 GWM Cannon Alpha",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CANNON",
+      "GWM CANNON",
+      "POER"
+    ]
+  },
+  {
+    "query": "2025 GWM Cannon Alpha",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CANNON",
+      "GWM CANNON",
+      "POER"
+    ]
+  },
+  {
+    "query": "2026 GWM Cannon Alpha",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CANNON",
+      "GWM CANNON",
+      "POER"
+    ]
+  },
+  {
+    "query": "2022 GWM Tank 300",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TANK",
+      "TANK 500"
+    ]
+  },
+  {
+    "query": "2023 GWM Tank 300",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TANK",
+      "TANK 500"
+    ]
+  },
+  {
+    "query": "2024 GWM Tank 500",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TANK",
+      "TANK 300"
+    ]
+  },
+  {
+    "query": "2025 GWM Tank 500",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TANK",
+      "TANK 300"
+    ]
+  },
+  {
+    "query": "2026 GWM Tank 500",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TANK",
+      "TANK 300"
+    ]
+  },
+  {
+    "query": "2014 Toyota Wigo",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Agya",
+      "YARIS",
+      "VIOS"
+    ]
+  },
+  {
+    "query": "2020 Toyota Wigo",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Agya",
+      "YARIS",
+      "VIOS"
+    ]
+  },
+  {
+    "query": "2026 Toyota Wigo",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Agya",
+      "YARIS",
+      "VIOS"
+    ]
+  },
+  {
+    "query": "2024 Toyota Tamaraw",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HILUX",
+      "LITE ACE",
+      "LITEACE"
+    ]
+  },
+  {
+    "query": "2025 Toyota Tamaraw",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HILUX",
+      "LITE ACE",
+      "LITEACE"
+    ]
+  },
+  {
+    "query": "2026 Toyota Tamaraw",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HILUX",
+      "LITE ACE",
+      "LITEACE"
+    ]
+  },
+  {
+    "query": "2025 Toyota Raize",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RUSH",
+      "YARIS CROSS"
+    ]
+  },
+  {
+    "query": "2026 Toyota Raize",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RUSH",
+      "YARIS CROSS"
+    ]
+  },
+  {
+    "query": "2022 Toyota Lite Ace",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TOWN ACE",
+      "HIACE",
+      "Tamaraw"
+    ]
+  },
+  {
+    "query": "2024 Toyota Lite Ace",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TOWN ACE",
+      "HIACE",
+      "Tamaraw"
+    ]
+  },
+  {
+    "query": "2026 Toyota Lite Ace",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TOWN ACE",
+      "HIACE",
+      "Tamaraw"
+    ]
+  },
+  {
+    "query": "2025 Toyota Rush",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RAIZE"
+    ]
+  },
+  {
+    "query": "2026 Toyota Rush",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RAIZE"
+    ]
+  },
+  {
+    "query": "2026 Toyota Avanza",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VELOZ"
+    ]
+  },
+  {
+    "query": "2023 Mitsubishi RVR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASX",
+      "Outlander Sport",
+      "ECLIPSE CROSS",
+      "Eclipse Cross"
+    ]
+  },
+  {
+    "query": "2025 Mitsubishi RVR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASX",
+      "Outlander Sport",
+      "ECLIPSE CROSS",
+      "Eclipse Cross"
+    ]
+  },
+  {
+    "query": "2027 Mitsubishi RVR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASX",
+      "Outlander Sport",
+      "ECLIPSE CROSS",
+      "Eclipse Cross"
+    ]
   }
 ]
