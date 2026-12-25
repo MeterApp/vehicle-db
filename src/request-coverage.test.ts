@@ -816,3 +816,27 @@ test("LADA's Russian classics, 110 family and Samara, Germany's Nissan Evalia an
   expect(years("NISSAN", "Evalia")).toEqual(run(2010, 2016));
   expect(years("AIWAYS", "U6")).toEqual(run(2022, 2024));
 });
+
+test("Mitsubishi's Evolutions, Alpine's coupes, the Skoda Favorit family and JAC's Mexican range keep to their dated years", () => {
+  const years = (make: string, model: string) =>
+    getAvailableYears().filter(year => getModels({ year }).some(r => r.makeName.toUpperCase() === make && r.modelName.toUpperCase() === model.toUpperCase())).sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("MITSUBISHI", "Lancer Evolution III")).toEqual([1995]);
+  expect(years("MITSUBISHI", "Lancer Evolution IV")).toEqual(run(1996, 1997));
+  expect(years("MITSUBISHI", "Lancer Evolution VI")).toEqual(run(1999, 2000));
+  expect(years("MITSUBISHI", "Lancer Evo VII")).toEqual(run(2001, 2003));
+  expect(years("MITSUBISHI", "Lancer Evolution VIII")).toEqual(run(2003, 2005));
+  expect(years("ALPINE", "A610")).toEqual(run(1991, 1995));
+  expect(years("ALPINE", "A310")).toEqual(run(1972, 1985));
+  expect(years("ALPINE", "V6 GT")).toEqual(run(1985, 1991));
+  // The original A110 and the 2017 car share a name and nothing else.
+  expect(years("ALPINE", "A110")).toEqual([...run(1968, 1977), ...run(2018, 2026)]);
+  expect(years("SKODA", "Forman")).toEqual(run(1990, 1995));
+  expect(years("SKODA", "Pick-up")).toEqual(run(1991, 1995));
+  expect(years("SKODA", "Favorit").filter(y => y < 1996)).toEqual(run(1988, 1995));
+  expect(years("JAC", "Sei2")).toEqual(run(2017, 2020));
+  expect(years("JAC", "Sei3")).toEqual(run(2017, 2020));
+  expect(years("JAC", "Sei4")).toEqual(run(2019, 2020));
+  expect(years("JAC", "Sei7")).toEqual(run(2019, 2020));
+  expect(years("JAC", "J4")).toEqual(run(2018, 2020));
+});
