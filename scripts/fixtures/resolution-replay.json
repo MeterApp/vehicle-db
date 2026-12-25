@@ -30685,5 +30685,865 @@
       "Chiron",
       "Centodieci"
     ]
+  },
+  {
+    "query": "2013 Daihatsu Ayla",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sigra",
+      "Sirion",
+      "SIRION",
+      "Agya"
+    ]
+  },
+  {
+    "query": "2014 Daihatsu Ayla",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sigra",
+      "Sirion",
+      "SIRION",
+      "Agya"
+    ]
+  },
+  {
+    "query": "2015 Daihatsu Ayla",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sigra",
+      "Sirion",
+      "SIRION",
+      "Agya"
+    ]
+  },
+  {
+    "query": "2016 Daihatsu Ayla",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sigra",
+      "Sirion",
+      "SIRION",
+      "Agya"
+    ]
+  },
+  {
+    "query": "2017 Daihatsu Ayla",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sigra",
+      "Sirion",
+      "SIRION",
+      "Agya"
+    ]
+  },
+  {
+    "query": "2018 Daihatsu Ayla",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sigra",
+      "Sirion",
+      "SIRION",
+      "Agya"
+    ]
+  },
+  {
+    "query": "2019 Daihatsu Ayla",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sigra",
+      "Sirion",
+      "SIRION",
+      "Agya"
+    ]
+  },
+  {
+    "query": "2020 Daihatsu Ayla",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sigra",
+      "Sirion",
+      "SIRION",
+      "Agya"
+    ]
+  },
+  {
+    "query": "2022 Daihatsu Ayla",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sigra",
+      "Sirion",
+      "SIRION",
+      "Agya"
+    ]
+  },
+  {
+    "query": "2023 Daihatsu Ayla",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sigra",
+      "Sirion",
+      "SIRION",
+      "Agya"
+    ]
+  },
+  {
+    "query": "2024 Daihatsu Ayla",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sigra",
+      "Sirion",
+      "SIRION",
+      "Agya"
+    ]
+  },
+  {
+    "query": "2025 Daihatsu Ayla",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sigra",
+      "Sirion",
+      "SIRION",
+      "Agya"
+    ]
+  },
+  {
+    "query": "2026 Daihatsu Ayla",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sigra",
+      "Sirion",
+      "SIRION",
+      "Agya"
+    ]
+  },
+  {
+    "query": "2021 Daihatsu Ayla",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sigra",
+      "Sirion",
+      "SIRION",
+      "Agya"
+    ]
+  },
+  {
+    "query": "2021 Daihatsu Sigra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ayla",
+      "Xenia"
+    ]
+  },
+  {
+    "query": "2018 Ford Fiesta ST",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FIESTA",
+      "Fiesta",
+      "FIESTA ST-LINE"
+    ]
+  },
+  {
+    "query": "2020 Ford Fiesta ST",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FIESTA",
+      "Fiesta",
+      "FIESTA ST-LINE"
+    ]
+  },
+  {
+    "query": "2021 Ford Fiesta ST",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FIESTA",
+      "Fiesta",
+      "FIESTA ST-LINE"
+    ]
+  },
+  {
+    "query": "2022 Ford Fiesta ST",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FIESTA",
+      "Fiesta",
+      "FIESTA ST-LINE"
+    ]
+  },
+  {
+    "query": "2020 Ford Puma ST",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PUMA",
+      "Puma",
+      "PUMA ST-LINE",
+      "PUMA GEN-E"
+    ]
+  },
+  {
+    "query": "2021 Ford Puma ST",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PUMA",
+      "Puma",
+      "PUMA ST-LINE",
+      "PUMA GEN-E"
+    ]
+  },
+  {
+    "query": "2022 Ford Puma ST",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PUMA",
+      "Puma",
+      "PUMA ST-LINE",
+      "PUMA GEN-E"
+    ]
+  },
+  {
+    "query": "2023 Ford Puma ST",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PUMA",
+      "Puma",
+      "PUMA ST-LINE",
+      "PUMA GEN-E"
+    ]
+  },
+  {
+    "query": "2024 Ford Puma ST",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PUMA",
+      "Puma",
+      "PUMA ST-LINE",
+      "PUMA GEN-E"
+    ]
+  },
+  {
+    "query": "2026 Ford Puma ST",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PUMA",
+      "Puma",
+      "PUMA ST-LINE",
+      "PUMA GEN-E"
+    ]
+  },
+  {
+    "query": "2025 Ford Puma ST",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PUMA",
+      "Puma",
+      "PUMA ST-LINE",
+      "PUMA GEN-E"
+    ]
+  },
+  {
+    "query": "2021 Ligier JS50",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50 L",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2022 Ligier JS50",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50 L",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2023 Ligier JS50",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50 L",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2024 Ligier JS50",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50 L",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2025 Ligier JS50",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50 L",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2026 Ligier JS50",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50 L",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2021 Ligier JS60",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50",
+      "JS50 L",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2022 Ligier JS60",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50",
+      "JS50 L",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2023 Ligier JS60",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50",
+      "JS50 L",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2024 Ligier JS60",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50",
+      "JS50 L",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2025 Ligier JS60",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50",
+      "JS50 L",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2026 Ligier JS60",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50",
+      "JS50 L",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2023 Ligier Myli",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50",
+      "JS50 L",
+      "JS60"
+    ]
+  },
+  {
+    "query": "2024 Ligier Myli",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50",
+      "JS50 L",
+      "JS60"
+    ]
+  },
+  {
+    "query": "2025 Ligier Myli",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50",
+      "JS50 L",
+      "JS60"
+    ]
+  },
+  {
+    "query": "2026 Ligier Myli",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50",
+      "JS50 L",
+      "JS60"
+    ]
+  },
+  {
+    "query": "2013 Ligier JS50",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50 L",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2014 Ligier JS50",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50 L",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2015 Ligier JS50",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50 L",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2016 Ligier JS50",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50 L",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2017 Ligier JS50",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50 L",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2018 Ligier JS50",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50 L",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2019 Ligier JS50",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50 L",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2020 Ligier JS50",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50 L",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2014 Ligier JS50 L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2015 Ligier JS50 L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2016 Ligier JS50 L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2017 Ligier JS50 L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2018 Ligier JS50 L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2019 Ligier JS50 L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2020 Ligier JS50 L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2021 Ligier JS50 L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2022 Ligier JS50 L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50",
+      "JS60",
+      "Myli"
+    ]
+  },
+  {
+    "query": "2020 Ligier JS60",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "JS50",
+      "JS50 L",
+      "Myli"
+    ]
   }
 ]
