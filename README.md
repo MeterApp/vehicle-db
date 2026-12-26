@@ -85,6 +85,8 @@ createServer((req, res) => {
 
 Store `year`, `makeId`, `modelId` and `vehicleTypeId` from the chosen model, and the names for display. IDs stay the same across releases.
 
+To show a picture of the chosen vehicle, send the same year, make and model to the [Car Image API](https://carimage.dev/docs/images?ref=catalog). It is a separate hosted service: 30 images are free with an account, then plans are paid.
+
 - **What is included:** cars, SUVs and MPVs, pickups and vans (`vehicleTypeIds: [2, 7, 3]`). Sources classify the same SUV as a car, an MPV or a truck, so ask for all three. For motorcycles pass `vehicleTypeIds: [1]`.
 - **`availability`:** `country` means a source of that country lists the name within a year either way, `region` that a neighbouring source does, and `elsewhere` that neither does. `elsewhere` is not proof that the car was not sold there, so show those models too, lower down.
 - **Always offer free text.** No catalog has every car.
@@ -354,10 +356,11 @@ In the graph a package is a `specification` identity whose `specification.trim` 
 ```typescript
 import { getRowMarkets, isOfferedIn, getMarketCoverage } from "@meterapp/vehicle-db/markets";
 
+const { makeId, modelId } = { makeId: 452, modelId: 2638960540 }; // BMW 320i, from getMakes() and getModels()
 isOfferedIn({ makeId, modelId, year: 2020, market: "GB" }); // "listed" | "absent" | "unknown"
 getRowMarkets({ makeId, modelId, year: 2020, markets: ["GB", "AU"] });
-// [{ market: "AU", answer: "unknown", evidence: [] },
-//  { market: "GB", answer: "listed", evidence: ["uk-dft-vehicle-licensing"], via: "line" }]   // BMW 320i
+// [{ market: "GB", answer: "listed", evidence: ["uk-dft-vehicle-licensing"], via: "line" },
+//  { market: "AU", answer: "listed", evidence: ["au-gvg"], via: "line" }]
 getMarketCoverage(); // reviewed makes, the registers that can answer absent, reviewed offers
 ```
 
