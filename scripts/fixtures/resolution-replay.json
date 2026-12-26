@@ -37778,5 +37778,960 @@
       "Orochi",
       "LE-SEYDE"
     ]
+  },
+  {
+    "query": "2023 NISSAN Sylphy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sylphy Classic",
+      "Sentra",
+      "Bluebird Sylphy"
+    ]
+  },
+  {
+    "query": "2024 NISSAN Sylphy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sylphy Classic",
+      "Sentra",
+      "Bluebird Sylphy"
+    ]
+  },
+  {
+    "query": "2025 NISSAN Sylphy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sylphy Classic",
+      "Sentra",
+      "Bluebird Sylphy"
+    ]
+  },
+  {
+    "query": "2026 NISSAN Sylphy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sylphy Classic",
+      "Sentra",
+      "Bluebird Sylphy"
+    ]
+  },
+  {
+    "query": "2017 NISSAN Sylphy Classic",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sylphy",
+      "Sentra"
+    ]
+  },
+  {
+    "query": "2018 NISSAN Sylphy Classic",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sylphy",
+      "Sentra"
+    ]
+  },
+  {
+    "query": "2019 NISSAN Sylphy Classic",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sylphy",
+      "Sentra"
+    ]
+  },
+  {
+    "query": "2020 NISSAN Sylphy Classic",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sylphy",
+      "Sentra"
+    ]
+  },
+  {
+    "query": "2021 NISSAN Sylphy Classic",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sylphy",
+      "Sentra"
+    ]
+  },
+  {
+    "query": "2022 NISSAN Sylphy Classic",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sylphy",
+      "Sentra"
+    ]
+  },
+  {
+    "query": "2023 NISSAN Sylphy Classic",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sylphy",
+      "Sentra"
+    ]
+  },
+  {
+    "query": "2024 NISSAN Sylphy Classic",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sylphy",
+      "Sentra"
+    ]
+  },
+  {
+    "query": "2025 NISSAN Sylphy Classic",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sylphy",
+      "Sentra"
+    ]
+  },
+  {
+    "query": "2026 NISSAN Sylphy Classic",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sylphy",
+      "Sentra"
+    ]
+  },
+  {
+    "query": "2023 NISSAN Urvan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV350",
+      "Caravan"
+    ]
+  },
+  {
+    "query": "2024 NISSAN Urvan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV350",
+      "Caravan"
+    ]
+  },
+  {
+    "query": "2025 NISSAN Urvan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV350",
+      "Caravan"
+    ]
+  },
+  {
+    "query": "2026 NISSAN Urvan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV350",
+      "Caravan"
+    ]
+  },
+  {
+    "query": "2027 NISSAN Urvan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV350",
+      "Caravan"
+    ]
+  },
+  {
+    "query": "2023 TOYOTA Rumion",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corolla Rumion",
+      "Innova Crysta",
+      "Innova Hycross"
+    ]
+  },
+  {
+    "query": "2024 TOYOTA Rumion",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corolla Rumion",
+      "Innova Crysta",
+      "Innova Hycross"
+    ]
+  },
+  {
+    "query": "2025 TOYOTA Rumion",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corolla Rumion",
+      "Innova Crysta",
+      "Innova Hycross"
+    ]
+  },
+  {
+    "query": "2026 TOYOTA Rumion",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corolla Rumion",
+      "Innova Crysta",
+      "Innova Hycross"
+    ]
+  },
+  {
+    "query": "2025 AC Cobra GT Roadster",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobra GT Coupe",
+      "AC Cobra"
+    ]
+  },
+  {
+    "query": "2026 AC Cobra GT Roadster",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobra GT Coupe",
+      "AC Cobra"
+    ]
+  },
+  {
+    "query": "2025 AC Cobra GT Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobra GT Roadster",
+      "AC Cobra"
+    ]
+  },
+  {
+    "query": "2026 AC Cobra GT Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobra GT Roadster",
+      "AC Cobra"
+    ]
+  },
+  {
+    "query": "2019 BYD e2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e1",
+      "e3",
+      "e6",
+      "Dolphin"
+    ]
+  },
+  {
+    "query": "2020 BYD e2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e1",
+      "e3",
+      "e6",
+      "Dolphin"
+    ]
+  },
+  {
+    "query": "2021 BYD e2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e1",
+      "e3",
+      "e6",
+      "Dolphin"
+    ]
+  },
+  {
+    "query": "2022 BYD e2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e1",
+      "e3",
+      "e6",
+      "Dolphin"
+    ]
+  },
+  {
+    "query": "2019 BYD e1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e2",
+      "e3",
+      "e6"
+    ]
+  },
+  {
+    "query": "2020 BYD e1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e2",
+      "e3",
+      "e6"
+    ]
+  },
+  {
+    "query": "2019 BYD e3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e1",
+      "e2",
+      "e6"
+    ]
+  },
+  {
+    "query": "2020 BYD e3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e1",
+      "e2",
+      "e6"
+    ]
+  },
+  {
+    "query": "2023 ROX 01",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ADAMAS"
+    ]
+  },
+  {
+    "query": "2024 ROX 01",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ADAMAS"
+    ]
+  },
+  {
+    "query": "2025 ROX 01",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ADAMAS"
+    ]
+  },
+  {
+    "query": "2025 ROX ADAMAS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "01"
+    ]
+  },
+  {
+    "query": "2026 ROX ADAMAS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "01"
+    ]
+  },
+  {
+    "query": "2020 CAN-AM Maverick X3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick Sport",
+      "Maverick Trail"
+    ]
+  },
+  {
+    "query": "2021 CAN-AM Maverick X3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick Sport",
+      "Maverick Trail"
+    ]
+  },
+  {
+    "query": "2022 CAN-AM Maverick X3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick Sport",
+      "Maverick Trail"
+    ]
+  },
+  {
+    "query": "2023 CAN-AM Maverick X3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick Sport",
+      "Maverick Trail"
+    ]
+  },
+  {
+    "query": "2024 CAN-AM Maverick X3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick Sport",
+      "Maverick Trail"
+    ]
+  },
+  {
+    "query": "2025 CAN-AM Maverick X3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick Sport",
+      "Maverick Trail"
+    ]
+  },
+  {
+    "query": "2026 CAN-AM Maverick X3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick Sport",
+      "Maverick Trail"
+    ]
+  },
+  {
+    "query": "2027 CAN-AM Maverick X3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick Sport",
+      "Maverick Trail"
+    ]
+  },
+  {
+    "query": "2020 CAN-AM Maverick Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick X3",
+      "Maverick Trail"
+    ]
+  },
+  {
+    "query": "2021 CAN-AM Maverick Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick X3",
+      "Maverick Trail"
+    ]
+  },
+  {
+    "query": "2022 CAN-AM Maverick Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick X3",
+      "Maverick Trail"
+    ]
+  },
+  {
+    "query": "2023 CAN-AM Maverick Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick X3",
+      "Maverick Trail"
+    ]
+  },
+  {
+    "query": "2024 CAN-AM Maverick Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick X3",
+      "Maverick Trail"
+    ]
+  },
+  {
+    "query": "2025 CAN-AM Maverick Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick X3",
+      "Maverick Trail"
+    ]
+  },
+  {
+    "query": "2026 CAN-AM Maverick Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick X3",
+      "Maverick Trail"
+    ]
+  },
+  {
+    "query": "2027 CAN-AM Maverick Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick X3",
+      "Maverick Trail"
+    ]
+  },
+  {
+    "query": "2020 CAN-AM Maverick Trail",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick X3",
+      "Maverick Sport"
+    ]
+  },
+  {
+    "query": "2021 CAN-AM Maverick Trail",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick X3",
+      "Maverick Sport"
+    ]
+  },
+  {
+    "query": "2022 CAN-AM Maverick Trail",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick X3",
+      "Maverick Sport"
+    ]
+  },
+  {
+    "query": "2023 CAN-AM Maverick Trail",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick X3",
+      "Maverick Sport"
+    ]
+  },
+  {
+    "query": "2024 CAN-AM Maverick Trail",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick X3",
+      "Maverick Sport"
+    ]
+  },
+  {
+    "query": "2025 CAN-AM Maverick Trail",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick X3",
+      "Maverick Sport"
+    ]
+  },
+  {
+    "query": "2026 CAN-AM Maverick Trail",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick X3",
+      "Maverick Sport"
+    ]
+  },
+  {
+    "query": "2027 CAN-AM Maverick Trail",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick R",
+      "Maverick X3",
+      "Maverick Sport"
+    ]
+  },
+  {
+    "query": "2024 CAN-AM Maverick R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick X3",
+      "Maverick Sport",
+      "Maverick Trail"
+    ]
+  },
+  {
+    "query": "2025 CAN-AM Maverick R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick X3",
+      "Maverick Sport",
+      "Maverick Trail"
+    ]
+  },
+  {
+    "query": "2026 CAN-AM Maverick R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick X3",
+      "Maverick Sport",
+      "Maverick Trail"
+    ]
+  },
+  {
+    "query": "2027 CAN-AM Maverick R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick X3",
+      "Maverick Sport",
+      "Maverick Trail"
+    ]
   }
 ]

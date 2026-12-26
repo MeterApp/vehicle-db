@@ -982,3 +982,25 @@ test("1980s US Pontiacs, Audis, Jaguars and Nissans, Cadillac coaches, Mitsuoka 
   expect(years("MITSUOKA", "Orochi")).toEqual([...run(2006, 2014), 2021]);
   expect(years("MITSUOKA", "Himiko")).toEqual(run(2008, 2025));
 });
+
+test("China's Sylphy and Sylphy Classic, BYD e1 to e3, ROX, Mexico's Urvan, India's Rumion, AC's Cobra GT and Can-Am's Mavericks keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+    .filter(r => ["NISSAN", "TOYOTA", "AC", "BYD", "ROX", "CAN-AM"].includes(r.make));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("NISSAN", "Sylphy")).toEqual(expect.arrayContaining(run(2004, 2026)));
+  // The older shape stays on sale beside the Sylphy, under a name of its own.
+  expect(years("NISSAN", "Sylphy Classic")).toEqual(run(2017, 2026));
+  expect(years("NISSAN", "Urvan")).toEqual(expect.arrayContaining(run(2015, 2027)));
+  // The Japanese Corolla Rumion ended in 2015; the Indian MPV of the same name began in 2023.
+  expect(years("TOYOTA", "Rumion").filter(year => year > 2015)).toEqual(run(2023, 2026));
+  for (const model of ["Cobra GT Roadster", "Cobra GT Coupe"]) expect(years("AC", model)).toEqual([2025, 2026]);
+  expect(years("BYD", "e2")).toEqual(run(2019, 2022));
+  for (const model of ["e1", "e3"]) expect(years("BYD", model)).toEqual([2019, 2020]);
+  // The ADAMAS took the ROX 01's place in China in December 2025.
+  expect(years("ROX", "01")).toEqual(run(2023, 2025));
+  expect(years("ROX", "ADAMAS")).toEqual([2025, 2026]);
+  for (const model of ["Maverick X3", "Maverick Sport", "Maverick Trail"]) expect(years("CAN-AM", model)).toEqual(run(2020, 2027));
+  expect(years("CAN-AM", "Maverick R")).toEqual(run(2024, 2027));
+});
