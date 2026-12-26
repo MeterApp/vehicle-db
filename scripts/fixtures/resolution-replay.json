@@ -34557,5 +34557,295 @@
       "GSX 1300",
       "GSX1300RA"
     ]
+  },
+  {
+    "query": "2020 Bentley Bacalar",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Batur",
+      "CONTINENTAL GT",
+      "Continental",
+      "Continental GT Convertible"
+    ]
+  },
+  {
+    "query": "2021 Bentley Bacalar",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Batur",
+      "CONTINENTAL GT",
+      "Continental",
+      "Continental GT Convertible"
+    ]
+  },
+  {
+    "query": "2022 Bentley Bacalar",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Batur",
+      "CONTINENTAL GT",
+      "Continental",
+      "Continental GT Convertible"
+    ]
+  },
+  {
+    "query": "2023 Bentley Batur",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Batur Convertible",
+      "Bacalar",
+      "CONTINENTAL GT",
+      "Continental",
+      "Continental GT Convertible"
+    ]
+  },
+  {
+    "query": "2024 Bentley Batur",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Batur Convertible",
+      "Bacalar",
+      "CONTINENTAL GT",
+      "Continental",
+      "Continental GT Convertible"
+    ]
+  },
+  {
+    "query": "2025 Bentley Batur Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Batur",
+      "Bacalar",
+      "CONTINENTAL GT",
+      "Continental",
+      "Continental GT Convertible"
+    ]
+  },
+  {
+    "query": "2019 Bentley Bacalar",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Batur",
+      "Batur Convertible",
+      "CONTINENTAL GT",
+      "Continental",
+      "Continental GT Convertible"
+    ]
+  },
+  {
+    "query": "2023 Bentley Bacalar",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Batur",
+      "Batur Convertible",
+      "CONTINENTAL GT",
+      "Continental",
+      "Continental GT Convertible"
+    ]
+  },
+  {
+    "query": "2022 Bentley Batur",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Batur Convertible",
+      "Bacalar",
+      "CONTINENTAL GT",
+      "Continental",
+      "Continental GT Convertible"
+    ]
+  },
+  {
+    "query": "2025 Bentley Batur",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Batur Convertible",
+      "Bacalar",
+      "CONTINENTAL GT",
+      "Continental",
+      "Continental GT Convertible"
+    ]
+  },
+  {
+    "query": "2024 Bentley Batur Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Batur",
+      "Bacalar",
+      "CONTINENTAL GT",
+      "Continental",
+      "Continental GT Convertible"
+    ]
+  },
+  {
+    "query": "2013 Hyundai Solaris",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Solaris Hatchback",
+      "Accent",
+      "ACCENT",
+      "i20",
+      "I20"
+    ]
+  },
+  {
+    "query": "2013 Hyundai Solaris Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Solaris",
+      "Accent",
+      "ACCENT",
+      "i20",
+      "I20"
+    ]
+  },
+  {
+    "query": "2013 Kia Quoris",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "K900",
+      "Cadenza",
+      "CADENZA",
+      "Optima",
+      "OPTIMA"
+    ]
+  },
+  {
+    "query": "2014 Kia Quoris",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "K900",
+      "Cadenza",
+      "CADENZA",
+      "Optima",
+      "OPTIMA"
+    ]
+  },
+  {
+    "query": "2015 Kia Quoris",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "K900",
+      "Cadenza",
+      "CADENZA",
+      "Optima",
+      "OPTIMA"
+    ]
+  },
+  {
+    "query": "2012 Kia Quoris",
+    "cohort": "synthetic",
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "K9",
+      "K900",
+      "Cadenza",
+      "CADENZA"
+    ]
+  },
+  {
+    "query": "2016 Kia Quoris",
+    "cohort": "synthetic",
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "K9",
+      "K900",
+      "Cadenza",
+      "CADENZA"
+    ]
+  },
+  {
+    "query": "2020 Kia Quoris",
+    "cohort": "synthetic",
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "K9",
+      "K900",
+      "Cadenza",
+      "CADENZA"
+    ]
+  },
+  {
+    "query": "2015 Kia K900",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "K9"
+    ]
+  },
+  {
+    "query": "2020 Kia K9",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "K900"
+    ]
   }
 ]
