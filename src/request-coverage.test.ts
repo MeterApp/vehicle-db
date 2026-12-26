@@ -1004,3 +1004,35 @@ test("China's Sylphy and Sylphy Classic, BYD e1 to e3, ROX, Mexico's Urvan, Indi
   for (const model of ["Maverick X3", "Maverick Sport", "Maverick Trail"]) expect(years("CAN-AM", model)).toEqual(run(2020, 2027));
   expect(years("CAN-AM", "Maverick R")).toEqual(run(2024, 2027));
 });
+
+test("1980s US Pontiacs and the Chevrolet Sprint, US Alpinas, Mitsuoka sedans, Brazil's CG 160 Cargo, Haval H6GT and Hongqi HS5 keep to their dated years, each body under its own name", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+    .filter(r => ["PONTIAC", "CHEVROLET", "BMW", "MITSUOKA", "HONDA", "HAVAL", "HONGQI", "GREAT WALL"].includes(r.make));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("PONTIAC", "Sunbird")).toEqual(run(1985, 1995));
+  expect(years("PONTIAC", "Sunbird Convertible")).toEqual(run(1985, 1991));
+  expect(years("PONTIAC", "Sunbird Wagon")).toEqual(run(1985, 1988));
+  for (const model of ["6000", "6000 Wagon"]) expect(years("PONTIAC", model)).toEqual(run(1984, 1991));
+  expect(years("PONTIAC", "1000")).toEqual(run(1984, 1987));
+  expect(years("PONTIAC", "Sunburst")).toEqual(run(1986, 1989));
+  expect(years("PONTIAC", "Turbo Firefly")).toEqual(run(1987, 1990));
+  for (const model of ["Parisienne", "Parisienne Wagon"]) expect(years("PONTIAC", model)).toEqual(run(1984, 1986));
+  expect(years("PONTIAC", "Safari Wagon")).toEqual(run(1987, 1989));
+  expect(years("CHEVROLET", "Sprint")).toEqual(run(1985, 1994));
+  expect(years("CHEVROLET", "Turbo Sprint")).toEqual(run(1987, 1990));
+  // EPA lists no U.S. Alpina B7 for 2009, 2010 or 2016; the 2022 car is the Alpina B7 xDrive row.
+  expect(years("BMW", "Alpina B7")).toEqual([2007, 2008, ...run(2011, 2015), ...run(2017, 2021)]);
+  expect(years("BMW", "Alpina B6 Gran Coupe")).toEqual(run(2015, 2019));
+  expect(years("BMW", "3 Series Convertible")).toEqual(run(1986, 2013));
+  expect(years("MITSUOKA", "Galue")).toEqual(expect.arrayContaining(run(1996, 2019)));
+  // No new Viewt was sold in 2011, between the second generation and the third.
+  expect(years("MITSUOKA", "Viewt")).toEqual([...run(1993, 2010), ...run(2012, 2023)]);
+  expect(years("MITSUOKA", "Nouera")).toEqual(expect.arrayContaining(run(2004, 2010)));
+  expect(years("HONDA", "CG 160 Cargo")).toEqual(run(2021, 2026));
+  expect(years("HAVAL", "H6GT")).toEqual(run(2022, 2026));
+  expect(years("HONGQI", "HS5")).toEqual(run(2019, 2027));
+  // The limited Cyber Knight is a 2023 car in the source; no other year is dated.
+  expect(years("GREAT WALL", "TANK 300 Cyber Knight")).toEqual([2023]);
+});

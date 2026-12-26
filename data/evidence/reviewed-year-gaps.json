@@ -297,6 +297,26 @@
       ],
       "reason": "EPA lists the Funeral Coach / Hearse through 2011 and none for 2012; from 2013 it names the XTS Hearse, a row of its own. The later Hearse rows are Dutch register entries.",
       "url": "https://web.archive.org/web/20251130234524id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv"
+    },
+    {
+      "make": "BMW",
+      "model": "Alpina B7",
+      "years": [
+        2009,
+        2010,
+        2016
+      ],
+      "reason": "Between generations of the U.S. car: EPA lists the Alpina B7 for 2007-2008, 2011-2015 and 2017-2022, none for 2009, 2010 or 2016.",
+      "url": "https://web.archive.org/web/20261001033158/https://www.fueleconomy.gov/feg/epadata/vehicles.csv"
+    },
+    {
+      "make": "MITSUOKA",
+      "model": "Viewt",
+      "years": [
+        2011
+      ],
+      "reason": "Not sold new in 2011: the second generation ended in 2010, Mitsuoka's lineup page of June 2011 shows the Viewt only among its approved used cars, and the third generation came in May 2012.",
+      "url": "https://web.archive.org/web/20110629011659/http://www.mitsuoka-motor.com/lineup/"
     }
   ]
 }
