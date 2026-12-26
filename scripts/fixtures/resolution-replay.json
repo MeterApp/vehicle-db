@@ -1137,6 +1137,107 @@
     "expectedStatus": "YEAR_UNVERIFIED"
   },
   {
+    "query": "1990 Chevrolet Kodiak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C SERIES",
+      "Silverado",
+      "TopKick"
+    ]
+  },
+  {
+    "query": "1994 Chevrolet Kodiak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C SERIES",
+      "Silverado",
+      "TopKick"
+    ]
+  },
+  {
+    "query": "1991 GMC TopKick",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C SERIES",
+      "Silverado",
+      "Kodiak",
+      "Sierra"
+    ]
+  },
+  {
+    "query": "1992 GMC TopKick",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C SERIES",
+      "Silverado",
+      "Kodiak",
+      "Sierra"
+    ]
+  },
+  {
+    "query": "1994 GMC TopKick",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C SERIES",
+      "Silverado",
+      "Kodiak",
+      "Sierra"
+    ]
+  },
+  {
+    "query": "1997 GMC TopKick",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
     "query": "2021 Lexus IS F Sport",
     "cohort": "synthetic",
     "expectedStatus": "UNRESOLVED_TOKENS",
