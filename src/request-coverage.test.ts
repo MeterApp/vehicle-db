@@ -854,3 +854,20 @@ test("Honda's Chinese e:N cars, Indonesia's Toyota Agya and the new Alfa Romeo 3
   expect(years("TOYOTA", "Agya")).toEqual(run(2013, 2026));
   expect(years("ALFA ROMEO", "33 Stradale")).toEqual([2026]);
 });
+
+test("BRM's buggies, the Hayabusa, South Africa's Ford Cortina and Volvo's EM90 keep to their dated years", () => {
+  const years = (make: string, model: string) =>
+    getAvailableYears().filter(year => getModels({ year }).some(r => r.makeName.toUpperCase() === make && r.modelName.toUpperCase() === model.toUpperCase())).sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("BRM", "M8")).toEqual(run(2000, 2013));
+  // The tax table values no M10 built after 2010.
+  expect(years("BRM", "M10")).toEqual(run(2000, 2010));
+  expect(years("BRM", "M11")).toEqual(run(2000, 2013));
+  expect(years("SUZUKI", "GSX1300R")).toEqual(run(1999, 2027));
+  // One motorcycle under two names: an alias, never a second row.
+  expect(years("SUZUKI", "Hayabusa")).toEqual([]);
+  for (const year of run(1999, 2027)) expect(resolveVehicle(`${year} Suzuki Hayabusa`)).toMatchObject({ status: "MATCHED" });
+  expect(resolveVehicle("1998 Suzuki Hayabusa").status).not.toBe("MATCHED");
+  expect(years("FORD", "Cortina").filter(year => year < 1993)).toEqual(run(1962, 1983));
+  expect(years("VOLVO", "EM90")).toEqual(run(2024, 2026));
+});

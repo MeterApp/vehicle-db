@@ -15018,6 +15018,19 @@
       "evidenceIds": [
         "suzuki:lapin-name:jp"
       ]
+    },
+    {
+      "id": "suzuki:gsx1300r",
+      "kind": "line",
+      "makeId": 509,
+      "vehicleTypeId": 1,
+      "name": "GSX1300R",
+      "names": [
+        "GSX1300R"
+      ],
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
     }
   ],
   "aliases": [
@@ -15170,6 +15183,14 @@
       "kind": "marketing-name",
       "evidenceIds": [
         "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "text": "Hayabusa",
+      "targetId": "suzuki:gsx1300r",
+      "kind": "marketing-name",
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
       ]
     }
   ],
@@ -37601,6 +37622,296 @@
       "evidenceIds": [
         "cohort:3233934283:ciaz:2024:IN"
       ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 1999,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2000,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2001,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2002,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2003,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2004,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2005,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2006,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2007,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2008,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2009,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2010,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2011,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2012,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2013,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2014,
+      "makeId": 509,
+      "modelId": 2129057642,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2015,
+      "makeId": 509,
+      "modelId": 2129057642,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2016,
+      "makeId": 509,
+      "modelId": 2129057642,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2017,
+      "makeId": 509,
+      "modelId": 2129057642,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2018,
+      "makeId": 509,
+      "modelId": 2129057642,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2019,
+      "makeId": 509,
+      "modelId": 2129057642,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2020,
+      "makeId": 509,
+      "modelId": 2129057642,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2021,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2022,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2023,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2024,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2025,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2026,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2027,
+      "makeId": 509,
+      "modelId": 2129057642,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
     }
   ],
   "evidence": [
@@ -41376,6 +41687,13 @@
       "url": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Press_Release_Maruti_Suzuki_sales_in_January_2024.pdf",
       "retrievedAt": "2026-10-13",
       "note": "January 2024 monthly manufacturer sales report, page 1, individual Mid-Size Ciaz row: 363 domestic sales in January 2024. Calendar-year sales presence only; fiscal YTD totals and combined-model rows are not split. Official PDF was verified through the web reader; direct fetch currently returns HTML, so this reviewed fact is not an automated refresh claim."
+    },
+    {
+      "id": "suzuki:gsx1300r-hayabusa-name",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.globalsuzuki.com/globalnews/2023/0630.html",
+      "retrievedAt": "2026-12-25",
+      "note": "Suzuki's release of 30 June 2023 says the motorcycle was unveiled in 1998 as the \"Hayabusa (GSX1300R)\", with sales from 1999 and new generations in 2007 and 2021. Two names of one motorcycle; not the B-King (GSX1300BK) and not a GSX-R. No generation or visual equivalence asserted."
     }
   ],
   "homologation": [],

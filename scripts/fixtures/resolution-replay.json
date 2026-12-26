@@ -33489,5 +33489,1073 @@
       "4C",
       "8C"
     ]
+  },
+  {
+    "query": "2000 BRM M8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M10",
+      "M11"
+    ]
+  },
+  {
+    "query": "2001 BRM M8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M10",
+      "M11"
+    ]
+  },
+  {
+    "query": "2002 BRM M8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M10",
+      "M11"
+    ]
+  },
+  {
+    "query": "2003 BRM M8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M10",
+      "M11"
+    ]
+  },
+  {
+    "query": "2004 BRM M8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M10",
+      "M11"
+    ]
+  },
+  {
+    "query": "2005 BRM M8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M10",
+      "M11"
+    ]
+  },
+  {
+    "query": "2006 BRM M8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M10",
+      "M11"
+    ]
+  },
+  {
+    "query": "2007 BRM M8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M10",
+      "M11"
+    ]
+  },
+  {
+    "query": "2008 BRM M8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M10",
+      "M11"
+    ]
+  },
+  {
+    "query": "2009 BRM M8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M10",
+      "M11"
+    ]
+  },
+  {
+    "query": "2010 BRM M8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M10",
+      "M11"
+    ]
+  },
+  {
+    "query": "2011 BRM M8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M10",
+      "M11"
+    ]
+  },
+  {
+    "query": "2012 BRM M8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M10",
+      "M11"
+    ]
+  },
+  {
+    "query": "2013 BRM M8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M10",
+      "M11"
+    ]
+  },
+  {
+    "query": "2000 BRM M10",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M11"
+    ]
+  },
+  {
+    "query": "2001 BRM M10",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M11"
+    ]
+  },
+  {
+    "query": "2002 BRM M10",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M11"
+    ]
+  },
+  {
+    "query": "2003 BRM M10",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M11"
+    ]
+  },
+  {
+    "query": "2004 BRM M10",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M11"
+    ]
+  },
+  {
+    "query": "2005 BRM M10",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M11"
+    ]
+  },
+  {
+    "query": "2006 BRM M10",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M11"
+    ]
+  },
+  {
+    "query": "2007 BRM M10",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M11"
+    ]
+  },
+  {
+    "query": "2008 BRM M10",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M11"
+    ]
+  },
+  {
+    "query": "2009 BRM M10",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M11"
+    ]
+  },
+  {
+    "query": "2010 BRM M10",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M11"
+    ]
+  },
+  {
+    "query": "2000 BRM M11",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M10"
+    ]
+  },
+  {
+    "query": "2001 BRM M11",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M10"
+    ]
+  },
+  {
+    "query": "2002 BRM M11",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M10"
+    ]
+  },
+  {
+    "query": "2003 BRM M11",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M10"
+    ]
+  },
+  {
+    "query": "2004 BRM M11",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M10"
+    ]
+  },
+  {
+    "query": "2005 BRM M11",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M10"
+    ]
+  },
+  {
+    "query": "2006 BRM M11",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M10"
+    ]
+  },
+  {
+    "query": "2007 BRM M11",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M10"
+    ]
+  },
+  {
+    "query": "2008 BRM M11",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M10"
+    ]
+  },
+  {
+    "query": "2009 BRM M11",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M10"
+    ]
+  },
+  {
+    "query": "2010 BRM M11",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M10"
+    ]
+  },
+  {
+    "query": "2011 BRM M11",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M10"
+    ]
+  },
+  {
+    "query": "2012 BRM M11",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M10"
+    ]
+  },
+  {
+    "query": "2013 BRM M11",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8",
+      "M10"
+    ]
+  },
+  {
+    "query": "2014 SUZUKI GSX1300R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GSX1300BK",
+      "GSX-R1000",
+      "GSX-R750"
+    ]
+  },
+  {
+    "query": "2015 SUZUKI GSX1300R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GSX1300BK",
+      "GSX-R1000",
+      "GSX-R750"
+    ]
+  },
+  {
+    "query": "2016 SUZUKI GSX1300R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GSX1300BK",
+      "GSX-R1000",
+      "GSX-R750"
+    ]
+  },
+  {
+    "query": "2017 SUZUKI GSX1300R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GSX1300BK",
+      "GSX-R1000",
+      "GSX-R750"
+    ]
+  },
+  {
+    "query": "2018 SUZUKI GSX1300R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GSX1300BK",
+      "GSX-R1000",
+      "GSX-R750"
+    ]
+  },
+  {
+    "query": "2019 SUZUKI GSX1300R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GSX1300BK",
+      "GSX-R1000",
+      "GSX-R750"
+    ]
+  },
+  {
+    "query": "2020 SUZUKI GSX1300R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GSX1300BK",
+      "GSX-R1000",
+      "GSX-R750"
+    ]
+  },
+  {
+    "query": "2027 SUZUKI GSX1300R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GSX1300BK",
+      "GSX-R1000",
+      "GSX-R750"
+    ]
+  },
+  {
+    "query": "1962 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1963 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1964 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1965 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1966 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1967 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1968 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1969 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1970 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1971 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1972 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1973 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1974 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1975 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1976 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1977 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1978 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1979 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1980 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1981 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1982 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "1983 FORD Cortina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "Escort",
+      "TAUNUS"
+    ]
+  },
+  {
+    "query": "2024 VOLVO EM90",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "EX90",
+      "ES90",
+      "EX30"
+    ]
+  },
+  {
+    "query": "2025 VOLVO EM90",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "EX90",
+      "ES90",
+      "EX30"
+    ]
+  },
+  {
+    "query": "2026 VOLVO EM90",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "EX90",
+      "ES90",
+      "EX30"
+    ]
+  },
+  {
+    "query": "1999 Suzuki Hayabusa",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GSX1300BK",
+      "GSX-R1000",
+      "GSX 1300",
+      "GSX1300RA"
+    ]
+  },
+  {
+    "query": "2007 Suzuki Hayabusa",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GSX1300BK",
+      "GSX-R1000",
+      "GSX 1300",
+      "GSX1300RA"
+    ]
+  },
+  {
+    "query": "2013 Suzuki Hayabusa",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GSX1300BK",
+      "GSX-R1000",
+      "GSX 1300",
+      "GSX1300RA"
+    ]
+  },
+  {
+    "query": "2014 Suzuki Hayabusa",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GSX1300BK",
+      "GSX-R1000",
+      "GSX 1300",
+      "GSX1300RA"
+    ]
+  },
+  {
+    "query": "2017 Suzuki Hayabusa",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GSX1300BK",
+      "GSX-R1000",
+      "GSX 1300",
+      "GSX1300RA"
+    ]
+  },
+  {
+    "query": "2020 Suzuki Hayabusa",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GSX1300BK",
+      "GSX-R1000",
+      "GSX 1300",
+      "GSX1300RA"
+    ]
+  },
+  {
+    "query": "2021 Suzuki Hayabusa",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GSX1300BK",
+      "GSX-R1000",
+      "GSX 1300",
+      "GSX1300RA"
+    ]
+  },
+  {
+    "query": "2024 Suzuki Hayabusa",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GSX1300BK",
+      "GSX-R1000",
+      "GSX 1300",
+      "GSX1300RA"
+    ]
+  },
+  {
+    "query": "2027 Suzuki Hayabusa",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GSX1300BK",
+      "GSX-R1000",
+      "GSX 1300",
+      "GSX1300RA"
+    ]
   }
 ]
