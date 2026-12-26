@@ -36864,5 +36864,919 @@
       "Clipper",
       "NT100 Clipper"
     ]
+  },
+  {
+    "query": "1990 Volkswagen Passat Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Passat",
+      "PASSAT VARIANT",
+      "PASSAT CC"
+    ]
+  },
+  {
+    "query": "1998 Volkswagen Passat Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Passat",
+      "PASSAT VARIANT",
+      "PASSAT CC"
+    ]
+  },
+  {
+    "query": "2006 Volkswagen Passat Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Passat",
+      "PASSAT VARIANT",
+      "PASSAT CC"
+    ]
+  },
+  {
+    "query": "2010 Volkswagen Passat Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Passat",
+      "PASSAT VARIANT",
+      "PASSAT CC"
+    ]
+  },
+  {
+    "query": "1984 Volkswagen Vanagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vanagon Camper"
+    ]
+  },
+  {
+    "query": "1988 Volkswagen Vanagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vanagon Camper"
+    ]
+  },
+  {
+    "query": "1986 Volkswagen Vanagon Camper",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vanagon"
+    ]
+  },
+  {
+    "query": "1991 Volkswagen Vanagon Camper",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vanagon"
+    ]
+  },
+  {
+    "query": "1967 Pontiac Firebird",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Firebird Formula",
+      "TRANS AM"
+    ]
+  },
+  {
+    "query": "1980 Pontiac Firebird",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Firebird Formula",
+      "TRANS AM"
+    ]
+  },
+  {
+    "query": "1989 Pontiac Firebird",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Firebird Formula",
+      "TRANS AM"
+    ]
+  },
+  {
+    "query": "1993 Pontiac Firebird Formula",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Firebird",
+      "TRANS AM"
+    ]
+  },
+  {
+    "query": "1999 Pontiac Firebird Formula",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Firebird",
+      "TRANS AM"
+    ]
+  },
+  {
+    "query": "1984 Pontiac Grand Prix",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bonneville",
+      "Grand Am"
+    ]
+  },
+  {
+    "query": "1989 Pontiac Grand Prix",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bonneville",
+      "Grand Am"
+    ]
+  },
+  {
+    "query": "1984 Pontiac Bonneville",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Prix"
+    ]
+  },
+  {
+    "query": "1989 Pontiac Bonneville",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Prix"
+    ]
+  },
+  {
+    "query": "1984 Pontiac Fiero",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Firebird"
+    ]
+  },
+  {
+    "query": "1988 Pontiac Fiero",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Firebird"
+    ]
+  },
+  {
+    "query": "1984 Audi 5000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "5000 Wagon",
+      "100"
+    ]
+  },
+  {
+    "query": "1988 Audi 5000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "5000 Wagon",
+      "100"
+    ]
+  },
+  {
+    "query": "1984 Audi 5000 Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "5000",
+      "100 Wagon"
+    ]
+  },
+  {
+    "query": "1988 Audi 5000 Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "5000",
+      "100 Wagon"
+    ]
+  },
+  {
+    "query": "1989 Audi 200",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "200 Wagon",
+      "100"
+    ]
+  },
+  {
+    "query": "1989 Audi 200 Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "200",
+      "100 Wagon"
+    ]
+  },
+  {
+    "query": "1991 Audi 200 Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "200",
+      "100 Wagon"
+    ]
+  },
+  {
+    "query": "1989 Audi 100 Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "100",
+      "200 Wagon"
+    ]
+  },
+  {
+    "query": "1994 Audi 100 Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "100",
+      "200 Wagon"
+    ]
+  },
+  {
+    "query": "1982 Cadillac Cimarron",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Seville",
+      "CTS"
+    ]
+  },
+  {
+    "query": "1988 Cadillac Cimarron",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Seville",
+      "CTS"
+    ]
+  },
+  {
+    "query": "1987 Cadillac Allante",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eldorado",
+      "Eldorado Convertible"
+    ]
+  },
+  {
+    "query": "1989 Cadillac Allante",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eldorado",
+      "Eldorado Convertible"
+    ]
+  },
+  {
+    "query": "2004 Cadillac Hearse",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Limousine",
+      "DTS"
+    ]
+  },
+  {
+    "query": "2011 Cadillac Hearse",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Limousine",
+      "DTS"
+    ]
+  },
+  {
+    "query": "1984 Cadillac Limousine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Hearse",
+      "DTS"
+    ]
+  },
+  {
+    "query": "2004 Cadillac Limousine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Hearse",
+      "DTS"
+    ]
+  },
+  {
+    "query": "2011 Cadillac Limousine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Hearse",
+      "DTS"
+    ]
+  },
+  {
+    "query": "2013 Cadillac XTS Hearse",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XTS",
+      "XTS Limo",
+      "Hearse"
+    ]
+  },
+  {
+    "query": "2019 Cadillac XTS Hearse",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XTS",
+      "XTS Limo",
+      "Hearse"
+    ]
+  },
+  {
+    "query": "2013 Cadillac XTS Limo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XTS",
+      "XTS Hearse",
+      "Limousine"
+    ]
+  },
+  {
+    "query": "2019 Cadillac XTS Limo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XTS",
+      "XTS Hearse",
+      "Limousine"
+    ]
+  },
+  {
+    "query": "2014 Jaguar XJR LWB",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJR",
+      "XJ",
+      "XJL"
+    ]
+  },
+  {
+    "query": "2017 Jaguar XJR LWB",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJR",
+      "XJ",
+      "XJL"
+    ]
+  },
+  {
+    "query": "2019 Jaguar XJR LWB",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJR",
+      "XJ",
+      "XJL"
+    ]
+  },
+  {
+    "query": "2015 Jaguar XJR",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJR LWB",
+      "XJ",
+      "XJL"
+    ]
+  },
+  {
+    "query": "2017 Jaguar XJR",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJR LWB",
+      "XJ",
+      "XJL"
+    ]
+  },
+  {
+    "query": "2012 Jaguar XJL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJ",
+      "XJR LWB"
+    ]
+  },
+  {
+    "query": "2019 Jaguar XJL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJ",
+      "XJR LWB"
+    ]
+  },
+  {
+    "query": "2005 Jaguar Vanden Plas",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJ",
+      "XJ8",
+      "XJL"
+    ]
+  },
+  {
+    "query": "2009 Jaguar Vanden Plas",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJ",
+      "XJ8",
+      "XJL"
+    ]
+  },
+  {
+    "query": "1986 Jaguar XJ6",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJS",
+      "XJ12"
+    ]
+  },
+  {
+    "query": "1989 Jaguar XJ6",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJS",
+      "XJ12"
+    ]
+  },
+  {
+    "query": "1984 Jaguar XJS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJ6"
+    ]
+  },
+  {
+    "query": "1989 Jaguar XJS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJ6"
+    ]
+  },
+  {
+    "query": "1984 Nissan 300ZX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300ZX 2+2"
+    ]
+  },
+  {
+    "query": "1989 Nissan 300ZX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300ZX 2+2"
+    ]
+  },
+  {
+    "query": "1984 Nissan 300ZX 2+2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300ZX"
+    ]
+  },
+  {
+    "query": "1996 Nissan 300ZX 2+2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300ZX"
+    ]
+  },
+  {
+    "query": "1984 Nissan Pulsar NX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PULSAR"
+    ]
+  },
+  {
+    "query": "1990 Nissan Pulsar NX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PULSAR"
+    ]
+  },
+  {
+    "query": "1984 Nissan 200SX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240SX"
+    ]
+  },
+  {
+    "query": "1988 Nissan 200SX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240SX"
+    ]
+  },
+  {
+    "query": "2021 Nissan X-Terra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Xterra",
+      "X-TRAIL",
+      "TERRA"
+    ]
+  },
+  {
+    "query": "2026 Nissan X-Terra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AE",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Xterra",
+      "X-TRAIL",
+      "TERRA"
+    ]
+  },
+  {
+    "query": "2006 Mitsuoka Orochi",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Himiko"
+    ]
+  },
+  {
+    "query": "2010 Mitsuoka Orochi",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Himiko"
+    ]
+  },
+  {
+    "query": "2014 Mitsuoka Orochi",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Himiko"
+    ]
+  },
+  {
+    "query": "2008 Mitsuoka Himiko",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Orochi",
+      "LE-SEYDE"
+    ]
+  },
+  {
+    "query": "2017 Mitsuoka Himiko",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Orochi",
+      "LE-SEYDE"
+    ]
+  },
+  {
+    "query": "2025 Mitsuoka Himiko",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Orochi",
+      "LE-SEYDE"
+    ]
   }
 ]
