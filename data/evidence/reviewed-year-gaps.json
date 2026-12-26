@@ -258,6 +258,15 @@
       ],
       "reason": "EPA lists the Van through the 1989 model year and its successor, the Previa, from 1991; no Toyota van for 1990.",
       "url": "https://web.archive.org/web/20251130234524id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv"
+    },
+    {
+      "make": "HONDA",
+      "model": "Inspire",
+      "years": [
+        2017
+      ],
+      "reason": "The Japanese Inspire had ended and the Chinese one was launched on 25 October 2018: Dongfeng Honda's site of 2 October 2017 lists no Inspire in its range. The 2016 row is a Malaysian register entry.",
+      "url": "https://web.archive.org/web/20171002/http://www.dongfeng-honda.com/"
     }
   ]
 }
