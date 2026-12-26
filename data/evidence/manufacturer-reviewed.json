@@ -4776,6 +4776,39 @@
       "note": "Official Hyundai UK model page for the i30 Tourer (estate body of the i30), captured 2022-03-16, offering it for sale in the UK with a UK 'from £22,000' price and brochure and test-drive links. The capture date establishes the page was live in that calendar year; the cited copy is the Internet Archive's. Calendar marketed year only, not factory model year. By 2023-04-09 the same address redirects to Hyundai UK's general new-cars page, so no year after 2022 is claimed, and no capture before 2012 exists. Retrieved 2026-11-12."
     },
     {
+      "year": 1990,
+      "makeId": 467,
+      "make": "CHEVROLET",
+      "model": "Kodiak",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://api.nhtsa.gov/safetyIssues/byNhtsaId?filter=issueType&filterValue=manufacturerCommunications&nhtsaId=52586",
+      "note": "General Motors service bulletin 666307 (March 1997), filed with NHTSA as manufacturer communication 52586, lists model year 1990 Chevrolet Kodiak among the trucks it covers (1990 to 1996). Bulletin 461504 (NHTSA 37849) names the same Kodiak year. Model year as stated in the filing; GM medium-duty conventional truck. Years no GM filing names are not asserted. No substitution of GMC TopKick, Silverado or the C-series rows. Retrieved 2026-12-26.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 1991,
+      "makeId": 467,
+      "make": "CHEVROLET",
+      "model": "Kodiak",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://api.nhtsa.gov/safetyIssues/byNhtsaId?filter=issueType&filterValue=manufacturerCommunications&nhtsaId=52586",
+      "note": "General Motors service bulletin 666307 (March 1997), filed with NHTSA as manufacturer communication 52586, lists model year 1991 Chevrolet Kodiak among the trucks it covers (1990 to 1996). Bulletin 461504 (NHTSA 37849) names the same Kodiak year. Model year as stated in the filing; GM medium-duty conventional truck. Years no GM filing names are not asserted. No substitution of GMC TopKick, Silverado or the C-series rows. Retrieved 2026-12-26.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 1992,
+      "makeId": 467,
+      "make": "CHEVROLET",
+      "model": "Kodiak",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://api.nhtsa.gov/safetyIssues/byNhtsaId?filter=issueType&filterValue=manufacturerCommunications&nhtsaId=52586",
+      "note": "General Motors service bulletin 666307 (March 1997), filed with NHTSA as manufacturer communication 52586, lists model year 1992 Chevrolet Kodiak among the trucks it covers (1990 to 1996). Bulletin 461504 (NHTSA 37849) names the same Kodiak year. Model year as stated in the filing; GM medium-duty conventional truck. Years no GM filing names are not asserted. No substitution of GMC TopKick, Silverado or the C-series rows. Retrieved 2026-12-26.",
+      "yearBasis": "model-year"
+    },
+    {
       "year": 1993,
       "makeId": 467,
       "make": "CHEVROLET",
@@ -4784,6 +4817,17 @@
       "market": "US",
       "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=CHEVROLET&model=KODIAK&modelYear=1993",
       "note": "NHTSA recall records filed by General Motors list model year 1993 Chevrolet Kodiak (campaigns 94V028000, 95E017003). Model year as stated in the filings; GM medium-duty conventional truck, published in vPIC only under series codes (C4-C8). Years without a GM filing are not asserted. No substitution of GMC TopKick, Silverado or the C-series rows. Retrieved 2026-11-13.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 1994,
+      "makeId": 467,
+      "make": "CHEVROLET",
+      "model": "Kodiak",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://api.nhtsa.gov/safetyIssues/byNhtsaId?filter=issueType&filterValue=manufacturerCommunications&nhtsaId=52586",
+      "note": "General Motors service bulletin 666307 (March 1997), filed with NHTSA as manufacturer communication 52586, lists model year 1994 Chevrolet Kodiak among the trucks it covers (1990 to 1996). Bulletin 461504 (NHTSA 37849) names the same Kodiak year. Model year as stated in the filing; GM medium-duty conventional truck. Years no GM filing names are not asserted. No substitution of GMC TopKick, Silverado or the C-series rows. Retrieved 2026-12-26.",
       "yearBasis": "model-year"
     },
     {
@@ -4875,6 +4919,39 @@
       "yearBasis": "model-year"
     },
     {
+      "year": 1990,
+      "makeId": 472,
+      "make": "GMC",
+      "model": "TopKick",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://api.nhtsa.gov/safetyIssues/byNhtsaId?filter=issueType&filterValue=manufacturerCommunications&nhtsaId=52586",
+      "note": "General Motors service bulletin 666307 (March 1997), filed with NHTSA as manufacturer communication 52586, lists model year 1990 GMC TopKick among the trucks it covers (1990 to 1996). Model year as stated in the filing; GM medium-duty conventional truck. Years no GM filing names are not asserted. No substitution of Chevrolet Kodiak, Silverado or the C-series rows. Retrieved 2026-12-26.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 1991,
+      "makeId": 472,
+      "make": "GMC",
+      "model": "TopKick",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://api.nhtsa.gov/safetyIssues/byNhtsaId?filter=issueType&filterValue=manufacturerCommunications&nhtsaId=52586",
+      "note": "General Motors service bulletin 666307 (March 1997), filed with NHTSA as manufacturer communication 52586, lists model year 1991 GMC TopKick among the trucks it covers (1990 to 1996). Model year as stated in the filing; GM medium-duty conventional truck. Years no GM filing names are not asserted. No substitution of Chevrolet Kodiak, Silverado or the C-series rows. Retrieved 2026-12-26.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 1992,
+      "makeId": 472,
+      "make": "GMC",
+      "model": "TopKick",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://api.nhtsa.gov/safetyIssues/byNhtsaId?filter=issueType&filterValue=manufacturerCommunications&nhtsaId=52586",
+      "note": "General Motors service bulletin 666307 (March 1997), filed with NHTSA as manufacturer communication 52586, lists model year 1992 GMC TopKick among the trucks it covers (1990 to 1996). Model year as stated in the filing; GM medium-duty conventional truck. Years no GM filing names are not asserted. No substitution of Chevrolet Kodiak, Silverado or the C-series rows. Retrieved 2026-12-26.",
+      "yearBasis": "model-year"
+    },
+    {
       "year": 1993,
       "makeId": 472,
       "make": "GMC",
@@ -4883,6 +4960,17 @@
       "market": "US",
       "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=GMC&model=TOPKICK&modelYear=1993",
       "note": "NHTSA recall records filed by General Motors list model year 1993 GMC TopKick (campaigns 94V028000, 95E017003). Model year as stated in the filings; GM medium-duty conventional truck, published in vPIC only under series codes (C4-C8). Years without a GM filing are not asserted. No substitution of Chevrolet Kodiak, Silverado or the C-series rows. Retrieved 2026-11-13.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 1994,
+      "makeId": 472,
+      "make": "GMC",
+      "model": "TopKick",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://api.nhtsa.gov/safetyIssues/byNhtsaId?filter=issueType&filterValue=manufacturerCommunications&nhtsaId=52586",
+      "note": "General Motors service bulletin 666307 (March 1997), filed with NHTSA as manufacturer communication 52586, lists model year 1994 GMC TopKick among the trucks it covers (1990 to 1996). Model year as stated in the filing; GM medium-duty conventional truck. Years no GM filing names are not asserted. No substitution of Chevrolet Kodiak, Silverado or the C-series rows. Retrieved 2026-12-26.",
       "yearBasis": "model-year"
     },
     {
