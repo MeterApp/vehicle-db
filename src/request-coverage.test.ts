@@ -886,3 +886,23 @@ test("Bentley's coachbuilt cars and the 2013 Solaris keep to their dated years, 
   for (const year of run(2013, 2015)) expect(resolveVehicle(`${year} Kia Quoris`)).toMatchObject({ status: "MATCHED" });
   for (const year of [2012, 2016, 2020]) expect(resolveVehicle(`${year} Kia Quoris`).status).not.toBe("MATCHED");
 });
+
+test("Dodge's 1980s range keeps to the years EPA names, each body under its own name", () => {
+  const years = (model: string) =>
+    getAvailableYears().filter(year => getModels({ year }).some(r => r.makeName.toUpperCase() === "DODGE" && r.modelName.toUpperCase() === model.toUpperCase())).sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  // The trucks and vans run on into the years NHTSA already dated under the same names.
+  for (const model of ["D-Series", "W-Series", "Ram 50", "D250 Cab Chassis"]) expect(years(model)).toEqual(run(1984, 1993));
+  for (const model of ["Ram Van", "Ram Wagon", "Ramcharger", "Colt", "Daytona"]) expect(years(model)).toEqual(expect.arrayContaining(run(1984, 1993)));
+  expect(years("Dakota Cab Chassis")).toEqual(run(1987, 1995));
+  expect(years("Raider")).toEqual(run(1987, 1990));
+  for (const model of ["Diplomat", "600", "Aries"]) expect(years(model)).toEqual(run(1984, 1989));
+  expect(years("600 Convertible")).toEqual(run(1984, 1986));
+  expect(years("Aries Wagon")).toEqual(run(1984, 1988));
+  expect(years("Colt Vista")).toEqual(run(1984, 1991));
+  expect(years("Colt Wagon")).toEqual(run(1988, 1990));
+  // EPA also names a 1989 Shadow Convertible, two years before the body went on sale.
+  expect(years("Shadow Convertible")).toEqual(run(1991, 1993));
+  // Load ratings of one truck or van, never rows of their own.
+  for (const model of ["D150", "D250", "W150", "W250", "B150", "B250", "B350"]) expect(years(model)).toEqual([]);
+});
