@@ -34937,5 +34937,795 @@
       "FOX",
       "CROSSFOX"
     ]
+  },
+  {
+    "query": "1984 Dodge D-Series",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "W-Series",
+      "D250 Cab Chassis",
+      "Ram Van",
+      "Dakota"
+    ]
+  },
+  {
+    "query": "1989 Dodge D-Series",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "W-Series",
+      "D250 Cab Chassis",
+      "Ram Van",
+      "Dakota"
+    ]
+  },
+  {
+    "query": "1984 Dodge W-Series",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "D-Series",
+      "D250 Cab Chassis"
+    ]
+  },
+  {
+    "query": "1989 Dodge W-Series",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "D-Series",
+      "D250 Cab Chassis"
+    ]
+  },
+  {
+    "query": "1984 Dodge D250 Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "D-Series",
+      "W-Series",
+      "Dakota Cab Chassis"
+    ]
+  },
+  {
+    "query": "1993 Dodge D250 Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "D-Series",
+      "W-Series",
+      "Dakota Cab Chassis"
+    ]
+  },
+  {
+    "query": "1984 Dodge Ram Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ram Wagon",
+      "Caravan"
+    ]
+  },
+  {
+    "query": "1989 Dodge Ram Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ram Wagon",
+      "Caravan"
+    ]
+  },
+  {
+    "query": "1984 Dodge Ram Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ram Van",
+      "Caravan"
+    ]
+  },
+  {
+    "query": "1989 Dodge Ram Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ram Van",
+      "Caravan"
+    ]
+  },
+  {
+    "query": "1984 Dodge Ramcharger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Raider",
+      "D-Series"
+    ]
+  },
+  {
+    "query": "1989 Dodge Ramcharger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Raider",
+      "D-Series"
+    ]
+  },
+  {
+    "query": "1984 Dodge Ram 50",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Dakota",
+      "D-Series"
+    ]
+  },
+  {
+    "query": "1989 Dodge Ram 50",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Dakota",
+      "D-Series"
+    ]
+  },
+  {
+    "query": "1987 Dodge Dakota",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Dakota Cab Chassis",
+      "Ram 50"
+    ]
+  },
+  {
+    "query": "1989 Dodge Dakota",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Dakota Cab Chassis",
+      "Ram 50"
+    ]
+  },
+  {
+    "query": "1987 Dodge Dakota Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Dakota",
+      "D250 Cab Chassis"
+    ]
+  },
+  {
+    "query": "1995 Dodge Dakota Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Dakota",
+      "D250 Cab Chassis"
+    ]
+  },
+  {
+    "query": "1984 Dodge Rampage",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Charger",
+      "Ram 50"
+    ]
+  },
+  {
+    "query": "1987 Dodge Raider",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ramcharger"
+    ]
+  },
+  {
+    "query": "1990 Dodge Raider",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ramcharger"
+    ]
+  },
+  {
+    "query": "1984 Dodge Diplomat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "600",
+      "Dynasty"
+    ]
+  },
+  {
+    "query": "1989 Dodge Diplomat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "600",
+      "Dynasty"
+    ]
+  },
+  {
+    "query": "1984 Dodge 600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "600 Convertible",
+      "Diplomat"
+    ]
+  },
+  {
+    "query": "1989 Dodge 600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "600 Convertible",
+      "Diplomat"
+    ]
+  },
+  {
+    "query": "1984 Dodge 600 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "600"
+    ]
+  },
+  {
+    "query": "1986 Dodge 600 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "600"
+    ]
+  },
+  {
+    "query": "1984 Dodge Aries",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Aries Wagon",
+      "600"
+    ]
+  },
+  {
+    "query": "1989 Dodge Aries",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Aries Wagon",
+      "600"
+    ]
+  },
+  {
+    "query": "1984 Dodge Aries Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Aries"
+    ]
+  },
+  {
+    "query": "1988 Dodge Aries Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Aries"
+    ]
+  },
+  {
+    "query": "1984 Dodge Colt",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Colt Vista",
+      "Colt Wagon"
+    ]
+  },
+  {
+    "query": "1989 Dodge Colt",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Colt Vista",
+      "Colt Wagon"
+    ]
+  },
+  {
+    "query": "1988 Dodge Colt Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Colt",
+      "Colt Vista"
+    ]
+  },
+  {
+    "query": "1990 Dodge Colt Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Colt",
+      "Colt Vista"
+    ]
+  },
+  {
+    "query": "1984 Dodge Colt Vista",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Colt",
+      "Colt Wagon"
+    ]
+  },
+  {
+    "query": "1991 Dodge Colt Vista",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Colt",
+      "Colt Wagon"
+    ]
+  },
+  {
+    "query": "1984 Dodge Charger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Daytona",
+      "Omni"
+    ]
+  },
+  {
+    "query": "1987 Dodge Charger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Daytona",
+      "Omni"
+    ]
+  },
+  {
+    "query": "1984 Dodge Conquest",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Daytona"
+    ]
+  },
+  {
+    "query": "1986 Dodge Conquest",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Daytona"
+    ]
+  },
+  {
+    "query": "1984 Dodge Daytona",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Charger"
+    ]
+  },
+  {
+    "query": "1989 Dodge Daytona",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Charger"
+    ]
+  },
+  {
+    "query": "1985 Dodge Lancer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "600",
+      "Aries"
+    ]
+  },
+  {
+    "query": "1989 Dodge Lancer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "600",
+      "Aries"
+    ]
+  },
+  {
+    "query": "1984 Dodge Omni",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Charger"
+    ]
+  },
+  {
+    "query": "1989 Dodge Omni",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Charger"
+    ]
+  },
+  {
+    "query": "1987 Dodge Shadow",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Shadow Convertible"
+    ]
+  },
+  {
+    "query": "1989 Dodge Shadow",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Shadow Convertible"
+    ]
+  },
+  {
+    "query": "1991 Dodge Shadow Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Shadow"
+    ]
+  },
+  {
+    "query": "1993 Dodge Shadow Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Shadow"
+    ]
+  },
+  {
+    "query": "1988 Dodge Dynasty",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Diplomat"
+    ]
+  },
+  {
+    "query": "1989 Dodge Dynasty",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Diplomat"
+    ]
+  },
+  {
+    "query": "1989 Dodge Spirit",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Aries"
+    ]
+  },
+  {
+    "query": "1994 Dodge D250 Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "D-Series",
+      "W-Series",
+      "Dakota Cab Chassis"
+    ]
+  },
+  {
+    "query": "1996 Dodge Dakota Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Dakota",
+      "D250 Cab Chassis"
+    ]
+  },
+  {
+    "query": "1987 Dodge 600 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "600"
+    ]
+  },
+  {
+    "query": "1989 Dodge Aries Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Aries"
+    ]
+  },
+  {
+    "query": "1991 Dodge Colt Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Colt",
+      "Colt Vista"
+    ]
+  },
+  {
+    "query": "1994 Dodge Shadow Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Shadow"
+    ]
+  },
+  {
+    "query": "1987 Dodge Conquest",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Daytona"
+    ]
+  },
+  {
+    "query": "1992 Dodge Colt Vista",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Colt",
+      "Colt Wagon"
+    ]
   }
 ]
