@@ -34847,5 +34847,95 @@
     "forbiddenModelNames": [
       "K900"
     ]
+  },
+  {
+    "query": "2006 Volkswagen Suran",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AR",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SPACEFOX",
+      "SPACECROSS",
+      "FOX",
+      "CROSSFOX"
+    ]
+  },
+  {
+    "query": "2010 Volkswagen Suran",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AR",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SPACEFOX",
+      "SPACECROSS",
+      "FOX",
+      "CROSSFOX"
+    ]
+  },
+  {
+    "query": "2014 Volkswagen Suran",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AR",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SPACEFOX",
+      "SPACECROSS",
+      "FOX",
+      "CROSSFOX"
+    ]
+  },
+  {
+    "query": "2019 Volkswagen Suran",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AR",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SPACEFOX",
+      "SPACECROSS",
+      "FOX",
+      "CROSSFOX"
+    ]
+  },
+  {
+    "query": "2005 Volkswagen Suran",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AR",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "SPACEFOX",
+      "SPACECROSS",
+      "FOX",
+      "CROSSFOX"
+    ]
+  },
+  {
+    "query": "2020 Volkswagen Suran",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AR",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "SPACEFOX",
+      "SPACECROSS",
+      "FOX",
+      "CROSSFOX"
+    ]
   }
 ]

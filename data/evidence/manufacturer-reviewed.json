@@ -5,7 +5,7 @@
     "name": "Reviewed manufacturer model-year catalogs",
     "url": "https://www.kia.com/saudiarabia/en.html",
     "license": "Source attribution (factual product names only)",
-    "region": "Saudi Arabia, United States, China and India, Mexico, Canada",
+    "region": "Saudi Arabia, United States, China and India, Mexico, Canada, Argentina",
     "retrievedAt": "2026-12-25",
     "description": "Individually reviewed marketed models and body derivatives with explicit model-year evidence. Evidence URLs and market scopes are retained in data/evidence/manufacturer-reviewed.json. Published Changan/Wuling/Bajaj regional entries are retained for source-filter compatibility; their original evidence is now in data/evidence/manufacturer-catalogs/legacy-regional.json and maintained by refresh:manufacturer-catalogs.",
     "yearBasis": "model-year"
@@ -68119,6 +68119,160 @@
       "yearBasis": "catalog-year",
       "url": "https://www.zr.ru/content/news/506694-hyundai_solaris_podorozhal/",
       "note": "Za Rulem reports the prices Hyundai Motor CIS announced for the Hyundai Solaris of 2013, sedan and hatchback; Wards (16 January 2014) counts 113,991 Solaris sold in Russia in 2013. The hatchback body, a separate body from the sedan. Calendar catalog year in Russia only, not a factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2006,
+      "makeId": 482,
+      "make": "VOLKSWAGEN",
+      "model": "Suran",
+      "vehicleTypeId": 2,
+      "market": "AR",
+      "yearBasis": "model-year",
+      "url": "https://datos.jus.gob.ar/dataset/transferencias-de-autos",
+      "note": "Argentina's national vehicle register, DNRPA, Ministerio de Justicia open data (datos.jus.gob.ar, CC BY 4.0): VOLKSWAGEN SURAN with automotor_anio_modelo 2006: 766 ownership transfers recorded in 2018 (transferencias-de-autos), all of national manufacture. Volkswagen Argentina's own site carries the Suran from its launch page (https://web.archive.org/web/20060901025211/http://www.volkswagen.com.ar:80/_modelos_inicio.asp?vModeloNav=suran) to its configurator of December 2018 (https://web.archive.org/web/20181210210409/https://www.volkswagen.com.ar/app/configurador/vw-ar/es/suran/30365), which lists Comfortline, Track and Highline as versions; trims are not separate models. Register model year in Argentina. No generation or visual equivalence with the Brazilian SpaceFox asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2007,
+      "makeId": 482,
+      "make": "VOLKSWAGEN",
+      "model": "Suran",
+      "vehicleTypeId": 2,
+      "market": "AR",
+      "yearBasis": "model-year",
+      "url": "https://datos.jus.gob.ar/dataset/transferencias-de-autos",
+      "note": "Argentina's national vehicle register, DNRPA, Ministerio de Justicia open data (datos.jus.gob.ar, CC BY 4.0): VOLKSWAGEN SURAN with automotor_anio_modelo 2007: 2,378 ownership transfers recorded in 2018 (transferencias-de-autos), all of national manufacture. Volkswagen Argentina's own site carries the Suran from its launch page (https://web.archive.org/web/20060901025211/http://www.volkswagen.com.ar:80/_modelos_inicio.asp?vModeloNav=suran) to its configurator of December 2018 (https://web.archive.org/web/20181210210409/https://www.volkswagen.com.ar/app/configurador/vw-ar/es/suran/30365), which lists Comfortline, Track and Highline as versions; trims are not separate models. Register model year in Argentina. No generation or visual equivalence with the Brazilian SpaceFox asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2008,
+      "makeId": 482,
+      "make": "VOLKSWAGEN",
+      "model": "Suran",
+      "vehicleTypeId": 2,
+      "market": "AR",
+      "yearBasis": "model-year",
+      "url": "https://datos.jus.gob.ar/dataset/transferencias-de-autos",
+      "note": "Argentina's national vehicle register, DNRPA, Ministerio de Justicia open data (datos.jus.gob.ar, CC BY 4.0): VOLKSWAGEN SURAN with automotor_anio_modelo 2008: 2,595 ownership transfers recorded in 2018 (transferencias-de-autos), all of national manufacture. Volkswagen Argentina's own site carries the Suran from its launch page (https://web.archive.org/web/20060901025211/http://www.volkswagen.com.ar:80/_modelos_inicio.asp?vModeloNav=suran) to its configurator of December 2018 (https://web.archive.org/web/20181210210409/https://www.volkswagen.com.ar/app/configurador/vw-ar/es/suran/30365), which lists Comfortline, Track and Highline as versions; trims are not separate models. Register model year in Argentina. No generation or visual equivalence with the Brazilian SpaceFox asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2009,
+      "makeId": 482,
+      "make": "VOLKSWAGEN",
+      "model": "Suran",
+      "vehicleTypeId": 2,
+      "market": "AR",
+      "yearBasis": "model-year",
+      "url": "https://datos.jus.gob.ar/dataset/transferencias-de-autos",
+      "note": "Argentina's national vehicle register, DNRPA, Ministerio de Justicia open data (datos.jus.gob.ar, CC BY 4.0): VOLKSWAGEN SURAN with automotor_anio_modelo 2009: 2,524 ownership transfers recorded in 2018 (transferencias-de-autos), all of national manufacture. Volkswagen Argentina's own site carries the Suran from its launch page (https://web.archive.org/web/20060901025211/http://www.volkswagen.com.ar:80/_modelos_inicio.asp?vModeloNav=suran) to its configurator of December 2018 (https://web.archive.org/web/20181210210409/https://www.volkswagen.com.ar/app/configurador/vw-ar/es/suran/30365), which lists Comfortline, Track and Highline as versions; trims are not separate models. Register model year in Argentina. No generation or visual equivalence with the Brazilian SpaceFox asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2010,
+      "makeId": 482,
+      "make": "VOLKSWAGEN",
+      "model": "Suran",
+      "vehicleTypeId": 2,
+      "market": "AR",
+      "yearBasis": "model-year",
+      "url": "https://datos.jus.gob.ar/dataset/transferencias-de-autos",
+      "note": "Argentina's national vehicle register, DNRPA, Ministerio de Justicia open data (datos.jus.gob.ar, CC BY 4.0): VOLKSWAGEN SURAN with automotor_anio_modelo 2010: 3,395 ownership transfers recorded in 2018 (transferencias-de-autos), all of national manufacture. Volkswagen Argentina's own site carries the Suran from its launch page (https://web.archive.org/web/20060901025211/http://www.volkswagen.com.ar:80/_modelos_inicio.asp?vModeloNav=suran) to its configurator of December 2018 (https://web.archive.org/web/20181210210409/https://www.volkswagen.com.ar/app/configurador/vw-ar/es/suran/30365), which lists Comfortline, Track and Highline as versions; trims are not separate models. Register model year in Argentina. No generation or visual equivalence with the Brazilian SpaceFox asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2011,
+      "makeId": 482,
+      "make": "VOLKSWAGEN",
+      "model": "Suran",
+      "vehicleTypeId": 2,
+      "market": "AR",
+      "yearBasis": "model-year",
+      "url": "https://datos.jus.gob.ar/dataset/transferencias-de-autos",
+      "note": "Argentina's national vehicle register, DNRPA, Ministerio de Justicia open data (datos.jus.gob.ar, CC BY 4.0): VOLKSWAGEN SURAN with automotor_anio_modelo 2011: 3,954 ownership transfers recorded in 2018 (transferencias-de-autos), all of national manufacture. Volkswagen Argentina's own site carries the Suran from its launch page (https://web.archive.org/web/20060901025211/http://www.volkswagen.com.ar:80/_modelos_inicio.asp?vModeloNav=suran) to its configurator of December 2018 (https://web.archive.org/web/20181210210409/https://www.volkswagen.com.ar/app/configurador/vw-ar/es/suran/30365), which lists Comfortline, Track and Highline as versions; trims are not separate models. Register model year in Argentina. No generation or visual equivalence with the Brazilian SpaceFox asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2012,
+      "makeId": 482,
+      "make": "VOLKSWAGEN",
+      "model": "Suran",
+      "vehicleTypeId": 2,
+      "market": "AR",
+      "yearBasis": "model-year",
+      "url": "https://datos.jus.gob.ar/dataset/transferencias-de-autos",
+      "note": "Argentina's national vehicle register, DNRPA, Ministerio de Justicia open data (datos.jus.gob.ar, CC BY 4.0): VOLKSWAGEN SURAN with automotor_anio_modelo 2012: 4,154 ownership transfers recorded in 2018 (transferencias-de-autos), all of national manufacture. Volkswagen Argentina's own site carries the Suran from its launch page (https://web.archive.org/web/20060901025211/http://www.volkswagen.com.ar:80/_modelos_inicio.asp?vModeloNav=suran) to its configurator of December 2018 (https://web.archive.org/web/20181210210409/https://www.volkswagen.com.ar/app/configurador/vw-ar/es/suran/30365), which lists Comfortline, Track and Highline as versions; trims are not separate models. Register model year in Argentina. No generation or visual equivalence with the Brazilian SpaceFox asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2013,
+      "makeId": 482,
+      "make": "VOLKSWAGEN",
+      "model": "Suran",
+      "vehicleTypeId": 2,
+      "market": "AR",
+      "yearBasis": "model-year",
+      "url": "https://datos.jus.gob.ar/dataset/transferencias-de-autos",
+      "note": "Argentina's national vehicle register, DNRPA, Ministerio de Justicia open data (datos.jus.gob.ar, CC BY 4.0): VOLKSWAGEN SURAN with automotor_anio_modelo 2013: 3,457 ownership transfers recorded in 2018 (transferencias-de-autos), all of national manufacture. Volkswagen Argentina's own site carries the Suran from its launch page (https://web.archive.org/web/20060901025211/http://www.volkswagen.com.ar:80/_modelos_inicio.asp?vModeloNav=suran) to its configurator of December 2018 (https://web.archive.org/web/20181210210409/https://www.volkswagen.com.ar/app/configurador/vw-ar/es/suran/30365), which lists Comfortline, Track and Highline as versions; trims are not separate models. Register model year in Argentina. No generation or visual equivalence with the Brazilian SpaceFox asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2014,
+      "makeId": 482,
+      "make": "VOLKSWAGEN",
+      "model": "Suran",
+      "vehicleTypeId": 2,
+      "market": "AR",
+      "yearBasis": "model-year",
+      "url": "https://datos.jus.gob.ar/dataset/transferencias-de-autos",
+      "note": "Argentina's national vehicle register, DNRPA, Ministerio de Justicia open data (datos.jus.gob.ar, CC BY 4.0): VOLKSWAGEN SURAN with automotor_anio_modelo 2014: 2,671 ownership transfers recorded in 2018 (transferencias-de-autos), all of national manufacture. Volkswagen Argentina's own site carries the Suran from its launch page (https://web.archive.org/web/20060901025211/http://www.volkswagen.com.ar:80/_modelos_inicio.asp?vModeloNav=suran) to its configurator of December 2018 (https://web.archive.org/web/20181210210409/https://www.volkswagen.com.ar/app/configurador/vw-ar/es/suran/30365), which lists Comfortline, Track and Highline as versions; trims are not separate models. Register model year in Argentina. No generation or visual equivalence with the Brazilian SpaceFox asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2015,
+      "makeId": 482,
+      "make": "VOLKSWAGEN",
+      "model": "Suran",
+      "vehicleTypeId": 2,
+      "market": "AR",
+      "yearBasis": "model-year",
+      "url": "https://datos.jus.gob.ar/dataset/transferencias-de-autos",
+      "note": "Argentina's national vehicle register, DNRPA, Ministerio de Justicia open data (datos.jus.gob.ar, CC BY 4.0): VOLKSWAGEN SURAN with automotor_anio_modelo 2015: 1,990 ownership transfers recorded in 2018 (transferencias-de-autos), all of national manufacture. Volkswagen Argentina's own site carries the Suran from its launch page (https://web.archive.org/web/20060901025211/http://www.volkswagen.com.ar:80/_modelos_inicio.asp?vModeloNav=suran) to its configurator of December 2018 (https://web.archive.org/web/20181210210409/https://www.volkswagen.com.ar/app/configurador/vw-ar/es/suran/30365), which lists Comfortline, Track and Highline as versions; trims are not separate models. Register model year in Argentina. No generation or visual equivalence with the Brazilian SpaceFox asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2016,
+      "makeId": 482,
+      "make": "VOLKSWAGEN",
+      "model": "Suran",
+      "vehicleTypeId": 2,
+      "market": "AR",
+      "yearBasis": "model-year",
+      "url": "https://datos.jus.gob.ar/dataset/transferencias-de-autos",
+      "note": "Argentina's national vehicle register, DNRPA, Ministerio de Justicia open data (datos.jus.gob.ar, CC BY 4.0): VOLKSWAGEN SURAN with automotor_anio_modelo 2016: 896 ownership transfers recorded in 2018 (transferencias-de-autos), all of national manufacture. Volkswagen Argentina's own site carries the Suran from its launch page (https://web.archive.org/web/20060901025211/http://www.volkswagen.com.ar:80/_modelos_inicio.asp?vModeloNav=suran) to its configurator of December 2018 (https://web.archive.org/web/20181210210409/https://www.volkswagen.com.ar/app/configurador/vw-ar/es/suran/30365), which lists Comfortline, Track and Highline as versions; trims are not separate models. Register model year in Argentina. No generation or visual equivalence with the Brazilian SpaceFox asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2017,
+      "makeId": 482,
+      "make": "VOLKSWAGEN",
+      "model": "Suran",
+      "vehicleTypeId": 2,
+      "market": "AR",
+      "yearBasis": "model-year",
+      "url": "https://datos.jus.gob.ar/dataset/transferencias-de-autos",
+      "note": "Argentina's national vehicle register, DNRPA, Ministerio de Justicia open data (datos.jus.gob.ar, CC BY 4.0): VOLKSWAGEN SURAN with automotor_anio_modelo 2017: 813 ownership transfers recorded in 2018 (transferencias-de-autos), all of national manufacture. Volkswagen Argentina's own site carries the Suran from its launch page (https://web.archive.org/web/20060901025211/http://www.volkswagen.com.ar:80/_modelos_inicio.asp?vModeloNav=suran) to its configurator of December 2018 (https://web.archive.org/web/20181210210409/https://www.volkswagen.com.ar/app/configurador/vw-ar/es/suran/30365), which lists Comfortline, Track and Highline as versions; trims are not separate models. Register model year in Argentina. No generation or visual equivalence with the Brazilian SpaceFox asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2018,
+      "makeId": 482,
+      "make": "VOLKSWAGEN",
+      "model": "Suran",
+      "vehicleTypeId": 2,
+      "market": "AR",
+      "yearBasis": "model-year",
+      "url": "https://datos.jus.gob.ar/dataset/transferencias-de-autos",
+      "note": "Argentina's national vehicle register, DNRPA, Ministerio de Justicia open data (datos.jus.gob.ar, CC BY 4.0): VOLKSWAGEN SURAN with automotor_anio_modelo 2018: 186 ownership transfers recorded in 2018 (transferencias-de-autos) and 10,809 first registrations recorded in 2018 (inscripciones-iniciales-de-autos), all of national manufacture. Volkswagen Argentina's own site carries the Suran from its launch page (https://web.archive.org/web/20060901025211/http://www.volkswagen.com.ar:80/_modelos_inicio.asp?vModeloNav=suran) to its configurator of December 2018 (https://web.archive.org/web/20181210210409/https://www.volkswagen.com.ar/app/configurador/vw-ar/es/suran/30365), which lists Comfortline, Track and Highline as versions; trims are not separate models. Register model year in Argentina. No generation or visual equivalence with the Brazilian SpaceFox asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2019,
+      "makeId": 482,
+      "make": "VOLKSWAGEN",
+      "model": "Suran",
+      "vehicleTypeId": 2,
+      "market": "AR",
+      "yearBasis": "model-year",
+      "url": "https://datos.jus.gob.ar/dataset/inscripciones-iniciales-de-autos",
+      "note": "Argentina's national vehicle register, DNRPA, Ministerio de Justicia open data (datos.jus.gob.ar, CC BY 4.0): VOLKSWAGEN SURAN with automotor_anio_modelo 2019: 5,189 first registrations recorded in 2019 (inscripciones-iniciales-de-autos), all of national manufacture. Volkswagen Argentina's own site carries the Suran from its launch page (https://web.archive.org/web/20060901025211/http://www.volkswagen.com.ar:80/_modelos_inicio.asp?vModeloNav=suran) to its configurator of December 2018 (https://web.archive.org/web/20181210210409/https://www.volkswagen.com.ar/app/configurador/vw-ar/es/suran/30365), which lists Comfortline, Track and Highline as versions; trims are not separate models. Register model year in Argentina. No generation or visual equivalence with the Brazilian SpaceFox asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
     }
   ],
   "catalogYearMetadata": {
