@@ -38834,5 +38834,1004 @@
       "Maverick Sport",
       "Maverick Trail"
     ]
+  },
+  {
+    "query": "1985 Pontiac Sunbird",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunbird Convertible",
+      "Sunbird Wagon",
+      "Sunburst"
+    ]
+  },
+  {
+    "query": "1989 Pontiac Sunbird",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunbird Convertible",
+      "Sunbird Wagon",
+      "Sunburst"
+    ]
+  },
+  {
+    "query": "1985 Pontiac Sunbird Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunbird",
+      "Sunbird Wagon"
+    ]
+  },
+  {
+    "query": "1988 Pontiac Sunbird Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunbird",
+      "Sunbird Wagon"
+    ]
+  },
+  {
+    "query": "1991 Pontiac Sunbird Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunbird",
+      "Sunbird Wagon"
+    ]
+  },
+  {
+    "query": "1985 Pontiac Sunbird Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunbird",
+      "Sunbird Convertible"
+    ]
+  },
+  {
+    "query": "1988 Pontiac Sunbird Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunbird",
+      "Sunbird Convertible"
+    ]
+  },
+  {
+    "query": "1984 Pontiac 6000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6000 Wagon",
+      "1000"
+    ]
+  },
+  {
+    "query": "1989 Pontiac 6000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6000 Wagon",
+      "1000"
+    ]
+  },
+  {
+    "query": "1984 Pontiac 6000 Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6000",
+      "Safari Wagon"
+    ]
+  },
+  {
+    "query": "1991 Pontiac 6000 Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6000",
+      "Safari Wagon"
+    ]
+  },
+  {
+    "query": "1984 Pontiac 1000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6000",
+      "6000 Wagon"
+    ]
+  },
+  {
+    "query": "1987 Pontiac 1000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6000",
+      "6000 Wagon"
+    ]
+  },
+  {
+    "query": "1986 Pontiac Sunburst",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunbird",
+      "Sunbird Convertible"
+    ]
+  },
+  {
+    "query": "1989 Pontiac Sunburst",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunbird",
+      "Sunbird Convertible"
+    ]
+  },
+  {
+    "query": "1985 Pontiac Firefly",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Turbo Firefly"
+    ]
+  },
+  {
+    "query": "1989 Pontiac Firefly",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Turbo Firefly"
+    ]
+  },
+  {
+    "query": "1987 Pontiac Turbo Firefly",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Firefly"
+    ]
+  },
+  {
+    "query": "1990 Pontiac Turbo Firefly",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Firefly"
+    ]
+  },
+  {
+    "query": "1984 Pontiac Parisienne",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Parisienne Wagon"
+    ]
+  },
+  {
+    "query": "1986 Pontiac Parisienne",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Parisienne Wagon"
+    ]
+  },
+  {
+    "query": "1984 Pontiac Parisienne Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Parisienne"
+    ]
+  },
+  {
+    "query": "1986 Pontiac Parisienne Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Parisienne"
+    ]
+  },
+  {
+    "query": "1987 Pontiac Safari Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6000 Wagon",
+      "Parisienne Wagon"
+    ]
+  },
+  {
+    "query": "1989 Pontiac Safari Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6000 Wagon",
+      "Parisienne Wagon"
+    ]
+  },
+  {
+    "query": "1988 Pontiac Lemans",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand AM"
+    ]
+  },
+  {
+    "query": "1985 Pontiac Grand Am",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Prix"
+    ]
+  },
+  {
+    "query": "1985 Chevrolet Sprint",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Turbo Sprint",
+      "Metro",
+      "Spectrum"
+    ]
+  },
+  {
+    "query": "1987 Chevrolet Sprint",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Turbo Sprint",
+      "Metro",
+      "Spectrum"
+    ]
+  },
+  {
+    "query": "1994 Chevrolet Sprint",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Turbo Sprint",
+      "Metro",
+      "Spectrum"
+    ]
+  },
+  {
+    "query": "1987 Chevrolet Turbo Sprint",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sprint"
+    ]
+  },
+  {
+    "query": "1990 Chevrolet Turbo Sprint",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sprint"
+    ]
+  },
+  {
+    "query": "2007 BMW Alpina B7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "750i",
+      "760i",
+      "7 Series",
+      "750i, Alpina B7"
+    ]
+  },
+  {
+    "query": "2011 BMW Alpina B7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "750i",
+      "760i",
+      "7 Series",
+      "750i, Alpina B7"
+    ]
+  },
+  {
+    "query": "2013 BMW Alpina B7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "750i",
+      "760i",
+      "7 Series",
+      "750i, Alpina B7"
+    ]
+  },
+  {
+    "query": "2015 BMW Alpina B7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "750i",
+      "760i",
+      "7 Series",
+      "750i, Alpina B7"
+    ]
+  },
+  {
+    "query": "2021 BMW Alpina B7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "750i",
+      "760i",
+      "7 Series",
+      "750i, Alpina B7"
+    ]
+  },
+  {
+    "query": "2015 BMW Alpina B6 Gran Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6 Series Gran Coupe",
+      "6 Series Coupe",
+      "650i, Alpina B6"
+    ]
+  },
+  {
+    "query": "2019 BMW Alpina B6 Gran Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6 Series Gran Coupe",
+      "6 Series Coupe",
+      "650i, Alpina B6"
+    ]
+  },
+  {
+    "query": "2021 BMW Alpina XB7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "X7"
+    ]
+  },
+  {
+    "query": "1997 BMW 3 Series Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "3 Series",
+      "3 Series Coupe",
+      "M3 Convertible"
+    ]
+  },
+  {
+    "query": "2000 BMW 3 Series Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "3 Series",
+      "3 Series Coupe",
+      "M3 Convertible"
+    ]
+  },
+  {
+    "query": "2003 BMW 3 Series Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "3 Series",
+      "3 Series Coupe",
+      "M3 Convertible"
+    ]
+  },
+  {
+    "query": "2006 BMW 3 Series Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "3 Series",
+      "3 Series Coupe",
+      "M3 Convertible"
+    ]
+  },
+  {
+    "query": "1996 Mitsuoka Galue",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Viewt",
+      "Nouera",
+      "Ryoga"
+    ]
+  },
+  {
+    "query": "2005 Mitsuoka Galue",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Viewt",
+      "Nouera",
+      "Ryoga"
+    ]
+  },
+  {
+    "query": "2007 Mitsuoka Galue",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Viewt",
+      "Nouera",
+      "Ryoga"
+    ]
+  },
+  {
+    "query": "2011 Mitsuoka Galue",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Viewt",
+      "Nouera",
+      "Ryoga"
+    ]
+  },
+  {
+    "query": "2019 Mitsuoka Galue",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Viewt",
+      "Nouera",
+      "Ryoga"
+    ]
+  },
+  {
+    "query": "1993 Mitsuoka Viewt",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galue",
+      "Himiko"
+    ]
+  },
+  {
+    "query": "2005 Mitsuoka Viewt",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galue",
+      "Himiko"
+    ]
+  },
+  {
+    "query": "2008 Mitsuoka Viewt",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galue",
+      "Himiko"
+    ]
+  },
+  {
+    "query": "2010 Mitsuoka Viewt",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galue",
+      "Himiko"
+    ]
+  },
+  {
+    "query": "2012 Mitsuoka Viewt",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galue",
+      "Himiko"
+    ]
+  },
+  {
+    "query": "2023 Mitsuoka Viewt",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galue",
+      "Himiko"
+    ]
+  },
+  {
+    "query": "2004 Mitsuoka Nouera",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galue",
+      "Viewt"
+    ]
+  },
+  {
+    "query": "2007 Mitsuoka Nouera",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galue",
+      "Viewt"
+    ]
+  },
+  {
+    "query": "2010 Mitsuoka Nouera",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galue",
+      "Viewt"
+    ]
+  },
+  {
+    "query": "1990 Mitsuoka Le-Seyde",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Himiko",
+      "Galue"
+    ]
+  },
+  {
+    "query": "2000 Mitsuoka Le-Seyde",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Himiko",
+      "Galue"
+    ]
+  },
+  {
+    "query": "1994 Mitsuoka Zero 1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Himiko"
+    ]
+  },
+  {
+    "query": "2000 Mitsuoka Zero 1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Himiko"
+    ]
+  },
+  {
+    "query": "2021 Honda CG 160 Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CG125",
+      "BIZ"
+    ]
+  },
+  {
+    "query": "2022 Honda CG 160 Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CG125",
+      "BIZ"
+    ]
+  },
+  {
+    "query": "2024 Honda CG 160 Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CG125",
+      "BIZ"
+    ]
+  },
+  {
+    "query": "2026 Honda CG 160 Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "BR",
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CG125",
+      "BIZ"
+    ]
+  },
+  {
+    "query": "2022 Haval H6GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "H6",
+      "HAVAL H6"
+    ]
+  },
+  {
+    "query": "2024 Haval H6GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "H6",
+      "HAVAL H6"
+    ]
+  },
+  {
+    "query": "2025 Haval H6GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "H6",
+      "HAVAL H6"
+    ]
+  },
+  {
+    "query": "2026 Haval H6GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "H6",
+      "HAVAL H6"
+    ]
+  },
+  {
+    "query": "2023 Great Wall TANK 300 Cyber Knight",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TANK 300",
+      "TANK 500"
+    ]
+  },
+  {
+    "query": "2019 Hongqi HS5",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "H5",
+      "H9"
+    ]
+  },
+  {
+    "query": "2021 Hongqi HS5",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "H5",
+      "H9"
+    ]
+  },
+  {
+    "query": "2023 Hongqi HS5",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "H5",
+      "H9"
+    ]
+  },
+  {
+    "query": "2024 Hongqi HS5",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "H5",
+      "H9"
+    ]
+  },
+  {
+    "query": "2027 Hongqi HS5",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "H5",
+      "H9"
+    ]
   }
 ]
