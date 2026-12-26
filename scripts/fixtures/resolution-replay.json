@@ -35727,5 +35727,1142 @@
       "Colt",
       "Colt Wagon"
     ]
+  },
+  {
+    "query": "1984 Ford E-150",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-150 Club Wagon",
+      "E-250"
+    ]
+  },
+  {
+    "query": "1989 Ford E-150",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-150 Club Wagon",
+      "E-250"
+    ]
+  },
+  {
+    "query": "1984 Ford E-250",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-150",
+      "E-350"
+    ]
+  },
+  {
+    "query": "1989 Ford E-250",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-150",
+      "E-350"
+    ]
+  },
+  {
+    "query": "1984 Ford E-150 Club Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-150",
+      "E-250",
+      "Aerostar"
+    ]
+  },
+  {
+    "query": "1990 Ford E-150 Club Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-150",
+      "E-250",
+      "Aerostar"
+    ]
+  },
+  {
+    "query": "2006 Ford E-150 Club Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-150",
+      "E-250",
+      "Aerostar"
+    ]
+  },
+  {
+    "query": "1986 Ford Aerostar",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-150 Club Wagon"
+    ]
+  },
+  {
+    "query": "1989 Ford Aerostar",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-150 Club Wagon"
+    ]
+  },
+  {
+    "query": "1984 Ford LTD Crown Victoria",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LTD Crown Victoria Wagon",
+      "LTD"
+    ]
+  },
+  {
+    "query": "1989 Ford LTD Crown Victoria",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LTD Crown Victoria Wagon",
+      "LTD"
+    ]
+  },
+  {
+    "query": "1984 Ford LTD Crown Victoria Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LTD Crown Victoria",
+      "LTD Wagon",
+      "Crown Victoria"
+    ]
+  },
+  {
+    "query": "1989 Ford LTD Crown Victoria Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LTD Crown Victoria",
+      "LTD Wagon",
+      "Crown Victoria"
+    ]
+  },
+  {
+    "query": "1991 Ford LTD Crown Victoria Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LTD Crown Victoria",
+      "LTD Wagon",
+      "Crown Victoria"
+    ]
+  },
+  {
+    "query": "1984 Ford LTD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LTD Crown Victoria",
+      "LTD Wagon"
+    ]
+  },
+  {
+    "query": "1986 Ford LTD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LTD Crown Victoria",
+      "LTD Wagon"
+    ]
+  },
+  {
+    "query": "1984 Ford LTD Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LTD",
+      "LTD Crown Victoria Wagon"
+    ]
+  },
+  {
+    "query": "1986 Ford LTD Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LTD",
+      "LTD Crown Victoria Wagon"
+    ]
+  },
+  {
+    "query": "1984 Ford Bronco",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bronco II"
+    ]
+  },
+  {
+    "query": "1989 Ford Bronco",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bronco II"
+    ]
+  },
+  {
+    "query": "1984 Ford EXP",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort"
+    ]
+  },
+  {
+    "query": "1988 Ford EXP",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort"
+    ]
+  },
+  {
+    "query": "1984 Ford Escort",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort Wagon"
+    ]
+  },
+  {
+    "query": "1989 Ford Escort",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort Wagon"
+    ]
+  },
+  {
+    "query": "1984 Ford Escort Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort"
+    ]
+  },
+  {
+    "query": "1999 Ford Escort Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort"
+    ]
+  },
+  {
+    "query": "1984 Ford F-150",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-250",
+      "Ranger"
+    ]
+  },
+  {
+    "query": "1989 Ford F-150",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-250",
+      "Ranger"
+    ]
+  },
+  {
+    "query": "1984 Ford F-250",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150"
+    ]
+  },
+  {
+    "query": "1989 Ford F-250",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150"
+    ]
+  },
+  {
+    "query": "1984 Ford Ranger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150"
+    ]
+  },
+  {
+    "query": "1989 Ford Ranger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150"
+    ]
+  },
+  {
+    "query": "1988 Ford Festiva",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort"
+    ]
+  },
+  {
+    "query": "1989 Ford Festiva",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort"
+    ]
+  },
+  {
+    "query": "1984 Ford Mustang",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang Convertible"
+    ]
+  },
+  {
+    "query": "1989 Ford Mustang",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang Convertible"
+    ]
+  },
+  {
+    "query": "1989 Ford Probe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang"
+    ]
+  },
+  {
+    "query": "1986 Ford Taurus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "1989 Ford Taurus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "1986 Ford Taurus Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus"
+    ]
+  },
+  {
+    "query": "2005 Ford Taurus Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus"
+    ]
+  },
+  {
+    "query": "1984 Ford Tempo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort"
+    ]
+  },
+  {
+    "query": "1989 Ford Tempo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort"
+    ]
+  },
+  {
+    "query": "1984 Ford Thunderbird",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang"
+    ]
+  },
+  {
+    "query": "1989 Ford Thunderbird",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang"
+    ]
+  },
+  {
+    "query": "1992 Ford LTD Crown Victoria Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "LTD Crown Victoria",
+      "Crown Victoria"
+    ]
+  },
+  {
+    "query": "2006 Ford Taurus Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Taurus"
+    ]
+  },
+  {
+    "query": "1985 Subaru Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Wagon",
+      "Sedan"
+    ]
+  },
+  {
+    "query": "1989 Subaru Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Wagon",
+      "Sedan"
+    ]
+  },
+  {
+    "query": "1984 Subaru Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Hatchback",
+      "Sedan",
+      "Loyale Wagon"
+    ]
+  },
+  {
+    "query": "1989 Subaru Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Hatchback",
+      "Sedan",
+      "Loyale Wagon"
+    ]
+  },
+  {
+    "query": "1984 Subaru Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Wagon",
+      "Hatchback"
+    ]
+  },
+  {
+    "query": "1989 Subaru Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Wagon",
+      "Hatchback"
+    ]
+  },
+  {
+    "query": "1985 Subaru XT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XT6"
+    ]
+  },
+  {
+    "query": "1989 Subaru XT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XT6"
+    ]
+  },
+  {
+    "query": "1990 Subaru Loyale Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Loyale"
+    ]
+  },
+  {
+    "query": "1994 Subaru Loyale Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Loyale"
+    ]
+  },
+  {
+    "query": "1978 Subaru Brat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Wagon",
+      "Brumby"
+    ]
+  },
+  {
+    "query": "1987 Subaru Brat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Wagon",
+      "Brumby"
+    ]
+  },
+  {
+    "query": "1990 Subaru Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Loyale Wagon",
+      "Legacy Wagon"
+    ]
+  },
+  {
+    "query": "2016 Honda Avancier",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "UR-V",
+      "Breeze"
+    ]
+  },
+  {
+    "query": "2026 Honda Avancier",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "UR-V",
+      "Breeze"
+    ]
+  },
+  {
+    "query": "2020 Honda Breeze",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CR-V"
+    ]
+  },
+  {
+    "query": "2025 Honda Breeze",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CR-V"
+    ]
+  },
+  {
+    "query": "2014 Honda Crider",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Envix"
+    ]
+  },
+  {
+    "query": "2025 Honda Crider",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Envix"
+    ]
+  },
+  {
+    "query": "2014 Honda Elysion",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Odyssey"
+    ]
+  },
+  {
+    "query": "2024 Honda Elysion",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Odyssey"
+    ]
+  },
+  {
+    "query": "2026 Honda Elysion",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Odyssey"
+    ]
+  },
+  {
+    "query": "2014 Honda XR-V",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vezel",
+      "HR-V"
+    ]
+  },
+  {
+    "query": "2026 Honda XR-V",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vezel",
+      "HR-V"
+    ]
+  },
+  {
+    "query": "2019 Honda Inspire",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Accord"
+    ]
+  },
+  {
+    "query": "2023 Honda Inspire",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Accord"
+    ]
+  },
+  {
+    "query": "2027 Honda Inspire",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Accord"
+    ]
+  },
+  {
+    "query": "2017 Honda UR-V",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Avancier"
+    ]
+  },
+  {
+    "query": "2025 Honda UR-V",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Avancier"
+    ]
+  },
+  {
+    "query": "2020 Honda Envix",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Crider"
+    ]
+  },
+  {
+    "query": "2025 Honda Envix",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Crider"
+    ]
+  },
+  {
+    "query": "2010 Honda Avancier",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "UR-V"
+    ]
+  },
+  {
+    "query": "2016 Nissan Dayz",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Roox"
+    ]
+  },
+  {
+    "query": "2019 Nissan Dayz",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Roox"
+    ]
+  },
+  {
+    "query": "2021 Nissan Dayz",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Roox"
+    ]
+  },
+  {
+    "query": "2026 Nissan Dayz",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Roox"
+    ]
+  },
+  {
+    "query": "2016 Nissan AD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AD Resort"
+    ]
+  },
+  {
+    "query": "2020 Nissan AD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AD Resort"
+    ]
+  },
+  {
+    "query": "2026 Nissan AD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AD Resort"
+    ]
+  },
+  {
+    "query": "2012 Nissan NT100 Clipper",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV100",
+      "Clipper"
+    ]
+  },
+  {
+    "query": "2020 Nissan NT100 Clipper",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV100",
+      "Clipper"
+    ]
+  },
+  {
+    "query": "2024 Nissan NT100 Clipper",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV100",
+      "Clipper"
+    ]
+  },
+  {
+    "query": "2024 Nissan Clipper Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Clipper",
+      "NT100 Clipper"
+    ]
+  },
+  {
+    "query": "2026 Nissan Clipper Truck",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Clipper",
+      "NT100 Clipper"
+    ]
   }
 ]

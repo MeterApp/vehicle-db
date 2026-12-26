@@ -906,3 +906,41 @@ test("Dodge's 1980s range keeps to the years EPA names, each body under its own 
   // Load ratings of one truck or van, never rows of their own.
   for (const model of ["D150", "D250", "W150", "W250", "B150", "B250", "B350"]) expect(years(model)).toEqual([]);
 });
+
+test("1980s US Fords and Subarus, China's Hondas and Japan's Nissans keep to their dated years, each body under its own name", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase(), type: r.vehicleTypeId })))
+    .filter(r => ["FORD", "SUBARU", "HONDA", "NISSAN"].includes(r.make));
+  const years = (make: string, model: string, type?: number) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && (type === undefined || r.type === type)).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  // These run on into the years NHTSA already dated under the same names.
+  for (const model of ["E-150", "E-250", "F-150", "F-250", "Ranger", "Bronco", "Escort", "Mustang", "Thunderbird", "Tempo"]) expect(years("FORD", model)).toEqual(expect.arrayContaining(run(1984, 1994)));
+  expect(years("FORD", "Aerostar")).toEqual(run(1986, 1997));
+  expect(years("FORD", "E-150 Club Wagon")).toEqual(run(1984, 2006));
+  // From 1990 the sedan is carried as Crown Victoria.
+  expect(years("FORD", "LTD Crown Victoria")).toEqual(run(1984, 1989));
+  expect(years("FORD", "LTD Crown Victoria Wagon")).toEqual(run(1984, 1991));
+  for (const model of ["LTD", "LTD Wagon"]) expect(years("FORD", model)).toEqual(run(1984, 1986));
+  expect(years("FORD", "EXP")).toEqual(run(1984, 1988));
+  expect(years("FORD", "Escort Wagon")).toEqual(run(1984, 1999));
+  expect(years("FORD", "Taurus Wagon")).toEqual(run(1986, 2005));
+  expect(years("SUBARU", "Hatchback")).toEqual(run(1985, 1989));
+  for (const model of ["Wagon", "Sedan"]) expect(years("SUBARU", model)).toEqual(run(1984, 1989));
+  expect(years("SUBARU", "Loyale Wagon")).toEqual(run(1990, 1994));
+  expect(years("SUBARU", "Brat")).toEqual(run(1978, 1987));
+  // China's Avancier is an SUV; the Japanese wagon of 1999 to 2003 shares only the name.
+  expect(years("HONDA", "Avancier", 7)).toEqual(run(2016, 2026));
+  expect(years("HONDA", "Avancier", 2)).toEqual(run(1999, 2003));
+  expect(years("HONDA", "XR-V")).toEqual(run(2014, 2026));
+  expect(years("HONDA", "UR-V")).toEqual(run(2017, 2026));
+  expect(years("HONDA", "Breeze")).toEqual(run(2020, 2026));
+  expect(years("HONDA", "Crider")).toEqual(run(2014, 2025));
+  expect(years("HONDA", "Envix")).toEqual(run(2020, 2025));
+  expect(years("HONDA", "Elysion")).toEqual(run(2004, 2026));
+  expect(years("HONDA", "Inspire")).toEqual(expect.arrayContaining(run(2018, 2027)));
+  expect(years("NISSAN", "Dayz")).toEqual(run(2013, 2026));
+  expect(years("NISSAN", "AD")).toEqual(run(1990, 2026));
+  // Nissan renamed the truck in May 2024.
+  expect(years("NISSAN", "NT100 Clipper")).toEqual(run(2012, 2024));
+  expect(years("NISSAN", "Clipper Truck")).toEqual(run(2024, 2026));
+});
