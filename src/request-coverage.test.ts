@@ -871,3 +871,18 @@ test("BRM's buggies, the Hayabusa, South Africa's Ford Cortina and Volvo's EM90 
   expect(years("FORD", "Cortina").filter(year => year < 1993)).toEqual(run(1962, 1983));
   expect(years("VOLVO", "EM90")).toEqual(run(2024, 2026));
 });
+
+test("Bentley's coachbuilt cars and the 2013 Solaris keep to their dated years, and Quoris is a name of the K9", () => {
+  const years = (make: string, model: string) =>
+    getAvailableYears().filter(year => getModels({ year }).some(r => r.makeName.toUpperCase() === make && r.modelName.toUpperCase() === model.toUpperCase())).sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("BENTLEY", "Bacalar")).toEqual(run(2020, 2022));
+  expect(years("BENTLEY", "Batur")).toEqual([2023, 2024]);
+  expect(years("BENTLEY", "Batur Convertible")).toEqual([2025]);
+  expect(years("HYUNDAI", "Solaris")).toEqual(run(2011, 2022));
+  expect(years("HYUNDAI", "Solaris Hatchback")).toEqual(run(2012, 2017));
+  // One car under two names: an alias in the model years Kia dates, never a second row.
+  expect(years("KIA", "Quoris")).toEqual([]);
+  for (const year of run(2013, 2015)) expect(resolveVehicle(`${year} Kia Quoris`)).toMatchObject({ status: "MATCHED" });
+  for (const year of [2012, 2016, 2020]) expect(resolveVehicle(`${year} Kia Quoris`).status).not.toBe("MATCHED");
+});

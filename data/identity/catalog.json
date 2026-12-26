@@ -15031,6 +15031,19 @@
       "evidenceIds": [
         "suzuki:gsx1300r-hayabusa-name"
       ]
+    },
+    {
+      "id": "kia:k9",
+      "kind": "line",
+      "makeId": 499,
+      "vehicleTypeId": 2,
+      "name": "K9",
+      "names": [
+        "K9"
+      ],
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
     }
   ],
   "aliases": [
@@ -15191,6 +15204,20 @@
       "kind": "marketing-name",
       "evidenceIds": [
         "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "text": "Quoris",
+      "targetId": "kia:k9",
+      "kind": "marketing-name",
+      "years": [
+        2013,
+        2014,
+        2015
+      ],
+      "yearBasis": "model-year",
+      "evidenceIds": [
+        "kia:k9-quoris-name"
       ]
     }
   ],
@@ -37912,6 +37939,156 @@
       "evidenceIds": [
         "suzuki:gsx1300r-hayabusa-name"
       ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2012,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2013,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2014,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2015,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2016,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2017,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2018,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2019,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2020,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2021,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2022,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2023,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2024,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2025,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2026,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
     }
   ],
   "evidence": [
@@ -41694,6 +41871,13 @@
       "url": "https://www.globalsuzuki.com/globalnews/2023/0630.html",
       "retrievedAt": "2026-12-25",
       "note": "Suzuki's release of 30 June 2023 says the motorcycle was unveiled in 1998 as the \"Hayabusa (GSX1300R)\", with sales from 1999 and new generations in 2007 and 2021. Two names of one motorcycle; not the B-King (GSX1300BK) and not a GSX-R. No generation or visual equivalence asserted."
+    },
+    {
+      "id": "kia:k9-quoris-name",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.kia.com/pe/util/news/quoris-advertencia.html",
+      "retrievedAt": "2026-12-26",
+      "note": "Kia's Peruvian distributor dates the Quoris to model years 2013 to 2015 in its safety notice of 7 November 2024. Paul Tan's report of 18 July 2012 (paultan.org/2012/07/18/kia-quoris-the-k9-gets-a-name-for-global-markets/) gives Quoris as the export name of the K9 sedan. Two names of one car; the U.S. car is the K900 and keeps its own row. No other year of the Quoris name is dated here. No generation or visual equivalence asserted."
     }
   ],
   "homologation": [],

@@ -68031,6 +68031,94 @@
       "yearBasis": "catalog-year",
       "url": "https://www.volvocars.com.cn/zh-cn/cars/em90-electric",
       "note": "Volvo Cars China's product page for the EM90, opened 2026-12-25, offers the car to order. The electric six-seat MPV; not the EX90 SUV. Calendar year of the page, China. Not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "year": 2020,
+      "makeId": 583,
+      "make": "BENTLEY",
+      "model": "Bacalar",
+      "vehicleTypeId": 2,
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "url": "https://www.bentleymedia.com/en/heritage-collection/2020-bacalar-ba64-lar",
+      "note": "Bentley's own heritage collection names this car the \"2020 Bacalar\", revealed in 2020; its release of 3 March 2020 says all 12 cars were allocated. The open two-seat barchetta. A coachbuilt body of its own; not the Continental GT and not the Batur. Calendar catalog year in Great Britain only, not a factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2021,
+      "makeId": 583,
+      "make": "BENTLEY",
+      "model": "Bacalar",
+      "vehicleTypeId": 2,
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20210416224552/https://www.bentleymedia.com/de/newsitem/1186-first-customer-bacalar-w12-engine-completes-testing",
+      "note": "Bentley's release of 17 February 2021: the engine of the first customer Bacalar has completed assembly and production testing at Crewe. The open two-seat barchetta. A coachbuilt body of its own; not the Continental GT and not the Batur. Calendar catalog year in Great Britain only, not a factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2022,
+      "makeId": 583,
+      "make": "BENTLEY",
+      "model": "Bacalar",
+      "vehicleTypeId": 2,
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "url": "https://www.bentleymedia.com/en/newsitem/1355-bentley-mulliner-bacalar-craftsmanship-nears-completion",
+      "note": "Bentley's release of 3 August 2022: eight of the 12 Bacalars are handed over and the last four are in final preparation for delivery. The open two-seat barchetta. A coachbuilt body of its own; not the Continental GT and not the Batur. Calendar catalog year in Great Britain only, not a factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2023,
+      "makeId": 583,
+      "make": "BENTLEY",
+      "model": "Batur",
+      "vehicleTypeId": 2,
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "url": "https://www.bentleymedia.com/en/newsitem/1468-bentley-batur-completes-development-programme",
+      "note": "Bentley's release of 20 June 2023: work on the 18 customer Baturs starts then, the last to be completed at the end of 2024. The two-door coupe. A coachbuilt body of its own; not the Continental GT and not the Bacalar or the Batur Convertible. Calendar catalog year in Great Britain only, not a factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2024,
+      "makeId": 583,
+      "make": "BENTLEY",
+      "model": "Batur",
+      "vehicleTypeId": 2,
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "url": "https://www.bentleymedia.com/en/newsitem/1468-bentley-batur-completes-development-programme",
+      "note": "Bentley's release of 20 June 2023: work on the 18 customer Baturs starts then, the last to be completed at the end of 2024. The two-door coupe. A coachbuilt body of its own; not the Continental GT and not the Bacalar or the Batur Convertible. Calendar catalog year in Great Britain only, not a factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2025,
+      "makeId": 583,
+      "make": "BENTLEY",
+      "model": "Batur Convertible",
+      "vehicleTypeId": 2,
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "url": "https://www.bentleymedia.com/en/newsitem/1729-one-plus-one-first-batur-convertible-produced-by-mulliner",
+      "note": "Bentley's release of 7 August 2025: the first production Batur Convertible has been built at Crewe. The open car, limited to 16. A coachbuilt body of its own; not the Continental GT and not the Batur coupe. Calendar catalog year in Great Britain only, not a factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2013,
+      "makeId": 498,
+      "make": "HYUNDAI",
+      "model": "Solaris",
+      "vehicleTypeId": 2,
+      "market": "RU",
+      "yearBasis": "catalog-year",
+      "url": "https://www.zr.ru/content/news/506694-hyundai_solaris_podorozhal/",
+      "note": "Za Rulem reports the prices Hyundai Motor CIS announced for the Hyundai Solaris of 2013, sedan and hatchback; Wards (16 January 2014) counts 113,991 Solaris sold in Russia in 2013. The sedan. Calendar catalog year in Russia only, not a factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
+    },
+    {
+      "year": 2013,
+      "makeId": 498,
+      "make": "HYUNDAI",
+      "model": "Solaris Hatchback",
+      "vehicleTypeId": 2,
+      "market": "RU",
+      "yearBasis": "catalog-year",
+      "url": "https://www.zr.ru/content/news/506694-hyundai_solaris_podorozhal/",
+      "note": "Za Rulem reports the prices Hyundai Motor CIS announced for the Hyundai Solaris of 2013, sedan and hatchback; Wards (16 January 2014) counts 113,991 Solaris sold in Russia in 2013. The hatchback body, a separate body from the sedan. Calendar catalog year in Russia only, not a factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."
     }
   ],
   "catalogYearMetadata": {
