@@ -944,3 +944,41 @@ test("1980s US Fords and Subarus, China's Hondas and Japan's Nissans keep to the
   expect(years("NISSAN", "NT100 Clipper")).toEqual(run(2012, 2024));
   expect(years("NISSAN", "Clipper Truck")).toEqual(run(2024, 2026));
 });
+
+test("1980s US Pontiacs, Audis, Jaguars and Nissans, Cadillac coaches, Mitsuoka and the Gulf X-Terra keep to their dated years, each body under its own name", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+    .filter(r => ["VOLKSWAGEN", "PONTIAC", "AUDI", "CADILLAC", "JAGUAR", "NISSAN", "MITSUOKA"].includes(r.make));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("VOLKSWAGEN", "Passat Wagon")).toEqual(run(1990, 2010));
+  expect(years("VOLKSWAGEN", "Vanagon")).toEqual(run(1984, 1991));
+  expect(years("VOLKSWAGEN", "Vanagon Camper")).toEqual(run(1986, 1991));
+  expect(years("PONTIAC", "Firebird")).toEqual(expect.arrayContaining(run(1967, 2002)));
+  expect(years("PONTIAC", "Firebird Formula")).toEqual(run(1993, 1999));
+  for (const model of ["Grand Prix", "Bonneville"]) expect(years("PONTIAC", model)).toEqual(expect.arrayContaining(run(1984, 2005)));
+  expect(years("PONTIAC", "Fiero")).toEqual(run(1984, 1988));
+  // Audi renamed the 5000 to 100 and 200 for 1989; no 100 estate for 1990 or 1991.
+  for (const model of ["5000", "5000 Wagon"]) expect(years("AUDI", model)).toEqual(run(1984, 1988));
+  expect(years("AUDI", "200 Wagon")).toEqual(run(1989, 1991));
+  expect(years("AUDI", "100 Wagon")).toEqual([1989, 1992, 1993, 1994]);
+  expect(years("CADILLAC", "Cimarron")).toEqual(run(1982, 1988));
+  expect(years("CADILLAC", "Allante")).toEqual(run(1987, 1993));
+  expect(years("CADILLAC", "Hearse")).toEqual([...run(1997, 2011), 2015, 2016, 2018]);
+  expect(years("CADILLAC", "Limousine")).toEqual([...run(1984, 1987), ...run(1998, 2011)]);
+  for (const model of ["XTS Hearse", "XTS Limo"]) expect(years("CADILLAC", model)).toEqual(run(2013, 2019));
+  expect(years("JAGUAR", "XJR LWB")).toEqual(run(2014, 2019));
+  // In 2018 and 2019 the XJR was sold in the United States with the long wheelbase only.
+  expect(years("JAGUAR", "XJR").at(-1)).toBe(2017);
+  expect(years("JAGUAR", "XJL")).toEqual(run(2011, 2019));
+  expect(years("JAGUAR", "Vanden Plas")).toEqual(run(1990, 2009));
+  expect(years("JAGUAR", "XJS")).toEqual([...run(1984, 1997)]);
+  expect(years("NISSAN", "300ZX 2+2")).toEqual(run(1984, 1996));
+  expect(years("NISSAN", "300ZX")).toEqual(run(1984, 1997));
+  expect(years("NISSAN", "Pulsar NX")).toEqual(run(1984, 1990));
+  expect(years("NISSAN", "200SX")).not.toContain(1989);
+  expect(years("NISSAN", "X-Terra")).toEqual(run(2021, 2026));
+  // Mitsuoka ended the Orochi with the Final Orochi of 2014 and the Himiko in 2025; the 2021 Orochi is a Malaysian register entry.
+  expect(years("MITSUOKA", "Orochi")).toEqual([...run(2006, 2014), 2021]);
+  expect(years("MITSUOKA", "Himiko")).toEqual(run(2008, 2025));
+});

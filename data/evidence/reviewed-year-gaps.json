@@ -267,6 +267,36 @@
       ],
       "reason": "The Japanese Inspire had ended and the Chinese one was launched on 25 October 2018: Dongfeng Honda's site of 2 October 2017 lists no Inspire in its range. The 2016 row is a Malaysian register entry.",
       "url": "https://web.archive.org/web/20171002/http://www.dongfeng-honda.com/"
+    },
+    {
+      "make": "AUDI",
+      "model": "100 Wagon",
+      "years": [
+        1990,
+        1991
+      ],
+      "reason": "EPA lists the 100 only as a sedan for 1990 and 1991; the estate of those years is the 200 quattro Wagon.",
+      "url": "https://web.archive.org/web/20251130234524id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv"
+    },
+    {
+      "make": "NISSAN",
+      "model": "200SX",
+      "years": [
+        1989
+      ],
+      "reason": "EPA lists the 200SX through the 1988 model year and its successor, the 240SX, from 1989; the 1990-1994 rows are register entries of other markets.",
+      "url": "https://web.archive.org/web/20251130234524id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv"
+    },
+    {
+      "make": "CADILLAC",
+      "model": "Hearse",
+      "years": [
+        2012,
+        2013,
+        2014
+      ],
+      "reason": "EPA lists the Funeral Coach / Hearse through 2011 and none for 2012; from 2013 it names the XTS Hearse, a row of its own. The later Hearse rows are Dutch register entries.",
+      "url": "https://web.archive.org/web/20251130234524id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv"
     }
   ]
 }
