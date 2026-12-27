@@ -1084,6 +1084,52 @@
     ]
   },
   {
+    "query": "1998 Chevrolet Kodiak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C SERIES",
+      "Silverado",
+      "Sierra",
+      "TopKick"
+    ]
+  },
+  {
+    "query": "1998 GMC TopKick",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C SERIES",
+      "Silverado",
+      "Sierra",
+      "Kodiak"
+    ]
+  },
+  {
+    "query": "1997 Chevrolet Kodiak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
     "query": "2000 Chevrolet Kodiak",
     "cohort": "synthetic",
     "options": {
@@ -1283,7 +1329,18 @@
     "options": {
       "market": "US"
     },
-    "expectedStatus": "YEAR_UNVERIFIED"
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C SERIES",
+      "Silverado",
+      "Sierra",
+      "Kodiak"
+    ]
   },
   {
     "query": "1990 Chevrolet Kodiak",
