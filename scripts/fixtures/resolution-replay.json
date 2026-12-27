@@ -40756,5 +40756,55 @@
       "Atlas",
       "Coolray"
     ]
+  },
+  {
+    "query": "2015 Ford Transit Passenger Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Transit",
+      "TRANSIT 350",
+      "Transit Connect"
+    ]
+  },
+  {
+    "query": "2018 Ford Transit Passenger Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Transit",
+      "Transit Connect"
+    ]
+  },
+  {
+    "query": "2020 Ford Transit Passenger Van",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Transit",
+      "TRANSIT VAN",
+      "Transit Connect"
+    ]
+  },
+  {
+    "query": "2027 Ford Transit Passenger Van",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Transit",
+      "Transit Connect"
+    ]
   }
 ]
