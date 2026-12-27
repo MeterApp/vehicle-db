@@ -1093,3 +1093,34 @@ test("Dutch BMW bodies, the late F-Type, Newmar's Dutch Star, 1980s Mitsubishis,
   expect(years("CHEVROLET", "Low Cab Forward 5500 XD", 3)).toEqual(run(2017, 2027));
   for (const model of ["Silverado 4500HD", "Silverado 5500HD", "Silverado 6500HD"]) expect(years("CHEVROLET", model, 3)).toEqual(run(2019, 2026));
 });
+
+test("Renault's US Alliance family, the UK Focus Estate and i30 Fastback, Yamaha's sport and adventure bikes, Tiffin's Phaeton, MCI coaches and Chatenet's quadricycles keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, type: r.vehicleTypeId, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+    .filter(r => ["RENAULT", "FORD", "HYUNDAI", "YAMAHA", "TIFFIN", "MOTOR COACH INDUSTRIES", "CHATENET"].includes(r.make));
+  const years = (make: string, model: string, type: number) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("RENAULT", "Alliance", 2)).toEqual(run(1983, 1987));
+  // Recall filings also name a 1983 and a 1987 Encore; EPA certifies it from 1984 to 1986 only.
+  expect(years("RENAULT", "Encore", 2)).toEqual(run(1984, 1986));
+  expect(years("RENAULT", "Alliance Convertible", 2)).toEqual([1986, 1987]);
+  expect(years("RENAULT", "Fuego", 2)).toEqual(expect.arrayContaining(run(1984, 1986)));
+  expect(years("FORD", "Focus Estate", 2)).toEqual(run(2009, 2024));
+  expect(years("HYUNDAI", "i30 Fastback", 2)).toEqual(run(2018, 2022));
+  expect(years("HYUNDAI", "i30 Fastback N", 2)).toEqual(run(2019, 2022));
+  expect(years("YAMAHA", "YZF-R1", 1)).toEqual(run(1998, 2026));
+  expect(years("YAMAHA", "YZF-R7", 1)).toEqual(run(2022, 2026));
+  expect(years("YAMAHA", "Tenere 700", 1)).toEqual(run(2020, 2026));
+  for (const model of ["Phaeton", "Phaeton 37 BH", "Phaeton 40 IH", "Phaeton 44 OH"]) expect(years("TIFFIN", model, 7)).toEqual(run(2020, 2026));
+  expect(years("TIFFIN", "Phaeton 35 CH", 7)).toEqual(run(2024, 2026));
+  expect(years("TIFFIN", "Phaeton 36 SH", 7)).toEqual(run(2021, 2023));
+  for (const model of ["Phaeton 40 AH", "Phaeton 40 QBH", "Phaeton 40 QKH"]) expect(years("TIFFIN", model, 7)).toEqual(run(2020, 2022));
+  expect(years("MOTOR COACH INDUSTRIES", "102C3", 5)).toEqual(run(1987, 1993));
+  expect(years("MOTOR COACH INDUSTRIES", "D4500", 5)).toEqual(run(2000, 2023));
+  expect(years("MOTOR COACH INDUSTRIES", "J4500", 5)).toEqual(run(2001, 2027));
+  expect(years("CHATENET", "CH22", 2)).toEqual(run(2004, 2008));
+  expect(years("CHATENET", "CH26", 2)).toEqual(run(2009, 2018));
+  // One CH40 each in 2025 and 2026: too few to date a year.
+  expect(years("CHATENET", "CH40", 2)).toEqual(run(2018, 2024));
+  expect(years("CHATENET", "CH46", 2)).toEqual(run(2020, 2026));
+});

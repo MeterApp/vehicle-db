@@ -741,7 +741,7 @@
     ]
   },
   {
-    "query": "2020 Ford Focus Estate",
+    "query": "2026 Ford Focus Estate",
     "cohort": "synthetic",
     "options": {
       "market": "GB"
@@ -42667,6 +42667,632 @@
       "Silverado 3500HD",
       "Low Cab Forward 4500",
       "Silverado"
+    ]
+  },
+  {
+    "query": "1983 Renault Alliance",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Encore",
+      "Alliance Convertible"
+    ]
+  },
+  {
+    "query": "1985 Renault Alliance",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Encore",
+      "Alliance Convertible"
+    ]
+  },
+  {
+    "query": "1987 Renault Alliance",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Encore",
+      "Alliance Convertible"
+    ]
+  },
+  {
+    "query": "1984 Renault Encore",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alliance",
+      "Alliance Convertible"
+    ]
+  },
+  {
+    "query": "1986 Renault Encore",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alliance",
+      "Alliance Convertible"
+    ]
+  },
+  {
+    "query": "1986 Renault Alliance Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alliance",
+      "Encore"
+    ]
+  },
+  {
+    "query": "1987 Renault Alliance Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alliance",
+      "Encore"
+    ]
+  },
+  {
+    "query": "1985 Renault Fuego",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alliance"
+    ]
+  },
+  {
+    "query": "2016 Ford Focus Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FOCUS",
+      "Focus Hatchback"
+    ]
+  },
+  {
+    "query": "2017 Ford Focus Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FOCUS",
+      "Focus Hatchback"
+    ]
+  },
+  {
+    "query": "2018 Ford Focus Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FOCUS",
+      "Focus Hatchback"
+    ]
+  },
+  {
+    "query": "2020 Ford Focus Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FOCUS",
+      "Focus Hatchback"
+    ]
+  },
+  {
+    "query": "2022 Ford Focus Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FOCUS",
+      "Focus Hatchback"
+    ]
+  },
+  {
+    "query": "2023 Ford Focus Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FOCUS",
+      "Focus Hatchback"
+    ]
+  },
+  {
+    "query": "2018 Hyundai i30 Fastback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "I30",
+      "i30 Tourer",
+      "i30 Fastback N"
+    ]
+  },
+  {
+    "query": "2019 Hyundai i30 Fastback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "I30",
+      "i30 Tourer",
+      "i30 Fastback N"
+    ]
+  },
+  {
+    "query": "2020 Hyundai i30 Fastback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "I30",
+      "i30 Tourer",
+      "i30 Fastback N"
+    ]
+  },
+  {
+    "query": "2022 Hyundai i30 Fastback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "I30",
+      "i30 Tourer",
+      "i30 Fastback N"
+    ]
+  },
+  {
+    "query": "2019 Hyundai i30 Fastback N",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "I30",
+      "i30 Fastback",
+      "i30 Tourer"
+    ]
+  },
+  {
+    "query": "2022 Hyundai i30 Fastback N",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "I30",
+      "i30 Fastback",
+      "i30 Tourer"
+    ]
+  },
+  {
+    "query": "2021 Yamaha YZF-R1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "YZF-R1M",
+      "YZF-R7",
+      "YZF-R3A"
+    ]
+  },
+  {
+    "query": "2022 Yamaha YZF-R1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "YZF-R1M",
+      "YZF-R7",
+      "YZF-R3A"
+    ]
+  },
+  {
+    "query": "2024 Yamaha YZF-R1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "YZF-R1M",
+      "YZF-R7",
+      "YZF-R3A"
+    ]
+  },
+  {
+    "query": "2022 Yamaha YZF-R7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "YZF-R1",
+      "YZF-R3A"
+    ]
+  },
+  {
+    "query": "2026 Yamaha YZF-R7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "YZF-R1",
+      "YZF-R3A"
+    ]
+  },
+  {
+    "query": "2022 Yamaha Tenere 700",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TENERE",
+      "Super Tenere"
+    ]
+  },
+  {
+    "query": "2025 Yamaha Tenere 700",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TENERE",
+      "Super Tenere"
+    ]
+  },
+  {
+    "query": "2020 Yamaha Tenere 700",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TENERE"
+    ]
+  },
+  {
+    "query": "2026 Tiffin Phaeton",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phaeton 40 IH"
+    ]
+  },
+  {
+    "query": "2026 Tiffin Phaeton 35 CH",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phaeton",
+      "Phaeton 37 BH",
+      "Phaeton 44 OH"
+    ]
+  },
+  {
+    "query": "2022 Tiffin Phaeton 36 SH",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phaeton",
+      "Phaeton 37 BH",
+      "Phaeton 44 OH"
+    ]
+  },
+  {
+    "query": "2024 Tiffin Phaeton 37 BH",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phaeton",
+      "Phaeton 44 OH"
+    ]
+  },
+  {
+    "query": "2026 Tiffin Phaeton 40 IH",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phaeton",
+      "Phaeton 37 BH",
+      "Phaeton 44 OH"
+    ]
+  },
+  {
+    "query": "2020 Tiffin Phaeton 40 IH",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phaeton",
+      "Phaeton 37 BH",
+      "Phaeton 44 OH"
+    ]
+  },
+  {
+    "query": "2021 Tiffin Phaeton 40 AH",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phaeton",
+      "Phaeton 37 BH",
+      "Phaeton 44 OH"
+    ]
+  },
+  {
+    "query": "2021 Tiffin Phaeton 40 QBH",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phaeton",
+      "Phaeton 37 BH",
+      "Phaeton 44 OH"
+    ]
+  },
+  {
+    "query": "2021 Tiffin Phaeton 40 QKH",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phaeton",
+      "Phaeton 37 BH",
+      "Phaeton 44 OH"
+    ]
+  },
+  {
+    "query": "2025 Tiffin Phaeton 44 OH",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phaeton",
+      "Phaeton 37 BH"
+    ]
+  },
+  {
+    "query": "1987 Motor Coach Industries 102C3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "D4500",
+      "J4500"
+    ]
+  },
+  {
+    "query": "1989 Motor Coach Industries 102C3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "D4500",
+      "J4500"
+    ]
+  },
+  {
+    "query": "1993 Motor Coach Industries 102C3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "D4500",
+      "J4500"
+    ]
+  },
+  {
+    "query": "2015 Motor Coach Industries D4500",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "J4500"
+    ]
+  },
+  {
+    "query": "2025 Motor Coach Industries J4500",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "D4500"
+    ]
+  },
+  {
+    "query": "2005 Chatenet CH22",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CH26",
+      "CH40",
+      "CH46"
+    ]
+  },
+  {
+    "query": "2012 Chatenet CH26",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CH22",
+      "CH40",
+      "CH46"
+    ]
+  },
+  {
+    "query": "2021 Chatenet CH40",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CH22",
+      "CH26",
+      "CH46"
+    ]
+  },
+  {
+    "query": "2024 Chatenet CH46",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CH22",
+      "CH26",
+      "CH40"
     ]
   }
 ]
