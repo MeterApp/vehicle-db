@@ -730,6 +730,338 @@
       },
       "minVehicles": 3,
       "note": "Mercedes-Benz names the estate CLA the CLA Shooting Brake: its release of 2025-07-15 (https://media.mercedes-benz.com/en/article/634e7912-d659-461a-8c19-b622458b02bf) dates the first one to 2015 and the electric generation's European launch to March 2026. The register lists it under engine designations with inrichting stationwagen. In 2026 cars of the outgoing and the new generation were both first admitted, so the row asserts no generation for that year. Mercedes-AMG 35 and 45 cars are not counted. The estate, not the CLA coupe. Retrieved 2026-12-24."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "120I",
+        "120 I",
+        "120I COUPE",
+        "BMW 120I"
+      ],
+      "inrichting": "coupe",
+      "model": "120I COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2007,
+        "to": 2013
+      },
+      "minVehicles": 3,
+      "note": "BMW names the two-door 1 Series (E82, 2007-2013) with this engine the BMW 120i Coupé: BMW Group PressClub Germany, technical data BMW 1er Coupé, September 2009 and September 2010 (https://www.press.bmwgroup.com/deutschland/article/attachment/T0085573DE/131070). The coupe, not the 120I hatchback or Cabrio. A year with fewer than three registrations is left out. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "125I",
+        "125 I",
+        "125I COUPE",
+        "BMW 125I"
+      ],
+      "inrichting": "coupe",
+      "model": "125I COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2007,
+        "to": 2013
+      },
+      "minVehicles": 3,
+      "note": "BMW names the two-door 1 Series (E82, 2007-2013) with this engine the BMW 125i Coupé: BMW Group PressClub Germany, technical data BMW 1er Coupé, September 2009 and September 2010 (https://www.press.bmwgroup.com/deutschland/article/attachment/T0085573DE/131070). The coupe, not the 125I hatchback or Cabrio. A year with fewer than three registrations is left out. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "135I",
+        "135 I",
+        "135I COUPE",
+        "BMW 135I"
+      ],
+      "inrichting": "coupe",
+      "model": "135I COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2007,
+        "to": 2013
+      },
+      "minVehicles": 3,
+      "note": "BMW names the two-door 1 Series (E82, 2007-2013) with this engine the BMW 135i Coupé: BMW Group PressClub Germany, technical data BMW 1er Coupé, September 2009 and September 2010 (https://www.press.bmwgroup.com/deutschland/article/attachment/T0085573DE/131070). The coupe, not the 135I hatchback or Cabrio. A year with fewer than three registrations is left out. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "118I",
+        "118 I",
+        "118I CABRIO",
+        "BMW 118I",
+        "BMW 118I CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "118I CABRIO",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2008,
+        "to": 2014
+      },
+      "minVehicles": 3,
+      "note": "BMW names the convertible 1 Series (E88) with this engine the BMW 118i Cabrio: BMW Group PressClub Germany, technical data BMW 1er Cabrio, March 2009 (https://www.press.bmwgroup.com/deutschland/article/detail/T0011866DE/technische-daten-bmw-1er-cabrio). The convertible, not the 118I hatchback or Coupe. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "120I",
+        "120 I",
+        "120I CABRIO",
+        "BMW 120I",
+        "BMW 120I CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "120I CABRIO",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2008,
+        "to": 2014
+      },
+      "minVehicles": 3,
+      "note": "BMW names the convertible 1 Series (E88) with this engine the BMW 120i Cabrio: BMW Group PressClub Germany, technical data BMW 1er Cabrio, March 2009 (https://www.press.bmwgroup.com/deutschland/article/detail/T0011866DE/technische-daten-bmw-1er-cabrio). The convertible, not the 120I hatchback or Coupe. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "125I",
+        "125 I",
+        "125I CABRIO",
+        "BMW 125I",
+        "BMW 125I CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "125I CABRIO",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2008,
+        "to": 2014
+      },
+      "minVehicles": 3,
+      "note": "BMW names the convertible 1 Series (E88) with this engine the BMW 125i Cabrio: BMW Group PressClub Germany, technical data BMW 1er Cabrio, March 2009 (https://www.press.bmwgroup.com/deutschland/article/detail/T0011866DE/technische-daten-bmw-1er-cabrio). The convertible, not the 125I hatchback or Coupe. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "135I",
+        "135 I",
+        "135I CABRIO",
+        "BMW 135I",
+        "BMW 135I CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "135I CABRIO",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2008,
+        "to": 2014
+      },
+      "minVehicles": 3,
+      "note": "BMW names the convertible 1 Series (E88) with this engine the BMW 135i Cabrio: BMW Group PressClub Germany, technical data BMW 1er Cabrio, March 2009 (https://www.press.bmwgroup.com/deutschland/article/detail/T0011866DE/technische-daten-bmw-1er-cabrio). The convertible, not the 135I hatchback or Coupe. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "330CI",
+        "330 CI",
+        "330CI CABRIO",
+        "330 CI CABRIO",
+        "BMW 330CI",
+        "BMW 330CI CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "330CI CABRIO",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2000,
+        "to": 2006
+      },
+      "minVehicles": 3,
+      "note": "The E46 3 Series convertible with this engine is the BMW 330Ci Cabrio: BMW Group Classic, BMW 330Ci Convertible (E46), production 06/2000 to 11/2006 (https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1010-1.bmw-330ci-convertible-e46.html). The same Ci badge is on the coupe, which is not counted here. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "325CI",
+        "325 CI",
+        "325CI CABRIO",
+        "325 CI CABRIO",
+        "BMW 325CI",
+        "BMW 325CI CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "325CI CABRIO",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2000,
+        "to": 2006
+      },
+      "minVehicles": 3,
+      "note": "The E46 3 Series convertible with this engine is the BMW 325Ci Cabrio: BMW Group Classic, BMW 330Ci Convertible (E46), production 06/2000 to 11/2006 (https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1010-1.bmw-330ci-convertible-e46.html). The same Ci badge is on the coupe, which is not counted here. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "320CI",
+        "320 CI",
+        "320CI CABRIO",
+        "320 CI CABRIO",
+        "BMW 320CI",
+        "BMW 320CI CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "320CI CABRIO",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2000,
+        "to": 2006
+      },
+      "minVehicles": 3,
+      "note": "The E46 3 Series convertible with this engine is the BMW 320Ci Cabrio: BMW Group Classic, BMW 330Ci Convertible (E46), production 06/2000 to 11/2006 (https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1010-1.bmw-330ci-convertible-e46.html). The same Ci badge is on the coupe, which is not counted here. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "318I",
+        "318 I",
+        "318I TOURING",
+        "318 I TOURING",
+        "318I XDRIVE",
+        "BMW 318I",
+        "BMW 318I TOURING"
+      ],
+      "inrichting": "stationwagen",
+      "model": "318I TOURING",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1988,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "BMW names the estate 3 Series with this engine the BMW 318i Touring: BMW Group PressClub Germany, technical data BMW 3er Touring, March 2009 (https://www.press.bmwgroup.com/deutschland/article/attachment/T0011865DE/16305). 318I XDRIVE is the same body with all-wheel drive. The estate, not the 318I saloon, Coupe or Cabrio. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "320I",
+        "320 I",
+        "320I TOURING",
+        "320 I TOURING",
+        "320I XDRIVE",
+        "BMW 320I",
+        "BMW 320I TOURING"
+      ],
+      "inrichting": "stationwagen",
+      "model": "320I TOURING",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1988,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "BMW names the estate 3 Series with this engine the BMW 320i Touring: BMW Group PressClub Germany, technical data BMW 3er Touring, March 2009 (https://www.press.bmwgroup.com/deutschland/article/attachment/T0011865DE/16305). 320I XDRIVE is the same body with all-wheel drive. The estate, not the 320I saloon, Coupe or Cabrio. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "328I",
+        "328 I",
+        "328I TOURING",
+        "328 I TOURING",
+        "328I XDRIVE",
+        "BMW 328I",
+        "BMW 328I TOURING"
+      ],
+      "inrichting": "stationwagen",
+      "model": "328I TOURING",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1988,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "The register itself names estates 328I TOURING; the 3 SERIES TOURING mapping above records BMW's own name for the body (BMW 3 Series Touring). 328I XDRIVE is the same body with all-wheel drive. The estate, not the 328I saloon, Coupe or Cabrio. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "330I",
+        "330 I",
+        "330I TOURING",
+        "330 I TOURING",
+        "330I XDRIVE",
+        "BMW 330I",
+        "BMW 330I TOURING"
+      ],
+      "inrichting": "stationwagen",
+      "model": "330I TOURING",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1988,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "BMW names the estate 3 Series with this engine the BMW 330i Touring: BMW Group PressClub Germany, technical data BMW 3er Touring, March 2009 (https://www.press.bmwgroup.com/deutschland/article/attachment/T0011865DE/16305). 330I XDRIVE is the same body with all-wheel drive. The estate, not the 330I saloon, Coupe or Cabrio. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "335I",
+        "335 I",
+        "335I TOURING",
+        "335 I TOURING",
+        "335I XDRIVE",
+        "BMW 335I",
+        "BMW 335I TOURING"
+      ],
+      "inrichting": "stationwagen",
+      "model": "335I TOURING",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1988,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "BMW names the estate 3 Series with this engine the BMW 335i Touring: BMW Group PressClub Germany, technical data BMW 3er Touring, March 2009 (https://www.press.bmwgroup.com/deutschland/article/attachment/T0011865DE/16305). 335I XDRIVE is the same body with all-wheel drive. The estate, not the 335I saloon, Coupe or Cabrio. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "340I",
+        "340 I",
+        "340I TOURING",
+        "340 I TOURING",
+        "340I XDRIVE",
+        "BMW 340I",
+        "BMW 340I TOURING"
+      ],
+      "inrichting": "stationwagen",
+      "model": "340I TOURING",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1988,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "BMW names the estate 3 Series with this engine the BMW 340i Touring: BMW Group press kit for the 2015 3 Series Sedan and Touring (https://www.press.bmwgroup.com/global/article/attachment/T0214827EN/347575) and the 3 SERIES TOURING mapping above. 340I XDRIVE is the same body with all-wheel drive. The estate, not the 340I saloon, Coupe or Cabrio. Retrieved 2026-12-27."
     }
   ]
 }

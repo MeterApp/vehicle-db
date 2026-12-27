@@ -355,7 +355,7 @@
         },
         {
           "year": 2025,
-          "vehicles": 29,
+          "vehicles": 30,
           "commercialNames": 2
         },
         {
@@ -452,7 +452,7 @@
         },
         {
           "year": 2006,
-          "vehicles": 2334,
+          "vehicles": 2333,
           "commercialNames": 24
         },
         {
@@ -487,7 +487,7 @@
         },
         {
           "year": 2013,
-          "vehicles": 3677,
+          "vehicles": 3676,
           "commercialNames": 20
         },
         {
@@ -512,7 +512,7 @@
         },
         {
           "year": 2018,
-          "vehicles": 1855,
+          "vehicles": 1854,
           "commercialNames": 19
         },
         {
@@ -527,7 +527,7 @@
         },
         {
           "year": 2021,
-          "vehicles": 4052,
+          "vehicles": 4055,
           "commercialNames": 18
         },
         {
@@ -537,7 +537,7 @@
         },
         {
           "year": 2023,
-          "vehicles": 2441,
+          "vehicles": 2447,
           "commercialNames": 17
         },
         {
@@ -552,7 +552,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 1107,
+          "vehicles": 1112,
           "commercialNames": 8
         }
       ]
@@ -619,8 +619,8 @@
         },
         {
           "year": 2003,
-          "vehicles": 259,
-          "commercialNames": 11
+          "vehicles": 258,
+          "commercialNames": 10
         },
         {
           "year": 2004,
@@ -659,7 +659,7 @@
         },
         {
           "year": 2011,
-          "vehicles": 1808,
+          "vehicles": 1807,
           "commercialNames": 15
         },
         {
@@ -689,7 +689,7 @@
         },
         {
           "year": 2017,
-          "vehicles": 2016,
+          "vehicles": 2018,
           "commercialNames": 21
         },
         {
@@ -709,12 +709,12 @@
         },
         {
           "year": 2021,
-          "vehicles": 1910,
+          "vehicles": 1911,
           "commercialNames": 14
         },
         {
           "year": 2022,
-          "vehicles": 2047,
+          "vehicles": 2049,
           "commercialNames": 15
         },
         {
@@ -724,7 +724,7 @@
         },
         {
           "year": 2024,
-          "vehicles": 930,
+          "vehicles": 931,
           "commercialNames": 12
         },
         {
@@ -734,7 +734,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 1028,
+          "vehicles": 1039,
           "commercialNames": 6
         }
       ]
@@ -827,12 +827,12 @@
         },
         {
           "year": 2007,
-          "vehicles": 340,
+          "vehicles": 339,
           "commercialNames": 13
         },
         {
           "year": 2008,
-          "vehicles": 1447,
+          "vehicles": 1446,
           "commercialNames": 9
         },
         {
@@ -857,7 +857,7 @@
         },
         {
           "year": 2013,
-          "vehicles": 768,
+          "vehicles": 767,
           "commercialNames": 13
         },
         {
@@ -877,17 +877,17 @@
         },
         {
           "year": 2017,
-          "vehicles": 1899,
-          "commercialNames": 18
+          "vehicles": 1900,
+          "commercialNames": 19
         },
         {
           "year": 2018,
-          "vehicles": 1801,
+          "vehicles": 1800,
           "commercialNames": 21
         },
         {
           "year": 2019,
-          "vehicles": 1446,
+          "vehicles": 1447,
           "commercialNames": 19
         },
         {
@@ -902,12 +902,12 @@
         },
         {
           "year": 2022,
-          "vehicles": 1788,
+          "vehicles": 1791,
           "commercialNames": 11
         },
         {
           "year": 2023,
-          "vehicles": 1275,
+          "vehicles": 1278,
           "commercialNames": 15
         },
         {
@@ -917,7 +917,7 @@
         },
         {
           "year": 2025,
-          "vehicles": 604,
+          "vehicles": 605,
           "commercialNames": 8
         },
         {
@@ -1340,7 +1340,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 360,
+          "vehicles": 362,
           "commercialNames": 3
         }
       ]
@@ -1374,7 +1374,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 307,
+          "vehicles": 311,
           "commercialNames": 3
         }
       ]
@@ -1386,12 +1386,12 @@
       "years": [
         {
           "year": 2025,
-          "vehicles": 1693,
+          "vehicles": 1694,
           "commercialNames": 3
         },
         {
           "year": 2026,
-          "vehicles": 573,
+          "vehicles": 580,
           "commercialNames": 3
         }
       ]
@@ -1408,7 +1408,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 33,
+          "vehicles": 34,
           "commercialNames": 1
         }
       ]
@@ -1450,17 +1450,17 @@
         },
         {
           "year": 2021,
-          "vehicles": 1563,
+          "vehicles": 1564,
           "commercialNames": 10
         },
         {
           "year": 2022,
-          "vehicles": 1333,
+          "vehicles": 1332,
           "commercialNames": 10
         },
         {
           "year": 2023,
-          "vehicles": 951,
+          "vehicles": 950,
           "commercialNames": 7
         },
         {
@@ -1475,8 +1475,870 @@
         },
         {
           "year": 2026,
-          "vehicles": 865,
+          "vehicles": 868,
           "commercialNames": 6
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "120I COUPE",
+      "inrichting": "coupe",
+      "years": [
+        {
+          "year": 2010,
+          "vehicles": 23,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 25,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 41,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 4,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "125I COUPE",
+      "inrichting": "coupe",
+      "years": [
+        {
+          "year": 2010,
+          "vehicles": 7,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 8,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 12,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "135I COUPE",
+      "inrichting": "coupe",
+      "years": [
+        {
+          "year": 2008,
+          "vehicles": 6,
+          "commercialNames": 3
+        },
+        {
+          "year": 2010,
+          "vehicles": 7,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 11,
+          "commercialNames": 3
+        },
+        {
+          "year": 2012,
+          "vehicles": 8,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 5,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "118I CABRIO",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 2008,
+          "vehicles": 3,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 115,
+          "commercialNames": 2
+        },
+        {
+          "year": 2011,
+          "vehicles": 176,
+          "commercialNames": 2
+        },
+        {
+          "year": 2012,
+          "vehicles": 179,
+          "commercialNames": 2
+        },
+        {
+          "year": 2013,
+          "vehicles": 108,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 90,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "120I CABRIO",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 2008,
+          "vehicles": 4,
+          "commercialNames": 2
+        },
+        {
+          "year": 2010,
+          "vehicles": 16,
+          "commercialNames": 2
+        },
+        {
+          "year": 2011,
+          "vehicles": 46,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 26,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 7,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "125I CABRIO",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 2010,
+          "vehicles": 18,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 19,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 15,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 4,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 22,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "135I CABRIO",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 2008,
+          "vehicles": 13,
+          "commercialNames": 3
+        },
+        {
+          "year": 2010,
+          "vehicles": 10,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 9,
+          "commercialNames": 2
+        },
+        {
+          "year": 2012,
+          "vehicles": 13,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 7,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "330CI CABRIO",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 2000,
+          "vehicles": 11,
+          "commercialNames": 2
+        },
+        {
+          "year": 2001,
+          "vehicles": 36,
+          "commercialNames": 3
+        },
+        {
+          "year": 2002,
+          "vehicles": 29,
+          "commercialNames": 4
+        },
+        {
+          "year": 2003,
+          "vehicles": 37,
+          "commercialNames": 4
+        },
+        {
+          "year": 2004,
+          "vehicles": 25,
+          "commercialNames": 2
+        },
+        {
+          "year": 2005,
+          "vehicles": 12,
+          "commercialNames": 3
+        },
+        {
+          "year": 2006,
+          "vehicles": 5,
+          "commercialNames": 3
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "325CI CABRIO",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 2000,
+          "vehicles": 5,
+          "commercialNames": 2
+        },
+        {
+          "year": 2001,
+          "vehicles": 11,
+          "commercialNames": 3
+        },
+        {
+          "year": 2002,
+          "vehicles": 13,
+          "commercialNames": 4
+        },
+        {
+          "year": 2003,
+          "vehicles": 7,
+          "commercialNames": 2
+        },
+        {
+          "year": 2004,
+          "vehicles": 8,
+          "commercialNames": 2
+        },
+        {
+          "year": 2005,
+          "vehicles": 6,
+          "commercialNames": 2
+        },
+        {
+          "year": 2006,
+          "vehicles": 7,
+          "commercialNames": 3
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "320CI CABRIO",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 2000,
+          "vehicles": 3,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 18,
+          "commercialNames": 2
+        },
+        {
+          "year": 2002,
+          "vehicles": 17,
+          "commercialNames": 2
+        },
+        {
+          "year": 2003,
+          "vehicles": 23,
+          "commercialNames": 2
+        },
+        {
+          "year": 2004,
+          "vehicles": 11,
+          "commercialNames": 2
+        },
+        {
+          "year": 2005,
+          "vehicles": 9,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "318I TOURING",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 1990,
+          "vehicles": 8,
+          "commercialNames": 3
+        },
+        {
+          "year": 1991,
+          "vehicles": 4,
+          "commercialNames": 2
+        },
+        {
+          "year": 1993,
+          "vehicles": 8,
+          "commercialNames": 2
+        },
+        {
+          "year": 1994,
+          "vehicles": 6,
+          "commercialNames": 3
+        },
+        {
+          "year": 1997,
+          "vehicles": 3,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 4,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 8,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 8,
+          "commercialNames": 2
+        },
+        {
+          "year": 2003,
+          "vehicles": 12,
+          "commercialNames": 2
+        },
+        {
+          "year": 2004,
+          "vehicles": 14,
+          "commercialNames": 2
+        },
+        {
+          "year": 2005,
+          "vehicles": 7,
+          "commercialNames": 2
+        },
+        {
+          "year": 2010,
+          "vehicles": 299,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 361,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 70,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 54,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 206,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 491,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 591,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 1142,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 402,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 533,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 314,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 248,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 202,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 160,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 97,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "320I TOURING",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 1990,
+          "vehicles": 3,
+          "commercialNames": 2
+        },
+        {
+          "year": 1996,
+          "vehicles": 7,
+          "commercialNames": 2
+        },
+        {
+          "year": 1998,
+          "vehicles": 3,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 5,
+          "commercialNames": 2
+        },
+        {
+          "year": 2000,
+          "vehicles": 14,
+          "commercialNames": 3
+        },
+        {
+          "year": 2001,
+          "vehicles": 12,
+          "commercialNames": 3
+        },
+        {
+          "year": 2002,
+          "vehicles": 14,
+          "commercialNames": 2
+        },
+        {
+          "year": 2003,
+          "vehicles": 21,
+          "commercialNames": 3
+        },
+        {
+          "year": 2004,
+          "vehicles": 18,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 16,
+          "commercialNames": 3
+        },
+        {
+          "year": 2006,
+          "vehicles": 33,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 96,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 98,
+          "commercialNames": 2
+        },
+        {
+          "year": 2012,
+          "vehicles": 25,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 444,
+          "commercialNames": 2
+        },
+        {
+          "year": 2014,
+          "vehicles": 498,
+          "commercialNames": 3
+        },
+        {
+          "year": 2015,
+          "vehicles": 431,
+          "commercialNames": 2
+        },
+        {
+          "year": 2016,
+          "vehicles": 348,
+          "commercialNames": 2
+        },
+        {
+          "year": 2017,
+          "vehicles": 703,
+          "commercialNames": 2
+        },
+        {
+          "year": 2018,
+          "vehicles": 807,
+          "commercialNames": 2
+        },
+        {
+          "year": 2019,
+          "vehicles": 542,
+          "commercialNames": 2
+        },
+        {
+          "year": 2020,
+          "vehicles": 811,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 434,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 177,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 137,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 73,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 69,
+          "commercialNames": 2
+        },
+        {
+          "year": 2026,
+          "vehicles": 67,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "328I TOURING",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 1995,
+          "vehicles": 3,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 8,
+          "commercialNames": 3
+        },
+        {
+          "year": 2000,
+          "vehicles": 11,
+          "commercialNames": 3
+        },
+        {
+          "year": 2008,
+          "vehicles": 4,
+          "commercialNames": 3
+        },
+        {
+          "year": 2012,
+          "vehicles": 55,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 153,
+          "commercialNames": 2
+        },
+        {
+          "year": 2014,
+          "vehicles": 146,
+          "commercialNames": 3
+        },
+        {
+          "year": 2015,
+          "vehicles": 45,
+          "commercialNames": 2
+        },
+        {
+          "year": 2016,
+          "vehicles": 4,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "330I TOURING",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 2000,
+          "vehicles": 5,
+          "commercialNames": 2
+        },
+        {
+          "year": 2001,
+          "vehicles": 28,
+          "commercialNames": 4
+        },
+        {
+          "year": 2002,
+          "vehicles": 18,
+          "commercialNames": 3
+        },
+        {
+          "year": 2003,
+          "vehicles": 15,
+          "commercialNames": 4
+        },
+        {
+          "year": 2004,
+          "vehicles": 5,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 16,
+          "commercialNames": 3
+        },
+        {
+          "year": 2006,
+          "vehicles": 6,
+          "commercialNames": 3
+        },
+        {
+          "year": 2010,
+          "vehicles": 9,
+          "commercialNames": 2
+        },
+        {
+          "year": 2011,
+          "vehicles": 9,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 3,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 37,
+          "commercialNames": 2
+        },
+        {
+          "year": 2016,
+          "vehicles": 79,
+          "commercialNames": 2
+        },
+        {
+          "year": 2017,
+          "vehicles": 94,
+          "commercialNames": 2
+        },
+        {
+          "year": 2018,
+          "vehicles": 132,
+          "commercialNames": 2
+        },
+        {
+          "year": 2019,
+          "vehicles": 599,
+          "commercialNames": 2
+        },
+        {
+          "year": 2020,
+          "vehicles": 653,
+          "commercialNames": 2
+        },
+        {
+          "year": 2021,
+          "vehicles": 247,
+          "commercialNames": 2
+        },
+        {
+          "year": 2022,
+          "vehicles": 78,
+          "commercialNames": 2
+        },
+        {
+          "year": 2023,
+          "vehicles": 83,
+          "commercialNames": 2
+        },
+        {
+          "year": 2024,
+          "vehicles": 124,
+          "commercialNames": 2
+        },
+        {
+          "year": 2025,
+          "vehicles": 36,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 22,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "335I TOURING",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 2007,
+          "vehicles": 3,
+          "commercialNames": 2
+        },
+        {
+          "year": 2010,
+          "vehicles": 10,
+          "commercialNames": 2
+        },
+        {
+          "year": 2011,
+          "vehicles": 11,
+          "commercialNames": 2
+        },
+        {
+          "year": 2012,
+          "vehicles": 4,
+          "commercialNames": 3
+        },
+        {
+          "year": 2013,
+          "vehicles": 83,
+          "commercialNames": 2
+        },
+        {
+          "year": 2014,
+          "vehicles": 53,
+          "commercialNames": 2
+        },
+        {
+          "year": 2015,
+          "vehicles": 13,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "340I TOURING",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 2015,
+          "vehicles": 39,
+          "commercialNames": 2
+        },
+        {
+          "year": 2016,
+          "vehicles": 85,
+          "commercialNames": 2
+        },
+        {
+          "year": 2017,
+          "vehicles": 57,
+          "commercialNames": 2
+        },
+        {
+          "year": 2018,
+          "vehicles": 60,
+          "commercialNames": 2
+        },
+        {
+          "year": 2019,
+          "vehicles": 27,
+          "commercialNames": 2
         }
       ]
     }
