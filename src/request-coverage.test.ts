@@ -1044,8 +1044,9 @@ test("Ram cabs, Japan's Honda and Toyota kei cars and vans, the US Yukon XL and 
   const years = (make: string, model: string, type: number) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
-  for (const model of ["1500 Crew Cab", "1500 Quad Cab"]) expect(years("RAM", model, 3)).toEqual(run(2013, 2026));
-  expect(years("RAM", "1500 Regular Cab", 3)).toEqual(run(2013, 2018));
+  // 2011 and 2012 since 2.239.0, from the same NHTSA safety ratings.
+  for (const model of ["1500 Crew Cab", "1500 Quad Cab"]) expect(years("RAM", model, 3)).toEqual(run(2011, 2026));
+  expect(years("RAM", "1500 Regular Cab", 3)).toEqual(run(2011, 2018));
   for (const cab of ["Regular Cab", "Quad Cab", "Crew Cab"]) expect(years("RAM", `1500 Classic ${cab}`, 3)).toEqual(run(2019, 2023));
   for (const cab of ["Regular Cab", "Crew Cab", "Mega Cab"]) {
     expect(years("RAM", `2500 ${cab}`, 3)).toEqual(run(2013, 2026));
@@ -1063,4 +1064,32 @@ test("Ram cabs, Japan's Honda and Toyota kei cars and vans, the US Yukon XL and 
   expect(years("VOLKSWAGEN", "Golf R", 2)).toEqual(run(2010, 2027));
   expect(years("AIXAM", "Coupe", 2)).toEqual(run(2012, 2026));
   expect(years("BAIC", "BEIJING Mofang", 2)).toEqual(run(2022, 2024));
+});
+
+test("Dutch BMW bodies, the late F-Type, Newmar's Dutch Star, 1980s Mitsubishis, Nissan's high-roof van, the E36 Alpinas and Chevrolet's medium-duty trucks keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, type: r.vehicleTypeId, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+    .filter(r => ["BMW", "JAGUAR", "NEWMAR", "MITSUBISHI", "NISSAN", "RAM", "CHEVROLET"].includes(r.make));
+  const years = (make: string, model: string, type: number) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  // The register shows two 120i Coupes first admitted in 2014, under the three a year needs.
+  expect(years("BMW", "120I COUPE", 2)).toEqual(run(2010, 2013));
+  expect(years("BMW", "330CI CABRIO", 2)).toEqual(run(2000, 2006));
+  expect(years("BMW", "330I TOURING", 2)).toEqual(expect.arrayContaining([...run(2000, 2006), ...run(2015, 2024)]));
+  // No 330i Touring in 2013 and 2014: the F31 was sold as the 328i until its 2015 facelift.
+  for (const year of [2013, 2014]) expect(years("BMW", "330I TOURING", 2)).not.toContain(year);
+  expect(years("BMW", "Alpina B8", 2)).toEqual([...run(1995, 1998), ...run(2022, 2025)]);
+  expect(years("BMW", "Alpina B3", 2)).toEqual([...run(1993, 1999), 2024, 2025]);
+  expect(years("BMW", "Z3 Coupe", 2)).toEqual(run(1998, 2002));
+  expect(years("JAGUAR", "F-Type Convertible", 2)).toEqual(run(2013, 2024));
+  expect(years("JAGUAR", "F-Type Coupe", 2)).toEqual(run(2014, 2024));
+  for (const model of ["Dutch Star", "Dutch Star 4369"]) expect(years("NEWMAR", model, 7)).toEqual(run(2014, 2027));
+  expect(years("MITSUBISHI", "Mighty Max", 3)).toEqual(run(1984, 1996));
+  expect(years("MITSUBISHI", "Mirage Wagon", 2)).toEqual(run(1988, 1990));
+  expect(years("NISSAN", "NV Cargo High Roof", 3)).toEqual(run(2012, 2021));
+  expect(years("NISSAN", "Van Cargo", 3)).toEqual([1987, 1988]);
+  expect(years("RAM", "C/V", 3)).toEqual(run(2012, 2015));
+  for (const model of ["Low Cab Forward 3500", "Low Cab Forward 4500"]) expect(years("CHEVROLET", model, 3)).toEqual(run(2016, 2027));
+  expect(years("CHEVROLET", "Low Cab Forward 5500 XD", 3)).toEqual(run(2017, 2027));
+  for (const model of ["Silverado 4500HD", "Silverado 5500HD", "Silverado 6500HD"]) expect(years("CHEVROLET", model, 3)).toEqual(run(2019, 2026));
 });

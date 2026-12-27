@@ -41878,5 +41878,795 @@
       "Bao 5",
       "Tai 3"
     ]
+  },
+  {
+    "query": "2012 BMW 120i Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "120I",
+      "120I CABRIO",
+      "125I COUPE"
+    ]
+  },
+  {
+    "query": "2013 BMW 120i Cabrio",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "120I",
+      "120I COUPE"
+    ]
+  },
+  {
+    "query": "2014 BMW 118i Cabrio",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "118I",
+      "120I CABRIO"
+    ]
+  },
+  {
+    "query": "2012 BMW 135i Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "135i",
+      "135I CABRIO"
+    ]
+  },
+  {
+    "query": "2011 BMW 125i Cabrio",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "125I",
+      "125I COUPE"
+    ]
+  },
+  {
+    "query": "2004 BMW 330Ci Cabrio",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "330Ci",
+      "330I",
+      "325CI CABRIO"
+    ]
+  },
+  {
+    "query": "2005 BMW 330Ci Cabrio",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "330Ci",
+      "330I"
+    ]
+  },
+  {
+    "query": "2003 BMW 320Ci Cabrio",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "320CI",
+      "325CI CABRIO"
+    ]
+  },
+  {
+    "query": "2004 BMW 330i Touring",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "330i",
+      "330I",
+      "330I COUPE",
+      "3 SERIES TOURING"
+    ]
+  },
+  {
+    "query": "2015 BMW 330i Touring",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "330i",
+      "330I",
+      "330I COUPE",
+      "3 SERIES TOURING"
+    ]
+  },
+  {
+    "query": "2017 BMW 330i Touring",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "330i",
+      "330I",
+      "330I COUPE",
+      "3 SERIES TOURING"
+    ]
+  },
+  {
+    "query": "2020 BMW 330i Touring",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "330i",
+      "330I",
+      "330I COUPE",
+      "3 SERIES TOURING"
+    ]
+  },
+  {
+    "query": "2018 BMW 340i Touring",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "340i",
+      "340I"
+    ]
+  },
+  {
+    "query": "2016 BMW 320i Touring",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "320i",
+      "320I"
+    ]
+  },
+  {
+    "query": "2014 BMW 335i Touring",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "335i",
+      "335I COUPE"
+    ]
+  },
+  {
+    "query": "2020 Jaguar F-Type Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-Type",
+      "F-Type Coupe",
+      "F-TYPE COUPE"
+    ]
+  },
+  {
+    "query": "2020 Jaguar F-Type Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-Type",
+      "F-Type Convertible",
+      "F-TYPE CONVERTIBLE"
+    ]
+  },
+  {
+    "query": "2022 Jaguar F-Type Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-Type",
+      "F-Type Coupe",
+      "F-TYPE COUPE"
+    ]
+  },
+  {
+    "query": "2022 Jaguar F-Type Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-Type",
+      "F-Type Convertible",
+      "F-TYPE CONVERTIBLE"
+    ]
+  },
+  {
+    "query": "2024 Jaguar F-Type Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-Type",
+      "F-Type Coupe",
+      "F-TYPE COUPE"
+    ]
+  },
+  {
+    "query": "2024 Jaguar F-Type Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-Type",
+      "F-Type Convertible",
+      "F-TYPE CONVERTIBLE"
+    ]
+  },
+  {
+    "query": "2014 Newmar Dutch Star 4369",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Dutch Star"
+    ]
+  },
+  {
+    "query": "2020 Newmar Dutch Star 4369",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Dutch Star"
+    ]
+  },
+  {
+    "query": "2026 Newmar Dutch Star 4369",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Dutch Star"
+    ]
+  },
+  {
+    "query": "2022 Newmar Dutch Star",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Dutch Star 4369"
+    ]
+  },
+  {
+    "query": "1984 Mitsubishi Mighty Max",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Montero",
+      "Van",
+      "Wagon"
+    ]
+  },
+  {
+    "query": "1987 Mitsubishi Mighty Max",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Montero",
+      "Van",
+      "Wagon"
+    ]
+  },
+  {
+    "query": "1989 Mitsubishi Mighty Max",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Montero",
+      "Van",
+      "Wagon"
+    ]
+  },
+  {
+    "query": "1988 Mitsubishi Mirage Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mirage",
+      "Wagon"
+    ]
+  },
+  {
+    "query": "1989 Mitsubishi Mirage Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mirage",
+      "Wagon"
+    ]
+  },
+  {
+    "query": "1990 Mitsubishi Mirage Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mirage",
+      "Wagon"
+    ]
+  },
+  {
+    "query": "1987 Mitsubishi Mirage",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mirage Wagon"
+    ]
+  },
+  {
+    "query": "1986 Mitsubishi Montero",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Montero Sport",
+      "Mighty Max"
+    ]
+  },
+  {
+    "query": "1988 Mitsubishi Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Van",
+      "Mirage Wagon"
+    ]
+  },
+  {
+    "query": "1988 Mitsubishi Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Wagon"
+    ]
+  },
+  {
+    "query": "2012 Nissan NV Cargo High Roof",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV",
+      "NV Passenger",
+      "NV200"
+    ]
+  },
+  {
+    "query": "2016 Nissan NV Cargo High Roof",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV",
+      "NV Passenger",
+      "NV200"
+    ]
+  },
+  {
+    "query": "2020 Nissan NV Cargo High Roof",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV",
+      "NV Passenger",
+      "NV200"
+    ]
+  },
+  {
+    "query": "1987 Nissan Van Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Van",
+      "NV"
+    ]
+  },
+  {
+    "query": "1988 Nissan Van Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Van",
+      "NV"
+    ]
+  },
+  {
+    "query": "1995 BMW Alpina B8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alpina B3",
+      "Alpina B8 Gran Coupe",
+      "328i"
+    ]
+  },
+  {
+    "query": "1995 BMW Alpina B3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alpina B8",
+      "328i"
+    ]
+  },
+  {
+    "query": "1998 BMW Alpina B8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alpina B3",
+      "Alpina B8 Gran Coupe",
+      "328i"
+    ]
+  },
+  {
+    "query": "1998 BMW Alpina B3",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alpina B8",
+      "328i"
+    ]
+  },
+  {
+    "query": "1998 BMW Z3 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Z3",
+      "M COUPE",
+      "Z3 Roadster"
+    ]
+  },
+  {
+    "query": "2011 Ram 1500 Quad Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1500 Crew Cab",
+      "1500 Regular Cab"
+    ]
+  },
+  {
+    "query": "2011 Ram 1500 Crew Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1500 Quad Cab",
+      "1500 Regular Cab"
+    ]
+  },
+  {
+    "query": "2012 Ram 1500 Quad Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1500 Crew Cab",
+      "1500 Regular Cab"
+    ]
+  },
+  {
+    "query": "2012 Ram 1500 Crew Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1500 Quad Cab",
+      "1500 Regular Cab"
+    ]
+  },
+  {
+    "query": "2012 Ram C/V",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ProMaster 1500",
+      "1500"
+    ]
+  },
+  {
+    "query": "2014 Ram C/V",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ProMaster 1500",
+      "1500"
+    ]
+  },
+  {
+    "query": "2022 Chevrolet Low Cab Forward 4500",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado 4500HD",
+      "Low Cab Forward 3500"
+    ]
+  },
+  {
+    "query": "2026 Chevrolet Low Cab Forward 5500 XD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado 5500HD",
+      "Low Cab Forward 4500"
+    ]
+  },
+  {
+    "query": "2024 Chevrolet Low Cab Forward 3500",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado 3500HD",
+      "Low Cab Forward 4500"
+    ]
+  },
+  {
+    "query": "2019 Chevrolet Silverado 4500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado 3500HD",
+      "Low Cab Forward 4500",
+      "Silverado"
+    ]
+  },
+  {
+    "query": "2019 Chevrolet Silverado 5500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado 3500HD",
+      "Low Cab Forward 4500",
+      "Silverado"
+    ]
+  },
+  {
+    "query": "2019 Chevrolet Silverado 6500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado 3500HD",
+      "Low Cab Forward 4500",
+      "Silverado"
+    ]
+  },
+  {
+    "query": "2024 Chevrolet Silverado 4500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado 3500HD",
+      "Low Cab Forward 4500",
+      "Silverado"
+    ]
+  },
+  {
+    "query": "2024 Chevrolet Silverado 5500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado 3500HD",
+      "Low Cab Forward 4500",
+      "Silverado"
+    ]
+  },
+  {
+    "query": "2024 Chevrolet Silverado 6500HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado 3500HD",
+      "Low Cab Forward 4500",
+      "Silverado"
+    ]
   }
 ]
