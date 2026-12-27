@@ -40806,5 +40806,305 @@
       "Transit",
       "Transit Connect"
     ]
+  },
+  {
+    "query": "1989 Geo Tracker Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tracker",
+      "Tracker Van"
+    ]
+  },
+  {
+    "query": "1995 Geo Tracker Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tracker",
+      "Tracker Van"
+    ]
+  },
+  {
+    "query": "1997 Geo Tracker Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tracker",
+      "Tracker Van"
+    ]
+  },
+  {
+    "query": "1992 Geo Tracker Van",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tracker",
+      "Tracker Convertible"
+    ]
+  },
+  {
+    "query": "1996 Geo Tracker Van",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tracker",
+      "Tracker Convertible"
+    ]
+  },
+  {
+    "query": "1996 Geo Tracker",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tracker Convertible",
+      "Tracker Van"
+    ]
+  },
+  {
+    "query": "1992 Geo Metro Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Metro"
+    ]
+  },
+  {
+    "query": "2001 Chevrolet Tracker Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tracker"
+    ]
+  },
+  {
+    "query": "2001 Panoz Esperante",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Panoz Roadster"
+    ]
+  },
+  {
+    "query": "2015 Panoz Esperante",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Panoz Roadster"
+    ]
+  },
+  {
+    "query": "2025 IM Motors LS6",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "L6",
+      "LS7"
+    ]
+  },
+  {
+    "query": "2023 IM Motors LS7",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "L7",
+      "LS6"
+    ]
+  },
+  {
+    "query": "2026 IM Motors LS8",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LS7",
+      "LS9"
+    ]
+  },
+  {
+    "query": "2025 IM Motors LS9",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LS7",
+      "LS6"
+    ]
+  },
+  {
+    "query": "2025 IM Motors L6",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LS6",
+      "L7"
+    ]
+  },
+  {
+    "query": "2022 IM Motors L7",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LS7",
+      "L6"
+    ]
+  },
+  {
+    "query": "1995 Ford F-150 SVT Lightning",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150",
+      "F150",
+      "F-150 Regular Cab",
+      "F-150 LIGHTNING"
+    ]
+  },
+  {
+    "query": "2000 Ford F-150 SVT Lightning",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150",
+      "F150",
+      "F-150 Regular Cab",
+      "F-150 LIGHTNING"
+    ]
+  },
+  {
+    "query": "2013 Ford Police Interceptor Utility",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer"
+    ]
+  },
+  {
+    "query": "2020 Ford Police Interceptor Utility",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer"
+    ]
+  },
+  {
+    "query": "2025 Ford Police Interceptor Utility",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer"
+    ]
+  },
+  {
+    "query": "2027 Ford Police Interceptor Utility",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer"
+    ]
+  },
+  {
+    "query": "2020 Nissan NP200",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NP300",
+      "NP300 NAVARA"
+    ]
+  },
+  {
+    "query": "2019 Kenworth W900",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "W990",
+      "T880",
+      "W9 Series",
+      "T8 Series"
+    ]
+  },
+  {
+    "query": "2019 Kenworth T800",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "W990",
+      "T880",
+      "W9 Series",
+      "T8 Series"
+    ]
   }
 ]

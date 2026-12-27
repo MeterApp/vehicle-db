@@ -41878,6 +41878,13 @@
       "url": "https://www.kia.com/pe/util/news/quoris-advertencia.html",
       "retrievedAt": "2026-12-26",
       "note": "Kia's Peruvian distributor dates the Quoris to model years 2013 to 2015 in its safety notice of 7 November 2024. Paul Tan's report of 18 July 2012 (paultan.org/2012/07/18/kia-quoris-the-k9-gets-a-name-for-global-markets/) gives Quoris as the export name of the K9 sedan. Two names of one car; the U.S. car is the K900 and keeps its own row. No other year of the Quoris name is dated here. No generation or visual equivalence asserted."
+    },
+    {
+      "id": "im-motors:im-name",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://web.archive.org/web/20250117143523/https://www.immotors.com/website/ls6_detail",
+      "retrievedAt": "2026-12-27",
+      "note": "IM Motors' own site writes the brand as IM (IM LS6, IM L6, IM LS7, IM L7) and calls the company IM. One make under a short and a long name; not a model of MG, which sells IM5 and IM6 abroad. No generation or visual equivalence asserted."
     }
   ],
   "homologation": [],
@@ -42390,6 +42397,16 @@
       ],
       "evidenceIds": [
         "cohort:3233934283:alto-k10:2026:IN"
+      ]
+    },
+    {
+      "text": "IM",
+      "makeId": 4226060534,
+      "markets": [
+        "CN"
+      ],
+      "evidenceIds": [
+        "im-motors:im-name"
       ]
     }
   ]

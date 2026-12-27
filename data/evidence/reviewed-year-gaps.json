@@ -338,6 +338,17 @@
       ],
       "reason": "Two different vehicles: the Z of 1995 is a motorcycle in a New Zealand register, and Honda put the Z kei car on sale on 9 October 1998.",
       "url": "https://global.honda/jp/news/1998/498108b.html"
+    },
+    {
+      "make": "FORD",
+      "model": "F-150 SVT Lightning",
+      "years": [
+        1996,
+        1997,
+        1998
+      ],
+      "reason": "Between the two Lightning generations: Ford Performance's year list runs 1993, 1994, 1995, 1999 to 2004.",
+      "url": "https://web.archive.org/web/20210513033210/https://performance.ford.com/enthusiasts/collector-vehicles/svt/f-150-lightning/1999.html"
     }
   ]
 }
