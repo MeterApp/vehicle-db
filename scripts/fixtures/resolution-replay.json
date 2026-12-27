@@ -41428,5 +41428,398 @@
       "Mirage G4",
       "Attrage"
     ]
+  },
+  {
+    "query": "1986 Mazda 323",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "323 Wagon",
+      "GLC",
+      "GLC Wagon",
+      "Protege"
+    ]
+  },
+  {
+    "query": "1989 Mazda 323",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "323 Wagon",
+      "GLC",
+      "GLC Wagon",
+      "Protege"
+    ]
+  },
+  {
+    "query": "1987 Mazda 323 Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "323",
+      "GLC Wagon",
+      "Protege"
+    ]
+  },
+  {
+    "query": "1988 Mazda 323 Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "323",
+      "GLC Wagon",
+      "Protege"
+    ]
+  },
+  {
+    "query": "1989 Mazda 323 Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "323",
+      "GLC Wagon",
+      "Protege"
+    ]
+  },
+  {
+    "query": "1984 Mazda GLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLC Wagon",
+      "323"
+    ]
+  },
+  {
+    "query": "1985 Mazda GLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLC Wagon",
+      "323"
+    ]
+  },
+  {
+    "query": "1984 Mazda GLC Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLC",
+      "323",
+      "323 Wagon"
+    ]
+  },
+  {
+    "query": "1986 Mazda GLC Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLC",
+      "323",
+      "323 Wagon"
+    ]
+  },
+  {
+    "query": "2019 Mercedes-Maybach S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S 560",
+      "S-Class Coupe",
+      "GLS",
+      "57",
+      "62"
+    ]
+  },
+  {
+    "query": "2021 Mercedes-Maybach S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S 560",
+      "S-Class Coupe",
+      "GLS",
+      "57",
+      "62"
+    ]
+  },
+  {
+    "query": "2021 Ford Equator",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Territory",
+      "Equator Sport",
+      "Explorer",
+      "Edge"
+    ]
+  },
+  {
+    "query": "2024 Ford Equator",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Territory",
+      "Equator Sport",
+      "Explorer",
+      "Edge"
+    ]
+  },
+  {
+    "query": "2026 Ford Equator",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Territory",
+      "Equator Sport",
+      "Explorer",
+      "Edge"
+    ]
+  },
+  {
+    "query": "2005 Nissan Otti",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Roox",
+      "Moco",
+      "Dayz",
+      "Pino"
+    ]
+  },
+  {
+    "query": "2010 Nissan Otti",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Roox",
+      "Moco",
+      "Dayz",
+      "Pino"
+    ]
+  },
+  {
+    "query": "2013 Nissan Otti",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Roox",
+      "Moco",
+      "Dayz",
+      "Pino"
+    ]
+  },
+  {
+    "query": "2007 Nissan Clipper Rio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Clipper",
+      "Clipper Truck",
+      "NV100",
+      "NT100 Clipper"
+    ]
+  },
+  {
+    "query": "2012 Nissan Clipper Rio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Clipper",
+      "Clipper Truck",
+      "NV100",
+      "NT100 Clipper"
+    ]
+  },
+  {
+    "query": "2024 Nissan Clipper Rio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Clipper",
+      "Clipper Truck",
+      "NV100",
+      "NT100 Clipper"
+    ]
+  },
+  {
+    "query": "2025 Nissan Clipper Rio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Clipper",
+      "Clipper Truck",
+      "NV100",
+      "NT100 Clipper"
+    ]
+  },
+  {
+    "query": "2026 Nissan Clipper Rio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Clipper",
+      "Clipper Truck",
+      "NV100",
+      "NT100 Clipper"
+    ]
+  },
+  {
+    "query": "2023 BYD Chazor",
+    "cohort": "synthetic",
+    "options": {
+      "market": "UZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "King",
+      "Seal",
+      "Qin Plus DM-i"
+    ]
+  },
+  {
+    "query": "2026 BYD Chazor",
+    "cohort": "synthetic",
+    "options": {
+      "market": "UZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "King",
+      "Seal",
+      "Qin Plus DM-i"
+    ]
+  },
+  {
+    "query": "2026 BYD Racco",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Dolphin",
+      "Seagull",
+      "Atto 2"
+    ]
+  },
+  {
+    "query": "2026 Fangchengbao Formula S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Formula S GT",
+      "Bao 5",
+      "Tai 3"
+    ]
+  },
+  {
+    "query": "2026 Fangchengbao Formula S GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Formula S",
+      "Bao 5",
+      "Tai 3"
+    ]
   }
 ]
