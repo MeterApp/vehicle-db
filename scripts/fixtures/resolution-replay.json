@@ -41154,5 +41154,40 @@
       "Q60",
       "Q50 Red Sport"
     ]
+  },
+  {
+    "query": "2007 Nissan Pino",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tino",
+      "Moco"
+    ]
+  },
+  {
+    "query": "2010 Nissan Pino",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pixo",
+      "Moco"
+    ]
+  },
+  {
+    "query": "2010 Nissan Pixo",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pino"
+    ]
   }
 ]
