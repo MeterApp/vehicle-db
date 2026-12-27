@@ -317,6 +317,27 @@
       ],
       "reason": "Not sold new in 2011: the second generation ended in 2010, Mitsuoka's lineup page of June 2011 shows the Viewt only among its approved used cars, and the third generation came in May 2012.",
       "url": "https://web.archive.org/web/20110629011659/http://www.mitsuoka-motor.com/lineup/"
+    },
+    {
+      "make": "HONDA",
+      "model": "Today",
+      "years": [
+        1999,
+        2000,
+        2001
+      ],
+      "reason": "Two different vehicles: Honda Japan's archive ends the Today car in 1998, and the Today carried from 2002 is a scooter.",
+      "url": "https://www.honda.co.jp/auto-archive/today/"
+    },
+    {
+      "make": "HONDA",
+      "model": "Z",
+      "years": [
+        1996,
+        1997
+      ],
+      "reason": "Two different vehicles: the Z of 1995 is a motorcycle in a New Zealand register, and Honda put the Z kei car on sale on 9 October 1998.",
+      "url": "https://global.honda/jp/news/1998/498108b.html"
     }
   ]
 }

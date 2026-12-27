@@ -476,7 +476,7 @@ test("Volkswagen's R and GTI models, JAC's Chinese pickups and the Dutch Talbots
   expect(years("TALBOT", "Tagora")).toEqual(run(1981, 1984));
 });
 
-test("EXEED's Kazakh range, Geely's UAE range and the 2026 CUPRA Leons keep to their dated years", () => {
+test("EXEED's Kazakh range, Geely's UAE and Russian ranges and the 2026 CUPRA Leons keep to their dated years", () => {
   const years = (make: string, model: string) =>
     getAvailableYears().filter(year => getModels({ year }).some(r => r.makeName.toUpperCase() === make && r.modelName.toUpperCase() === model.toUpperCase())).sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -486,7 +486,8 @@ test("EXEED's Kazakh range, Geely's UAE range and the 2026 CUPRA Leons keep to t
   expect(years("EXEED", "MX")).toEqual([2026]);
   for (const model of ["Monjaro", "Emgrand", "Geometry C"]) expect(years("GEELY", model)).toEqual(run(2023, 2026));
   for (const model of ["Okavango", "Preface"]) expect(years("GEELY", model)).toEqual(run(2024, 2026));
-  expect(years("GEELY", "Tugella")).toEqual(run(2023, 2025));
+  // The UAE dates 2023 to 2025, Russia 2020 to 2022 and 2026.
+  expect(years("GEELY", "Tugella")).toEqual(run(2020, 2026));
   expect(years("GEELY", "GX3 Pro")).toEqual([2025, 2026]);
   expect(years("GEELY", "Coolray")).toEqual(run(2019, 2026));
   expect(years("CUPRA", "Leon")).toEqual(run(2020, 2026));
@@ -1035,4 +1036,31 @@ test("1980s US Pontiacs and the Chevrolet Sprint, US Alpinas, Mitsuoka sedans, B
   expect(years("HONGQI", "HS5")).toEqual(run(2019, 2027));
   // The limited Cyber Knight is a 2023 car in the source; no other year is dated.
   expect(years("GREAT WALL", "TANK 300 Cyber Knight")).toEqual([2023]);
+});
+
+test("Ram cabs, Japan's Honda and Toyota kei cars and vans, the US Yukon XL and Sierra 2500, the Golf R, Aixam Coupe and Beijing Mofang keep to their dated years, each body under its own name", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, type: r.vehicleTypeId, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+    .filter(r => ["RAM", "HONDA", "TOYOTA", "GMC", "VOLKSWAGEN", "AIXAM", "BAIC"].includes(r.make));
+  const years = (make: string, model: string, type: number) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  for (const model of ["1500 Crew Cab", "1500 Quad Cab"]) expect(years("RAM", model, 3)).toEqual(run(2013, 2026));
+  expect(years("RAM", "1500 Regular Cab", 3)).toEqual(run(2013, 2018));
+  for (const cab of ["Regular Cab", "Quad Cab", "Crew Cab"]) expect(years("RAM", `1500 Classic ${cab}`, 3)).toEqual(run(2019, 2023));
+  for (const cab of ["Regular Cab", "Crew Cab", "Mega Cab"]) {
+    expect(years("RAM", `2500 ${cab}`, 3)).toEqual(run(2013, 2026));
+    expect(years("RAM", `3500 ${cab}`, 3)).toEqual(run(2013, 2018));
+  }
+  // The Today and the Z are kei cars here; the scooter and the motorcycle of those names are type 1.
+  expect(years("HONDA", "Today", 2)).toEqual(run(1985, 1998));
+  expect(years("HONDA", "Today Associe", 2)).toEqual(run(1993, 1996));
+  expect(years("HONDA", "Z", 2)).toEqual(run(1998, 2002));
+  expect(years("HONDA", "Zest", 2)).toEqual(run(2006, 2012));
+  expect(years("TOYOTA", "Prius PHV", 2)).toEqual(run(2012, 2023));
+  expect(years("TOYOTA", "RegiusAce", 7)).toEqual(expect.arrayContaining(run(1999, 2019)));
+  expect(years("GMC", "Yukon XL", 7)).toEqual(expect.arrayContaining(run(2000, 2027)));
+  expect(years("GMC", "Sierra 2500", 3)).toEqual(run(1993, 2004));
+  expect(years("VOLKSWAGEN", "Golf R", 2)).toEqual(run(2010, 2027));
+  expect(years("AIXAM", "Coupe", 2)).toEqual(run(2012, 2026));
+  expect(years("BAIC", "BEIJING Mofang", 2)).toEqual(run(2022, 2024));
 });
