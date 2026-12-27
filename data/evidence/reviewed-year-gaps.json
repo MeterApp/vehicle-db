@@ -349,6 +349,24 @@
       ],
       "reason": "Between the two Lightning generations: Ford Performance's year list runs 1993, 1994, 1995, 1999 to 2004.",
       "url": "https://web.archive.org/web/20210513033210/https://performance.ford.com/enthusiasts/collector-vehicles/svt/f-150-lightning/1999.html"
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "Kodiak",
+      "years": [
+        1997
+      ],
+      "reason": "GM filed its 1997 medium-duty conventional trucks as the C Series: service bulletin 667302 (April 1997, NHTSA communication 52342) covers the Kodiak through 1996 and the Chevrolet C Series for 1997. The name is back in GM's 1998 recall filings in Canada.",
+      "url": "https://api.nhtsa.gov/safetyIssues/byNhtsaId?filter=issueType&filterValue=manufacturerCommunications&nhtsaId=52342"
+    },
+    {
+      "make": "GMC",
+      "model": "TopKick",
+      "years": [
+        1997
+      ],
+      "reason": "GM filed its 1997 medium-duty conventional trucks as the C Series: service bulletin 667302 (April 1997, NHTSA communication 52342) covers the TopKick through 1996 and the GMC C Series for 1997. The name is back in GM's 1998 recall filings in Canada.",
+      "url": "https://api.nhtsa.gov/safetyIssues/byNhtsaId?filter=issueType&filterValue=manufacturerCommunications&nhtsaId=52342"
     }
   ]
 }

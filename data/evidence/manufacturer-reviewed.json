@@ -5073,6 +5073,17 @@
       "yearBasis": "model-year"
     },
     {
+      "year": 1998,
+      "makeId": 467,
+      "make": "CHEVROLET",
+      "model": "Kodiak",
+      "vehicleTypeId": 3,
+      "market": "CA",
+      "url": "https://data.tc.gc.ca/v1.3/api/eng/vehicle-recall-database/recall/make-name/chevrolet/model-name/kodiak/year-range/1997-1998?format=json",
+      "note": "Transport Canada's Motor Vehicle Safety Recalls Database (Government of Canada open data, Open Government Licence - Canada): General Motors recalls 1998151 and 2000268 name the Kodiak C6 and Kodiak C7 of model year 1998. C6 and C7 are weight series of the one truck. Model year as stated in the filing; GM medium-duty conventional truck. GM filings do not use the name for model year 1997 (data/evidence/reviewed-year-gaps.json). No substitution of GMC TopKick, Silverado or the C-series rows. Facts only. Retrieved 2026-12-27.",
+      "yearBasis": "model-year"
+    },
+    {
       "year": 1999,
       "makeId": 467,
       "make": "CHEVROLET",
@@ -5125,6 +5136,17 @@
       "market": "US",
       "url": "https://api.nhtsa.gov/safetyIssues/byNhtsaId?filter=issueType&filterValue=manufacturerCommunications&nhtsaId=10014886",
       "note": "General Motors service bulletin 3479D, filed with NHTSA as manufacturer communication 10014886, lists the 2009 Chevrolet Kodiak among the trucks it covers. The GMC TopKick is already carried for 2009. Model year as stated in the filing; GM medium-duty conventional truck. Years no GM filing names are not asserted. No substitution of GMC TopKick, Silverado or the C-series rows. Facts only. Retrieved 2026-12-27.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 1998,
+      "makeId": 472,
+      "make": "GMC",
+      "model": "TopKick",
+      "vehicleTypeId": 3,
+      "market": "CA",
+      "url": "https://data.tc.gc.ca/v1.3/api/eng/vehicle-recall-database/recall/make-name/gmc/model-name/topkick/year-range/1997-1998?format=json",
+      "note": "Transport Canada's Motor Vehicle Safety Recalls Database (Government of Canada open data, Open Government Licence - Canada): General Motors recall 1998151 names the TopKick C6 and TopKick C7 of model year 1998. C6 and C7 are weight series of the one truck. Model year as stated in the filing; GM medium-duty conventional truck. GM filings do not use the name for model year 1997 (data/evidence/reviewed-year-gaps.json). No substitution of Chevrolet Kodiak, Sierra or the C-series rows. Facts only. Retrieved 2026-12-27.",
       "yearBasis": "model-year"
     },
     {
