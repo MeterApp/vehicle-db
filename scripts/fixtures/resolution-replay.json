@@ -41106,5 +41106,53 @@
       "W9 Series",
       "T8 Series"
     ]
+  },
+  {
+    "query": "2016 Infiniti Q50 Red Sport",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q50",
+      "Q50 Hybrid"
+    ]
+  },
+  {
+    "query": "2021 Infiniti Q50 Red Sport",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q50",
+      "Q50 AWD"
+    ]
+  },
+  {
+    "query": "2017 Infiniti Q60 Red Sport",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q60",
+      "Q50 Red Sport"
+    ]
+  },
+  {
+    "query": "2021 Infiniti Q60 Red Sport",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Q60",
+      "Q50 Red Sport"
+    ]
   }
 ]
