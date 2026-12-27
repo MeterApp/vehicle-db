@@ -5084,6 +5084,50 @@
       "yearBasis": "model-year"
     },
     {
+      "year": 2000,
+      "makeId": 467,
+      "make": "CHEVROLET",
+      "model": "Kodiak",
+      "vehicleTypeId": 3,
+      "market": "CA",
+      "url": "https://data.tc.gc.ca/v1.3/api/eng/vehicle-recall-database/recall/make-name/chevrolet/model-name/kodiak/year-range/2000-2000?format=json",
+      "note": "Transport Canada's Motor Vehicle Safety Recalls Database (Government of Canada open data, Open Government Licence - Canada): General Motors recalls 2000182 and 2001140 name the Kodiak C6 and Kodiak C7 of model year 2000. C6 and C7 are weight series of the one truck. Model year as stated in the filing; GM medium-duty conventional truck. Years no GM filing names are not asserted. No substitution of GMC TopKick, Silverado or the C-series rows. Facts only. Retrieved 2026-12-27.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2001,
+      "makeId": 467,
+      "make": "CHEVROLET",
+      "model": "Kodiak",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://api.nhtsa.gov/safetyIssues/byNhtsaId?filter=issueType&filterValue=manufacturerCommunications&nhtsaId=10005505",
+      "note": "General Motors service bulletin 01490, filed with NHTSA as manufacturer communication 10005505, lists the 2001 Chevrolet Kodiak among the trucks it covers. Transport Canada recall 2002121, filed by General Motors, names the Kodiak C6 and C7 of the same model year. Model year as stated in the filing; GM medium-duty conventional truck. Years no GM filing names are not asserted. No substitution of GMC TopKick, Silverado or the C-series rows. Facts only. Retrieved 2026-12-27.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2002,
+      "makeId": 467,
+      "make": "CHEVROLET",
+      "model": "Kodiak",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://api.nhtsa.gov/safetyIssues/byNhtsaId?filter=issueType&filterValue=manufacturerCommunications&nhtsaId=10016503",
+      "note": "General Motors customer satisfaction program 05546, filed with NHTSA as manufacturer communication 10016503, names in its summary the 2002 Chevrolet Kodiak. Transport Canada recall 2002121, filed by General Motors, names the Kodiak C6 and C7 of the same model year. Model year as stated in the filing; GM medium-duty conventional truck. Years no GM filing names are not asserted. No substitution of GMC TopKick, Silverado or the C-series rows. Facts only. Retrieved 2026-12-27.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2009,
+      "makeId": 467,
+      "make": "CHEVROLET",
+      "model": "Kodiak",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://api.nhtsa.gov/safetyIssues/byNhtsaId?filter=issueType&filterValue=manufacturerCommunications&nhtsaId=10014886",
+      "note": "General Motors service bulletin 3479D, filed with NHTSA as manufacturer communication 10014886, lists the 2009 Chevrolet Kodiak among the trucks it covers. The GMC TopKick is already carried for 2009. Model year as stated in the filing; GM medium-duty conventional truck. Years no GM filing names are not asserted. No substitution of GMC TopKick, Silverado or the C-series rows. Facts only. Retrieved 2026-12-27.",
+      "yearBasis": "model-year"
+    },
+    {
       "year": 1999,
       "makeId": 472,
       "make": "GMC",
@@ -5092,6 +5136,39 @@
       "market": "US",
       "url": "https://www.gmupfitter.com/wp-content/uploads/2021/05/1999_MD_CSeries.pdf",
       "note": "General Motors Upfitter Integration 1999 Medium Duty body builder set (gmupfitter.com, Medium Duty Prior to 2007 archive): the C Series volume (MDC Rev. 12/98, cited URL) refers to Topkick/Kodiak models for the C6/7H conventional cab; the same set's General Information volume (https://www.gmupfitter.com/wp-content/uploads/2021/05/1999_MD_GeneralInformation.pdf, MDGI Rev. 12/98) covers all 1998I and 1999 Medium Duty models, and GM files both under 1999 with the label C Series (Chevrolet Kodiak & GMC TopKick). Model year 1999 only: the 2000 files are the same Rev. 12/98 print and the 2001/2002 volumes do not name Kodiak or TopKick, so no other year is asserted. GM medium-duty conventional truck, published in vPIC only under series codes (C4-C8). Retrieved 2026-11-15. No substitution of Chevrolet Kodiak, Silverado or the C-series rows.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2000,
+      "makeId": 472,
+      "make": "GMC",
+      "model": "TopKick",
+      "vehicleTypeId": 3,
+      "market": "CA",
+      "url": "https://data.tc.gc.ca/v1.3/api/eng/vehicle-recall-database/recall/make-name/gmc/model-name/topkick/year-range/2000-2000?format=json",
+      "note": "Transport Canada's Motor Vehicle Safety Recalls Database (Government of Canada open data, Open Government Licence - Canada): General Motors recalls 2000182 and 2001140 name the TopKick C6 and TopKick C7 of model year 2000. C6 and C7 are weight series of the one truck. Model year as stated in the filing; GM medium-duty conventional truck. Years no GM filing names are not asserted. No substitution of Chevrolet Kodiak, Sierra or the C-series rows. Facts only. Retrieved 2026-12-27.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2001,
+      "makeId": 472,
+      "make": "GMC",
+      "model": "TopKick",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://api.nhtsa.gov/safetyIssues/byNhtsaId?filter=issueType&filterValue=manufacturerCommunications&nhtsaId=10016503",
+      "note": "General Motors customer satisfaction program 05546, filed with NHTSA as manufacturer communication 10016503, names in its summary the 2001-2002 GMC TopKick. Transport Canada recall 2002121, filed by General Motors, names the TopKick C6 and C7 of the same model year. Model year as stated in the filing; GM medium-duty conventional truck. Years no GM filing names are not asserted. No substitution of Chevrolet Kodiak, Sierra or the C-series rows. Facts only. Retrieved 2026-12-27.",
+      "yearBasis": "model-year"
+    },
+    {
+      "year": 2002,
+      "makeId": 472,
+      "make": "GMC",
+      "model": "TopKick",
+      "vehicleTypeId": 3,
+      "market": "US",
+      "url": "https://api.nhtsa.gov/safetyIssues/byNhtsaId?filter=issueType&filterValue=manufacturerCommunications&nhtsaId=10016503",
+      "note": "General Motors customer satisfaction program 05546, filed with NHTSA as manufacturer communication 10016503, names in its summary the 2001-2002 GMC TopKick. Transport Canada recall 2002121, filed by General Motors, names the TopKick C6 and C7 of the same model year. Model year as stated in the filing; GM medium-duty conventional truck. Years no GM filing names are not asserted. No substitution of Chevrolet Kodiak, Sierra or the C-series rows. Facts only. Retrieved 2026-12-27.",
       "yearBasis": "model-year"
     },
     {

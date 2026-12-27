@@ -1087,6 +1087,155 @@
     "query": "2000 Chevrolet Kodiak",
     "cohort": "synthetic",
     "options": {
+      "market": "CA"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C SERIES",
+      "Silverado",
+      "Sierra",
+      "TopKick"
+    ]
+  },
+  {
+    "query": "2001 Chevrolet Kodiak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C SERIES",
+      "Silverado",
+      "Sierra",
+      "TopKick"
+    ]
+  },
+  {
+    "query": "2002 Chevrolet Kodiak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C SERIES",
+      "Silverado",
+      "Sierra",
+      "TopKick"
+    ]
+  },
+  {
+    "query": "2000 GMC TopKick",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C SERIES",
+      "Silverado",
+      "Sierra",
+      "Kodiak"
+    ]
+  },
+  {
+    "query": "2001 GMC TopKick",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C SERIES",
+      "Silverado",
+      "Sierra",
+      "Kodiak"
+    ]
+  },
+  {
+    "query": "2002 GMC TopKick",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C SERIES",
+      "Silverado",
+      "Sierra",
+      "Kodiak"
+    ]
+  },
+  {
+    "query": "2009 Chevrolet Kodiak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C SERIES",
+      "Silverado",
+      "Sierra",
+      "TopKick"
+    ]
+  },
+  {
+    "query": "1997 GMC TopKick",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "1997 Chevrolet Kodiak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED"
+  },
+  {
+    "query": "2010 Chevrolet Kodiak",
+    "cohort": "synthetic",
+    "options": {
       "market": "US"
     },
     "expectedStatus": "YEAR_UNVERIFIED"
