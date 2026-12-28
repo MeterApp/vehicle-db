@@ -4377,7 +4377,7 @@
   {
     "query": "2021 BMW M4 Convertible",
     "cohort": "synthetic",
-    "expectedStatus": "YEAR_UNVERIFIED",
+    "expectedStatus": "MATCHED",
     "forbiddenModelNames": [
       "M4",
       "M4 Coupe"
@@ -47821,6 +47821,816 @@
     "forbiddenModelNames": [
       "CLIO",
       "THALIA"
+    ]
+  },
+  {
+    "query": "1957 ARO IMS 57",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M59",
+      "M461",
+      "24",
+      "10"
+    ]
+  },
+  {
+    "query": "1959 ARO M59",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "IMS 57",
+      "M461"
+    ]
+  },
+  {
+    "query": "1963 ARO M59",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "IMS 57",
+      "M461"
+    ]
+  },
+  {
+    "query": "1964 ARO M461",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M59",
+      "24"
+    ]
+  },
+  {
+    "query": "1970 ARO M461",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M59",
+      "24"
+    ]
+  },
+  {
+    "query": "1972 ARO 24",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "10",
+      "M461"
+    ]
+  },
+  {
+    "query": "1990 ARO 24",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "10",
+      "M461"
+    ]
+  },
+  {
+    "query": "2003 ARO 24",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "10",
+      "M461"
+    ]
+  },
+  {
+    "query": "1980 ARO 10",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "24"
+    ]
+  },
+  {
+    "query": "1995 ARO 10",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "24"
+    ]
+  },
+  {
+    "query": "2003 ARO 10",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "24"
+    ]
+  },
+  {
+    "query": "2007 Lincoln Navigator L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVIGATOR",
+      "Navigator"
+    ]
+  },
+  {
+    "query": "2008 Lincoln Navigator L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVIGATOR",
+      "Navigator"
+    ]
+  },
+  {
+    "query": "2009 Lincoln Navigator L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVIGATOR",
+      "Navigator"
+    ]
+  },
+  {
+    "query": "2010 Lincoln Navigator L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVIGATOR",
+      "Navigator"
+    ]
+  },
+  {
+    "query": "2011 Lincoln Navigator L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVIGATOR",
+      "Navigator"
+    ]
+  },
+  {
+    "query": "2012 Lincoln Navigator L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVIGATOR",
+      "Navigator"
+    ]
+  },
+  {
+    "query": "2013 Lincoln Navigator L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVIGATOR",
+      "Navigator"
+    ]
+  },
+  {
+    "query": "2014 Lincoln Navigator L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVIGATOR",
+      "Navigator"
+    ]
+  },
+  {
+    "query": "2015 Lincoln Navigator L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVIGATOR",
+      "Navigator"
+    ]
+  },
+  {
+    "query": "2016 Lincoln Navigator L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NAVIGATOR",
+      "Navigator"
+    ]
+  },
+  {
+    "query": "1987 Buick GNX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal",
+      "REGAL",
+      "Century"
+    ]
+  },
+  {
+    "query": "1984 Buick Century Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Century",
+      "CENTURY"
+    ]
+  },
+  {
+    "query": "1987 Buick Century Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Century",
+      "CENTURY"
+    ]
+  },
+  {
+    "query": "1996 Buick Century Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Century",
+      "CENTURY"
+    ]
+  },
+  {
+    "query": "1984 Buick Century",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Century Wagon"
+    ]
+  },
+  {
+    "query": "1989 Buick Century",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Century Wagon"
+    ]
+  },
+  {
+    "query": "1984 Buick Skyhawk Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyhawk"
+    ]
+  },
+  {
+    "query": "1989 Buick Skyhawk Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyhawk"
+    ]
+  },
+  {
+    "query": "1991 Buick Roadmaster Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Roadmaster"
+    ]
+  },
+  {
+    "query": "1996 Buick Roadmaster Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Roadmaster"
+    ]
+  },
+  {
+    "query": "1986 Subaru 3 Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Hatchback",
+      "Sedan"
+    ]
+  },
+  {
+    "query": "1989 Subaru 3 Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Hatchback",
+      "Sedan"
+    ]
+  },
+  {
+    "query": "2010 Subaru Impreza 4-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impreza",
+      "Impreza 5-Door"
+    ]
+  },
+  {
+    "query": "2012 Subaru Impreza 4-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impreza",
+      "Impreza 5-Door"
+    ]
+  },
+  {
+    "query": "2014 Subaru Impreza 4-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impreza",
+      "Impreza 5-Door"
+    ]
+  },
+  {
+    "query": "2010 Subaru Impreza 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impreza",
+      "Impreza 4-Door"
+    ]
+  },
+  {
+    "query": "2014 Subaru Impreza 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impreza",
+      "Impreza 4-Door"
+    ]
+  },
+  {
+    "query": "2021 Subaru Impreza 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impreza",
+      "Impreza 4-Door"
+    ]
+  },
+  {
+    "query": "2014 BMW M4 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M4",
+      "M4 Coupe"
+    ]
+  },
+  {
+    "query": "2021 BMW M4 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M4",
+      "M4 Coupe"
+    ]
+  },
+  {
+    "query": "1972 Alfa Romeo Alfetta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfetta GT",
+      "Alfetta GTV"
+    ]
+  },
+  {
+    "query": "1979 Alfa Romeo Alfetta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfetta GT",
+      "Alfetta GTV"
+    ]
+  },
+  {
+    "query": "1984 Alfa Romeo Alfetta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfetta GT",
+      "Alfetta GTV"
+    ]
+  },
+  {
+    "query": "1974 Alfa Romeo Alfetta GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfetta",
+      "ALFETTA",
+      "Alfetta GTV"
+    ]
+  },
+  {
+    "query": "1979 Alfa Romeo Alfetta GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfetta",
+      "ALFETTA",
+      "Alfetta GTV"
+    ]
+  },
+  {
+    "query": "1976 Alfa Romeo Alfetta GTV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfetta",
+      "ALFETTA",
+      "Alfetta GT",
+      "GTV"
+    ]
+  },
+  {
+    "query": "1982 Alfa Romeo Alfetta GTV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfetta",
+      "ALFETTA",
+      "Alfetta GT",
+      "GTV"
+    ]
+  },
+  {
+    "query": "2004 Alfa Romeo Crosswagon Q4",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "156",
+      "156 SPORTWAGON",
+      "156 Q4"
+    ]
+  },
+  {
+    "query": "2006 Alfa Romeo Crosswagon Q4",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "156",
+      "156 SPORTWAGON",
+      "156 Q4"
+    ]
+  },
+  {
+    "query": "1998 Mitsuoka Ryoga",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NOUERA",
+      "Nouera",
+      "GALUE"
+    ]
+  },
+  {
+    "query": "2004 Mitsuoka Ryoga",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NOUERA",
+      "Nouera",
+      "GALUE"
+    ]
+  },
+  {
+    "query": "2019 Mitsuoka Rock Star",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIMIKO",
+      "Himiko"
+    ]
+  },
+  {
+    "query": "2021 Mitsuoka Rock Star",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HIMIKO",
+      "Himiko"
+    ]
+  },
+  {
+    "query": "1985 Suzuki Every",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CARRY",
+      "EVERY WAGON"
+    ]
+  },
+  {
+    "query": "1990 Suzuki Every",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CARRY",
+      "EVERY WAGON"
+    ]
+  },
+  {
+    "query": "2006 Suzuki Every",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CARRY",
+      "EVERY WAGON"
+    ]
+  },
+  {
+    "query": "2026 Suzuki Every",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CARRY",
+      "EVERY WAGON"
+    ]
+  },
+  {
+    "query": "2020 Suzuki Landy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Solio",
+      "Every"
+    ]
+  },
+  {
+    "query": "2022 Suzuki Landy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Solio",
+      "Every"
+    ]
+  },
+  {
+    "query": "2025 Suzuki Landy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Solio",
+      "Every"
+    ]
+  },
+  {
+    "query": "2026 Suzuki Landy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Solio",
+      "Every"
     ]
   }
 ]
