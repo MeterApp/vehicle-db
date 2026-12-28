@@ -1261,6 +1261,8 @@ test("Bugatti's Bolide and La Voiture Noire and BMW's 2002 Turbo are their own m
   expect(years("BUGATTI", "Bolide")).toEqual([2024, 2025]);
   expect(years("BUGATTI", "La Voiture Noire")).toEqual([2021]);
   expect(years("BMW", "2002 Turbo")).toEqual([1974, 1975]);
+  // BMW Group Classic: built 01/1968 to 10/1975. The later years are registration records.
+  expect(years("BMW", "2002").filter(year => year < 1990)).toEqual([1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975]);
 });
 
 test("BMW's first 6 Series and Z1, Honda's Vamos, Buick's GS and the long Kangoo and G 500 keep to their dated years", () => {
