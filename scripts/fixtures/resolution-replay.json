@@ -43294,5 +43294,651 @@
       "CH26",
       "CH40"
     ]
+  },
+  {
+    "query": "2012 Volkswagen Santana",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LAVIDA",
+      "Santana Vista"
+    ]
+  },
+  {
+    "query": "2016 Volkswagen Santana",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LAVIDA",
+      "Santana Vista"
+    ]
+  },
+  {
+    "query": "2023 Volkswagen Santana",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LAVIDA",
+      "Santana Vista"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen ID. Aura T6",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ID. ERA 5S",
+      "ID. ERA 5X",
+      "ID. ERA 8X",
+      "ID.4",
+      "ID.6"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen ID. ERA 5S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ID. Aura T6",
+      "ID. ERA 5X",
+      "ID. ERA 8X",
+      "ID.4",
+      "ID.6"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen ID. ERA 5X",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ID. Aura T6",
+      "ID. ERA 5S",
+      "ID. ERA 8X",
+      "ID.4",
+      "ID.6"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen ID. ERA 8X",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ID. Aura T6",
+      "ID. ERA 5S",
+      "ID. ERA 5X",
+      "ID.4",
+      "ID.6"
+    ]
+  },
+  {
+    "query": "2025 Skoda Kylaq",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Kushaq"
+    ]
+  },
+  {
+    "query": "2026 Skoda Kylaq",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Kushaq"
+    ]
+  },
+  {
+    "query": "2015 Indian Chief Vintage",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CHIEF",
+      "Chief Classic",
+      "CHIEFTAIN"
+    ]
+  },
+  {
+    "query": "2018 Indian Chief Vintage",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CHIEF",
+      "Chief Classic",
+      "CHIEFTAIN"
+    ]
+  },
+  {
+    "query": "2020 Indian Chief Vintage",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CHIEF",
+      "Chief Classic",
+      "CHIEFTAIN"
+    ]
+  },
+  {
+    "query": "2026 Indian Chief Vintage",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CHIEF",
+      "Chief Classic",
+      "CHIEFTAIN"
+    ]
+  },
+  {
+    "query": "2014 Indian Chief Classic",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CHIEF",
+      "Chief Vintage",
+      "CHIEFTAIN"
+    ]
+  },
+  {
+    "query": "2019 Indian Chief Classic",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CHIEF",
+      "Chief Vintage",
+      "CHIEFTAIN"
+    ]
+  },
+  {
+    "query": "2018 Indian Scout Bobber",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SCOUT"
+    ]
+  },
+  {
+    "query": "2027 Indian Scout Bobber",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SCOUT"
+    ]
+  },
+  {
+    "query": "1987 Sterling Motor Car 825",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "827"
+    ]
+  },
+  {
+    "query": "1988 Sterling Motor Car 825",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "827"
+    ]
+  },
+  {
+    "query": "1988 Sterling Motor Car 827",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "825"
+    ]
+  },
+  {
+    "query": "1991 Sterling Motor Car 827",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "825"
+    ]
+  },
+  {
+    "query": "1992 Vector Aeromotive Corporation W8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M12",
+      "VECTOR"
+    ]
+  },
+  {
+    "query": "1993 Vector Aeromotive Corporation W8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M12",
+      "VECTOR"
+    ]
+  },
+  {
+    "query": "1996 Vector Aeromotive Corporation M12",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "W8",
+      "VECTOR"
+    ]
+  },
+  {
+    "query": "1997 Vector Aeromotive Corporation M12",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "W8",
+      "VECTOR"
+    ]
+  },
+  {
+    "query": "2001 Isuzu Hombre",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RODEO"
+    ]
+  },
+  {
+    "query": "2002 Isuzu Hombre",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RODEO"
+    ]
+  },
+  {
+    "query": "2011 Isuzu NQR",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NRR",
+      "NPR"
+    ]
+  },
+  {
+    "query": "2011 Isuzu NRR",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NQR",
+      "NPR"
+    ]
+  },
+  {
+    "query": "2014 Isuzu NQR",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NRR",
+      "NPR"
+    ]
+  },
+  {
+    "query": "2014 Isuzu NRR",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NQR",
+      "NPR"
+    ]
+  },
+  {
+    "query": "2015 Isuzu NQR",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NRR",
+      "NPR"
+    ]
+  },
+  {
+    "query": "2015 Isuzu NRR",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NQR",
+      "NPR"
+    ]
+  },
+  {
+    "query": "2014 Isuzu NQR/NRR",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NPR"
+    ]
+  },
+  {
+    "query": "2020 Kia Forte GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FORTE",
+      "Forte FE"
+    ]
+  },
+  {
+    "query": "2021 Kia Forte GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FORTE",
+      "Forte FE"
+    ]
+  },
+  {
+    "query": "2022 Kia Forte GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FORTE",
+      "Forte FE"
+    ]
+  },
+  {
+    "query": "2023 Kia Forte GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FORTE",
+      "Forte FE"
+    ]
+  },
+  {
+    "query": "2024 Kia Forte GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FORTE",
+      "Forte FE"
+    ]
+  },
+  {
+    "query": "2023 Kia Sportage X-Pro",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SPORTAGE"
+    ]
+  },
+  {
+    "query": "1995 Holden Astra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Astra Convertible"
+    ]
+  },
+  {
+    "query": "2008 Holden Astra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Astra Convertible"
+    ]
+  },
+  {
+    "query": "2016 Holden Astra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Astra Convertible"
+    ]
+  },
+  {
+    "query": "2003 Holden Astra Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASTRA"
+    ]
+  },
+  {
+    "query": "2009 Holden Astra Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASTRA"
+    ]
+  },
+  {
+    "query": "1995 Holden Vectra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vectra Hatchback"
+    ]
+  },
+  {
+    "query": "2002 Holden Vectra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vectra Hatchback"
+    ]
+  },
+  {
+    "query": "1996 Holden Vectra Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VECTRA"
+    ]
+  },
+  {
+    "query": "2002 Holden Vectra Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VECTRA"
+    ]
+  },
+  {
+    "query": "2007 Holden Vectra Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VECTRA"
+    ]
   }
 ]

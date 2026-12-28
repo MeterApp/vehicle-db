@@ -1124,3 +1124,33 @@ test("Renault's US Alliance family, the UK Focus Estate and i30 Fastback, Yamaha
   expect(years("CHATENET", "CH40", 2)).toEqual(run(2018, 2024));
   expect(years("CHATENET", "CH46", 2)).toEqual(run(2020, 2026));
 });
+
+test("Volkswagen's Chinese Santana and ID. cars, the Kylaq, Indian's Chiefs, Sterling, Vector, late Hombres and NQR/NRR, the Forte GT and New Zealand's Holdens keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, type: r.vehicleTypeId, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+    .filter(r => ["VOLKSWAGEN", "SKODA", "INDIAN", "STERLING MOTOR CAR", "VECTOR AEROMOTIVE CORPORATION", "ISUZU", "KIA", "HOLDEN"].includes(r.make));
+  const years = (make: string, model: string, type: number) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  // The first Santana ended in 2006; the car Shanghai Volkswagen built from 2012 is another one.
+  expect(years("VOLKSWAGEN", "Santana", 2)).toEqual([...run(1981, 2006), ...run(2012, 2023)]);
+  for (const model of ["ID. Aura T6", "ID. ERA 5X", "ID. ERA 8X"]) expect(years("VOLKSWAGEN", model, 7)).toEqual([2026]);
+  expect(years("VOLKSWAGEN", "ID. ERA 5S", 2)).toEqual([2026]);
+  expect(years("SKODA", "Kylaq", 7)).toEqual([2025, 2026]);
+  expect(years("INDIAN", "Chief Vintage", 1)).toEqual([...run(2014, 2020), 2026]);
+  expect(years("INDIAN", "Chief Classic", 1)).toEqual(run(2014, 2019));
+  expect(years("INDIAN", "Scout Bobber", 1)).toEqual(run(2018, 2027));
+  expect(years("STERLING MOTOR CAR", "825", 2)).toEqual([1987, 1988]);
+  expect(years("STERLING MOTOR CAR", "827", 2)).toEqual(run(1988, 1991));
+  expect(years("VECTOR AEROMOTIVE CORPORATION", "W8", 2)).toEqual([1992, 1993]);
+  expect(years("VECTOR AEROMOTIVE CORPORATION", "M12", 2)).toEqual([1996, 1997]);
+  expect(years("ISUZU", "Hombre", 3)).toEqual(run(1996, 2002));
+  expect(years("ISUZU", "NQR", 3)).toEqual(run(1999, 2027));
+  expect(years("ISUZU", "NRR", 3)).toEqual([...run(1991, 1998), ...run(2011, 2027)]);
+  expect(years("ISUZU", "NQR/NRR", 3)).toEqual(run(2005, 2015));
+  expect(years("KIA", "Forte GT", 2)).toEqual(run(2020, 2024));
+  expect(years("KIA", "Sportage X-pro", 7)).toEqual(run(2023, 2027));
+  expect(years("HOLDEN", "Astra", 2)).toEqual([...run(1995, 2010), ...run(2015, 2020)]);
+  expect(years("HOLDEN", "Astra Convertible", 2)).toEqual(run(2003, 2009));
+  expect(years("HOLDEN", "Vectra", 2)).toEqual(run(1995, 2006));
+  expect(years("HOLDEN", "Vectra Hatchback", 2)).toEqual(run(1996, 2007));
+});
