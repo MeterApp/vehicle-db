@@ -50005,5 +50005,561 @@
       "2002",
       "3 Series"
     ]
+  },
+  {
+    "query": "1996 Buick Funeral Coach/Hearse",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Roadmaster",
+      "Roadmaster Wagon"
+    ]
+  },
+  {
+    "query": "1985 Buick Somerset Regal",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal"
+    ]
+  },
+  {
+    "query": "1986 Buick Somerset",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal",
+      "Skylark"
+    ]
+  },
+  {
+    "query": "1987 Buick Somerset",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal",
+      "Skylark"
+    ]
+  },
+  {
+    "query": "1970 Buick GS 455",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GS 455 Convertible",
+      "GS"
+    ]
+  },
+  {
+    "query": "1970 Buick GS 455 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GS 455",
+      "GS"
+    ]
+  },
+  {
+    "query": "1970 Buick GS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GS 455",
+      "GS 455 Convertible"
+    ]
+  },
+  {
+    "query": "2023 Renault Kangoo Van L2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KANGOO VAN",
+      "KANGOO"
+    ]
+  },
+  {
+    "query": "2024 Renault Kangoo Van L2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KANGOO VAN",
+      "KANGOO"
+    ]
+  },
+  {
+    "query": "2025 Renault Kangoo Van L2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KANGOO VAN",
+      "KANGOO"
+    ]
+  },
+  {
+    "query": "2026 Renault Kangoo Van L2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KANGOO VAN",
+      "KANGOO"
+    ]
+  },
+  {
+    "query": "2026 Genesis Electrified GV70",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GV70",
+      "GV70 AWD"
+    ]
+  },
+  {
+    "query": "2027 Genesis Electrified GV70",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GV70",
+      "GV70 AWD"
+    ]
+  },
+  {
+    "query": "2011 Honda N-BOX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "N-ONE",
+      "N-WGN"
+    ]
+  },
+  {
+    "query": "2003 Honda Vamos",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vamos Hobio",
+      "ACTY"
+    ]
+  },
+  {
+    "query": "2004 Honda Vamos",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vamos Hobio",
+      "ACTY"
+    ]
+  },
+  {
+    "query": "2008 Honda Vamos",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vamos Hobio",
+      "ACTY"
+    ]
+  },
+  {
+    "query": "2013 Honda Vamos",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vamos Hobio",
+      "ACTY"
+    ]
+  },
+  {
+    "query": "2018 Honda Vamos",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vamos Hobio",
+      "ACTY"
+    ]
+  },
+  {
+    "query": "2003 Honda Vamos Hobio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vamos",
+      "ACTY"
+    ]
+  },
+  {
+    "query": "2010 Honda Vamos Hobio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vamos",
+      "ACTY"
+    ]
+  },
+  {
+    "query": "2018 Honda Vamos Hobio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vamos",
+      "ACTY"
+    ]
+  },
+  {
+    "query": "1984 BMW M635 CSi",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "635 CSi",
+      "6 Series"
+    ]
+  },
+  {
+    "query": "1989 BMW M635 CSi",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "635 CSi",
+      "6 Series"
+    ]
+  },
+  {
+    "query": "1976 BMW 630 CS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "633 CSi",
+      "6 Series"
+    ]
+  },
+  {
+    "query": "1979 BMW 630 CS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "633 CSi",
+      "6 Series"
+    ]
+  },
+  {
+    "query": "1976 BMW 633 CSi",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "630 CS",
+      "635 CSi"
+    ]
+  },
+  {
+    "query": "1984 BMW 633 CSi",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "630 CS",
+      "635 CSi"
+    ]
+  },
+  {
+    "query": "1979 BMW 628 CSi",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "635 CSi",
+      "M635 CSi"
+    ]
+  },
+  {
+    "query": "1987 BMW 628 CSi",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "635 CSi",
+      "M635 CSi"
+    ]
+  },
+  {
+    "query": "1978 BMW 635 CSi",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M635 CSi",
+      "6 Series"
+    ]
+  },
+  {
+    "query": "1989 BMW 635 CSi",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M635 CSi",
+      "6 Series"
+    ]
+  },
+  {
+    "query": "1976 BMW 6 Series",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M635 CSi",
+      "635 CSi"
+    ]
+  },
+  {
+    "query": "1989 BMW 6 Series",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M635 CSi",
+      "635 CSi"
+    ]
+  },
+  {
+    "query": "1988 BMW Z1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Z3"
+    ]
+  },
+  {
+    "query": "1989 BMW Z1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Z3"
+    ]
+  },
+  {
+    "query": "2011 BMW 523i Touring",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "523I",
+      "523"
+    ]
+  },
+  {
+    "query": "2014 BMW 523i Touring",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "523I",
+      "523"
+    ]
+  },
+  {
+    "query": "2020 BMW 523i Touring",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "523I",
+      "523"
+    ]
+  },
+  {
+    "query": "1998 Mercedes-Benz G500L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G 500",
+      "G CLASS"
+    ]
+  },
+  {
+    "query": "2003 Mercedes-Benz G500L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G 500",
+      "G CLASS"
+    ]
+  },
+  {
+    "query": "2010 Mercedes-Benz G500L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G 500",
+      "G CLASS"
+    ]
+  },
+  {
+    "query": "2004 Mercedes-Benz G500L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G 500",
+      "G CLASS"
+    ]
   }
 ]

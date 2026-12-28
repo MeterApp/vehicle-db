@@ -1262,3 +1262,29 @@ test("Bugatti's Bolide and La Voiture Noire and BMW's 2002 Turbo are their own m
   expect(years("BUGATTI", "La Voiture Noire")).toEqual([2021]);
   expect(years("BMW", "2002 Turbo")).toEqual([1974, 1975]);
 });
+
+test("BMW's first 6 Series and Z1, Honda's Vamos, Buick's GS and the long Kangoo and G 500 keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+    .filter(r => ["BMW", "HONDA", "BUICK", "RENAULT", "GENESIS", "MERCEDES-BENZ"].includes(r.make));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("BMW", "630 CS")).toEqual(run(1976, 1979));
+  expect(years("BMW", "633 CSi")).toEqual(run(1976, 1984));
+  expect(years("BMW", "628 CSi")).toEqual(run(1979, 1987));
+  expect(years("BMW", "635 CSi")).toEqual(run(1978, 1989));
+  expect(years("BMW", "M635 CSi")).toEqual(run(1984, 1989));
+  expect(years("BMW", "6 Series").filter(year => year < 1990)).toEqual(run(1976, 1989));
+  expect(years("BMW", "Z1").filter(year => year < 1992)).toEqual(run(1988, 1991));
+  expect(years("BMW", "523i Touring")).toEqual(run(2010, 2020));
+  expect(years("HONDA", "Vamos")).toEqual(run(1999, 2018));
+  expect(years("HONDA", "Vamos Hobio")).toEqual(run(2003, 2018));
+  expect(years("HONDA", "N-BOX")[0]).toBe(2011);
+  for (const model of ["GS", "GS 455", "GS 455 Convertible"]) expect(years("BUICK", model)).toEqual([1970]);
+  expect(years("BUICK", "Somerset Regal")).toEqual([1985]);
+  expect(years("BUICK", "Somerset")).toEqual([1986, 1987]);
+  expect(years("BUICK", "Funeral Coach/Hearse")).toEqual([1996]);
+  expect(years("RENAULT", "Kangoo Van L2")).toEqual(run(2023, 2026));
+  expect(years("GENESIS", "Electrified GV70")).toEqual(run(2023, 2027));
+  expect(years("MERCEDES-BENZ", "G500L")).toEqual(run(1998, 2010));
+});
