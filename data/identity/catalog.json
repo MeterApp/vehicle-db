@@ -7669,13 +7669,15 @@
       "names": [],
       "parentId": "genesis:electrified-gv70",
       "evidenceIds": [
-        "oem:genesis-electrified-gv70-first"
+        "oem:genesis-electrified-gv70-first",
+        "oem:genesis-electrified-gv70-first-facelift-2026"
       ],
       "years": [
         2022,
         2023,
         2024,
-        2025
+        2025,
+        2026
       ],
       "yearBasis": "catalog-year",
       "markets": [
@@ -7713,6 +7715,27 @@
         "US"
       ],
       "marketBasis": "registers"
+    },
+    {
+      "id": "genesis:electrified-gv70:first:facelift-2026",
+      "kind": "visual",
+      "makeId": 5083,
+      "vehicleTypeId": 7,
+      "name": "Genesis Electrified GV70 first generation 2026 facelift",
+      "names": [],
+      "parentId": "genesis:electrified-gv70:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first",
+        "oem:genesis-electrified-gv70-first-facelift-2026"
+      ],
+      "years": [
+        2026
+      ],
+      "yearBasis": "model-year",
+      "markets": [
+        "US"
+      ]
     },
     {
       "id": "genesis:gv60",
@@ -24922,6 +24945,38 @@
       ]
     },
     {
+      "identityId": "genesis:electrified-gv70",
+      "year": 2026,
+      "makeId": 5083,
+      "modelId": 3023423525,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first-facelift-2026",
+        "fueleconomy-us:genesis-electrified-gv70-2026-2027"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-gv70:first",
+      "year": 2026,
+      "makeId": 5083,
+      "modelId": 3023423525,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first-facelift-2026",
+        "fueleconomy-us:genesis-electrified-gv70-2026-2027"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-gv70",
+      "year": 2027,
+      "makeId": 5083,
+      "modelId": 3023423525,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "fueleconomy-us:genesis-electrified-gv70-2026-2027"
+      ]
+    },
+    {
       "identityId": "genesis:gv60",
       "year": 2022,
       "makeId": 5083,
@@ -41885,6 +41940,13 @@
       "url": "https://web.archive.org/web/20250117143523/https://www.immotors.com/website/ls6_detail",
       "retrievedAt": "2026-12-27",
       "note": "IM Motors' own site writes the brand as IM (IM LS6, IM L6, IM LS7, IM L7) and calls the company IM. One make under a short and a long name; not a model of MG, which sells IM5 and IM6 abroad. No generation or visual equivalence asserted."
+    },
+    {
+      "id": "fueleconomy-us:genesis-electrified-gv70-2026-2027",
+      "sourceId": "fueleconomy-us",
+      "url": "https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+      "retrievedAt": "2026-12-28",
+      "note": "The EPA fuel economy file lists the Genesis Electrified GV70 AWD as a 2026 model (records 49656 and 49657) and a 2027 model (record 50634)."
     }
   ],
   "homologation": [],
