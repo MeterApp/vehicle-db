@@ -1288,3 +1288,12 @@ test("BMW's first 6 Series and Z1, Honda's Vamos, Buick's GS and the long Kangoo
   expect(years("GENESIS", "Electrified GV70")).toEqual(run(2023, 2027));
   expect(years("MERCEDES-BENZ", "G500L")).toEqual(run(1998, 2010));
 });
+
+test("Subaru's Impreza Sports Wagon is its own model for 1992-2007, never the Impreza saloon or the later 5-door hatchback", () => {
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(getAvailableYears().filter(year => getModels({ year }).some(m => m.makeId === 523 && m.modelName === "Impreza Sports Wagon")).sort((a, b) => a - b)).toEqual(run(1992, 2007));
+  for (const year of [1996, 2003, 2007]) {
+    expect(searchVehicles(`${year} Subaru Impreza Sports Wagon`, { fuzzy: false }).find(r => r.kind === "model")).toMatchObject({ makeId: 523, matchKind: "exact", modelName: "Impreza Sports Wagon" });
+    expect(searchVehicles(`${year} Subaru Impreza`, { fuzzy: false }).find(r => r.kind === "model")?.modelName.toUpperCase()).toBe("IMPREZA");
+  }
+});
