@@ -1154,3 +1154,36 @@ test("Volkswagen's Chinese Santana and ID. cars, the Kylaq, Indian's Chiefs, Ste
   expect(years("HOLDEN", "Vectra", 2)).toEqual(run(1995, 2006));
   expect(years("HOLDEN", "Vectra Hatchback", 2)).toEqual(run(1996, 2007));
 });
+
+test("Suzuki's US soft-tops and hardtop, the Chinese TANK 300, Indonesia's Livina, Volkswagen's Cross models, Fendt's Vario tractors, Korea's first Mohave and Turkey's first Symbol keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, type: r.vehicleTypeId, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+    .filter(r => ["SUZUKI", "GWM", "NISSAN", "VOLKSWAGEN", "FENDT", "KIA", "RENAULT"].includes(r.make));
+  const years = (make: string, model: string, type: number) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("SUZUKI", "Samurai Convertible", 7)).toEqual(run(1986, 1994));
+  expect(years("SUZUKI", "Samurai Hardtop", 7)).toEqual(run(1987, 1991));
+  expect(years("SUZUKI", "Sidekick Convertible", 7)).toEqual(run(1989, 1993));
+  expect(years("GWM", "TANK 300", 7)).toEqual(run(2021, 2026));
+  // Brazil's Livina ended in 2014; the car Nissan Indonesia sold from 2019 is another one.
+  expect(years("NISSAN", "Livina", 7)).toEqual([...run(2009, 2014), ...run(2019, 2022)]);
+  expect(years("VOLKSWAGEN", "CrossPolo", 2)).toEqual(run(2006, 2018));
+  expect(years("VOLKSWAGEN", "CrossTouran", 2)).toEqual(run(2007, 2014));
+  expect(years("VOLKSWAGEN", "CrossGolf", 2)).toEqual([2008]);
+  const fendt: Record<string, number[]> = {
+    "207": run(2010, 2019), "208": run(2010, 2026), "209": run(2010, 2026), "210": run(2010, 2026), "211": run(2010, 2026),
+    "309": run(2006, 2016), "310": run(2003, 2020), "311": run(2006, 2026), "312": run(2006, 2026), "313": run(2012, 2026),
+    "314": run(2020, 2026), "409": run(2000, 2007), "410": run(2000, 2007), "411": run(2000, 2013), "412": run(2001, 2014),
+    "413": run(2007, 2013), "414": run(2007, 2010), "415": run(2007, 2014), "512": run(2013, 2023), "513": run(2013, 2024),
+    "514": run(2013, 2026), "516": run(2012, 2026), "616": run(2025, 2026), "618": run(2025, 2026), "620": run(2024, 2026),
+    "711": run(2000, 2007), "712": run(1999, 2012), "714": run(1999, 2019), "716": run(1999, 2024), "718": run(2007, 2026),
+    "720": run(2011, 2026), "722": run(2011, 2025), "724": run(2011, 2026), "726": run(2024, 2026), "728": run(2023, 2026),
+    "815": run(2003, 2007), "818": run(2002, 2011), "820": run(2006, 2012), "822": run(2011, 2013), "824": run(2010, 2019),
+    "826": run(2010, 2023), "828": run(2010, 2023), "832": run(2025, 2026), "916": run(1998, 2006), "920": run(2005, 2007),
+    "922": run(2007, 2009), "924": run(1999, 2010), "926": run(1996, 2006), "927": run(2007, 2015), "930": run(2003, 2025),
+    "933": run(2013, 2015), "936": run(2007, 2026), "939": run(2011, 2023), "942": run(2019, 2026), "1050": run(2016, 2019),
+  };
+  for (const [number, dated] of Object.entries(fendt)) expect(years("FENDT", `${number} Vario`, 10002)).toEqual(dated);
+  expect(years("KIA", "Mohave", 7)).toEqual(run(2008, 2023));
+  expect(years("RENAULT", "Symbol", 2)).toEqual(run(1999, 2021));
+});
