@@ -235,7 +235,7 @@ test("dated German Superb Combi and Fabia Combi observations fill estate years w
 test("dated UK Toyota Touring Sports observations fill estate years without replacing the parents", () => {
   const cases: Array<[string, string, number[]]> = [
     ["Auris Touring Sports", "AURIS TOURING SPORTS", [2013, 2014, 2015, 2016, 2017, 2018]],
-    ["Avensis Touring Sports", "AVENSIS TOURING SPORTS", [2015, 2016]],
+    ["Avensis Touring Sports", "AVENSIS TOURING SPORTS", [2015, 2016, 2017, 2018]],
     ["Corolla Touring Sports", "COROLLA TOURING SPORTS", [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]],
   ];
   for (const [model, name, years] of cases) {
@@ -246,10 +246,9 @@ test("dated UK Toyota Touring Sports observations fill estate years without repl
       expect(hit?.years).toContain(year);
     }
   }
-  // The UK Avensis estate was sold as the Tourer until the 2015 facelift, and no dated
-  // 2017 or 2018 UK release names the Avensis Touring Sports: those years stay unclaimed.
+  // Toyota GB sold the Avensis estate as the Tourer until the 2015 facelift. The car left sale in 2018.
   const avensis = searchVehicles("2015 Toyota Avensis Touring Sports", { fuzzy: false, sourceId: "manufacturer-reviewed-catalog" }).find(r => r.kind === "model");
-  for (const year of [2012, 2013, 2014, 2017, 2018]) expect(avensis?.years ?? []).not.toContain(year);
+  for (const year of [2012, 2013, 2014, 2019]) expect(avensis?.years ?? []).not.toContain(year);
   const auris = searchVehicles("2015 Toyota Auris Touring Sports", { fuzzy: false, sourceId: "manufacturer-reviewed-catalog" }).find(r => r.kind === "model");
   expect(auris?.years ?? []).not.toContain(2012);
   for (const [query, name] of [["2015 Toyota Auris", "AURIS"], ["2015 Toyota Avensis", "AVENSIS"], ["2020 Toyota Corolla", "COROLLA"]]) {
@@ -1297,5 +1296,17 @@ test("Subaru's Impreza Sports Wagon is its own model for 1992-2007, never the Im
   for (const year of [1996, 2003, 2007]) {
     expect(searchVehicles(`${year} Subaru Impreza Sports Wagon`, { fuzzy: false }).find(r => r.kind === "model")).toMatchObject({ makeId: 523, matchKind: "exact", modelName: "Impreza Sports Wagon" });
     expect(searchVehicles(`${year} Subaru Impreza`, { fuzzy: false }).find(r => r.kind === "model")?.modelName.toUpperCase()).toBe("IMPREZA");
+  }
+});
+
+test("the Toyota Avensis estate runs 1998-2018 under the names it was sold by, never the saloon", () => {
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  const cases: Array<[string, number, number]> = [["Avensis Estate", 1998, 2002], ["Avensis Tourer", 2003, 2014], ["Avensis Touring Sports", 2015, 2018]];
+  for (const [name, from, to] of cases) {
+    expect(getAvailableYears().filter(year => getModels({ year }).some(m => m.makeId === 448 && m.modelName.toLowerCase() === name.toLowerCase())).sort((a, b) => a - b)).toEqual(run(from, to));
+    for (const year of [from, to]) {
+      expect(searchVehicles(`${year} Toyota ${name}`, { fuzzy: false }).find(r => r.kind === "model")?.modelName.toLowerCase()).toBe(name.toLowerCase());
+      expect(searchVehicles(`${year} Toyota Avensis`, { fuzzy: false }).find(r => r.kind === "model")?.modelName.toUpperCase()).toBe("AVENSIS");
+    }
   }
 });
