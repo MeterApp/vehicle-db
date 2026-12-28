@@ -22,6 +22,7 @@ Everything else belongs to the consumer and never enters this repository:
 
 Do not add these, even in good faith:
 
+- towed trailers and caravans (travel trailers, fifth wheels); a motorhome is a vehicle and belongs here;
 - a trim catalog;
 - an option or wheel catalog;
 - factory colours;

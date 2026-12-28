@@ -1254,3 +1254,11 @@ test("Jaguar's UK X-Type Estate is its own model in the years Jaguar UK offered 
     expect(searchVehicles(`${year} Jaguar X-Type`, { fuzzy: false }).find(r => r.kind === "model")?.modelName.toUpperCase()).toMatch(/^X[ -]TYPE$/);
   }
 });
+
+test("Bugatti's Bolide and La Voiture Noire and BMW's 2002 Turbo are their own models in the years a source dates", () => {
+  const years = (make: string, model: string) => getAvailableYears().filter(year =>
+    getModels({ year }).some(m => m.makeName === make && m.modelName === model)).sort((a, b) => a - b);
+  expect(years("BUGATTI", "Bolide")).toEqual([2024, 2025]);
+  expect(years("BUGATTI", "La Voiture Noire")).toEqual([2021]);
+  expect(years("BMW", "2002 Turbo")).toEqual([1974, 1975]);
+});

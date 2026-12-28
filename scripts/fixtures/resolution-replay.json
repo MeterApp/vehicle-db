@@ -49901,5 +49901,109 @@
       "X TYPE",
       "X-TYPE"
     ]
+  },
+  {
+    "query": "2024 Bugatti Bolide",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chiron",
+      "Divo"
+    ]
+  },
+  {
+    "query": "2025 Bugatti Bolide",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chiron",
+      "Mistral"
+    ]
+  },
+  {
+    "query": "2022 Bugatti Bolide",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Chiron",
+      "Centodieci"
+    ]
+  },
+  {
+    "query": "2021 Bugatti La Voiture Noire",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chiron",
+      "Divo"
+    ]
+  },
+  {
+    "query": "2019 Bugatti La Voiture Noire",
+    "cohort": "synthetic",
+    "options": {
+      "market": "FR",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Chiron",
+      "Divo"
+    ]
+  },
+  {
+    "query": "1974 BMW 2002 Turbo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2002",
+      "3 Series"
+    ]
+  },
+  {
+    "query": "1975 BMW 2002 Turbo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2002",
+      "3 Series"
+    ]
+  },
+  {
+    "query": "1976 BMW 2002 Turbo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "2002",
+      "3 Series"
+    ]
   }
 ]
