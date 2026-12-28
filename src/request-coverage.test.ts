@@ -1219,3 +1219,29 @@ test("Romania's AROs, the Navigator L, Buick's wagons and GNX, Subaru's 3 Door a
   expect(years("SUZUKI", "Every")).toEqual(run(1985, 2026));
   expect(years("SUZUKI", "Landy").filter(year => year >= 2007)).toEqual(run(2007, 2026));
 });
+
+test("Volkswagen's Chinese line-up, Ski-Doo's snowmobiles, Chile's Evoltis, Daihatsu's Wake and Sonica and Alfa Romeo's 1970s and 1980s cars keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+    .filter(r => ["VOLKSWAGEN", "SKI-DOO", "SUBARU", "DAIHATSU", "ALFA ROMEO"].includes(r.make));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("VOLKSWAGEN", "ID. UNYX")).toEqual([2024]);
+  expect(years("VOLKSWAGEN", "ID. UNYX 06")).toEqual(run(2025, 2026));
+  for (const model of ["ID. UNYX 07", "ID. UNYX 08", "ID. UNYX 09", "ID. ERA 9X"]) expect(years("VOLKSWAGEN", model)).toEqual([2026]);
+  expect(years("VOLKSWAGEN", "Talagon")).toEqual(run(2021, 2026));
+  for (const model of ["MXZ", "MXZ Neo", "Renegade", "Summit", "Skandic"]) expect(years("SKI-DOO", model)).toEqual(run(2024, 2027));
+  // BRP lists the electric sleds for 2026 only.
+  for (const model of ["Expedition Electric", "Grand Touring Electric"]) expect(years("SKI-DOO", model)).toEqual([2026]);
+  expect(years("SUBARU", "Evoltis")).toEqual(run(2021, 2027));
+  expect(years("DAIHATSU", "Wake").filter(year => year <= 2022)).toEqual(run(2014, 2022));
+  expect(years("DAIHATSU", "Sonica")).toEqual(run(2006, 2009));
+  expect(years("ALFA ROMEO", "6")).toEqual(run(1979, 1986));
+  expect(years("ALFA ROMEO", "Alfasud Giardinetta")).toEqual(run(1976, 1981));
+  expect(years("ALFA ROMEO", "33 Giardinetta")).toEqual(run(1984, 1988));
+  expect(years("ALFA ROMEO", "33 Sport Wagon")).toEqual(run(1988, 1994));
+  expect(years("ALFA ROMEO", "Arna")).toEqual(run(1983, 1987));
+  expect(years("ALFA ROMEO", "GT V6 2.5")).toEqual(run(1984, 1985));
+  expect(years("ALFA ROMEO", "Spider Veloce 2000")).toEqual(run(1984, 1985));
+  expect(years("ALFA ROMEO", "Spider").filter(year => year < 1990)).toEqual(run(1966, 1989));
+});

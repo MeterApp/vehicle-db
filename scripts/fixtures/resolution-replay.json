@@ -48698,5 +48698,1124 @@
       "Solio",
       "Every"
     ]
+  },
+  {
+    "query": "2025 Volkswagen ID. UNYX 06",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ID. UNYX 07",
+      "ID. UNYX 08"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen ID. UNYX 06",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ID. UNYX 07",
+      "ID. UNYX 08"
+    ]
+  },
+  {
+    "query": "2024 Volkswagen ID. UNYX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ID. UNYX 06"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen ID. UNYX 07",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ID. UNYX 09",
+      "ID.7"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen ID. UNYX 08",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ID. UNYX 06"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen ID. UNYX 09",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ID. UNYX 07"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen ID. ERA 9X",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ID. ERA 8X",
+      "ID. ERA 5X"
+    ]
+  },
+  {
+    "query": "2021 Volkswagen Talagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tavendor",
+      "Teramont"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Talagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tavendor",
+      "Teramont"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Tiguan L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tiguan",
+      "Tiguan L Pro"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Tiguan L Pro",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tiguan",
+      "Tiguan L"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Tiguan X",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tiguan",
+      "Tiguan L"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Tayron L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TAYRON",
+      "Tayron X"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Tayron X",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TAYRON",
+      "Tayron L"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Lamando L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CC"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Passat Pro",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PASSAT"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Sagitar L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sagitar",
+      "Sagitar S"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen Sagitar S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sagitar",
+      "Sagitar L"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen CC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CC Shooting Brake"
+    ]
+  },
+  {
+    "query": "2026 Volkswagen CC Shooting Brake",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CC"
+    ]
+  },
+  {
+    "query": "2024 Ski-Doo MXZ",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MXZ Neo",
+      "Renegade"
+    ]
+  },
+  {
+    "query": "2027 Ski-Doo MXZ",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MXZ Neo",
+      "Renegade"
+    ]
+  },
+  {
+    "query": "2024 Ski-Doo MXZ Neo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MXZ"
+    ]
+  },
+  {
+    "query": "2027 Ski-Doo MXZ Neo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MXZ"
+    ]
+  },
+  {
+    "query": "2024 Ski-Doo Renegade",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MXZ"
+    ]
+  },
+  {
+    "query": "2027 Ski-Doo Renegade",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MXZ"
+    ]
+  },
+  {
+    "query": "2024 Ski-Doo Grand Touring",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Touring Electric"
+    ]
+  },
+  {
+    "query": "2027 Ski-Doo Grand Touring",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Touring Electric"
+    ]
+  },
+  {
+    "query": "2024 Ski-Doo Backcountry",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Renegade"
+    ]
+  },
+  {
+    "query": "2027 Ski-Doo Backcountry",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Renegade"
+    ]
+  },
+  {
+    "query": "2024 Ski-Doo Expedition",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Expedition Electric"
+    ]
+  },
+  {
+    "query": "2027 Ski-Doo Expedition",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Expedition Electric"
+    ]
+  },
+  {
+    "query": "2024 Ski-Doo Summit",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Summit Neo"
+    ]
+  },
+  {
+    "query": "2027 Ski-Doo Summit",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Summit Neo"
+    ]
+  },
+  {
+    "query": "2024 Ski-Doo Summit Neo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Summit"
+    ]
+  },
+  {
+    "query": "2027 Ski-Doo Summit Neo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Summit"
+    ]
+  },
+  {
+    "query": "2024 Ski-Doo Freeride",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Summit"
+    ]
+  },
+  {
+    "query": "2027 Ski-Doo Freeride",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Summit"
+    ]
+  },
+  {
+    "query": "2024 Ski-Doo Skandic",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tundra"
+    ]
+  },
+  {
+    "query": "2027 Ski-Doo Skandic",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tundra"
+    ]
+  },
+  {
+    "query": "2024 Ski-Doo Tundra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skandic"
+    ]
+  },
+  {
+    "query": "2027 Ski-Doo Tundra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skandic"
+    ]
+  },
+  {
+    "query": "2026 Ski-Doo Expedition Electric",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Expedition"
+    ]
+  },
+  {
+    "query": "2026 Ski-Doo Grand Touring Electric",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Touring"
+    ]
+  },
+  {
+    "query": "2021 Subaru Evoltis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forester",
+      "Outback",
+      "Ascent"
+    ]
+  },
+  {
+    "query": "2027 Subaru Evoltis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forester",
+      "Outback",
+      "Ascent"
+    ]
+  },
+  {
+    "query": "2014 Daihatsu Wake",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TANTO",
+      "MOVE"
+    ]
+  },
+  {
+    "query": "2022 Daihatsu Wake",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TANTO",
+      "MOVE"
+    ]
+  },
+  {
+    "query": "2006 Daihatsu Sonica",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "MIRA"
+    ]
+  },
+  {
+    "query": "2009 Daihatsu Sonica",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVE",
+      "MIRA"
+    ]
+  },
+  {
+    "query": "1979 Alfa Romeo 6",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "90",
+      "GTV6",
+      "164"
+    ]
+  },
+  {
+    "query": "1986 Alfa Romeo 6",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "90",
+      "GTV6",
+      "164"
+    ]
+  },
+  {
+    "query": "1972 Alfa Romeo Alfasud",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfasud Giardinetta",
+      "Alfasud Sprint"
+    ]
+  },
+  {
+    "query": "1984 Alfa Romeo Alfasud",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfasud Giardinetta",
+      "Alfasud Sprint"
+    ]
+  },
+  {
+    "query": "1976 Alfa Romeo Alfasud Giardinetta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfasud"
+    ]
+  },
+  {
+    "query": "1981 Alfa Romeo Alfasud Giardinetta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfasud"
+    ]
+  },
+  {
+    "query": "1978 Alfa Romeo Alfasud Sprint",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfasud",
+      "Sprint"
+    ]
+  },
+  {
+    "query": "1984 Alfa Romeo Alfasud Sprint",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfasud",
+      "Sprint"
+    ]
+  },
+  {
+    "query": "1983 Alfa Romeo Sprint",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfasud Sprint"
+    ]
+  },
+  {
+    "query": "1989 Alfa Romeo Sprint",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfasud Sprint"
+    ]
+  },
+  {
+    "query": "1983 Alfa Romeo 33",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "33 Giardinetta",
+      "33 Sport Wagon"
+    ]
+  },
+  {
+    "query": "1989 Alfa Romeo 33",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "33 Giardinetta",
+      "33 Sport Wagon"
+    ]
+  },
+  {
+    "query": "1988 Alfa Romeo 33 Sport Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "33"
+    ]
+  },
+  {
+    "query": "1994 Alfa Romeo 33 Sport Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "33"
+    ]
+  },
+  {
+    "query": "1985 Alfa Romeo 75",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "90"
+    ]
+  },
+  {
+    "query": "1989 Alfa Romeo 75",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "90"
+    ]
+  },
+  {
+    "query": "1984 Alfa Romeo 90",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "75"
+    ]
+  },
+  {
+    "query": "1988 Alfa Romeo 90",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "75"
+    ]
+  },
+  {
+    "query": "1988 Alfa Romeo 164",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "166"
+    ]
+  },
+  {
+    "query": "1989 Alfa Romeo 164",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "166"
+    ]
+  },
+  {
+    "query": "1978 Alfa Romeo Giulietta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfetta"
+    ]
+  },
+  {
+    "query": "1986 Alfa Romeo Giulietta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfetta"
+    ]
+  },
+  {
+    "query": "1981 Alfa Romeo GTV6",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfetta GTV"
+    ]
+  },
+  {
+    "query": "1987 Alfa Romeo GTV6",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfetta GTV"
+    ]
+  },
+  {
+    "query": "1966 Alfa Romeo Spider",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GTV6"
+    ]
+  },
+  {
+    "query": "1985 Alfa Romeo Spider",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GTV6"
+    ]
+  },
+  {
+    "query": "1984 Alfa Romeo 33 Giardinetta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "33",
+      "Alfasud Giardinetta"
+    ]
+  },
+  {
+    "query": "1988 Alfa Romeo 33 Giardinetta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "33",
+      "Alfasud Giardinetta"
+    ]
+  },
+  {
+    "query": "1983 Alfa Romeo Arna",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "33",
+      "Alfasud"
+    ]
+  },
+  {
+    "query": "1987 Alfa Romeo Arna",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "33",
+      "Alfasud"
+    ]
+  },
+  {
+    "query": "1984 Alfa Romeo GT V6 2.5",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfetta GTV",
+      "GTV6"
+    ]
+  },
+  {
+    "query": "1985 Alfa Romeo GT V6 2.5",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Alfetta GTV",
+      "GTV6"
+    ]
+  },
+  {
+    "query": "1986 Alfa Romeo GTV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GTV6"
+    ]
+  },
+  {
+    "query": "1987 Alfa Romeo GTV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GTV6"
+    ]
+  },
+  {
+    "query": "1984 Alfa Romeo Spider Veloce 2000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Spider"
+    ]
+  },
+  {
+    "query": "1985 Alfa Romeo Spider Veloce 2000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Spider"
+    ]
+  },
+  {
+    "query": "1986 Alfa Romeo Spider",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GTV6"
+    ]
+  },
+  {
+    "query": "1989 Alfa Romeo Spider",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GTV6"
+    ]
+  },
+  {
+    "query": "1987 Alfa Romeo Milano",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "75"
+    ]
+  },
+  {
+    "query": "1989 Alfa Romeo Milano",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "75"
+    ]
   }
 ]
