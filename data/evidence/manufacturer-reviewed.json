@@ -100090,6 +100090,72 @@
       "yearBasis": "model-year",
       "url": "https://web.archive.org/web/20251130234524id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
       "note": "EPA's FuelEconomy.gov data (archived 2025-11-30) lists Alfa Romeo 'Milano' for model year 1989 (record 5305, 5306, 5307). The sedan sold elsewhere as the 75; not the 164 or the 2024 Milano crossover. Model year 1989, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."
+    },
+    {
+      "year": 2004,
+      "makeId": 442,
+      "make": "JAGUAR",
+      "model": "X-Type Estate",
+      "vehicleTypeId": 2,
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20041027041931/http://www.jaguar.com/uk/en/vehicles/x-type/overview/introduction.htm",
+      "note": "Jaguar UK's X-TYPE model page (Internet Archive capture 2004-10-27) offers the X-TYPE as a saloon or an estate car. The Jaguar Daimler Heritage Trust's press release catalogue (https://www.jaguarheritage.com/jdht/uploads/Press-Release-Collection-20191219-V.6.pdf) lists the X-TYPE Estate price announcement of 16 February 2004. The estate body; not the saloon. Calendar catalog year 2004, United Kingdom; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."
+    },
+    {
+      "year": 2005,
+      "makeId": 442,
+      "make": "JAGUAR",
+      "model": "X-Type Estate",
+      "vehicleTypeId": 2,
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20050708012825/http://www.jaguar.com/uk/en/vehicles/x-type/overview/introduction.htm",
+      "note": "Jaguar UK's X-TYPE model page (Internet Archive capture 2005-07-08) offers the X-TYPE Saloon and Estate with petrol and diesel engines. The estate body; not the saloon. Calendar catalog year 2005, United Kingdom; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."
+    },
+    {
+      "year": 2006,
+      "makeId": 442,
+      "make": "JAGUAR",
+      "model": "X-Type Estate",
+      "vehicleTypeId": 2,
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20060715115206/http://www.jaguar.com/uk/en/vehicles/x-type/overview/introduction.htm",
+      "note": "Jaguar UK's X-TYPE model page (Internet Archive capture 2006-07-15) shows the X-TYPE Saloon and the X-TYPE Estate and offers both bodies. The estate body; not the saloon. Calendar catalog year 2006, United Kingdom; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."
+    },
+    {
+      "year": 2007,
+      "makeId": 442,
+      "make": "JAGUAR",
+      "model": "X-Type Estate",
+      "vehicleTypeId": 2,
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20070830191724/http://www.jaguar.com/uk/en/x-type/highlights/highlights/introduction.htm",
+      "note": "Jaguar UK's X-TYPE model page (Internet Archive capture 2007-08-30) offers the X-TYPE as a saloon or an estate. The estate body; not the saloon. Calendar catalog year 2007, United Kingdom; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."
+    },
+    {
+      "year": 2008,
+      "makeId": 442,
+      "make": "JAGUAR",
+      "model": "X-Type Estate",
+      "vehicleTypeId": 2,
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20080901183146/http://www.jaguar.com/uk/en/x-type/highlights/highlights/introduction.htm",
+      "note": "Jaguar UK's X-TYPE model page (Internet Archive capture 2008-09-01) offers the redesigned X-TYPE range as saloons and estates. The estate body; not the saloon. Calendar catalog year 2008, United Kingdom; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."
+    },
+    {
+      "year": 2009,
+      "makeId": 442,
+      "make": "JAGUAR",
+      "model": "X-Type Estate",
+      "vehicleTypeId": 2,
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "url": "https://web.archive.org/web/20090317100339/http://www.jaguar.com/uk/en/x-type/highlights/highlights/introduction.htm",
+      "note": "Jaguar UK's X-TYPE model page (Internet Archive capture 2009-03-17) offers the X-TYPE range as saloons and estates. The estate body; not the saloon. Calendar catalog year 2009, United Kingdom; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."
     }
   ],
   "catalogYearMetadata": {
