@@ -1187,3 +1187,35 @@ test("Suzuki's US soft-tops and hardtop, the Chinese TANK 300, Indonesia's Livin
   expect(years("KIA", "Mohave", 7)).toEqual(run(2008, 2023));
   expect(years("RENAULT", "Symbol", 2)).toEqual(run(1999, 2021));
 });
+
+test("Romania's AROs, the Navigator L, Buick's wagons and GNX, Subaru's 3 Door and Impreza bodies, Alfa Romeo's Alfettas and Crosswagon, Mitsuoka's Ryoga and Rock Star, and Suzuki's Every and Landy keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+    .filter(r => ["ARO", "LINCOLN", "BUICK", "SUBARU", "BMW", "ALFA ROMEO", "MITSUOKA", "SUZUKI"].includes(r.make));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("ARO", "IMS 57")).toEqual(run(1957, 1958));
+  expect(years("ARO", "M59")).toEqual(run(1959, 1963));
+  expect(years("ARO", "M461")).toEqual(run(1964, 1971));
+  expect(years("ARO", "24")).toEqual(run(1972, 2003));
+  expect(years("ARO", "10")).toEqual(run(1980, 2003));
+  expect(years("LINCOLN", "Navigator L")).toEqual(run(2007, 2027));
+  expect(years("BUICK", "GNX")).toEqual([1987]);
+  expect(years("BUICK", "Century Wagon")).toEqual(run(1984, 1996));
+  expect(years("BUICK", "Skyhawk Wagon")).toEqual(run(1984, 1989));
+  expect(years("BUICK", "Roadmaster Wagon")).toEqual(run(1991, 1996));
+  expect(years("SUBARU", "3 Door")).toEqual(run(1986, 1989));
+  expect(years("SUBARU", "Impreza 4-Door")).toEqual(run(2010, 2023));
+  expect(years("SUBARU", "Impreza 5-Door")).toEqual(run(2010, 2023));
+  expect(years("BMW", "M4 Convertible")).toEqual(run(2014, 2027));
+  // 1991 and 2022 are registration years older releases published.
+  expect(years("ALFA ROMEO", "Alfetta")).toEqual([...run(1972, 1984), 1991, 2022]);
+  expect(years("ALFA ROMEO", "Alfetta GT")).toEqual(run(1974, 1979));
+  expect(years("ALFA ROMEO", "Alfetta GTV")).toEqual(run(1976, 1982));
+  expect(years("ALFA ROMEO", "Crosswagon Q4")).toEqual(run(2004, 2006));
+  expect(years("MITSUOKA", "Ryoga")).toEqual(run(1998, 2004));
+  // Mitsuoka built all 200 Rock Stars by 2021; 2023 is a Malaysian registration year.
+  expect(years("MITSUOKA", "Rock Star")).toEqual([...run(2019, 2021), 2023]);
+  expect(years("SUZUKI", "Every")).toEqual(run(1985, 2026));
+  expect(years("SUZUKI", "Landy").filter(year => year >= 2007)).toEqual(run(2007, 2026));
+});

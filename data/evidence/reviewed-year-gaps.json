@@ -367,6 +367,15 @@
       ],
       "reason": "GM filed its 1997 medium-duty conventional trucks as the C Series: service bulletin 667302 (April 1997, NHTSA communication 52342) covers the TopKick through 1996 and the GMC C Series for 1997. The name is back in GM's 1998 recall filings in Canada.",
       "url": "https://api.nhtsa.gov/safetyIssues/byNhtsaId?filter=issueType&filterValue=manufacturerCommunications&nhtsaId=52342"
+    },
+    {
+      "make": "MITSUOKA",
+      "model": "Rock Star",
+      "years": [
+        2022
+      ],
+      "reason": "Mitsuoka built its 200 Rock Stars in 2019, 2020 and 2021. The 2023 row is a Malaysian registration year, and no source dates a car to 2022.",
+      "url": "https://web.archive.org/web/20210820065848/https://www.mitsuoka-motor.com/lineup/rock-star/"
     }
   ]
 }
