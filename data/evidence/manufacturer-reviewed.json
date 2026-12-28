@@ -100156,6 +100156,61 @@
       "yearBasis": "catalog-year",
       "url": "https://web.archive.org/web/20090317100339/http://www.jaguar.com/uk/en/x-type/highlights/highlights/introduction.htm",
       "note": "Jaguar UK's X-TYPE model page (Internet Archive capture 2009-03-17) offers the X-TYPE range as saloons and estates. The estate body; not the saloon. Calendar catalog year 2009, United Kingdom; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."
+    },
+    {
+      "year": 2024,
+      "makeId": 454,
+      "make": "BUGATTI",
+      "model": "Bolide",
+      "vehicleTypeId": 2,
+      "market": "FR",
+      "yearBasis": "catalog-year",
+      "url": "https://newsroom.bugatti.com/press-releases/redefining-the-performance-experience-with-the-bugatti-bolide-1",
+      "note": "Bugatti's release of 2024-04-11 presents the production Bolide and expects the first customer car to be delivered within a few months. The track-only car with its own body; not the Chiron. Calendar catalog year 2024, France; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."
+    },
+    {
+      "year": 2025,
+      "makeId": 454,
+      "make": "BUGATTI",
+      "model": "Bolide",
+      "vehicleTypeId": 2,
+      "market": "FR",
+      "yearBasis": "catalog-year",
+      "url": "https://newsroom.bugatti.com/press-releases/the-final-bolide-a-vision-becomes-legacy",
+      "note": "Bugatti's release of 2025-11-27 presents the final Bolide and dates the first track days with clients to 2025. The track-only car with its own body; not the Chiron. Calendar catalog year 2025, France; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."
+    },
+    {
+      "year": 2021,
+      "makeId": 454,
+      "make": "BUGATTI",
+      "model": "La Voiture Noire",
+      "vehicleTypeId": 2,
+      "market": "FR",
+      "yearBasis": "catalog-year",
+      "url": "https://newsroom.bugatti.com/press-releases/tour-dhorizon-de-lannee-2021-bugattis-record-breaking-year",
+      "note": "Bugatti's review of 2021, released 2022-01-12, lists the one-off La Voiture Noire among the cars delivered to customers in 2021. One coachbuilt car with its own body; not the Chiron or the Divo. Calendar catalog year 2021, France; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."
+    },
+    {
+      "year": 1974,
+      "makeId": 452,
+      "make": "BMW",
+      "model": "2002 Turbo",
+      "vehicleTypeId": 2,
+      "market": "NL",
+      "yearBasis": "catalog-year",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=handelsbenaming%2Cinrichting%2Cdate_extract_y(datum_eerste_toelating_dt)%20as%20y%2Ccount(*)%20as%20n&%24where=merk%3D'BMW'%20AND%20handelsbenaming%20like%20'%252002%25'%20AND%20handelsbenaming%20like%20'%25TUR%25'&%24group=handelsbenaming%2Cinrichting%2Cy&%24order=y",
+      "note": "The Dutch vehicle register (RDW open data, CC0) holds 18 BMW with a 2002 TURBO trade name first admitted in 1974. Year of first admission. The two-door saloon with wider wings and a deep front air dam; not the 2002, 2002 tii or 2002 Cabriolet. Calendar catalog year 1974, Netherlands; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."
+    },
+    {
+      "year": 1975,
+      "makeId": 452,
+      "make": "BMW",
+      "model": "2002 Turbo",
+      "vehicleTypeId": 2,
+      "market": "NL",
+      "yearBasis": "catalog-year",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=handelsbenaming%2Cinrichting%2Cdate_extract_y(datum_eerste_toelating_dt)%20as%20y%2Ccount(*)%20as%20n&%24where=merk%3D'BMW'%20AND%20handelsbenaming%20like%20'%252002%25'%20AND%20handelsbenaming%20like%20'%25TUR%25'&%24group=handelsbenaming%2Cinrichting%2Cy&%24order=y",
+      "note": "The Dutch vehicle register (RDW open data, CC0) holds 11 BMW with a 2002 TURBO trade name first admitted in 1975. Year of first admission. The two-door saloon with wider wings and a deep front air dam; not the 2002, 2002 tii or 2002 Cabriolet. Calendar catalog year 1975, Netherlands; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."
     }
   ],
   "catalogYearMetadata": {
