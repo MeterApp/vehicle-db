@@ -50687,5 +50687,135 @@
       "Impreza 5-Door",
       "IMPREZA WRX"
     ]
+  },
+  {
+    "query": "1968 BMW 2002",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2002 Turbo",
+      "3 Series"
+    ]
+  },
+  {
+    "query": "1969 BMW 2002",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2002 Turbo",
+      "3 Series"
+    ]
+  },
+  {
+    "query": "1970 BMW 2002",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2002 Turbo",
+      "3 Series"
+    ]
+  },
+  {
+    "query": "1971 BMW 2002",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2002 Turbo",
+      "3 Series"
+    ]
+  },
+  {
+    "query": "1972 BMW 2002",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2002 Turbo",
+      "3 Series"
+    ]
+  },
+  {
+    "query": "1973 BMW 2002",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2002 Turbo",
+      "3 Series"
+    ]
+  },
+  {
+    "query": "1974 BMW 2002",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2002 Turbo",
+      "3 Series"
+    ]
+  },
+  {
+    "query": "1975 BMW 2002",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2002 Turbo",
+      "3 Series"
+    ]
+  },
+  {
+    "query": "1967 BMW 2002",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "2002 Turbo",
+      "3 Series"
+    ]
+  },
+  {
+    "query": "1976 BMW 2002",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "2002 Turbo",
+      "3 Series"
+    ]
   }
 ]
