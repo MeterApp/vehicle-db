@@ -49817,5 +49817,89 @@
     "forbiddenModelNames": [
       "75"
     ]
+  },
+  {
+    "query": "2004 Jaguar X-Type Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "X TYPE",
+      "X-TYPE"
+    ]
+  },
+  {
+    "query": "2005 Jaguar X-Type Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "X TYPE",
+      "X-TYPE"
+    ]
+  },
+  {
+    "query": "2006 Jaguar X-Type Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "X TYPE",
+      "X-TYPE"
+    ]
+  },
+  {
+    "query": "2007 Jaguar X-Type Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "X TYPE",
+      "X-TYPE"
+    ]
+  },
+  {
+    "query": "2008 Jaguar X-Type Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "X TYPE",
+      "X-TYPE"
+    ]
+  },
+  {
+    "query": "2009 Jaguar X-Type Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "X TYPE",
+      "X-TYPE"
+    ]
+  },
+  {
+    "query": "2010 Jaguar X-Type Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "X TYPE",
+      "X-TYPE"
+    ]
   }
 ]

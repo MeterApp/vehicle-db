@@ -1245,3 +1245,12 @@ test("Volkswagen's Chinese line-up, Ski-Doo's snowmobiles, Chile's Evoltis, Daih
   expect(years("ALFA ROMEO", "Spider Veloce 2000")).toEqual(run(1984, 1985));
   expect(years("ALFA ROMEO", "Spider").filter(year => year < 1990)).toEqual(run(1966, 1989));
 });
+
+test("Jaguar's UK X-Type Estate is its own model in the years Jaguar UK offered it, and the saloon stays the X-Type", () => {
+  for (const year of [2004, 2005, 2006, 2007, 2008, 2009]) {
+    const hit = searchVehicles(`${year} Jaguar X-Type Estate`, { fuzzy: false }).find(r => r.kind === "model");
+    expect(hit).toMatchObject({ makeId: 442, matchKind: "exact", modelName: "X-Type Estate" });
+    expect(hit?.years).toContain(year);
+    expect(searchVehicles(`${year} Jaguar X-Type`, { fuzzy: false }).find(r => r.kind === "model")?.modelName.toUpperCase()).toMatch(/^X[ -]TYPE$/);
+  }
+});
