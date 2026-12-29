@@ -84,7 +84,7 @@
         },
         {
           "year": 2008,
-          "vehicles": 116,
+          "vehicles": 117,
           "commercialNames": 2
         },
         {
@@ -248,7 +248,7 @@
         },
         {
           "year": 2007,
-          "vehicles": 204,
+          "vehicles": 203,
           "commercialNames": 2
         },
         {
@@ -447,17 +447,17 @@
         },
         {
           "year": 2005,
-          "vehicles": 796,
+          "vehicles": 795,
           "commercialNames": 22
         },
         {
           "year": 2006,
-          "vehicles": 2333,
+          "vehicles": 2331,
           "commercialNames": 24
         },
         {
           "year": 2007,
-          "vehicles": 1774,
+          "vehicles": 1773,
           "commercialNames": 14
         },
         {
@@ -472,7 +472,7 @@
         },
         {
           "year": 2010,
-          "vehicles": 1918,
+          "vehicles": 1917,
           "commercialNames": 24
         },
         {
@@ -532,7 +532,7 @@
         },
         {
           "year": 2022,
-          "vehicles": 3705,
+          "vehicles": 3706,
           "commercialNames": 19
         },
         {
@@ -552,7 +552,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 1112,
+          "vehicles": 1113,
           "commercialNames": 8
         }
       ]
@@ -634,7 +634,7 @@
         },
         {
           "year": 2006,
-          "vehicles": 752,
+          "vehicles": 751,
           "commercialNames": 20
         },
         {
@@ -669,7 +669,7 @@
         },
         {
           "year": 2013,
-          "vehicles": 1673,
+          "vehicles": 1671,
           "commercialNames": 20
         },
         {
@@ -689,7 +689,7 @@
         },
         {
           "year": 2017,
-          "vehicles": 2018,
+          "vehicles": 2017,
           "commercialNames": 21
         },
         {
@@ -714,7 +714,7 @@
         },
         {
           "year": 2022,
-          "vehicles": 2049,
+          "vehicles": 2050,
           "commercialNames": 15
         },
         {
@@ -729,12 +729,12 @@
         },
         {
           "year": 2025,
-          "vehicles": 1713,
+          "vehicles": 1714,
           "commercialNames": 9
         },
         {
           "year": 2026,
-          "vehicles": 1039,
+          "vehicles": 1043,
           "commercialNames": 6
         }
       ]
@@ -822,7 +822,7 @@
       "years": [
         {
           "year": 2006,
-          "vehicles": 419,
+          "vehicles": 418,
           "commercialNames": 13
         },
         {
@@ -832,7 +832,7 @@
         },
         {
           "year": 2008,
-          "vehicles": 1445,
+          "vehicles": 1444,
           "commercialNames": 9
         },
         {
@@ -882,7 +882,7 @@
         },
         {
           "year": 2018,
-          "vehicles": 1800,
+          "vehicles": 1799,
           "commercialNames": 21
         },
         {
@@ -922,7 +922,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 365,
+          "vehicles": 366,
           "commercialNames": 3
         }
       ]
@@ -1340,7 +1340,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 362,
+          "vehicles": 364,
           "commercialNames": 3
         }
       ]
@@ -1374,7 +1374,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 312,
+          "vehicles": 316,
           "commercialNames": 3
         }
       ]
@@ -1391,7 +1391,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 580,
+          "vehicles": 588,
           "commercialNames": 3
         }
       ]
@@ -1475,7 +1475,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 868,
+          "vehicles": 892,
           "commercialNames": 6
         }
       ]
@@ -2456,7 +2456,7 @@
         },
         {
           "year": 2007,
-          "vehicles": 580,
+          "vehicles": 579,
           "commercialNames": 1
         },
         {
@@ -2603,7 +2603,7 @@
         },
         {
           "year": 2005,
-          "vehicles": 552,
+          "vehicles": 551,
           "commercialNames": 9
         },
         {
@@ -2649,7 +2649,7 @@
         },
         {
           "year": 1999,
-          "vehicles": 1116,
+          "vehicles": 1115,
           "commercialNames": 1
         },
         {
@@ -2659,27 +2659,27 @@
         },
         {
           "year": 2001,
-          "vehicles": 1241,
+          "vehicles": 1240,
           "commercialNames": 1
         },
         {
           "year": 2002,
-          "vehicles": 1388,
+          "vehicles": 1387,
           "commercialNames": 1
         },
         {
           "year": 2003,
-          "vehicles": 1311,
+          "vehicles": 1308,
           "commercialNames": 1
         },
         {
           "year": 2004,
-          "vehicles": 1647,
+          "vehicles": 1646,
           "commercialNames": 1
         },
         {
           "year": 2005,
-          "vehicles": 1390,
+          "vehicles": 1389,
           "commercialNames": 1
         },
         {
@@ -2694,12 +2694,12 @@
         },
         {
           "year": 2008,
-          "vehicles": 373,
+          "vehicles": 372,
           "commercialNames": 1
         },
         {
           "year": 2009,
-          "vehicles": 1001,
+          "vehicles": 1000,
           "commercialNames": 1
         },
         {
@@ -2737,12 +2737,12 @@
         },
         {
           "year": 2000,
-          "vehicles": 77,
+          "vehicles": 76,
           "commercialNames": 1
         },
         {
           "year": 2001,
-          "vehicles": 95,
+          "vehicles": 94,
           "commercialNames": 1
         },
         {
@@ -2752,7 +2752,7 @@
         },
         {
           "year": 2003,
-          "vehicles": 348,
+          "vehicles": 347,
           "commercialNames": 1
         },
         {
@@ -2772,7 +2772,7 @@
         },
         {
           "year": 2007,
-          "vehicles": 345,
+          "vehicles": 344,
           "commercialNames": 1
         },
         {
@@ -2835,7 +2835,7 @@
         },
         {
           "year": 2012,
-          "vehicles": 6697,
+          "vehicles": 6695,
           "commercialNames": 3
         },
         {
@@ -2863,7 +2863,7 @@
       "years": [
         {
           "year": 2005,
-          "vehicles": 313,
+          "vehicles": 312,
           "commercialNames": 1
         },
         {
@@ -2878,7 +2878,7 @@
         },
         {
           "year": 2008,
-          "vehicles": 3469,
+          "vehicles": 3468,
           "commercialNames": 1
         },
         {
@@ -3042,12 +3042,12 @@
         },
         {
           "year": 2007,
-          "vehicles": 1640,
+          "vehicles": 1639,
           "commercialNames": 1
         },
         {
           "year": 2008,
-          "vehicles": 1665,
+          "vehicles": 1664,
           "commercialNames": 1
         },
         {
@@ -3138,7 +3138,7 @@
         },
         {
           "year": 1999,
-          "vehicles": 198,
+          "vehicles": 197,
           "commercialNames": 1
         },
         {
@@ -3153,27 +3153,27 @@
         },
         {
           "year": 2002,
-          "vehicles": 563,
+          "vehicles": 562,
           "commercialNames": 1
         },
         {
           "year": 2003,
-          "vehicles": 1667,
+          "vehicles": 1664,
           "commercialNames": 1
         },
         {
           "year": 2004,
-          "vehicles": 1867,
+          "vehicles": 1862,
           "commercialNames": 1
         },
         {
           "year": 2005,
-          "vehicles": 2146,
+          "vehicles": 2144,
           "commercialNames": 1
         },
         {
           "year": 2006,
-          "vehicles": 2267,
+          "vehicles": 2266,
           "commercialNames": 1
         },
         {
@@ -3188,12 +3188,12 @@
         },
         {
           "year": 2009,
-          "vehicles": 5981,
+          "vehicles": 5980,
           "commercialNames": 1
         },
         {
           "year": 2010,
-          "vehicles": 4445,
+          "vehicles": 4443,
           "commercialNames": 1
         },
         {
@@ -3276,12 +3276,12 @@
         },
         {
           "year": 2003,
-          "vehicles": 208,
+          "vehicles": 207,
           "commercialNames": 1
         },
         {
           "year": 2004,
-          "vehicles": 350,
+          "vehicles": 349,
           "commercialNames": 1
         },
         {
@@ -3311,7 +3311,7 @@
         },
         {
           "year": 2010,
-          "vehicles": 81,
+          "vehicles": 80,
           "commercialNames": 1
         }
       ]
@@ -3365,7 +3365,7 @@
         },
         {
           "year": 2004,
-          "vehicles": 731,
+          "vehicles": 730,
           "commercialNames": 1
         },
         {
@@ -3375,7 +3375,7 @@
         },
         {
           "year": 2006,
-          "vehicles": 533,
+          "vehicles": 534,
           "commercialNames": 1
         },
         {
@@ -3591,7 +3591,7 @@
         },
         {
           "year": 2000,
-          "vehicles": 810,
+          "vehicles": 808,
           "commercialNames": 1
         },
         {
@@ -3611,7 +3611,7 @@
         },
         {
           "year": 2004,
-          "vehicles": 1519,
+          "vehicles": 1518,
           "commercialNames": 1
         },
         {
@@ -3662,12 +3662,12 @@
         },
         {
           "year": 1998,
-          "vehicles": 848,
+          "vehicles": 847,
           "commercialNames": 2
         },
         {
           "year": 1999,
-          "vehicles": 967,
+          "vehicles": 966,
           "commercialNames": 2
         },
         {
@@ -3677,42 +3677,42 @@
         },
         {
           "year": 2001,
-          "vehicles": 2084,
+          "vehicles": 2083,
           "commercialNames": 5
         },
         {
           "year": 2002,
-          "vehicles": 2197,
+          "vehicles": 2195,
           "commercialNames": 2
         },
         {
           "year": 2003,
-          "vehicles": 2321,
+          "vehicles": 2319,
           "commercialNames": 3
         },
         {
           "year": 2004,
-          "vehicles": 2147,
+          "vehicles": 2146,
           "commercialNames": 2
         },
         {
           "year": 2005,
-          "vehicles": 2397,
+          "vehicles": 2396,
           "commercialNames": 2
         },
         {
           "year": 2006,
-          "vehicles": 3578,
+          "vehicles": 3576,
           "commercialNames": 3
         },
         {
           "year": 2007,
-          "vehicles": 5022,
+          "vehicles": 5020,
           "commercialNames": 2
         },
         {
           "year": 2008,
-          "vehicles": 4669,
+          "vehicles": 4666,
           "commercialNames": 2
         },
         {
@@ -3727,12 +3727,12 @@
         },
         {
           "year": 2011,
-          "vehicles": 4378,
+          "vehicles": 4377,
           "commercialNames": 1
         },
         {
           "year": 2012,
-          "vehicles": 3272,
+          "vehicles": 3271,
           "commercialNames": 1
         },
         {
@@ -3841,12 +3841,12 @@
         },
         {
           "year": 2006,
-          "vehicles": 2810,
+          "vehicles": 2806,
           "commercialNames": 1
         },
         {
           "year": 2007,
-          "vehicles": 2855,
+          "vehicles": 2854,
           "commercialNames": 1
         },
         {
@@ -3861,17 +3861,17 @@
         },
         {
           "year": 2010,
-          "vehicles": 4061,
+          "vehicles": 4060,
           "commercialNames": 1
         },
         {
           "year": 2011,
-          "vehicles": 3760,
+          "vehicles": 3759,
           "commercialNames": 1
         },
         {
           "year": 2012,
-          "vehicles": 2307,
+          "vehicles": 2306,
           "commercialNames": 1
         },
         {
@@ -3922,7 +3922,7 @@
         },
         {
           "year": 2000,
-          "vehicles": 1090,
+          "vehicles": 1089,
           "commercialNames": 1
         },
         {
@@ -3932,22 +3932,22 @@
         },
         {
           "year": 2002,
-          "vehicles": 1733,
+          "vehicles": 1731,
           "commercialNames": 1
         },
         {
           "year": 2003,
-          "vehicles": 2120,
+          "vehicles": 2119,
           "commercialNames": 1
         },
         {
           "year": 2004,
-          "vehicles": 2201,
+          "vehicles": 2199,
           "commercialNames": 1
         },
         {
           "year": 2005,
-          "vehicles": 1585,
+          "vehicles": 1583,
           "commercialNames": 1
         },
         {
@@ -3957,7 +3957,7 @@
         },
         {
           "year": 2007,
-          "vehicles": 855,
+          "vehicles": 854,
           "commercialNames": 1
         },
         {
@@ -3988,12 +3988,12 @@
         },
         {
           "year": 2007,
-          "vehicles": 1909,
+          "vehicles": 1907,
           "commercialNames": 1
         },
         {
           "year": 2008,
-          "vehicles": 1358,
+          "vehicles": 1357,
           "commercialNames": 1
         },
         {
@@ -4031,7 +4031,7 @@
         },
         {
           "year": 2013,
-          "vehicles": 1345,
+          "vehicles": 1344,
           "commercialNames": 1
         },
         {
@@ -4127,7 +4127,7 @@
         },
         {
           "year": 2006,
-          "vehicles": 78,
+          "vehicles": 77,
           "commercialNames": 1
         },
         {
@@ -4191,7 +4191,7 @@
         },
         {
           "year": 2002,
-          "vehicles": 995,
+          "vehicles": 994,
           "commercialNames": 1
         },
         {
@@ -4201,7 +4201,7 @@
         },
         {
           "year": 2004,
-          "vehicles": 875,
+          "vehicles": 874,
           "commercialNames": 1
         },
         {
@@ -4345,12 +4345,12 @@
         },
         {
           "year": 2007,
-          "vehicles": 1168,
+          "vehicles": 1165,
           "commercialNames": 1
         },
         {
           "year": 2008,
-          "vehicles": 1415,
+          "vehicles": 1414,
           "commercialNames": 1
         }
       ]
@@ -4368,7 +4368,7 @@
         },
         {
           "year": 2013,
-          "vehicles": 259,
+          "vehicles": 260,
           "commercialNames": 1
         },
         {
@@ -4434,7 +4434,7 @@
         },
         {
           "year": 2000,
-          "vehicles": 109,
+          "vehicles": 108,
           "commercialNames": 1
         },
         {
@@ -4459,7 +4459,7 @@
         },
         {
           "year": 2007,
-          "vehicles": 2867,
+          "vehicles": 2866,
           "commercialNames": 1
         },
         {
@@ -4601,7 +4601,7 @@
         },
         {
           "year": 1998,
-          "vehicles": 624,
+          "vehicles": 623,
           "commercialNames": 1
         },
         {
@@ -4667,7 +4667,7 @@
         },
         {
           "year": 2000,
-          "vehicles": 3236,
+          "vehicles": 3235,
           "commercialNames": 1
         },
         {
@@ -4677,12 +4677,12 @@
         },
         {
           "year": 2002,
-          "vehicles": 2791,
+          "vehicles": 2789,
           "commercialNames": 1
         },
         {
           "year": 2003,
-          "vehicles": 2234,
+          "vehicles": 2233,
           "commercialNames": 1
         },
         {
@@ -4795,12 +4795,12 @@
         },
         {
           "year": 2002,
-          "vehicles": 92,
+          "vehicles": 91,
           "commercialNames": 1
         },
         {
           "year": 2003,
-          "vehicles": 72,
+          "vehicles": 71,
           "commercialNames": 1
         },
         {
@@ -4820,7 +4820,7 @@
         },
         {
           "year": 2007,
-          "vehicles": 1398,
+          "vehicles": 1396,
           "commercialNames": 1
         },
         {
@@ -4873,7 +4873,7 @@
         },
         {
           "year": 2007,
-          "vehicles": 279,
+          "vehicles": 278,
           "commercialNames": 1
         },
         {
@@ -4891,7 +4891,7 @@
       "years": [
         {
           "year": 2005,
-          "vehicles": 355,
+          "vehicles": 354,
           "commercialNames": 1
         },
         {
@@ -4906,7 +4906,7 @@
         },
         {
           "year": 2008,
-          "vehicles": 82,
+          "vehicles": 81,
           "commercialNames": 1
         },
         {
@@ -4916,7 +4916,7 @@
         },
         {
           "year": 2010,
-          "vehicles": 30,
+          "vehicles": 29,
           "commercialNames": 1
         }
       ]
@@ -4998,12 +4998,12 @@
         },
         {
           "year": 1998,
-          "vehicles": 181,
+          "vehicles": 180,
           "commercialNames": 11
         },
         {
           "year": 1999,
-          "vehicles": 145,
+          "vehicles": 144,
           "commercialNames": 9
         },
         {
@@ -5013,7 +5013,7 @@
         },
         {
           "year": 2001,
-          "vehicles": 382,
+          "vehicles": 381,
           "commercialNames": 7
         },
         {
@@ -5043,7 +5043,7 @@
         },
         {
           "year": 2007,
-          "vehicles": 690,
+          "vehicles": 688,
           "commercialNames": 8
         },
         {
@@ -5063,7 +5063,7 @@
         },
         {
           "year": 2011,
-          "vehicles": 868,
+          "vehicles": 867,
           "commercialNames": 8
         },
         {
@@ -5078,7 +5078,7 @@
         },
         {
           "year": 2014,
-          "vehicles": 1515,
+          "vehicles": 1514,
           "commercialNames": 3
         },
         {
@@ -5304,7 +5304,7 @@
         },
         {
           "year": 2012,
-          "vehicles": 415,
+          "vehicles": 414,
           "commercialNames": 1
         },
         {
@@ -5324,7 +5324,7 @@
         },
         {
           "year": 2016,
-          "vehicles": 820,
+          "vehicles": 819,
           "commercialNames": 2
         },
         {
@@ -5452,7 +5452,7 @@
         },
         {
           "year": 2018,
-          "vehicles": 534,
+          "vehicles": 535,
           "commercialNames": 2
         },
         {
@@ -5551,12 +5551,12 @@
         },
         {
           "year": 2013,
-          "vehicles": 436,
+          "vehicles": 435,
           "commercialNames": 2
         },
         {
           "year": 2014,
-          "vehicles": 1053,
+          "vehicles": 1052,
           "commercialNames": 1
         },
         {
@@ -5616,7 +5616,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 163,
+          "vehicles": 164,
           "commercialNames": 1
         }
       ]
@@ -5665,7 +5665,7 @@
         },
         {
           "year": 2007,
-          "vehicles": 167,
+          "vehicles": 166,
           "commercialNames": 6
         },
         {
@@ -5685,7 +5685,7 @@
         },
         {
           "year": 2011,
-          "vehicles": 154,
+          "vehicles": 153,
           "commercialNames": 5
         },
         {
@@ -5710,7 +5710,7 @@
         },
         {
           "year": 2016,
-          "vehicles": 1417,
+          "vehicles": 1416,
           "commercialNames": 1
         },
         {
@@ -5730,7 +5730,7 @@
         },
         {
           "year": 2020,
-          "vehicles": 1394,
+          "vehicles": 1393,
           "commercialNames": 1
         },
         {
@@ -5750,7 +5750,7 @@
         },
         {
           "year": 2024,
-          "vehicles": 1895,
+          "vehicles": 1900,
           "commercialNames": 1
         },
         {
@@ -5795,7 +5795,7 @@
         },
         {
           "year": 2017,
-          "vehicles": 757,
+          "vehicles": 756,
           "commercialNames": 1
         },
         {
@@ -5840,7 +5840,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 784,
+          "vehicles": 790,
           "commercialNames": 1
         }
       ]
@@ -5908,12 +5908,12 @@
         },
         {
           "year": 2020,
-          "vehicles": 1909,
+          "vehicles": 1910,
           "commercialNames": 1
         },
         {
           "year": 2021,
-          "vehicles": 1786,
+          "vehicles": 1788,
           "commercialNames": 5
         },
         {
@@ -5928,7 +5928,7 @@
         },
         {
           "year": 2024,
-          "vehicles": 3007,
+          "vehicles": 3008,
           "commercialNames": 1
         },
         {
@@ -5938,7 +5938,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 1006,
+          "vehicles": 1010,
           "commercialNames": 1
         }
       ]
@@ -6001,17 +6001,17 @@
         },
         {
           "year": 2020,
-          "vehicles": 2104,
+          "vehicles": 2105,
           "commercialNames": 3
         },
         {
           "year": 2021,
-          "vehicles": 2484,
+          "vehicles": 2485,
           "commercialNames": 7
         },
         {
           "year": 2022,
-          "vehicles": 2380,
+          "vehicles": 2381,
           "commercialNames": 4
         },
         {
@@ -6021,7 +6021,7 @@
         },
         {
           "year": 2024,
-          "vehicles": 7932,
+          "vehicles": 7934,
           "commercialNames": 1
         },
         {
@@ -6031,7 +6031,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 2508,
+          "vehicles": 2518,
           "commercialNames": 1
         }
       ]
@@ -6061,7 +6061,7 @@
         },
         {
           "year": 2014,
-          "vehicles": 700,
+          "vehicles": 699,
           "commercialNames": 2
         },
         {
@@ -6086,7 +6086,7 @@
         },
         {
           "year": 2019,
-          "vehicles": 1379,
+          "vehicles": 1380,
           "commercialNames": 4
         },
         {
@@ -6121,7 +6121,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 468,
+          "vehicles": 470,
           "commercialNames": 2
         }
       ]
@@ -6310,7 +6310,7 @@
         },
         {
           "year": 2008,
-          "vehicles": 81,
+          "vehicles": 80,
           "commercialNames": 3
         },
         {
@@ -6576,7 +6576,7 @@
       "years": [
         {
           "year": 2012,
-          "vehicles": 50,
+          "vehicles": 49,
           "commercialNames": 1
         },
         {
@@ -6798,7 +6798,7 @@
         },
         {
           "year": 2014,
-          "vehicles": 255,
+          "vehicles": 254,
           "commercialNames": 3
         },
         {
@@ -6818,7 +6818,7 @@
         },
         {
           "year": 2018,
-          "vehicles": 658,
+          "vehicles": 657,
           "commercialNames": 1
         }
       ]
@@ -6861,7 +6861,7 @@
         },
         {
           "year": 2022,
-          "vehicles": 964,
+          "vehicles": 963,
           "commercialNames": 2
         },
         {
@@ -6876,12 +6876,12 @@
         },
         {
           "year": 2025,
-          "vehicles": 321,
+          "vehicles": 322,
           "commercialNames": 2
         },
         {
           "year": 2026,
-          "vehicles": 357,
+          "vehicles": 358,
           "commercialNames": 3
         }
       ]
@@ -6944,7 +6944,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 380,
+          "vehicles": 384,
           "commercialNames": 3
         }
       ]
@@ -7002,7 +7002,7 @@
         },
         {
           "year": 2006,
-          "vehicles": 279,
+          "vehicles": 278,
           "commercialNames": 18
         },
         {
@@ -7022,17 +7022,17 @@
         },
         {
           "year": 2010,
-          "vehicles": 408,
+          "vehicles": 407,
           "commercialNames": 21
         },
         {
           "year": 2011,
-          "vehicles": 597,
+          "vehicles": 596,
           "commercialNames": 18
         },
         {
           "year": 2012,
-          "vehicles": 700,
+          "vehicles": 699,
           "commercialNames": 2
         },
         {
@@ -7062,7 +7062,7 @@
         },
         {
           "year": 2018,
-          "vehicles": 992,
+          "vehicles": 991,
           "commercialNames": 2
         },
         {
@@ -7170,7 +7170,7 @@
         },
         {
           "year": 2008,
-          "vehicles": 367,
+          "vehicles": 366,
           "commercialNames": 18
         },
         {
@@ -7200,7 +7200,7 @@
         },
         {
           "year": 2014,
-          "vehicles": 579,
+          "vehicles": 578,
           "commercialNames": 2
         },
         {
@@ -7220,7 +7220,7 @@
         },
         {
           "year": 2018,
-          "vehicles": 1655,
+          "vehicles": 1654,
           "commercialNames": 4
         },
         {
@@ -7260,7 +7260,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 547,
+          "vehicles": 548,
           "commercialNames": 1
         }
       ]
@@ -7543,7 +7543,7 @@
         },
         {
           "year": 2008,
-          "vehicles": 437,
+          "vehicles": 436,
           "commercialNames": 5
         },
         {
@@ -7696,7 +7696,7 @@
         },
         {
           "year": 2014,
-          "vehicles": 592,
+          "vehicles": 591,
           "commercialNames": 1
         },
         {
@@ -7731,7 +7731,7 @@
         },
         {
           "year": 2021,
-          "vehicles": 2382,
+          "vehicles": 2383,
           "commercialNames": 2
         },
         {
@@ -7741,7 +7741,7 @@
         },
         {
           "year": 2023,
-          "vehicles": 3466,
+          "vehicles": 3468,
           "commercialNames": 1
         },
         {
@@ -7811,7 +7811,7 @@
         },
         {
           "year": 2011,
-          "vehicles": 291,
+          "vehicles": 290,
           "commercialNames": 3
         },
         {
@@ -7856,7 +7856,7 @@
         },
         {
           "year": 2020,
-          "vehicles": 546,
+          "vehicles": 547,
           "commercialNames": 1
         },
         {
@@ -7871,7 +7871,7 @@
         },
         {
           "year": 2023,
-          "vehicles": 752,
+          "vehicles": 753,
           "commercialNames": 1
         },
         {
@@ -7920,7 +7920,7 @@
         },
         {
           "year": 1999,
-          "vehicles": 173,
+          "vehicles": 171,
           "commercialNames": 3
         },
         {
@@ -7945,7 +7945,7 @@
         },
         {
           "year": 2004,
-          "vehicles": 1892,
+          "vehicles": 1890,
           "commercialNames": 4
         },
         {
@@ -7955,7 +7955,7 @@
         },
         {
           "year": 2006,
-          "vehicles": 2226,
+          "vehicles": 2224,
           "commercialNames": 6
         },
         {
@@ -7965,7 +7965,7 @@
         },
         {
           "year": 2008,
-          "vehicles": 3802,
+          "vehicles": 3800,
           "commercialNames": 4
         },
         {
@@ -7975,7 +7975,7 @@
         },
         {
           "year": 2010,
-          "vehicles": 3369,
+          "vehicles": 3368,
           "commercialNames": 3
         },
         {
@@ -8015,7 +8015,7 @@
         },
         {
           "year": 2018,
-          "vehicles": 4513,
+          "vehicles": 4514,
           "commercialNames": 2
         },
         {
@@ -8093,7 +8093,7 @@
         },
         {
           "year": 2016,
-          "vehicles": 1826,
+          "vehicles": 1825,
           "commercialNames": 1
         },
         {
@@ -8166,7 +8166,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 322,
+          "vehicles": 326,
           "commercialNames": 2
         }
       ]
@@ -8204,12 +8204,12 @@
         },
         {
           "year": 2023,
-          "vehicles": 1281,
+          "vehicles": 1282,
           "commercialNames": 3
         },
         {
           "year": 2024,
-          "vehicles": 2773,
+          "vehicles": 2774,
           "commercialNames": 4
         },
         {
@@ -8219,7 +8219,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 137,
+          "vehicles": 139,
           "commercialNames": 2
         }
       ]
@@ -8283,7 +8283,7 @@
         },
         {
           "year": 2007,
-          "vehicles": 964,
+          "vehicles": 963,
           "commercialNames": 9
         },
         {
@@ -8298,7 +8298,7 @@
         },
         {
           "year": 2010,
-          "vehicles": 821,
+          "vehicles": 820,
           "commercialNames": 4
         },
         {
@@ -8348,7 +8348,7 @@
         },
         {
           "year": 2020,
-          "vehicles": 1266,
+          "vehicles": 1267,
           "commercialNames": 2
         },
         {
@@ -8363,7 +8363,7 @@
         },
         {
           "year": 2023,
-          "vehicles": 1404,
+          "vehicles": 1405,
           "commercialNames": 2
         },
         {
@@ -8378,7 +8378,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 552,
+          "vehicles": 574,
           "commercialNames": 1
         }
       ]
@@ -8447,7 +8447,7 @@
         },
         {
           "year": 2009,
-          "vehicles": 472,
+          "vehicles": 471,
           "commercialNames": 6
         },
         {
@@ -8482,7 +8482,7 @@
         },
         {
           "year": 2016,
-          "vehicles": 1650,
+          "vehicles": 1651,
           "commercialNames": 2
         },
         {
@@ -8507,17 +8507,17 @@
         },
         {
           "year": 2021,
-          "vehicles": 2136,
+          "vehicles": 2138,
           "commercialNames": 2
         },
         {
           "year": 2022,
-          "vehicles": 1997,
+          "vehicles": 1998,
           "commercialNames": 2
         },
         {
           "year": 2023,
-          "vehicles": 3012,
+          "vehicles": 3013,
           "commercialNames": 3
         },
         {
@@ -8532,7 +8532,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 984,
+          "vehicles": 1014,
           "commercialNames": 1
         }
       ]
@@ -8567,12 +8567,12 @@
         },
         {
           "year": 2006,
-          "vehicles": 818,
+          "vehicles": 817,
           "commercialNames": 6
         },
         {
           "year": 2007,
-          "vehicles": 1605,
+          "vehicles": 1604,
           "commercialNames": 6
         },
         {
@@ -8602,7 +8602,7 @@
         },
         {
           "year": 2013,
-          "vehicles": 1237,
+          "vehicles": 1236,
           "commercialNames": 4
         },
         {
@@ -8707,12 +8707,12 @@
         },
         {
           "year": 2010,
-          "vehicles": 893,
+          "vehicles": 894,
           "commercialNames": 11
         },
         {
           "year": 2011,
-          "vehicles": 1381,
+          "vehicles": 1380,
           "commercialNames": 12
         },
         {
@@ -8722,7 +8722,7 @@
         },
         {
           "year": 2013,
-          "vehicles": 1318,
+          "vehicles": 1317,
           "commercialNames": 2
         },
         {
@@ -8732,17 +8732,17 @@
         },
         {
           "year": 2015,
-          "vehicles": 2650,
+          "vehicles": 2649,
           "commercialNames": 8
         },
         {
           "year": 2016,
-          "vehicles": 3044,
+          "vehicles": 3043,
           "commercialNames": 10
         },
         {
           "year": 2017,
-          "vehicles": 3487,
+          "vehicles": 3486,
           "commercialNames": 7
         },
         {
@@ -8762,12 +8762,12 @@
         },
         {
           "year": 2021,
-          "vehicles": 3348,
+          "vehicles": 3350,
           "commercialNames": 4
         },
         {
           "year": 2022,
-          "vehicles": 3259,
+          "vehicles": 3262,
           "commercialNames": 2
         },
         {
@@ -8777,7 +8777,7 @@
         },
         {
           "year": 2024,
-          "vehicles": 5408,
+          "vehicles": 5418,
           "commercialNames": 1
         },
         {
@@ -8787,7 +8787,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 285,
+          "vehicles": 286,
           "commercialNames": 1
         }
       ]
@@ -8827,7 +8827,7 @@
         },
         {
           "year": 2008,
-          "vehicles": 811,
+          "vehicles": 810,
           "commercialNames": 10
         },
         {
@@ -8837,7 +8837,7 @@
         },
         {
           "year": 2010,
-          "vehicles": 485,
+          "vehicles": 484,
           "commercialNames": 14
         },
         {
@@ -9166,7 +9166,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 318,
+          "vehicles": 319,
           "commercialNames": 1
         }
       ]
@@ -9459,7 +9459,1520 @@
         },
         {
           "year": 2026,
-          "vehicles": 214,
+          "vehicles": 216,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "KIA",
+      "model": "RIO HATCHBACK",
+      "inrichting": [
+        "hatchback",
+        "stationwagen",
+        "MPV"
+      ],
+      "years": [
+        {
+          "year": 2001,
+          "vehicles": 42,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 111,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 193,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 320,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 407,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 895,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 876,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 767,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 418,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 75,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 2501,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 7541,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 5020,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 3692,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 2969,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 2388,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 3561,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 2307,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 1133,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 934,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 767,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 776,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 533,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA 5-DOOR",
+      "inrichting": "hatchback",
+      "doors": 4,
+      "years": [
+        {
+          "year": 1996,
+          "vehicles": 24,
+          "commercialNames": 1
+        },
+        {
+          "year": 1997,
+          "vehicles": 28,
+          "commercialNames": 1
+        },
+        {
+          "year": 1998,
+          "vehicles": 34,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 42,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 110,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 105,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 160,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 156,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 134,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 187,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 166,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AVENSIS LIFTBACK",
+      "inrichting": "hatchback",
+      "years": [
+        {
+          "year": 1998,
+          "vehicles": 24,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 30,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 46,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 40,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 45,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 97,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 146,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 141,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 96,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 77,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 38,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "TOYOTA",
+      "model": "COROLLA LIFTBACK",
+      "inrichting": "hatchback",
+      "doors": 4,
+      "years": [
+        {
+          "year": 1998,
+          "vehicles": 224,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 318,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 259,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 489,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "TOYOTA",
+      "model": "COROLLA HATCHBACK",
+      "inrichting": "hatchback",
+      "doors": 4,
+      "years": [
+        {
+          "year": 2002,
+          "vehicles": 670,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 1095,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 1359,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 1335,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 1248,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 501,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "RENAULT",
+      "model": "LAGUNA HATCHBACK",
+      "inrichting": "hatchback",
+      "years": [
+        {
+          "year": 1994,
+          "vehicles": 56,
+          "commercialNames": 4
+        },
+        {
+          "year": 1995,
+          "vehicles": 62,
+          "commercialNames": 6
+        },
+        {
+          "year": 1996,
+          "vehicles": 30,
+          "commercialNames": 4
+        },
+        {
+          "year": 1997,
+          "vehicles": 40,
+          "commercialNames": 2
+        },
+        {
+          "year": 1998,
+          "vehicles": 48,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 42,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 52,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 79,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 130,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 105,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 99,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 123,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 136,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 193,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 328,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 129,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 95,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 83,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 36,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 26,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "RENAULT",
+      "model": "LAGUNA ESTATE",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 1996,
+          "vehicles": 15,
+          "commercialNames": 3
+        },
+        {
+          "year": 1997,
+          "vehicles": 21,
+          "commercialNames": 2
+        },
+        {
+          "year": 1998,
+          "vehicles": 13,
+          "commercialNames": 2
+        },
+        {
+          "year": 1999,
+          "vehicles": 32,
+          "commercialNames": 2
+        },
+        {
+          "year": 2000,
+          "vehicles": 17,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 65,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 92,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 108,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 117,
+          "commercialNames": 2
+        },
+        {
+          "year": 2005,
+          "vehicles": 126,
+          "commercialNames": 2
+        },
+        {
+          "year": 2006,
+          "vehicles": 132,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 180,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 499,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 201,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 253,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 283,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 177,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 83,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 44,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "RENAULT",
+      "model": "LAGUNA COUPE",
+      "inrichting": "coupe",
+      "years": [
+        {
+          "year": 2009,
+          "vehicles": 143,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 33,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 33,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 27,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "OPEL",
+      "model": "VECTRA HATCHBACK",
+      "inrichting": "hatchback",
+      "years": [
+        {
+          "year": 1990,
+          "vehicles": 34,
+          "commercialNames": 6
+        },
+        {
+          "year": 1991,
+          "vehicles": 26,
+          "commercialNames": 6
+        },
+        {
+          "year": 1992,
+          "vehicles": 15,
+          "commercialNames": 9
+        },
+        {
+          "year": 1993,
+          "vehicles": 15,
+          "commercialNames": 8
+        },
+        {
+          "year": 1994,
+          "vehicles": 18,
+          "commercialNames": 5
+        },
+        {
+          "year": 1995,
+          "vehicles": 29,
+          "commercialNames": 6
+        },
+        {
+          "year": 1996,
+          "vehicles": 42,
+          "commercialNames": 2
+        },
+        {
+          "year": 1997,
+          "vehicles": 19,
+          "commercialNames": 1
+        },
+        {
+          "year": 1998,
+          "vehicles": 36,
+          "commercialNames": 2
+        },
+        {
+          "year": 1999,
+          "vehicles": 37,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 41,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 27,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 40,
+          "commercialNames": 2
+        },
+        {
+          "year": 2003,
+          "vehicles": 308,
+          "commercialNames": 2
+        },
+        {
+          "year": 2004,
+          "vehicles": 195,
+          "commercialNames": 2
+        },
+        {
+          "year": 2005,
+          "vehicles": 213,
+          "commercialNames": 2
+        },
+        {
+          "year": 2006,
+          "vehicles": 404,
+          "commercialNames": 2
+        },
+        {
+          "year": 2007,
+          "vehicles": 342,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 389,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 65,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 HATCHBACK",
+      "inrichting": "hatchback",
+      "years": [
+        {
+          "year": 2002,
+          "vehicles": 117,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 177,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 185,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 183,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 169,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 185,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 538,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 271,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 360,
+          "commercialNames": 2
+        },
+        {
+          "year": 2011,
+          "vehicles": 266,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 107,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "FORD",
+      "model": "MONDEO HATCHBACK",
+      "inrichting": "hatchback",
+      "years": [
+        {
+          "year": 1993,
+          "vehicles": 26,
+          "commercialNames": 1
+        },
+        {
+          "year": 1994,
+          "vehicles": 41,
+          "commercialNames": 2
+        },
+        {
+          "year": 1995,
+          "vehicles": 34,
+          "commercialNames": 3
+        },
+        {
+          "year": 1996,
+          "vehicles": 28,
+          "commercialNames": 6
+        },
+        {
+          "year": 1997,
+          "vehicles": 21,
+          "commercialNames": 8
+        },
+        {
+          "year": 1998,
+          "vehicles": 40,
+          "commercialNames": 3
+        },
+        {
+          "year": 1999,
+          "vehicles": 42,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 73,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 137,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 145,
+          "commercialNames": 2
+        },
+        {
+          "year": 2003,
+          "vehicles": 233,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 258,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 272,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 268,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 390,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 699,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 487,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 548,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 342,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 233,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 186,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 131,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 459,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 297,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 245,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 110,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 32,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "FORD",
+      "model": "MONDEO ESTATE",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 1993,
+          "vehicles": 11,
+          "commercialNames": 3
+        },
+        {
+          "year": 1994,
+          "vehicles": 33,
+          "commercialNames": 3
+        },
+        {
+          "year": 1995,
+          "vehicles": 32,
+          "commercialNames": 5
+        },
+        {
+          "year": 1996,
+          "vehicles": 55,
+          "commercialNames": 6
+        },
+        {
+          "year": 1997,
+          "vehicles": 31,
+          "commercialNames": 6
+        },
+        {
+          "year": 1998,
+          "vehicles": 42,
+          "commercialNames": 2
+        },
+        {
+          "year": 1999,
+          "vehicles": 39,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 69,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 114,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 209,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 351,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 284,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 352,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "FIAT",
+      "model": "TIPO HATCHBACK",
+      "inrichting": "MPV",
+      "length": {
+        "from": 430,
+        "to": 445
+      },
+      "years": [
+        {
+          "year": 2016,
+          "vehicles": 51,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 225,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 131,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 96,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 74,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 157,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 41,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "SKODA",
+      "model": "RAPID SPACEBACK",
+      "inrichting": "hatchback",
+      "years": [
+        {
+          "year": 2013,
+          "vehicles": 108,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 1029,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 936,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 1042,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 1094,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 1289,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 332,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "CLK CABRIOLET",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 1998,
+          "vehicles": 97,
+          "commercialNames": 7
+        },
+        {
+          "year": 1999,
+          "vehicles": 367,
+          "commercialNames": 9
+        },
+        {
+          "year": 2000,
+          "vehicles": 283,
+          "commercialNames": 9
+        },
+        {
+          "year": 2001,
+          "vehicles": 201,
+          "commercialNames": 8
+        },
+        {
+          "year": 2002,
+          "vehicles": 101,
+          "commercialNames": 6
+        },
+        {
+          "year": 2003,
+          "vehicles": 346,
+          "commercialNames": 10
+        },
+        {
+          "year": 2004,
+          "vehicles": 312,
+          "commercialNames": 9
+        },
+        {
+          "year": 2005,
+          "vehicles": 242,
+          "commercialNames": 11
+        },
+        {
+          "year": 2006,
+          "vehicles": 199,
+          "commercialNames": 8
+        },
+        {
+          "year": 2007,
+          "vehicles": 125,
+          "commercialNames": 5
+        },
+        {
+          "year": 2008,
+          "vehicles": 95,
+          "commercialNames": 4
+        },
+        {
+          "year": 2009,
+          "vehicles": 53,
+          "commercialNames": 6
+        }
+      ]
+    },
+    {
+      "make": "CHRYSLER",
+      "model": "CROSSFIRE ROADSTER",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 2004,
+          "vehicles": 80,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 90,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 52,
+          "commercialNames": 3
+        },
+        {
+          "year": 2007,
+          "vehicles": 22,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "RENAULT",
+      "model": "MEGANE COUPE-CABRIOLET",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 2004,
+          "vehicles": 502,
+          "commercialNames": 2
+        },
+        {
+          "year": 2005,
+          "vehicles": 528,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 486,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 418,
+          "commercialNames": 2
+        },
+        {
+          "year": 2008,
+          "vehicles": 318,
+          "commercialNames": 2
+        },
+        {
+          "year": 2009,
+          "vehicles": 137,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 276,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 333,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 205,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 70,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 91,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 57,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "RENAULT",
+      "model": "MEGANE COUPE",
+      "inrichting": "coupe",
+      "years": [
+        {
+          "year": 2009,
+          "vehicles": 610,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 527,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 447,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 256,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 131,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 91,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 66,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 24,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "CLS SHOOTING BRAKE",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 2012,
+          "vehicles": 31,
+          "commercialNames": 6
+        },
+        {
+          "year": 2013,
+          "vehicles": 143,
+          "commercialNames": 7
+        },
+        {
+          "year": 2014,
+          "vehicles": 87,
+          "commercialNames": 13
+        },
+        {
+          "year": 2015,
+          "vehicles": 75,
+          "commercialNames": 16
+        },
+        {
+          "year": 2016,
+          "vehicles": 45,
+          "commercialNames": 10
+        },
+        {
+          "year": 2017,
+          "vehicles": 23,
+          "commercialNames": 6
+        }
+      ]
+    },
+    {
+      "make": "SKODA",
+      "model": "ENYAQ COUPE",
+      "inrichting": "hatchback",
+      "years": [
+        {
+          "year": 2023,
+          "vehicles": 424,
+          "commercialNames": 4
+        },
+        {
+          "year": 2024,
+          "vehicles": 482,
+          "commercialNames": 3
+        },
+        {
+          "year": 2025,
+          "vehicles": 313,
+          "commercialNames": 3
+        },
+        {
+          "year": 2026,
+          "vehicles": 181,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "model": "UP 5-DOOR",
+      "inrichting": "hatchback",
+      "doors": 4,
+      "years": [
+        {
+          "year": 2012,
+          "vehicles": 1105,
+          "commercialNames": 2
+        },
+        {
+          "year": 2013,
+          "vehicles": 1654,
+          "commercialNames": 2
+        },
+        {
+          "year": 2014,
+          "vehicles": 1257,
+          "commercialNames": 2
+        },
+        {
+          "year": 2015,
+          "vehicles": 759,
+          "commercialNames": 2
+        },
+        {
+          "year": 2016,
+          "vehicles": 785,
+          "commercialNames": 3
+        },
+        {
+          "year": 2017,
+          "vehicles": 861,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 597,
+          "commercialNames": 2
+        },
+        {
+          "year": 2019,
+          "vehicles": 353,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 97,
+          "commercialNames": 2
+        },
+        {
+          "year": 2021,
+          "vehicles": 103,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 93,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "VOLVO",
+      "model": "740 ESTATE",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 1990,
+          "vehicles": 99,
+          "commercialNames": 16
+        },
+        {
+          "year": 1991,
+          "vehicles": 31,
+          "commercialNames": 8
+        },
+        {
+          "year": 1992,
+          "vehicles": 18,
+          "commercialNames": 5
+        }
+      ]
+    },
+    {
+      "make": "VOLVO",
+      "model": "940 ESTATE",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 1991,
+          "vehicles": 95,
+          "commercialNames": 10
+        },
+        {
+          "year": 1992,
+          "vehicles": 130,
+          "commercialNames": 16
+        },
+        {
+          "year": 1993,
+          "vehicles": 132,
+          "commercialNames": 14
+        },
+        {
+          "year": 1994,
+          "vehicles": 213,
+          "commercialNames": 17
+        },
+        {
+          "year": 1995,
+          "vehicles": 321,
+          "commercialNames": 17
+        },
+        {
+          "year": 1996,
+          "vehicles": 376,
+          "commercialNames": 13
+        },
+        {
+          "year": 1997,
+          "vehicles": 927,
+          "commercialNames": 4
+        },
+        {
+          "year": 1998,
+          "vehicles": 703,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "VOLVO",
+      "model": "960 ESTATE",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 1994,
+          "vehicles": 25,
+          "commercialNames": 3
+        },
+        {
+          "year": 1995,
+          "vehicles": 116,
+          "commercialNames": 5
+        },
+        {
+          "year": 1996,
+          "vehicles": 90,
+          "commercialNames": 2
+        },
+        {
+          "year": 1997,
+          "vehicles": 33,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "HONDA",
+      "model": "CIVIC 5 DR",
+      "inrichting": "hatchback",
+      "doors": 4,
+      "years": [
+        {
+          "year": 2007,
+          "vehicles": 980,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 762,
+          "commercialNames": 2
+        },
+        {
+          "year": 2009,
+          "vehicles": 480,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 370,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 319,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 668,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 566,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 260,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 447,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 301,
           "commercialNames": 1
         }
       ]

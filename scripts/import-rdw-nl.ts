@@ -106,6 +106,8 @@ export interface RdwBodyDerivative {
   inrichting: string | string[];
   /** RDW side doors (aantal_deuren, tailgate not counted): 2 is the three-door hatchback. Unset counts every car. */
   doors?: number;
+  /** Length in cm (lengte), for a body the register files under the same inrichting as a longer one (Fiat Tipo hatchback and estate). */
+  length?: Range;
   /** Set for a delivery van: which commercial names, seats and body sizes are this van. */
   van?: RdwVanBody;
   /** Catalog model name, e.g. "M3 COUPE". */
@@ -144,6 +146,8 @@ export interface RdwVanBody {
 export interface RdwBodyRow {
   /** Set when the rows were counted for one number of side doors only. */
   doors?: number;
+  /** Set when the rows were counted for one range of lengths only. */
+  length?: Range;
   year: number;
   merk: string | null;
   handelsbenaming: string | null;
@@ -158,6 +162,7 @@ export interface RdwDerivativeObservation {
   model: string;
   inrichting: string | string[];
   doors?: number;
+  length?: Range;
   van?: RdwVanBody;
   years: { year: number; vehicles: number; commercialNames: number }[];
 }
@@ -177,6 +182,8 @@ function bodiesOf(derivative: RdwBodyDerivative): string[] {
 
 const within = (value: number | undefined, range: Range | undefined): boolean =>
   range === undefined || (value !== undefined && value >= range.from && value <= range.to);
+
+const lengthKey = (length: Range | undefined): string => (length ? `${length.from}-${length.to}` : "");
 
 /** Whether a row of delivery vans is the reviewed van body. */
 function isVanBody(van: RdwVanBody, row: NonNullable<RdwBodyRow["van"]>): boolean {
@@ -225,20 +232,21 @@ async function fetchVanRows(derivatives: RdwBodyDerivative[]): Promise<RdwBodyRo
 /** Fetches passenger-car counts per commercial name and year for each reviewed make and body, and the van counts. */
 export async function fetchBodyRows(derivatives: RdwBodyDerivative[]): Promise<RdwBodyRow[]> {
   const rows: RdwBodyRow[] = await fetchVanRows(derivatives);
-  const groups = new Map<string, { registerMake: string; inrichting: string; doors?: number }>();
+  const groups = new Map<string, { registerMake: string; inrichting: string; doors?: number; length?: Range }>();
   for (const derivative of derivatives) {
     if (derivative.van) continue;
-    const { registerMake, doors } = derivative;
-    for (const inrichting of bodiesOf(derivative)) groups.set([registerMake, inrichting, doors ?? ""].join("\u0000"), { registerMake, inrichting, doors });
+    const { registerMake, doors, length } = derivative;
+    for (const inrichting of bodiesOf(derivative)) groups.set([registerMake, inrichting, doors ?? "", lengthKey(length)].join("\u0000"), { registerMake, inrichting, doors, length });
   }
-  for (const { registerMake, inrichting, doors } of groups.values()) {
+  for (const { registerMake, inrichting, doors, length } of groups.values()) {
     for (let offset = 0; ; offset += PAGE_SIZE) {
       const url = new URL(RESOURCE_URL);
       url.searchParams.set("$select", "handelsbenaming,date_extract_y(datum_eerste_toelating_dt) as y,count(*) as n");
       url.searchParams.set(
         "$where",
         `merk = ${soqlString(registerMake)} AND voertuigsoort = ${soqlString(PASSENGER_CAR)} AND inrichting = ${soqlString(inrichting)}` +
-          (doors === undefined ? "" : ` AND aantal_deuren = ${soqlString(String(doors))}`),
+          (doors === undefined ? "" : ` AND aantal_deuren = ${soqlString(String(doors))}`) +
+          (length === undefined ? "" : ` AND lengte between ${length.from} and ${length.to}`),
       );
       url.searchParams.set("$group", "handelsbenaming,y");
       url.searchParams.set("$order", "y,handelsbenaming");
@@ -246,7 +254,7 @@ export async function fetchBodyRows(derivatives: RdwBodyDerivative[]): Promise<R
       url.searchParams.set("$offset", String(offset));
       const page = (await fetchJson(url)) as { handelsbenaming?: string; y?: string; n: string }[];
       for (const row of page) {
-        rows.push({ year: Number(row.y), merk: registerMake, handelsbenaming: row.handelsbenaming ?? null, inrichting, n: row.n, ...(doors === undefined ? {} : { doors }) });
+        rows.push({ year: Number(row.y), merk: registerMake, handelsbenaming: row.handelsbenaming ?? null, inrichting, n: row.n, ...(doors === undefined ? {} : { doors }), ...(length === undefined ? {} : { length }) });
       }
       if (page.length < PAGE_SIZE) break;
     }
@@ -275,7 +283,7 @@ export function observeBodyDerivatives(
     for (const row of rows) {
       const year = Number(row.year);
       if (!Number.isInteger(year) || year < derivative.years.from || year > derivative.years.to) continue;
-      if (!bodies.has((row.inrichting ?? "").toLowerCase()) || row.doors !== derivative.doors) continue;
+      if (!bodies.has((row.inrichting ?? "").toLowerCase()) || row.doors !== derivative.doors || lengthKey(row.length) !== lengthKey(derivative.length)) continue;
       if (van ? !row.van || !isVanBody(van, row.van) : row.van) continue;
       const make = normalizeMakeName(row.merk);
       if (make !== derivative.make) continue;
@@ -293,8 +301,8 @@ export function observeBodyDerivatives(
       .filter(([, observed]) => observed.vehicles >= derivative.minVehicles)
       .sort(([left], [right]) => left - right)
       .map(([year, observed]) => ({ year, vehicles: observed.vehicles, commercialNames: observed.names.size }));
-    const { make, model, inrichting, doors } = derivative;
-    return { make, model, inrichting, ...(doors === undefined ? {} : { doors }), ...(van ? { van } : {}), years };
+    const { make, model, inrichting, doors, length } = derivative;
+    return { make, model, inrichting, ...(doors === undefined ? {} : { doors }), ...(length === undefined ? {} : { length }), ...(van ? { van } : {}), years };
   });
 }
 
