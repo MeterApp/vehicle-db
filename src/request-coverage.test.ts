@@ -1586,3 +1586,39 @@ test("the plain Mustang runs from 1979 and the Chinese e2 to 2026, each beside i
   for (const year of [1979, 1980, 1981, 1982]) expect(years("FORD", "Mustang Convertible")).not.toContain(year);
   expect(years("BYD", "e2")).toEqual(run(2019, 2026));
 });
+
+test("Australian cab chassis rows keep to their cab, and the 2.265.0 widenings to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase(), type: r.vehicleTypeId })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("TOYOTA", "HiLux Single Cab Chassis")).toEqual(run(2005, 2026));
+  expect(years("TOYOTA", "HiLux Double Cab Chassis")).toEqual(run(2014, 2026));
+  // The extra cab-chassis was dropped with the new generation and brought back in September 2017.
+  expect(years("TOYOTA", "HiLux Extra Cab Chassis")).toEqual([2014, 2015, ...run(2017, 2026)]);
+  // The double cab joined the LandCruiser 79 in 2012.
+  expect(years("TOYOTA", "LandCruiser 79 Single Cab Chassis")).toEqual(run(2007, 2026));
+  expect(years("TOYOTA", "LandCruiser 79 Double Cab Chassis")).toEqual(run(2012, 2026));
+  expect(years("MAZDA", "BT-50 Single Cab Chassis")).toEqual(run(2006, 2026));
+  expect(years("MAZDA", "BT-50 Dual Cab Chassis")).toEqual(run(2016, 2026));
+  expect(years("MAZDA", "BT-50 Freestyle Cab Chassis")).toEqual(run(2014, 2026));
+  expect(years("MITSUBISHI", "Triton Single Cab Chassis")).toEqual(run(2010, 2026));
+  expect(years("MITSUBISHI", "Triton Club Cab Chassis")).toEqual(run(2012, 2026));
+  expect(years("MITSUBISHI", "Triton Double Cab Chassis")).toEqual(run(2016, 2026));
+  for (const row of rows.filter(r => /(HILUX|LANDCRUISER 79|BT-50|TRITON) .*CAB CHASSIS$/.test(r.model))) expect(row.type, row.model).toBe(3);
+
+  expect(years("ACURA", "Legend")).toEqual(run(1986, 1995));
+  // The coupe came a year after the sedan.
+  expect(years("ACURA", "Legend Coupe")).toEqual(run(1987, 1995));
+  expect(years("ACURA", "Integra")).toEqual(expect.arrayContaining(run(1986, 2001)));
+  // The XJ changed over in 2004 without a Super V8.
+  expect(years("JAGUAR", "Super V8")).toEqual([2002, 2003, ...run(2005, 2009)]);
+  expect(years("HONDA", "Civic CRX")).toEqual(run(1984, 1991));
+  expect(years("HONDA", "Accord")).toEqual(run(1977, 2027));
+  expect(years("HONDA", "Accord Sedan")).toEqual(expect.arrayContaining(run(1984, 1992)));
+  expect(years("LAND ROVER", "Range Rover Sport SVR")).toEqual(run(2015, 2022));
+  // No Defender was built between the first one, which ended in 2016, and the new one of 2020.
+  expect(years("LAND ROVER", "Defender 90")).toEqual([...run(1984, 2016), ...run(2021, 2026)]);
+  expect(years("LAND ROVER", "Defender 110")).toEqual([...run(1983, 2016), ...run(2020, 2026)]);
+  expect(years("LAND ROVER", "Defender 130")).toEqual([...run(1992, 2016), ...run(2022, 2026)]);
+});

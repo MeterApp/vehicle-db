@@ -413,6 +413,35 @@
       ],
       "reason": "Changan issued no 2018 model year of the CS15 (Autohome, 2019-03-21): the versions listed go from 2017款 to 2019款.",
       "url": "https://www.autohome.com.cn/news/201903/931466.html"
+    },
+    {
+      "make": "JAGUAR",
+      "model": "Super V8",
+      "years": [
+        2004
+      ],
+      "reason": "The DriveClean guide lists the Super V8 for 2002, 2003 and 2005 to 2009, and none for 2004.",
+      "url": "https://driveclean.ca.gov/taxonomy/term/36683"
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "Defender 110",
+      "years": [
+        2017,
+        2018,
+        2019
+      ],
+      "reason": "The New Zealand register holds no Defender 110 between vehicle years 2016 and 2020: the first Defender ended in 2016 and the new one began in 2020.",
+      "url": "https://services.arcgis.com/CXBb7LAjgIIdcsPt/arcgis/rest/services/MVR_Mar26/FeatureServer/0/query?where=MAKE%3D%27LAND%20ROVER%27%20AND%20MODEL%20LIKE%20%27%25DEFENDER%25%27%20AND%20SUBMODEL%20LIKE%20%27%25110%25%27&groupByFieldsForStatistics=MODEL%2CSUBMODEL%2CVEHICLE_YEAR&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%5D&f=json"
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HiLux Extra Cab Chassis",
+      "years": [
+        2016
+      ],
+      "reason": "Toyota Australia said in September 2017 that it had brought back the extra cab-chassis, last sold with the previous generation.",
+      "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=e069d93e-0656-48cf-8116-beb02f89a219"
     }
   ]
 }
