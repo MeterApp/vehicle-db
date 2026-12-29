@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "source": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
-  "dataset": "RDW Gekentekende voertuigen: passenger cars (voertuigsoort Personenauto) licensed in the Netherlands by make (merk), commercial name (handelsbenaming), body (inrichting) and date of first admission (datum eerste toelating)",
+  "dataset": "RDW Gekentekende voertuigen: passenger cars (voertuigsoort Personenauto) and delivery vans (Bedrijfsauto) and delivery vans (Bedrijfsauto) and delivery vans (Bedrijfsauto) licensed in the Netherlands by make (merk), commercial name (handelsbenaming), body (inrichting) and date of first admission (datum eerste toelating)",
   "license": "Public Domain",
   "reviewedAt": "2026-12-29",
   "yearBasis": "registration-year",
-  "rule": "A body derivative year is published when passenger cars of the reviewed register make, whose normalized commercial name is one of the reviewed commercial names and whose RDW body (inrichting) is the reviewed body, first admitted in that year and inside the reviewed years, add up to at least minVehicles. Years are years of first admission in the Netherlands as the register reports them, never model years, and never extended beyond what the register shows. A body is mapped only when the catalog model name is the maker's own designation for that body of the nameplate in the reviewed years (BMW M3 Coupé from the E36 on, M3 Cabrio from the E30 on); the years field bounds it to those generations, because RDW also records some bodies of earlier generations under that inrichting. Commercial names that are their own catalog models (M3 GT COUPE, M3 CSL, M3 GTS) are not counted. A year without enough registrations is not evidence the body was absent. A mapping with doors counts only cars with that many side doors (aantal_deuren, which leaves out the tailgate): two side doors on a hatchback or short SUV is the body its maker sells as the three-door, and the row is named \"<nameplate> 3-DOOR\" unless the maker has a name of its own for it (C4 Coupe, Ibiza SC). A year without enough of them, and the stragglers after the body left sale, stay out.",
+  "rule": "A body derivative year is published when passenger cars of the reviewed register make, whose normalized commercial name is one of the reviewed commercial names and whose RDW body (inrichting) is the reviewed body, first admitted in that year and inside the reviewed years, add up to at least minVehicles. Years are years of first admission in the Netherlands as the register reports them, never model years, and never extended beyond what the register shows. A body is mapped only when the catalog model name is the maker's own designation for that body of the nameplate in the reviewed years (BMW M3 Coupé from the E36 on, M3 Cabrio from the E30 on); the years field bounds it to those generations, because RDW also records some bodies of earlier generations under that inrichting. Commercial names that are their own catalog models (M3 GT COUPE, M3 CSL, M3 GTS) are not counted. A year without enough registrations is not evidence the body was absent. A mapping with doors counts only cars with that many side doors (aantal_deuren, which leaves out the tailgate): two side doors on a hatchback or short SUV is the body its maker sells as the three-door, and the row is named \"<nameplate> 3-DOOR\" unless the maker has a name of its own for it (C4 Coupe, Ibiza SC). A year without enough of them, and the stragglers after the body left sale, stay out. A mapping with van counts delivery vans (voertuigsoort Bedrijfsauto, inrichting gesloten opbouw) whose commercial name matches namePattern, by recorded seats and size: two or three seats is the panel van, four to seven the crew van, and sizes in centimetres tell the long body from the short. The row is named \"<nameplate> VAN\", \"<nameplate> VAN L2\" and \"<nameplate> CREW VAN\" unless the maker has a name of its own for it (Doblo Cargo, Caddy Cargo, Proace Van Long, Vito Mixto). seatsUnrecorded also counts vans without a seat count, only where the register shows no crew van under that name.",
   "derivatives": [
     {
       "make": "BMW",
@@ -1891,6 +1891,1265 @@
       },
       "minVehicles": 20,
       "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/SEAT_Ibiza (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. SEAT names the three-door of the fourth Ibiza the Ibiza SC (SportCoupe)."
+    },
+    {
+      "make": "CITROEN",
+      "registerMake": "CITROEN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "BERLINGO",
+        "namePattern": "^BERLINGO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true
+      },
+      "model": "BERLINGO VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 1997,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo (retrieved 2026-12-29); the register counts its seats."
+    },
+    {
+      "make": "CITROEN",
+      "registerMake": "CITROEN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "BERLINGO",
+        "namePattern": "^BERLINGO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "length": {
+              "from": 455,
+              "to": 480
+            }
+          }
+        ]
+      },
+      "model": "BERLINGO VAN L2",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2011,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo (retrieved 2026-12-29); the register counts its seats and size. The long body: 4.63 m on the second Berlingo, 4.75 m on the third."
+    },
+    {
+      "make": "FIAT",
+      "registerMake": "FIAT",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "DOBLO",
+        "namePattern": "^DOBLO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 250,
+              "to": 280
+            }
+          }
+        ]
+      },
+      "model": "DOBLO CARGO",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2001,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Fiat_Dobl%C3%B2 (retrieved 2026-12-29); the register counts its seats and size. Fiat names the van of the Doblo the Doblo Cargo. From 2023 it is the Berlingo's twin."
+    },
+    {
+      "make": "FIAT",
+      "registerMake": "FIAT",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "DOBLO",
+        "namePattern": "^DOBLO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 290,
+              "to": 315
+            }
+          }
+        ]
+      },
+      "model": "DOBLO CARGO MAXI",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2006,
+        "to": 2022
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Fiat_Dobl%C3%B2 (retrieved 2026-12-29); the register counts its seats and size. Fiat names the long wheelbase Maxi."
+    },
+    {
+      "make": "FORD",
+      "registerMake": "FORD",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSIT CONNECT",
+        "namePattern": "^TRANSIT CONNECT\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true,
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 260,
+              "to": 280
+            }
+          }
+        ]
+      },
+      "model": "TRANSIT CONNECT VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2003,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Ford_Transit_Connect (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "FORD",
+      "registerMake": "FORD",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSIT CONNECT",
+        "namePattern": "^TRANSIT CONNECT\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true,
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 290,
+              "to": 310
+            }
+          }
+        ]
+      },
+      "model": "TRANSIT CONNECT VAN L2",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2003,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Ford_Transit_Connect (retrieved 2026-12-29); the register counts its seats and size. The long wheelbase, L2 in Ford price lists from 2013."
+    },
+    {
+      "make": "FORD",
+      "registerMake": "FORD",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSIT COURIER",
+        "namePattern": "^TRANSIT COURIER\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        }
+      },
+      "model": "TRANSIT COURIER VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2014,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Ford_Transit_Courier (retrieved 2026-12-29); the register counts its seats."
+    },
+    {
+      "make": "FORD",
+      "registerMake": "FORD",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSIT CUSTOM",
+        "namePattern": "^TRANSIT CUSTOM\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 290,
+              "to": 315
+            }
+          }
+        ]
+      },
+      "model": "TRANSIT CUSTOM VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2012,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Ford_Transit_Custom (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "FORD",
+      "registerMake": "FORD",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSIT CUSTOM",
+        "namePattern": "^TRANSIT CUSTOM\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 330,
+              "to": 350
+            }
+          }
+        ]
+      },
+      "model": "TRANSIT CUSTOM VAN L2",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2013,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Ford_Transit_Custom (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "FORD",
+      "registerMake": "FORD",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSIT CUSTOM",
+        "namePattern": "^TRANSIT CUSTOM\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "model": "TRANSIT CUSTOM CREW VAN",
+      "bodyStyle": "Crew van",
+      "years": {
+        "from": 2012,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The crew van of this nameplate, a body named in https://en.wikipedia.org/wiki/Ford_Transit_Custom (retrieved 2026-12-29); the register counts its seats. Ford calls the closed van with a second row the double cab-in-van."
+    },
+    {
+      "make": "NISSAN",
+      "registerMake": "NISSAN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "NV300",
+        "namePattern": "^NV300\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 305,
+              "to": 315
+            }
+          }
+        ]
+      },
+      "model": "NV300 VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2017,
+        "to": 2021
+      },
+      "minVehicles": 10,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Trafic (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "NISSAN",
+      "registerMake": "NISSAN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "NV300",
+        "namePattern": "^NV300\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 345,
+              "to": 355
+            }
+          }
+        ]
+      },
+      "model": "NV300 VAN L2",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2017,
+        "to": 2021
+      },
+      "minVehicles": 10,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Trafic (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "NISSAN",
+      "registerMake": "NISSAN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "NV300",
+        "namePattern": "^NV300\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "model": "NV300 CREW VAN",
+      "bodyStyle": "Crew van",
+      "years": {
+        "from": 2017,
+        "to": 2021
+      },
+      "minVehicles": 10,
+      "note": "The crew van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Trafic (retrieved 2026-12-29); the register counts its seats."
+    },
+    {
+      "make": "NISSAN",
+      "registerMake": "NISSAN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PRIMASTAR",
+        "namePattern": "^PRIMASTAR\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 305,
+              "to": 315
+            }
+          }
+        ]
+      },
+      "model": "PRIMASTAR VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2003,
+        "to": 2024
+      },
+      "minVehicles": 10,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Trafic (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "NISSAN",
+      "registerMake": "NISSAN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PRIMASTAR",
+        "namePattern": "^PRIMASTAR\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 345,
+              "to": 355
+            }
+          }
+        ]
+      },
+      "model": "PRIMASTAR VAN L2",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2003,
+        "to": 2024
+      },
+      "minVehicles": 10,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Trafic (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "NISSAN",
+      "registerMake": "NISSAN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PRIMASTAR",
+        "namePattern": "^PRIMASTAR\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "model": "PRIMASTAR CREW VAN",
+      "bodyStyle": "Crew van",
+      "years": {
+        "from": 2003,
+        "to": 2024
+      },
+      "minVehicles": 10,
+      "note": "The crew van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Trafic (retrieved 2026-12-29); the register counts its seats."
+    },
+    {
+      "make": "NISSAN",
+      "registerMake": "NISSAN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "NV400",
+        "namePattern": "^NV400\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 365,
+              "to": 375
+            }
+          }
+        ]
+      },
+      "model": "NV400 VAN L2",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2012,
+        "to": 2021
+      },
+      "minVehicles": 10,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Master (retrieved 2026-12-29); the register counts its seats and size. The L2 body, 3.68 m between the axles; L1 and L3 are too few to date."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "COMBO",
+        "namePattern": "^COMBO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true,
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 245,
+              "to": 277
+            }
+          }
+        ]
+      },
+      "model": "COMBO VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 1996,
+        "to": 2018
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://de.wikipedia.org/wiki/Opel_Combo (retrieved 2026-12-29); the register counts its seats and size. The Combo B, C and D; the van of the Combo E is the Combo Cargo."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "COMBO",
+        "namePattern": "^COMBO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 305,
+              "to": 315
+            }
+          }
+        ]
+      },
+      "model": "COMBO VAN L2",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2012,
+        "to": 2018
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://de.wikipedia.org/wiki/Opel_Combo (retrieved 2026-12-29); the register counts its seats and size. The long wheelbase of the Combo D."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "COMBO",
+        "namePattern": "^COMBO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 278,
+              "to": 280
+            }
+          }
+        ]
+      },
+      "model": "COMBO CARGO",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2019,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://de.wikipedia.org/wiki/Opel_Combo (retrieved 2026-12-29); the register counts its seats and size. Opel names the van of the Combo E the Combo Cargo."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "COMBO",
+        "namePattern": "^COMBO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 295,
+              "to": 300
+            }
+          }
+        ]
+      },
+      "model": "COMBO CARGO XL",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2019,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://de.wikipedia.org/wiki/Opel_Combo (retrieved 2026-12-29); the register counts its seats and size. Opel names the long body XL."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "VIVARO",
+        "namePattern": "^VIVARO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 305,
+              "to": 315
+            }
+          },
+          {
+            "wheelbase": {
+              "from": 326,
+              "to": 330
+            },
+            "length": {
+              "from": 490,
+              "to": 500
+            }
+          }
+        ]
+      },
+      "model": "VIVARO VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2002,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://de.wikipedia.org/wiki/Opel_Vivaro (retrieved 2026-12-29); the register counts its seats and size. L1: the short wheelbase to 2019, the 4.96 m body from 2019."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "VIVARO",
+        "namePattern": "^VIVARO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 345,
+              "to": 355
+            }
+          },
+          {
+            "wheelbase": {
+              "from": 326,
+              "to": 330
+            },
+            "length": {
+              "from": 528,
+              "to": 536
+            }
+          }
+        ]
+      },
+      "model": "VIVARO VAN L2",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2002,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://de.wikipedia.org/wiki/Opel_Vivaro (retrieved 2026-12-29); the register counts its seats and size. L2: the long wheelbase to 2019, the 5.31 m body from 2019."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "VIVARO",
+        "namePattern": "^VIVARO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "model": "VIVARO CREW VAN",
+      "bodyStyle": "Crew van",
+      "years": {
+        "from": 2002,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The crew van of this nameplate, a body named in https://de.wikipedia.org/wiki/Opel_Vivaro (retrieved 2026-12-29); the register counts its seats. Opel names it Doppelkabine."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "MOVANO",
+        "namePattern": "^MOVANO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "model": "MOVANO CREW VAN",
+      "bodyStyle": "Crew van",
+      "years": {
+        "from": 2011,
+        "to": 2024
+      },
+      "minVehicles": 10,
+      "note": "The crew van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Master (retrieved 2026-12-29); the register counts its seats. Opel names it Doppelkabine."
+    },
+    {
+      "make": "RENAULT",
+      "registerMake": "RENAULT",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRAFIC",
+        "namePattern": "^TRAFIC\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 305,
+              "to": 315
+            }
+          }
+        ]
+      },
+      "model": "TRAFIC VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2002,
+        "to": 2024
+      },
+      "minVehicles": 12,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Trafic (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "RENAULT",
+      "registerMake": "RENAULT",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRAFIC",
+        "namePattern": "^TRAFIC\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 345,
+              "to": 355
+            }
+          }
+        ]
+      },
+      "model": "TRAFIC VAN L2",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2005,
+        "to": 2024
+      },
+      "minVehicles": 15,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Trafic (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "RENAULT",
+      "registerMake": "RENAULT",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRAFIC",
+        "namePattern": "^TRAFIC\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "model": "TRAFIC CREW VAN",
+      "bodyStyle": "Crew van",
+      "years": {
+        "from": 2002,
+        "to": 2024
+      },
+      "minVehicles": 15,
+      "note": "The crew van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Trafic (retrieved 2026-12-29); the register counts its seats."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "CADDY",
+        "namePattern": "^CADDY\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true,
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 255,
+              "to": 272
+            }
+          }
+        ]
+      },
+      "model": "CADDY VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 1996,
+        "to": 2020
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Volkswagen_Caddy (retrieved 2026-12-29); the register counts its seats and size. The Caddy of the types 9K and 2K; the van of the fifth Caddy is the Caddy Cargo."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "CADDY",
+        "namePattern": "^CADDY\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 298,
+              "to": 303
+            }
+          }
+        ]
+      },
+      "model": "CADDY MAXI VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2008,
+        "to": 2020
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Volkswagen_Caddy (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "CADDY",
+        "namePattern": "^CADDY\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 274,
+              "to": 278
+            }
+          }
+        ]
+      },
+      "model": "CADDY CARGO",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2021,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Volkswagen_Caddy (retrieved 2026-12-29); the register counts its seats and size. Volkswagen names the van of the fifth Caddy the Caddy Cargo."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "CADDY",
+        "namePattern": "^CADDY\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 295,
+              "to": 299
+            }
+          }
+        ]
+      },
+      "model": "CADDY CARGO MAXI",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2021,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Volkswagen_Caddy (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSPORTER",
+        "namePattern": "^TRANSPORTER\\b(?!.*(D\\.C|\\bDC\\b|DOUBLE))(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true,
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 290,
+              "to": 312
+            }
+          }
+        ]
+      },
+      "model": "TRANSPORTER VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2000,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Volkswagen_Transporter_(T5) (retrieved 2026-12-29); the register counts its seats and size. T4 vans have no seats recorded; a double cab says so in its commercial name (D.C.) and is left out."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSPORTER",
+        "namePattern": "^TRANSPORTER\\b(?!.*(D\\.C|\\bDC\\b|DOUBLE))(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true,
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 330,
+              "to": 352
+            }
+          }
+        ]
+      },
+      "model": "TRANSPORTER VAN L2",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2001,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Volkswagen_Transporter_(T5) (retrieved 2026-12-29); the register counts its seats and size. T4 vans have no seats recorded; a double cab says so in its commercial name (D.C.) and is left out."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSPORTER",
+        "namePattern": "^TRANSPORTER\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "model": "TRANSPORTER CREW VAN",
+      "bodyStyle": "Crew van",
+      "years": {
+        "from": 2003,
+        "to": 2024
+      },
+      "minVehicles": 20,
+      "note": "The crew van of this nameplate, a body named in https://en.wikipedia.org/wiki/Volkswagen_Transporter_(T5) (retrieved 2026-12-29); the register counts its seats. The closed van with a second row, not the pickup (TRANSPORTER DOUBLE CAB)."
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "registerMake": "MERCEDES-BENZ",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "VITO",
+        "namePattern": "^(639 )?VITO\\b(?!.*TOURER)",
+        "seats": {
+          "from": 2,
+          "to": 3
+        }
+      },
+      "model": "VITO VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2004,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Mercedes-Benz_Vito (retrieved 2026-12-29); the register counts its seats. The types 639 and 447; the register names the 638 by its engine only (108 CDI)."
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "registerMake": "MERCEDES-BENZ",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "VITO",
+        "namePattern": "^(639 )?VITO\\b(?!.*TOURER)",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "model": "VITO MIXTO",
+      "bodyStyle": "Crew van",
+      "years": {
+        "from": 2004,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The crew van of this nameplate, a body named in https://en.wikipedia.org/wiki/Mercedes-Benz_Vito (retrieved 2026-12-29); the register counts its seats. Mercedes-Benz names the closed van with a second row the Vito Mixto (https://en.wikipedia.org/wiki/Mercedes-Benz_Vito calls it crewcab)."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PROACE",
+        "namePattern": "^PROACE\\b(?!.*(CITY|MAX|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 298,
+              "to": 302
+            }
+          },
+          {
+            "wheelbase": {
+              "from": 326,
+              "to": 330
+            },
+            "length": {
+              "from": 490,
+              "to": 500
+            }
+          }
+        ]
+      },
+      "model": "PROACE VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2013,
+        "to": 2026
+      },
+      "minVehicles": 15,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Toyota_ProAce (retrieved 2026-12-29); the register counts its seats and size. The short wheelbase to 2016, the Medium body from 2016."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PROACE",
+        "namePattern": "^PROACE\\b(?!.*(CITY|MAX|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "length": {
+              "from": 455,
+              "to": 465
+            }
+          }
+        ]
+      },
+      "model": "PROACE VAN COMPACT",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2017,
+        "to": 2022
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Toyota_ProAce (retrieved 2026-12-29); the register counts its seats and size. Toyota names the 4.61 m body Compact."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PROACE",
+        "namePattern": "^PROACE\\b(?!.*(CITY|MAX|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 310,
+              "to": 314
+            }
+          },
+          {
+            "wheelbase": {
+              "from": 326,
+              "to": 330
+            },
+            "length": {
+              "from": 528,
+              "to": 536
+            }
+          }
+        ]
+      },
+      "model": "PROACE VAN LONG",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2014,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Toyota_ProAce (retrieved 2026-12-29); the register counts its seats and size. Toyota names the 5.31 m body Long; to 2016 the long wheelbase."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PROACE",
+        "namePattern": "^PROACE\\b(?!.*(CITY|MAX|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "model": "PROACE CREW VAN",
+      "bodyStyle": "Crew van",
+      "years": {
+        "from": 2014,
+        "to": 2025
+      },
+      "minVehicles": 10,
+      "note": "The crew van of this nameplate, a body named in https://en.wikipedia.org/wiki/Toyota_ProAce (retrieved 2026-12-29); the register counts its seats."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PROACE",
+        "namePattern": "^PROACE CITY\\b(?!.*ELECTRIC)",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 278,
+              "to": 280
+            }
+          }
+        ]
+      },
+      "model": "PROACE CITY VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2020,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PROACE",
+        "namePattern": "^PROACE CITY\\b(?!.*ELECTRIC)",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 295,
+              "to": 300
+            }
+          }
+        ]
+      },
+      "model": "PROACE CITY VAN LONG",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2020,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo (retrieved 2026-12-29); the register counts its seats and size. Toyota names the 4.75 m body Long."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [
+        "VIVARO",
+        "VIVARO-B",
+        "VIVARO COMBI"
+      ],
+      "inrichting": "MPV",
+      "model": "VIVARO COMBI",
+      "bodyStyle": "Passenger van",
+      "years": {
+        "from": 2004,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The passenger van with side windows and up to nine seats, named the Vivaro Combi in https://de.wikipedia.org/wiki/Opel_Vivaro (retrieved 2026-12-29). The Vivaro Life has its own commercial name and is not counted."
     }
   ]
 }

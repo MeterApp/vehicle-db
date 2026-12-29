@@ -4976,6 +4976,4493 @@
           "commercialNames": 1
         }
       ]
+    },
+    {
+      "make": "CITROEN",
+      "model": "BERLINGO VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "BERLINGO",
+        "namePattern": "^BERLINGO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true
+      },
+      "years": [
+        {
+          "year": 1997,
+          "vehicles": 134,
+          "commercialNames": 10
+        },
+        {
+          "year": 1998,
+          "vehicles": 181,
+          "commercialNames": 11
+        },
+        {
+          "year": 1999,
+          "vehicles": 145,
+          "commercialNames": 9
+        },
+        {
+          "year": 2000,
+          "vehicles": 308,
+          "commercialNames": 9
+        },
+        {
+          "year": 2001,
+          "vehicles": 382,
+          "commercialNames": 7
+        },
+        {
+          "year": 2002,
+          "vehicles": 374,
+          "commercialNames": 4
+        },
+        {
+          "year": 2003,
+          "vehicles": 604,
+          "commercialNames": 7
+        },
+        {
+          "year": 2004,
+          "vehicles": 660,
+          "commercialNames": 6
+        },
+        {
+          "year": 2005,
+          "vehicles": 509,
+          "commercialNames": 5
+        },
+        {
+          "year": 2006,
+          "vehicles": 531,
+          "commercialNames": 7
+        },
+        {
+          "year": 2007,
+          "vehicles": 690,
+          "commercialNames": 8
+        },
+        {
+          "year": 2008,
+          "vehicles": 755,
+          "commercialNames": 9
+        },
+        {
+          "year": 2009,
+          "vehicles": 883,
+          "commercialNames": 16
+        },
+        {
+          "year": 2010,
+          "vehicles": 725,
+          "commercialNames": 13
+        },
+        {
+          "year": 2011,
+          "vehicles": 868,
+          "commercialNames": 8
+        },
+        {
+          "year": 2012,
+          "vehicles": 1064,
+          "commercialNames": 6
+        },
+        {
+          "year": 2013,
+          "vehicles": 1360,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 1515,
+          "commercialNames": 3
+        },
+        {
+          "year": 2015,
+          "vehicles": 1404,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 1344,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 1435,
+          "commercialNames": 2
+        },
+        {
+          "year": 2018,
+          "vehicles": 1469,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 1436,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 1145,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 1209,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 621,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 558,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 1450,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "CITROEN",
+      "model": "BERLINGO VAN L2",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "BERLINGO",
+        "namePattern": "^BERLINGO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "length": {
+              "from": 455,
+              "to": 480
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2011,
+          "vehicles": 37,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 70,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 73,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 76,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 77,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 71,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 72,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 64,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 167,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 125,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 143,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 62,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 89,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 252,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "FIAT",
+      "model": "DOBLO CARGO",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "DOBLO",
+        "namePattern": "^DOBLO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 250,
+              "to": 280
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2001,
+          "vehicles": 35,
+          "commercialNames": 3
+        },
+        {
+          "year": 2002,
+          "vehicles": 79,
+          "commercialNames": 3
+        },
+        {
+          "year": 2003,
+          "vehicles": 120,
+          "commercialNames": 4
+        },
+        {
+          "year": 2004,
+          "vehicles": 145,
+          "commercialNames": 3
+        },
+        {
+          "year": 2005,
+          "vehicles": 125,
+          "commercialNames": 3
+        },
+        {
+          "year": 2006,
+          "vehicles": 244,
+          "commercialNames": 4
+        },
+        {
+          "year": 2007,
+          "vehicles": 340,
+          "commercialNames": 3
+        },
+        {
+          "year": 2008,
+          "vehicles": 322,
+          "commercialNames": 3
+        },
+        {
+          "year": 2009,
+          "vehicles": 276,
+          "commercialNames": 2
+        },
+        {
+          "year": 2010,
+          "vehicles": 377,
+          "commercialNames": 2
+        },
+        {
+          "year": 2011,
+          "vehicles": 494,
+          "commercialNames": 2
+        },
+        {
+          "year": 2012,
+          "vehicles": 415,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 464,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 452,
+          "commercialNames": 2
+        },
+        {
+          "year": 2015,
+          "vehicles": 785,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 820,
+          "commercialNames": 2
+        },
+        {
+          "year": 2017,
+          "vehicles": 673,
+          "commercialNames": 2
+        },
+        {
+          "year": 2018,
+          "vehicles": 724,
+          "commercialNames": 2
+        },
+        {
+          "year": 2019,
+          "vehicles": 782,
+          "commercialNames": 2
+        },
+        {
+          "year": 2020,
+          "vehicles": 422,
+          "commercialNames": 2
+        },
+        {
+          "year": 2021,
+          "vehicles": 315,
+          "commercialNames": 2
+        },
+        {
+          "year": 2022,
+          "vehicles": 420,
+          "commercialNames": 2
+        },
+        {
+          "year": 2023,
+          "vehicles": 208,
+          "commercialNames": 2
+        },
+        {
+          "year": 2024,
+          "vehicles": 576,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "FIAT",
+      "model": "DOBLO CARGO MAXI",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "DOBLO",
+        "namePattern": "^DOBLO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 290,
+              "to": 315
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2006,
+          "vehicles": 82,
+          "commercialNames": 3
+        },
+        {
+          "year": 2007,
+          "vehicles": 106,
+          "commercialNames": 2
+        },
+        {
+          "year": 2008,
+          "vehicles": 175,
+          "commercialNames": 3
+        },
+        {
+          "year": 2009,
+          "vehicles": 126,
+          "commercialNames": 2
+        },
+        {
+          "year": 2010,
+          "vehicles": 137,
+          "commercialNames": 4
+        },
+        {
+          "year": 2011,
+          "vehicles": 197,
+          "commercialNames": 2
+        },
+        {
+          "year": 2012,
+          "vehicles": 208,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 179,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 141,
+          "commercialNames": 4
+        },
+        {
+          "year": 2015,
+          "vehicles": 223,
+          "commercialNames": 3
+        },
+        {
+          "year": 2016,
+          "vehicles": 244,
+          "commercialNames": 2
+        },
+        {
+          "year": 2017,
+          "vehicles": 284,
+          "commercialNames": 2
+        },
+        {
+          "year": 2018,
+          "vehicles": 534,
+          "commercialNames": 2
+        },
+        {
+          "year": 2019,
+          "vehicles": 594,
+          "commercialNames": 2
+        },
+        {
+          "year": 2020,
+          "vehicles": 209,
+          "commercialNames": 2
+        },
+        {
+          "year": 2021,
+          "vehicles": 221,
+          "commercialNames": 2
+        },
+        {
+          "year": 2022,
+          "vehicles": 142,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "FORD",
+      "model": "TRANSIT CONNECT VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSIT CONNECT",
+        "namePattern": "^TRANSIT CONNECT\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true,
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 260,
+              "to": 280
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2003,
+          "vehicles": 76,
+          "commercialNames": 6
+        },
+        {
+          "year": 2004,
+          "vehicles": 166,
+          "commercialNames": 8
+        },
+        {
+          "year": 2005,
+          "vehicles": 198,
+          "commercialNames": 7
+        },
+        {
+          "year": 2006,
+          "vehicles": 285,
+          "commercialNames": 11
+        },
+        {
+          "year": 2007,
+          "vehicles": 402,
+          "commercialNames": 9
+        },
+        {
+          "year": 2008,
+          "vehicles": 415,
+          "commercialNames": 10
+        },
+        {
+          "year": 2009,
+          "vehicles": 297,
+          "commercialNames": 14
+        },
+        {
+          "year": 2010,
+          "vehicles": 346,
+          "commercialNames": 10
+        },
+        {
+          "year": 2011,
+          "vehicles": 456,
+          "commercialNames": 4
+        },
+        {
+          "year": 2012,
+          "vehicles": 367,
+          "commercialNames": 3
+        },
+        {
+          "year": 2013,
+          "vehicles": 436,
+          "commercialNames": 2
+        },
+        {
+          "year": 2014,
+          "vehicles": 1053,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 1185,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 1327,
+          "commercialNames": 3
+        },
+        {
+          "year": 2017,
+          "vehicles": 1448,
+          "commercialNames": 2
+        },
+        {
+          "year": 2018,
+          "vehicles": 1464,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 1406,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 941,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 880,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 592,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 748,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 384,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 90,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 163,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "FORD",
+      "model": "TRANSIT CONNECT VAN L2",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSIT CONNECT",
+        "namePattern": "^TRANSIT CONNECT\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true,
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 290,
+              "to": 310
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2003,
+          "vehicles": 55,
+          "commercialNames": 5
+        },
+        {
+          "year": 2004,
+          "vehicles": 64,
+          "commercialNames": 5
+        },
+        {
+          "year": 2005,
+          "vehicles": 67,
+          "commercialNames": 7
+        },
+        {
+          "year": 2006,
+          "vehicles": 79,
+          "commercialNames": 6
+        },
+        {
+          "year": 2007,
+          "vehicles": 167,
+          "commercialNames": 6
+        },
+        {
+          "year": 2008,
+          "vehicles": 202,
+          "commercialNames": 4
+        },
+        {
+          "year": 2009,
+          "vehicles": 173,
+          "commercialNames": 7
+        },
+        {
+          "year": 2010,
+          "vehicles": 122,
+          "commercialNames": 7
+        },
+        {
+          "year": 2011,
+          "vehicles": 154,
+          "commercialNames": 5
+        },
+        {
+          "year": 2012,
+          "vehicles": 162,
+          "commercialNames": 4
+        },
+        {
+          "year": 2013,
+          "vehicles": 149,
+          "commercialNames": 2
+        },
+        {
+          "year": 2014,
+          "vehicles": 690,
+          "commercialNames": 2
+        },
+        {
+          "year": 2015,
+          "vehicles": 1019,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 1417,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 1418,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 1667,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 1658,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 1394,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 1402,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 1232,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 1711,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 1895,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 241,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 218,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "FORD",
+      "model": "TRANSIT COURIER VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSIT COURIER",
+        "namePattern": "^TRANSIT COURIER\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        }
+      },
+      "years": [
+        {
+          "year": 2014,
+          "vehicles": 190,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 578,
+          "commercialNames": 2
+        },
+        {
+          "year": 2016,
+          "vehicles": 705,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 757,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 828,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 703,
+          "commercialNames": 2
+        },
+        {
+          "year": 2020,
+          "vehicles": 555,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 550,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 590,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 579,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 1454,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 429,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 784,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "FORD",
+      "model": "TRANSIT CUSTOM VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSIT CUSTOM",
+        "namePattern": "^TRANSIT CUSTOM\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 290,
+              "to": 315
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2012,
+          "vehicles": 32,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 885,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 1343,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 1591,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 2179,
+          "commercialNames": 2
+        },
+        {
+          "year": 2017,
+          "vehicles": 2040,
+          "commercialNames": 3
+        },
+        {
+          "year": 2018,
+          "vehicles": 2503,
+          "commercialNames": 3
+        },
+        {
+          "year": 2019,
+          "vehicles": 2213,
+          "commercialNames": 2
+        },
+        {
+          "year": 2020,
+          "vehicles": 1909,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 1786,
+          "commercialNames": 5
+        },
+        {
+          "year": 2022,
+          "vehicles": 1722,
+          "commercialNames": 6
+        },
+        {
+          "year": 2023,
+          "vehicles": 1351,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 3007,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 851,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 1006,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "FORD",
+      "model": "TRANSIT CUSTOM VAN L2",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSIT CUSTOM",
+        "namePattern": "^TRANSIT CUSTOM\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 330,
+              "to": 350
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2013,
+          "vehicles": 311,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 572,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 805,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 1402,
+          "commercialNames": 2
+        },
+        {
+          "year": 2017,
+          "vehicles": 1456,
+          "commercialNames": 2
+        },
+        {
+          "year": 2018,
+          "vehicles": 2015,
+          "commercialNames": 3
+        },
+        {
+          "year": 2019,
+          "vehicles": 2160,
+          "commercialNames": 3
+        },
+        {
+          "year": 2020,
+          "vehicles": 2104,
+          "commercialNames": 3
+        },
+        {
+          "year": 2021,
+          "vehicles": 2484,
+          "commercialNames": 7
+        },
+        {
+          "year": 2022,
+          "vehicles": 2380,
+          "commercialNames": 4
+        },
+        {
+          "year": 2023,
+          "vehicles": 2332,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 7932,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 1826,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 2508,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "FORD",
+      "model": "TRANSIT CUSTOM CREW VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSIT CUSTOM",
+        "namePattern": "^TRANSIT CUSTOM\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "years": [
+        {
+          "year": 2012,
+          "vehicles": 32,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 561,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 700,
+          "commercialNames": 2
+        },
+        {
+          "year": 2015,
+          "vehicles": 704,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 1134,
+          "commercialNames": 2
+        },
+        {
+          "year": 2017,
+          "vehicles": 1187,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 1192,
+          "commercialNames": 2
+        },
+        {
+          "year": 2019,
+          "vehicles": 1379,
+          "commercialNames": 4
+        },
+        {
+          "year": 2020,
+          "vehicles": 1212,
+          "commercialNames": 5
+        },
+        {
+          "year": 2021,
+          "vehicles": 1234,
+          "commercialNames": 3
+        },
+        {
+          "year": 2022,
+          "vehicles": 1175,
+          "commercialNames": 2
+        },
+        {
+          "year": 2023,
+          "vehicles": 834,
+          "commercialNames": 2
+        },
+        {
+          "year": 2024,
+          "vehicles": 1084,
+          "commercialNames": 2
+        },
+        {
+          "year": 2025,
+          "vehicles": 476,
+          "commercialNames": 2
+        },
+        {
+          "year": 2026,
+          "vehicles": 468,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV300 VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "NV300",
+        "namePattern": "^NV300\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 305,
+              "to": 315
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2017,
+          "vehicles": 114,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 65,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 69,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 59,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 54,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV300 VAN L2",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "NV300",
+        "namePattern": "^NV300\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 345,
+              "to": 355
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2017,
+          "vehicles": 119,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 110,
+          "commercialNames": 2
+        },
+        {
+          "year": 2019,
+          "vehicles": 184,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 114,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 156,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV300 CREW VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "NV300",
+        "namePattern": "^NV300\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "years": [
+        {
+          "year": 2017,
+          "vehicles": 32,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 31,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 29,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 34,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 18,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "NISSAN",
+      "model": "PRIMASTAR VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PRIMASTAR",
+        "namePattern": "^PRIMASTAR\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 305,
+              "to": 315
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2003,
+          "vehicles": 54,
+          "commercialNames": 6
+        },
+        {
+          "year": 2004,
+          "vehicles": 51,
+          "commercialNames": 3
+        },
+        {
+          "year": 2005,
+          "vehicles": 75,
+          "commercialNames": 5
+        },
+        {
+          "year": 2006,
+          "vehicles": 86,
+          "commercialNames": 5
+        },
+        {
+          "year": 2007,
+          "vehicles": 65,
+          "commercialNames": 3
+        },
+        {
+          "year": 2008,
+          "vehicles": 81,
+          "commercialNames": 3
+        },
+        {
+          "year": 2009,
+          "vehicles": 41,
+          "commercialNames": 3
+        },
+        {
+          "year": 2010,
+          "vehicles": 52,
+          "commercialNames": 3
+        },
+        {
+          "year": 2011,
+          "vehicles": 48,
+          "commercialNames": 3
+        },
+        {
+          "year": 2012,
+          "vehicles": 43,
+          "commercialNames": 3
+        },
+        {
+          "year": 2013,
+          "vehicles": 68,
+          "commercialNames": 2
+        },
+        {
+          "year": 2014,
+          "vehicles": 83,
+          "commercialNames": 2
+        },
+        {
+          "year": 2015,
+          "vehicles": 27,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 40,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 31,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 68,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "NISSAN",
+      "model": "PRIMASTAR VAN L2",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PRIMASTAR",
+        "namePattern": "^PRIMASTAR\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 345,
+              "to": 355
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2004,
+          "vehicles": 23,
+          "commercialNames": 2
+        },
+        {
+          "year": 2005,
+          "vehicles": 22,
+          "commercialNames": 3
+        },
+        {
+          "year": 2006,
+          "vehicles": 30,
+          "commercialNames": 4
+        },
+        {
+          "year": 2007,
+          "vehicles": 44,
+          "commercialNames": 3
+        },
+        {
+          "year": 2008,
+          "vehicles": 49,
+          "commercialNames": 2
+        },
+        {
+          "year": 2009,
+          "vehicles": 19,
+          "commercialNames": 3
+        },
+        {
+          "year": 2010,
+          "vehicles": 34,
+          "commercialNames": 3
+        },
+        {
+          "year": 2011,
+          "vehicles": 24,
+          "commercialNames": 2
+        },
+        {
+          "year": 2012,
+          "vehicles": 34,
+          "commercialNames": 2
+        },
+        {
+          "year": 2013,
+          "vehicles": 28,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 56,
+          "commercialNames": 2
+        },
+        {
+          "year": 2015,
+          "vehicles": 18,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 234,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 408,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 604,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "NISSAN",
+      "model": "PRIMASTAR CREW VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PRIMASTAR",
+        "namePattern": "^PRIMASTAR\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "years": [
+        {
+          "year": 2003,
+          "vehicles": 18,
+          "commercialNames": 6
+        },
+        {
+          "year": 2004,
+          "vehicles": 73,
+          "commercialNames": 5
+        },
+        {
+          "year": 2005,
+          "vehicles": 33,
+          "commercialNames": 5
+        },
+        {
+          "year": 2006,
+          "vehicles": 46,
+          "commercialNames": 8
+        },
+        {
+          "year": 2007,
+          "vehicles": 32,
+          "commercialNames": 6
+        },
+        {
+          "year": 2008,
+          "vehicles": 31,
+          "commercialNames": 4
+        },
+        {
+          "year": 2009,
+          "vehicles": 10,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 19,
+          "commercialNames": 5
+        },
+        {
+          "year": 2011,
+          "vehicles": 21,
+          "commercialNames": 3
+        },
+        {
+          "year": 2012,
+          "vehicles": 21,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 12,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 22,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 18,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 26,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 85,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV400 VAN L2",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "NV400",
+        "namePattern": "^NV400\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 365,
+              "to": 375
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2012,
+          "vehicles": 50,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 49,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 39,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 56,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 55,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 47,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 67,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 53,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 49,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 43,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "OPEL",
+      "model": "COMBO VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "COMBO",
+        "namePattern": "^COMBO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true,
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 245,
+              "to": 277
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 1996,
+          "vehicles": 51,
+          "commercialNames": 7
+        },
+        {
+          "year": 1997,
+          "vehicles": 46,
+          "commercialNames": 6
+        },
+        {
+          "year": 1998,
+          "vehicles": 57,
+          "commercialNames": 6
+        },
+        {
+          "year": 1999,
+          "vehicles": 42,
+          "commercialNames": 3
+        },
+        {
+          "year": 2000,
+          "vehicles": 52,
+          "commercialNames": 4
+        },
+        {
+          "year": 2001,
+          "vehicles": 43,
+          "commercialNames": 6
+        },
+        {
+          "year": 2002,
+          "vehicles": 199,
+          "commercialNames": 13
+        },
+        {
+          "year": 2003,
+          "vehicles": 252,
+          "commercialNames": 16
+        },
+        {
+          "year": 2004,
+          "vehicles": 355,
+          "commercialNames": 24
+        },
+        {
+          "year": 2005,
+          "vehicles": 269,
+          "commercialNames": 23
+        },
+        {
+          "year": 2006,
+          "vehicles": 394,
+          "commercialNames": 26
+        },
+        {
+          "year": 2007,
+          "vehicles": 459,
+          "commercialNames": 28
+        },
+        {
+          "year": 2008,
+          "vehicles": 629,
+          "commercialNames": 32
+        },
+        {
+          "year": 2009,
+          "vehicles": 421,
+          "commercialNames": 24
+        },
+        {
+          "year": 2010,
+          "vehicles": 640,
+          "commercialNames": 29
+        },
+        {
+          "year": 2011,
+          "vehicles": 792,
+          "commercialNames": 10
+        },
+        {
+          "year": 2012,
+          "vehicles": 559,
+          "commercialNames": 5
+        },
+        {
+          "year": 2013,
+          "vehicles": 668,
+          "commercialNames": 3
+        },
+        {
+          "year": 2014,
+          "vehicles": 592,
+          "commercialNames": 3
+        },
+        {
+          "year": 2015,
+          "vehicles": 649,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 887,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 759,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 735,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "OPEL",
+      "model": "COMBO VAN L2",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "COMBO",
+        "namePattern": "^COMBO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 305,
+              "to": 315
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2012,
+          "vehicles": 214,
+          "commercialNames": 3
+        },
+        {
+          "year": 2013,
+          "vehicles": 208,
+          "commercialNames": 3
+        },
+        {
+          "year": 2014,
+          "vehicles": 255,
+          "commercialNames": 3
+        },
+        {
+          "year": 2015,
+          "vehicles": 395,
+          "commercialNames": 2
+        },
+        {
+          "year": 2016,
+          "vehicles": 444,
+          "commercialNames": 3
+        },
+        {
+          "year": 2017,
+          "vehicles": 644,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 658,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "OPEL",
+      "model": "COMBO CARGO",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "COMBO",
+        "namePattern": "^COMBO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 278,
+              "to": 280
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2019,
+          "vehicles": 896,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 874,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 656,
+          "commercialNames": 3
+        },
+        {
+          "year": 2022,
+          "vehicles": 964,
+          "commercialNames": 2
+        },
+        {
+          "year": 2023,
+          "vehicles": 1176,
+          "commercialNames": 2
+        },
+        {
+          "year": 2024,
+          "vehicles": 1763,
+          "commercialNames": 2
+        },
+        {
+          "year": 2025,
+          "vehicles": 321,
+          "commercialNames": 2
+        },
+        {
+          "year": 2026,
+          "vehicles": 357,
+          "commercialNames": 3
+        }
+      ]
+    },
+    {
+      "make": "OPEL",
+      "model": "COMBO CARGO XL",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "COMBO",
+        "namePattern": "^COMBO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 295,
+              "to": 300
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2019,
+          "vehicles": 551,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 547,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 695,
+          "commercialNames": 2
+        },
+        {
+          "year": 2022,
+          "vehicles": 557,
+          "commercialNames": 2
+        },
+        {
+          "year": 2023,
+          "vehicles": 923,
+          "commercialNames": 2
+        },
+        {
+          "year": 2024,
+          "vehicles": 1239,
+          "commercialNames": 2
+        },
+        {
+          "year": 2025,
+          "vehicles": 333,
+          "commercialNames": 2
+        },
+        {
+          "year": 2026,
+          "vehicles": 380,
+          "commercialNames": 3
+        }
+      ]
+    },
+    {
+      "make": "OPEL",
+      "model": "VIVARO VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "VIVARO",
+        "namePattern": "^VIVARO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 305,
+              "to": 315
+            }
+          },
+          {
+            "wheelbase": {
+              "from": 326,
+              "to": 330
+            },
+            "length": {
+              "from": 490,
+              "to": 500
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2002,
+          "vehicles": 132,
+          "commercialNames": 6
+        },
+        {
+          "year": 2003,
+          "vehicles": 150,
+          "commercialNames": 7
+        },
+        {
+          "year": 2004,
+          "vehicles": 207,
+          "commercialNames": 11
+        },
+        {
+          "year": 2005,
+          "vehicles": 273,
+          "commercialNames": 14
+        },
+        {
+          "year": 2006,
+          "vehicles": 279,
+          "commercialNames": 18
+        },
+        {
+          "year": 2007,
+          "vehicles": 391,
+          "commercialNames": 18
+        },
+        {
+          "year": 2008,
+          "vehicles": 508,
+          "commercialNames": 21
+        },
+        {
+          "year": 2009,
+          "vehicles": 321,
+          "commercialNames": 20
+        },
+        {
+          "year": 2010,
+          "vehicles": 408,
+          "commercialNames": 21
+        },
+        {
+          "year": 2011,
+          "vehicles": 597,
+          "commercialNames": 18
+        },
+        {
+          "year": 2012,
+          "vehicles": 700,
+          "commercialNames": 2
+        },
+        {
+          "year": 2013,
+          "vehicles": 515,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 690,
+          "commercialNames": 2
+        },
+        {
+          "year": 2015,
+          "vehicles": 1206,
+          "commercialNames": 2
+        },
+        {
+          "year": 2016,
+          "vehicles": 1229,
+          "commercialNames": 2
+        },
+        {
+          "year": 2017,
+          "vehicles": 1466,
+          "commercialNames": 3
+        },
+        {
+          "year": 2018,
+          "vehicles": 992,
+          "commercialNames": 2
+        },
+        {
+          "year": 2019,
+          "vehicles": 1135,
+          "commercialNames": 2
+        },
+        {
+          "year": 2020,
+          "vehicles": 870,
+          "commercialNames": 2
+        },
+        {
+          "year": 2021,
+          "vehicles": 935,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 914,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 1215,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 1585,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 369,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 295,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "OPEL",
+      "model": "VIVARO VAN L2",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "VIVARO",
+        "namePattern": "^VIVARO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 345,
+              "to": 355
+            }
+          },
+          {
+            "wheelbase": {
+              "from": 326,
+              "to": 330
+            },
+            "length": {
+              "from": 528,
+              "to": 536
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2002,
+          "vehicles": 32,
+          "commercialNames": 2
+        },
+        {
+          "year": 2003,
+          "vehicles": 53,
+          "commercialNames": 5
+        },
+        {
+          "year": 2004,
+          "vehicles": 100,
+          "commercialNames": 7
+        },
+        {
+          "year": 2005,
+          "vehicles": 138,
+          "commercialNames": 10
+        },
+        {
+          "year": 2006,
+          "vehicles": 167,
+          "commercialNames": 17
+        },
+        {
+          "year": 2007,
+          "vehicles": 302,
+          "commercialNames": 12
+        },
+        {
+          "year": 2008,
+          "vehicles": 367,
+          "commercialNames": 18
+        },
+        {
+          "year": 2009,
+          "vehicles": 261,
+          "commercialNames": 15
+        },
+        {
+          "year": 2010,
+          "vehicles": 345,
+          "commercialNames": 15
+        },
+        {
+          "year": 2011,
+          "vehicles": 564,
+          "commercialNames": 14
+        },
+        {
+          "year": 2012,
+          "vehicles": 483,
+          "commercialNames": 5
+        },
+        {
+          "year": 2013,
+          "vehicles": 513,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 579,
+          "commercialNames": 2
+        },
+        {
+          "year": 2015,
+          "vehicles": 1060,
+          "commercialNames": 2
+        },
+        {
+          "year": 2016,
+          "vehicles": 1316,
+          "commercialNames": 3
+        },
+        {
+          "year": 2017,
+          "vehicles": 1573,
+          "commercialNames": 3
+        },
+        {
+          "year": 2018,
+          "vehicles": 1655,
+          "commercialNames": 4
+        },
+        {
+          "year": 2019,
+          "vehicles": 1573,
+          "commercialNames": 2
+        },
+        {
+          "year": 2020,
+          "vehicles": 998,
+          "commercialNames": 2
+        },
+        {
+          "year": 2021,
+          "vehicles": 1474,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 1373,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 1783,
+          "commercialNames": 3
+        },
+        {
+          "year": 2024,
+          "vehicles": 2462,
+          "commercialNames": 2
+        },
+        {
+          "year": 2025,
+          "vehicles": 399,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 547,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "OPEL",
+      "model": "VIVARO CREW VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "VIVARO",
+        "namePattern": "^VIVARO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "years": [
+        {
+          "year": 2002,
+          "vehicles": 58,
+          "commercialNames": 7
+        },
+        {
+          "year": 2003,
+          "vehicles": 102,
+          "commercialNames": 10
+        },
+        {
+          "year": 2004,
+          "vehicles": 173,
+          "commercialNames": 14
+        },
+        {
+          "year": 2005,
+          "vehicles": 145,
+          "commercialNames": 18
+        },
+        {
+          "year": 2006,
+          "vehicles": 171,
+          "commercialNames": 35
+        },
+        {
+          "year": 2007,
+          "vehicles": 253,
+          "commercialNames": 35
+        },
+        {
+          "year": 2008,
+          "vehicles": 392,
+          "commercialNames": 42
+        },
+        {
+          "year": 2009,
+          "vehicles": 202,
+          "commercialNames": 34
+        },
+        {
+          "year": 2010,
+          "vehicles": 221,
+          "commercialNames": 33
+        },
+        {
+          "year": 2011,
+          "vehicles": 389,
+          "commercialNames": 24
+        },
+        {
+          "year": 2012,
+          "vehicles": 330,
+          "commercialNames": 2
+        },
+        {
+          "year": 2013,
+          "vehicles": 230,
+          "commercialNames": 2
+        },
+        {
+          "year": 2014,
+          "vehicles": 251,
+          "commercialNames": 4
+        },
+        {
+          "year": 2015,
+          "vehicles": 548,
+          "commercialNames": 4
+        },
+        {
+          "year": 2016,
+          "vehicles": 590,
+          "commercialNames": 3
+        },
+        {
+          "year": 2017,
+          "vehicles": 683,
+          "commercialNames": 2
+        },
+        {
+          "year": 2018,
+          "vehicles": 722,
+          "commercialNames": 4
+        },
+        {
+          "year": 2019,
+          "vehicles": 726,
+          "commercialNames": 3
+        },
+        {
+          "year": 2020,
+          "vehicles": 472,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 552,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 276,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 446,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 728,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 64,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 48,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "OPEL",
+      "model": "MOVANO CREW VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "MOVANO",
+        "namePattern": "^MOVANO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "years": [
+        {
+          "year": 2011,
+          "vehicles": 25,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 33,
+          "commercialNames": 2
+        },
+        {
+          "year": 2013,
+          "vehicles": 28,
+          "commercialNames": 2
+        },
+        {
+          "year": 2014,
+          "vehicles": 27,
+          "commercialNames": 3
+        },
+        {
+          "year": 2015,
+          "vehicles": 13,
+          "commercialNames": 2
+        },
+        {
+          "year": 2016,
+          "vehicles": 13,
+          "commercialNames": 2
+        },
+        {
+          "year": 2017,
+          "vehicles": 23,
+          "commercialNames": 2
+        },
+        {
+          "year": 2018,
+          "vehicles": 22,
+          "commercialNames": 2
+        },
+        {
+          "year": 2019,
+          "vehicles": 32,
+          "commercialNames": 2
+        },
+        {
+          "year": 2020,
+          "vehicles": 14,
+          "commercialNames": 2
+        },
+        {
+          "year": 2021,
+          "vehicles": 20,
+          "commercialNames": 2
+        },
+        {
+          "year": 2022,
+          "vehicles": 13,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 11,
+          "commercialNames": 2
+        },
+        {
+          "year": 2024,
+          "vehicles": 69,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "RENAULT",
+      "model": "TRAFIC VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRAFIC",
+        "namePattern": "^TRAFIC\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 305,
+              "to": 315
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2002,
+          "vehicles": 72,
+          "commercialNames": 3
+        },
+        {
+          "year": 2003,
+          "vehicles": 145,
+          "commercialNames": 6
+        },
+        {
+          "year": 2004,
+          "vehicles": 147,
+          "commercialNames": 6
+        },
+        {
+          "year": 2005,
+          "vehicles": 183,
+          "commercialNames": 6
+        },
+        {
+          "year": 2006,
+          "vehicles": 184,
+          "commercialNames": 9
+        },
+        {
+          "year": 2007,
+          "vehicles": 308,
+          "commercialNames": 6
+        },
+        {
+          "year": 2008,
+          "vehicles": 437,
+          "commercialNames": 5
+        },
+        {
+          "year": 2009,
+          "vehicles": 270,
+          "commercialNames": 4
+        },
+        {
+          "year": 2010,
+          "vehicles": 464,
+          "commercialNames": 5
+        },
+        {
+          "year": 2011,
+          "vehicles": 619,
+          "commercialNames": 9
+        },
+        {
+          "year": 2012,
+          "vehicles": 531,
+          "commercialNames": 4
+        },
+        {
+          "year": 2013,
+          "vehicles": 427,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 639,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 987,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 1265,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 1182,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 1159,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 1107,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 827,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 998,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 665,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 950,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 1526,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "RENAULT",
+      "model": "TRAFIC VAN L2",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRAFIC",
+        "namePattern": "^TRAFIC\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 345,
+              "to": 355
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2005,
+          "vehicles": 19,
+          "commercialNames": 4
+        },
+        {
+          "year": 2006,
+          "vehicles": 28,
+          "commercialNames": 5
+        },
+        {
+          "year": 2007,
+          "vehicles": 213,
+          "commercialNames": 5
+        },
+        {
+          "year": 2008,
+          "vehicles": 403,
+          "commercialNames": 3
+        },
+        {
+          "year": 2009,
+          "vehicles": 223,
+          "commercialNames": 4
+        },
+        {
+          "year": 2010,
+          "vehicles": 263,
+          "commercialNames": 3
+        },
+        {
+          "year": 2011,
+          "vehicles": 418,
+          "commercialNames": 6
+        },
+        {
+          "year": 2012,
+          "vehicles": 523,
+          "commercialNames": 3
+        },
+        {
+          "year": 2013,
+          "vehicles": 497,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 592,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 948,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 1586,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 1958,
+          "commercialNames": 2
+        },
+        {
+          "year": 2018,
+          "vehicles": 2175,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 2051,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 1443,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 2382,
+          "commercialNames": 2
+        },
+        {
+          "year": 2022,
+          "vehicles": 1977,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 3466,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 8324,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "RENAULT",
+      "model": "TRAFIC CREW VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRAFIC",
+        "namePattern": "^TRAFIC\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "years": [
+        {
+          "year": 2002,
+          "vehicles": 19,
+          "commercialNames": 3
+        },
+        {
+          "year": 2003,
+          "vehicles": 57,
+          "commercialNames": 8
+        },
+        {
+          "year": 2004,
+          "vehicles": 135,
+          "commercialNames": 10
+        },
+        {
+          "year": 2005,
+          "vehicles": 124,
+          "commercialNames": 9
+        },
+        {
+          "year": 2006,
+          "vehicles": 126,
+          "commercialNames": 13
+        },
+        {
+          "year": 2007,
+          "vehicles": 213,
+          "commercialNames": 9
+        },
+        {
+          "year": 2008,
+          "vehicles": 271,
+          "commercialNames": 6
+        },
+        {
+          "year": 2009,
+          "vehicles": 187,
+          "commercialNames": 6
+        },
+        {
+          "year": 2010,
+          "vehicles": 207,
+          "commercialNames": 6
+        },
+        {
+          "year": 2011,
+          "vehicles": 291,
+          "commercialNames": 3
+        },
+        {
+          "year": 2012,
+          "vehicles": 314,
+          "commercialNames": 5
+        },
+        {
+          "year": 2013,
+          "vehicles": 227,
+          "commercialNames": 3
+        },
+        {
+          "year": 2014,
+          "vehicles": 260,
+          "commercialNames": 2
+        },
+        {
+          "year": 2015,
+          "vehicles": 538,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 1089,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 820,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 940,
+          "commercialNames": 2
+        },
+        {
+          "year": 2019,
+          "vehicles": 843,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 546,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 694,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 493,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 752,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 2459,
+          "commercialNames": 3
+        }
+      ]
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "model": "CADDY VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "CADDY",
+        "namePattern": "^CADDY\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true,
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 255,
+              "to": 272
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 1996,
+          "vehicles": 74,
+          "commercialNames": 3
+        },
+        {
+          "year": 1997,
+          "vehicles": 45,
+          "commercialNames": 3
+        },
+        {
+          "year": 1998,
+          "vehicles": 100,
+          "commercialNames": 3
+        },
+        {
+          "year": 1999,
+          "vehicles": 173,
+          "commercialNames": 3
+        },
+        {
+          "year": 2000,
+          "vehicles": 177,
+          "commercialNames": 4
+        },
+        {
+          "year": 2001,
+          "vehicles": 245,
+          "commercialNames": 3
+        },
+        {
+          "year": 2002,
+          "vehicles": 331,
+          "commercialNames": 2
+        },
+        {
+          "year": 2003,
+          "vehicles": 316,
+          "commercialNames": 2
+        },
+        {
+          "year": 2004,
+          "vehicles": 1892,
+          "commercialNames": 4
+        },
+        {
+          "year": 2005,
+          "vehicles": 2180,
+          "commercialNames": 8
+        },
+        {
+          "year": 2006,
+          "vehicles": 2226,
+          "commercialNames": 6
+        },
+        {
+          "year": 2007,
+          "vehicles": 3862,
+          "commercialNames": 6
+        },
+        {
+          "year": 2008,
+          "vehicles": 3802,
+          "commercialNames": 4
+        },
+        {
+          "year": 2009,
+          "vehicles": 2972,
+          "commercialNames": 7
+        },
+        {
+          "year": 2010,
+          "vehicles": 3369,
+          "commercialNames": 3
+        },
+        {
+          "year": 2011,
+          "vehicles": 4701,
+          "commercialNames": 4
+        },
+        {
+          "year": 2012,
+          "vehicles": 4317,
+          "commercialNames": 5
+        },
+        {
+          "year": 2013,
+          "vehicles": 4345,
+          "commercialNames": 3
+        },
+        {
+          "year": 2014,
+          "vehicles": 4138,
+          "commercialNames": 2
+        },
+        {
+          "year": 2015,
+          "vehicles": 3608,
+          "commercialNames": 4
+        },
+        {
+          "year": 2016,
+          "vehicles": 4845,
+          "commercialNames": 2
+        },
+        {
+          "year": 2017,
+          "vehicles": 4424,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 4513,
+          "commercialNames": 2
+        },
+        {
+          "year": 2019,
+          "vehicles": 4004,
+          "commercialNames": 2
+        },
+        {
+          "year": 2020,
+          "vehicles": 3007,
+          "commercialNames": 3
+        }
+      ]
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "model": "CADDY MAXI VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "CADDY",
+        "namePattern": "^CADDY\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 298,
+              "to": 303
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2008,
+          "vehicles": 695,
+          "commercialNames": 5
+        },
+        {
+          "year": 2009,
+          "vehicles": 522,
+          "commercialNames": 4
+        },
+        {
+          "year": 2010,
+          "vehicles": 648,
+          "commercialNames": 3
+        },
+        {
+          "year": 2011,
+          "vehicles": 1106,
+          "commercialNames": 3
+        },
+        {
+          "year": 2012,
+          "vehicles": 897,
+          "commercialNames": 3
+        },
+        {
+          "year": 2013,
+          "vehicles": 848,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 1026,
+          "commercialNames": 3
+        },
+        {
+          "year": 2015,
+          "vehicles": 1008,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 1826,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 1874,
+          "commercialNames": 2
+        },
+        {
+          "year": 2018,
+          "vehicles": 1873,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 1434,
+          "commercialNames": 3
+        },
+        {
+          "year": 2020,
+          "vehicles": 1162,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "model": "CADDY CARGO",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "CADDY",
+        "namePattern": "^CADDY\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 274,
+              "to": 278
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2021,
+          "vehicles": 3481,
+          "commercialNames": 2
+        },
+        {
+          "year": 2022,
+          "vehicles": 3226,
+          "commercialNames": 3
+        },
+        {
+          "year": 2023,
+          "vehicles": 3131,
+          "commercialNames": 3
+        },
+        {
+          "year": 2024,
+          "vehicles": 7586,
+          "commercialNames": 3
+        },
+        {
+          "year": 2025,
+          "vehicles": 87,
+          "commercialNames": 2
+        },
+        {
+          "year": 2026,
+          "vehicles": 322,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "model": "CADDY CARGO MAXI",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "CADDY",
+        "namePattern": "^CADDY\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 295,
+              "to": 299
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2021,
+          "vehicles": 918,
+          "commercialNames": 2
+        },
+        {
+          "year": 2022,
+          "vehicles": 1318,
+          "commercialNames": 3
+        },
+        {
+          "year": 2023,
+          "vehicles": 1281,
+          "commercialNames": 3
+        },
+        {
+          "year": 2024,
+          "vehicles": 2773,
+          "commercialNames": 4
+        },
+        {
+          "year": 2025,
+          "vehicles": 56,
+          "commercialNames": 2
+        },
+        {
+          "year": 2026,
+          "vehicles": 137,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "model": "TRANSPORTER VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSPORTER",
+        "namePattern": "^TRANSPORTER\\b(?!.*(D\\.C|\\bDC\\b|DOUBLE))(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true,
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 290,
+              "to": 312
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2000,
+          "vehicles": 253,
+          "commercialNames": 2
+        },
+        {
+          "year": 2001,
+          "vehicles": 405,
+          "commercialNames": 4
+        },
+        {
+          "year": 2002,
+          "vehicles": 666,
+          "commercialNames": 4
+        },
+        {
+          "year": 2003,
+          "vehicles": 501,
+          "commercialNames": 3
+        },
+        {
+          "year": 2004,
+          "vehicles": 774,
+          "commercialNames": 4
+        },
+        {
+          "year": 2005,
+          "vehicles": 647,
+          "commercialNames": 4
+        },
+        {
+          "year": 2006,
+          "vehicles": 688,
+          "commercialNames": 4
+        },
+        {
+          "year": 2007,
+          "vehicles": 964,
+          "commercialNames": 9
+        },
+        {
+          "year": 2008,
+          "vehicles": 933,
+          "commercialNames": 4
+        },
+        {
+          "year": 2009,
+          "vehicles": 730,
+          "commercialNames": 6
+        },
+        {
+          "year": 2010,
+          "vehicles": 821,
+          "commercialNames": 4
+        },
+        {
+          "year": 2011,
+          "vehicles": 1211,
+          "commercialNames": 3
+        },
+        {
+          "year": 2012,
+          "vehicles": 1186,
+          "commercialNames": 2
+        },
+        {
+          "year": 2013,
+          "vehicles": 1067,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 1062,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 1142,
+          "commercialNames": 2
+        },
+        {
+          "year": 2016,
+          "vehicles": 1498,
+          "commercialNames": 2
+        },
+        {
+          "year": 2017,
+          "vehicles": 1574,
+          "commercialNames": 3
+        },
+        {
+          "year": 2018,
+          "vehicles": 1916,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 1747,
+          "commercialNames": 2
+        },
+        {
+          "year": 2020,
+          "vehicles": 1266,
+          "commercialNames": 2
+        },
+        {
+          "year": 2021,
+          "vehicles": 1742,
+          "commercialNames": 2
+        },
+        {
+          "year": 2022,
+          "vehicles": 1303,
+          "commercialNames": 4
+        },
+        {
+          "year": 2023,
+          "vehicles": 1404,
+          "commercialNames": 2
+        },
+        {
+          "year": 2024,
+          "vehicles": 1567,
+          "commercialNames": 2
+        },
+        {
+          "year": 2025,
+          "vehicles": 237,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 552,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "model": "TRANSPORTER VAN L2",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSPORTER",
+        "namePattern": "^TRANSPORTER\\b(?!.*(D\\.C|\\bDC\\b|DOUBLE))(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true,
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 330,
+              "to": 352
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2001,
+          "vehicles": 154,
+          "commercialNames": 3
+        },
+        {
+          "year": 2002,
+          "vehicles": 226,
+          "commercialNames": 3
+        },
+        {
+          "year": 2003,
+          "vehicles": 162,
+          "commercialNames": 6
+        },
+        {
+          "year": 2004,
+          "vehicles": 312,
+          "commercialNames": 5
+        },
+        {
+          "year": 2005,
+          "vehicles": 320,
+          "commercialNames": 4
+        },
+        {
+          "year": 2006,
+          "vehicles": 397,
+          "commercialNames": 4
+        },
+        {
+          "year": 2007,
+          "vehicles": 653,
+          "commercialNames": 3
+        },
+        {
+          "year": 2008,
+          "vehicles": 691,
+          "commercialNames": 5
+        },
+        {
+          "year": 2009,
+          "vehicles": 472,
+          "commercialNames": 6
+        },
+        {
+          "year": 2010,
+          "vehicles": 492,
+          "commercialNames": 6
+        },
+        {
+          "year": 2011,
+          "vehicles": 772,
+          "commercialNames": 4
+        },
+        {
+          "year": 2012,
+          "vehicles": 937,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 953,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 900,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 1058,
+          "commercialNames": 2
+        },
+        {
+          "year": 2016,
+          "vehicles": 1650,
+          "commercialNames": 2
+        },
+        {
+          "year": 2017,
+          "vehicles": 1881,
+          "commercialNames": 3
+        },
+        {
+          "year": 2018,
+          "vehicles": 2132,
+          "commercialNames": 4
+        },
+        {
+          "year": 2019,
+          "vehicles": 2290,
+          "commercialNames": 2
+        },
+        {
+          "year": 2020,
+          "vehicles": 2143,
+          "commercialNames": 4
+        },
+        {
+          "year": 2021,
+          "vehicles": 2136,
+          "commercialNames": 2
+        },
+        {
+          "year": 2022,
+          "vehicles": 1997,
+          "commercialNames": 2
+        },
+        {
+          "year": 2023,
+          "vehicles": 3012,
+          "commercialNames": 3
+        },
+        {
+          "year": 2024,
+          "vehicles": 2953,
+          "commercialNames": 3
+        },
+        {
+          "year": 2025,
+          "vehicles": 562,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 984,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "model": "TRANSPORTER CREW VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSPORTER",
+        "namePattern": "^TRANSPORTER\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "years": [
+        {
+          "year": 2003,
+          "vehicles": 131,
+          "commercialNames": 2
+        },
+        {
+          "year": 2004,
+          "vehicles": 731,
+          "commercialNames": 4
+        },
+        {
+          "year": 2005,
+          "vehicles": 760,
+          "commercialNames": 5
+        },
+        {
+          "year": 2006,
+          "vehicles": 818,
+          "commercialNames": 6
+        },
+        {
+          "year": 2007,
+          "vehicles": 1605,
+          "commercialNames": 6
+        },
+        {
+          "year": 2008,
+          "vehicles": 1710,
+          "commercialNames": 5
+        },
+        {
+          "year": 2009,
+          "vehicles": 1339,
+          "commercialNames": 5
+        },
+        {
+          "year": 2010,
+          "vehicles": 1047,
+          "commercialNames": 3
+        },
+        {
+          "year": 2011,
+          "vehicles": 1495,
+          "commercialNames": 5
+        },
+        {
+          "year": 2012,
+          "vehicles": 1270,
+          "commercialNames": 4
+        },
+        {
+          "year": 2013,
+          "vehicles": 1237,
+          "commercialNames": 4
+        },
+        {
+          "year": 2014,
+          "vehicles": 1255,
+          "commercialNames": 3
+        },
+        {
+          "year": 2015,
+          "vehicles": 1339,
+          "commercialNames": 4
+        },
+        {
+          "year": 2016,
+          "vehicles": 1532,
+          "commercialNames": 4
+        },
+        {
+          "year": 2017,
+          "vehicles": 1604,
+          "commercialNames": 4
+        },
+        {
+          "year": 2018,
+          "vehicles": 1655,
+          "commercialNames": 4
+        },
+        {
+          "year": 2019,
+          "vehicles": 1843,
+          "commercialNames": 4
+        },
+        {
+          "year": 2020,
+          "vehicles": 1226,
+          "commercialNames": 7
+        },
+        {
+          "year": 2021,
+          "vehicles": 1173,
+          "commercialNames": 7
+        },
+        {
+          "year": 2022,
+          "vehicles": 644,
+          "commercialNames": 4
+        },
+        {
+          "year": 2023,
+          "vehicles": 957,
+          "commercialNames": 4
+        },
+        {
+          "year": 2024,
+          "vehicles": 911,
+          "commercialNames": 6
+        }
+      ]
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "VITO VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "VITO",
+        "namePattern": "^(639 )?VITO\\b(?!.*TOURER)",
+        "seats": {
+          "from": 2,
+          "to": 3
+        }
+      },
+      "years": [
+        {
+          "year": 2004,
+          "vehicles": 109,
+          "commercialNames": 8
+        },
+        {
+          "year": 2005,
+          "vehicles": 279,
+          "commercialNames": 12
+        },
+        {
+          "year": 2006,
+          "vehicles": 583,
+          "commercialNames": 15
+        },
+        {
+          "year": 2007,
+          "vehicles": 923,
+          "commercialNames": 11
+        },
+        {
+          "year": 2008,
+          "vehicles": 1185,
+          "commercialNames": 13
+        },
+        {
+          "year": 2009,
+          "vehicles": 793,
+          "commercialNames": 13
+        },
+        {
+          "year": 2010,
+          "vehicles": 893,
+          "commercialNames": 11
+        },
+        {
+          "year": 2011,
+          "vehicles": 1381,
+          "commercialNames": 12
+        },
+        {
+          "year": 2012,
+          "vehicles": 1315,
+          "commercialNames": 5
+        },
+        {
+          "year": 2013,
+          "vehicles": 1318,
+          "commercialNames": 2
+        },
+        {
+          "year": 2014,
+          "vehicles": 1553,
+          "commercialNames": 5
+        },
+        {
+          "year": 2015,
+          "vehicles": 2650,
+          "commercialNames": 8
+        },
+        {
+          "year": 2016,
+          "vehicles": 3044,
+          "commercialNames": 10
+        },
+        {
+          "year": 2017,
+          "vehicles": 3487,
+          "commercialNames": 7
+        },
+        {
+          "year": 2018,
+          "vehicles": 3690,
+          "commercialNames": 4
+        },
+        {
+          "year": 2019,
+          "vehicles": 3839,
+          "commercialNames": 4
+        },
+        {
+          "year": 2020,
+          "vehicles": 3147,
+          "commercialNames": 3
+        },
+        {
+          "year": 2021,
+          "vehicles": 3348,
+          "commercialNames": 4
+        },
+        {
+          "year": 2022,
+          "vehicles": 3259,
+          "commercialNames": 2
+        },
+        {
+          "year": 2023,
+          "vehicles": 2030,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 5408,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 123,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 285,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "VITO MIXTO",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "VITO",
+        "namePattern": "^(639 )?VITO\\b(?!.*TOURER)",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "years": [
+        {
+          "year": 2004,
+          "vehicles": 142,
+          "commercialNames": 7
+        },
+        {
+          "year": 2005,
+          "vehicles": 254,
+          "commercialNames": 6
+        },
+        {
+          "year": 2006,
+          "vehicles": 389,
+          "commercialNames": 11
+        },
+        {
+          "year": 2007,
+          "vehicles": 607,
+          "commercialNames": 14
+        },
+        {
+          "year": 2008,
+          "vehicles": 811,
+          "commercialNames": 10
+        },
+        {
+          "year": 2009,
+          "vehicles": 488,
+          "commercialNames": 11
+        },
+        {
+          "year": 2010,
+          "vehicles": 485,
+          "commercialNames": 14
+        },
+        {
+          "year": 2011,
+          "vehicles": 782,
+          "commercialNames": 11
+        },
+        {
+          "year": 2012,
+          "vehicles": 694,
+          "commercialNames": 8
+        },
+        {
+          "year": 2013,
+          "vehicles": 521,
+          "commercialNames": 4
+        },
+        {
+          "year": 2014,
+          "vehicles": 500,
+          "commercialNames": 3
+        },
+        {
+          "year": 2015,
+          "vehicles": 699,
+          "commercialNames": 5
+        },
+        {
+          "year": 2016,
+          "vehicles": 940,
+          "commercialNames": 3
+        },
+        {
+          "year": 2017,
+          "vehicles": 1010,
+          "commercialNames": 2
+        },
+        {
+          "year": 2018,
+          "vehicles": 990,
+          "commercialNames": 2
+        },
+        {
+          "year": 2019,
+          "vehicles": 877,
+          "commercialNames": 4
+        },
+        {
+          "year": 2020,
+          "vehicles": 670,
+          "commercialNames": 4
+        },
+        {
+          "year": 2021,
+          "vehicles": 633,
+          "commercialNames": 4
+        },
+        {
+          "year": 2022,
+          "vehicles": 697,
+          "commercialNames": 3
+        },
+        {
+          "year": 2023,
+          "vehicles": 462,
+          "commercialNames": 4
+        },
+        {
+          "year": 2024,
+          "vehicles": 1013,
+          "commercialNames": 3
+        },
+        {
+          "year": 2025,
+          "vehicles": 41,
+          "commercialNames": 3
+        },
+        {
+          "year": 2026,
+          "vehicles": 25,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "TOYOTA",
+      "model": "PROACE VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PROACE",
+        "namePattern": "^PROACE\\b(?!.*(CITY|MAX|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 298,
+              "to": 302
+            }
+          },
+          {
+            "wheelbase": {
+              "from": 326,
+              "to": 330
+            },
+            "length": {
+              "from": 490,
+              "to": 500
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2014,
+          "vehicles": 33,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 49,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 154,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 270,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 341,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 233,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 280,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 406,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 538,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 361,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 452,
+          "commercialNames": 2
+        },
+        {
+          "year": 2025,
+          "vehicles": 240,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 236,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "TOYOTA",
+      "model": "PROACE VAN COMPACT",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PROACE",
+        "namePattern": "^PROACE\\b(?!.*(CITY|MAX|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "length": {
+              "from": 455,
+              "to": 465
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2017,
+          "vehicles": 129,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 259,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 114,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 108,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 70,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 62,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "TOYOTA",
+      "model": "PROACE VAN LONG",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PROACE",
+        "namePattern": "^PROACE\\b(?!.*(CITY|MAX|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 310,
+              "to": 314
+            }
+          },
+          {
+            "wheelbase": {
+              "from": 326,
+              "to": 330
+            },
+            "length": {
+              "from": 528,
+              "to": 536
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2014,
+          "vehicles": 117,
+          "commercialNames": 2
+        },
+        {
+          "year": 2015,
+          "vehicles": 256,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 132,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 262,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 319,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 519,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 422,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 953,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 593,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 605,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 841,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 148,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 318,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "TOYOTA",
+      "model": "PROACE CREW VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PROACE",
+        "namePattern": "^PROACE\\b(?!.*(CITY|MAX|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "years": [
+        {
+          "year": 2014,
+          "vehicles": 18,
+          "commercialNames": 2
+        },
+        {
+          "year": 2015,
+          "vehicles": 21,
+          "commercialNames": 2
+        },
+        {
+          "year": 2016,
+          "vehicles": 11,
+          "commercialNames": 2
+        },
+        {
+          "year": 2017,
+          "vehicles": 184,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 237,
+          "commercialNames": 2
+        },
+        {
+          "year": 2019,
+          "vehicles": 241,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 202,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 164,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 205,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 197,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 221,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 43,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "TOYOTA",
+      "model": "PROACE CITY VAN",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PROACE",
+        "namePattern": "^PROACE CITY\\b(?!.*ELECTRIC)",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 278,
+              "to": 280
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2020,
+          "vehicles": 304,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 569,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 584,
+          "commercialNames": 2
+        },
+        {
+          "year": 2023,
+          "vehicles": 268,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 574,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "TOYOTA",
+      "model": "PROACE CITY VAN LONG",
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PROACE",
+        "namePattern": "^PROACE CITY\\b(?!.*ELECTRIC)",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 295,
+              "to": 300
+            }
+          }
+        ]
+      },
+      "years": [
+        {
+          "year": 2020,
+          "vehicles": 65,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 219,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 198,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 169,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 211,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "OPEL",
+      "model": "VIVARO COMBI",
+      "inrichting": "MPV",
+      "years": [
+        {
+          "year": 2004,
+          "vehicles": 38,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 22,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 67,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 64,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 80,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 46,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 66,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 53,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 47,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 27,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 36,
+          "commercialNames": 2
+        },
+        {
+          "year": 2015,
+          "vehicles": 101,
+          "commercialNames": 2
+        },
+        {
+          "year": 2016,
+          "vehicles": 142,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 187,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 242,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 126,
+          "commercialNames": 2
+        },
+        {
+          "year": 2020,
+          "vehicles": 118,
+          "commercialNames": 2
+        },
+        {
+          "year": 2021,
+          "vehicles": 516,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 436,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 519,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 272,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 181,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 214,
+          "commercialNames": 1
+        }
+      ]
     }
   ]
 }

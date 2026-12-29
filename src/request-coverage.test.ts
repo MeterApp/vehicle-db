@@ -1354,3 +1354,33 @@ test("three-door hatchbacks counted by the Dutch register are rows of their own,
   // Generations sold without a three-door have no such row.
   for (const query of ["2015 Ford Focus 3-Door", "2021 Volkswagen Golf 3-Door", "2016 Renault Clio 3-Door", "2008 Kia Picanto 3-Door"]) expect(model(query), query).toBeUndefined();
 });
+
+test("vans counted by the Dutch register are rows of their own by body and length, and the plain name stays the plain vehicle", () => {
+  const observed = JSON.parse(readFileSync(new URL("../data/evidence/rdw-nl-body-derivatives-observed.json", import.meta.url), "utf8")) as {
+    derivatives: { make: string; model: string; van?: unknown; years: { year: number }[] }[];
+  };
+  const vans = observed.derivatives.filter(row => row.van);
+  expect(vans.length).toBe(43);
+  expect(vans.reduce((sum, row) => sum + row.years.length, 0)).toBe(685);
+  const carried = new Set(getAvailableYears().flatMap(year => getModels({ year }).map(m => `${year} ${m.makeName} ${m.modelName}`.toUpperCase())));
+  for (const { make, model: name, years } of vans) {
+    const plain = name.replace(/ (CREW VAN|MAXI VAN|VAN|CARGO|MIXTO)( L2| MAXI| XL| LONG| COMPACT)?$/, "");
+    for (const { year } of years) for (const row of [name, plain]) {
+      // The register names every Combo of 1996-1998 a Combo Van.
+      if (row === "COMBO" && year < 1999) continue;
+      expect(carried.has(`${year} ${make} ${row}`), `${year} ${make} ${row}`).toBe(true);
+    }
+  }
+  // Every row's first and last year is searched in scripts/fixtures/resolution-replay.json.
+  const model = (query: string) => searchVehicles(query, { fuzzy: false }).find(r => r.kind === "model")?.modelName.toUpperCase();
+  for (const [query, ...bodies] of [
+    ["2018 Renault Trafic", "Van", "Van L2", "Crew Van"], ["2016 Ford Transit Connect", "Van", "Van L2"], ["2021 Opel Vivaro", "Van", "Van L2", "Crew Van", "Combi"],
+    ["2012 Volkswagen Caddy", "Van", "Maxi Van"], ["2022 Volkswagen Caddy", "Cargo", "Cargo Maxi"], ["2018 Mercedes-Benz Vito", "Van", "Mixto"], ["2019 Toyota Proace", "Van", "Van Compact", "Van Long", "Crew Van"],
+  ] as const) {
+    const plain = query.replace(/^\d+ (Mercedes-Benz|\w+) /, "").toUpperCase();
+    expect(model(query), query).toBe(plain);
+    for (const body of bodies) expect(model(`${query} ${body}`), `${query} ${body}`).toBe(`${plain} ${body.toUpperCase()}`);
+  }
+  // No register row: the Berlingo and the Transit Connect have no crew van there, and the Primastar was not sold in 2018.
+  for (const query of ["2016 Citroen Berlingo Crew Van", "2016 Ford Transit Connect Crew Van", "2018 Nissan Primastar Van", "2024 Volkswagen Caddy Van"]) expect(model(query), query).toBeUndefined();
+});
