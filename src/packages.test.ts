@@ -253,4 +253,15 @@ describe("appearance packages in any market", () => {
     g.catalogLinks.push({ ...common, identityId: "late", year: 2024, modelId: 10, relation: "offered-on" });
     expect(listAppearancePackages(g, { ...row }).map(p => p.specificationId)).toEqual(["late", "unscoped"]);
   });
+
+  test("offers the Camaro IROC-Z on the 1985-1990 US Camaro, and lists the aero panels only while the base car had none", () => {
+    const camaro = (year: number) => getModels({ year, makeId: 467 }).find(m => m.modelName.toUpperCase() === "CAMARO" && m.vehicleTypeId === 2)!.modelId;
+    for (let year = 1985; year <= 1990; year++) {
+      const [pkg, ...rest] = getAppearancePackages({ makeId: 467, modelId: camaro(year), year, market: "US" });
+      expect(rest).toEqual([]);
+      expect(pkg.slug).toBe("iroc-z");
+      expect(pkg.exteriorDifferences.includes("side_skirts")).toBe(year < 1988);
+    }
+    for (const year of [1984, 1991]) expect(getAppearancePackages({ makeId: 467, modelId: camaro(year), year, market: "US" })).toEqual([]);
+  });
 });

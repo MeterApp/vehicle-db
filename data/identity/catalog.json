@@ -15067,6 +15067,172 @@
       "evidenceIds": [
         "kia:k9-quoris-name"
       ]
+    },
+    {
+      "id": "chevrolet:camaro",
+      "kind": "line",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Camaro",
+      "names": [],
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1985-kit"
+      ]
+    },
+    {
+      "id": "chevrolet:camaro:third",
+      "kind": "generation",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Third generation Camaro",
+      "names": [],
+      "parentId": "chevrolet:camaro",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1985-kit",
+        "oem:chevrolet-camaro-1986-kit",
+        "oem:chevrolet-camaro-1987-kit",
+        "oem:chevrolet-camaro-1988-kit",
+        "oem:chevrolet-camaro-1989-kit",
+        "oem:chevrolet-camaro-1990-kit"
+      ]
+    },
+    {
+      "id": "chevrolet:camaro:third:coupe",
+      "kind": "derivative",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Camaro coupe",
+      "names": [],
+      "parentId": "chevrolet:camaro:third",
+      "bodyStyle": "coupe",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1985-kit",
+        "oem:chevrolet-camaro-1986-kit",
+        "oem:chevrolet-camaro-1987-kit",
+        "oem:chevrolet-camaro-1988-kit",
+        "oem:chevrolet-camaro-1989-kit",
+        "oem:chevrolet-camaro-1990-kit"
+      ]
+    },
+    {
+      "id": "chevrolet:camaro:third:coupe:iroc-z:us:1985",
+      "kind": "specification",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Camaro IROC-Z",
+      "names": [],
+      "parentId": "chevrolet:camaro:third:coupe",
+      "years": [
+        1985,
+        1986,
+        1987
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "coupe",
+      "specification": {
+        "trim": "IROC-Z",
+        "rawText": "Camaro Z28 with IROC Sport Equipment Package (RPO B4Z)"
+      },
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1985-kit",
+        "oem:chevrolet-camaro-1986-kit",
+        "oem:chevrolet-camaro-1987-kit"
+      ]
+    },
+    {
+      "id": "chevrolet:camaro:third:coupe:iroc-z:us:1985:exterior",
+      "kind": "visual",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Camaro IROC-Z",
+      "names": [],
+      "parentId": "chevrolet:camaro:third:coupe:iroc-z:us:1985",
+      "years": [
+        1985,
+        1986,
+        1987
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "coupe",
+      "appearanceRevision": "IROC-Z exterior on the 1985 front: air dam with fog lamps, ground-effects rocker moldings, 16-inch five-spoke aluminum wheels, IROC-Z door decals, rear spoiler",
+      "exteriorDifferences": [
+        "front_bumper",
+        "side_skirts",
+        "wheels",
+        "badges",
+        "lamps",
+        "spoiler"
+      ],
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1985-kit",
+        "oem:chevrolet-camaro-1986-kit",
+        "oem:chevrolet-camaro-1987-kit"
+      ]
+    },
+    {
+      "id": "chevrolet:camaro:third:coupe:iroc-z:us:1988",
+      "kind": "specification",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Camaro IROC-Z",
+      "names": [],
+      "parentId": "chevrolet:camaro:third:coupe",
+      "years": [
+        1988,
+        1989,
+        1990
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "coupe",
+      "specification": {
+        "trim": "IROC-Z",
+        "rawText": "Camaro IROC-Z Coupe"
+      },
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1988-kit",
+        "oem:chevrolet-camaro-1989-kit",
+        "oem:chevrolet-camaro-1990-kit"
+      ]
+    },
+    {
+      "id": "chevrolet:camaro:third:coupe:iroc-z:us:1988:exterior",
+      "kind": "visual",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Camaro IROC-Z",
+      "names": [],
+      "parentId": "chevrolet:camaro:third:coupe:iroc-z:us:1988",
+      "years": [
+        1988,
+        1989,
+        1990
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "coupe",
+      "appearanceRevision": "IROC-Z exterior from 1988: CAMARO lettering and fog lamps in the grille opening, black headlamp openings, IROC-Z door decals, specific tail lamps and rear spoiler",
+      "exteriorDifferences": [
+        "grille",
+        "badges",
+        "lamps",
+        "spoiler"
+      ],
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1988-kit",
+        "oem:chevrolet-camaro-1989-kit",
+        "oem:chevrolet-camaro-1990-kit"
+      ]
     }
   ],
   "aliases": [
@@ -38144,6 +38310,72 @@
       "evidenceIds": [
         "kia:k9-quoris-name"
       ]
+    },
+    {
+      "identityId": "chevrolet:camaro:third:coupe:iroc-z:us:1985",
+      "year": 1985,
+      "makeId": 467,
+      "modelId": 2882142922,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1985-kit"
+      ]
+    },
+    {
+      "identityId": "chevrolet:camaro:third:coupe:iroc-z:us:1985",
+      "year": 1986,
+      "makeId": 467,
+      "modelId": 2882142922,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1986-kit"
+      ]
+    },
+    {
+      "identityId": "chevrolet:camaro:third:coupe:iroc-z:us:1985",
+      "year": 1987,
+      "makeId": 467,
+      "modelId": 2882142922,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1987-kit"
+      ]
+    },
+    {
+      "identityId": "chevrolet:camaro:third:coupe:iroc-z:us:1988",
+      "year": 1988,
+      "makeId": 467,
+      "modelId": 2882142922,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1988-kit"
+      ]
+    },
+    {
+      "identityId": "chevrolet:camaro:third:coupe:iroc-z:us:1988",
+      "year": 1989,
+      "makeId": 467,
+      "modelId": 2882142922,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1989-kit"
+      ]
+    },
+    {
+      "identityId": "chevrolet:camaro:third:coupe:iroc-z:us:1988",
+      "year": 1990,
+      "makeId": 467,
+      "modelId": 1829,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1990-kit"
+      ]
     }
   ],
   "evidence": [
@@ -41947,6 +42179,48 @@
       "url": "https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
       "retrievedAt": "2026-12-28",
       "note": "The EPA fuel economy file lists the Genesis Electrified GV70 AWD as a 2026 model (records 49656 and 49657) and a 2027 model (record 50634)."
+    },
+    {
+      "id": "oem:chevrolet-camaro-1985-kit",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/1985-Chevrolet-Camaro.pdf",
+      "retrievedAt": "2026-12-29",
+      "note": "GM's Vehicle Information Kit '1985 Chevrolet Camaro' (US, model year 1985). The IROC Sport Equipment Package (RPO B4Z) debuts as an option on the Z28, not a separate model: lower ride, fog lamps, 16x8 aluminum wheels and its own graphics. The Z28 adds a front air dam, ground-effects rocker moldings and a rear spoiler to the Sport Coupe."
+    },
+    {
+      "id": "oem:chevrolet-camaro-1986-kit",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/1986-Chevrolet-Camaro.pdf",
+      "retrievedAt": "2026-12-29",
+      "note": "GM's Vehicle Information Kit '1986 Chevrolet Camaro' (US, model year 1986). The IROC-Z page draws the fog lamps, 16-inch aluminum wheels with IROC-Z hubcaps, IROC-Z door decals and striping, body-color air dam and rocker extensions, and the rear spoiler."
+    },
+    {
+      "id": "oem:chevrolet-camaro-1987-kit",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/1987-Chevrolet-Camaro.pdf",
+      "retrievedAt": "2026-12-29",
+      "note": "GM's Vehicle Information Kit '1987 Chevrolet Camaro' (US, model year 1987). The IROC-Z page draws the fog lamps, 16-inch aluminum wheels, IROC-Z door decal, lower-body striping, air dam and rocker extensions, and the rear spoiler; the Sport Coupe has no air dam or ground-effects moldings."
+    },
+    {
+      "id": "oem:chevrolet-camaro-1988-kit",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/1988-Chevrolet-Camaro.pdf",
+      "retrievedAt": "2026-12-29",
+      "note": "GM's Vehicle Information Kit '1988 Chevrolet Camaro' (US, model year 1988). The IROC-Z adds to the Camaro, which now has ground effects of its own: black headlamp openings, hood louvers, CAMARO letters on the grille, fog lamps, a specific rear spoiler, IROC-Z door decals and specific tail lamps."
+    },
+    {
+      "id": "oem:chevrolet-camaro-1989-kit",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/1989-Chevrolet-Camaro.pdf",
+      "retrievedAt": "2026-12-29",
+      "note": "GM's Vehicle Information Kit '1989 Chevrolet Camaro' (US, model year 1989). The IROC-Z Coupe adds to the RS Coupe: fog lamps and CAMARO lettering in the grille opening, hood louvers, black headlamp openings, IROC-Z badges and door decals, and a specific rear spoiler."
+    },
+    {
+      "id": "oem:chevrolet-camaro-1990-kit",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/1990-Chevrolet-Camaro.pdf",
+      "retrievedAt": "2026-12-29",
+      "note": "GM's Vehicle Information Kit '1990 Chevrolet Camaro' (US, model year 1990). The IROC-Z adds to the RS: hood louvers, CAMARO lettering on the front fascia, fog lamps, specific striping, IROC-Z door badging, specific tail lamps and a three-piece rear spoiler."
     }
   ],
   "homologation": [],
