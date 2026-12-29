@@ -112729,6 +112729,105 @@
       "yearBasis": "catalog-year",
       "url": "https://www.vauxhall.co.uk/content/dam/vauxhall/Home/PDFs/Cars/astra/price_guides/Astra_PSG_MY25C_1_April_Library.pdf",
       "note": "Vauxhall's UK price guide effective 1 April 2026 lists the Astra hatchback beside the Sports Tourer. The plain name is the hatchback. Year of the price list, not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."
+    },
+    {
+      "year": 1979,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Mustang",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=mustang&modelYear=1979",
+      "note": "Ford's own recalls 78V211000 and 79V087000 name the 1979 Mustang; a year-by-year Mustang reference (https://www.mustangspecs.com/mustang-research/1979-ford-mustang-research/) has a page for the same model year. The closed Mustang, never the GT or the convertible, which are rows of their own. No engine or equipment grade claimed. Model year 1979, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."
+    },
+    {
+      "year": 1980,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Mustang",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=mustang&modelYear=1980",
+      "note": "NHTSA lists two fuel pump recalls for the 1980 Mustang; a year-by-year Mustang reference (https://www.mustangspecs.com/mustang-research/1980-ford-mustang-research/) has a page for the same model year. The closed Mustang, never the GT or the convertible, which are rows of their own. No engine or equipment grade claimed. Model year 1980, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."
+    },
+    {
+      "year": 1981,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Mustang",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=mustang&modelYear=1981",
+      "note": "Ford's own recall 81V102000 names the 1981 Mustang; a year-by-year Mustang reference (https://www.mustangspecs.com/mustang-research/1981-ford-mustang-research/) has a page for the same model year. The closed Mustang, never the GT or the convertible, which are rows of their own. No engine or equipment grade claimed. Model year 1981, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."
+    },
+    {
+      "year": 1982,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Mustang",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=mustang&modelYear=1982",
+      "note": "NHTSA lists a fuel pump recall for the 1982 Mustang; a year-by-year Mustang reference (https://www.mustangspecs.com/mustang-research/1982-ford-mustang-research/) has a page for the same model year. The closed Mustang, never the GT or the convertible, which are rows of their own. No engine or equipment grade claimed. Model year 1982, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."
+    },
+    {
+      "year": 1983,
+      "makeId": 460,
+      "make": "FORD",
+      "model": "Mustang",
+      "vehicleTypeId": 2,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=mustang&modelYear=1983",
+      "note": "NHTSA lists a fuel pump recall for the 1983 Mustang; a year-by-year Mustang reference (https://www.mustangspecs.com/mustang-research/1983-ford-mustang-research/) has a page for the same model year. The closed Mustang, never the GT or the convertible, which are rows of their own. No engine or equipment grade claimed. Model year 1983, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."
+    },
+    {
+      "year": 2023,
+      "makeId": 1991,
+      "make": "BYD",
+      "model": "e2",
+      "vehicleTypeId": 2,
+      "market": "CN",
+      "yearBasis": "catalog-year",
+      "url": "https://auto.sina.cn/zz/hykx/2023-04-07/detail-imypphuk8623275.d.html",
+      "note": "Sina Auto, 7 April 2023, reports the 2023 e2 on sale in China in two versions with their official prices. The e2 hatchback sold in China; not the Dolphin, which BYD Uruguay sells as the New e2. Calendar year, China. Not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."
+    },
+    {
+      "year": 2024,
+      "makeId": 1991,
+      "make": "BYD",
+      "model": "e2",
+      "vehicleTypeId": 2,
+      "market": "CN",
+      "yearBasis": "catalog-year",
+      "url": "https://www.news.cn/auto/20240314/5c15e97edbab40e6bd102563733ba368/c.html",
+      "note": "Xinhua, 14 March 2024, reports the e2 Honor Edition on sale in China from 13 March 2024 in two versions with their official prices. The e2 hatchback sold in China; not the Dolphin, which BYD Uruguay sells as the New e2. Calendar year, China. Not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."
+    },
+    {
+      "year": 2025,
+      "makeId": 1991,
+      "make": "BYD",
+      "model": "e2",
+      "vehicleTypeId": 2,
+      "market": "CN",
+      "yearBasis": "catalog-year",
+      "url": "https://auto.gasgoo.com/qcxl/cxxl/2025/05/1727",
+      "note": "Gasgoo's monthly sales table for the e2 counts sales in China in each month from March to May 2025. The e2 hatchback sold in China; not the Dolphin, which BYD Uruguay sells as the New e2. Calendar year, China. Not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."
+    },
+    {
+      "year": 2026,
+      "makeId": 1991,
+      "make": "BYD",
+      "model": "e2",
+      "vehicleTypeId": 2,
+      "market": "CN",
+      "yearBasis": "catalog-year",
+      "url": "https://m.gasgoo.com/qcxl/article/82348.html",
+      "note": "Gasgoo's table of BYD's sales by model for November 2026 counts e2 sales in that month and in the year so far. The e2 hatchback sold in China; not the Dolphin, which BYD Uruguay sells as the New e2. Calendar year, China. Not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."
     }
   ],
   "catalogYearMetadata": {
