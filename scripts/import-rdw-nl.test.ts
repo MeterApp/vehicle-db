@@ -161,6 +161,21 @@ describe("RDW Netherlands importer", () => {
       expect(observeBodyDerivatives(lengthRows, [{ ...hatchback, length: undefined }])[0]!.years).toEqual([{ year: 2017, vehicles: 600, commercialNames: 1 }]);
     });
 
+    it("tells a short body from the long one the register files under the same body by its wheelbase", () => {
+      const short: RdwBodyDerivative = { ...coupe, make: "JEEP", registerMake: "JEEP", commercialNames: ["WRANGLER"], inrichting: ["MPV", "cabriolet"], wheelbase: { from: 241, to: 247 }, model: "WRANGLER 2-DOOR", years: { from: 2007, to: 2021 }, minVehicles: 3 };
+      const wrangler = { year: 2012, merk: "JEEP", handelsbenaming: "JEEP WRANGLER", inrichting: "MPV" };
+      const rows: RdwBodyRow[] = [
+        { ...wrangler, wheelbase: { from: 241, to: 247 }, n: "16" },
+        { ...wrangler, inrichting: "cabriolet", wheelbase: { from: 241, to: 247 }, n: "9" },
+        // Counted without asking for a wheelbase, or for another one: may be the four-door.
+        { ...wrangler, n: "600" },
+        { ...wrangler, wheelbase: { from: 294, to: 302 }, n: "600" },
+      ];
+      expect(observeBodyDerivatives(rows, [short])).toEqual([
+        { make: "JEEP", model: "WRANGLER 2-DOOR", inrichting: ["MPV", "cabriolet"], wheelbase: { from: 241, to: 247 }, years: [{ year: 2012, vehicles: 25, commercialNames: 1 }] },
+      ]);
+    });
+
     it("tells a panel van, its long body and a crew van apart by the register's seats and size", () => {
       const base = { ...coupe, make: "OPEL", registerMake: "OPEL", commercialNames: [], inrichting: "gesloten opbouw", years: { from: 2000, to: 2026 }, minVehicles: 20 };
       const named = { registerName: "VIVARO", namePattern: "^VIVARO\\b(?!.*ELECTRIC)" };
@@ -212,9 +227,10 @@ describe("RDW Netherlands importer", () => {
           if (/ (L2|MAXI|XL|LONG|COMPACT|MAXI VAN)$/.test(derivative.model)) expect(van.sizes).toBeDefined();
           continue;
         }
-        for (const body of [derivative.inrichting].flat()) expect(["coupe", "cabriolet", "stationwagen", "hatchback", "sedan", "MPV"]).toContain(body);
-        // A door count in the name is what the register was asked for, and the other way round.
-        if (/ 3-DOOR$/.test(derivative.model)) expect(derivative.doors).toBe(2);
+        for (const body of [derivative.inrichting].flat()) expect(["coupe", "cabriolet", "stationwagen", "hatchback", "sedan", "MPV", "terreinvoertuig"]).toContain(body);
+        // A door count in the name is what the register was asked for: two side doors, three where it counts
+        // the Freelander's tailgate, or the wheelbase only the short body has.
+        if (/ 3-DOOR$/.test(derivative.model)) expect(derivative.wheelbase !== undefined || derivative.doors === 2 || (derivative.doors === 3 && derivative.model === "FREELANDER 3-DOOR"), derivative.model).toBe(true);
       }
     });
   });

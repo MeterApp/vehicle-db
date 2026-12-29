@@ -1504,3 +1504,20 @@ test("Federal Coach's 1995 coaches, the Low Cab Forward HD and XD, the 1958 Chev
   expect(years("CHEVROLET", "Bel Air")).toContain(1958);
   expect(years("OPEL", "Astra Station Wagon")).toEqual(run(1991, 2014));
 });
+
+test("the short, raised and long bodies the Dutch register tells apart by doors, length and wheelbase are rows of their own", () => {
+  const observed = JSON.parse(readFileSync(new URL("../data/evidence/rdw-nl-body-derivatives-observed.json", import.meta.url), "utf8")) as {
+    derivatives: { make: string; model: string; years: { year: number }[] }[];
+  };
+  const names = ["LOGAN MCV STEPWAY", "LOGAN MCV", "FREELANDER 3-DOOR", "LAND CRUISER 90 3-DOOR", "LAND CRUISER 120 3-DOOR", "WRANGLER 2-DOOR", "A CLASS HATCHBACK", "TIGUAN ALLSPACE", "OMEGA CARAVAN", "VECTRA STATION WAGON"];
+  const bodies = observed.derivatives.filter(row => names.includes(row.model));
+  expect(bodies.length).toBe(names.length);
+  expect(bodies.reduce((sum, row) => sum + row.years.length, 0)).toBe(91);
+  const carried = new Set(getAvailableYears().flatMap(year => getModels({ year }).map(m => `${year} ${m.makeName} ${m.modelName}`.toUpperCase())));
+  for (const { make, model: name, years } of bodies) for (const { year } of years) expect(carried.has(`${year} ${make} ${name}`), `${year} ${make} ${name}`).toBe(true);
+  // Every row's first and last year is searched in scripts/fixtures/resolution-replay.json.
+  const model = (query: string) => searchVehicles(query, { fuzzy: false }).find(r => r.kind === "model")?.modelName.toUpperCase();
+  for (const [query, plain] of [["2010 Jeep Wrangler", "WRANGLER"], ["2003 Land Rover Freelander", "FREELANDER"], ["2019 Volkswagen Tiguan", "TIGUAN"], ["2018 Dacia Logan MCV", "LOGAN MCV"]] as const) expect(model(query), query).toBe(plain);
+  // Years and generations without the body have no such row.
+  for (const query of ["2008 Land Rover Freelander 3-Door", "2016 Dacia Logan MCV Stepway", "2005 Jeep Wrangler 2-Door", "2026 Volkswagen Tiguan Allspace"]) expect(model(query), query).toBeUndefined();
+});

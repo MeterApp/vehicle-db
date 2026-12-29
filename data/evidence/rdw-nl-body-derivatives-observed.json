@@ -10976,6 +10976,570 @@
           "commercialNames": 1
         }
       ]
+    },
+    {
+      "make": "DACIA",
+      "model": "LOGAN MCV STEPWAY",
+      "inrichting": "stationwagen",
+      "length": {
+        "from": 451,
+        "to": 455
+      },
+      "years": [
+        {
+          "year": 2017,
+          "vehicles": 314,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 233,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 320,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 261,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "DACIA",
+      "model": "LOGAN MCV",
+      "inrichting": "stationwagen",
+      "length": {
+        "from": 447,
+        "to": 450
+      },
+      "years": [
+        {
+          "year": 2013,
+          "vehicles": 67,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 1825,
+          "commercialNames": 2
+        },
+        {
+          "year": 2015,
+          "vehicles": 1566,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 1528,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 1371,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 1224,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 458,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 260,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "FREELANDER 3-DOOR",
+      "inrichting": "stationwagen",
+      "doors": 3,
+      "years": [
+        {
+          "year": 2001,
+          "vehicles": 38,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 71,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 41,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 72,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 54,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 30,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90 3-DOOR",
+      "inrichting": [
+        "MPV",
+        "stationwagen",
+        "terreinvoertuig"
+      ],
+      "wheelbase": {
+        "from": 235,
+        "to": 239
+      },
+      "years": [
+        {
+          "year": 1997,
+          "vehicles": 10,
+          "commercialNames": 3
+        },
+        {
+          "year": 1998,
+          "vehicles": 13,
+          "commercialNames": 3
+        },
+        {
+          "year": 1999,
+          "vehicles": 11,
+          "commercialNames": 2
+        },
+        {
+          "year": 2000,
+          "vehicles": 11,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 4,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 6,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 120 3-DOOR",
+      "inrichting": [
+        "MPV",
+        "stationwagen",
+        "terreinvoertuig",
+        "hatchback"
+      ],
+      "wheelbase": {
+        "from": 244,
+        "to": 247
+      },
+      "years": [
+        {
+          "year": 2003,
+          "vehicles": 16,
+          "commercialNames": 2
+        },
+        {
+          "year": 2004,
+          "vehicles": 12,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 12,
+          "commercialNames": 3
+        },
+        {
+          "year": 2006,
+          "vehicles": 8,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 3,
+          "commercialNames": 2
+        },
+        {
+          "year": 2008,
+          "vehicles": 4,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 3,
+          "commercialNames": 3
+        }
+      ]
+    },
+    {
+      "make": "JEEP",
+      "model": "WRANGLER 2-DOOR",
+      "inrichting": [
+        "MPV",
+        "cabriolet",
+        "stationwagen"
+      ],
+      "wheelbase": {
+        "from": 241,
+        "to": 247
+      },
+      "years": [
+        {
+          "year": 2007,
+          "vehicles": 73,
+          "commercialNames": 3
+        },
+        {
+          "year": 2008,
+          "vehicles": 57,
+          "commercialNames": 2
+        },
+        {
+          "year": 2009,
+          "vehicles": 29,
+          "commercialNames": 3
+        },
+        {
+          "year": 2010,
+          "vehicles": 28,
+          "commercialNames": 2
+        },
+        {
+          "year": 2011,
+          "vehicles": 24,
+          "commercialNames": 3
+        },
+        {
+          "year": 2012,
+          "vehicles": 33,
+          "commercialNames": 3
+        },
+        {
+          "year": 2013,
+          "vehicles": 23,
+          "commercialNames": 2
+        },
+        {
+          "year": 2014,
+          "vehicles": 17,
+          "commercialNames": 3
+        },
+        {
+          "year": 2015,
+          "vehicles": 14,
+          "commercialNames": 2
+        },
+        {
+          "year": 2016,
+          "vehicles": 13,
+          "commercialNames": 3
+        },
+        {
+          "year": 2017,
+          "vehicles": 8,
+          "commercialNames": 3
+        },
+        {
+          "year": 2018,
+          "vehicles": 11,
+          "commercialNames": 2
+        },
+        {
+          "year": 2019,
+          "vehicles": 28,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 9,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 6,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "A CLASS HATCHBACK",
+      "inrichting": "stationwagen",
+      "doors": 5,
+      "years": [
+        {
+          "year": 2018,
+          "vehicles": 4718,
+          "commercialNames": 13
+        },
+        {
+          "year": 2019,
+          "vehicles": 4948,
+          "commercialNames": 13
+        },
+        {
+          "year": 2020,
+          "vehicles": 4443,
+          "commercialNames": 13
+        },
+        {
+          "year": 2021,
+          "vehicles": 2690,
+          "commercialNames": 15
+        },
+        {
+          "year": 2022,
+          "vehicles": 2400,
+          "commercialNames": 11
+        },
+        {
+          "year": 2023,
+          "vehicles": 1422,
+          "commercialNames": 8
+        },
+        {
+          "year": 2024,
+          "vehicles": 1226,
+          "commercialNames": 6
+        },
+        {
+          "year": 2025,
+          "vehicles": 1157,
+          "commercialNames": 4
+        },
+        {
+          "year": 2026,
+          "vehicles": 1109,
+          "commercialNames": 4
+        }
+      ]
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "model": "TIGUAN ALLSPACE",
+      "inrichting": "stationwagen",
+      "length": {
+        "from": 469,
+        "to": 474
+      },
+      "years": [
+        {
+          "year": 2017,
+          "vehicles": 24,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 937,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 1294,
+          "commercialNames": 2
+        },
+        {
+          "year": 2020,
+          "vehicles": 1169,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 887,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 831,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 939,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 304,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "OPEL",
+      "model": "OMEGA CARAVAN",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 1990,
+          "vehicles": 8,
+          "commercialNames": 3
+        },
+        {
+          "year": 1991,
+          "vehicles": 15,
+          "commercialNames": 5
+        },
+        {
+          "year": 1992,
+          "vehicles": 13,
+          "commercialNames": 6
+        },
+        {
+          "year": 1993,
+          "vehicles": 10,
+          "commercialNames": 6
+        },
+        {
+          "year": 1994,
+          "vehicles": 12,
+          "commercialNames": 4
+        },
+        {
+          "year": 1995,
+          "vehicles": 7,
+          "commercialNames": 4
+        },
+        {
+          "year": 1996,
+          "vehicles": 14,
+          "commercialNames": 6
+        },
+        {
+          "year": 1997,
+          "vehicles": 14,
+          "commercialNames": 4
+        },
+        {
+          "year": 1998,
+          "vehicles": 20,
+          "commercialNames": 2
+        },
+        {
+          "year": 1999,
+          "vehicles": 27,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 27,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 36,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 49,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 31,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "OPEL",
+      "model": "VECTRA STATION WAGON",
+      "inrichting": "stationwagen",
+      "years": [
+        {
+          "year": 1997,
+          "vehicles": 31,
+          "commercialNames": 2
+        },
+        {
+          "year": 1998,
+          "vehicles": 57,
+          "commercialNames": 2
+        },
+        {
+          "year": 1999,
+          "vehicles": 57,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 48,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 52,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 9,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 16,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 196,
+          "commercialNames": 4
+        },
+        {
+          "year": 2005,
+          "vehicles": 179,
+          "commercialNames": 2
+        },
+        {
+          "year": 2006,
+          "vehicles": 233,
+          "commercialNames": 2
+        },
+        {
+          "year": 2007,
+          "vehicles": 239,
+          "commercialNames": 2
+        },
+        {
+          "year": 2008,
+          "vehicles": 335,
+          "commercialNames": 2
+        },
+        {
+          "year": 2009,
+          "vehicles": 171,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 9,
+          "commercialNames": 1
+        }
+      ]
     }
   ]
 }
