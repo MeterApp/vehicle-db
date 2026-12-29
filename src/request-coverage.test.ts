@@ -1332,3 +1332,25 @@ test("European and Japanese estates dated by the Dutch register and Carsensor ke
     }
   }
 });
+
+test("three-door hatchbacks counted by the Dutch register are rows of their own, and the plain name stays the plain car", () => {
+  const observed = JSON.parse(readFileSync(new URL("../data/evidence/rdw-nl-body-derivatives-observed.json", import.meta.url), "utf8")) as {
+    derivatives: { make: string; model: string; doors?: number; years: { year: number }[] }[];
+  };
+  const threeDoors = observed.derivatives.filter(row => row.doors === 2);
+  expect(threeDoors.length).toBe(45);
+  expect(threeDoors.reduce((sum, row) => sum + row.years.length, 0)).toBe(446);
+  const carried = new Set(getAvailableYears().flatMap(year => getModels({ year }).map(m => `${year} ${m.makeName} ${m.modelName}`.toUpperCase())));
+  for (const { make, model: name, years } of threeDoors) {
+    const plain = name.replace(/ (3-DOOR|COUPE|SC)$/, "");
+    for (const { year } of years) for (const row of [name, plain]) expect(carried.has(`${year} ${make} ${row}`), `${year} ${make} ${row}`).toBe(true);
+  }
+  // Every row's first and last year is searched in scripts/fixtures/resolution-replay.json.
+  const model = (query: string) => searchVehicles(query, { fuzzy: false }).find(r => r.kind === "model")?.modelName.toUpperCase();
+  for (const [query, plain, named] of [["2005 Volkswagen Golf", "GOLF", "3-Door"], ["2010 Mazda 2", "2", "3-Door"], ["2003 Peugeot 206", "206", "3-Door"], ["2007 Citroen C4", "C4", "Coupe"], ["2012 SEAT Ibiza", "IBIZA", "SC"]] as const) {
+    expect(model(query), query).toBe(plain);
+    expect(model(`${query} ${named}`), `${query} ${named}`).toBe(`${plain} ${named.toUpperCase()}`);
+  }
+  // Generations sold without a three-door have no such row.
+  for (const query of ["2015 Ford Focus 3-Door", "2021 Volkswagen Golf 3-Door", "2016 Renault Clio 3-Door", "2008 Kia Picanto 3-Door"]) expect(model(query), query).toBeUndefined();
+});

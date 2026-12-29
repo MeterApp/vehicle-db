@@ -3,9 +3,9 @@
   "source": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
   "dataset": "RDW Gekentekende voertuigen: passenger cars (voertuigsoort Personenauto) licensed in the Netherlands by make (merk), commercial name (handelsbenaming), body (inrichting) and date of first admission (datum eerste toelating)",
   "license": "Public Domain",
-  "reviewedAt": "2026-12-24",
+  "reviewedAt": "2026-12-29",
   "yearBasis": "registration-year",
-  "rule": "A body derivative year is published when passenger cars of the reviewed register make, whose normalized commercial name is one of the reviewed commercial names and whose RDW body (inrichting) is the reviewed body, first admitted in that year and inside the reviewed years, add up to at least minVehicles. Years are years of first admission in the Netherlands as the register reports them, never model years, and never extended beyond what the register shows. A body is mapped only when the catalog model name is the maker's own designation for that body of the nameplate in the reviewed years (BMW M3 Coupé from the E36 on, M3 Cabrio from the E30 on); the years field bounds it to those generations, because RDW also records some bodies of earlier generations under that inrichting. Commercial names that are their own catalog models (M3 GT COUPE, M3 CSL, M3 GTS) are not counted. A year without enough registrations is not evidence the body was absent.",
+  "rule": "A body derivative year is published when passenger cars of the reviewed register make, whose normalized commercial name is one of the reviewed commercial names and whose RDW body (inrichting) is the reviewed body, first admitted in that year and inside the reviewed years, add up to at least minVehicles. Years are years of first admission in the Netherlands as the register reports them, never model years, and never extended beyond what the register shows. A body is mapped only when the catalog model name is the maker's own designation for that body of the nameplate in the reviewed years (BMW M3 Coupé from the E36 on, M3 Cabrio from the E30 on); the years field bounds it to those generations, because RDW also records some bodies of earlier generations under that inrichting. Commercial names that are their own catalog models (M3 GT COUPE, M3 CSL, M3 GTS) are not counted. A year without enough registrations is not evidence the body was absent. A mapping with doors counts only cars with that many side doors (aantal_deuren, which leaves out the tailgate): two side doors on a hatchback or short SUV is the body its maker sells as the three-door, and the row is named \"<nameplate> 3-DOOR\" unless the maker has a name of its own for it (C4 Coupe, Ibiza SC). A year without enough of them, and the stragglers after the body left sale, stay out.",
   "derivatives": [
     {
       "make": "BMW",
@@ -1062,6 +1062,835 @@
       },
       "minVehicles": 3,
       "note": "BMW names the estate 3 Series with this engine the BMW 340i Touring: BMW Group press kit for the 2015 3 Series Sedan and Touring (https://www.press.bmwgroup.com/global/article/attachment/T0214827EN/347575) and the 3 SERIES TOURING mapping above. 340I XDRIVE is the same body with all-wheel drive. The estate, not the 340I saloon, Coupe or Cabrio. Retrieved 2026-12-27."
+    },
+    {
+      "make": "ALFA ROMEO",
+      "registerMake": "ALFA ROMEO",
+      "commercialNames": [
+        "147"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "147 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2001,
+        "to": 2008
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Alfa_Romeo_147 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "AUDI",
+      "registerMake": "AUDI",
+      "commercialNames": [
+        "A3"
+      ],
+      "inrichting": [
+        "hatchback",
+        "stationwagen"
+      ],
+      "doors": 2,
+      "model": "A3 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1996,
+        "to": 2017
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Audi_A3 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. The S3 has its own commercial name and is not counted."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "1ER REIHE",
+        "1 SERIES",
+        "114I",
+        "116I",
+        "118I",
+        "120I",
+        "116D",
+        "118D",
+        "120D"
+      ],
+      "inrichting": [
+        "hatchback",
+        "stationwagen"
+      ],
+      "doors": 2,
+      "model": "1 SERIES 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2007,
+        "to": 2019
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/BMW_1_Series_(E87) and https://en.wikipedia.org/wiki/BMW_1_Series_(F20) (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. The E81 (2007-2012) and the F21 (2012-2019); the E82 coupe and E88 convertible are filed as coupe and cabriolet."
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "registerMake": "MERCEDES-BENZ",
+      "commercialNames": [
+        "A 150",
+        "A 160",
+        "A 170",
+        "A 180",
+        "A 200",
+        "A 160 CDI",
+        "A 180 CDI",
+        "A 200 CDI",
+        "A 200 TURBO"
+      ],
+      "inrichting": [
+        "hatchback",
+        "stationwagen"
+      ],
+      "doors": 2,
+      "model": "A CLASS 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2004,
+        "to": 2010
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Mercedes-Benz_A-Class (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. Only the second generation (W169) had a three-door."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [
+        "GOLF"
+      ],
+      "inrichting": [
+        "hatchback",
+        "stationwagen"
+      ],
+      "doors": 2,
+      "model": "GOLF 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1998,
+        "to": 2013
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk4 and https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk5 and https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk6 and https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk7 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [
+        "POLO"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "POLO 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1999,
+        "to": 2016
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Volkswagen_Polo_Mk3 and https://en.wikipedia.org/wiki/Volkswagen_Polo_Mk4 and https://en.wikipedia.org/wiki/Volkswagen_Polo_Mk5 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [
+        "UP"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "UP 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2011,
+        "to": 2015
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Volkswagen_Up (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "CITROEN",
+      "registerMake": "CITROEN",
+      "commercialNames": [
+        "C1"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "C1 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2005,
+        "to": 2020
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Citro%C3%ABn_C1 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "CITROEN",
+      "registerMake": "CITROEN",
+      "commercialNames": [
+        "SAXO"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "SAXO 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1997,
+        "to": 2003
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Citro%C3%ABn_Saxo (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "FIAT",
+      "registerMake": "FIAT",
+      "commercialNames": [
+        "PUNTO"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "PUNTO 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1998,
+        "to": 2015
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Fiat_Punto (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. The Grande Punto and Punto Evo are filed as Punto too."
+    },
+    {
+      "make": "FIAT",
+      "registerMake": "FIAT",
+      "commercialNames": [
+        "STILO"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "STILO 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2002,
+        "to": 2007
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Fiat_Stilo (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "FORD",
+      "registerMake": "FORD",
+      "commercialNames": [
+        "FIESTA"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "FIESTA 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1998,
+        "to": 2020
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Ford_Fiesta and https://en.wikipedia.org/wiki/Ford_Fiesta_(sixth_generation) and https://en.wikipedia.org/wiki/Ford_Fiesta_(seventh_generation) (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "FORD",
+      "registerMake": "FORD",
+      "commercialNames": [
+        "FOCUS"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "FOCUS 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1999,
+        "to": 2010
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Ford_Focus_(first_generation) and https://en.wikipedia.org/wiki/Ford_Focus_(second_generation,_Europe) (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. The third generation had no three-door."
+    },
+    {
+      "make": "HONDA",
+      "registerMake": "HONDA",
+      "commercialNames": [
+        "HR-V"
+      ],
+      "inrichting": "stationwagen",
+      "doors": 2,
+      "model": "HR-V 3-DOOR",
+      "bodyStyle": "Three-door SUV",
+      "years": {
+        "from": 1999,
+        "to": 2002
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Honda_HR-V (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "HYUNDAI",
+      "registerMake": "HYUNDAI",
+      "commercialNames": [
+        "GETZ"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "GETZ 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2002,
+        "to": 2009
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Hyundai_Getz (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "HYUNDAI",
+      "registerMake": "HYUNDAI",
+      "commercialNames": [
+        "I20"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "I20 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2009,
+        "to": 2014
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Hyundai_i20 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. From 2015 the three-door is the i20 Coupe, another body."
+    },
+    {
+      "make": "KIA",
+      "registerMake": "KIA",
+      "commercialNames": [
+        "PICANTO"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "PICANTO 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2011,
+        "to": 2015
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Kia_Picanto (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. Only the second generation had a three-door."
+    },
+    {
+      "make": "MAZDA",
+      "registerMake": "MAZDA",
+      "commercialNames": [
+        "2"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "2 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2008,
+        "to": 2012
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Mazda2 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "NISSAN",
+      "registerMake": "NISSAN",
+      "commercialNames": [
+        "ALMERA"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "ALMERA 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1996,
+        "to": 2006
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Nissan_Almera and https://en.wikipedia.org/wiki/Nissan_Pulsar (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "NISSAN",
+      "registerMake": "NISSAN",
+      "commercialNames": [
+        "MICRA"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "MICRA 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1997,
+        "to": 2010
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Nissan_Micra (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. The fourth generation had no three-door."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [
+        "CORSA",
+        "CORSA B",
+        "CORSA C"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "CORSA 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1997,
+        "to": 2014
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Opel_Corsa (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [
+        "ASTRA",
+        "ASTRA G CC"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "ASTRA 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1998,
+        "to": 2004
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Opel_Astra (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. From 2005 the three-door is the Astra GTC, its own row."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "106"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "106 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1998,
+        "to": 2003
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Peugeot_106 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "107"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "107 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2005,
+        "to": 2014
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Peugeot_107 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "205"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "205 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1997,
+        "to": 1998
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Peugeot_205 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "206"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "206 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1998,
+        "to": 2009
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Peugeot_206 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "207"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "207 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2006,
+        "to": 2012
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Peugeot_207 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "208"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "208 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2012,
+        "to": 2018
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Peugeot_208 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. The second generation has no three-door."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "306"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "306 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1997,
+        "to": 2001
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Peugeot_306 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "307"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "307 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2001,
+        "to": 2007
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://fr.wikipedia.org/wiki/Peugeot_307 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "308"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "308 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2008,
+        "to": 2010
+      },
+      "minVehicles": 10,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Peugeot_308 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. Sold in few markets, so ten cars are enough."
+    },
+    {
+      "make": "RENAULT",
+      "registerMake": "RENAULT",
+      "commercialNames": [
+        "CLIO"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "CLIO 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1998,
+        "to": 2012
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Renault_Clio (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. The fourth generation had no three-door."
+    },
+    {
+      "make": "RENAULT",
+      "registerMake": "RENAULT",
+      "commercialNames": [
+        "MEGANE"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "MEGANE 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2003,
+        "to": 2008
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Renault_M%C3%A9gane (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. Before and after, the three-door is the Megane Coupe."
+    },
+    {
+      "make": "SEAT",
+      "registerMake": "SEAT",
+      "commercialNames": [
+        "IBIZA"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "IBIZA 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1997,
+        "to": 2008
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/SEAT_Ibiza (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. From 2009 the three-door is the Ibiza SC."
+    },
+    {
+      "make": "SEAT",
+      "registerMake": "SEAT",
+      "commercialNames": [
+        "MII"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "MII 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2012,
+        "to": 2015
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/SEAT_Mii (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "SKODA",
+      "registerMake": "SKODA",
+      "commercialNames": [
+        "CITIGO"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "CITIGO 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2012,
+        "to": 2015
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/%C5%A0koda_Citigo (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "SUZUKI",
+      "registerMake": "SUZUKI",
+      "commercialNames": [
+        "SWIFT"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "SWIFT 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1997,
+        "to": 2016
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Suzuki_Swift (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. 2003 and 2004 fall between two generations."
+    },
+    {
+      "make": "SUZUKI",
+      "registerMake": "SUZUKI",
+      "commercialNames": [
+        "GRAND VITARA"
+      ],
+      "inrichting": "stationwagen",
+      "doors": 2,
+      "model": "GRAND VITARA 3-DOOR",
+      "bodyStyle": "Three-door SUV",
+      "years": {
+        "from": 2005,
+        "to": 2012
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Suzuki_Vitara (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [
+        "AURIS"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "AURIS 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2007,
+        "to": 2010
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Toyota_Auris (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [
+        "COROLLA"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "COROLLA 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1997,
+        "to": 2007
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Toyota_Corolla_(E110) and https://en.wikipedia.org/wiki/Toyota_Corolla_(E120) (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [
+        "YARIS"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "YARIS 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1999,
+        "to": 2017
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Toyota_Vitz and https://en.wikipedia.org/wiki/Toyota_Yaris (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. The GR Yaris has its own commercial name and is not counted."
+    },
+    {
+      "make": "MITSUBISHI",
+      "registerMake": "MITSUBISHI",
+      "commercialNames": [
+        "COLT"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "COLT 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1996,
+        "to": 2013
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Mitsubishi_Colt and https://en.wikipedia.org/wiki/Mitsubishi_Mirage (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "CHEVROLET",
+      "registerMake": "CHEVROLET",
+      "commercialNames": [
+        "KALOS"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "KALOS 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2005,
+        "to": 2008
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Daewoo_Kalos (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "CITROEN",
+      "registerMake": "CITROEN",
+      "commercialNames": [
+        "C4"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "C4 COUPE",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2005,
+        "to": 2010
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Citro%C3%ABn_C4 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. Citroen names the three-door of the first C4 the C4 Coupe."
+    },
+    {
+      "make": "SEAT",
+      "registerMake": "SEAT",
+      "commercialNames": [
+        "IBIZA"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "IBIZA SC",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2009,
+        "to": 2017
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/SEAT_Ibiza (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. SEAT names the three-door of the fourth Ibiza the Ibiza SC (SportCoupe)."
     }
   ]
 }

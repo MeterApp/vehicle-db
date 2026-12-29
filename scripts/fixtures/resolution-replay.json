@@ -51227,5 +51227,1117 @@
       "OUTBACK",
       "Outback"
     ]
+  },
+  {
+    "query": "2001 ALFA ROMEO 147 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "147"
+    ]
+  },
+  {
+    "query": "2008 ALFA ROMEO 147 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "147"
+    ]
+  },
+  {
+    "query": "1996 AUDI A3 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A3"
+    ]
+  },
+  {
+    "query": "2017 AUDI A3 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A3"
+    ]
+  },
+  {
+    "query": "2007 BMW 1 SERIES 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1 SERIES"
+    ]
+  },
+  {
+    "query": "2019 BMW 1 SERIES 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1 SERIES"
+    ]
+  },
+  {
+    "query": "2004 MERCEDES-BENZ A CLASS 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A CLASS"
+    ]
+  },
+  {
+    "query": "2010 MERCEDES-BENZ A CLASS 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A CLASS"
+    ]
+  },
+  {
+    "query": "1998 VOLKSWAGEN GOLF 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF"
+    ]
+  },
+  {
+    "query": "2013 VOLKSWAGEN GOLF 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF"
+    ]
+  },
+  {
+    "query": "1999 VOLKSWAGEN POLO 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "POLO"
+    ]
+  },
+  {
+    "query": "2016 VOLKSWAGEN POLO 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "POLO"
+    ]
+  },
+  {
+    "query": "2011 VOLKSWAGEN UP 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "UP"
+    ]
+  },
+  {
+    "query": "2015 VOLKSWAGEN UP 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "UP"
+    ]
+  },
+  {
+    "query": "2005 CITROEN C1 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C1"
+    ]
+  },
+  {
+    "query": "2020 CITROEN C1 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C1"
+    ]
+  },
+  {
+    "query": "1997 CITROEN SAXO 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SAXO"
+    ]
+  },
+  {
+    "query": "2003 CITROEN SAXO 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SAXO"
+    ]
+  },
+  {
+    "query": "1998 FIAT PUNTO 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PUNTO"
+    ]
+  },
+  {
+    "query": "2015 FIAT PUNTO 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PUNTO"
+    ]
+  },
+  {
+    "query": "2002 FIAT STILO 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "STILO"
+    ]
+  },
+  {
+    "query": "2007 FIAT STILO 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "STILO"
+    ]
+  },
+  {
+    "query": "1998 FORD FIESTA 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FIESTA"
+    ]
+  },
+  {
+    "query": "2020 FORD FIESTA 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FIESTA"
+    ]
+  },
+  {
+    "query": "1999 FORD FOCUS 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FOCUS"
+    ]
+  },
+  {
+    "query": "2010 FORD FOCUS 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FOCUS"
+    ]
+  },
+  {
+    "query": "1999 HONDA HR-V 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HR-V"
+    ]
+  },
+  {
+    "query": "2002 HONDA HR-V 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HR-V"
+    ]
+  },
+  {
+    "query": "2002 HYUNDAI GETZ 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GETZ"
+    ]
+  },
+  {
+    "query": "2009 HYUNDAI GETZ 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GETZ"
+    ]
+  },
+  {
+    "query": "2009 HYUNDAI I20 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "I20"
+    ]
+  },
+  {
+    "query": "2014 HYUNDAI I20 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "I20"
+    ]
+  },
+  {
+    "query": "2011 KIA PICANTO 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PICANTO"
+    ]
+  },
+  {
+    "query": "2015 KIA PICANTO 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PICANTO"
+    ]
+  },
+  {
+    "query": "2008 MAZDA 2 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2"
+    ]
+  },
+  {
+    "query": "2012 MAZDA 2 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2"
+    ]
+  },
+  {
+    "query": "1996 NISSAN ALMERA 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALMERA"
+    ]
+  },
+  {
+    "query": "2006 NISSAN ALMERA 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ALMERA"
+    ]
+  },
+  {
+    "query": "1997 NISSAN MICRA 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MICRA"
+    ]
+  },
+  {
+    "query": "2010 NISSAN MICRA 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MICRA"
+    ]
+  },
+  {
+    "query": "1997 OPEL CORSA 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CORSA"
+    ]
+  },
+  {
+    "query": "2014 OPEL CORSA 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CORSA"
+    ]
+  },
+  {
+    "query": "1998 OPEL ASTRA 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASTRA"
+    ]
+  },
+  {
+    "query": "2004 OPEL ASTRA 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASTRA"
+    ]
+  },
+  {
+    "query": "1998 PEUGEOT 106 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "106"
+    ]
+  },
+  {
+    "query": "2003 PEUGEOT 106 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "106"
+    ]
+  },
+  {
+    "query": "2005 PEUGEOT 107 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "107"
+    ]
+  },
+  {
+    "query": "2014 PEUGEOT 107 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "107"
+    ]
+  },
+  {
+    "query": "1997 PEUGEOT 205 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205"
+    ]
+  },
+  {
+    "query": "1998 PEUGEOT 205 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205"
+    ]
+  },
+  {
+    "query": "1998 PEUGEOT 206 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "206"
+    ]
+  },
+  {
+    "query": "2009 PEUGEOT 206 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "206"
+    ]
+  },
+  {
+    "query": "2006 PEUGEOT 207 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "207"
+    ]
+  },
+  {
+    "query": "2012 PEUGEOT 207 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "207"
+    ]
+  },
+  {
+    "query": "2012 PEUGEOT 208 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "208"
+    ]
+  },
+  {
+    "query": "2018 PEUGEOT 208 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "208"
+    ]
+  },
+  {
+    "query": "1997 PEUGEOT 306 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "306"
+    ]
+  },
+  {
+    "query": "2001 PEUGEOT 306 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "306"
+    ]
+  },
+  {
+    "query": "2001 PEUGEOT 307 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "307"
+    ]
+  },
+  {
+    "query": "2007 PEUGEOT 307 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "307"
+    ]
+  },
+  {
+    "query": "2008 PEUGEOT 308 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "308"
+    ]
+  },
+  {
+    "query": "2010 PEUGEOT 308 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "308"
+    ]
+  },
+  {
+    "query": "1998 RENAULT CLIO 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CLIO"
+    ]
+  },
+  {
+    "query": "2012 RENAULT CLIO 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CLIO"
+    ]
+  },
+  {
+    "query": "2003 RENAULT MEGANE 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE"
+    ]
+  },
+  {
+    "query": "2008 RENAULT MEGANE 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE"
+    ]
+  },
+  {
+    "query": "1997 SEAT IBIZA 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "IBIZA"
+    ]
+  },
+  {
+    "query": "2008 SEAT IBIZA 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "IBIZA"
+    ]
+  },
+  {
+    "query": "2012 SEAT MII 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MII"
+    ]
+  },
+  {
+    "query": "2015 SEAT MII 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MII"
+    ]
+  },
+  {
+    "query": "2012 SKODA CITIGO 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CITIGO"
+    ]
+  },
+  {
+    "query": "2015 SKODA CITIGO 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CITIGO"
+    ]
+  },
+  {
+    "query": "1997 SUZUKI SWIFT 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2016 SUZUKI SWIFT 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SWIFT"
+    ]
+  },
+  {
+    "query": "2005 SUZUKI GRAND VITARA 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GRAND VITARA"
+    ]
+  },
+  {
+    "query": "2012 SUZUKI GRAND VITARA 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GRAND VITARA"
+    ]
+  },
+  {
+    "query": "2007 TOYOTA AURIS 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AURIS"
+    ]
+  },
+  {
+    "query": "2010 TOYOTA AURIS 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AURIS"
+    ]
+  },
+  {
+    "query": "1997 TOYOTA COROLLA 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COROLLA"
+    ]
+  },
+  {
+    "query": "2007 TOYOTA COROLLA 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COROLLA"
+    ]
+  },
+  {
+    "query": "1999 TOYOTA YARIS 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "YARIS"
+    ]
+  },
+  {
+    "query": "2017 TOYOTA YARIS 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "YARIS"
+    ]
+  },
+  {
+    "query": "1996 MITSUBISHI COLT 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COLT"
+    ]
+  },
+  {
+    "query": "2013 MITSUBISHI COLT 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COLT"
+    ]
+  },
+  {
+    "query": "2005 CHEVROLET KALOS 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KALOS"
+    ]
+  },
+  {
+    "query": "2008 CHEVROLET KALOS 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KALOS"
+    ]
+  },
+  {
+    "query": "2005 CITROEN C4 COUPE",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4"
+    ]
+  },
+  {
+    "query": "2010 CITROEN C4 COUPE",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4"
+    ]
+  },
+  {
+    "query": "2009 SEAT IBIZA SC",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "IBIZA"
+    ]
+  },
+  {
+    "query": "2017 SEAT IBIZA SC",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "IBIZA"
+    ]
+  },
+  {
+    "query": "2005 Volkswagen Golf",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF 3-DOOR",
+      "GOLF SC",
+      "GOLF COUPE"
+    ]
+  },
+  {
+    "query": "2010 Ford Fiesta",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FIESTA 3-DOOR",
+      "FIESTA SC",
+      "FIESTA COUPE"
+    ]
+  },
+  {
+    "query": "2007 Opel Corsa",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CORSA 3-DOOR",
+      "CORSA SC",
+      "CORSA COUPE"
+    ]
+  },
+  {
+    "query": "2003 Peugeot 206",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "206 3-DOOR",
+      "206 SC",
+      "206 COUPE"
+    ]
+  },
+  {
+    "query": "2012 SEAT Ibiza",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "IBIZA 3-DOOR",
+      "IBIZA SC",
+      "IBIZA COUPE"
+    ]
+  },
+  {
+    "query": "2007 Citroen C4",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C4 3-DOOR",
+      "C4 SC",
+      "C4 COUPE"
+    ]
+  },
+  {
+    "query": "2015 Ford Focus 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "FOCUS"
+    ]
+  },
+  {
+    "query": "2021 Volkswagen Golf 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "GOLF"
+    ]
+  },
+  {
+    "query": "2016 Renault Clio 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "CLIO"
+    ]
+  },
+  {
+    "query": "2008 Kia Picanto 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "PICANTO"
+    ]
   }
 ]
