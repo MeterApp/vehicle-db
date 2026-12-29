@@ -56338,5 +56338,243 @@
       "ASTRA 3-DOOR",
       "ASTRA-G-CC"
     ]
+  },
+  {
+    "query": "2017 DACIA LOGAN MCV STEPWAY",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LOGAN MCV",
+      "LOGAN"
+    ]
+  },
+  {
+    "query": "2020 DACIA LOGAN MCV STEPWAY",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LOGAN MCV",
+      "LOGAN"
+    ]
+  },
+  {
+    "query": "2013 DACIA LOGAN MCV",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LOGAN",
+      "LOGAN MCV STEPWAY"
+    ]
+  },
+  {
+    "query": "2020 DACIA LOGAN MCV",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LOGAN",
+      "LOGAN MCV STEPWAY"
+    ]
+  },
+  {
+    "query": "2001 LAND ROVER FREELANDER 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FREELANDER"
+    ]
+  },
+  {
+    "query": "2006 LAND ROVER FREELANDER 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FREELANDER"
+    ]
+  },
+  {
+    "query": "1997 TOYOTA LAND CRUISER 90 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LAND CRUISER",
+      "LANDCRUISER",
+      "LANDCRUISER 90"
+    ]
+  },
+  {
+    "query": "2002 TOYOTA LAND CRUISER 90 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LAND CRUISER",
+      "LANDCRUISER",
+      "LANDCRUISER 90"
+    ]
+  },
+  {
+    "query": "2003 TOYOTA LAND CRUISER 120 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LAND CRUISER",
+      "LANDCRUISER",
+      "LAND CRUISER (120SERIES)"
+    ]
+  },
+  {
+    "query": "2009 TOYOTA LAND CRUISER 120 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LAND CRUISER",
+      "LANDCRUISER",
+      "LAND CRUISER (120SERIES)"
+    ]
+  },
+  {
+    "query": "2007 JEEP WRANGLER 2-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "WRANGLER",
+      "WRANGLER UNLIMITED"
+    ]
+  },
+  {
+    "query": "2021 JEEP WRANGLER 2-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "WRANGLER",
+      "WRANGLER UNLIMITED"
+    ]
+  },
+  {
+    "query": "2018 MERCEDES-BENZ A CLASS HATCHBACK",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A CLASS",
+      "A-Class Sedan"
+    ]
+  },
+  {
+    "query": "2026 MERCEDES-BENZ A CLASS HATCHBACK",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A CLASS",
+      "A-Class Sedan"
+    ]
+  },
+  {
+    "query": "2017 VOLKSWAGEN TIGUAN ALLSPACE",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TIGUAN"
+    ]
+  },
+  {
+    "query": "2024 VOLKSWAGEN TIGUAN ALLSPACE",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TIGUAN"
+    ]
+  },
+  {
+    "query": "1990 OPEL OMEGA CARAVAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "OMEGA"
+    ]
+  },
+  {
+    "query": "2003 OPEL OMEGA CARAVAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "OMEGA"
+    ]
+  },
+  {
+    "query": "1997 OPEL VECTRA STATION WAGON",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VECTRA",
+      "VECTRA HATCHBACK"
+    ]
+  },
+  {
+    "query": "2010 OPEL VECTRA STATION WAGON",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VECTRA",
+      "VECTRA HATCHBACK"
+    ]
   }
 ]

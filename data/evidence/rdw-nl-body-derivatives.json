@@ -5,7 +5,7 @@
   "license": "Public Domain",
   "reviewedAt": "2026-12-29",
   "yearBasis": "registration-year",
-  "rule": "A body derivative year is published when passenger cars of the reviewed register make, whose normalized commercial name is one of the reviewed commercial names and whose RDW body (inrichting) is the reviewed body, first admitted in that year and inside the reviewed years, add up to at least minVehicles. Years are years of first admission in the Netherlands as the register reports them, never model years, and never extended beyond what the register shows. A body is mapped only when the catalog model name is the maker's own designation for that body of the nameplate in the reviewed years (BMW M3 Coupé from the E36 on, M3 Cabrio from the E30 on); the years field bounds it to those generations, because RDW also records some bodies of earlier generations under that inrichting. Commercial names that are their own catalog models (M3 GT COUPE, M3 CSL, M3 GTS) are not counted. A year without enough registrations is not evidence the body was absent. A mapping with doors counts only cars with that many side doors (aantal_deuren, which leaves out the tailgate): two side doors on a hatchback or short SUV is the body its maker sells as the three-door, and the row is named \"<nameplate> 3-DOOR\" unless the maker has a name of its own for it (C4 Coupe, Ibiza SC). A year without enough of them, and the stragglers after the body left sale, stay out. A mapping with van counts delivery vans (voertuigsoort Bedrijfsauto, inrichting gesloten opbouw) whose commercial name matches namePattern, by recorded seats and size: two or three seats is the panel van, four to seven the crew van, and sizes in centimetres tell the long body from the short. The row is named \"<nameplate> VAN\", \"<nameplate> VAN L2\" and \"<nameplate> CREW VAN\" unless the maker has a name of its own for it (Doblo Cargo, Caddy Cargo, Proace Van Long, Vito Mixto). seatsUnrecorded also counts vans without a seat count, only where the register shows no crew van under that name. A mapping with length counts only cars in that range of lengths (lengte, centimetres), for a body the register files under the same inrichting as a longer one: the Fiat Tipo hatchback and estate are both an MPV.",
+  "rule": "A body derivative year is published when passenger cars of the reviewed register make, whose normalized commercial name is one of the reviewed commercial names and whose RDW body (inrichting) is the reviewed body, first admitted in that year and inside the reviewed years, add up to at least minVehicles. Years are years of first admission in the Netherlands as the register reports them, never model years, and never extended beyond what the register shows. A body is mapped only when the catalog model name is the maker's own designation for that body of the nameplate in the reviewed years (BMW M3 Coupé from the E36 on, M3 Cabrio from the E30 on); the years field bounds it to those generations, because RDW also records some bodies of earlier generations under that inrichting. Commercial names that are their own catalog models (M3 GT COUPE, M3 CSL, M3 GTS) are not counted. A year without enough registrations is not evidence the body was absent. A mapping with doors counts only cars with that many side doors (aantal_deuren, which leaves out the tailgate): two side doors on a hatchback or short SUV is the body its maker sells as the three-door, and the row is named \"<nameplate> 3-DOOR\" unless the maker has a name of its own for it (C4 Coupe, Ibiza SC). A year without enough of them, and the stragglers after the body left sale, stay out. A mapping with van counts delivery vans (voertuigsoort Bedrijfsauto, inrichting gesloten opbouw) whose commercial name matches namePattern, by recorded seats and size: two or three seats is the panel van, four to seven the crew van, and sizes in centimetres tell the long body from the short. The row is named \"<nameplate> VAN\", \"<nameplate> VAN L2\" and \"<nameplate> CREW VAN\" unless the maker has a name of its own for it (Doblo Cargo, Caddy Cargo, Proace Van Long, Vito Mixto). seatsUnrecorded also counts vans without a seat count, only where the register shows no crew van under that name. A mapping with length counts only cars in that range of lengths (lengte, centimetres), for a body the register files under the same inrichting as a longer one: the Fiat Tipo hatchback and estate are both an MPV. A mapping with wheelbase counts only cars in that range of wheelbases (wielbasis, centimetres), for a short body the register files under the same inrichting as the long one: the two-door Wrangler beside the Unlimited.",
   "derivatives": [
     {
       "make": "BMW",
@@ -3772,6 +3772,276 @@
       },
       "minVehicles": 20,
       "note": "The five-door hatchback, by its four side doors; the register's own name for it carries the earlier years. Body named in https://en.wikipedia.org/wiki/Honda_Civic_(eighth_generation) (retrieved 2026-12-29)."
+    },
+    {
+      "make": "DACIA",
+      "registerMake": "DACIA",
+      "commercialNames": [
+        "LOGAN",
+        "LOGAN MCV STEPWAY SIGNATUE"
+      ],
+      "inrichting": "stationwagen",
+      "length": {
+        "from": 451,
+        "to": 455
+      },
+      "model": "LOGAN MCV STEPWAY",
+      "bodyStyle": "Raised estate",
+      "years": {
+        "from": 2017,
+        "to": 2020
+      },
+      "minVehicles": 20,
+      "note": "The raised estate with wheel-arch and sill cladding. The register writes it and the plain Logan MCV as LOGAN; the Stepway is 4.53 m long, the MCV 4.49 m. Body and both lengths named in https://en.wikipedia.org/wiki/Dacia_Logan (retrieved 2026-12-29)."
+    },
+    {
+      "make": "DACIA",
+      "registerMake": "DACIA",
+      "commercialNames": [
+        "LOGAN",
+        "LOGAN BREAK",
+        "LOGAN MCV",
+        "LOGAN MCV 90"
+      ],
+      "inrichting": "stationwagen",
+      "length": {
+        "from": 447,
+        "to": 450
+      },
+      "model": "LOGAN MCV",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2013,
+        "to": 2020
+      },
+      "minVehicles": 20,
+      "note": "The second-generation estate, 4.49 m long, sold from 2013. Never the 4.53 m Stepway. Body named in https://en.wikipedia.org/wiki/Dacia_Logan (retrieved 2026-12-29)."
+    },
+    {
+      "make": "LAND ROVER",
+      "registerMake": "LAND ROVER",
+      "commercialNames": [
+        "FREELANDER"
+      ],
+      "inrichting": "stationwagen",
+      "doors": 3,
+      "model": "FREELANDER 3-DOOR",
+      "bodyStyle": "Three-door SUV",
+      "years": {
+        "from": 2001,
+        "to": 2006
+      },
+      "minVehicles": 20,
+      "note": "The three-door hardback of the first Freelander; the register counts its tailgate as the third door and files the softback as a cabriolet, which is not counted. The Freelander 2 had no three-door. Body named in https://en.wikipedia.org/wiki/Land_Rover_Freelander (retrieved 2026-12-29)."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [
+        "LAND CRUISER",
+        "LANDCRUISER",
+        "LANDCRUISER 90 SERIES",
+        "LANDCRUISER 90 3.4 V6 AUT. 3D",
+        "LANDCRUISER 90 3.0 D4-D 3D HRB"
+      ],
+      "inrichting": [
+        "MPV",
+        "stationwagen",
+        "terreinvoertuig"
+      ],
+      "wheelbase": {
+        "from": 235,
+        "to": 239
+      },
+      "model": "LAND CRUISER 90 3-DOOR",
+      "bodyStyle": "Three-door SUV",
+      "years": {
+        "from": 1997,
+        "to": 2002
+      },
+      "minVehicles": 3,
+      "note": "The short body of the J90: 2.37 m wheelbase, the five-door 2.675 m. Bodies and wheelbases named in https://en.wikipedia.org/wiki/Toyota_Land_Cruiser_Prado (retrieved 2026-12-29)."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [
+        "LAND CRUISER",
+        "LANDCRUISER",
+        "LAND CRUISER (120SERIES)",
+        "LAND CRUISER 3.0 D-4D 3D VX HRB ATM"
+      ],
+      "inrichting": [
+        "MPV",
+        "stationwagen",
+        "terreinvoertuig",
+        "hatchback"
+      ],
+      "wheelbase": {
+        "from": 244,
+        "to": 247
+      },
+      "model": "LAND CRUISER 120 3-DOOR",
+      "bodyStyle": "Three-door SUV",
+      "years": {
+        "from": 2003,
+        "to": 2009
+      },
+      "minVehicles": 3,
+      "note": "The short body of the J120: 2.455 m wheelbase, the five-door 2.79 m. Bodies and wheelbases named in https://en.wikipedia.org/wiki/Toyota_Land_Cruiser_Prado (retrieved 2026-12-29)."
+    },
+    {
+      "make": "JEEP",
+      "registerMake": "JEEP",
+      "commercialNames": [
+        "WRANGLER",
+        "WRANGLER SPORT",
+        "WRANGLER SAHARA"
+      ],
+      "inrichting": [
+        "MPV",
+        "cabriolet",
+        "stationwagen"
+      ],
+      "wheelbase": {
+        "from": 241,
+        "to": 247
+      },
+      "model": "WRANGLER 2-DOOR",
+      "bodyStyle": "Two-door SUV",
+      "years": {
+        "from": 2007,
+        "to": 2021
+      },
+      "minVehicles": 3,
+      "note": "The two-door sold beside the four-door Wrangler Unlimited since 2007: 2.42 m wheelbase (JK) and 2.46 m (JL), the four-door 2.95 m and 3.01 m. Before 2007 the Wrangler had two doors only, so the plain name is that car. Bodies and wheelbases named in https://en.wikipedia.org/wiki/Jeep_Wrangler_(JK) and https://en.wikipedia.org/wiki/Jeep_Wrangler_(JL) (retrieved 2026-12-29)."
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "registerMake": "MERCEDES-BENZ",
+      "commercialNames": [
+        "A 160",
+        "A 160 D",
+        "A 160 CDI",
+        "A 180",
+        "A 180 D",
+        "A 180 CDI",
+        "A 200",
+        "A 200 D",
+        "A 200 CDI",
+        "A 200 4MATIC",
+        "A 200 D 4MATIC",
+        "A 200 CDI 4MATIC",
+        "A 220",
+        "A 220 D",
+        "A 220 CDI",
+        "A 220 4MATIC",
+        "A 220 D 4MATIC",
+        "A 220 CDI 4MATIC",
+        "A 250",
+        "A 250 E",
+        "A 250 E PLUG-IN HYBRID",
+        "A 250 4MATIC",
+        "A 250 SPORT"
+      ],
+      "inrichting": "stationwagen",
+      "doors": 5,
+      "model": "A CLASS HATCHBACK",
+      "bodyStyle": "Hatchback",
+      "years": {
+        "from": 2018,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The five-door hatchback, from the year the A-Class saloon (V177) joined it; before that the plain name is the hatchback. The register files the hatchback as a stationwagen with five doors and the saloon as a sedan. AMG models are their own models. Bodies named in https://en.wikipedia.org/wiki/Mercedes-Benz_A-Class (retrieved 2026-12-29)."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [
+        "TIGUAN",
+        "TIGUAN ALLSPACE"
+      ],
+      "inrichting": "stationwagen",
+      "length": {
+        "from": 469,
+        "to": 474
+      },
+      "model": "TIGUAN ALLSPACE",
+      "bodyStyle": "Long-wheelbase SUV",
+      "years": {
+        "from": 2017,
+        "to": 2024
+      },
+      "minVehicles": 20,
+      "note": "The long body of the second Tiguan, 4.70-4.73 m, which the register writes as TIGUAN; the short one is 4.51 m or less and the third generation 4.54 m. Body and length named in https://en.wikipedia.org/wiki/Volkswagen_Tiguan (retrieved 2026-12-29)."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [
+        "OMEGA",
+        "OMEGA-B-CARAVAN",
+        "OMEGA CARAVAN",
+        "OMEGA-A-CARAVAN",
+        "OMEGA A CARAVAN",
+        "OMEGA CARAVAN C20NE U9",
+        "OMEGA CARAVAN C20NE AUTOMATIC U9",
+        "OMEGA CARAVAN C20NE AUTOMATIC E2",
+        "OMEGA CARAVAN C2.0NE U9",
+        "OMEGA CARAVAN C2.4NE U9",
+        "OMEGA CARAVAN C24NE U9",
+        "OMEGA CARAVAN C26NE U9",
+        "OMEGA CARAVAN C26NE AUTOMATIC U9",
+        "OMEGA CARAVAN 2.3YD",
+        "OMEGA CARAVAN 2.3DTR",
+        "OMEGA CARAVAN C2.3D",
+        "OMEGA CARAVAN C3.0J AUTO-MATIC U9",
+        "OMEGA STATION WAGON",
+        "OMEGA STATION WAGON 2.5DT",
+        "OMEGA STATION WAGON C20NE E2",
+        "OMEGA STATION WAGON C24NE E2",
+        "OMEGA STATION WAGON C26NE E2",
+        "OMEGA STATION WAGON C3.0SEJ E2",
+        "OMEGA STATION WAGON X2.0SE",
+        "OMEGA STATION WAGON X2.0SE AUTOMATIC",
+        "OMEGA STATION WAGON X2.0XEV",
+        "OMEGA STATION WAGON X2.0XEV E2",
+        "OMEGA STATION WAGON X2.5DT",
+        "OMEGA STATION WAGON X2.5XE",
+        "OMEGA STATION WAGON X2.5XE E2",
+        "OMEGA STATION WAGON X2.5XE AUTOMATIC"
+      ],
+      "inrichting": "stationwagen",
+      "model": "OMEGA CARAVAN",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1990,
+        "to": 2003
+      },
+      "minVehicles": 5,
+      "note": "Opel's name for the estate of the Omega A and B, which the Dutch register also writes as STATION WAGON. The MV6 is its own model. Body named in https://en.wikipedia.org/wiki/Opel_Omega (retrieved 2026-12-29)."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [
+        "VECTRA",
+        "VECTRA STATION WAGON",
+        "VECTRA-B-CARAVAN",
+        "VECTRA CARAVAN",
+        "VECTRA-C-STATION WAGON",
+        "VECTRA-C-STATIONWAGON"
+      ],
+      "inrichting": "stationwagen",
+      "model": "VECTRA STATION WAGON",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1997,
+        "to": 2010
+      },
+      "minVehicles": 5,
+      "note": "The estate of the Vectra B (Caravan) and C, under the register's most used name for it. The Signum is its own model. Body named in https://en.wikipedia.org/wiki/Opel_Vectra (retrieved 2026-12-29)."
     }
   ]
 }
