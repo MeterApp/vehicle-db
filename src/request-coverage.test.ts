@@ -1521,3 +1521,30 @@ test("the short, raised and long bodies the Dutch register tells apart by doors,
   // Years and generations without the body have no such row.
   for (const query of ["2008 Land Rover Freelander 3-Door", "2016 Dacia Logan MCV Stepway", "2005 Jeep Wrangler 2-Door", "2026 Volkswagen Tiguan Allspace"]) expect(model(query), query).toBeUndefined();
 });
+
+test("the Mustang GT, Pinto, Police Interceptor Sedan, S-Presso, Omega, Levin and Trueno keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("FORD", "Mustang GT")).toEqual(expect.arrayContaining(run(1982, 1996)));
+  // The GT left the range after 1969 and came back in 1982.
+  expect(years("FORD", "Mustang GT")).not.toContain(1981);
+  expect(years("FORD", "Pinto")).toEqual(run(1971, 1980));
+  expect(years("FORD", "Police Interceptor Sedan")).toEqual(run(2013, 2019));
+  expect(years("FORD", "Postal Vehicle")).toEqual([2000]);
+  expect(years("FORD", "Th!nk")).toEqual([2001]);
+  expect(years("DODGE", "CSX")).toEqual([1989]);
+  // Two cars: the 1986 GLH-S is an Omni, the 1987 one a Charger.
+  expect(years("DODGE", "GLH-S")).toEqual([1986]);
+  expect(years("DODGE", "Charger GLH-S")).toEqual([1987]);
+  expect(years("DODGE", "Grand Caravan")).toEqual(run(1987, 2023));
+  expect(years("EVANS AUTOMOBILES", "Series 1")).toEqual(run(1989, 1991));
+  expect(years("SUZUKI", "S-Presso")).toEqual(run(2020, 2026));
+  expect(years("OPEL", "Corsa")).toEqual(run(1990, 2026));
+  expect(years("OPEL", "Omega")).toEqual(run(1986, 2003));
+  expect(years("OPEL", "Omega Caravan")).toEqual(run(1987, 2003));
+  for (const name of ["Corolla Levin", "Sprinter Trueno"]) expect(years("TOYOTA", name), name).toEqual(expect.arrayContaining(run(1981, 2000)));
+  // The BYD "New e2" sold in Uruguay is the Dolphin, not a later e2.
+  expect(years("BYD", "e2")).toEqual(run(2019, 2022));
+});
