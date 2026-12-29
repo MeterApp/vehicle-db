@@ -1384,3 +1384,37 @@ test("vans counted by the Dutch register are rows of their own by body and lengt
   // No register row: the Berlingo and the Transit Connect have no crew van there, and the Primastar was not sold in 2018.
   for (const query of ["2016 Citroen Berlingo Crew Van", "2016 Ford Transit Connect Crew Van", "2018 Nissan Primastar Van", "2024 Volkswagen Caddy Van"]) expect(model(query), query).toBeUndefined();
 });
+
+test("Chevrolet's classics, full-size Blazers and heaviest Low Cab Forwards, Audi's 4000, Saturn's L-Series, the Caterham Classic and Supersport and the Africa Twin keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+    .filter(r => ["CHEVROLET", "AUDI", "SATURN", "CONSULIER GTP", "CATERHAM", "HONDA"].includes(r.make));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  // No 1983 Corvette was sold.
+  expect(years("CHEVROLET", "Corvette")).toEqual([...run(1953, 1982), ...run(1984, 2027)]);
+  expect(years("CHEVROLET", "Corvette Coupe").filter(year => year < 1994)).toEqual(run(1963, 1982));
+  expect(years("CHEVROLET", "Corvette Convertible").filter(year => year < 1986)).toEqual(run(1963, 1975));
+  expect(years("CHEVROLET", "Camaro").filter(year => year < 2003)).toEqual(run(1967, 2002));
+  expect(years("CHEVROLET", "Camaro SS").filter(year => year < 2000)).toEqual(run(1967, 1972));
+  expect(years("CHEVROLET", "Camaro Convertible").filter(year => year < 1987)).toEqual(run(1967, 1969));
+  expect(years("CHEVROLET", "Chevelle")).toEqual(run(1964, 1977));
+  expect(years("CHEVROLET", "Chevelle Convertible")).toEqual(run(1964, 1972));
+  expect(years("CHEVROLET", "Chevelle Wagon")).toEqual(run(1964, 1977));
+  expect(years("CHEVROLET", "Chevelle Malibu SS")).toEqual([1964, 1965]);
+  expect(years("CHEVROLET", "Chevelle SS")).toEqual(run(1966, 1973));
+  expect(years("CHEVROLET", "K10 Blazer 4WD")).toEqual(run(1984, 1986));
+  expect(years("CHEVROLET", "V10 Blazer 4WD")).toEqual([1987, 1988]);
+  expect(years("CHEVROLET", "S-10 Blazer").filter(year => year < 1999)).toEqual(run(1984, 1994));
+  for (const model of ["Blazer V1500 4WD", "Suburban V1500 4WD", "R1500 Suburban 2WD"]) expect(years("CHEVROLET", model)).toEqual(run(1989, 1991));
+  expect(years("CHEVROLET", "Suburban")).toEqual(run(1984, 2027));
+  expect(years("CHEVROLET", "Low Cab Forward 6500 XD")).toEqual(run(2018, 2027));
+  expect(years("CHEVROLET", "Low Cab Forward 7500 XD")).toEqual(run(2020, 2027));
+  for (const model of ["4000", "Coupe GT"]) expect(years("AUDI", model)).toEqual(run(1984, 1987));
+  for (const model of ["L200", "LW200"]) expect(years("SATURN", model)).toEqual(run(2001, 2003));
+  for (const model of ["L300", "LW300"]) expect(years("SATURN", model)).toEqual(run(2001, 2005));
+  expect(years("CONSULIER GTP", "GTP")).toEqual(run(1990, 2026));
+  expect(years("CATERHAM", "Seven Classic")).toEqual(run(2000, 2012));
+  expect(years("CATERHAM", "Seven Supersport")).toEqual(run(2011, 2013));
+  expect(years("HONDA", "Africa Twin")).toEqual([...run(1988, 2000), ...run(2016, 2019)]);
+});

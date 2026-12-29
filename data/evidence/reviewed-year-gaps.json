@@ -376,6 +376,15 @@
       ],
       "reason": "Mitsuoka built its 200 Rock Stars in 2019, 2020 and 2021. The 2023 row is a Malaysian registration year, and no source dates a car to 2022.",
       "url": "https://web.archive.org/web/20210820065848/https://www.mitsuoka-motor.com/lineup/rock-star/"
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "Corvette",
+      "years": [
+        1983
+      ],
+      "reason": "Chevrolet sold no 1983 Corvette: GM's Vehicle Information Kits run from 1953 to 1982 and go on with 1984, and none exists for 1983.",
+      "url": "https://www.gm.com/heritage/archive/vehicle-information-kits"
     }
   ]
 }

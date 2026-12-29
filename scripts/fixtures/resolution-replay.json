@@ -53307,5 +53307,868 @@
     "forbiddenModelNames": [
       "VIVARO"
     ]
+  },
+  {
+    "query": "1953 Chevrolet Corvette",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette Coupe",
+      "Corvette Convertible"
+    ]
+  },
+  {
+    "query": "1989 Chevrolet Corvette",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette Coupe",
+      "Corvette Convertible"
+    ]
+  },
+  {
+    "query": "1963 Chevrolet Corvette Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Convertible"
+    ]
+  },
+  {
+    "query": "1982 Chevrolet Corvette Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Convertible"
+    ]
+  },
+  {
+    "query": "1963 Chevrolet Corvette Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Coupe"
+    ]
+  },
+  {
+    "query": "1975 Chevrolet Corvette Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Coupe"
+    ]
+  },
+  {
+    "query": "1967 Chevrolet Camaro",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1989 Chevrolet Camaro",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1967 Chevrolet Camaro SS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1972 Chevrolet Camaro SS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1967 Chevrolet Camaro Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS"
+    ]
+  },
+  {
+    "query": "1969 Chevrolet Camaro Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS"
+    ]
+  },
+  {
+    "query": "1964 Chevrolet Chevelle",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevelle SS",
+      "Chevelle Convertible",
+      "Chevelle Wagon",
+      "Chevelle Malibu SS"
+    ]
+  },
+  {
+    "query": "1977 Chevrolet Chevelle",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevelle SS",
+      "Chevelle Convertible",
+      "Chevelle Wagon",
+      "Chevelle Malibu SS"
+    ]
+  },
+  {
+    "query": "1964 Chevrolet Chevelle Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevelle",
+      "Chevelle SS"
+    ]
+  },
+  {
+    "query": "1972 Chevrolet Chevelle Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevelle",
+      "Chevelle SS"
+    ]
+  },
+  {
+    "query": "1964 Chevrolet Chevelle Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevelle"
+    ]
+  },
+  {
+    "query": "1977 Chevrolet Chevelle Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevelle"
+    ]
+  },
+  {
+    "query": "1964 Chevrolet Chevelle Malibu SS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevelle",
+      "Chevelle SS"
+    ]
+  },
+  {
+    "query": "1965 Chevrolet Chevelle Malibu SS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevelle",
+      "Chevelle SS"
+    ]
+  },
+  {
+    "query": "1966 Chevrolet Chevelle SS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevelle",
+      "Chevelle Convertible"
+    ]
+  },
+  {
+    "query": "1973 Chevrolet Chevelle SS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevelle",
+      "Chevelle Convertible"
+    ]
+  },
+  {
+    "query": "1989 Chevrolet Blazer V1500 4WD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Blazer",
+      "S-10 Blazer"
+    ]
+  },
+  {
+    "query": "1991 Chevrolet Blazer V1500 4WD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Blazer",
+      "S-10 Blazer"
+    ]
+  },
+  {
+    "query": "1987 Chevrolet V10 Blazer 4WD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S-10 Blazer"
+    ]
+  },
+  {
+    "query": "1988 Chevrolet V10 Blazer 4WD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S-10 Blazer"
+    ]
+  },
+  {
+    "query": "1984 Chevrolet K10 Blazer 4WD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S-10 Blazer"
+    ]
+  },
+  {
+    "query": "1986 Chevrolet K10 Blazer 4WD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S-10 Blazer"
+    ]
+  },
+  {
+    "query": "1984 Chevrolet S-10 Blazer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Blazer",
+      "Blazer V1500 4WD",
+      "K10 Blazer 4WD",
+      "V10 Blazer 4WD"
+    ]
+  },
+  {
+    "query": "1994 Chevrolet S-10 Blazer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Blazer",
+      "Blazer V1500 4WD",
+      "K10 Blazer 4WD",
+      "V10 Blazer 4WD"
+    ]
+  },
+  {
+    "query": "1989 Chevrolet Suburban V1500 4WD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Blazer V1500 4WD"
+    ]
+  },
+  {
+    "query": "1991 Chevrolet Suburban V1500 4WD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Blazer V1500 4WD"
+    ]
+  },
+  {
+    "query": "1989 Chevrolet R1500 Suburban 2WD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Suburban V1500 4WD"
+    ]
+  },
+  {
+    "query": "1991 Chevrolet R1500 Suburban 2WD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Suburban V1500 4WD"
+    ]
+  },
+  {
+    "query": "1984 Chevrolet Suburban",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "K10 Blazer 4WD",
+      "R1500 Suburban 2WD"
+    ]
+  },
+  {
+    "query": "1989 Chevrolet Suburban",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "K10 Blazer 4WD",
+      "R1500 Suburban 2WD"
+    ]
+  },
+  {
+    "query": "2018 Chevrolet Low Cab Forward 6500 XD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Low Cab Forward 5500 XD",
+      "Silverado 6500HD"
+    ]
+  },
+  {
+    "query": "2027 Chevrolet Low Cab Forward 6500 XD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Low Cab Forward 5500 XD",
+      "Silverado 6500HD"
+    ]
+  },
+  {
+    "query": "2020 Chevrolet Low Cab Forward 7500 XD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Low Cab Forward 6500 XD"
+    ]
+  },
+  {
+    "query": "2027 Chevrolet Low Cab Forward 7500 XD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Low Cab Forward 6500 XD"
+    ]
+  },
+  {
+    "query": "1984 Audi 4000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "5000",
+      "Coupe GT"
+    ]
+  },
+  {
+    "query": "1987 Audi 4000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "5000",
+      "Coupe GT"
+    ]
+  },
+  {
+    "query": "1984 Audi Coupe GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "4000",
+      "quattro",
+      "Coupe"
+    ]
+  },
+  {
+    "query": "1987 Audi Coupe GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "4000",
+      "quattro",
+      "Coupe"
+    ]
+  },
+  {
+    "query": "2001 Saturn L200",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LW200",
+      "L300"
+    ]
+  },
+  {
+    "query": "2002 Saturn L200",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LW200",
+      "L300"
+    ]
+  },
+  {
+    "query": "2001 Saturn L300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LW300",
+      "L200"
+    ]
+  },
+  {
+    "query": "2002 Saturn L300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LW300",
+      "L200"
+    ]
+  },
+  {
+    "query": "2001 Saturn LW200",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "L200",
+      "LW300"
+    ]
+  },
+  {
+    "query": "2002 Saturn LW200",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "L200",
+      "LW300"
+    ]
+  },
+  {
+    "query": "2001 Saturn LW300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "L300",
+      "LW200"
+    ]
+  },
+  {
+    "query": "2005 Saturn LW300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "L300",
+      "LW200"
+    ]
+  },
+  {
+    "query": "1990 Consulier GTP GTP",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vango"
+    ]
+  },
+  {
+    "query": "1988 Honda Africa Twin",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XL750 Transalp"
+    ]
+  },
+  {
+    "query": "2019 Honda Africa Twin",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XL750 Transalp"
+    ]
+  },
+  {
+    "query": "1989 Honda Africa Twin",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XL750 Transalp"
+    ]
+  },
+  {
+    "query": "1995 Honda Africa Twin",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XL750 Transalp"
+    ]
+  },
+  {
+    "query": "2000 Caterham Seven Classic",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Seven",
+      "Seven Supersport"
+    ]
+  },
+  {
+    "query": "2012 Caterham Seven Classic",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Seven",
+      "Seven Supersport"
+    ]
+  },
+  {
+    "query": "2011 Caterham Seven Supersport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Seven",
+      "Seven Classic",
+      "Superlight"
+    ]
+  },
+  {
+    "query": "2013 Caterham Seven Supersport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Seven",
+      "Seven Classic",
+      "Superlight"
+    ]
+  },
+  {
+    "query": "1983 Chevrolet Corvette",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Coupe"
+    ]
+  },
+  {
+    "query": "1976 Chevrolet Corvette Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Corvette",
+      "Corvette Coupe"
+    ]
+  },
+  {
+    "query": "1973 Chevrolet Camaro SS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Camaro"
+    ]
+  },
+  {
+    "query": "1974 Chevrolet Chevelle SS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Chevelle"
+    ]
+  },
+  {
+    "query": "2019 Chevrolet Low Cab Forward 7500 XD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "Low Cab Forward 6500 XD"
+    ]
+  },
+  {
+    "query": "1984 Chevrolet Camaro IROC-Z",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "UNRESOLVED_TOKENS",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS"
+    ]
   }
 ]
