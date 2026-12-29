@@ -724,7 +724,7 @@ test("dated Nissan UK price lists add the Primera Estate for 2003-2004 without r
     expect(hit?.years).toContain(year);
     expect(resolveVehicle(`${year} Nissan Primera Estate`, { market: "GB" }).status).toBe("MATCHED");
   }
-  for (const year of [2002, 2005]) {
+  for (const year of [1997, 2008]) {
     expect(searchVehicles(`${year} Nissan Primera Estate`, { fuzzy: false }).find(r => r.kind === "model")).toBeUndefined();
     expect(resolveVehicle(`${year} Nissan Primera Estate`, { market: "GB" }).status).toBe("YEAR_UNVERIFIED");
   }
@@ -741,7 +741,7 @@ test("dated Volkswagen UK range pages add the Polo Estate for 2000-2001 without 
     expect(hit?.years).toContain(year);
     expect(resolveVehicle(`${year} Volkswagen Polo Estate`, { market: "GB" }).status).toBe("MATCHED");
   }
-  for (const year of [1999, 2002]) {
+  for (const year of [1997, 2002]) {
     expect(searchVehicles(`${year} Volkswagen Polo Estate`, { fuzzy: false }).find(r => r.kind === "model")).toBeUndefined();
     expect(resolveVehicle(`${year} Volkswagen Polo Estate`, { market: "GB" }).status).toBe("YEAR_UNVERIFIED");
   }
@@ -758,7 +758,7 @@ test("dated Mitsubishi UK price lists add the Galant Estate for 2002-2004 withou
     expect(hit?.years).toContain(year);
     expect(resolveVehicle(`${year} Mitsubishi Galant Estate`, { market: "GB" }).status).toBe("MATCHED");
   }
-  for (const year of [2001, 2005]) {
+  for (const year of [1996, 2005]) {
     expect(searchVehicles(`${year} Mitsubishi Galant Estate`, { fuzzy: false }).find(r => r.kind === "model")).toBeUndefined();
     expect(resolveVehicle(`${year} Mitsubishi Galant Estate`, { market: "GB" }).status).toBe("YEAR_UNVERIFIED");
   }
@@ -1307,6 +1307,28 @@ test("the Toyota Avensis estate runs 1998-2018 under the names it was sold by, n
     for (const year of [from, to]) {
       expect(searchVehicles(`${year} Toyota ${name}`, { fuzzy: false }).find(r => r.kind === "model")?.modelName.toLowerCase()).toBe(name.toLowerCase());
       expect(searchVehicles(`${year} Toyota Avensis`, { fuzzy: false }).find(r => r.kind === "model")?.modelName.toUpperCase()).toBe("AVENSIS");
+    }
+  }
+});
+
+test("European and Japanese estates dated by the Dutch register and Carsensor keep their own names, never the saloon or the hatchback", () => {
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  const cases: Array<[string, number, string, string, number, number]> = [
+    ["Toyota", 448, "Corolla Estate", "COROLLA", 1998, 2007],
+    ["Mazda", 473, "6 Estate", "6", 2002, 2011],
+    ["Mazda", 473, "6 Tourer", "6", 2012, 2024],
+    ["Citroen", 100102, "C5 Estate", "C5", 2001, 2007],
+    ["Nissan", 478, "Primera Estate", "PRIMERA", 1998, 2007],
+    ["Volkswagen", 482, "Polo Estate", "POLO", 1998, 2001],
+    ["Mitsubishi", 481, "Galant Estate", "GALANT", 1997, 2004],
+    ["Subaru", 523, "Legacy Touring Wagon", "LEGACY", 2002, 2014],
+  ];
+  for (const [make, makeId, name, plain, from, to] of cases) {
+    const carried = getAvailableYears().filter(year => getModels({ year }).some(m => m.makeId === makeId && m.modelName.toLowerCase() === name.toLowerCase()));
+    expect(carried.sort((a, b) => a - b), name).toEqual(run(from, to));
+    for (const year of [from, to]) {
+      expect(searchVehicles(`${year} ${make} ${name}`, { fuzzy: false }).find(r => r.kind === "model")?.modelName.toLowerCase()).toBe(name.toLowerCase());
+      expect(searchVehicles(`${year} ${make} ${plain}`, { fuzzy: false }).find(r => r.kind === "model")?.modelName.toUpperCase()).toBe(plain);
     }
   }
 });
