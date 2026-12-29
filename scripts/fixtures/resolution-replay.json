@@ -57085,5 +57085,16 @@
     "forbiddenModelNames": [
       "INSIGNIA"
     ]
+  },
+  {
+    "query": "2026 VAUXHALL ASTRA",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASTRA SPORTS TOURER"
+    ]
   }
 ]

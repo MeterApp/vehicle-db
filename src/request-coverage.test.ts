@@ -1571,4 +1571,6 @@ test("the Vauxhall estates keep to the years of Vauxhall's price guides", () => 
   expect(years("ASTRA SPORTS TOURER")).toEqual(run(2011, 2026));
   expect(years("VECTRA ESTATE")).toEqual([2007, 2008]);
   expect(years("INSIGNIA SPORTS TOURER")).toEqual(run(2009, 2018));
+  // The hatchback is on sale beside the 2026 estate, so the plain name is never the estate.
+  expect(years("ASTRA")).toContain(2026);
 });

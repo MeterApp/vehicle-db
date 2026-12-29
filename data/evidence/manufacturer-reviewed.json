@@ -112718,6 +112718,17 @@
       "yearBasis": "catalog-year",
       "url": "https://www.vauxhall.co.uk/content/dam/vauxhall/Home/PDFs/Cars/insignia/price-guides/GML_11068472_Insignia_Spec_PG_1_December_2018-1543936818.pdf",
       "note": "Vauxhall's UK price guide effective 1 December 2018 lists the Insignia Sports Tourer, the estate with prices or options of its own beside the hatchback. Never the hatchback. Year of the price list, not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."
+    },
+    {
+      "year": 2026,
+      "makeId": 100101,
+      "make": "VAUXHALL",
+      "model": "ASTRA",
+      "vehicleTypeId": 2,
+      "market": "GB",
+      "yearBasis": "catalog-year",
+      "url": "https://www.vauxhall.co.uk/content/dam/vauxhall/Home/PDFs/Cars/astra/price_guides/Astra_PSG_MY25C_1_April_Library.pdf",
+      "note": "Vauxhall's UK price guide effective 1 April 2026 lists the Astra hatchback beside the Sports Tourer. The plain name is the hatchback. Year of the price list, not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."
     }
   ],
   "catalogYearMetadata": {
