@@ -52339,5 +52339,973 @@
     "forbiddenModelNames": [
       "PICANTO"
     ]
+  },
+  {
+    "query": "1997 CITROEN BERLINGO VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BERLINGO"
+    ]
+  },
+  {
+    "query": "2024 CITROEN BERLINGO VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BERLINGO"
+    ]
+  },
+  {
+    "query": "2011 CITROEN BERLINGO VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BERLINGO"
+    ]
+  },
+  {
+    "query": "2024 CITROEN BERLINGO VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BERLINGO"
+    ]
+  },
+  {
+    "query": "2001 FIAT DOBLO CARGO",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DOBLO"
+    ]
+  },
+  {
+    "query": "2024 FIAT DOBLO CARGO",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DOBLO"
+    ]
+  },
+  {
+    "query": "2006 FIAT DOBLO CARGO MAXI",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DOBLO"
+    ]
+  },
+  {
+    "query": "2022 FIAT DOBLO CARGO MAXI",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DOBLO"
+    ]
+  },
+  {
+    "query": "2003 FORD TRANSIT CONNECT VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRANSIT CONNECT"
+    ]
+  },
+  {
+    "query": "2026 FORD TRANSIT CONNECT VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRANSIT CONNECT"
+    ]
+  },
+  {
+    "query": "2003 FORD TRANSIT CONNECT VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRANSIT CONNECT"
+    ]
+  },
+  {
+    "query": "2026 FORD TRANSIT CONNECT VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRANSIT CONNECT"
+    ]
+  },
+  {
+    "query": "2014 FORD TRANSIT COURIER VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRANSIT COURIER"
+    ]
+  },
+  {
+    "query": "2026 FORD TRANSIT COURIER VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRANSIT COURIER"
+    ]
+  },
+  {
+    "query": "2012 FORD TRANSIT CUSTOM VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRANSIT CUSTOM"
+    ]
+  },
+  {
+    "query": "2026 FORD TRANSIT CUSTOM VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRANSIT CUSTOM"
+    ]
+  },
+  {
+    "query": "2013 FORD TRANSIT CUSTOM VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRANSIT CUSTOM"
+    ]
+  },
+  {
+    "query": "2026 FORD TRANSIT CUSTOM VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRANSIT CUSTOM"
+    ]
+  },
+  {
+    "query": "2012 FORD TRANSIT CUSTOM CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRANSIT CUSTOM"
+    ]
+  },
+  {
+    "query": "2026 FORD TRANSIT CUSTOM CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRANSIT CUSTOM"
+    ]
+  },
+  {
+    "query": "2017 NISSAN NV300 VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV300"
+    ]
+  },
+  {
+    "query": "2021 NISSAN NV300 VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV300"
+    ]
+  },
+  {
+    "query": "2017 NISSAN NV300 VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV300"
+    ]
+  },
+  {
+    "query": "2021 NISSAN NV300 VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV300"
+    ]
+  },
+  {
+    "query": "2017 NISSAN NV300 CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV300"
+    ]
+  },
+  {
+    "query": "2021 NISSAN NV300 CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV300"
+    ]
+  },
+  {
+    "query": "2003 NISSAN PRIMASTAR VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PRIMASTAR"
+    ]
+  },
+  {
+    "query": "2024 NISSAN PRIMASTAR VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PRIMASTAR"
+    ]
+  },
+  {
+    "query": "2004 NISSAN PRIMASTAR VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PRIMASTAR"
+    ]
+  },
+  {
+    "query": "2024 NISSAN PRIMASTAR VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PRIMASTAR"
+    ]
+  },
+  {
+    "query": "2003 NISSAN PRIMASTAR CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PRIMASTAR"
+    ]
+  },
+  {
+    "query": "2024 NISSAN PRIMASTAR CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PRIMASTAR"
+    ]
+  },
+  {
+    "query": "2012 NISSAN NV400 VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV400"
+    ]
+  },
+  {
+    "query": "2021 NISSAN NV400 VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NV400"
+    ]
+  },
+  {
+    "query": "1996 OPEL COMBO VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMBO"
+    ]
+  },
+  {
+    "query": "2018 OPEL COMBO VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMBO"
+    ]
+  },
+  {
+    "query": "2012 OPEL COMBO VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMBO"
+    ]
+  },
+  {
+    "query": "2018 OPEL COMBO VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMBO"
+    ]
+  },
+  {
+    "query": "2019 OPEL COMBO CARGO",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMBO"
+    ]
+  },
+  {
+    "query": "2026 OPEL COMBO CARGO",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMBO"
+    ]
+  },
+  {
+    "query": "2019 OPEL COMBO CARGO XL",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMBO"
+    ]
+  },
+  {
+    "query": "2026 OPEL COMBO CARGO XL",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMBO"
+    ]
+  },
+  {
+    "query": "2002 OPEL VIVARO VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VIVARO"
+    ]
+  },
+  {
+    "query": "2026 OPEL VIVARO VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VIVARO"
+    ]
+  },
+  {
+    "query": "2002 OPEL VIVARO VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VIVARO"
+    ]
+  },
+  {
+    "query": "2026 OPEL VIVARO VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VIVARO"
+    ]
+  },
+  {
+    "query": "2002 OPEL VIVARO CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VIVARO"
+    ]
+  },
+  {
+    "query": "2026 OPEL VIVARO CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VIVARO"
+    ]
+  },
+  {
+    "query": "2011 OPEL MOVANO CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVANO"
+    ]
+  },
+  {
+    "query": "2024 OPEL MOVANO CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVANO"
+    ]
+  },
+  {
+    "query": "2002 RENAULT TRAFIC VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRAFIC"
+    ]
+  },
+  {
+    "query": "2024 RENAULT TRAFIC VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRAFIC"
+    ]
+  },
+  {
+    "query": "2005 RENAULT TRAFIC VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRAFIC"
+    ]
+  },
+  {
+    "query": "2024 RENAULT TRAFIC VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRAFIC"
+    ]
+  },
+  {
+    "query": "2002 RENAULT TRAFIC CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRAFIC"
+    ]
+  },
+  {
+    "query": "2024 RENAULT TRAFIC CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRAFIC"
+    ]
+  },
+  {
+    "query": "1996 VOLKSWAGEN CADDY VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CADDY"
+    ]
+  },
+  {
+    "query": "2020 VOLKSWAGEN CADDY VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CADDY"
+    ]
+  },
+  {
+    "query": "2008 VOLKSWAGEN CADDY MAXI VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CADDY"
+    ]
+  },
+  {
+    "query": "2020 VOLKSWAGEN CADDY MAXI VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CADDY"
+    ]
+  },
+  {
+    "query": "2021 VOLKSWAGEN CADDY CARGO",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CADDY"
+    ]
+  },
+  {
+    "query": "2026 VOLKSWAGEN CADDY CARGO",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CADDY"
+    ]
+  },
+  {
+    "query": "2021 VOLKSWAGEN CADDY CARGO MAXI",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CADDY"
+    ]
+  },
+  {
+    "query": "2026 VOLKSWAGEN CADDY CARGO MAXI",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CADDY"
+    ]
+  },
+  {
+    "query": "2000 VOLKSWAGEN TRANSPORTER VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRANSPORTER"
+    ]
+  },
+  {
+    "query": "2026 VOLKSWAGEN TRANSPORTER VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRANSPORTER"
+    ]
+  },
+  {
+    "query": "2001 VOLKSWAGEN TRANSPORTER VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRANSPORTER"
+    ]
+  },
+  {
+    "query": "2026 VOLKSWAGEN TRANSPORTER VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRANSPORTER"
+    ]
+  },
+  {
+    "query": "2003 VOLKSWAGEN TRANSPORTER CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRANSPORTER"
+    ]
+  },
+  {
+    "query": "2024 VOLKSWAGEN TRANSPORTER CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TRANSPORTER"
+    ]
+  },
+  {
+    "query": "2004 MERCEDES-BENZ VITO VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VITO"
+    ]
+  },
+  {
+    "query": "2026 MERCEDES-BENZ VITO VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VITO"
+    ]
+  },
+  {
+    "query": "2004 MERCEDES-BENZ VITO MIXTO",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VITO"
+    ]
+  },
+  {
+    "query": "2026 MERCEDES-BENZ VITO MIXTO",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VITO"
+    ]
+  },
+  {
+    "query": "2014 TOYOTA PROACE VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PROACE"
+    ]
+  },
+  {
+    "query": "2026 TOYOTA PROACE VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PROACE"
+    ]
+  },
+  {
+    "query": "2017 TOYOTA PROACE VAN COMPACT",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PROACE"
+    ]
+  },
+  {
+    "query": "2022 TOYOTA PROACE VAN COMPACT",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PROACE"
+    ]
+  },
+  {
+    "query": "2014 TOYOTA PROACE VAN LONG",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PROACE"
+    ]
+  },
+  {
+    "query": "2026 TOYOTA PROACE VAN LONG",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PROACE"
+    ]
+  },
+  {
+    "query": "2014 TOYOTA PROACE CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PROACE"
+    ]
+  },
+  {
+    "query": "2025 TOYOTA PROACE CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PROACE"
+    ]
+  },
+  {
+    "query": "2020 TOYOTA PROACE CITY VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PROACE CITY"
+    ]
+  },
+  {
+    "query": "2024 TOYOTA PROACE CITY VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PROACE CITY"
+    ]
+  },
+  {
+    "query": "2020 TOYOTA PROACE CITY VAN LONG",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PROACE CITY"
+    ]
+  },
+  {
+    "query": "2024 TOYOTA PROACE CITY VAN LONG",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PROACE CITY"
+    ]
+  },
+  {
+    "query": "2004 OPEL VIVARO COMBI",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VIVARO"
+    ]
+  },
+  {
+    "query": "2026 OPEL VIVARO COMBI",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VIVARO"
+    ]
   }
 ]
