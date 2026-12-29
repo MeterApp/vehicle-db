@@ -404,6 +404,15 @@
       ],
       "reason": "Toyota built its 100 Classics in 1996. The 1998 row is a New Zealand register year, and no source dates a car to 1997.",
       "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60011116/index.html"
+    },
+    {
+      "make": "CHANGAN",
+      "model": "CS15",
+      "years": [
+        2018
+      ],
+      "reason": "Changan issued no 2018 model year of the CS15 (Autohome, 2019-03-21): the versions listed go from 2017款 to 2019款.",
+      "url": "https://www.autohome.com.cn/news/201903/931466.html"
     }
   ]
 }
