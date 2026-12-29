@@ -1466,3 +1466,23 @@ test("Daewoo's Korean range, Cadillac's 1980s sedans, the Wagon R and Solio fami
   // Toyota built its Classic in 1996 only; the 1998 row is a register year.
   expect(years("Toyota Classic")).toEqual([1996, 1998]);
 });
+
+test("hatchbacks, estates and open bodies counted by the Dutch register are rows of their own, and the plain name stays the plain car", () => {
+  const observed = JSON.parse(readFileSync(new URL("../data/evidence/rdw-nl-body-derivatives-observed.json", import.meta.url), "utf8")) as {
+    derivatives: { make: string; model: string; years: { year: number }[] }[];
+  };
+  const names = ["RIO HATCHBACK", "ALMERA 5-DOOR", "AVENSIS LIFTBACK", "COROLLA LIFTBACK", "COROLLA HATCHBACK", "LAGUNA HATCHBACK", "LAGUNA ESTATE", "LAGUNA COUPE", "VECTRA HATCHBACK", "6 HATCHBACK", "MONDEO HATCHBACK", "MONDEO ESTATE", "TIPO HATCHBACK", "RAPID SPACEBACK", "CLK CABRIOLET", "CROSSFIRE ROADSTER", "MEGANE COUPE-CABRIOLET", "MEGANE COUPE", "CLS SHOOTING BRAKE", "ENYAQ COUPE", "UP 5-DOOR", "740 ESTATE", "940 ESTATE", "960 ESTATE", "CIVIC 5 DR"];
+  const bodies = observed.derivatives.filter(row => names.includes(row.model));
+  expect(bodies.length).toBe(names.length);
+  expect(bodies.reduce((sum, row) => sum + row.years.length, 0)).toBe(265);
+  const carried = new Set(getAvailableYears().flatMap(year => getModels({ year }).map(m => `${year} ${m.makeName} ${m.modelName}`.toUpperCase())));
+  for (const { make, model: name, years } of bodies) for (const { year } of years) expect(carried.has(`${year} ${make} ${name}`), `${year} ${make} ${name}`).toBe(true);
+  // Every row's first and last year is searched in scripts/fixtures/resolution-replay.json.
+  const model = (query: string) => searchVehicles(query, { fuzzy: false }).find(r => r.kind === "model")?.modelName.toUpperCase();
+  for (const [query, plain, named] of [["2005 Mazda 6", "6", "Hatchback"], ["2010 Ford Mondeo", "MONDEO", "Hatchback"], ["2015 Skoda Rapid", "RAPID", "Spaceback"], ["2017 Fiat Tipo", "TIPO", "Hatchback"]] as const) {
+    expect(model(query), query).toBe(plain);
+    expect(model(`${query} ${named}`), `${query} ${named}`).toBe(`${plain} ${named.toUpperCase()}`);
+  }
+  // Generations sold without the body have no such row.
+  for (const query of ["2018 Mazda 6 Hatchback", "2015 Toyota Avensis Liftback", "2021 Mercedes-Benz CLS Shooting Brake", "2003 Chrysler Crossfire Roadster"]) expect(model(query), query).toBeUndefined();
+});

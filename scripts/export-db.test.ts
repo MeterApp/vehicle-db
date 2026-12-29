@@ -123,7 +123,7 @@ describe("database export files", () => {
       .all("honda civ*") as { make: string; model: string }[];
     // Ranked by year count: Civic and Civic Sedan (U.S. sedan 1981-2027) trade the lead as
     // reviewed years are added, so the prefix search is checked for the family, not one rank.
-    expect(hits.every((hit) => hit.make === "HONDA" && hit.model.startsWith("Civic"))).toBe(true);
+    expect(hits.every((hit) => hit.make === "HONDA" && /^civic/i.test(hit.model))).toBe(true);
     expect(hits.map((hit) => hit.model)).toContain("Civic");
     db.close();
   }, 120_000);

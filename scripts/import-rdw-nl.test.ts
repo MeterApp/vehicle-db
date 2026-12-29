@@ -146,6 +146,21 @@ describe("RDW Netherlands importer", () => {
       expect(observeBodyDerivatives(doorRows, [{ ...threeDoor, doors: undefined }])[0]!.years).toEqual([{ year: 2006, vehicles: 900, commercialNames: 1 }]);
     });
 
+    it("tells a hatchback from the longer estate the register files under the same body", () => {
+      const hatchback: RdwBodyDerivative = { ...coupe, make: "FIAT", registerMake: "FIAT", commercialNames: ["TIPO"], inrichting: "MPV", length: { from: 430, to: 445 }, model: "TIPO HATCHBACK", years: { from: 2016, to: 2023 }, minVehicles: 20 };
+      const tipo = { year: 2017, merk: "FIAT", handelsbenaming: "FIAT TIPO", inrichting: "MPV" };
+      const lengthRows: RdwBodyRow[] = [
+        { ...tipo, length: { from: 430, to: 445 }, n: "25" },
+        // Counted without asking for a length, or for another one: may be the estate.
+        { ...tipo, n: "600" },
+        { ...tipo, length: { from: 450, to: 460 }, n: "600" },
+      ];
+      expect(observeBodyDerivatives(lengthRows, [hatchback])).toEqual([
+        { make: "FIAT", model: "TIPO HATCHBACK", inrichting: "MPV", length: { from: 430, to: 445 }, years: [{ year: 2017, vehicles: 25, commercialNames: 1 }] },
+      ]);
+      expect(observeBodyDerivatives(lengthRows, [{ ...hatchback, length: undefined }])[0]!.years).toEqual([{ year: 2017, vehicles: 600, commercialNames: 1 }]);
+    });
+
     it("tells a panel van, its long body and a crew van apart by the register's seats and size", () => {
       const base = { ...coupe, make: "OPEL", registerMake: "OPEL", commercialNames: [], inrichting: "gesloten opbouw", years: { from: 2000, to: 2026 }, minVehicles: 20 };
       const named = { registerName: "VIVARO", namePattern: "^VIVARO\\b(?!.*ELECTRIC)" };
