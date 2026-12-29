@@ -1446,3 +1446,23 @@ test("pickup cabs dated by NHTSA's safety ratings and the makers' own pages are 
   // General Motors renamed its extended cab for 2014.
   for (const query of ["2014 Chevrolet Silverado 1500 Extended Cab", "2013 GMC Sierra 1500 Double Cab"]) expect(model(query), query).toBeUndefined();
 });
+
+test("Daewoo's Korean range, Cadillac's 1980s sedans, the Wagon R and Solio families, the Nexon and Safari Storme, Nissan's older imports and the Starlet keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, name: `${r.makeName} ${r.modelName}`.toUpperCase() })));
+  const years = (name: string) => [...new Set(rows.filter(r => r.name === name.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  for (const [name, from, to] of [
+    ["Daewoo Tosca", 2006, 2010], ["Daewoo Winstorm", 2006, 2010], ["Daewoo Winstorm MAXX", 2008, 2010], ["Daewoo Gentra", 2005, 2010], ["Daewoo Gentra X", 2007, 2010],
+    ["Daewoo Lacetti", 2003, 2008], ["Daewoo Lacetti Premiere", 2008, 2010], ["Daewoo Veritas", 2008, 2010], ["Daewoo Matiz Creative", 2009, 2010],
+    ["Citroen XM Break", 1992, 1993], ["Citroen CX Estate", 1988, 1989], ["Cadillac Fleetwood", 1984, 1996], ["Cadillac Brougham", 1987, 1992],
+    ["Suzuki Wagon R", 1993, 2026], ["Suzuki Wagon R Stingray", 2007, 2022], ["Suzuki Wagon R Smile", 2021, 2026], ["Suzuki Solio", 2001, 2026], ["Suzuki Solio Bandit", 2012, 2026],
+    ["Tata Nexon", 2017, 2026], ["Tata Safari Storme", 2012, 2018], ["Toyota Yaris Sedan", 2007, 2011], ["Toyota Starlet 3-Door", 1978, 1989],
+  ] as const) expect(years(name).filter(year => name !== "Cadillac Fleetwood" || year < 1997), name).toEqual(run(from, to));
+  for (const [name, from, to] of [["Cadillac DeVille", 1984, 2005], ["Nissan Cedric", 1981, 2001], ["Nissan Laurel", 1980, 2002], ["Nissan Cefiro", 1988, 2003], ["Nissan 180SX", 1989, 1998], ["Nissan Safari", 1980, 1998], ["Toyota Starlet", 1978, 2000]] as const) {
+    expect(years(name).filter(year => year <= to), name).toEqual(run(from, to));
+  }
+  expect(years("Nissan Gloria").filter(year => year < 1994)).toEqual(run(1987, 1993));
+  expect(years("Nissan S-Cargo")).toEqual([1989]);
+  // Toyota built its Classic in 1996 only; the 1998 row is a register year.
+  expect(years("Toyota Classic")).toEqual([1996, 1998]);
+});

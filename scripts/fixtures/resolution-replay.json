@@ -54451,5 +54451,787 @@
       "RANGER",
       "Ranger Super Cab"
     ]
+  },
+  {
+    "query": "2006 Daewoo Tosca",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Leganza",
+      "Magnus"
+    ]
+  },
+  {
+    "query": "2010 Daewoo Tosca",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Leganza",
+      "Magnus"
+    ]
+  },
+  {
+    "query": "2006 Daewoo Winstorm",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Winstorm MAXX"
+    ]
+  },
+  {
+    "query": "2010 Daewoo Winstorm",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Winstorm MAXX"
+    ]
+  },
+  {
+    "query": "2005 Daewoo Gentra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Gentra X"
+    ]
+  },
+  {
+    "query": "2010 Daewoo Gentra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Gentra X"
+    ]
+  },
+  {
+    "query": "2007 Daewoo Gentra X",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Gentra"
+    ]
+  },
+  {
+    "query": "2010 Daewoo Gentra X",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Gentra"
+    ]
+  },
+  {
+    "query": "2006 Daewoo Lacetti",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lacetti Premiere"
+    ]
+  },
+  {
+    "query": "2008 Daewoo Lacetti",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lacetti Premiere"
+    ]
+  },
+  {
+    "query": "2008 Daewoo Lacetti Premiere",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lacetti"
+    ]
+  },
+  {
+    "query": "2010 Daewoo Lacetti Premiere",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lacetti"
+    ]
+  },
+  {
+    "query": "2008 Daewoo Winstorm MAXX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Winstorm"
+    ]
+  },
+  {
+    "query": "2010 Daewoo Winstorm MAXX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Winstorm"
+    ]
+  },
+  {
+    "query": "2008 Daewoo Veritas",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Statesman"
+    ]
+  },
+  {
+    "query": "2010 Daewoo Veritas",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Statesman"
+    ]
+  },
+  {
+    "query": "2009 Daewoo Matiz Creative",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Matiz"
+    ]
+  },
+  {
+    "query": "2010 Daewoo Matiz Creative",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Matiz"
+    ]
+  },
+  {
+    "query": "1992 Citroen XM Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XM"
+    ]
+  },
+  {
+    "query": "1993 Citroen XM Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XM"
+    ]
+  },
+  {
+    "query": "1988 Citroen CX Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CX"
+    ]
+  },
+  {
+    "query": "1989 Citroen CX Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CX"
+    ]
+  },
+  {
+    "query": "1984 Cadillac DeVille",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fleetwood",
+      "Brougham"
+    ]
+  },
+  {
+    "query": "1989 Cadillac DeVille",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fleetwood",
+      "Brougham"
+    ]
+  },
+  {
+    "query": "1984 Cadillac Fleetwood",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DeVille",
+      "Brougham",
+      "Fleetwood Brougham"
+    ]
+  },
+  {
+    "query": "1989 Cadillac Fleetwood",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DeVille",
+      "Brougham",
+      "Fleetwood Brougham"
+    ]
+  },
+  {
+    "query": "1985 Cadillac Fleetwood Brougham",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fleetwood",
+      "Brougham"
+    ]
+  },
+  {
+    "query": "1986 Cadillac Fleetwood Brougham",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fleetwood",
+      "Brougham"
+    ]
+  },
+  {
+    "query": "1987 Cadillac Brougham",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fleetwood",
+      "Fleetwood Brougham",
+      "DeVille"
+    ]
+  },
+  {
+    "query": "1989 Cadillac Brougham",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fleetwood",
+      "Fleetwood Brougham",
+      "DeVille"
+    ]
+  },
+  {
+    "query": "1993 Suzuki Wagon R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Wagon R+",
+      "Wagon R Stingray",
+      "Wagon R Smile"
+    ]
+  },
+  {
+    "query": "2026 Suzuki Wagon R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Wagon R+",
+      "Wagon R Stingray",
+      "Wagon R Smile"
+    ]
+  },
+  {
+    "query": "2007 Suzuki Wagon R Stingray",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Wagon R",
+      "Wagon R Smile"
+    ]
+  },
+  {
+    "query": "2022 Suzuki Wagon R Stingray",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Wagon R",
+      "Wagon R Smile"
+    ]
+  },
+  {
+    "query": "2021 Suzuki Wagon R Smile",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Wagon R",
+      "Wagon R Stingray"
+    ]
+  },
+  {
+    "query": "2026 Suzuki Wagon R Smile",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Wagon R",
+      "Wagon R Stingray"
+    ]
+  },
+  {
+    "query": "2024 Suzuki Solio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Solio Bandit"
+    ]
+  },
+  {
+    "query": "2026 Suzuki Solio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Solio Bandit"
+    ]
+  },
+  {
+    "query": "2012 Suzuki Solio Bandit",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Solio"
+    ]
+  },
+  {
+    "query": "2026 Suzuki Solio Bandit",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Solio"
+    ]
+  },
+  {
+    "query": "2017 Tata Nexon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Nexon.ev",
+      "Nexon EV"
+    ]
+  },
+  {
+    "query": "2024 Tata Nexon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Nexon.ev",
+      "Nexon EV"
+    ]
+  },
+  {
+    "query": "2012 Tata Safari Storme",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Safari"
+    ]
+  },
+  {
+    "query": "2018 Tata Safari Storme",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Safari"
+    ]
+  },
+  {
+    "query": "1981 Nissan Cedric",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Gloria"
+    ]
+  },
+  {
+    "query": "1989 Nissan Cedric",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Gloria"
+    ]
+  },
+  {
+    "query": "1987 Nissan Gloria",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cedric"
+    ]
+  },
+  {
+    "query": "1989 Nissan Gloria",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cedric"
+    ]
+  },
+  {
+    "query": "1989 Nissan S-Cargo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pao"
+    ]
+  },
+  {
+    "query": "1980 Nissan Laurel",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline"
+    ]
+  },
+  {
+    "query": "1989 Nissan Laurel",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline"
+    ]
+  },
+  {
+    "query": "1988 Nissan Cefiro",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline"
+    ]
+  },
+  {
+    "query": "1989 Nissan Cefiro",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Skyline"
+    ]
+  },
+  {
+    "query": "1989 Nissan 180SX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silvia"
+    ]
+  },
+  {
+    "query": "1980 Nissan Safari",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1989 Nissan Safari",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2007 Toyota Yaris Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Yaris",
+      "Yaris 3-Door"
+    ]
+  },
+  {
+    "query": "2011 Toyota Yaris Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Yaris",
+      "Yaris 3-Door"
+    ]
+  },
+  {
+    "query": "1996 Toyota Classic",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Crown"
+    ]
+  },
+  {
+    "query": "1978 Toyota Starlet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Starlet 3-Door"
+    ]
+  },
+  {
+    "query": "1989 Toyota Starlet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Starlet 3-Door"
+    ]
+  },
+  {
+    "query": "1978 Toyota Starlet 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Starlet"
+    ]
+  },
+  {
+    "query": "1989 Toyota Starlet 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Starlet"
+    ]
   }
 ]

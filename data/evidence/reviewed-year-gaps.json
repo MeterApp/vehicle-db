@@ -395,6 +395,15 @@
       ],
       "reason": "The Ram pickup became its own make from the 2011 model year: NHTSA files the 2011 1500 Quad Cab under RAM and no Ram pickup under Dodge. The 2013 Dodge row is a Dutch registration under the old make name.",
       "url": "https://api.nhtsa.gov/SafetyRatings/modelyear/2011/make/RAM"
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Classic",
+      "years": [
+        1997
+      ],
+      "reason": "Toyota built its 100 Classics in 1996. The 1998 row is a New Zealand register year, and no source dates a car to 1997.",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60011116/index.html"
     }
   ]
 }
