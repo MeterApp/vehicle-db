@@ -1486,3 +1486,21 @@ test("hatchbacks, estates and open bodies counted by the Dutch register are rows
   // Generations sold without the body have no such row.
   for (const query of ["2018 Mazda 6 Hatchback", "2015 Toyota Avensis Liftback", "2021 Mercedes-Benz CLS Shooting Brake", "2003 Chrysler Crossfire Roadster"]) expect(model(query), query).toBeUndefined();
 });
+
+test("Federal Coach's 1995 coaches, the Low Cab Forward HD and XD, the 1958 Chevrolets and the Astra estate keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+    .filter(r => ["FEDERAL COACH", "CHEVROLET", "OPEL"].includes(r.make));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  // EPA lists the coachbuilder's vehicles under its own name in 1995 only.
+  const coaches = ["24E", "85J", "Eagle", "Formal", "Heritage", "Lincoln 100J", "Lincoln 24E", "Lincoln 85J", "Lincoln Eagle/Windsor", "Lincoln Eaton", "Lincoln Stratford", "Renaissance", "Six Door", "Windsor"];
+  expect([...new Set(rows.filter(r => r.make === "FEDERAL COACH").map(r => r.model))].sort()).toEqual(coaches.map(name => name.toUpperCase()).sort());
+  for (const name of coaches) expect(years("FEDERAL COACH", name), name).toEqual([1995]);
+  for (const name of ["4500 HD", "4500 XD"]) expect(years("CHEVROLET", `Low Cab Forward ${name}`), name).toEqual(run(2017, 2027));
+  expect(years("CHEVROLET", "Low Cab Forward 5500 HD")).toEqual(run(2016, 2024));
+  expect(years("CHEVROLET", "Low Cab Forward 3500 HD")).toEqual(run(2016, 2019));
+  for (const name of ["Bel Air Impala Sport Coupe", "Bel Air Impala Convertible", "Biscayne", "Delray", "Brookwood", "Yeoman"]) expect(years("CHEVROLET", name), name).toEqual([1958]);
+  expect(years("CHEVROLET", "Bel Air")).toContain(1958);
+  expect(years("OPEL", "Astra Station Wagon")).toEqual(run(1991, 2014));
+});

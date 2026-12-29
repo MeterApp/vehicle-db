@@ -55875,5 +55875,468 @@
       "UP 5-DOOR",
       "UP 3-DOOR"
     ]
+  },
+  {
+    "query": "1995 Federal Coach 24E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lincoln 24E",
+      "Town Car",
+      "Fleetwood"
+    ]
+  },
+  {
+    "query": "1995 Federal Coach 85J",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lincoln 85J",
+      "Town Car",
+      "Fleetwood"
+    ]
+  },
+  {
+    "query": "1995 Federal Coach Eagle",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lincoln Eagle/Windsor",
+      "Town Car",
+      "Fleetwood"
+    ]
+  },
+  {
+    "query": "1995 Federal Coach Formal",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Town Car",
+      "Fleetwood"
+    ]
+  },
+  {
+    "query": "1995 Federal Coach Heritage",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Town Car",
+      "Fleetwood"
+    ]
+  },
+  {
+    "query": "1995 Federal Coach Lincoln 100J",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lincoln 85J",
+      "Town Car",
+      "Fleetwood"
+    ]
+  },
+  {
+    "query": "1995 Federal Coach Lincoln 24E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "24E",
+      "Town Car",
+      "Fleetwood"
+    ]
+  },
+  {
+    "query": "1995 Federal Coach Lincoln 85J",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "85J",
+      "Lincoln 100J",
+      "Town Car",
+      "Fleetwood"
+    ]
+  },
+  {
+    "query": "1995 Federal Coach Lincoln Eagle/Windsor",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eagle",
+      "Windsor",
+      "Town Car",
+      "Fleetwood"
+    ]
+  },
+  {
+    "query": "1995 Federal Coach Lincoln Eaton",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Town Car",
+      "Fleetwood"
+    ]
+  },
+  {
+    "query": "1995 Federal Coach Lincoln Stratford",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Town Car",
+      "Fleetwood"
+    ]
+  },
+  {
+    "query": "1995 Federal Coach Renaissance",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Town Car",
+      "Fleetwood"
+    ]
+  },
+  {
+    "query": "1995 Federal Coach Six Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Town Car",
+      "Fleetwood"
+    ]
+  },
+  {
+    "query": "1995 Federal Coach Windsor",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lincoln Eagle/Windsor",
+      "Town Car",
+      "Fleetwood"
+    ]
+  },
+  {
+    "query": "2017 Chevrolet Low Cab Forward 4500 HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Low Cab Forward 4500",
+      "Low Cab Forward 4500 XD",
+      "Silverado 4500HD"
+    ]
+  },
+  {
+    "query": "2027 Chevrolet Low Cab Forward 4500 HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Low Cab Forward 4500",
+      "Low Cab Forward 4500 XD",
+      "Silverado 4500HD"
+    ]
+  },
+  {
+    "query": "2017 Chevrolet Low Cab Forward 4500 XD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Low Cab Forward 4500",
+      "Low Cab Forward 4500 HD",
+      "Silverado 4500HD"
+    ]
+  },
+  {
+    "query": "2027 Chevrolet Low Cab Forward 4500 XD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Low Cab Forward 4500",
+      "Low Cab Forward 4500 HD",
+      "Silverado 4500HD"
+    ]
+  },
+  {
+    "query": "2016 Chevrolet Low Cab Forward 5500 HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Low Cab Forward 5500 XD",
+      "Silverado 5500HD"
+    ]
+  },
+  {
+    "query": "2024 Chevrolet Low Cab Forward 5500 HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Low Cab Forward 5500 XD",
+      "Silverado 5500HD"
+    ]
+  },
+  {
+    "query": "2016 Chevrolet Low Cab Forward 3500 HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Low Cab Forward 3500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "2019 Chevrolet Low Cab Forward 3500 HD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Low Cab Forward 3500",
+      "Silverado 3500HD"
+    ]
+  },
+  {
+    "query": "1958 Chevrolet Bel Air Impala Sport Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bel Air",
+      "Bel Air Impala Convertible"
+    ]
+  },
+  {
+    "query": "1958 Chevrolet Bel Air Impala Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bel Air",
+      "Bel Air Impala Sport Coupe"
+    ]
+  },
+  {
+    "query": "1958 Chevrolet Bel Air",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bel Air Impala Sport Coupe",
+      "Bel Air Impala Convertible"
+    ]
+  },
+  {
+    "query": "1958 Chevrolet Biscayne",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bel Air",
+      "Delray"
+    ]
+  },
+  {
+    "query": "1958 Chevrolet Delray",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bel Air",
+      "Biscayne"
+    ]
+  },
+  {
+    "query": "1958 Chevrolet Brookwood",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Nomad",
+      "Yeoman",
+      "Biscayne"
+    ]
+  },
+  {
+    "query": "1958 Chevrolet Yeoman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Nomad",
+      "Brookwood",
+      "Delray"
+    ]
+  },
+  {
+    "query": "1991 Opel Astra Station Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASTRA",
+      "ASTRA 3-DOOR",
+      "ASTRA-G-CC"
+    ]
+  },
+  {
+    "query": "1995 Opel Astra Station Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASTRA",
+      "ASTRA 3-DOOR",
+      "ASTRA-G-CC"
+    ]
+  },
+  {
+    "query": "1997 Opel Astra Station Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASTRA",
+      "ASTRA 3-DOOR",
+      "ASTRA-G-CC"
+    ]
+  },
+  {
+    "query": "1998 Opel Astra Station Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASTRA",
+      "ASTRA 3-DOOR",
+      "ASTRA-G-CC"
+    ]
+  },
+  {
+    "query": "2003 Opel Astra Station Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASTRA",
+      "ASTRA 3-DOOR",
+      "ASTRA-G-CC"
+    ]
   }
 ]
