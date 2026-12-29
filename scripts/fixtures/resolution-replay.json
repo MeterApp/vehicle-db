@@ -56576,5 +56576,328 @@
       "VECTRA",
       "VECTRA HATCHBACK"
     ]
+  },
+  {
+    "query": "1982 FORD MUSTANG GT",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang",
+      "Mustang Convertible"
+    ]
+  },
+  {
+    "query": "1993 FORD MUSTANG GT",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang",
+      "Mustang Convertible"
+    ]
+  },
+  {
+    "query": "1971 FORD PINTO",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang"
+    ]
+  },
+  {
+    "query": "1980 FORD PINTO",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang"
+    ]
+  },
+  {
+    "query": "2013 FORD POLICE INTERCEPTOR SEDAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Police Interceptor Utility",
+      "Taurus"
+    ]
+  },
+  {
+    "query": "2019 FORD POLICE INTERCEPTOR SEDAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Police Interceptor Utility",
+      "Taurus"
+    ]
+  },
+  {
+    "query": "2000 FORD POSTAL VEHICLE",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Windstar"
+    ]
+  },
+  {
+    "query": "2001 FORD TH!NK",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Focus"
+    ]
+  },
+  {
+    "query": "1989 DODGE CSX",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Shadow"
+    ]
+  },
+  {
+    "query": "1986 DODGE GLH-S",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Omni",
+      "Charger GLH-S"
+    ]
+  },
+  {
+    "query": "1987 DODGE CHARGER GLH-S",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Charger",
+      "GLH-S"
+    ]
+  },
+  {
+    "query": "1995 DODGE GRAND CARAVAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Caravan",
+      "Caravan/Grand Caravan"
+    ]
+  },
+  {
+    "query": "2003 DODGE GRAND CARAVAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Caravan",
+      "Caravan/Grand Caravan"
+    ]
+  },
+  {
+    "query": "2006 DODGE GRAND CARAVAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Caravan",
+      "Caravan/Grand Caravan"
+    ]
+  },
+  {
+    "query": "1989 EVANS AUTOMOBILES SERIES 1",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": []
+  },
+  {
+    "query": "1991 EVANS AUTOMOBILES SERIES 1",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": []
+  },
+  {
+    "query": "2020 SUZUKI S-PRESSO",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celerio",
+      "Ignis"
+    ]
+  },
+  {
+    "query": "2026 SUZUKI S-PRESSO",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celerio",
+      "Ignis"
+    ]
+  },
+  {
+    "query": "1994 OPEL CORSA",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CORSA-B"
+    ]
+  },
+  {
+    "query": "1995 OPEL CORSA",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CORSA-B"
+    ]
+  },
+  {
+    "query": "1986 OPEL OMEGA",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "OMEGA CARAVAN",
+      "OMEGA-B-CARAVAN"
+    ]
+  },
+  {
+    "query": "2003 OPEL OMEGA",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "OMEGA CARAVAN",
+      "OMEGA-B-CARAVAN"
+    ]
+  },
+  {
+    "query": "1987 OPEL OMEGA CARAVAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "OMEGA",
+      "Omega"
+    ]
+  },
+  {
+    "query": "1989 OPEL OMEGA CARAVAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "OMEGA",
+      "Omega"
+    ]
+  },
+  {
+    "query": "1981 TOYOTA COROLLA LEVIN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corolla",
+      "Sprinter Trueno"
+    ]
+  },
+  {
+    "query": "1981 TOYOTA SPRINTER TRUENO",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corolla",
+      "Corolla Levin"
+    ]
+  },
+  {
+    "query": "1988 TOYOTA COROLLA LEVIN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corolla",
+      "Sprinter Trueno"
+    ]
+  },
+  {
+    "query": "1988 TOYOTA SPRINTER TRUENO",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corolla",
+      "Corolla Levin"
+    ]
   }
 ]
