@@ -996,7 +996,7 @@ test("China's Sylphy and Sylphy Classic, BYD e1 to e3, ROX, Mexico's Urvan, Indi
   // The Japanese Corolla Rumion ended in 2015; the Indian MPV of the same name began in 2023.
   expect(years("TOYOTA", "Rumion").filter(year => year > 2015)).toEqual(run(2023, 2026));
   for (const model of ["Cobra GT Roadster", "Cobra GT Coupe"]) expect(years("AC", model)).toEqual([2025, 2026]);
-  expect(years("BYD", "e2")).toEqual(run(2019, 2022));
+  expect(years("BYD", "e2")).toEqual(run(2019, 2026));
   for (const model of ["e1", "e3"]) expect(years("BYD", model)).toEqual([2019, 2020]);
   // The ADAMAS took the ROX 01's place in China in December 2025.
   expect(years("ROX", "01")).toEqual(run(2023, 2025));
@@ -1545,8 +1545,8 @@ test("the Mustang GT, Pinto, Police Interceptor Sedan, S-Presso, Omega, Levin an
   expect(years("OPEL", "Omega")).toEqual(run(1986, 2003));
   expect(years("OPEL", "Omega Caravan")).toEqual(run(1987, 2003));
   for (const name of ["Corolla Levin", "Sprinter Trueno"]) expect(years("TOYOTA", name), name).toEqual(expect.arrayContaining(run(1981, 2000)));
-  // The BYD "New e2" sold in Uruguay is the Dolphin, not a later e2.
-  expect(years("BYD", "e2")).toEqual(run(2019, 2022));
+  // The BYD "New e2" sold in Uruguay is the Dolphin: 2023 to 2026 are dated by Chinese sources instead (2.264.0).
+  expect(years("BYD", "e2")).toEqual(run(2019, 2026));
 });
 
 test("the UK three-door Corsa and Astra H, the Astra GTC and the Changan CS15 keep to their dated years", () => {
@@ -1573,4 +1573,16 @@ test("the Vauxhall estates keep to the years of Vauxhall's price guides", () => 
   expect(years("INSIGNIA SPORTS TOURER")).toEqual(run(2009, 2018));
   // The hatchback is on sale beside the 2026 estate, so the plain name is never the estate.
   expect(years("ASTRA")).toContain(2026);
+});
+
+test("the plain Mustang runs from 1979 and the Chinese e2 to 2026, each beside its own namesakes", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("FORD", "Mustang")).toEqual(expect.arrayContaining(run(1979, 1990)));
+  // The GT came back in 1982 and the convertible in 1983: the plain rows do not move them.
+  for (const year of [1979, 1980, 1981]) expect(years("FORD", "Mustang GT")).not.toContain(year);
+  for (const year of [1979, 1980, 1981, 1982]) expect(years("FORD", "Mustang Convertible")).not.toContain(year);
+  expect(years("BYD", "e2")).toEqual(run(2019, 2026));
 });

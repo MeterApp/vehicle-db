@@ -57096,5 +57096,125 @@
     "forbiddenModelNames": [
       "ASTRA SPORTS TOURER"
     ]
+  },
+  {
+    "query": "1979 FORD MUSTANG",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang GT",
+      "Mustang Convertible"
+    ]
+  },
+  {
+    "query": "1980 FORD MUSTANG",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang GT",
+      "Mustang Convertible"
+    ]
+  },
+  {
+    "query": "1981 FORD MUSTANG",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang GT",
+      "Mustang Convertible"
+    ]
+  },
+  {
+    "query": "1982 FORD MUSTANG",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang GT",
+      "Mustang Convertible"
+    ]
+  },
+  {
+    "query": "1983 FORD MUSTANG",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang GT",
+      "Mustang Convertible"
+    ]
+  },
+  {
+    "query": "2023 BYD e2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e1",
+      "e3",
+      "e6",
+      "Dolphin"
+    ]
+  },
+  {
+    "query": "2024 BYD e2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e1",
+      "e3",
+      "e6",
+      "Dolphin"
+    ]
+  },
+  {
+    "query": "2025 BYD e2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e1",
+      "e3",
+      "e6",
+      "Dolphin"
+    ]
+  },
+  {
+    "query": "2026 BYD e2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "e1",
+      "e3",
+      "e6",
+      "Dolphin"
+    ]
   }
 ]
