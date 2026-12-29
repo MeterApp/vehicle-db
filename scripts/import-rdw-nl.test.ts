@@ -118,6 +118,34 @@ describe("RDW Netherlands importer", () => {
       expect(id(derivativeOnly)).toBe(id(catalog));
     });
 
+    it("tells a three-door from the five-door by the register's side doors, across its body labels", () => {
+      const threeDoor: RdwBodyDerivative = {
+        ...coupe,
+        make: "FIAT",
+        registerMake: "FIAT",
+        commercialNames: ["PUNTO"],
+        inrichting: ["hatchback", "MPV"],
+        doors: 2,
+        model: "PUNTO 3-DOOR",
+        minVehicles: 20,
+      };
+      const punto = { year: 2006, merk: "FIAT", handelsbenaming: "FIAT PUNTO" };
+      const doorRows: RdwBodyRow[] = [
+        { ...punto, inrichting: "hatchback", doors: 2, n: "15" },
+        { ...punto, inrichting: "MPV", doors: 2, n: "10" },
+        { ...punto, inrichting: "cabriolet", doors: 2, n: "100" },
+        // Counted without asking for doors: may be five-doors.
+        { ...punto, inrichting: "hatchback", n: "900" },
+        { ...punto, inrichting: "hatchback", doors: 4, n: "900" },
+        { ...punto, year: 2007, inrichting: "hatchback", doors: 2, n: "19" },
+      ];
+      expect(observeBodyDerivatives(doorRows, [threeDoor])).toEqual([
+        { make: "FIAT", model: "PUNTO 3-DOOR", inrichting: ["hatchback", "MPV"], doors: 2, years: [{ year: 2006, vehicles: 25, commercialNames: 1 }] },
+      ]);
+      // A mapping without doors never counts the rows fetched for one door count twice.
+      expect(observeBodyDerivatives(doorRows, [{ ...threeDoor, doors: undefined }])[0]!.years).toEqual([{ year: 2006, vehicles: 900, commercialNames: 1 }]);
+    });
+
     it("maps only reviewed makes and bodies with the maker's designation and bounded years", () => {
       const reviewed = loadBodyDerivatives();
       expect(reviewed.length).toBeGreaterThan(0);
@@ -126,7 +154,9 @@ describe("RDW Netherlands importer", () => {
         expect(derivative.commercialNames.length).toBeGreaterThan(0);
         expect(derivative.years.from).toBeLessThanOrEqual(derivative.years.to);
         expect(derivative.minVehicles).toBeGreaterThanOrEqual(3);
-        expect(["coupe", "cabriolet", "stationwagen", "hatchback", "sedan", "MPV"]).toContain(derivative.inrichting);
+        for (const body of [derivative.inrichting].flat()) expect(["coupe", "cabriolet", "stationwagen", "hatchback", "sedan", "MPV"]).toContain(body);
+        // A door count in the name is what the register was asked for, and the other way round.
+        if (/ 3-DOOR$/.test(derivative.model)) expect(derivative.doors).toBe(2);
       }
     });
   });

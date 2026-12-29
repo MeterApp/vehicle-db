@@ -427,7 +427,7 @@
         },
         {
           "year": 2001,
-          "vehicles": 643,
+          "vehicles": 642,
           "commercialNames": 23
         },
         {
@@ -457,7 +457,7 @@
         },
         {
           "year": 2007,
-          "vehicles": 1775,
+          "vehicles": 1774,
           "commercialNames": 14
         },
         {
@@ -482,7 +482,7 @@
         },
         {
           "year": 2012,
-          "vehicles": 1380,
+          "vehicles": 1379,
           "commercialNames": 17
         },
         {
@@ -492,12 +492,12 @@
         },
         {
           "year": 2014,
-          "vehicles": 2419,
+          "vehicles": 2418,
           "commercialNames": 22
         },
         {
           "year": 2015,
-          "vehicles": 2109,
+          "vehicles": 2108,
           "commercialNames": 27
         },
         {
@@ -507,7 +507,7 @@
         },
         {
           "year": 2017,
-          "vehicles": 1858,
+          "vehicles": 1857,
           "commercialNames": 18
         },
         {
@@ -589,7 +589,7 @@
         },
         {
           "year": 1997,
-          "vehicles": 130,
+          "vehicles": 129,
           "commercialNames": 7
         },
         {
@@ -684,7 +684,7 @@
         },
         {
           "year": 2016,
-          "vehicles": 947,
+          "vehicles": 946,
           "commercialNames": 18
         },
         {
@@ -704,7 +704,7 @@
         },
         {
           "year": 2020,
-          "vehicles": 1227,
+          "vehicles": 1226,
           "commercialNames": 14
         },
         {
@@ -832,12 +832,12 @@
         },
         {
           "year": 2008,
-          "vehicles": 1446,
+          "vehicles": 1445,
           "commercialNames": 9
         },
         {
           "year": 2009,
-          "vehicles": 1331,
+          "vehicles": 1330,
           "commercialNames": 17
         },
         {
@@ -1374,7 +1374,7 @@
         },
         {
           "year": 2026,
-          "vehicles": 311,
+          "vehicles": 312,
           "commercialNames": 3
         }
       ]
@@ -1425,7 +1425,7 @@
         },
         {
           "year": 2016,
-          "vehicles": 1140,
+          "vehicles": 1139,
           "commercialNames": 12
         },
         {
@@ -1669,7 +1669,7 @@
       "years": [
         {
           "year": 2008,
-          "vehicles": 13,
+          "vehicles": 12,
           "commercialNames": 3
         },
         {
@@ -2049,7 +2049,7 @@
         },
         {
           "year": 2017,
-          "vehicles": 703,
+          "vehicles": 702,
           "commercialNames": 2
         },
         {
@@ -2339,6 +2339,2641 @@
           "year": 2019,
           "vehicles": 27,
           "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "ALFA ROMEO",
+      "model": "147 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 2001,
+          "vehicles": 101,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 72,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 177,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 104,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 100,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 102,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 99,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 92,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "AUDI",
+      "model": "A3 3-DOOR",
+      "inrichting": [
+        "hatchback",
+        "stationwagen"
+      ],
+      "doors": 2,
+      "years": [
+        {
+          "year": 1996,
+          "vehicles": 33,
+          "commercialNames": 1
+        },
+        {
+          "year": 1997,
+          "vehicles": 213,
+          "commercialNames": 1
+        },
+        {
+          "year": 1998,
+          "vehicles": 231,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 203,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 219,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 218,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 219,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 475,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 747,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 459,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 603,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 580,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 537,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 453,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 366,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 341,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 491,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 679,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 362,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 165,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 83,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 82,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "1 SERIES 3-DOOR",
+      "inrichting": [
+        "hatchback",
+        "stationwagen"
+      ],
+      "doors": 2,
+      "years": [
+        {
+          "year": 2007,
+          "vehicles": 589,
+          "commercialNames": 3
+        },
+        {
+          "year": 2008,
+          "vehicles": 1196,
+          "commercialNames": 6
+        },
+        {
+          "year": 2009,
+          "vehicles": 1081,
+          "commercialNames": 4
+        },
+        {
+          "year": 2010,
+          "vehicles": 998,
+          "commercialNames": 8
+        },
+        {
+          "year": 2011,
+          "vehicles": 533,
+          "commercialNames": 7
+        },
+        {
+          "year": 2012,
+          "vehicles": 344,
+          "commercialNames": 7
+        },
+        {
+          "year": 2013,
+          "vehicles": 769,
+          "commercialNames": 9
+        },
+        {
+          "year": 2014,
+          "vehicles": 355,
+          "commercialNames": 8
+        },
+        {
+          "year": 2015,
+          "vehicles": 291,
+          "commercialNames": 9
+        },
+        {
+          "year": 2016,
+          "vehicles": 252,
+          "commercialNames": 8
+        },
+        {
+          "year": 2017,
+          "vehicles": 220,
+          "commercialNames": 7
+        },
+        {
+          "year": 2018,
+          "vehicles": 225,
+          "commercialNames": 7
+        },
+        {
+          "year": 2019,
+          "vehicles": 118,
+          "commercialNames": 4
+        }
+      ]
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "A CLASS 3-DOOR",
+      "inrichting": [
+        "hatchback",
+        "stationwagen"
+      ],
+      "doors": 2,
+      "years": [
+        {
+          "year": 2004,
+          "vehicles": 40,
+          "commercialNames": 4
+        },
+        {
+          "year": 2005,
+          "vehicles": 552,
+          "commercialNames": 9
+        },
+        {
+          "year": 2006,
+          "vehicles": 351,
+          "commercialNames": 8
+        },
+        {
+          "year": 2007,
+          "vehicles": 246,
+          "commercialNames": 6
+        },
+        {
+          "year": 2008,
+          "vehicles": 210,
+          "commercialNames": 7
+        },
+        {
+          "year": 2009,
+          "vehicles": 242,
+          "commercialNames": 9
+        },
+        {
+          "year": 2010,
+          "vehicles": 813,
+          "commercialNames": 8
+        }
+      ]
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "model": "GOLF 3-DOOR",
+      "inrichting": [
+        "hatchback",
+        "stationwagen"
+      ],
+      "doors": 2,
+      "years": [
+        {
+          "year": 1998,
+          "vehicles": 598,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 1116,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 1176,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 1241,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 1388,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 1311,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 1647,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 1390,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 1142,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 459,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 373,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 1001,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 442,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 275,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 161,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 223,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "model": "POLO 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 1999,
+          "vehicles": 25,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 77,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 95,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 230,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 348,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 309,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 404,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 484,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 345,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 383,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 311,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 1252,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 1220,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 621,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 399,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 204,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 50,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 25,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "model": "UP 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 2011,
+          "vehicles": 421,
+          "commercialNames": 2
+        },
+        {
+          "year": 2012,
+          "vehicles": 6697,
+          "commercialNames": 3
+        },
+        {
+          "year": 2013,
+          "vehicles": 1055,
+          "commercialNames": 2
+        },
+        {
+          "year": 2014,
+          "vehicles": 164,
+          "commercialNames": 2
+        },
+        {
+          "year": 2015,
+          "vehicles": 43,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "CITROEN",
+      "model": "C1 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 2005,
+          "vehicles": 313,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 2388,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 2798,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 3469,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 3867,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 4022,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 2925,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 1690,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 737,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 720,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 530,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 216,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 106,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 124,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 61,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 35,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "CITROEN",
+      "model": "SAXO 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 1997,
+          "vehicles": 26,
+          "commercialNames": 1
+        },
+        {
+          "year": 1998,
+          "vehicles": 54,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 179,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 280,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 319,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 234,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 167,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "FIAT",
+      "model": "PUNTO 3-DOOR",
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "years": [
+        {
+          "year": 1998,
+          "vehicles": 66,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 84,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 170,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 189,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 336,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 492,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 738,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 954,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 1741,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 1640,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 1665,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 1305,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 987,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 1002,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 477,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 157,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 229,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 94,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "FIAT",
+      "model": "STILO 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 2002,
+          "vehicles": 93,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 100,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 93,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 83,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 91,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 73,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "FORD",
+      "model": "FIESTA 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 1998,
+          "vehicles": 133,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 198,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 295,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 517,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 563,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 1667,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 1867,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 2146,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 2267,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 1994,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 1638,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 5981,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 4445,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 3998,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 2109,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 2080,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 1591,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 1441,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 1156,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 755,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 469,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 164,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 60,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 1999,
+          "vehicles": 105,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 117,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 221,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 194,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 208,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 350,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 356,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 471,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 249,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 318,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 164,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 81,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V 3-DOOR",
+      "inrichting": "stationwagen",
+      "doors": 2,
+      "years": [
+        {
+          "year": 1999,
+          "vehicles": 83,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 76,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 35,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 31,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "GETZ 3-DOOR",
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "years": [
+        {
+          "year": 2002,
+          "vehicles": 55,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 770,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 731,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 706,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 533,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 430,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 385,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 47,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "I20 3-DOOR",
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "years": [
+        {
+          "year": 2009,
+          "vehicles": 361,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 311,
+          "commercialNames": 2
+        },
+        {
+          "year": 2011,
+          "vehicles": 248,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 115,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 77,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 31,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO 3-DOOR",
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "years": [
+        {
+          "year": 2011,
+          "vehicles": 1377,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 3016,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 1731,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 813,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 176,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "MAZDA",
+      "model": "2 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 2008,
+          "vehicles": 219,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 477,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 289,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 207,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 62,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 1996,
+          "vehicles": 46,
+          "commercialNames": 1
+        },
+        {
+          "year": 1997,
+          "vehicles": 57,
+          "commercialNames": 1
+        },
+        {
+          "year": 1998,
+          "vehicles": 54,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 71,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 142,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 79,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 111,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 87,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 73,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 48,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 27,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "NISSAN",
+      "model": "MICRA 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 1997,
+          "vehicles": 159,
+          "commercialNames": 1
+        },
+        {
+          "year": 1998,
+          "vehicles": 528,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 663,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 810,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 516,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 775,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 1596,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 1519,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 1803,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 1596,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 572,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 748,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 447,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 273,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "OPEL",
+      "model": "CORSA 3-DOOR",
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "years": [
+        {
+          "year": 1997,
+          "vehicles": 297,
+          "commercialNames": 2
+        },
+        {
+          "year": 1998,
+          "vehicles": 848,
+          "commercialNames": 2
+        },
+        {
+          "year": 1999,
+          "vehicles": 967,
+          "commercialNames": 2
+        },
+        {
+          "year": 2000,
+          "vehicles": 1144,
+          "commercialNames": 3
+        },
+        {
+          "year": 2001,
+          "vehicles": 2084,
+          "commercialNames": 5
+        },
+        {
+          "year": 2002,
+          "vehicles": 2197,
+          "commercialNames": 2
+        },
+        {
+          "year": 2003,
+          "vehicles": 2321,
+          "commercialNames": 3
+        },
+        {
+          "year": 2004,
+          "vehicles": 2147,
+          "commercialNames": 2
+        },
+        {
+          "year": 2005,
+          "vehicles": 2397,
+          "commercialNames": 2
+        },
+        {
+          "year": 2006,
+          "vehicles": 3578,
+          "commercialNames": 3
+        },
+        {
+          "year": 2007,
+          "vehicles": 5022,
+          "commercialNames": 2
+        },
+        {
+          "year": 2008,
+          "vehicles": 4669,
+          "commercialNames": 2
+        },
+        {
+          "year": 2009,
+          "vehicles": 3756,
+          "commercialNames": 2
+        },
+        {
+          "year": 2010,
+          "vehicles": 4745,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 4378,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 3272,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 1572,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 1902,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "OPEL",
+      "model": "ASTRA 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 1998,
+          "vehicles": 219,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 415,
+          "commercialNames": 2
+        },
+        {
+          "year": 2000,
+          "vehicles": 510,
+          "commercialNames": 2
+        },
+        {
+          "year": 2001,
+          "vehicles": 264,
+          "commercialNames": 2
+        },
+        {
+          "year": 2002,
+          "vehicles": 293,
+          "commercialNames": 2
+        },
+        {
+          "year": 2003,
+          "vehicles": 295,
+          "commercialNames": 2
+        },
+        {
+          "year": 2004,
+          "vehicles": 126,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "PEUGEOT",
+      "model": "106 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 1998,
+          "vehicles": 128,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 229,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 352,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 502,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 666,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 554,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "PEUGEOT",
+      "model": "107 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 2005,
+          "vehicles": 372,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 2810,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 2855,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 3018,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 3596,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 4061,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 3760,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 2307,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 1117,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 230,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "PEUGEOT",
+      "model": "205 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 1997,
+          "vehicles": 50,
+          "commercialNames": 1
+        },
+        {
+          "year": 1998,
+          "vehicles": 354,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "PEUGEOT",
+      "model": "206 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 1998,
+          "vehicles": 35,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 511,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 1090,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 1425,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 1733,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 2120,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 2201,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 1585,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 1004,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 855,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 751,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 802,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "PEUGEOT",
+      "model": "207 3-DOOR",
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "years": [
+        {
+          "year": 2006,
+          "vehicles": 1542,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 1909,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 1358,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 1013,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 611,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 322,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 66,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "PEUGEOT",
+      "model": "208 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 2012,
+          "vehicles": 1260,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 1345,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 790,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 336,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 269,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 144,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 50,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "PEUGEOT",
+      "model": "306 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 1997,
+          "vehicles": 42,
+          "commercialNames": 1
+        },
+        {
+          "year": 1998,
+          "vehicles": 75,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 77,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 91,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 23,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "PEUGEOT",
+      "model": "307 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 2001,
+          "vehicles": 58,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 228,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 150,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 119,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 70,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 78,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 60,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "PEUGEOT",
+      "model": "308 3-DOOR",
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "years": [
+        {
+          "year": 2008,
+          "vehicles": 46,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 15,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 14,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 1998,
+          "vehicles": 117,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 261,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 429,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 558,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 995,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 824,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 875,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 885,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 1986,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 1977,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 1435,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 1281,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 1062,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 806,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 388,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "RENAULT",
+      "model": "MEGANE 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 2003,
+          "vehicles": 100,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 97,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 84,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 83,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 60,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 48,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "SEAT",
+      "model": "IBIZA 3-DOOR",
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "years": [
+        {
+          "year": 1997,
+          "vehicles": 74,
+          "commercialNames": 1
+        },
+        {
+          "year": 1998,
+          "vehicles": 86,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 105,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 177,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 183,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 444,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 600,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 786,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 801,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 1171,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 1168,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 1415,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "SEAT",
+      "model": "MII 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 2012,
+          "vehicles": 585,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 259,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 152,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 57,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "SKODA",
+      "model": "CITIGO 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 2012,
+          "vehicles": 319,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 227,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 125,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 49,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "SUZUKI",
+      "model": "SWIFT 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 1997,
+          "vehicles": 122,
+          "commercialNames": 1
+        },
+        {
+          "year": 1998,
+          "vehicles": 140,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 131,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 109,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 167,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 378,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 1231,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 1683,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 2867,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 2368,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 1745,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 1107,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 1509,
+          "commercialNames": 2
+        },
+        {
+          "year": 2012,
+          "vehicles": 818,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 537,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 428,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 225,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 58,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "SUZUKI",
+      "model": "GRAND VITARA 3-DOOR",
+      "inrichting": "stationwagen",
+      "doors": 2,
+      "years": [
+        {
+          "year": 2005,
+          "vehicles": 41,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 239,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 211,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 123,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 85,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 29,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 22,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 22,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AURIS 3-DOOR",
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "years": [
+        {
+          "year": 2007,
+          "vehicles": 367,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 295,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 150,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 92,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "TOYOTA",
+      "model": "COROLLA 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 1997,
+          "vehicles": 359,
+          "commercialNames": 1
+        },
+        {
+          "year": 1998,
+          "vehicles": 624,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 717,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 387,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 126,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 663,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 602,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 244,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 309,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 224,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 92,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS 3-DOOR",
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "years": [
+        {
+          "year": 1999,
+          "vehicles": 1555,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 3236,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 2774,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 2791,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 2234,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 2296,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 1867,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 2217,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 1890,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 1646,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 1173,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 976,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 459,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 609,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 236,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 87,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 127,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 114,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 61,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "COLT 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 1996,
+          "vehicles": 59,
+          "commercialNames": 1
+        },
+        {
+          "year": 1997,
+          "vehicles": 64,
+          "commercialNames": 1
+        },
+        {
+          "year": 1998,
+          "vehicles": 103,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 121,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 98,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 52,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 92,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 72,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 59,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 1263,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 1436,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 1398,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 1248,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 677,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 578,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 259,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 116,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 35,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "KALOS 3-DOOR",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 2005,
+          "vehicles": 515,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 387,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 279,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 148,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "CITROEN",
+      "model": "C4 COUPE",
+      "inrichting": "hatchback",
+      "doors": 2,
+      "years": [
+        {
+          "year": 2005,
+          "vehicles": 355,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 225,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 145,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 82,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 83,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 30,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "SEAT",
+      "model": "IBIZA SC",
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "years": [
+        {
+          "year": 2009,
+          "vehicles": 2174,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 1023,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 397,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 361,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 270,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 161,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 630,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 1515,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 55,
+          "commercialNames": 1
         }
       ]
     }
