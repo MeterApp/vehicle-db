@@ -1548,3 +1548,17 @@ test("the Mustang GT, Pinto, Police Interceptor Sedan, S-Presso, Omega, Levin an
   // The BYD "New e2" sold in Uruguay is the Dolphin, not a later e2.
   expect(years("BYD", "e2")).toEqual(run(2019, 2022));
 });
+
+test("the UK three-door Corsa and Astra H, the Astra GTC and the Changan CS15 keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("VAUXHALL", "Corsa 3-Door")).toEqual(run(2007, 2019));
+  expect(years("VAUXHALL", "Astra Sport Hatch")).toEqual(run(2005, 2011));
+  expect(years("VAUXHALL", "Astra GTC")).toEqual(run(2011, 2018));
+  // Changan issued no 2018 model year.
+  expect(years("CHANGAN", "CS15")).toEqual([2016, 2017, 2019, 2020, 2021, 2026]);
+  // The plain names stay the plain cars.
+  for (const model of ["Corsa", "Astra"]) expect(years("VAUXHALL", model), model).toEqual(expect.arrayContaining(run(2005, 2019)));
+});

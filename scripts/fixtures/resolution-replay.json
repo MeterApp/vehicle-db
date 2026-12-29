@@ -56899,5 +56899,99 @@
       "Corolla",
       "Corolla Levin"
     ]
+  },
+  {
+    "query": "2007 VAUXHALL CORSA 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CORSA"
+    ]
+  },
+  {
+    "query": "2019 VAUXHALL CORSA 3-DOOR",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CORSA"
+    ]
+  },
+  {
+    "query": "2005 VAUXHALL ASTRA SPORT HATCH",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASTRA",
+      "ASTRA GTC"
+    ]
+  },
+  {
+    "query": "2011 VAUXHALL ASTRA SPORT HATCH",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASTRA",
+      "ASTRA GTC"
+    ]
+  },
+  {
+    "query": "2011 VAUXHALL ASTRA GTC",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASTRA",
+      "ASTRA SPORT HATCH"
+    ]
+  },
+  {
+    "query": "2018 VAUXHALL ASTRA GTC",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASTRA",
+      "ASTRA SPORT HATCH"
+    ]
+  },
+  {
+    "query": "2016 CHANGAN CS15",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CS35",
+      "CS15 EV"
+    ]
+  },
+  {
+    "query": "2021 CHANGAN CS15",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CS35",
+      "CS15 EV"
+    ]
   }
 ]
