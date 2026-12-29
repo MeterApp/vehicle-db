@@ -15247,6 +15247,97 @@
         "oem:chevrolet-camaro-1989-kit",
         "oem:chevrolet-camaro-1990-kit"
       ]
+    },
+    {
+      "id": "toyota:rav4",
+      "kind": "line",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "RAV4",
+      "names": [],
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026"
+      ]
+    },
+    {
+      "id": "toyota:rav4:sixth",
+      "kind": "generation",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "Sixth generation RAV4",
+      "names": [],
+      "parentId": "toyota:rav4",
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026"
+      ]
+    },
+    {
+      "id": "toyota:rav4:sixth:suv",
+      "kind": "derivative",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "RAV4 SUV",
+      "names": [],
+      "parentId": "toyota:rav4:sixth",
+      "bodyStyle": "suv",
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026"
+      ]
+    },
+    {
+      "id": "toyota:rav4:sixth:suv:gr-sport:na:2026",
+      "kind": "specification",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "RAV4 GR SPORT",
+      "names": [],
+      "parentId": "toyota:rav4:sixth:suv",
+      "years": [
+        2026
+      ],
+      "markets": [
+        "CA",
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "suv",
+      "specification": {
+        "trim": "GR SPORT",
+        "rawText": "RAV4 GR SPORT (plug-in hybrid, AWD)"
+      },
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026",
+        "oem:car-and-driver-rav4-gr-sport-2026"
+      ]
+    },
+    {
+      "id": "toyota:rav4:sixth:suv:gr-sport:na:2026:exterior",
+      "kind": "visual",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "RAV4 GR SPORT",
+      "names": [],
+      "parentId": "toyota:rav4:sixth:suv:gr-sport:na:2026",
+      "years": [
+        2026
+      ],
+      "markets": [
+        "CA",
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "suv",
+      "appearanceRevision": "GR SPORT exterior on the 2026 RAV4: front bumper and grille, black 20-inch wheels, larger rear spoiler",
+      "exteriorDifferences": [
+        "grille",
+        "front_bumper",
+        "wheels",
+        "spoiler"
+      ],
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026",
+        "oem:car-and-driver-rav4-gr-sport-2026"
+      ]
     }
   ],
   "aliases": [
@@ -38470,6 +38561,30 @@
       "evidenceIds": [
         "cohort:4217729568:nexon:2024:IN"
       ]
+    },
+    {
+      "identityId": "toyota:rav4:sixth:suv:gr-sport:na:2026",
+      "year": 2026,
+      "makeId": 448,
+      "modelId": 2217,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026",
+        "oem:car-and-driver-rav4-gr-sport-2026"
+      ]
+    },
+    {
+      "identityId": "toyota:rav4:sixth:suv:gr-sport:na:2026",
+      "year": 2026,
+      "makeId": 448,
+      "modelId": 28070,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026",
+        "oem:car-and-driver-rav4-gr-sport-2026"
+      ]
     }
   ],
   "evidence": [
@@ -42357,6 +42472,20 @@
       "url": "https://www.tatamotors.com/wp-content/uploads/2024/09/PR-tata-motors-boosts-the-nexons-appeal-launches-nexon-icng-and-nexon-ev-45-kwh.pdf",
       "retrievedAt": "2026-12-29",
       "note": "Tata Motors' release of 24 September 2024 adds a CNG Nexon beside the petrol and diesel ones. The compact SUV; not the electric Nexon.ev. Calendar year of sale, not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."
+    },
+    {
+      "id": "oem:toyota-ca-rav4-gr-sport-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.toyota.ca/en/releases/2025/three---two---one--toyota-debuts-amazing-all-new-rav4.html",
+      "retrievedAt": "2026-12-29",
+      "note": "Toyota Canada, May 2025: the 2026 RAV4, sixth generation, adds North America's first RAV4 GR SPORT, sold only as a plug-in hybrid with AWD, with an exterior style of its own beside the SE and XSE."
+    },
+    {
+      "id": "oem:car-and-driver-rav4-gr-sport-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.aol.com/2026-toyota-rav4-gr-sport-010000910.html",
+      "retrievedAt": "2026-12-29",
+      "note": "Car and Driver, republished by AOL, 21 May 2025, on the US 2026 RAV4 GR Sport: a front bumper of its own with a large grille and side vents, a chin spoiler, black 20-inch wheels and a larger rear wing on the roof. Black roof only as a paint choice (option, not recorded)."
     }
   ],
   "homologation": [],

@@ -264,4 +264,17 @@ describe("appearance packages in any market", () => {
     }
     for (const year of [1984, 1991]) expect(getAppearancePackages({ makeId: 467, modelId: camaro(year), year, market: "US" })).toEqual([]);
   });
+
+  test("offers the RAV4 GR SPORT on the 2026 RAV4 in Canada and the US, never as a row of its own", () => {
+    const rav4 = (year: number) => getModels({ year, makeId: 448 }).find(m => m.modelName === "RAV4" && m.vehicleTypeId === 7)!.modelId;
+    for (const market of ["CA", "US"]) {
+      const [pkg, ...rest] = getAppearancePackages({ makeId: 448, modelId: rav4(2026), year: 2026, market });
+      expect(rest).toEqual([]);
+      expect(pkg.slug).toBe("gr-sport");
+      expect(pkg.exteriorDifferences).toEqual(["grille", "front_bumper", "wheels", "spoiler"]);
+    }
+    expect(getAppearancePackages({ makeId: 448, modelId: rav4(2025), year: 2025, market: "US" })).toEqual([]);
+    expect(getAppearancePackages({ makeId: 448, modelId: rav4(2026), year: 2026, market: "AU" })).toEqual([]);
+    expect(getModels({ year: 2026, makeId: 448 }).filter(m => /RAV4.*GR.?SPORT/i.test(m.modelName))).toEqual([]);
+  });
 });

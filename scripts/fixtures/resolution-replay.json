@@ -2578,7 +2578,7 @@
       "market": "AU",
       "yearBasis": "catalog-year"
     },
-    "expectedStatus": "YEAR_UNVERIFIED",
+    "expectedStatus": "MATCHED",
     "forbiddenModelNames": [
       "HILUX",
       "HiLux Extra Cab",
@@ -57215,6 +57215,944 @@
       "e3",
       "e6",
       "Dolphin"
+    ]
+  },
+  {
+    "query": "1986 Acura Legend",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Legend Coupe"
+    ]
+  },
+  {
+    "query": "1989 Acura Legend",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Legend Coupe"
+    ]
+  },
+  {
+    "query": "1987 Acura Legend Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Legend"
+    ]
+  },
+  {
+    "query": "1990 Acura Legend Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Legend"
+    ]
+  },
+  {
+    "query": "1993 Acura Legend Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Legend"
+    ]
+  },
+  {
+    "query": "1995 Acura Legend Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Legend"
+    ]
+  },
+  {
+    "query": "1986 Acura Integra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Integra Type S",
+      "Integra A-Spec"
+    ]
+  },
+  {
+    "query": "1989 Acura Integra",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Integra Type S",
+      "Integra A-Spec"
+    ]
+  },
+  {
+    "query": "2002 Jaguar Super V8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJ",
+      "XJ8",
+      "XJR",
+      "DAIMLER SUPER V8"
+    ]
+  },
+  {
+    "query": "2005 Jaguar Super V8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJ",
+      "XJ8",
+      "XJR",
+      "DAIMLER SUPER V8"
+    ]
+  },
+  {
+    "query": "2009 Jaguar Super V8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJ",
+      "XJ8",
+      "XJR",
+      "DAIMLER SUPER V8"
+    ]
+  },
+  {
+    "query": "2004 Jaguar Super V8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "XJ",
+      "XJ8",
+      "XJR"
+    ]
+  },
+  {
+    "query": "1984 Honda Civic CRX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CIVIC",
+      "CRX",
+      "CIVIC COUPE CRX"
+    ]
+  },
+  {
+    "query": "1987 Honda Civic CRX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CIVIC",
+      "CRX",
+      "CIVIC COUPE CRX"
+    ]
+  },
+  {
+    "query": "1989 Honda Civic CRX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CIVIC",
+      "CRX",
+      "CIVIC COUPE CRX"
+    ]
+  },
+  {
+    "query": "1977 Honda Accord",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ACCORD SEDAN",
+      "Accord Coupe"
+    ]
+  },
+  {
+    "query": "1984 Honda Accord",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ACCORD SEDAN",
+      "Accord Coupe"
+    ]
+  },
+  {
+    "query": "1989 Honda Accord",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ACCORD SEDAN",
+      "Accord Coupe"
+    ]
+  },
+  {
+    "query": "1984 Honda Accord Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Accord",
+      "Accord Coupe"
+    ]
+  },
+  {
+    "query": "1989 Honda Accord Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Accord",
+      "Accord Coupe"
+    ]
+  },
+  {
+    "query": "2015 Land Rover Range Rover Sport SVR",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Range Rover Sport",
+      "Range Rover"
+    ]
+  },
+  {
+    "query": "2018 Land Rover Range Rover Sport SVR",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Range Rover Sport",
+      "Range Rover"
+    ]
+  },
+  {
+    "query": "2021 Land Rover Range Rover Sport SVR",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Range Rover Sport",
+      "Range Rover"
+    ]
+  },
+  {
+    "query": "1985 Land Rover Defender 90",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DEFENDER",
+      "Defender 110",
+      "Defender 130"
+    ]
+  },
+  {
+    "query": "2003 Land Rover Defender 90",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DEFENDER",
+      "Defender 110",
+      "Defender 130"
+    ]
+  },
+  {
+    "query": "2016 Land Rover Defender 90",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DEFENDER",
+      "Defender 110",
+      "Defender 130"
+    ]
+  },
+  {
+    "query": "2021 Land Rover Defender 90",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DEFENDER",
+      "Defender 110",
+      "Defender 130"
+    ]
+  },
+  {
+    "query": "1985 Land Rover Defender 110",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DEFENDER",
+      "Defender 90",
+      "Defender 130"
+    ]
+  },
+  {
+    "query": "2003 Land Rover Defender 110",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DEFENDER",
+      "Defender 90",
+      "Defender 130"
+    ]
+  },
+  {
+    "query": "2016 Land Rover Defender 110",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DEFENDER",
+      "Defender 90",
+      "Defender 130"
+    ]
+  },
+  {
+    "query": "2020 Land Rover Defender 110",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DEFENDER",
+      "Defender 90",
+      "Defender 130"
+    ]
+  },
+  {
+    "query": "2018 Land Rover Defender 110",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "DEFENDER",
+      "Defender 90"
+    ]
+  },
+  {
+    "query": "2005 Toyota HiLux Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HiLux Double Cab Chassis",
+      "HiLux Extra Cab Chassis",
+      "HILUX",
+      "HiLux Single Cab",
+      "HiLux Extra Cab",
+      "HiLux Extra Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2015 Toyota HiLux Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HiLux Double Cab Chassis",
+      "HiLux Extra Cab Chassis",
+      "HILUX",
+      "HiLux Single Cab",
+      "HiLux Extra Cab",
+      "HiLux Extra Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2026 Toyota HiLux Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HiLux Double Cab Chassis",
+      "HiLux Extra Cab Chassis",
+      "HILUX",
+      "HiLux Single Cab",
+      "HiLux Extra Cab",
+      "HiLux Extra Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2014 Toyota HiLux Double Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HiLux Single Cab Chassis",
+      "HiLux Extra Cab Chassis",
+      "HILUX",
+      "HiLux Single Cab",
+      "HiLux Extra Cab",
+      "HiLux Extra Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2020 Toyota HiLux Double Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HiLux Single Cab Chassis",
+      "HiLux Extra Cab Chassis",
+      "HILUX",
+      "HiLux Single Cab",
+      "HiLux Extra Cab",
+      "HiLux Extra Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2026 Toyota HiLux Double Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HiLux Single Cab Chassis",
+      "HiLux Extra Cab Chassis",
+      "HILUX",
+      "HiLux Single Cab",
+      "HiLux Extra Cab",
+      "HiLux Extra Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2014 Toyota HiLux Extra Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HiLux Single Cab Chassis",
+      "HiLux Double Cab Chassis",
+      "HILUX",
+      "HiLux Single Cab",
+      "HiLux Extra Cab",
+      "HiLux Extra Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2020 Toyota HiLux Extra Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HiLux Single Cab Chassis",
+      "HiLux Double Cab Chassis",
+      "HILUX",
+      "HiLux Single Cab",
+      "HiLux Extra Cab",
+      "HiLux Extra Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2026 Toyota HiLux Extra Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "HiLux Single Cab Chassis",
+      "HiLux Double Cab Chassis",
+      "HILUX",
+      "HiLux Single Cab",
+      "HiLux Extra Cab",
+      "HiLux Extra Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2016 Toyota HiLux Extra Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "HiLux Single Cab Chassis",
+      "HiLux Double Cab Chassis",
+      "HILUX",
+      "HiLux Single Cab",
+      "HiLux Extra Cab",
+      "HiLux Extra Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2007 Toyota LandCruiser 79 Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LandCruiser 79 Double Cab Chassis",
+      "LandCruiser 70"
+    ]
+  },
+  {
+    "query": "2016 Toyota LandCruiser 79 Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LandCruiser 79 Double Cab Chassis",
+      "LandCruiser 70"
+    ]
+  },
+  {
+    "query": "2026 Toyota LandCruiser 79 Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LandCruiser 79 Double Cab Chassis",
+      "LandCruiser 70"
+    ]
+  },
+  {
+    "query": "2012 Toyota LandCruiser 79 Double Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LandCruiser 79 Single Cab Chassis",
+      "LandCruiser 70"
+    ]
+  },
+  {
+    "query": "2019 Toyota LandCruiser 79 Double Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LandCruiser 79 Single Cab Chassis",
+      "LandCruiser 70"
+    ]
+  },
+  {
+    "query": "2026 Toyota LandCruiser 79 Double Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LandCruiser 79 Single Cab Chassis",
+      "LandCruiser 70"
+    ]
+  },
+  {
+    "query": "2011 Toyota LandCruiser 79 Double Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "YEAR_UNVERIFIED",
+    "forbiddenModelNames": [
+      "LandCruiser 79 Single Cab Chassis",
+      "LandCruiser 70"
+    ]
+  },
+  {
+    "query": "2006 Mazda BT-50 Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BT-50 Dual Cab Chassis",
+      "BT-50 Freestyle Cab Chassis",
+      "BT-50",
+      "BT-50 Freestyle Cab"
+    ]
+  },
+  {
+    "query": "2019 Mazda BT-50 Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BT-50 Dual Cab Chassis",
+      "BT-50 Freestyle Cab Chassis",
+      "BT-50",
+      "BT-50 Freestyle Cab"
+    ]
+  },
+  {
+    "query": "2026 Mazda BT-50 Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BT-50 Dual Cab Chassis",
+      "BT-50 Freestyle Cab Chassis",
+      "BT-50",
+      "BT-50 Freestyle Cab"
+    ]
+  },
+  {
+    "query": "2016 Mazda BT-50 Dual Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BT-50 Single Cab Chassis",
+      "BT-50 Freestyle Cab Chassis",
+      "BT-50",
+      "BT-50 Freestyle Cab"
+    ]
+  },
+  {
+    "query": "2020 Mazda BT-50 Dual Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BT-50 Single Cab Chassis",
+      "BT-50 Freestyle Cab Chassis",
+      "BT-50",
+      "BT-50 Freestyle Cab"
+    ]
+  },
+  {
+    "query": "2026 Mazda BT-50 Dual Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BT-50 Single Cab Chassis",
+      "BT-50 Freestyle Cab Chassis",
+      "BT-50",
+      "BT-50 Freestyle Cab"
+    ]
+  },
+  {
+    "query": "2016 Mazda BT-50 Freestyle Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BT-50 Single Cab Chassis",
+      "BT-50 Dual Cab Chassis",
+      "BT-50",
+      "BT-50 Freestyle Cab"
+    ]
+  },
+  {
+    "query": "2020 Mazda BT-50 Freestyle Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BT-50 Single Cab Chassis",
+      "BT-50 Dual Cab Chassis",
+      "BT-50",
+      "BT-50 Freestyle Cab"
+    ]
+  },
+  {
+    "query": "2026 Mazda BT-50 Freestyle Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BT-50 Single Cab Chassis",
+      "BT-50 Dual Cab Chassis",
+      "BT-50",
+      "BT-50 Freestyle Cab"
+    ]
+  },
+  {
+    "query": "2010 Mitsubishi Triton Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Triton Club Cab Chassis",
+      "Triton Double Cab Chassis",
+      "TRITON"
+    ]
+  },
+  {
+    "query": "2019 Mitsubishi Triton Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Triton Club Cab Chassis",
+      "Triton Double Cab Chassis",
+      "TRITON"
+    ]
+  },
+  {
+    "query": "2026 Mitsubishi Triton Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Triton Club Cab Chassis",
+      "Triton Double Cab Chassis",
+      "TRITON"
+    ]
+  },
+  {
+    "query": "2016 Mitsubishi Triton Club Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Triton Single Cab Chassis",
+      "Triton Double Cab Chassis",
+      "TRITON"
+    ]
+  },
+  {
+    "query": "2024 Mitsubishi Triton Club Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Triton Single Cab Chassis",
+      "Triton Double Cab Chassis",
+      "TRITON"
+    ]
+  },
+  {
+    "query": "2026 Mitsubishi Triton Club Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Triton Single Cab Chassis",
+      "Triton Double Cab Chassis",
+      "TRITON"
+    ]
+  },
+  {
+    "query": "2016 Mitsubishi Triton Double Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Triton Single Cab Chassis",
+      "Triton Club Cab Chassis",
+      "TRITON"
+    ]
+  },
+  {
+    "query": "2024 Mitsubishi Triton Double Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Triton Single Cab Chassis",
+      "Triton Club Cab Chassis",
+      "TRITON"
+    ]
+  },
+  {
+    "query": "2026 Mitsubishi Triton Double Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Triton Single Cab Chassis",
+      "Triton Club Cab Chassis",
+      "TRITON"
     ]
   }
 ]
