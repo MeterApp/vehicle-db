@@ -54170,5 +54170,286 @@
       "Camaro",
       "Camaro SS"
     ]
+  },
+  {
+    "query": "2000 CHEVROLET SILVERADO 1500 EXTENDED CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SILVERADO",
+      "SILVERADO 1500"
+    ]
+  },
+  {
+    "query": "2013 CHEVROLET SILVERADO 1500 EXTENDED CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SILVERADO",
+      "SILVERADO 1500",
+      "SILVERADO 1500 Crew Cab"
+    ]
+  },
+  {
+    "query": "2014 CHEVROLET SILVERADO 1500 DOUBLE CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SILVERADO",
+      "SILVERADO 1500",
+      "SILVERADO 1500 Extended Cab"
+    ]
+  },
+  {
+    "query": "2027 CHEVROLET SILVERADO 1500 DOUBLE CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SILVERADO",
+      "SILVERADO 1500",
+      "SILVERADO 1500 Crew Cab"
+    ]
+  },
+  {
+    "query": "2004 CHEVROLET SILVERADO 1500 REGULAR CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SILVERADO",
+      "SILVERADO 1500"
+    ]
+  },
+  {
+    "query": "2024 CHEVROLET SILVERADO 1500 CREW CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SILVERADO",
+      "SILVERADO 1500",
+      "SILVERADO CREW CAB"
+    ]
+  },
+  {
+    "query": "2000 GMC SIERRA 1500 EXTENDED CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "SIERRA 1500"
+    ]
+  },
+  {
+    "query": "2013 GMC SIERRA 1500 EXTENDED CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "SIERRA 1500",
+      "SIERRA 1500 Crew Cab"
+    ]
+  },
+  {
+    "query": "2014 GMC SIERRA 1500 DOUBLE CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "SIERRA 1500",
+      "SIERRA 1500 Extended Cab"
+    ]
+  },
+  {
+    "query": "2027 GMC SIERRA 1500 DOUBLE CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "SIERRA 1500",
+      "SIERRA 1500 Crew Cab"
+    ]
+  },
+  {
+    "query": "2004 GMC SIERRA 1500 REGULAR CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "SIERRA 1500"
+    ]
+  },
+  {
+    "query": "2024 GMC SIERRA 1500 CREW CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SIERRA",
+      "SIERRA 1500",
+      "SIERRA CREW CAB"
+    ]
+  },
+  {
+    "query": "2006 DODGE RAM 1500 QUAD CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RAM",
+      "RAM 1500",
+      "Ram 1500 Regular Cab"
+    ]
+  },
+  {
+    "query": "2010 DODGE RAM 1500 CREW CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RAM",
+      "RAM 1500",
+      "Ram 1500 Quad Cab"
+    ]
+  },
+  {
+    "query": "2002 DODGE RAM 1500 REGULAR CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RAM",
+      "RAM 1500"
+    ]
+  },
+  {
+    "query": "2008 FORD RANGER SUPER CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RANGER"
+    ]
+  },
+  {
+    "query": "2016 FORD RANGER SUPER CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RANGER"
+    ]
+  },
+  {
+    "query": "2021 FORD RANGER SUPER CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RANGER",
+      "Ranger Super Cab Chassis"
+    ]
+  },
+  {
+    "query": "2011 ISUZU D-MAX SPACE CAB CHASSIS",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "D-MAX"
+    ]
+  },
+  {
+    "query": "2011 MAZDA BT-50 FREESTYLE CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BT-50"
+    ]
+  },
+  {
+    "query": "2026 MAZDA BT-50 FREESTYLE CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BT-50"
+    ]
+  },
+  {
+    "query": "2008 FORD RANGER REGULAR CAB",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RANGER",
+      "Ranger Super Cab"
+    ]
+  },
+  {
+    "query": "2024 FORD RANGER SUPERCREW",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RANGER",
+      "Ranger Super Cab"
+    ]
   }
 ]

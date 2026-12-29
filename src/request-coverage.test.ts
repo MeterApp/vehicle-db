@@ -1418,3 +1418,31 @@ test("Chevrolet's classics, full-size Blazers and heaviest Low Cab Forwards, Aud
   expect(years("CATERHAM", "Seven Supersport")).toEqual(run(2011, 2013));
   expect(years("HONDA", "Africa Twin")).toEqual([...run(1988, 2000), ...run(2016, 2019)]);
 });
+
+test("pickup cabs dated by NHTSA's safety ratings and the makers' own pages are rows of their own, and the plain name stays the plain truck", () => {
+  const model = (query: string) => searchVehicles(query, { fuzzy: false }).find(r => r.kind === "model")?.modelName.toUpperCase();
+  const range = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  const byYear = new Map<number, Set<string>>();
+  const carried = (year: number) => {
+    if (!byYear.has(year)) byYear.set(year, new Set(getModels({ year }).map(m => `${m.makeName} ${m.modelName}`.toUpperCase())));
+    return byYear.get(year)!;
+  };
+  for (const [name, cab, years] of [
+    ["Chevrolet Silverado 1500", "Extended Cab", range(2000, 2013)], ["Chevrolet Silverado 1500", "Double Cab", range(2014, 2027)],
+    ["Chevrolet Silverado 1500", "Regular Cab", range(2004, 2027)], ["Chevrolet Silverado 1500", "Crew Cab", range(2004, 2027)],
+    ["GMC Sierra 1500", "Extended Cab", range(2000, 2013)], ["GMC Sierra 1500", "Double Cab", range(2014, 2027)],
+    ["GMC Sierra 1500", "Regular Cab", range(2004, 2027)], ["GMC Sierra 1500", "Crew Cab", range(2004, 2027)],
+    ["Dodge Ram 1500", "Quad Cab", range(2002, 2010)], ["Dodge Ram 1500", "Regular Cab", range(2002, 2010)], ["Dodge Ram 1500", "Crew Cab", [2009, 2010]],
+    ["Ford Ranger", "Super Cab", range(2000, 2023)], ["Ford Ranger", "Regular Cab", range(2001, 2011)], ["Ford Ranger", "SuperCrew", range(2019, 2027)],
+    ["Mazda BT-50", "Freestyle Cab", range(2011, 2026)],
+    ["Isuzu D-MAX", "Space Cab Chassis", range(2010, 2026)],
+  ] as const) {
+    const [, ...nameplate] = name.split(" ");
+    const row = `${nameplate.join(" ")} ${cab}`.toUpperCase();
+    for (const year of years) expect(carried(year).has(`${name} ${cab}`.toUpperCase()), `${year} ${name} ${cab}`).toBe(true);
+    for (const year of [years[0], years.at(-1)]) expect(model(`${year} ${name} ${cab}`), `${year} ${name} ${cab}`).toBe(row);
+  }
+  for (const [query, plain] of [["2024 Chevrolet Silverado", "SILVERADO"], ["2024 GMC Sierra", "SIERRA"], ["2006 Dodge Ram 1500", "RAM 1500"], ["2016 Ford Ranger", "RANGER"]]) expect(model(query), query).toBe(plain);
+  // General Motors renamed its extended cab for 2014.
+  for (const query of ["2014 Chevrolet Silverado 1500 Extended Cab", "2013 GMC Sierra 1500 Double Cab"]) expect(model(query), query).toBeUndefined();
+});

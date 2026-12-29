@@ -385,6 +385,16 @@
       ],
       "reason": "Chevrolet sold no 1983 Corvette: GM's Vehicle Information Kits run from 1953 to 1982 and go on with 1984, and none exists for 1983.",
       "url": "https://www.gm.com/heritage/archive/vehicle-information-kits"
+    },
+    {
+      "make": "DODGE",
+      "model": "Ram 1500 Quad Cab",
+      "years": [
+        2011,
+        2012
+      ],
+      "reason": "The Ram pickup became its own make from the 2011 model year: NHTSA files the 2011 1500 Quad Cab under RAM and no Ram pickup under Dodge. The 2013 Dodge row is a Dutch registration under the old make name.",
+      "url": "https://api.nhtsa.gov/SafetyRatings/modelyear/2011/make/RAM"
     }
   ]
 }
