@@ -471,7 +471,7 @@
     "options": {
       "market": "GB"
     },
-    "expectedStatus": "YEAR_UNVERIFIED",
+    "expectedStatus": "SCOPE_UNVERIFIED",
     "forbiddenModelNames": [
       "6",
       "Mazda6"
@@ -910,7 +910,7 @@
     "options": {
       "market": "GB"
     },
-    "expectedStatus": "YEAR_UNVERIFIED",
+    "expectedStatus": "SCOPE_UNVERIFIED",
     "forbiddenModelNames": [
       "PRIMERA"
     ]
@@ -50985,6 +50985,247 @@
       "AVENSIS",
       "Avensis",
       "AVENSIS VERSO"
+    ]
+  },
+  {
+    "query": "1998 Toyota Corolla Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COROLLA",
+      "Corolla",
+      "COROLLA VERSO",
+      "Corolla Verso"
+    ]
+  },
+  {
+    "query": "2002 Toyota Corolla Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COROLLA",
+      "Corolla",
+      "COROLLA VERSO",
+      "Corolla Verso"
+    ]
+  },
+  {
+    "query": "2005 Toyota Corolla Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COROLLA",
+      "Corolla",
+      "COROLLA VERSO",
+      "Corolla Verso"
+    ]
+  },
+  {
+    "query": "2007 Toyota Corolla Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COROLLA",
+      "Corolla",
+      "COROLLA VERSO",
+      "Corolla Verso"
+    ]
+  },
+  {
+    "query": "2002 Mazda 6 Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6",
+      "6 Sport Wagon"
+    ]
+  },
+  {
+    "query": "2008 Mazda 6 Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6",
+      "6 Sport Wagon"
+    ]
+  },
+  {
+    "query": "2011 Mazda 6 Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6",
+      "6 Sport Wagon"
+    ]
+  },
+  {
+    "query": "2023 Mazda 6 Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6"
+    ]
+  },
+  {
+    "query": "2001 Citroen C5 Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C5",
+      "C5 Tourer"
+    ]
+  },
+  {
+    "query": "2004 Citroen C5 Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C5",
+      "C5 Tourer"
+    ]
+  },
+  {
+    "query": "2007 Citroen C5 Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C5",
+      "C5 Tourer"
+    ]
+  },
+  {
+    "query": "1998 Nissan Primera Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PRIMERA",
+      "Primera"
+    ]
+  },
+  {
+    "query": "2002 Nissan Primera Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PRIMERA",
+      "Primera"
+    ]
+  },
+  {
+    "query": "2006 Nissan Primera Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PRIMERA",
+      "Primera"
+    ]
+  },
+  {
+    "query": "1999 Volkswagen Polo Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "POLO",
+      "Polo"
+    ]
+  },
+  {
+    "query": "1999 Mitsubishi Galant Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GALANT",
+      "Galant"
+    ]
+  },
+  {
+    "query": "2003 Subaru Legacy Touring Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LEGACY",
+      "Legacy",
+      "OUTBACK",
+      "Outback"
+    ]
+  },
+  {
+    "query": "2008 Subaru Legacy Touring Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LEGACY",
+      "Legacy",
+      "OUTBACK",
+      "Outback"
+    ]
+  },
+  {
+    "query": "2014 Subaru Legacy Touring Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LEGACY",
+      "Legacy",
+      "OUTBACK",
+      "Outback"
     ]
   }
 ]
