@@ -56993,5 +56993,108 @@
       "CS35",
       "CS15 EV"
     ]
+  },
+  {
+    "query": "2007 VAUXHALL ASTRA ESTATE",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASTRA",
+      "ASTRA SPORTS TOURER"
+    ]
+  },
+  {
+    "query": "2010 VAUXHALL ASTRA ESTATE",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASTRA",
+      "ASTRA SPORTS TOURER"
+    ]
+  },
+  {
+    "query": "2007 VAUXHALL VECTRA ESTATE",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VECTRA"
+    ]
+  },
+  {
+    "query": "2008 VAUXHALL VECTRA ESTATE",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VECTRA"
+    ]
+  },
+  {
+    "query": "2011 VAUXHALL ASTRA SPORTS TOURER",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASTRA",
+      "ASTRA ESTATE"
+    ]
+  },
+  {
+    "query": "2026 VAUXHALL ASTRA SPORTS TOURER",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASTRA",
+      "ASTRA ESTATE"
+    ]
+  },
+  {
+    "query": "2009 VAUXHALL INSIGNIA SPORTS TOURER",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "INSIGNIA"
+    ]
+  },
+  {
+    "query": "2018 VAUXHALL INSIGNIA SPORTS TOURER",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "INSIGNIA"
+    ]
+  },
+  {
+    "query": "2026 VAUXHALL ASTRA",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ASTRA SPORTS TOURER"
+    ]
   }
 ]
