@@ -1562,3 +1562,13 @@ test("the UK three-door Corsa and Astra H, the Astra GTC and the Changan CS15 ke
   // The plain names stay the plain cars.
   for (const model of ["Corsa", "Astra"]) expect(years("VAUXHALL", model), model).toEqual(expect.arrayContaining(run(2005, 2019)));
 });
+
+test("the Vauxhall estates keep to the years of Vauxhall's price guides", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (model: string) => [...new Set(rows.filter(r => r.make === "VAUXHALL" && r.model === model).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("ASTRA ESTATE")).toEqual(run(2007, 2010));
+  expect(years("ASTRA SPORTS TOURER")).toEqual(run(2011, 2026));
+  expect(years("VECTRA ESTATE")).toEqual([2007, 2008]);
+  expect(years("INSIGNIA SPORTS TOURER")).toEqual(run(2009, 2018));
+});
