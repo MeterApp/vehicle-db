@@ -1756,3 +1756,22 @@ test("1980s Chryslers, early Saabs, Holden Commodores and Barinas, Mach 1, Zodia
   expect(years("HOLDEN", "Barina 5-Door")).toEqual(run(2001, 2011));
   expect(years("HOLDEN", "Barina 3-Door")).toEqual(run(2001, 2011));
 });
+
+test("C-Class coupes, Chairmans, first Alcyone, 300C Touring, Ka Sedan and Excel keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("MERCEDES-BENZ", "C300 Coupe")).toEqual(run(2017, 2023));
+  expect(years("MERCEDES-BENZ", "C300 4matic Coupe")).toEqual(run(2017, 2023));
+  expect(years("MERCEDES-BENZ", "AMG C43 4matic Coupe")).toEqual(run(2017, 2023));
+  // The first Chairman became the Chairman H when the larger Chairman W arrived in 2008.
+  expect(years("SSANGYONG", "Chairman")).toEqual(run(1997, 2007));
+  expect(years("SSANGYONG", "Chairman H")).toEqual(run(2008, 2014));
+  expect(years("SSANGYONG", "Chairman W")).toEqual(run(2008, 2017));
+  expect(years("SUBARU", "Alcyone")).toEqual(run(1985, 1996));
+  expect(years("CHRYSLER", "300C Touring")).toEqual(run(2004, 2011));
+  expect(years("FORD", "Ka Sedan")).toEqual(run(2014, 2021));
+  expect(years("HYUNDAI", "Excel").filter(y => y <= 1994)).toEqual(run(1986, 1994));
+  expect(years("HYUNDAI", "Excel Sedan")).toEqual(run(1988, 1990));
+});
