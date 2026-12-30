@@ -1922,3 +1922,35 @@ test("estates run through every year the Dutch register dates, and stop where th
   expect(years("SAAB", "9-3 SportCombi")).toEqual(run(2005, 2012));
   expect(years("VOLVO", "740 Estate")).toEqual(run(1985, 1992));
 });
+
+test("1980s Plymouths, US and Canadian Volkswagens, Blazer doors and Classic trucks keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("PLYMOUTH", "Reliant")).toEqual(run(1981, 1989));
+  // The last Reliant was sold as a sedan only.
+  expect(years("PLYMOUTH", "Reliant Wagon")).toEqual(run(1981, 1988));
+  // The larger Gran Fury before 1982 is another car.
+  expect(years("PLYMOUTH", "Gran Fury")).toEqual(run(1982, 1989));
+  expect(years("PLYMOUTH", "Caravelle")).toEqual(run(1985, 1988));
+  // The Colt Vista of 1992 is another car.
+  expect(years("PLYMOUTH", "Colt Vista")).toEqual(run(1984, 1991));
+  expect(years("PLYMOUTH", "Turismo")).toEqual(run(1983, 1987));
+  expect(years("PLYMOUTH", "Horizon")).toEqual(run(1984, 1990));
+  expect(years("PLYMOUTH", "Sundance")).toEqual(run(1987, 1994));
+  expect(years("PLYMOUTH", "Acclaim")).toEqual(run(1989, 1995));
+  expect(years("PLYMOUTH", "Colt")).toEqual(run(1984, 1995));
+  expect(years("VOLKSWAGEN", "CC")).toEqual([...run(2009, 2018), 2026]);
+  expect(years("VOLKSWAGEN", "Fox")).toEqual([...run(1987, 1993), ...run(2003, 2021)]);
+  expect(years("VOLKSWAGEN", "Fox Wagon")).toEqual(run(1987, 1990));
+  expect(years("VOLKSWAGEN", "Jetta SportWagen")).toEqual(run(2008, 2014));
+  expect(years("VOLKSWAGEN", "Golf Wagon")).toEqual(run(2010, 2014));
+  expect(years("CHEVROLET", "Blazer 2-Door")).toEqual(run(1995, 2005));
+  expect(years("CHEVROLET", "Blazer 4-Door")).toEqual(run(1995, 2005));
+  expect(years("CHEVROLET", "Silverado Classic 1500")).toEqual([2007]);
+  expect(years("GMC", "Sierra Classic 1500")).toEqual([2007]);
+  expect(years("CHEVROLET", "Silverado EV")).toEqual(run(2024, 2027));
+  expect(years("MITSUBISHI", "Delica Mini")).toEqual(run(2023, 2026));
+  expect(years("NISSAN", "Crew")).toEqual(run(1993, 2009));
+});
