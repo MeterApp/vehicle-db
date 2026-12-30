@@ -4345,6 +4345,78 @@
       },
       "minVehicles": 3,
       "note": "A limited-run four-door M3: BMW, The new BMW M3 CS, 2018-05-24 (https://www.press.bmwgroup.com/middle-east/article/detail/T0281419EN/the-new-bmw-m3-cs?language=en), and the second one of 2023 (https://en.wikipedia.org/wiki/BMW_M3). The M3 CS Touring is filed as an estate. Retrieved 2026-12-30."
+    },
+    {
+      "make": "AUDI",
+      "registerMake": "AUDI",
+      "commercialNames": [
+        "A5",
+        "AUDI A5",
+        "A5 COUPE"
+      ],
+      "inrichting": "coupe",
+      "model": "A5 COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2007,
+        "to": 2011
+      },
+      "minVehicles": 3,
+      "note": "The two-door 8T, on sale from 2007 and named the A5 Coupé beside the Cabriolet and the five-door Sportback: https://en.wikipedia.org/wiki/Audi_A5. The register used the bare A5 for every body until 2011 and A5 COUPE after. Joins the existing A5 Coupe row; not the Sportback or the Cabriolet. Retrieved 2026-12-30."
+    },
+    {
+      "make": "AUDI",
+      "registerMake": "AUDI",
+      "commercialNames": [
+        "S5",
+        "AUDI S5",
+        "S5 COUPE"
+      ],
+      "inrichting": "coupe",
+      "model": "S5 COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2007,
+        "to": 2011
+      },
+      "minVehicles": 3,
+      "note": "The two-door S5, first sold in 2007 beside the A5 Coupé: https://en.wikipedia.org/wiki/Audi_A5. Joins the existing S5 Coupe row; not the Sportback, the Cabriolet or the RS 5. Retrieved 2026-12-30."
+    },
+    {
+      "make": "AUDI",
+      "registerMake": "AUDI",
+      "commercialNames": [
+        "A5",
+        "AUDI A5",
+        "A5 SPORTBACK"
+      ],
+      "inrichting": "hatchback",
+      "model": "A5 SPORTBACK",
+      "bodyStyle": "Five-door liftback",
+      "years": {
+        "from": 2009,
+        "to": 2010
+      },
+      "minVehicles": 3,
+      "note": "The five-door A5, on sale from September 2009: https://en.wikipedia.org/wiki/Audi_A5. The register files it as a hatchback. Joins the existing A5 Sportback row; not the coupe. Retrieved 2026-12-30."
+    },
+    {
+      "make": "AUDI",
+      "registerMake": "AUDI",
+      "commercialNames": [
+        "S5",
+        "AUDI S5",
+        "S5 SPORTBACK"
+      ],
+      "inrichting": "hatchback",
+      "model": "S5 SPORTBACK",
+      "bodyStyle": "Five-door liftback",
+      "years": {
+        "from": 2010,
+        "to": 2011
+      },
+      "minVehicles": 3,
+      "note": "The five-door S5 beside the A5 Sportback: https://en.wikipedia.org/wiki/Audi_A5. The register files it as a hatchback. Joins the existing S5 Sportback row; not the coupe. Retrieved 2026-12-30."
     }
   ]
 }

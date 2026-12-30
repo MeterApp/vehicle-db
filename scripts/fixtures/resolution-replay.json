@@ -58730,5 +58730,360 @@
     "forbiddenModelNames": [
       "Delta"
     ]
+  },
+  {
+    "query": "2007 Audi A5 Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A5",
+      "A5 SPORTBACK",
+      "A5 CABRIOLET",
+      "S5 COUPE"
+    ]
+  },
+  {
+    "query": "2008 Audi A5 Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A5",
+      "A5 SPORTBACK",
+      "A5 CABRIOLET",
+      "S5 COUPE"
+    ]
+  },
+  {
+    "query": "2010 Audi A5 Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A5",
+      "A5 SPORTBACK",
+      "A5 CABRIOLET",
+      "S5 COUPE"
+    ]
+  },
+  {
+    "query": "2007 Audi S5 Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S5",
+      "A5 COUPE",
+      "S5 SPORTBACK",
+      "S5 CABRIOLET"
+    ]
+  },
+  {
+    "query": "2010 Audi S5 Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S5",
+      "A5 COUPE",
+      "S5 SPORTBACK",
+      "S5 CABRIOLET"
+    ]
+  },
+  {
+    "query": "2009 Audi A5 Sportback",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A5",
+      "A5 COUPE",
+      "A5 CABRIOLET"
+    ]
+  },
+  {
+    "query": "2010 Audi S5 Sportback",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S5",
+      "S5 COUPE",
+      "A5 SPORTBACK"
+    ]
+  },
+  {
+    "query": "1973 Audi 80",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "90",
+      "100",
+      "80 AVANT"
+    ]
+  },
+  {
+    "query": "1985 Audi 80",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "90",
+      "100",
+      "80 AVANT"
+    ]
+  },
+  {
+    "query": "1989 Audi 80",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "90",
+      "100",
+      "80 AVANT"
+    ]
+  },
+  {
+    "query": "1985 Audi 90",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "80",
+      "100"
+    ]
+  },
+  {
+    "query": "1987 Audi 90",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "80",
+      "100"
+    ]
+  },
+  {
+    "query": "1989 Audi 90",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "80",
+      "100"
+    ]
+  },
+  {
+    "query": "1971 Land Rover Range Rover",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Range Rover Sport",
+      "RANGE ROVER COMMERCIAL",
+      "Range Rover Evoque"
+    ]
+  },
+  {
+    "query": "1985 Land Rover Range Rover",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Range Rover Sport",
+      "RANGE ROVER COMMERCIAL",
+      "Range Rover Evoque"
+    ]
+  },
+  {
+    "query": "1988 Land Rover Range Rover",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Range Rover Sport",
+      "RANGE ROVER COMMERCIAL",
+      "Range Rover Evoque"
+    ]
+  },
+  {
+    "query": "1989 Hyundai Sonata",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Excel",
+      "PONY"
+    ]
+  },
+  {
+    "query": "1995 Pontiac Sunrunner Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunrunner Van",
+      "Sunfire Convertible",
+      "Sunfire"
+    ]
+  },
+  {
+    "query": "1997 Pontiac Sunrunner Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunrunner Van",
+      "Sunfire Convertible",
+      "Sunfire"
+    ]
+  },
+  {
+    "query": "1995 Pontiac Sunrunner Van",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunrunner Convertible"
+    ]
+  },
+  {
+    "query": "2009 Renault Megane Sport Tourer",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "MEGANE COUPE",
+      "MEGANE SCENIC",
+      "Clio Sport Tourer"
+    ]
+  },
+  {
+    "query": "2012 Renault Megane Sport Tourer",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "MEGANE COUPE",
+      "MEGANE SCENIC",
+      "Clio Sport Tourer"
+    ]
+  },
+  {
+    "query": "2016 Renault Megane Sport Tourer",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MEGANE",
+      "MEGANE COUPE",
+      "MEGANE SCENIC",
+      "Clio Sport Tourer"
+    ]
+  },
+  {
+    "query": "2020 Toyota Corolla Cross",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corolla",
+      "COROLLA",
+      "Corolla Hatchback"
+    ]
+  },
+  {
+    "query": "2014 Datsun on-DO",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "mi-DO"
+    ]
+  },
+  {
+    "query": "2020 Datsun on-DO",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "mi-DO"
+    ]
+  },
+  {
+    "query": "2015 Datsun mi-DO",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "on-DO"
+    ]
+  },
+  {
+    "query": "2020 Datsun mi-DO",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "on-DO"
+    ]
+  },
+  {
+    "query": "1968 Peugeot 504",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "504 COUPE",
+      "504 CABRIOLET",
+      "505",
+      "404"
+    ]
+  },
+  {
+    "query": "1975 Peugeot 504",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "504 COUPE",
+      "504 CABRIOLET",
+      "505",
+      "404"
+    ]
+  },
+  {
+    "query": "1989 Peugeot 504",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "504 COUPE",
+      "504 CABRIOLET",
+      "505",
+      "404"
+    ]
+  },
+  {
+    "query": "1969 Peugeot 504 Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "504",
+      "504 CABRIOLET"
+    ]
+  },
+  {
+    "query": "1983 Peugeot 504 Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "504",
+      "504 CABRIOLET"
+    ]
+  },
+  {
+    "query": "1969 Peugeot 504 Cabriolet",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "504",
+      "504 COUPE"
+    ]
+  },
+  {
+    "query": "1983 Peugeot 504 Cabriolet",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "504",
+      "504 COUPE"
+    ]
   }
 ]

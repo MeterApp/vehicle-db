@@ -293,8 +293,9 @@ describe("the market of reviewed manufacturer rows", () => {
       expect([...set].sort()).toEqual(set);
       if (i) expect(index).toBeGreaterThan(rows[i - 1][0]);
     }
-    // Row numbers are stored as differences from 2.215.0 on, which took 49.6 kB to 27.8 kB.
-    expect(JSON.stringify(catalogData.reviewedMarkets).length).toBeLessThan(49152);
+    // Row numbers are stored as differences from 2.215.0 on, which took 49.6 kB to 27.8 kB:
+    // under 5 bytes a row instead of about 8. Per row, so that adding data does not trip it.
+    expect(JSON.stringify(catalogData.reviewedMarkets).length).toBeLessThan(rows.length * 6);
   });
   test("both forms of the mask read the same rows", () => {
     const sets = [["AU"], ["US"]], rows = [3, 0, 4, 1, 900, 0];

@@ -4539,6 +4539,7 @@
         "oem:audi-a5-sportback-first"
       ],
       "years": [
+        2009,
         2010,
         2011,
         2012,
@@ -4572,6 +4573,7 @@
         "oem:audi-a5-sportback-first"
       ],
       "years": [
+        2009,
         2010,
         2011,
         2012
@@ -4727,6 +4729,10 @@
         "oem:audi-a5-coupe-first"
       ],
       "years": [
+        2007,
+        2008,
+        2009,
+        2010,
         2011,
         2012,
         2013,
@@ -4758,6 +4764,10 @@
         "oem:audi-a5-coupe-first"
       ],
       "years": [
+        2007,
+        2008,
+        2009,
+        2010,
         2011,
         2012
       ],
@@ -19446,6 +19456,26 @@
     },
     {
       "identityId": "audi:a5-sportback",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 3060558422,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback:first",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 3060558422,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback",
       "year": 2010,
       "makeId": 582,
       "modelId": 2109385260,
@@ -19773,6 +19803,86 @@
       "vehicleTypeId": 2,
       "evidenceIds": [
         "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2007,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:first",
+      "year": 2007,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2008,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:first",
+      "year": 2008,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:first",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2010,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:first",
+      "year": 2010,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
       ]
     },
     {
@@ -39930,7 +40040,7 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://www.audi.com/en/company/history/",
       "retrievedAt": "2026-11-04",
-      "note": "Typ 8T coupe; this slug's catalog years start in 2011. Bodies: two-door coupe. Launched 2007-06."
+      "note": "Typ 8T coupe; this slug's catalog years start in 2007. Bodies: two-door coupe. Launched 2007-06."
     },
     {
       "id": "oem:audi-a5-coupe-first-facelift-2013",

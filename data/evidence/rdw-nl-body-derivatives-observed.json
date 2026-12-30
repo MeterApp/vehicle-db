@@ -12824,6 +12824,104 @@
           "commercialNames": 1
         }
       ]
+    },
+    {
+      "make": "AUDI",
+      "model": "A5 COUPE",
+      "inrichting": "coupe",
+      "years": [
+        {
+          "year": 2007,
+          "vehicles": 71,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 484,
+          "commercialNames": 2
+        },
+        {
+          "year": 2009,
+          "vehicles": 469,
+          "commercialNames": 2
+        },
+        {
+          "year": 2010,
+          "vehicles": 311,
+          "commercialNames": 2
+        },
+        {
+          "year": 2011,
+          "vehicles": 295,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "AUDI",
+      "model": "S5 COUPE",
+      "inrichting": "coupe",
+      "years": [
+        {
+          "year": 2007,
+          "vehicles": 105,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 130,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 70,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 29,
+          "commercialNames": 2
+        },
+        {
+          "year": 2011,
+          "vehicles": 15,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "AUDI",
+      "model": "A5 SPORTBACK",
+      "inrichting": "hatchback",
+      "years": [
+        {
+          "year": 2009,
+          "vehicles": 109,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 669,
+          "commercialNames": 2
+        }
+      ]
+    },
+    {
+      "make": "AUDI",
+      "model": "S5 SPORTBACK",
+      "inrichting": "hatchback",
+      "years": [
+        {
+          "year": 2010,
+          "vehicles": 54,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 35,
+          "commercialNames": 2
+        }
+      ]
     }
   ]
 }
