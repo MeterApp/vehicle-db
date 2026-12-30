@@ -11540,6 +11540,1290 @@
           "commercialNames": 1
         }
       ]
+    },
+    {
+      "make": "PORSCHE",
+      "model": "911 CARRERA CABRIOLET",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 1990,
+          "vehicles": 43,
+          "commercialNames": 6
+        },
+        {
+          "year": 1991,
+          "vehicles": 63,
+          "commercialNames": 5
+        },
+        {
+          "year": 1992,
+          "vehicles": 29,
+          "commercialNames": 5
+        },
+        {
+          "year": 1993,
+          "vehicles": 22,
+          "commercialNames": 4
+        },
+        {
+          "year": 1994,
+          "vehicles": 99,
+          "commercialNames": 6
+        },
+        {
+          "year": 1995,
+          "vehicles": 58,
+          "commercialNames": 3
+        },
+        {
+          "year": 1996,
+          "vehicles": 28,
+          "commercialNames": 4
+        },
+        {
+          "year": 1997,
+          "vehicles": 24,
+          "commercialNames": 3
+        },
+        {
+          "year": 1998,
+          "vehicles": 93,
+          "commercialNames": 2
+        },
+        {
+          "year": 1999,
+          "vehicles": 229,
+          "commercialNames": 4
+        },
+        {
+          "year": 2000,
+          "vehicles": 140,
+          "commercialNames": 3
+        },
+        {
+          "year": 2001,
+          "vehicles": 117,
+          "commercialNames": 2
+        },
+        {
+          "year": 2002,
+          "vehicles": 108,
+          "commercialNames": 2
+        },
+        {
+          "year": 2003,
+          "vehicles": 68,
+          "commercialNames": 2
+        },
+        {
+          "year": 2004,
+          "vehicles": 47,
+          "commercialNames": 3
+        },
+        {
+          "year": 2005,
+          "vehicles": 102,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 108,
+          "commercialNames": 2
+        },
+        {
+          "year": 2007,
+          "vehicles": 24,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 14,
+          "commercialNames": 2
+        },
+        {
+          "year": 2009,
+          "vehicles": 21,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 9,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 19,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 34,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 39,
+          "commercialNames": 2
+        },
+        {
+          "year": 2014,
+          "vehicles": 24,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 24,
+          "commercialNames": 2
+        },
+        {
+          "year": 2016,
+          "vehicles": 35,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 21,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 15,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 7,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 70,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 44,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 19,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 32,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 32,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 35,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 11,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "PORSCHE",
+      "model": "911 CARRERA 4 CABRIOLET",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 1990,
+          "vehicles": 20,
+          "commercialNames": 3
+        },
+        {
+          "year": 1991,
+          "vehicles": 17,
+          "commercialNames": 2
+        },
+        {
+          "year": 1992,
+          "vehicles": 10,
+          "commercialNames": 2
+        },
+        {
+          "year": 1993,
+          "vehicles": 5,
+          "commercialNames": 3
+        },
+        {
+          "year": 1994,
+          "vehicles": 3,
+          "commercialNames": 1
+        },
+        {
+          "year": 1995,
+          "vehicles": 12,
+          "commercialNames": 2
+        },
+        {
+          "year": 1996,
+          "vehicles": 8,
+          "commercialNames": 2
+        },
+        {
+          "year": 1998,
+          "vehicles": 5,
+          "commercialNames": 1
+        },
+        {
+          "year": 1999,
+          "vehicles": 36,
+          "commercialNames": 2
+        },
+        {
+          "year": 2000,
+          "vehicles": 29,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 45,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 32,
+          "commercialNames": 5
+        },
+        {
+          "year": 2003,
+          "vehicles": 10,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 5,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 10,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 14,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 8,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 10,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 4,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 15,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 14,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 6,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 17,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 9,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 3,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 3,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 19,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 10,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 8,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "PORSCHE",
+      "model": "911 CARRERA S CABRIOLET",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 2005,
+          "vehicles": 94,
+          "commercialNames": 2
+        },
+        {
+          "year": 2006,
+          "vehicles": 55,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 42,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 42,
+          "commercialNames": 2
+        },
+        {
+          "year": 2009,
+          "vehicles": 32,
+          "commercialNames": 2
+        },
+        {
+          "year": 2010,
+          "vehicles": 19,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 5,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 112,
+          "commercialNames": 2
+        },
+        {
+          "year": 2013,
+          "vehicles": 57,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 18,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 3,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 34,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 21,
+          "commercialNames": 2
+        },
+        {
+          "year": 2018,
+          "vehicles": 5,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 92,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 72,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 47,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 9,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 12,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 7,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 7,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 6,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "PORSCHE",
+      "model": "911 CARRERA 4S CABRIOLET",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 2003,
+          "vehicles": 7,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 28,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 13,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 98,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 100,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 76,
+          "commercialNames": 3
+        },
+        {
+          "year": 2009,
+          "vehicles": 92,
+          "commercialNames": 2
+        },
+        {
+          "year": 2010,
+          "vehicles": 48,
+          "commercialNames": 2
+        },
+        {
+          "year": 2011,
+          "vehicles": 20,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 4,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 141,
+          "commercialNames": 2
+        },
+        {
+          "year": 2014,
+          "vehicles": 85,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 15,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 114,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 56,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 216,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 142,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 97,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 34,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 34,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 9,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 6,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "PORSCHE",
+      "model": "911 CARRERA GTS CABRIOLET",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 2011,
+          "vehicles": 19,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 3,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 26,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 3,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 42,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 44,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 13,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 3,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 71,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 43,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 30,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 48,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 40,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "PORSCHE",
+      "model": "911 CARRERA 4 GTS CABRIOLET",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 2011,
+          "vehicles": 9,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 31,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 45,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 45,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 20,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 7,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 78,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 105,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 47,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 92,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 46,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "PORSCHE",
+      "model": "911 TURBO CABRIOLET",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 2004,
+          "vehicles": 25,
+          "commercialNames": 2
+        },
+        {
+          "year": 2005,
+          "vehicles": 6,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 10,
+          "commercialNames": 2
+        },
+        {
+          "year": 2008,
+          "vehicles": 46,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 11,
+          "commercialNames": 2
+        },
+        {
+          "year": 2010,
+          "vehicles": 24,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 3,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 3,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 9,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 11,
+          "commercialNames": 2
+        },
+        {
+          "year": 2016,
+          "vehicles": 6,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 6,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 8,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 6,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "PORSCHE",
+      "model": "911 TURBO S CABRIOLET",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 2004,
+          "vehicles": 3,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 4,
+          "commercialNames": 1
+        },
+        {
+          "year": 2010,
+          "vehicles": 9,
+          "commercialNames": 1
+        },
+        {
+          "year": 2011,
+          "vehicles": 15,
+          "commercialNames": 1
+        },
+        {
+          "year": 2012,
+          "vehicles": 9,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 3,
+          "commercialNames": 1
+        },
+        {
+          "year": 2014,
+          "vehicles": 40,
+          "commercialNames": 2
+        },
+        {
+          "year": 2015,
+          "vehicles": 17,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 37,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 51,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 21,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 87,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 114,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 71,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 68,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 67,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 6,
+          "commercialNames": 1
+        },
+        {
+          "year": 2026,
+          "vehicles": 88,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "M6 COUPE",
+      "inrichting": "coupe",
+      "years": [
+        {
+          "year": 2005,
+          "vehicles": 25,
+          "commercialNames": 2
+        },
+        {
+          "year": 2006,
+          "vehicles": 36,
+          "commercialNames": 1
+        },
+        {
+          "year": 2007,
+          "vehicles": 19,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 7,
+          "commercialNames": 1
+        },
+        {
+          "year": 2013,
+          "vehicles": 16,
+          "commercialNames": 1
+        },
+        {
+          "year": 2015,
+          "vehicles": 4,
+          "commercialNames": 1
+        },
+        {
+          "year": 2016,
+          "vehicles": 3,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "430I GRAN COUPE",
+      "inrichting": "sedan",
+      "years": [
+        {
+          "year": 2016,
+          "vehicles": 89,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 133,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 97,
+          "commercialNames": 2
+        },
+        {
+          "year": 2019,
+          "vehicles": 64,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 53,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 41,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 114,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 80,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 45,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 10,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "430I COUPE",
+      "inrichting": "coupe",
+      "years": [
+        {
+          "year": 2016,
+          "vehicles": 28,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 44,
+          "commercialNames": 2
+        },
+        {
+          "year": 2018,
+          "vehicles": 28,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 15,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 40,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 146,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 46,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 24,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 11,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 4,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "430I CONVERTIBLE",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 2016,
+          "vehicles": 51,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 111,
+          "commercialNames": 2
+        },
+        {
+          "year": 2018,
+          "vehicles": 70,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 46,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 58,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 171,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 128,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 65,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 32,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "M235I XDRIVE GRAN COUPE",
+      "inrichting": "sedan",
+      "years": [
+        {
+          "year": 2019,
+          "vehicles": 7,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 62,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 26,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 16,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 5,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 8,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 5,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "M850I XDRIVE COUPE",
+      "inrichting": "coupe",
+      "years": [
+        {
+          "year": 2018,
+          "vehicles": 14,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 58,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 20,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 3,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 6,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 5,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "M850I XDRIVE CONVERTIBLE",
+      "inrichting": "cabriolet",
+      "years": [
+        {
+          "year": 2018,
+          "vehicles": 7,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 78,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 22,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 18,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 10,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 12,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 7,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 6,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "M850I XDRIVE GRAN COUPE",
+      "inrichting": "sedan",
+      "years": [
+        {
+          "year": 2019,
+          "vehicles": 10,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 37,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 22,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 6,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 9,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 4,
+          "commercialNames": 1
+        },
+        {
+          "year": 2025,
+          "vehicles": 3,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "M3 CS SEDAN",
+      "inrichting": "sedan",
+      "years": [
+        {
+          "year": 2018,
+          "vehicles": 5,
+          "commercialNames": 1
+        },
+        {
+          "year": 2023,
+          "vehicles": 15,
+          "commercialNames": 1
+        },
+        {
+          "year": 2024,
+          "vehicles": 11,
+          "commercialNames": 1
+        }
+      ]
     }
   ]
 }

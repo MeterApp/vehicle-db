@@ -442,6 +442,45 @@
       ],
       "reason": "Toyota Australia said in September 2017 that it had brought back the extra cab-chassis, last sold with the previous generation.",
       "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=e069d93e-0656-48cf-8116-beb02f89a219"
+    },
+    {
+      "make": "PORSCHE",
+      "model": "911 CARRERA GTS CABRIOLET",
+      "years": [
+        2013
+      ],
+      "reason": "Between generations: the Dutch register dates the last 997 GTS cabriolets to 2012, and Porsche presented the second-generation GTS on 2014-10-08.",
+      "url": "https://newsroom.porsche.com/en/products/the-new-porsche-911-carrera-gts-models-10756.html"
+    },
+    {
+      "make": "PORSCHE",
+      "model": "911 CARRERA 4 GTS CABRIOLET",
+      "years": [
+        2013
+      ],
+      "reason": "Between generations: the Dutch register dates the last 997 GTS cabriolets to 2012, and Porsche presented the second-generation GTS on 2014-10-08.",
+      "url": "https://newsroom.porsche.com/en/products/the-new-porsche-911-carrera-gts-models-10756.html"
+    },
+    {
+      "make": "BMW",
+      "model": "M6 COUPE",
+      "years": [
+        2011,
+        2012
+      ],
+      "reason": "Between generations: BMW ended the E63 M6 in 2010 and the F13 coupe followed as a 2013 model.",
+      "url": "https://en.wikipedia.org/wiki/BMW_M6"
+    },
+    {
+      "make": "BMW",
+      "model": "M3 CS SEDAN",
+      "years": [
+        2020,
+        2021,
+        2022
+      ],
+      "reason": "Between the two limited-run cars: the F80 M3 CS of 2018 and the G80 M3 CS presented in 2023.",
+      "url": "https://en.wikipedia.org/wiki/BMW_M3"
     }
   ]
 }
