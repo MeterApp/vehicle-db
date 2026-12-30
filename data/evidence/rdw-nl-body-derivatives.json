@@ -3,7 +3,7 @@
   "source": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
   "dataset": "RDW Gekentekende voertuigen: passenger cars (voertuigsoort Personenauto) and delivery vans (Bedrijfsauto) and delivery vans (Bedrijfsauto) and delivery vans (Bedrijfsauto) licensed in the Netherlands by make (merk), commercial name (handelsbenaming), body (inrichting) and date of first admission (datum eerste toelating)",
   "license": "Public Domain",
-  "reviewedAt": "2026-12-29",
+  "reviewedAt": "2026-12-30",
   "yearBasis": "registration-year",
   "rule": "A body derivative year is published when passenger cars of the reviewed register make, whose normalized commercial name is one of the reviewed commercial names and whose RDW body (inrichting) is the reviewed body, first admitted in that year and inside the reviewed years, add up to at least minVehicles. Years are years of first admission in the Netherlands as the register reports them, never model years, and never extended beyond what the register shows. A body is mapped only when the catalog model name is the maker's own designation for that body of the nameplate in the reviewed years (BMW M3 Coupé from the E36 on, M3 Cabrio from the E30 on); the years field bounds it to those generations, because RDW also records some bodies of earlier generations under that inrichting. Commercial names that are their own catalog models (M3 GT COUPE, M3 CSL, M3 GTS) are not counted. A year without enough registrations is not evidence the body was absent. A mapping with doors counts only cars with that many side doors (aantal_deuren, which leaves out the tailgate): two side doors on a hatchback or short SUV is the body its maker sells as the three-door, and the row is named \"<nameplate> 3-DOOR\" unless the maker has a name of its own for it (C4 Coupe, Ibiza SC). A year without enough of them, and the stragglers after the body left sale, stay out. A mapping with van counts delivery vans (voertuigsoort Bedrijfsauto, inrichting gesloten opbouw) whose commercial name matches namePattern, by recorded seats and size: two or three seats is the panel van, four to seven the crew van, and sizes in centimetres tell the long body from the short. The row is named \"<nameplate> VAN\", \"<nameplate> VAN L2\" and \"<nameplate> CREW VAN\" unless the maker has a name of its own for it (Doblo Cargo, Caddy Cargo, Proace Van Long, Vito Mixto). seatsUnrecorded also counts vans without a seat count, only where the register shows no crew van under that name. A mapping with length counts only cars in that range of lengths (lengte, centimetres), for a body the register files under the same inrichting as a longer one: the Fiat Tipo hatchback and estate are both an MPV. A mapping with wheelbase counts only cars in that range of wheelbases (wielbasis, centimetres), for a short body the register files under the same inrichting as the long one: the two-door Wrangler beside the Unlimited.",
   "derivatives": [
@@ -4042,6 +4042,309 @@
       },
       "minVehicles": 5,
       "note": "The estate of the Vectra B (Caravan) and C, under the register's most used name for it. The Signum is its own model. Body named in https://en.wikipedia.org/wiki/Opel_Vectra (retrieved 2026-12-29)."
+    },
+    {
+      "make": "PORSCHE",
+      "registerMake": "PORSCHE",
+      "commercialNames": [
+        "911 CARRERA",
+        "911 CARRERA CABRIO",
+        "911 CARRERA CABRIOLET",
+        "911 CARRERA CABRIOLET AUTOMATIC E2",
+        "911 CARRERA CABRIOLET E2",
+        "911 CARRERA CABRIOLET FB",
+        "911 CARRERA CABRIOLET K6",
+        "911 CARRERA CABRIOLET TL",
+        "911 CARRERA CABRIOLET U9",
+        "911 CARRERA 2",
+        "911 CARRERA 2 CABRIOLET",
+        "911 CARRERA 2 CABRIOLET AUTOMATIC U9",
+        "911 CARRERA 2 CABRIOLET TL U9",
+        "911 CARRERA 2 CABRIOLET U9"
+      ],
+      "inrichting": "cabriolet",
+      "model": "911 CARRERA CABRIOLET",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 1990,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "Porsche names the open 911 the Cabriolet: its history of the G series (https://newsroom.porsche.com/en/press-kits/60-Years-Porsche-911/2.-Generation---Design-und-Modellvarianten.html) dates the 911 SC Cabriolet to 1983 and the 911 Carrera, which replaced the SC, to September 1983. The rear-drive Carrera of 1989-1994 is registered as Carrera 2 and is the same body. Not the Targa, the Speedster, the SC or the Carrera 4. Retrieved 2026-12-30."
+    },
+    {
+      "make": "PORSCHE",
+      "registerMake": "PORSCHE",
+      "commercialNames": [
+        "911 CARRERA 4",
+        "911 CARRERA 4 CABRIOLET",
+        "911 CARRERA 4 CABRIOLET U9"
+      ],
+      "inrichting": "cabriolet",
+      "model": "911 CARRERA 4 CABRIOLET",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 1990,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "The all-wheel-drive Carrera as a Cabriolet, named in https://en.wikipedia.org/wiki/Porsche_964 and https://en.wikipedia.org/wiki/Porsche_997. Not the Targa 4 or the 4S. Retrieved 2026-12-30."
+    },
+    {
+      "make": "PORSCHE",
+      "registerMake": "PORSCHE",
+      "commercialNames": [
+        "911 CARRERA S",
+        "911 CARRERA S CABRIO",
+        "911 CARRERA S CABRIOLET"
+      ],
+      "inrichting": "cabriolet",
+      "model": "911 CARRERA S CABRIOLET",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2005,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "Named 911 Carrera S Cabriolet in https://en.wikipedia.org/wiki/Porsche_997 and https://en.wikipedia.org/wiki/Porsche_991 and by Porsche Cars North America on 2019-01-08 (https://newsroom.porsche.com/dam/jcr:3dd42513-0899-4559-b868-611130899d23/3%20-%20The%202020%20Porsche%20911%20Carrera%20S%20and%204S%20Cabriolet.pdf). Retrieved 2026-12-30."
+    },
+    {
+      "make": "PORSCHE",
+      "registerMake": "PORSCHE",
+      "commercialNames": [
+        "911 CARRERA 4S",
+        "911 CARRERA 4S CABRIO",
+        "911 CARRERA 4S CABRIOLET"
+      ],
+      "inrichting": "cabriolet",
+      "model": "911 CARRERA 4S CABRIOLET",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2003,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "Named 911 Carrera 4S Cabriolet in https://en.wikipedia.org/wiki/Porsche_996, https://en.wikipedia.org/wiki/Porsche_997 and https://en.wikipedia.org/wiki/Porsche_991 and by Porsche Cars North America on 2019-01-08 (https://newsroom.porsche.com/dam/jcr:3dd42513-0899-4559-b868-611130899d23/3%20-%20The%202020%20Porsche%20911%20Carrera%20S%20and%204S%20Cabriolet.pdf). Not the Targa 4S. Retrieved 2026-12-30."
+    },
+    {
+      "make": "PORSCHE",
+      "registerMake": "PORSCHE",
+      "commercialNames": [
+        "911 CARRERA GTS",
+        "911 CARRERA GTS CABRIOLET"
+      ],
+      "inrichting": "cabriolet",
+      "model": "911 CARRERA GTS CABRIOLET",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2010,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "Porsche names the body 911 Carrera GTS Cabriolet: technical data for the 2017 Porsche models (https://pnr-prd2-pub2.newsroom.porsche.com/dam/jcr:48c46ea8-77ba-42f0-9891-ddff55e82cb4/PCNA18_1000_us.pdf.PDF). Not the Targa 4 GTS. Retrieved 2026-12-30."
+    },
+    {
+      "make": "PORSCHE",
+      "registerMake": "PORSCHE",
+      "commercialNames": [
+        "911 CARRERA 4 GTS",
+        "911 CARRERA 4 GTS CABRIOLET"
+      ],
+      "inrichting": "cabriolet",
+      "model": "911 CARRERA 4 GTS CABRIOLET",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2011,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "Porsche names the body 911 Carrera 4 GTS Cabriolet: technical data for the 2017 Porsche models (https://pnr-prd2-pub2.newsroom.porsche.com/dam/jcr:48c46ea8-77ba-42f0-9891-ddff55e82cb4/PCNA18_1000_us.pdf.PDF). Not the Targa 4 GTS. Retrieved 2026-12-30."
+    },
+    {
+      "make": "PORSCHE",
+      "registerMake": "PORSCHE",
+      "commercialNames": [
+        "911 TURBO",
+        "911 TURBO CABRIOLET"
+      ],
+      "inrichting": "cabriolet",
+      "model": "911 TURBO CABRIOLET",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2004,
+        "to": 2023
+      },
+      "minVehicles": 3,
+      "note": "Porsche dates the first 911 Turbo Cabriolet to spring 1987 and the next to summer 2003, with one in each generation since: The 911 Turbo generations (https://newsroom.porsche.com/en/press-kits/50-years-porsche-turbo/The-911-Turbo-generations.html). Not the Turbo S. Retrieved 2026-12-30."
+    },
+    {
+      "make": "PORSCHE",
+      "registerMake": "PORSCHE",
+      "commercialNames": [
+        "911 TURBO S",
+        "911 TURBO S CABRIOLET"
+      ],
+      "inrichting": "cabriolet",
+      "model": "911 TURBO S CABRIOLET",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2004,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "Named 911 Turbo S Cabriolet in https://en.wikipedia.org/wiki/Porsche_996 and https://en.wikipedia.org/wiki/Porsche_991. None between the 996, which ended in 2005, and the Turbo S of 2010. Retrieved 2026-12-30."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "M6",
+        "M6 COUPE"
+      ],
+      "inrichting": "coupe",
+      "model": "M6 COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2005,
+        "to": 2017
+      },
+      "minVehicles": 3,
+      "note": "The two-door M6, E63 (2005-2010) and F13 (from 2012), beside the convertible and the four-door Gran Coupe: https://en.wikipedia.org/wiki/BMW_M6. The register files each body apart. Not the M635CSi of the 1980s. Retrieved 2026-12-30."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "430I",
+        "430I GRAN COUPE"
+      ],
+      "inrichting": "sedan",
+      "model": "430I GRAN COUPE",
+      "bodyStyle": "Four-door coupe",
+      "years": {
+        "from": 2016,
+        "to": 2025
+      },
+      "minVehicles": 3,
+      "note": "The four-door 4 Series is the Gran Coupe and the register files it as a sedan; the 430i replaced the 428i in 2016: https://en.wikipedia.org/wiki/BMW_4_Series_(F32). Joins the existing 430i Gran Coupe row. Retrieved 2026-12-30."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "430I",
+        "430I COUPE"
+      ],
+      "inrichting": "coupe",
+      "model": "430I COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2016,
+        "to": 2025
+      },
+      "minVehicles": 3,
+      "note": "The two-door 430i, on sale from 2016: https://en.wikipedia.org/wiki/BMW_4_Series_(F32). Joins the existing 430i Coupe row; not the Gran Coupe. Retrieved 2026-12-30."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "430I",
+        "430I CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "430I CONVERTIBLE",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2016,
+        "to": 2024
+      },
+      "minVehicles": 3,
+      "note": "The open 430i, on sale from 2016: https://en.wikipedia.org/wiki/BMW_4_Series_(F32). Joins the existing 430i Convertible row. Retrieved 2026-12-30."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "M235I XDRIVE",
+        "M235I XDRIVE GRAN COUPE"
+      ],
+      "inrichting": "sedan",
+      "model": "M235I XDRIVE GRAN COUPE",
+      "bodyStyle": "Four-door coupe",
+      "years": {
+        "from": 2019,
+        "to": 2025
+      },
+      "minVehicles": 3,
+      "note": "The four-door F44 is the BMW M235i xDrive Gran Coupe: https://en.wikipedia.org/wiki/BMW_2_Series_(F44). The coupe and convertible of 2014-2016 carry the same badge and are filed apart. Retrieved 2026-12-30."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "M850I XDRIVE",
+        "M850I XDRIVE COUPE"
+      ],
+      "inrichting": "coupe",
+      "model": "M850I XDRIVE COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2018,
+        "to": 2025
+      },
+      "minVehicles": 3,
+      "note": "The two-door G15: https://en.wikipedia.org/wiki/BMW_8_Series_(G14). Joins the existing M850i xDrive Coupe row; not the convertible or the Gran Coupe. Retrieved 2026-12-30."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "M850I XDRIVE",
+        "M850I XDRIVE CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "M850I XDRIVE CONVERTIBLE",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2018,
+        "to": 2025
+      },
+      "minVehicles": 3,
+      "note": "The open G14: https://en.wikipedia.org/wiki/BMW_8_Series_(G14). Joins the existing M850i xDrive Convertible row. Retrieved 2026-12-30."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "M850I XDRIVE",
+        "M850I XDRIVE GRAN COUPE"
+      ],
+      "inrichting": "sedan",
+      "model": "M850I XDRIVE GRAN COUPE",
+      "bodyStyle": "Four-door coupe",
+      "years": {
+        "from": 2019,
+        "to": 2025
+      },
+      "minVehicles": 3,
+      "note": "The four-door G16, filed as a sedan: https://en.wikipedia.org/wiki/BMW_8_Series_(G14). Joins the existing M850i xDrive Gran Coupe row. Retrieved 2026-12-30."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "M3 CS"
+      ],
+      "inrichting": "sedan",
+      "model": "M3 CS SEDAN",
+      "bodyStyle": "Sedan",
+      "years": {
+        "from": 2018,
+        "to": 2025
+      },
+      "minVehicles": 3,
+      "note": "A limited-run four-door M3: BMW, The new BMW M3 CS, 2018-05-24 (https://www.press.bmwgroup.com/middle-east/article/detail/T0281419EN/the-new-bmw-m3-cs?language=en), and the second one of 2023 (https://en.wikipedia.org/wiki/BMW_M3). The M3 CS Touring is filed as an estate. Retrieved 2026-12-30."
     }
   ]
 }

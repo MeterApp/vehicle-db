@@ -1622,3 +1622,35 @@ test("Australian cab chassis rows keep to their cab, and the 2.265.0 widenings t
   expect(years("LAND ROVER", "Defender 110")).toEqual([...run(1983, 2016), ...run(2020, 2026)]);
   expect(years("LAND ROVER", "Defender 130")).toEqual([...run(1992, 2016), ...run(2022, 2026)]);
 });
+
+test("open 911s, BMW bodies and the 300C keep to their dated years, each beside its parent", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase(), type: r.vehicleTypeId })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("PORSCHE", "911")).toEqual(run(1964, 2027));
+  expect(years("PORSCHE", "911 Carrera Cabriolet")).toEqual(run(1983, 2027));
+  expect(years("PORSCHE", "911 Carrera S Cabriolet")).toEqual(run(2005, 2027));
+  expect(years("PORSCHE", "911 Carrera 4S Cabriolet")).toEqual(run(2003, 2027));
+  // No GTS between the 997, which ended in 2012, and October 2014, nor in 2020.
+  expect(years("PORSCHE", "911 Carrera GTS Cabriolet")).toEqual([2010, 2011, 2012, ...run(2014, 2019), ...run(2021, 2027)]);
+  expect(years("PORSCHE", "911 Carrera 4 GTS Cabriolet")).toEqual([2011, 2012, ...run(2014, 2019), ...run(2021, 2027)]);
+  // The first open Turbo ended in 1989; the next came in 2003.
+  for (const year of run(1990, 2002)) expect(years("PORSCHE", "911 Turbo Cabriolet")).not.toContain(year);
+  expect(years("PORSCHE", "911 Turbo Cabriolet")).toEqual(expect.arrayContaining([1987, 1988, 1989, ...run(2007, 2025)]));
+  expect(years("PORSCHE", "911 Turbo S Cabriolet")).toEqual([2004, 2005, ...run(2010, 2027)]);
+
+  // No M6 was built between the E63, which ended in 2010, and the F13.
+  expect(years("BMW", "M6 Coupe")).toEqual([...run(2005, 2010), ...run(2013, 2017)]);
+  for (const body of ["Gran Coupe", "Coupe", "Convertible"]) expect(years("BMW", `430i ${body}`)).toEqual(run(2016, 2027));
+  expect(years("BMW", "M235i xDrive Gran Coupe")).toEqual(run(2019, 2025));
+  expect(years("BMW", "M850i xDrive Coupe")).toEqual(run(2018, 2026));
+  expect(years("BMW", "M850i xDrive Convertible")).toEqual(run(2018, 2026));
+  expect(years("BMW", "M850i xDrive Gran Coupe")).toEqual(run(2019, 2026));
+  expect(years("BMW", "M3 CS Sedan")).toEqual([2018, 2019, 2023, 2024, 2025]);
+
+  expect(years("CHRYSLER", "300C")).toEqual(expect.arrayContaining([1957, 2023]));
+  expect(years("CHRYSLER", "300C SRT8")).toEqual(run(2005, 2010));
+  expect(years("MITSUBISHI", "Nativa")).toEqual(run(1998, 2004));
+  expect(years("RED SHIFT", "Delta 204T")).toEqual([1987, 1988]);
+});
