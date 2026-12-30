@@ -60388,5 +60388,188 @@
     "forbiddenModelNames": [
       "NIRO"
     ]
+  },
+  {
+    "query": "2017 Mercedes-Benz C300 Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C-Class",
+      "C300 Convertible",
+      "C300 4matic Coupe"
+    ]
+  },
+  {
+    "query": "2019 Mercedes-Benz C300 Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C-Class",
+      "C300 Convertible",
+      "C300 4matic Coupe"
+    ]
+  },
+  {
+    "query": "2021 Mercedes-Benz C300 Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C-Class",
+      "C300 Convertible",
+      "C300 4matic Coupe"
+    ]
+  },
+  {
+    "query": "2020 Mercedes-Benz C300 4matic Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C-Class",
+      "C300 4matic Convertible"
+    ]
+  },
+  {
+    "query": "2018 Mercedes-Benz AMG C43 4matic Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG C 43",
+      "AMG C43 4matic Convertible"
+    ]
+  },
+  {
+    "query": "2004 Chrysler 300C Touring",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300C",
+      "300",
+      "300M"
+    ]
+  },
+  {
+    "query": "2009 Chrysler 300C Touring",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300C",
+      "300",
+      "300C SRT8"
+    ]
+  },
+  {
+    "query": "2008 SsangYong Chairman W",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chairman H",
+      "Chairman"
+    ]
+  },
+  {
+    "query": "2013 SsangYong Chairman W",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chairman H",
+      "Chairman"
+    ]
+  },
+  {
+    "query": "2017 SsangYong Chairman W",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chairman H",
+      "Chairman"
+    ]
+  },
+  {
+    "query": "2010 SsangYong Chairman H",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chairman W",
+      "Chairman"
+    ]
+  },
+  {
+    "query": "1997 SsangYong Chairman",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chairman W",
+      "Chairman H"
+    ]
+  },
+  {
+    "query": "1988 Subaru Alcyone",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SVX",
+      "XT6"
+    ]
+  },
+  {
+    "query": "1985 Subaru Alcyone",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SVX",
+      "Leone"
+    ]
+  },
+  {
+    "query": "2015 Ford Ka Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KA",
+      "KA+"
+    ]
+  },
+  {
+    "query": "2014 Ford Ka Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KA",
+      "KA+"
+    ]
+  },
+  {
+    "query": "1986 Hyundai Excel",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sonata"
+    ]
+  },
+  {
+    "query": "1989 Hyundai Excel",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sonata"
+    ]
+  },
+  {
+    "query": "1988 Hyundai Excel Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Excel",
+      "Sonata"
+    ]
+  },
+  {
+    "query": "1989 Hyundai Excel Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Excel",
+      "Sonata"
+    ]
   }
 ]
