@@ -15,6 +15,9 @@
  * ("PAJERO" for a Pajero Sport). The register now gives the full name, but
  * mostly with trims ("CORONA SED MAN"), and a published row is permanent, so
  * past years take only names reviewed as models of their own, with --only.
+ * Check first that the name is no second name for a car already carried
+ * (a Holden "BARINA SPARK" is the SPARK), nor another car under a name in use
+ * (New Zealand's 2026 "OUTLANDER SPORT" is the Xforce, not the US model).
  * The snapshot then keeps its retrievedAt: the rest of it was not read again.
  *
  * Vehicle years run ahead of the calendar (a new model can be registered

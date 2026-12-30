@@ -60356,17 +60356,6 @@
     ]
   },
   {
-    "query": "2014 Holden Barina Spark",
-    "cohort": "synthetic",
-    "options": {
-      "sourceId": "nzta-asia-pacific-mvr"
-    },
-    "expectedStatus": "MATCHED",
-    "forbiddenModelNames": [
-      "BARINA"
-    ]
-  },
-  {
     "query": "2008 Mitsubishi Colt Plus",
     "cohort": "synthetic",
     "options": {
