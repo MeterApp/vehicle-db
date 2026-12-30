@@ -61187,5 +61187,370 @@
       "MICRA 3-DOOR",
       "March"
     ]
+  },
+  {
+    "query": "2001 VAUXHALL VIVARO VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VIVARO",
+      "VIVARO VAN L2",
+      "VIVARO CREW VAN"
+    ]
+  },
+  {
+    "query": "2026 VAUXHALL VIVARO VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VIVARO",
+      "VIVARO VAN L2",
+      "VIVARO CREW VAN"
+    ]
+  },
+  {
+    "query": "2002 VAUXHALL VIVARO VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VIVARO",
+      "VIVARO VAN",
+      "VIVARO CREW VAN"
+    ]
+  },
+  {
+    "query": "2026 VAUXHALL VIVARO VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VIVARO",
+      "VIVARO VAN",
+      "VIVARO CREW VAN"
+    ]
+  },
+  {
+    "query": "2006 VAUXHALL VIVARO CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VIVARO",
+      "VIVARO VAN",
+      "VIVARO COMBI"
+    ]
+  },
+  {
+    "query": "2026 VAUXHALL VIVARO CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VIVARO",
+      "VIVARO VAN",
+      "VIVARO COMBI"
+    ]
+  },
+  {
+    "query": "2005 VAUXHALL VIVARO COMBI",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VIVARO",
+      "VIVARO VAN",
+      "VIVARO LIFE"
+    ]
+  },
+  {
+    "query": "2019 VAUXHALL VIVARO COMBI",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VIVARO",
+      "VIVARO VAN",
+      "VIVARO LIFE"
+    ]
+  },
+  {
+    "query": "2019 VAUXHALL VIVARO LIFE",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VIVARO",
+      "VIVARO COMBI"
+    ]
+  },
+  {
+    "query": "2026 VAUXHALL VIVARO LIFE",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VIVARO",
+      "VIVARO COMBI"
+    ]
+  },
+  {
+    "query": "1993 VAUXHALL COMBO VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMBO",
+      "COMBO VAN L2",
+      "COMBO CARGO"
+    ]
+  },
+  {
+    "query": "2018 VAUXHALL COMBO VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMBO",
+      "COMBO VAN L2",
+      "COMBO CARGO"
+    ]
+  },
+  {
+    "query": "2012 VAUXHALL COMBO VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMBO",
+      "COMBO VAN",
+      "COMBO CARGO XL"
+    ]
+  },
+  {
+    "query": "2018 VAUXHALL COMBO VAN L2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMBO",
+      "COMBO VAN",
+      "COMBO CARGO XL"
+    ]
+  },
+  {
+    "query": "2006 VAUXHALL COMBO CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMBO",
+      "COMBO VAN",
+      "COMBO CARGO",
+      "COMBO LIFE"
+    ]
+  },
+  {
+    "query": "2026 VAUXHALL COMBO CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMBO",
+      "COMBO VAN",
+      "COMBO CARGO",
+      "COMBO LIFE"
+    ]
+  },
+  {
+    "query": "2019 VAUXHALL COMBO CARGO",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMBO",
+      "COMBO CARGO XL",
+      "COMBO LIFE"
+    ]
+  },
+  {
+    "query": "2026 VAUXHALL COMBO CARGO",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMBO",
+      "COMBO CARGO XL",
+      "COMBO LIFE"
+    ]
+  },
+  {
+    "query": "2019 VAUXHALL COMBO CARGO XL",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMBO",
+      "COMBO CARGO"
+    ]
+  },
+  {
+    "query": "2026 VAUXHALL COMBO CARGO XL",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMBO",
+      "COMBO CARGO"
+    ]
+  },
+  {
+    "query": "2018 VAUXHALL COMBO LIFE",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMBO",
+      "COMBO CARGO"
+    ]
+  },
+  {
+    "query": "2025 VAUXHALL COMBO LIFE",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMBO",
+      "COMBO CARGO"
+    ]
+  },
+  {
+    "query": "2007 VAUXHALL MOVANO CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVANO"
+    ]
+  },
+  {
+    "query": "2026 VAUXHALL MOVANO CREW VAN",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MOVANO"
+    ]
+  },
+  {
+    "query": "2016 VAUXHALL VIVARO",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VIVARO VAN",
+      "VIVARO VAN L2",
+      "VIVARO CREW VAN",
+      "VIVARO COMBI"
+    ]
+  },
+  {
+    "query": "1985 VOLVO 760 ESTATE",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "760",
+      "740 ESTATE"
+    ]
+  },
+  {
+    "query": "1988 VOLVO 760 ESTATE",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "760",
+      "740 ESTATE"
+    ]
+  },
+  {
+    "query": "1990 VOLVO 760 ESTATE",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "760",
+      "740 ESTATE"
+    ]
+  },
+  {
+    "query": "1988 VOLVO 760",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "760 ESTATE"
+    ]
   }
 ]

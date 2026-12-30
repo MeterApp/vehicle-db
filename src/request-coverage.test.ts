@@ -1825,3 +1825,30 @@ test("long-wheelbase, five-door and first-generation rows keep to their dated ye
   expect(years("NISSAN", "Micra 3-Door")).toEqual(run(1983, 2010));
   expect(years("NISSAN", "Micra").filter(y => y <= 1990)).toEqual(run(1983, 1990));
 });
+
+test("the Vauxhall vans keep their bodies to the years of the UK register and Vauxhall's price guides", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (model: string) => [...new Set(rows.filter(r => r.make === "VAUXHALL" && r.model === model).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("VIVARO VAN")).toEqual(run(2001, 2026));
+  expect(years("VIVARO VAN L2")).toEqual(run(2002, 2026));
+  expect(years("VIVARO CREW VAN")).toEqual(run(2006, 2026));
+  // The register stops naming a Combi after 2019, when the Vivaro Life takes over.
+  expect(years("VIVARO COMBI")).toEqual(run(2005, 2019));
+  expect(years("VIVARO LIFE")).toEqual(run(2019, 2026));
+  expect(years("COMBO VAN")).toEqual(run(1993, 2018));
+  expect(years("COMBO VAN L2")).toEqual(run(2012, 2018));
+  expect(years("COMBO CREW VAN")).toEqual(run(2006, 2026));
+  expect(years("COMBO CARGO")).toEqual(run(2019, 2026));
+  expect(years("COMBO CARGO XL")).toEqual(run(2019, 2026));
+  expect(years("COMBO LIFE")).toEqual(run(2018, 2025));
+  // The guides of 2022 to 2025 price a chassis crew cab, never a crew van.
+  expect(years("MOVANO CREW VAN")).toEqual([...run(2007, 2021), 2026]);
+});
+
+test("the Volvo 760 estate is its own row beside the saloon", () => {
+  const years = (model: string) => getAvailableYears().filter(year => getModels({ year }).some(r => r.makeName.toUpperCase() === "VOLVO" && r.modelName.toUpperCase() === model));
+  expect(years("760 ESTATE")).toHaveLength(6);
+  for (let year = 1985; year <= 1990; year += 1) expect(years("760 ESTATE")).toContain(year);
+  for (let year = 1982; year <= 1991; year += 1) expect(years("760")).toContain(year);
+});
