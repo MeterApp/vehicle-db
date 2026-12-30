@@ -972,7 +972,7 @@ test("1980s US Pontiacs, Audis, Jaguars and Nissans, Cadillac coaches, Mitsuoka 
   expect(years("JAGUAR", "XJR").at(-1)).toBe(2017);
   expect(years("JAGUAR", "XJL")).toEqual(run(2011, 2019));
   expect(years("JAGUAR", "Vanden Plas")).toEqual(run(1990, 2009));
-  expect(years("JAGUAR", "XJS")).toEqual([...run(1984, 1997)]);
+  expect(years("JAGUAR", "XJS")).toEqual(run(1975, 1997));
   expect(years("NISSAN", "300ZX 2+2")).toEqual(run(1984, 1996));
   expect(years("NISSAN", "300ZX")).toEqual(run(1984, 1997));
   expect(years("NISSAN", "Pulsar NX")).toEqual(run(1984, 1990));
@@ -1697,4 +1697,29 @@ test("Avante, Santa Fe XL, Rio Sedan, LeBaron bodies and SVR Jaguars keep to the
   expect(years("FORD", "Sportka")).toEqual(run(2003, 2008));
   expect(years("MERCEDES-BENZ", "AMG GLE 63 S")).toEqual(run(2015, 2026));
   expect(years("MERCEDES-BENZ", "Maybach GLS")).toEqual(run(2021, 2026));
+});
+
+test("Esprit, XJ, Galant, 505, Mono and their bodies keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("LOTUS", "Esprit").filter(y => y <= 1990)).toEqual(run(1976, 1990));
+  expect(years("LOTUS", "Turbo Esprit")).toEqual(run(1981, 2000));
+  expect(years("JAGUAR", "XJ")).toEqual(run(1968, 2026));
+  expect(years("JAGUAR", "XJ12")).toEqual([...run(1972, 1985), ...run(1991, 1997)]);
+  expect(years("JAGUAR", "XJS")).toEqual(run(1975, 1997));
+  expect(years("JAGUAR", "XJ-SC")).toEqual(run(1985, 1989));
+  expect(years("JAGUAR", "XJ-S Convertible")).toEqual(run(1988, 1996));
+  expect(years("MITSUBISHI", "Galant").filter(y => y <= 2012)).toEqual(run(1977, 2012));
+  expect(years("MITSUBISHI", "Galant Hatchback")).toEqual(run(1989, 1995));
+  expect(years("MITSUBISHI", "Galant Sigma")).toEqual([1988]);
+  expect(years("PEUGEOT", "505").filter(y => y <= 1995)).toEqual(run(1979, 1995));
+  expect(years("PEUGEOT", "505 Estate")).toEqual(run(1982, 1992));
+  expect(years("BITTER", "SC")).toEqual(run(1984, 1987));
+  expect(years("CCC ENGINEERING", "Duntov GT")).toEqual([1987, 1988]);
+  expect(years("DODGE", "SX 2.0")).toEqual(run(2003, 2005));
+  // The maker dates no Mono other than the Mono R in 2021 and 2022.
+  expect(years("BAC", "Mono")).toEqual([...run(2011, 2020), 2023, 2024, 2025, 2027]);
+  expect(years("BAC", "Mono R")).toEqual(run(2020, 2024));
 });
