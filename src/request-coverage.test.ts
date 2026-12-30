@@ -1862,6 +1862,8 @@ test("US, Rolls-Royce and Maybach body rows keep to their dated years", () => {
   expect(years("HYUNDAI", "Elantra GT")).toEqual([...run(2001, 2005), ...run(2013, 2020)]);
   expect(years("HYUNDAI", "Elantra Touring")).toEqual(run(2009, 2012));
   expect(years("RENAULT", "18i Sportwagon")).toEqual(run(1984, 1986));
+  // The sedan's last US year; from 1985 the EPA file lists only the wagon.
+  expect(years("RENAULT", "18i")).toEqual([1984]);
   // The two-door to 2003, then the four-door Sport.
   expect(years("FORD", "Explorer Sport")).toEqual([...run(1991, 2003), ...run(2012, 2019)]);
   expect(years("FORD", "ZX2")).toEqual(run(1998, 2003));

@@ -61623,6 +61623,15 @@
     ]
   },
   {
+    "query": "1984 Renault 18i",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "18i Sportwagon",
+      "18"
+    ]
+  },
+  {
     "query": "1984 Renault 18i Sportwagon",
     "cohort": "synthetic",
     "expectedStatus": "MATCHED",
