@@ -4417,6 +4417,135 @@
       },
       "minVehicles": 3,
       "note": "The five-door S5 beside the A5 Sportback: https://en.wikipedia.org/wiki/Audi_A5. The register files it as a hatchback. Joins the existing S5 Sportback row; not the coupe. Retrieved 2026-12-30."
+    },
+    {
+      "make": "RENAULT",
+      "registerMake": "RENAULT",
+      "commercialNames": [
+        "CLIO",
+        "CLIO 90",
+        "CLIO 1.5"
+      ],
+      "inrichting": "stationwagen",
+      "model": "CLIO SPORT TOURER",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2008,
+        "to": 2020
+      },
+      "minVehicles": 20,
+      "note": "The estate of the third (4.20-4.23 m) and fourth (4.27 m) Clio, sold as the Clio Estate, Grandtour or Sport Tourer by market; the register files the hatchback as a hatchback. The fifth generation has no estate, so the 2021 stragglers stay out. Bodies named in https://en.wikipedia.org/wiki/Renault_Clio (retrieved 2026-12-30)."
+    },
+    {
+      "make": "KIA",
+      "registerMake": "KIA",
+      "commercialNames": [
+        "CEED",
+        "CEE D",
+        "CEE'D"
+      ],
+      "inrichting": "stationwagen",
+      "model": "CEED SPORTSWAGON",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2012,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "length": {
+        "from": 448,
+        "to": 463
+      },
+      "note": "The estate of the second (4.51 m) and third (4.60 m) Ceed, Kia's Ceed Sportswagon; the hatchback is 4.31 m. The ProCeed and XCeed have their own commercial names. Body named in https://en.wikipedia.org/wiki/Kia_Ceed (retrieved 2026-12-30)."
+    },
+    {
+      "make": "KIA",
+      "registerMake": "KIA",
+      "commercialNames": [
+        "OPTIMA"
+      ],
+      "inrichting": "stationwagen",
+      "model": "OPTIMA SPORTSWAGON",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2016,
+        "to": 2020
+      },
+      "minVehicles": 20,
+      "note": "The estate of the fourth Optima, shown in Geneva in 2016. Body named in https://en.wikipedia.org/wiki/Kia_K5 (retrieved 2026-12-30)."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "306",
+        "306 BREAK AUT."
+      ],
+      "inrichting": "stationwagen",
+      "model": "306 ESTATE",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1997,
+        "to": 2002
+      },
+      "minVehicles": 10,
+      "note": "The estate (Break), 4.34 m long. Body named in https://en.wikipedia.org/wiki/Peugeot_306 (retrieved 2026-12-30)."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "406",
+        "406 3.0 V6 BREAK"
+      ],
+      "inrichting": "stationwagen",
+      "model": "406 ESTATE",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1997,
+        "to": 2004
+      },
+      "minVehicles": 10,
+      "note": "The estate (Break), 4.74 m long. Body named in https://en.wikipedia.org/wiki/Peugeot_406 (retrieved 2026-12-30)."
+    },
+    {
+      "make": "SAAB",
+      "registerMake": "SAAB",
+      "commercialNames": [
+        "SAAB 9-5",
+        "9-5",
+        "9-5 2.3T",
+        "9-5 2.3LPT",
+        "9-5 2.0T",
+        "9-5 2.3T BIOPOWER",
+        "9-5 2.0T BIOPOWER"
+      ],
+      "inrichting": "stationwagen",
+      "model": "9-5 SPORTCOMBI",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2006,
+        "to": 2010
+      },
+      "minVehicles": 20,
+      "note": "The estate of the first 9-5 under Saab's later name, sold to 2010; its rows of 1999-2005 are the 9-5 WAGON; the second 9-5 was sold as a saloon only. Body named in https://en.wikipedia.org/wiki/Saab_9-5 (retrieved 2026-12-30)."
+    },
+    {
+      "make": "SAAB",
+      "registerMake": "SAAB",
+      "commercialNames": [
+        "SAAB 9-3",
+        "9-3"
+      ],
+      "inrichting": "stationwagen",
+      "model": "9-3 SPORTCOMBI",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2005,
+        "to": 2012
+      },
+      "minVehicles": 20,
+      "note": "The estate of the second 9-3, on sale from 2005. Body named in https://en.wikipedia.org/wiki/Saab_9-3 (retrieved 2026-12-30)."
     }
   ]
 }

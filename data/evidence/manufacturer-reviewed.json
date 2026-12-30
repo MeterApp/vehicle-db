@@ -130904,6 +130904,61 @@
       "yearBasis": "catalog-year",
       "url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0154-vw-golf-vi-2008-2012-benziner-bericht.pdf",
       "note": "ADAC's used-car report on the Golf VI keeps the CrossGolf in the range from 2009 until it ends in December 2013. The raised Golf Plus with its own bumpers and cladding; not the Golf or the Golf Plus. Calendar catalog year 2013, Germany; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."
+    },
+    {
+      "year": 1985,
+      "makeId": 485,
+      "make": "VOLVO",
+      "model": "740 ESTATE",
+      "vehicleTypeId": 2,
+      "market": "NL",
+      "yearBasis": "catalog-year",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?$select=date_extract_y(datum_eerste_toelating_dt)%20as%20y,count(*)%20as%20n&$where=merk=%27VOLVO%27%20and%20handelsbenaming%20like%20%2774%25%27%20and%20inrichting=%27stationwagen%27%20and%20datum_eerste_toelating_dt%20%3C%20%271993-01-01%27&$group=y",
+      "note": "The Dutch vehicle register (RDW open data, public domain) lists 36 Volvo 740 estates (stationwagen), the body Volvo coded 745, first admitted in 1985; https://en.wikipedia.org/wiki/Volvo_700_Series names the body. Year of first admission, not a model year. No generation or visual equivalence asserted. Facts only. Retrieved 2026-12-30."
+    },
+    {
+      "year": 1986,
+      "makeId": 485,
+      "make": "VOLVO",
+      "model": "740 ESTATE",
+      "vehicleTypeId": 2,
+      "market": "NL",
+      "yearBasis": "catalog-year",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?$select=date_extract_y(datum_eerste_toelating_dt)%20as%20y,count(*)%20as%20n&$where=merk=%27VOLVO%27%20and%20handelsbenaming%20like%20%2774%25%27%20and%20inrichting=%27stationwagen%27%20and%20datum_eerste_toelating_dt%20%3C%20%271993-01-01%27&$group=y",
+      "note": "The Dutch vehicle register (RDW open data, public domain) lists 234 Volvo 740 estates (stationwagen), the body Volvo coded 745, first admitted in 1986; https://en.wikipedia.org/wiki/Volvo_700_Series names the body. Year of first admission, not a model year. No generation or visual equivalence asserted. Facts only. Retrieved 2026-12-30."
+    },
+    {
+      "year": 1987,
+      "makeId": 485,
+      "make": "VOLVO",
+      "model": "740 ESTATE",
+      "vehicleTypeId": 2,
+      "market": "NL",
+      "yearBasis": "catalog-year",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?$select=date_extract_y(datum_eerste_toelating_dt)%20as%20y,count(*)%20as%20n&$where=merk=%27VOLVO%27%20and%20handelsbenaming%20like%20%2774%25%27%20and%20inrichting=%27stationwagen%27%20and%20datum_eerste_toelating_dt%20%3C%20%271993-01-01%27&$group=y",
+      "note": "The Dutch vehicle register (RDW open data, public domain) lists 109 Volvo 740 estates (stationwagen), the body Volvo coded 745, first admitted in 1987; https://en.wikipedia.org/wiki/Volvo_700_Series names the body. Year of first admission, not a model year. No generation or visual equivalence asserted. Facts only. Retrieved 2026-12-30."
+    },
+    {
+      "year": 1988,
+      "makeId": 485,
+      "make": "VOLVO",
+      "model": "740 ESTATE",
+      "vehicleTypeId": 2,
+      "market": "NL",
+      "yearBasis": "catalog-year",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?$select=date_extract_y(datum_eerste_toelating_dt)%20as%20y,count(*)%20as%20n&$where=merk=%27VOLVO%27%20and%20handelsbenaming%20like%20%2774%25%27%20and%20inrichting=%27stationwagen%27%20and%20datum_eerste_toelating_dt%20%3C%20%271993-01-01%27&$group=y",
+      "note": "The Dutch vehicle register (RDW open data, public domain) lists 64 Volvo 740 estates (stationwagen), the body Volvo coded 745, first admitted in 1988; https://en.wikipedia.org/wiki/Volvo_700_Series names the body. Year of first admission, not a model year. No generation or visual equivalence asserted. Facts only. Retrieved 2026-12-30."
+    },
+    {
+      "year": 1989,
+      "makeId": 485,
+      "make": "VOLVO",
+      "model": "740 ESTATE",
+      "vehicleTypeId": 2,
+      "market": "NL",
+      "yearBasis": "catalog-year",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?$select=date_extract_y(datum_eerste_toelating_dt)%20as%20y,count(*)%20as%20n&$where=merk=%27VOLVO%27%20and%20handelsbenaming%20like%20%2774%25%27%20and%20inrichting=%27stationwagen%27%20and%20datum_eerste_toelating_dt%20%3C%20%271993-01-01%27&$group=y",
+      "note": "The Dutch vehicle register (RDW open data, public domain) lists 96 Volvo 740 estates (stationwagen), the body Volvo coded 745, first admitted in 1989; https://en.wikipedia.org/wiki/Volvo_700_Series names the body. Year of first admission, not a model year. No generation or visual equivalence asserted. Facts only. Retrieved 2026-12-30."
     }
   ],
   "catalogYearMetadata": {
