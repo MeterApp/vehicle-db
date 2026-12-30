@@ -2722,7 +2722,7 @@
     ]
   },
   {
-    "query": "2017 Ford Ranger Single Cab Chassis",
+    "query": "2014 Ford Ranger Single Cab Chassis",
     "cohort": "synthetic",
     "options": {
       "market": "AU",
@@ -2738,7 +2738,7 @@
     ]
   },
   {
-    "query": "2017 Ford Ranger Super Cab Pick-Up",
+    "query": "2014 Ford Ranger Super Cab Pick-Up",
     "cohort": "synthetic",
     "options": {
       "market": "AU",
@@ -2836,7 +2836,7 @@
     ]
   },
   {
-    "query": "2017 Ford Ranger Double Cab Chassis",
+    "query": "2014 Ford Ranger Double Cab Chassis",
     "cohort": "synthetic",
     "options": {
       "market": "AU",
@@ -63354,6 +63354,549 @@
     "expectedStatus": "MATCHED",
     "forbiddenModelNames": [
       "Cedric"
+    ]
+  },
+  {
+    "query": "2004 Mercedes-Benz CL 55 AMG",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CL 500",
+      "CL 65 AMG",
+      "CLK-Class",
+      "S-Class"
+    ]
+  },
+  {
+    "query": "2006 Mercedes-Benz CL 55 AMG",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CL 500",
+      "CL 65 AMG",
+      "CLK-Class",
+      "S-Class"
+    ]
+  },
+  {
+    "query": "2005 Mercedes-Benz CL 65 AMG",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CL 55 AMG",
+      "CL 63 AMG",
+      "CL 600",
+      "S-Class"
+    ]
+  },
+  {
+    "query": "2006 Mercedes-Benz CL 65 AMG",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CL 55 AMG",
+      "CL 63 AMG",
+      "CL 600",
+      "S-Class"
+    ]
+  },
+  {
+    "query": "2009 Mercedes-Benz CL 65 AMG",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CL 55 AMG",
+      "CL 63 AMG",
+      "CL 600",
+      "S-Class"
+    ]
+  },
+  {
+    "query": "2014 Mercedes-Benz CL 65 AMG",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CL 55 AMG",
+      "CL 63 AMG",
+      "CL 600",
+      "S-Class"
+    ]
+  },
+  {
+    "query": "2014 Mercedes-Benz CL 63 AMG",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CL 65 AMG",
+      "CL 550"
+    ]
+  },
+  {
+    "query": "2005 Mercedes-Benz CL 600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CL 500",
+      "CL 65 AMG"
+    ]
+  },
+  {
+    "query": "2014 Mercedes-Benz CL 600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CL 550",
+      "CL 65 AMG"
+    ]
+  },
+  {
+    "query": "1999 Mercedes-Benz CL 600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CL 500"
+    ]
+  },
+  {
+    "query": "2009 Mercedes-Benz CL 550",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CL 600",
+      "CL 63 AMG",
+      "CLK-Class"
+    ]
+  },
+  {
+    "query": "2014 Mercedes-Benz CL 550",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CL 600",
+      "CL 63 AMG",
+      "CLK-Class"
+    ]
+  },
+  {
+    "query": "2007 Ford Expedition EL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Expedition"
+    ]
+  },
+  {
+    "query": "2008 Ford Expedition EL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Expedition"
+    ]
+  },
+  {
+    "query": "2009 Ford Expedition EL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Expedition"
+    ]
+  },
+  {
+    "query": "2012 Ford Expedition EL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Expedition"
+    ]
+  },
+  {
+    "query": "2016 Ford Expedition EL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Expedition"
+    ]
+  },
+  {
+    "query": "2012 Ford Focus Electric",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Focus"
+    ]
+  },
+  {
+    "query": "2018 Ford Focus Electric",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Focus"
+    ]
+  },
+  {
+    "query": "1981 Volvo 240",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "245",
+      "740"
+    ]
+  },
+  {
+    "query": "1981 Volvo 245",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240",
+      "740 ESTATE"
+    ]
+  },
+  {
+    "query": "1984 Volvo 240",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "245",
+      "740"
+    ]
+  },
+  {
+    "query": "1984 Volvo 245",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240",
+      "740 ESTATE"
+    ]
+  },
+  {
+    "query": "1989 Volvo 240",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "245",
+      "740"
+    ]
+  },
+  {
+    "query": "1989 Volvo 245",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240",
+      "740 ESTATE"
+    ]
+  },
+  {
+    "query": "2018 Changan CS35 Plus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CS35",
+      "CS35 Max",
+      "CS55 Plus"
+    ]
+  },
+  {
+    "query": "2021 Changan CS35 Plus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CS35",
+      "CS35 Max",
+      "CS55 Plus"
+    ]
+  },
+  {
+    "query": "2024 Changan CS35 Plus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CS35",
+      "CS35 Max",
+      "CS55 Plus"
+    ]
+  },
+  {
+    "query": "2025 Changan CS35 Plus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CS35",
+      "CS35 Max",
+      "CS55 Plus"
+    ]
+  },
+  {
+    "query": "2024 Deepal S07",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S05"
+    ]
+  },
+  {
+    "query": "2015 Aston Martin Vulcan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vantage",
+      "Valkyrie"
+    ]
+  },
+  {
+    "query": "2016 Aston Martin Vulcan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vantage",
+      "Valkyrie"
+    ]
+  },
+  {
+    "query": "2015 Ford Ranger Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ranger",
+      "Ranger Double Cab Chassis",
+      "Ranger Super Cab Chassis"
+    ]
+  },
+  {
+    "query": "2015 Ford Ranger Double Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ranger",
+      "Ranger Single Cab Chassis"
+    ]
+  },
+  {
+    "query": "2015 Ford Ranger Super Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ranger",
+      "Ranger Single Cab Chassis",
+      "Ranger Super Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2017 Ford Ranger Super Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ranger",
+      "Ranger Single Cab Chassis",
+      "Ranger Super Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2015 Ford Ranger Super Cab Pick-Up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ranger",
+      "Ranger Super Cab Chassis"
+    ]
+  },
+  {
+    "query": "2017 Ford Ranger Single Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RANGER",
+      "Ranger",
+      "Ranger Next Gen",
+      "Ranger Super Cab Chassis",
+      "Ranger Super Cab Pick-Up"
+    ]
+  },
+  {
+    "query": "2017 Ford Ranger Super Cab Pick-Up",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RANGER",
+      "Ranger",
+      "Ranger Next Gen",
+      "Ranger Super Cab Chassis",
+      "Ranger Single Cab Chassis"
+    ]
+  },
+  {
+    "query": "2017 Ford Ranger Double Cab Chassis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AU",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RANGER",
+      "Ranger",
+      "Ranger Next Gen",
+      "RANGER XL 4X4 DCB",
+      "Ranger Single Cab Chassis",
+      "Ranger Super Cab Chassis",
+      "Ranger Super Cab Pick-Up"
     ]
   }
 ]
