@@ -8,7 +8,14 @@
  *   npx tsx scripts/import-nzta-asia-pacific.ts
  *   npx tsx scripts/import-nzta-asia-pacific.ts --start-year 2000 --end-year 2026
  *   npx tsx scripts/import-nzta-asia-pacific.ts --input records.json
+ *   npx tsx scripts/import-nzta-asia-pacific.ts --only "MITSUBISHI|PAJERO SPORT"   # add one reviewed name, repeatable
  *   npx tsx scripts/import-nzta-asia-pacific.ts --prune   # drop entries the register no longer lists
+ *
+ * Snapshots read before 2026-12 carry only the first word of many names
+ * ("PAJERO" for a Pajero Sport). The register now gives the full name, but
+ * mostly with trims ("CORONA SED MAN"), and a published row is permanent, so
+ * past years take only names reviewed as models of their own, with --only.
+ * The snapshot then keeps its retrievedAt: the rest of it was not read again.
  *
  * Vehicle years run ahead of the calendar (a new model can be registered
  * with next year's vehicle year), so the default range ends next year.
@@ -19,6 +26,7 @@ import {
   assertNoIdCollision,
   compareStrings,
   normalizeName,
+  readSnapshot,
   stableSourceId,
   writeSnapshot,
   type SourceCatalog,
@@ -251,12 +259,24 @@ export function buildSourceCatalog(
   };
 }
 
+/** Only the records of these "MAKE|MODEL" names; a name without a record is an error, not an empty refresh. */
+export function onlyNames(records: NztaRecord[], names: string[]): NztaRecord[] {
+  const wanted = new Set(names.map((name) => name.split("|").map(normalizeName).join("|")));
+  const key = (record: NztaRecord) => `${normalizeName(record.MAKE)}|${normalizeName(record.MODEL)}`;
+  const kept = records.filter((record) => wanted.has(key(record)));
+  const found = new Set(kept.map(key));
+  const missing = [...wanted].filter((name) => !found.has(name));
+  if (missing.length > 0) throw new Error(`Not in the register: ${missing.join(", ")}`);
+  return kept;
+}
+
 function parseArguments(): {
   inputPath?: string;
   outPath: string;
   startYear: number;
   endYear: number;
   prune: boolean;
+  only: string[];
 } {
   const args = process.argv.slice(2);
   let inputPath: string | undefined;
@@ -264,6 +284,7 @@ function parseArguments(): {
   let startYear = DEFAULT_START_YEAR;
   let endYear = new Date().getUTCFullYear() + 1;
   let prune = false;
+  const only: string[] = [];
 
   for (let index = 0; index < args.length; index++) {
     if (args[index] === "--input") inputPath = path.resolve(args[++index]);
@@ -271,17 +292,19 @@ function parseArguments(): {
     else if (args[index] === "--start-year") startYear = Number(args[++index]);
     else if (args[index] === "--end-year") endYear = Number(args[++index]);
     else if (args[index] === "--prune") prune = true;
+    else if (args[index] === "--only") only.push(args[++index] ?? "");
     else throw new Error(`Unknown argument: ${args[index]}`);
   }
 
   if (!Number.isInteger(startYear) || !Number.isInteger(endYear) || startYear > endYear) {
     throw new Error(`Invalid year range: ${startYear}–${endYear}`);
   }
-  return { inputPath, outPath, startYear, endYear, prune };
+  if (prune && only.length > 0) throw new Error("--only adds names; it cannot be combined with --prune");
+  return { inputPath, outPath, startYear, endYear, prune, only };
 }
 
 async function main(): Promise<void> {
-  const { inputPath, outPath, startYear, endYear, prune } = parseArguments();
+  const { inputPath, outPath, startYear, endYear, prune, only } = parseArguments();
   let records: NztaRecord[];
 
   if (inputPath) {
@@ -296,7 +319,9 @@ async function main(): Promise<void> {
     records = groups.flat();
   }
 
-  const catalog = writeSnapshot(outPath, buildSourceCatalog(records), prune);
+  const previousDate = only.length > 0 ? readSnapshot(outPath)?.metadata.retrievedAt : undefined;
+  if (only.length > 0) records = onlyNames(records, only);
+  const catalog = writeSnapshot(outPath, buildSourceCatalog(records, previousDate), prune);
 
   const sizeMb = (fs.statSync(outPath).size / 1024 / 1024).toFixed(2);
   console.log("\nDone!");
