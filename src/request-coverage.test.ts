@@ -1775,3 +1775,29 @@ test("C-Class coupes, Chairmans, first Alcyone, 300C Touring, Ka Sedan and Excel
   expect(years("HYUNDAI", "Excel").filter(y => y <= 1994)).toEqual(run(1986, 1994));
   expect(years("HYUNDAI", "Excel Sedan")).toEqual(run(1988, 1990));
 });
+
+test("US body rows of the 2000s, the Kubvan and the LLV keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("AUDI", "S4 Cabriolet")).toEqual(run(2004, 2009));
+  expect(years("AUDI", "RS4 Cabriolet")).toEqual([2008]);
+  expect(years("CHEVROLET", "Aveo5")).toEqual(run(2005, 2011));
+  expect(years("CHEVROLET", "Cobalt Sedan")).toEqual(run(2005, 2010));
+  expect(years("CHEVROLET", "Cobalt Coupe")).toEqual(run(2005, 2010));
+  // Badged Silverado 2500 for 2004.
+  expect(years("CHEVROLET", "Silverado 1500HD")).toEqual([2001, 2002, 2003, 2005, 2006]);
+  expect(years("LAMBORGHINI", "Murcielago Roadster")).toEqual(run(2004, 2010));
+  expect(years("SUZUKI", "Forenza Wagon")).toEqual(run(2005, 2008));
+  expect(years("SUZUKI", "Forsa")).toEqual([1987, 1988]);
+  // The sedan ended with 2002, the convertible during 2000.
+  expect(years("PONTIAC", "Sunfire Sedan")).toEqual(run(1995, 2002));
+  expect(years("PONTIAC", "Sunfire Convertible")).toEqual(run(1995, 2000));
+  expect(years("PONTIAC", "Sunfire Coupe")).toEqual(run(1995, 2005));
+  expect(years("PONTIAC", "Vibe GT")).toEqual([2009, 2010]);
+  expect(years("MAZDA", "Mazda3 Hatchback")).toEqual(run(2004, 2026));
+  expect(years("MAZDA", "Mazda3 Sedan")).toEqual(run(2004, 2026));
+  expect(years("GRUMMAN OLSON", "Kubvan")).toEqual([1984, 1985]);
+  expect(years("GRUMMAN ALLIED INDUSTRIES", "LLV")).toEqual(run(1987, 1994));
+});
