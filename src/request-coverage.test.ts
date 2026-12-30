@@ -1654,3 +1654,29 @@ test("open 911s, BMW bodies and the 300C keep to their dated years, each beside 
   expect(years("MITSUBISHI", "Nativa")).toEqual(run(1998, 2004));
   expect(years("RED SHIFT", "Delta 204T")).toEqual([1987, 1988]);
 });
+
+test("A5 and S5 bodies, early Range Rovers, 80s, 90s and 504s keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("AUDI", "A5 Coupe")).toEqual(run(2007, 2025));
+  expect(years("AUDI", "S5 Coupe")).toEqual(run(2007, 2024));
+  // The five-door followed the coupe in 2009, and as an S5 in 2010.
+  expect(years("AUDI", "A5 Sportback")[0]).toBe(2009);
+  expect(years("AUDI", "S5 Sportback")[0]).toBe(2010);
+  expect(years("AUDI", "80").slice(0, 18)).toEqual(run(1973, 1990));
+  expect(years("AUDI", "90").slice(0, 6)).toEqual(run(1985, 1990));
+  expect(years("LAND ROVER", "Range Rover")).toEqual(run(1971, 2027));
+  expect(years("HYUNDAI", "Sonata")[0]).toBe(1989);
+  expect(years("PONTIAC", "Sunrunner Convertible")).toEqual([1995, 1996, 1997]);
+  expect(years("PONTIAC", "Sunrunner Van")).toEqual([1995]);
+  expect(years("RENAULT", "Megane Sport Tourer")).toEqual(run(2009, 2023));
+  expect(years("TOYOTA", "Corolla Cross")).toEqual(run(2020, 2027));
+  expect(years("DATSUN", "on-DO")).toEqual(run(2014, 2020));
+  expect(years("DATSUN", "mi-DO")).toEqual(run(2015, 2020));
+  expect(years("PEUGEOT", "504").slice(0, 23)).toEqual(run(1968, 1990));
+  // The two-door 504s ended in 1983, before the saloon.
+  expect(years("PEUGEOT", "504 Coupe")).toEqual(run(1969, 1983));
+  expect(years("PEUGEOT", "504 Cabriolet")).toEqual(run(1969, 1983));
+});
