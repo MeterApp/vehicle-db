@@ -60319,5 +60319,74 @@
       "Mustang Convertible",
       "Mustang GT"
     ]
+  },
+  {
+    "query": "2022 Mitsubishi Pajero Sport",
+    "cohort": "synthetic",
+    "options": {
+      "sourceId": "nzta-asia-pacific-mvr"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero"
+    ]
+  },
+  {
+    "query": "2021 Mitsubishi Pajero",
+    "cohort": "synthetic",
+    "options": {
+      "sourceId": "nzta-asia-pacific-mvr"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO SPORT",
+      "Pajero Sport"
+    ]
+  },
+  {
+    "query": "2015 Holden Colorado 7",
+    "cohort": "synthetic",
+    "options": {
+      "sourceId": "nzta-asia-pacific-mvr"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COLORADO"
+    ]
+  },
+  {
+    "query": "2008 Mitsubishi Colt Plus",
+    "cohort": "synthetic",
+    "options": {
+      "sourceId": "nzta-asia-pacific-mvr"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COLT"
+    ]
+  },
+  {
+    "query": "2013 Toyota Prius V",
+    "cohort": "synthetic",
+    "options": {
+      "sourceId": "nzta-asia-pacific-mvr"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PRIUS",
+      "PRIUS C"
+    ]
+  },
+  {
+    "query": "2023 Kia Niro Plus",
+    "cohort": "synthetic",
+    "options": {
+      "sourceId": "nzta-asia-pacific-mvr"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NIRO"
+    ]
   }
 ]
