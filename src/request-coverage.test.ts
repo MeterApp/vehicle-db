@@ -1801,3 +1801,27 @@ test("US body rows of the 2000s, the Kubvan and the LLV keep to their dated year
   expect(years("GRUMMAN OLSON", "Kubvan")).toEqual([1984, 1985]);
   expect(years("GRUMMAN ALLIED INDUSTRIES", "LLV")).toEqual(run(1987, 1994));
 });
+
+test("long-wheelbase, five-door and first-generation rows keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("KIA", "Spectra5")).toEqual(run(2005, 2009));
+  expect(years("KIA", "Rio5")).toEqual(run(2006, 2011));
+  expect(years("JEEP", "TJ")).toEqual(run(1997, 2006));
+  expect(years("JEEP", "TJ Unlimited")).toEqual([2005, 2006]);
+  // The two-door on the long wheelbase; the four-door follows from 2007.
+  expect(years("JEEP", "Wrangler Unlimited").filter(y => y <= 2007)).toEqual(run(2004, 2007));
+  expect(years("MITSUBISHI", "L100 EV")).toEqual(run(2024, 2026));
+  expect(years("LEXUS", "LS 460 L")).toEqual(run(2007, 2017));
+  expect(years("SPYKER", "C8 Double 12 S")).toEqual(run(2002, 2007));
+  expect(years("SPYKER", "C8 Laviolette")).toEqual(run(2005, 2007));
+  expect(years("SPYKER", "C8 Spyder")).toEqual(run(2005, 2007));
+  expect(years("MERCEDES-BENZ", "G-Class 5-Door")).toEqual(run(1979, 1993));
+  expect(years("MERCEDES-BENZ", "G-Class 3-Door")).toEqual(run(1979, 1993));
+  expect(years("DAIHATSU", "Rugger")).toEqual(run(1984, 1996));
+  expect(years("DAIHATSU", "Feroza").filter(y => y <= 1990)).toEqual([1989, 1990]);
+  expect(years("NISSAN", "Micra 3-Door")).toEqual(run(1983, 2010));
+  expect(years("NISSAN", "Micra").filter(y => y <= 1990)).toEqual(run(1983, 1990));
+});
