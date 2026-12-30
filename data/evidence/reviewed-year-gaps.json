@@ -501,6 +501,16 @@
       ],
       "reason": "Chevrolet badged the 1500HD as the 2500 for the 2004 model year and went back to 1500HD for 2005.",
       "url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation)"
+    },
+    {
+      "make": "ROLLS-ROYCE",
+      "model": "Phantom Coupe",
+      "years": [
+        2018,
+        2019
+      ],
+      "reason": "The Phantom VII coupe is last a 2017 model in EPA's file (archived 2026-10-01), and the Phantom VIII has no coupe; the 2020 row is a later registration in Malaysia.",
+      "url": "https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv"
     }
   ]
 }

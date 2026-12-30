@@ -61552,5 +61552,648 @@
     "forbiddenModelNames": [
       "760 ESTATE"
     ]
+  },
+  {
+    "query": "2001 Hyundai Elantra GT",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elantra",
+      "Elantra Touring"
+    ]
+  },
+  {
+    "query": "2002 Hyundai Elantra GT",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elantra",
+      "Elantra Touring"
+    ]
+  },
+  {
+    "query": "2003 Hyundai Elantra GT",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elantra",
+      "Elantra Touring"
+    ]
+  },
+  {
+    "query": "2004 Hyundai Elantra GT",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elantra",
+      "Elantra Touring"
+    ]
+  },
+  {
+    "query": "2005 Hyundai Elantra GT",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elantra",
+      "Elantra Touring"
+    ]
+  },
+  {
+    "query": "2009 Hyundai Elantra Touring",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elantra"
+    ]
+  },
+  {
+    "query": "2011 Hyundai Elantra Touring",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elantra"
+    ]
+  },
+  {
+    "query": "2012 Hyundai Elantra Touring",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elantra"
+    ]
+  },
+  {
+    "query": "1984 Renault 18i",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "18i Sportwagon",
+      "18"
+    ]
+  },
+  {
+    "query": "1984 Renault 18i Sportwagon",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "18",
+      "Alliance"
+    ]
+  },
+  {
+    "query": "1985 Renault 18i Sportwagon",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "18",
+      "Alliance"
+    ]
+  },
+  {
+    "query": "1986 Renault 18i Sportwagon",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "18",
+      "Alliance"
+    ]
+  },
+  {
+    "query": "1991 Ford Explorer Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer",
+      "Explorer Sport Trac"
+    ]
+  },
+  {
+    "query": "1992 Ford Explorer Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer",
+      "Explorer Sport Trac"
+    ]
+  },
+  {
+    "query": "1993 Ford Explorer Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer",
+      "Explorer Sport Trac"
+    ]
+  },
+  {
+    "query": "1994 Ford Explorer Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer",
+      "Explorer Sport Trac"
+    ]
+  },
+  {
+    "query": "1995 Ford Explorer Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer",
+      "Explorer Sport Trac"
+    ]
+  },
+  {
+    "query": "1996 Ford Explorer Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer",
+      "Explorer Sport Trac"
+    ]
+  },
+  {
+    "query": "1997 Ford Explorer Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer",
+      "Explorer Sport Trac"
+    ]
+  },
+  {
+    "query": "1998 Ford Explorer Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer",
+      "Explorer Sport Trac"
+    ]
+  },
+  {
+    "query": "1999 Ford Explorer Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer",
+      "Explorer Sport Trac"
+    ]
+  },
+  {
+    "query": "2000 Ford Explorer Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer",
+      "Explorer Sport Trac"
+    ]
+  },
+  {
+    "query": "2001 Ford Explorer Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer",
+      "Explorer Sport Trac"
+    ]
+  },
+  {
+    "query": "2002 Ford Explorer Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer",
+      "Explorer Sport Trac"
+    ]
+  },
+  {
+    "query": "2014 Ford Explorer Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer",
+      "Explorer Sport Trac"
+    ]
+  },
+  {
+    "query": "2015 Ford Explorer Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer",
+      "Explorer Sport Trac"
+    ]
+  },
+  {
+    "query": "2016 Ford Explorer Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer",
+      "Explorer Sport Trac"
+    ]
+  },
+  {
+    "query": "2017 Ford Explorer Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer",
+      "Explorer Sport Trac"
+    ]
+  },
+  {
+    "query": "2018 Ford Explorer Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer",
+      "Explorer Sport Trac"
+    ]
+  },
+  {
+    "query": "2019 Ford Explorer Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Explorer",
+      "Explorer Sport Trac"
+    ]
+  },
+  {
+    "query": "1998 Ford ZX2",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort",
+      "Escort Wagon"
+    ]
+  },
+  {
+    "query": "2008 Ford Foose F150 Regular Cab",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150",
+      "F150",
+      "F-150 Regular Cab",
+      "F-150 SuperCab",
+      "F-150 SuperCrew",
+      "Foose F150 Super Cab",
+      "Foose F150 Super Crew"
+    ]
+  },
+  {
+    "query": "2008 Ford Foose F150 Super Cab",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150",
+      "F150",
+      "F-150 Regular Cab",
+      "F-150 SuperCab",
+      "F-150 SuperCrew",
+      "Foose F150 Regular Cab",
+      "Foose F150 Super Crew"
+    ]
+  },
+  {
+    "query": "2008 Ford Foose F150 Super Crew",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-150",
+      "F150",
+      "F-150 Regular Cab",
+      "F-150 SuperCab",
+      "F-150 SuperCrew",
+      "Foose F150 Regular Cab",
+      "Foose F150 Super Cab"
+    ]
+  },
+  {
+    "query": "2007 Rolls-Royce Phantom Drophead Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom",
+      "PHANTOM COUPE"
+    ]
+  },
+  {
+    "query": "2010 Rolls-Royce Phantom Drophead Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom",
+      "PHANTOM COUPE"
+    ]
+  },
+  {
+    "query": "2011 Rolls-Royce Phantom Drophead Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom",
+      "PHANTOM COUPE"
+    ]
+  },
+  {
+    "query": "2008 Rolls-Royce Phantom Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom",
+      "PHANTOM DROPHEAD COUPE"
+    ]
+  },
+  {
+    "query": "2009 Rolls-Royce Phantom Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom",
+      "PHANTOM DROPHEAD COUPE"
+    ]
+  },
+  {
+    "query": "2011 Rolls-Royce Phantom Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom",
+      "PHANTOM DROPHEAD COUPE"
+    ]
+  },
+  {
+    "query": "2012 Rolls-Royce Phantom Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom",
+      "PHANTOM DROPHEAD COUPE"
+    ]
+  },
+  {
+    "query": "2014 Rolls-Royce Phantom Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom",
+      "PHANTOM DROPHEAD COUPE"
+    ]
+  },
+  {
+    "query": "2015 Rolls-Royce Phantom Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom",
+      "PHANTOM DROPHEAD COUPE"
+    ]
+  },
+  {
+    "query": "2016 Rolls-Royce Phantom Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom",
+      "PHANTOM DROPHEAD COUPE"
+    ]
+  },
+  {
+    "query": "2017 Rolls-Royce Phantom Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom",
+      "PHANTOM DROPHEAD COUPE"
+    ]
+  },
+  {
+    "query": "2005 Rolls-Royce Phantom EWB",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom"
+    ]
+  },
+  {
+    "query": "2006 Rolls-Royce Phantom EWB",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom"
+    ]
+  },
+  {
+    "query": "2007 Rolls-Royce Phantom EWB",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom"
+    ]
+  },
+  {
+    "query": "2008 Rolls-Royce Phantom EWB",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom"
+    ]
+  },
+  {
+    "query": "2009 Rolls-Royce Phantom EWB",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom"
+    ]
+  },
+  {
+    "query": "2011 Rolls-Royce Phantom EWB",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom"
+    ]
+  },
+  {
+    "query": "2012 Rolls-Royce Phantom EWB",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom"
+    ]
+  },
+  {
+    "query": "2013 Rolls-Royce Phantom EWB",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom"
+    ]
+  },
+  {
+    "query": "2014 Rolls-Royce Phantom EWB",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom"
+    ]
+  },
+  {
+    "query": "2015 Rolls-Royce Phantom EWB",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom"
+    ]
+  },
+  {
+    "query": "2016 Rolls-Royce Phantom EWB",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom"
+    ]
+  },
+  {
+    "query": "2017 Rolls-Royce Phantom EWB",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom"
+    ]
+  },
+  {
+    "query": "2018 Rolls-Royce Phantom EWB",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom"
+    ]
+  },
+  {
+    "query": "2019 Rolls-Royce Phantom EWB",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom"
+    ]
+  },
+  {
+    "query": "2020 Rolls-Royce Phantom EWB",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom"
+    ]
+  },
+  {
+    "query": "2021 Rolls-Royce Phantom EWB",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Phantom"
+    ]
+  },
+  {
+    "query": "2007 Maybach 57 S",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "57",
+      "62 S"
+    ]
+  },
+  {
+    "query": "2007 Maybach 62 S",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "62",
+      "57 S"
+    ]
+  },
+  {
+    "query": "2008 Maybach 57 S",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "57",
+      "62 S"
+    ]
+  },
+  {
+    "query": "2008 Maybach 62 S",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "62",
+      "57 S"
+    ]
+  },
+  {
+    "query": "2009 Maybach 57 S",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "57",
+      "62 S"
+    ]
+  },
+  {
+    "query": "2009 Maybach 62 S",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "62",
+      "57 S"
+    ]
+  },
+  {
+    "query": "2012 Maybach 57 S",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "57",
+      "62 S"
+    ]
+  },
+  {
+    "query": "2012 Maybach 62 S",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "62",
+      "57 S"
+    ]
+  },
+  {
+    "query": "2012 Maybach Landaulet",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "62",
+      "62 S"
+    ]
+  },
+  {
+    "query": "2004 GMC Envoy XUV",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Envoy",
+      "Envoy XL"
+    ]
+  },
+  {
+    "query": "2004 GMC Envoy XL",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Envoy XUV"
+    ]
   }
 ]
