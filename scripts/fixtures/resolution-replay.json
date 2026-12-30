@@ -62195,5 +62195,499 @@
     "forbiddenModelNames": [
       "Envoy XUV"
     ]
+  },
+  {
+    "query": "2010 Ram 2500",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "3500",
+      "1500",
+      "RAM 1500"
+    ]
+  },
+  {
+    "query": "2010 Ram 3500",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2500",
+      "1500",
+      "RAM 1500"
+    ]
+  },
+  {
+    "query": "2011 Ram 3500",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2500",
+      "1500",
+      "RAM 1500"
+    ]
+  },
+  {
+    "query": "1999 Saleen S281",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281 Convertible",
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "1999 Saleen S281 Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281",
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "2000 Saleen S281",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281 Convertible",
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "2000 Saleen S281 Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281",
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "2001 Saleen S281",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281 Convertible",
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "2001 Saleen S281 Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281",
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "2002 Saleen S281",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281 Convertible",
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "2002 Saleen S281 Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281",
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "2003 Saleen S281",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281 Convertible",
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "2003 Saleen S281 Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281",
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "2004 Saleen S281",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281 Convertible",
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "2004 Saleen S281 Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281",
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "2005 Saleen S281",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281 Convertible",
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "2005 Saleen S281 Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281",
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "2006 Saleen S281",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281 Convertible",
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "2006 Saleen S281 Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281",
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "2007 Saleen S281",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281 Convertible",
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "2007 Saleen S281 Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281",
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "2008 Saleen S281",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281 Convertible",
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "2008 Saleen S281 Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281",
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "2009 Saleen S281",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S331",
+      "S7"
+    ]
+  },
+  {
+    "query": "2007 Saleen S331",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281",
+      "S281 Convertible",
+      "S7"
+    ]
+  },
+  {
+    "query": "2008 Saleen S331",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S281",
+      "S281 Convertible",
+      "S7"
+    ]
+  },
+  {
+    "query": "1985 TVR 280i Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280i Convertible",
+      "TASMIN"
+    ]
+  },
+  {
+    "query": "1985 TVR 280i Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280i Coupe",
+      "TASMIN"
+    ]
+  },
+  {
+    "query": "1986 TVR 280i Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280i Convertible",
+      "TASMIN"
+    ]
+  },
+  {
+    "query": "1986 TVR 280i Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280i Coupe",
+      "TASMIN"
+    ]
+  },
+  {
+    "query": "2005 Lamborghini Gallardo Spyder",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Gallardo",
+      "Murcielago Roadster"
+    ]
+  },
+  {
+    "query": "2006 Lamborghini Gallardo Spyder",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Gallardo",
+      "Murcielago Roadster"
+    ]
+  },
+  {
+    "query": "2011 Audi R8 Spyder",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "R8",
+      "R8 COUPE"
+    ]
+  },
+  {
+    "query": "2003 Mercury Marauder",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Marquis"
+    ]
+  },
+  {
+    "query": "1989 Isuzu Amigo",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rodeo",
+      "Rodeo Sport"
+    ]
+  },
+  {
+    "query": "1998 Isuzu Amigo",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rodeo",
+      "Rodeo Sport"
+    ]
+  },
+  {
+    "query": "1999 Isuzu Amigo",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rodeo",
+      "Rodeo Sport"
+    ]
+  },
+  {
+    "query": "2000 Isuzu Amigo",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rodeo",
+      "Rodeo Sport"
+    ]
+  },
+  {
+    "query": "1998 Isuzu Rodeo",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Amigo",
+      "Rodeo Sport"
+    ]
+  },
+  {
+    "query": "2001 Isuzu Rodeo Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rodeo",
+      "Amigo"
+    ]
+  },
+  {
+    "query": "2002 Isuzu Rodeo Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rodeo",
+      "Amigo"
+    ]
+  },
+  {
+    "query": "2003 Isuzu Rodeo Sport",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rodeo",
+      "Amigo"
+    ]
+  },
+  {
+    "query": "2007 Volkswagen CrossGolf",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Golf",
+      "GOLF PLUS",
+      "CrossPolo"
+    ]
+  },
+  {
+    "query": "2009 Volkswagen CrossGolf",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Golf",
+      "GOLF PLUS",
+      "CrossPolo"
+    ]
+  },
+  {
+    "query": "2010 Volkswagen CrossGolf",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Golf",
+      "GOLF PLUS",
+      "CrossPolo"
+    ]
+  },
+  {
+    "query": "2011 Volkswagen CrossGolf",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Golf",
+      "GOLF PLUS",
+      "CrossPolo"
+    ]
+  },
+  {
+    "query": "2012 Volkswagen CrossGolf",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Golf",
+      "GOLF PLUS",
+      "CrossPolo"
+    ]
+  },
+  {
+    "query": "2013 Volkswagen CrossGolf",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Golf",
+      "GOLF PLUS",
+      "CrossPolo"
+    ]
   }
 ]

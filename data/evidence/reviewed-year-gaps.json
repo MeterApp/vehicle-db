@@ -511,6 +511,17 @@
       ],
       "reason": "The Phantom VII coupe is last a 2017 model in EPA's file (archived 2026-10-01), and the Phantom VIII has no coupe; the 2020 row is a later registration in Malaysia.",
       "url": "https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv"
+    },
+    {
+      "make": "ISUZU",
+      "model": "Amigo",
+      "years": [
+        1995,
+        1996,
+        1997
+      ],
+      "reason": "FuelEconomy.gov's lists of 1995, 1996 and 1997 Isuzu vehicles (archived in 2009) name the Rodeo and no Amigo; the Amigo is on the lists to 1994 and again from 1998.",
+      "url": "https://webarchive.library.unt.edu/eot2008/20090822015122mp_/http://www.fueleconomy.gov/feg/bymake/Isuzu1996.shtml"
     }
   ]
 }
