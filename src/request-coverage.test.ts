@@ -1954,3 +1954,26 @@ test("1980s Plymouths, US and Canadian Volkswagens, Blazer doors and Classic tru
   expect(years("MITSUBISHI", "Delica Mini")).toEqual(run(2023, 2026));
   expect(years("NISSAN", "Crew")).toEqual(run(1993, 2009));
 });
+
+test("US Mercedes CL, Volvo 240 and Expedition EL, AU Ranger cab chassis and Chinese CS35 Plus keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("MERCEDES-BENZ", "CL 55 AMG")).toEqual(run(2000, 2006));
+  // No CL 65 was sold before the 2005 model year.
+  expect(years("MERCEDES-BENZ", "CL 65 AMG")).toEqual(run(2005, 2014));
+  expect(years("MERCEDES-BENZ", "CL 63 AMG")).toEqual(run(2007, 2014));
+  expect(years("MERCEDES-BENZ", "CL 600")).toEqual(run(1997, 2014));
+  expect(years("MERCEDES-BENZ", "CL 550")).toEqual(run(2007, 2014));
+  // From 2018 the longer body is the Expedition MAX.
+  expect(years("FORD", "Expedition EL")).toEqual(run(2007, 2017));
+  expect(years("FORD", "Focus Electric")).toEqual(run(2012, 2018));
+  expect(years("VOLVO", "240").filter(year => year < 1994)).toEqual(run(1981, 1993));
+  expect(years("VOLVO", "245").filter(year => year < 1994)).toEqual(run(1981, 1993));
+  expect(years("CHANGAN", "CS35 Plus")).toEqual(run(2018, 2025));
+  expect(years("DEEPAL", "S07")).toEqual(run(2024, 2026));
+  expect(years("ASTON MARTIN", "Vulcan")).toEqual([2015, 2016]);
+  for (const body of ["Single Cab Chassis", "Double Cab Chassis", "Super Cab Chassis", "Super Cab Pick-Up"])
+    expect(years("FORD", `Ranger ${body}`)).toEqual(run(2015, 2026));
+});
