@@ -492,6 +492,15 @@
       ],
       "reason": "BAC dates its Mono 2011-2016, 2016-2020 and 2023-2025, then the Model Year 2027 car. Only the Mono R, its own model, is dated 2021 and 2022.",
       "url": "https://www.bac-mono.com/model-heritage-evolution"
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "Silverado 1500HD",
+      "years": [
+        2004
+      ],
+      "reason": "Chevrolet badged the 1500HD as the 2500 for the 2004 model year and went back to 1500HD for 2005.",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation)"
     }
   ]
 }

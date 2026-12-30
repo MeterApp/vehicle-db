@@ -60571,5 +60571,305 @@
       "Excel",
       "Sonata"
     ]
+  },
+  {
+    "query": "2004 Audi S4 Cabriolet",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S4",
+      "S4 Avant",
+      "A4 Cabriolet"
+    ]
+  },
+  {
+    "query": "2006 Audi S4 Cabriolet",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S4",
+      "S4 Avant",
+      "A4 Cabriolet"
+    ]
+  },
+  {
+    "query": "2009 Audi S4 Cabriolet",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S4",
+      "S4 Avant",
+      "A4 Cabriolet"
+    ]
+  },
+  {
+    "query": "2008 Audi RS4 Cabriolet",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RS4",
+      "RS 4",
+      "S4 Cabriolet",
+      "S4"
+    ]
+  },
+  {
+    "query": "2007 Audi S4 Avant",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S4",
+      "S4 Cabriolet",
+      "A4 Avant"
+    ]
+  },
+  {
+    "query": "1985 Grumman Olson Kubvan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": []
+  },
+  {
+    "query": "1988 Grumman Allied Industries LLV",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": []
+  },
+  {
+    "query": "2005 Chevrolet Aveo5",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Aveo"
+    ]
+  },
+  {
+    "query": "2011 Chevrolet Aveo5",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Aveo"
+    ]
+  },
+  {
+    "query": "2005 Chevrolet Cobalt Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobalt",
+      "Cobalt Coupe"
+    ]
+  },
+  {
+    "query": "2005 Chevrolet Cobalt Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobalt",
+      "Cobalt Sedan"
+    ]
+  },
+  {
+    "query": "2010 Chevrolet Cobalt Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobalt",
+      "Cobalt Coupe"
+    ]
+  },
+  {
+    "query": "2010 Chevrolet Cobalt Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobalt",
+      "Cobalt Sedan"
+    ]
+  },
+  {
+    "query": "2001 Chevrolet Silverado 1500HD",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 2500HD",
+      "Silverado 1500 Crew Cab",
+      "SILVERADO 1500"
+    ]
+  },
+  {
+    "query": "2006 Chevrolet Silverado 1500HD",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 2500HD",
+      "Silverado 1500 Crew Cab",
+      "SILVERADO 1500"
+    ]
+  },
+  {
+    "query": "2004 Lamborghini Murcielago Roadster",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Murcielago",
+      "147 MURCIELAGO"
+    ]
+  },
+  {
+    "query": "2007 Lamborghini Murcielago Roadster",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Murcielago",
+      "147 MURCIELAGO"
+    ]
+  },
+  {
+    "query": "2010 Lamborghini Murcielago Roadster",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Murcielago",
+      "147 MURCIELAGO"
+    ]
+  },
+  {
+    "query": "2005 Suzuki Forenza Wagon",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forenza"
+    ]
+  },
+  {
+    "query": "2008 Suzuki Forenza Wagon",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forenza"
+    ]
+  },
+  {
+    "query": "1988 Suzuki Forsa",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Swift",
+      "Samurai"
+    ]
+  },
+  {
+    "query": "1995 Pontiac Sunfire Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunfire",
+      "Sunfire Coupe",
+      "Sunfire Convertible"
+    ]
+  },
+  {
+    "query": "2002 Pontiac Sunfire Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunfire",
+      "Sunfire Coupe",
+      "Sunfire Convertible"
+    ]
+  },
+  {
+    "query": "2005 Pontiac Sunfire Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunfire",
+      "Sunfire Sedan"
+    ]
+  },
+  {
+    "query": "1999 Pontiac Sunfire Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunfire",
+      "Sunfire Coupe"
+    ]
+  },
+  {
+    "query": "2009 Pontiac Vibe GT",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vibe"
+    ]
+  },
+  {
+    "query": "2010 Pontiac Vibe GT",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vibe"
+    ]
+  },
+  {
+    "query": "2004 Mazda Mazda3 Hatchback",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mazda3",
+      "Mazda3 Sedan",
+      "Mazdaspeed3"
+    ]
+  },
+  {
+    "query": "2004 Mazda Mazda3 Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mazda3",
+      "Mazda3 Hatchback"
+    ]
+  },
+  {
+    "query": "2008 Mazda Mazda3 Hatchback",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mazda3",
+      "Mazda3 Sedan",
+      "Mazdaspeed3"
+    ]
+  },
+  {
+    "query": "2008 Mazda Mazda3 Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mazda3",
+      "Mazda3 Hatchback"
+    ]
+  },
+  {
+    "query": "2013 Mazda Mazda3 Hatchback",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mazda3",
+      "Mazda3 Sedan",
+      "Mazdaspeed3"
+    ]
+  },
+  {
+    "query": "2013 Mazda Mazda3 Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mazda3",
+      "Mazda3 Hatchback"
+    ]
   }
 ]
