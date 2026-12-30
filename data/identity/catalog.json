@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-30-us-appearance-packages",
+  "revision": "2026-12-30-silverado-ev-years",
   "identities": [
     {
       "id": "bmw:4",
@@ -7521,10 +7521,15 @@
       "names": [],
       "parentId": "chevrolet:silverado-ev",
       "evidenceIds": [
-        "oem:chevrolet-silverado-ev-first"
+        "oem:chevrolet-silverado-ev-first",
+        "nhtsa:chevrolet-silverado-ev-2025-2026",
+        "oem:chevrolet-silverado-ev-2027"
       ],
       "years": [
-        2024
+        2024,
+        2025,
+        2026,
+        2027
       ],
       "yearBasis": "catalog-year",
       "markets": [
@@ -25275,6 +25280,66 @@
       "vehicleTypeId": 3,
       "evidenceIds": [
         "oem:chevrolet-silverado-ev-first"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-ev",
+      "year": 2025,
+      "makeId": 467,
+      "modelId": 2050842347,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "nhtsa:chevrolet-silverado-ev-2025-2026"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-ev:first",
+      "year": 2025,
+      "makeId": 467,
+      "modelId": 2050842347,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "nhtsa:chevrolet-silverado-ev-2025-2026"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-ev",
+      "year": 2026,
+      "makeId": 467,
+      "modelId": 2050842347,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "nhtsa:chevrolet-silverado-ev-2025-2026"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-ev:first",
+      "year": 2026,
+      "makeId": 467,
+      "modelId": 2050842347,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "nhtsa:chevrolet-silverado-ev-2025-2026"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-ev",
+      "year": 2027,
+      "makeId": 467,
+      "modelId": 2050842347,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:chevrolet-silverado-ev-2027"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-ev:first",
+      "year": 2027,
+      "makeId": 467,
+      "modelId": 2050842347,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:chevrolet-silverado-ev-2027"
       ]
     },
     {
@@ -43163,6 +43228,20 @@
       "url": "https://www.cars.com/research/gmc-canyon-2026/trims",
       "retrievedAt": "2026-12-30",
       "note": "Cars.com lists the 4WD AT4 among the 2026 GMC Canyon trims. It dates the grade; it does not describe its exterior."
+    },
+    {
+      "id": "nhtsa:chevrolet-silverado-ev-2025-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://api.nhtsa.gov/SafetyRatings/modelyear/2026/make/chevrolet",
+      "retrievedAt": "2026-12-30",
+      "note": "NHTSA's safety ratings list the Chevrolet Silverado EV beside the Silverado 1500 for 2026, and the 2025 list (same address with 2025) does too."
+    },
+    {
+      "id": "oem:chevrolet-silverado-ev-2027",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.chevrolet.com/electric/2027-silverado-ev",
+      "retrievedAt": "2026-12-30",
+      "note": "Chevrolet's U.S. site offers the 2027 Silverado EV."
     }
   ],
   "homologation": [],

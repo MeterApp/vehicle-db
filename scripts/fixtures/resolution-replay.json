@@ -62855,5 +62855,505 @@
       "740",
       "760 ESTATE"
     ]
+  },
+  {
+    "query": "1981 Plymouth Reliant",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Reliant Wagon",
+      "Caravelle"
+    ]
+  },
+  {
+    "query": "1989 Plymouth Reliant",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Reliant Wagon",
+      "Caravelle"
+    ]
+  },
+  {
+    "query": "1981 Plymouth Reliant Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Reliant"
+    ]
+  },
+  {
+    "query": "1988 Plymouth Reliant Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Reliant"
+    ]
+  },
+  {
+    "query": "1982 Plymouth Gran Fury",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Reliant",
+      "Caravelle"
+    ]
+  },
+  {
+    "query": "1989 Plymouth Gran Fury",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Reliant",
+      "Caravelle"
+    ]
+  },
+  {
+    "query": "1985 Plymouth Caravelle",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Reliant",
+      "Gran Fury"
+    ]
+  },
+  {
+    "query": "1988 Plymouth Caravelle",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Reliant",
+      "Gran Fury"
+    ]
+  },
+  {
+    "query": "1984 Plymouth Colt Vista",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Colt"
+    ]
+  },
+  {
+    "query": "1985 Plymouth Colt Vista",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Colt"
+    ]
+  },
+  {
+    "query": "1991 Plymouth Colt Vista",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Colt"
+    ]
+  },
+  {
+    "query": "1984 Plymouth Colt",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Colt Vista"
+    ]
+  },
+  {
+    "query": "1989 Plymouth Colt",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Colt Vista"
+    ]
+  },
+  {
+    "query": "1983 Plymouth Turismo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Horizon"
+    ]
+  },
+  {
+    "query": "1987 Plymouth Turismo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Horizon"
+    ]
+  },
+  {
+    "query": "1984 Plymouth Horizon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Turismo"
+    ]
+  },
+  {
+    "query": "1989 Plymouth Horizon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Turismo"
+    ]
+  },
+  {
+    "query": "1987 Plymouth Sundance",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Reliant"
+    ]
+  },
+  {
+    "query": "1989 Plymouth Acclaim",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Reliant"
+    ]
+  },
+  {
+    "query": "2009 Volkswagen CC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Passat",
+      "CC Shooting Brake"
+    ]
+  },
+  {
+    "query": "2010 Volkswagen CC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Passat",
+      "CC Shooting Brake"
+    ]
+  },
+  {
+    "query": "1987 Volkswagen Fox",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fox Wagon"
+    ]
+  },
+  {
+    "query": "1987 Volkswagen Fox Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fox"
+    ]
+  },
+  {
+    "query": "1990 Volkswagen Fox Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fox"
+    ]
+  },
+  {
+    "query": "2008 Volkswagen Jetta SportWagen",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Jetta",
+      "Golf Wagon"
+    ]
+  },
+  {
+    "query": "2010 Volkswagen Golf Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Golf",
+      "Jetta SportWagen"
+    ]
+  },
+  {
+    "query": "2014 Volkswagen Golf Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Golf",
+      "Jetta SportWagen"
+    ]
+  },
+  {
+    "query": "1995 Chevrolet Blazer 2-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Blazer 4-Door",
+      "Blazer"
+    ]
+  },
+  {
+    "query": "1995 Chevrolet Blazer 4-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Blazer 2-Door",
+      "Blazer"
+    ]
+  },
+  {
+    "query": "2005 Chevrolet Blazer 2-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Blazer 4-Door",
+      "Blazer"
+    ]
+  },
+  {
+    "query": "2005 Chevrolet Blazer 4-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Blazer 2-Door",
+      "Blazer"
+    ]
+  },
+  {
+    "query": "2007 Chevrolet Silverado Classic 1500",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 1500 Crew Cab"
+    ]
+  },
+  {
+    "query": "2007 GMC Sierra Classic 1500",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sierra",
+      "Sierra 1500"
+    ]
+  },
+  {
+    "query": "2025 Chevrolet Silverado EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 4WD"
+    ]
+  },
+  {
+    "query": "2026 Chevrolet Silverado EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 4WD"
+    ]
+  },
+  {
+    "query": "2027 Chevrolet Silverado EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Silverado",
+      "Silverado 4WD"
+    ]
+  },
+  {
+    "query": "2023 Mitsubishi Delica Mini",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Delica"
+    ]
+  },
+  {
+    "query": "2026 Mitsubishi Delica Mini",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Delica"
+    ]
+  },
+  {
+    "query": "2006 Nissan Crew",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cedric"
+    ]
+  },
+  {
+    "query": "2009 Nissan Crew",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cedric"
+    ]
   }
 ]
