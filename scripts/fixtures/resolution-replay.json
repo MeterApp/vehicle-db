@@ -59961,5 +59961,363 @@
     "forbiddenModelNames": [
       "Mono"
     ]
+  },
+  {
+    "query": "1987 Chrysler Conquest",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Starion"
+    ]
+  },
+  {
+    "query": "1989 Chrysler Conquest",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Starion"
+    ]
+  },
+  {
+    "query": "1985 Plymouth Conquest",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Laser",
+      "Starion"
+    ]
+  },
+  {
+    "query": "1984 Chrysler Laser",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Daytona",
+      "LeBaron"
+    ]
+  },
+  {
+    "query": "1986 Chrysler Laser",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Daytona",
+      "LeBaron"
+    ]
+  },
+  {
+    "query": "1983 Chrysler Fifth Avenue",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "New Yorker"
+    ]
+  },
+  {
+    "query": "1988 Chrysler Fifth Avenue",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "New Yorker"
+    ]
+  },
+  {
+    "query": "1992 Chrysler Fifth Avenue",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "New Yorker",
+      "Imperial"
+    ]
+  },
+  {
+    "query": "1984 Chrysler New Yorker",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fifth Avenue",
+      "E Class"
+    ]
+  },
+  {
+    "query": "1989 Chrysler New Yorker",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fifth Avenue"
+    ]
+  },
+  {
+    "query": "1984 Chrysler E Class",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "New Yorker"
+    ]
+  },
+  {
+    "query": "1984 Chrysler Executive Limousine",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LeBaron",
+      "New Yorker"
+    ]
+  },
+  {
+    "query": "1986 Chrysler Executive Limousine",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LeBaron",
+      "New Yorker"
+    ]
+  },
+  {
+    "query": "1989 Chrysler TC",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LeBaron",
+      "LeBaron Convertible",
+      "Town and Country"
+    ]
+  },
+  {
+    "query": "1984 Chrysler Town and Country Wagon",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Town and Country",
+      "LeBaron"
+    ]
+  },
+  {
+    "query": "1988 Chrysler Town and Country Wagon",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Town and Country",
+      "LeBaron"
+    ]
+  },
+  {
+    "query": "1987 Saab 900 Cabriolet",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "900",
+      "9000"
+    ]
+  },
+  {
+    "query": "1991 Saab 900 Cabriolet",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "900",
+      "9000"
+    ]
+  },
+  {
+    "query": "1985 Saab 900",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "900 CABRIOLET",
+      "9000"
+    ]
+  },
+  {
+    "query": "1987 Saab 9000",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "900",
+      "9000 CD"
+    ]
+  },
+  {
+    "query": "1990 Saab 9000 CD",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "9000",
+      "9000 CS"
+    ]
+  },
+  {
+    "query": "1994 Saab 9000 CD",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "9000",
+      "9000 CS"
+    ]
+  },
+  {
+    "query": "2018 Ferrari Monza SP1",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MONZA SP2"
+    ]
+  },
+  {
+    "query": "2018 Ferrari Monza SP2",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MONZA SP1"
+    ]
+  },
+  {
+    "query": "2022 BYD Seal",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SEAL U",
+      "SEALION"
+    ]
+  },
+  {
+    "query": "1969 Ford Mustang Mach 1",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang",
+      "Mustang Mach-E"
+    ]
+  },
+  {
+    "query": "2004 Ford Mustang Mach 1",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang",
+      "Mustang Mach-E"
+    ]
+  },
+  {
+    "query": "2021 Ford Mustang Mach 1",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang",
+      "Mustang Mach-E"
+    ]
+  },
+  {
+    "query": "1962 Ford Zodiac",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ZEPHYR"
+    ]
+  },
+  {
+    "query": "1966 Ford Zodiac",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ZEPHYR"
+    ]
+  },
+  {
+    "query": "1965 Ford Zephyr",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Zodiac"
+    ]
+  },
+  {
+    "query": "2001 Holden Barina 5-Door",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Barina 3-Door",
+      "BARINA"
+    ]
+  },
+  {
+    "query": "2002 Holden Barina 3-Door",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Barina 5-Door",
+      "BARINA"
+    ]
+  },
+  {
+    "query": "2001 Holden Barina",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Barina 3-Door"
+    ]
+  },
+  {
+    "query": "1997 Holden Commodore",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Commodore Wagon",
+      "UTE"
+    ]
+  },
+  {
+    "query": "1984 Holden Commodore",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Commodore Wagon"
+    ]
+  },
+  {
+    "query": "1997 Holden Commodore Wagon",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMMODORE"
+    ]
+  },
+  {
+    "query": "2015 Holden Commodore Wagon",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "COMMODORE"
+    ]
+  },
+  {
+    "query": "1965 Ford Mustang",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang Mach 1",
+      "Mustang Convertible",
+      "Mustang GT"
+    ]
+  },
+  {
+    "query": "1969 Ford Mustang",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang Mach 1",
+      "Mustang Convertible",
+      "Mustang GT"
+    ]
+  },
+  {
+    "query": "1974 Ford Mustang",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang Mach 1",
+      "Mustang Convertible",
+      "Mustang GT"
+    ]
   }
 ]
