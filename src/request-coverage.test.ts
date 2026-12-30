@@ -1680,3 +1680,21 @@ test("A5 and S5 bodies, early Range Rovers, 80s, 90s and 504s keep to their date
   expect(years("PEUGEOT", "504 Coupe")).toEqual(run(1969, 1983));
   expect(years("PEUGEOT", "504 Cabriolet")).toEqual(run(1969, 1983));
 });
+
+test("Avante, Santa Fe XL, Rio Sedan, LeBaron bodies and SVR Jaguars keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("HYUNDAI", "Avante")).toEqual(run(1995, 2026));
+  expect(years("HYUNDAI", "Santa Fe XL")).toEqual(run(2013, 2026));
+  expect(years("KIA", "Rio Sedan")).toEqual(run(2001, 2023));
+  expect(years("JAGUAR", "F-Pace SVR")).toEqual(run(2018, 2026));
+  expect(years("JAGUAR", "F-Type SVR Coupe")).toEqual(run(2016, 2020));
+  expect(years("CHRYSLER", "LeBaron")).toEqual(run(1978, 1995));
+  expect(years("CHRYSLER", "LeBaron Convertible")).toEqual(run(1982, 1995));
+  expect(years("CHRYSLER", "LeBaron GTS")).toEqual(run(1985, 1989));
+  expect(years("FORD", "Sportka")).toEqual(run(2003, 2008));
+  expect(years("MERCEDES-BENZ", "AMG GLE 63 S")).toEqual(run(2015, 2026));
+  expect(years("MERCEDES-BENZ", "Maybach GLS")).toEqual(run(2021, 2026));
+});

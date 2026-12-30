@@ -59085,5 +59085,446 @@
       "504",
       "504 COUPE"
     ]
+  },
+  {
+    "query": "2021 Mercedes-Benz AMG GLE 63 S",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG GLE 63",
+      "AMG GLE 63 S 4MATIC+ COUPE",
+      "AMG GLE 53",
+      "GLE"
+    ]
+  },
+  {
+    "query": "2023 Mercedes-Benz AMG GLE 63 S",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG GLE 63",
+      "AMG GLE 63 S 4MATIC+ COUPE",
+      "AMG GLE 53",
+      "GLE"
+    ]
+  },
+  {
+    "query": "2026 Mercedes-Benz AMG GLE 63 S",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG GLE 63",
+      "AMG GLE 63 S 4MATIC+ COUPE",
+      "AMG GLE 53",
+      "GLE"
+    ]
+  },
+  {
+    "query": "2020 Mercedes-Benz AMG GLE 63",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG GLE 63 4MATIC+ COUPE",
+      "AMG GLE 53",
+      "GLE"
+    ]
+  },
+  {
+    "query": "2021 Mercedes-Benz AMG GLE 63",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG GLE 63 4MATIC+ COUPE",
+      "AMG GLE 53",
+      "GLE"
+    ]
+  },
+  {
+    "query": "2023 Mercedes-Benz AMG GLE 63",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG GLE 63 4MATIC+ COUPE",
+      "AMG GLE 53",
+      "GLE"
+    ]
+  },
+  {
+    "query": "2021 Mercedes-Benz Maybach GLS",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLS",
+      "MAYBACH EQS",
+      "MAYBACH S-CLASS"
+    ]
+  },
+  {
+    "query": "2022 Mercedes-Benz Maybach GLS",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLS",
+      "MAYBACH EQS",
+      "MAYBACH S-CLASS"
+    ]
+  },
+  {
+    "query": "2026 Mercedes-Benz Maybach GLS",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GLS",
+      "MAYBACH EQS",
+      "MAYBACH S-CLASS"
+    ]
+  },
+  {
+    "query": "2013 Hyundai Santa Fe XL",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Santa Fe",
+      "SANTA FE",
+      "Santa Fe Sport"
+    ]
+  },
+  {
+    "query": "2014 Hyundai Santa Fe XL",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Santa Fe",
+      "SANTA FE",
+      "Santa Fe Sport"
+    ]
+  },
+  {
+    "query": "2018 Hyundai Santa Fe XL",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Santa Fe",
+      "SANTA FE",
+      "Santa Fe Sport"
+    ]
+  },
+  {
+    "query": "1986 Autokraft Limited A.C. Mkiv",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobra GT Roadster"
+    ]
+  },
+  {
+    "query": "1987 Autokraft Limited A.C. Mkiv",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobra GT Roadster"
+    ]
+  },
+  {
+    "query": "1992 Autokraft Limited A.C. Mark IV",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobra GT Roadster"
+    ]
+  },
+  {
+    "query": "1993 Autokraft Limited A.C. Mark IV",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobra GT Roadster"
+    ]
+  },
+  {
+    "query": "1995 Hyundai Avante",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Accent",
+      "Sonata"
+    ]
+  },
+  {
+    "query": "2003 Hyundai Avante",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Accent",
+      "Sonata"
+    ]
+  },
+  {
+    "query": "2020 Hyundai Avante",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Accent",
+      "Sonata"
+    ]
+  },
+  {
+    "query": "2024 Hyundai Avante",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Accent",
+      "Sonata"
+    ]
+  },
+  {
+    "query": "2026 Hyundai Avante",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Accent",
+      "Sonata"
+    ]
+  },
+  {
+    "query": "2003 Ford Sportka",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KA",
+      "STREETKA",
+      "STREET KA"
+    ]
+  },
+  {
+    "query": "2008 Ford Sportka",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "KA",
+      "STREETKA",
+      "STREET KA"
+    ]
+  },
+  {
+    "query": "1963 Ford Corsair",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CORTINA",
+      "CONSUL"
+    ]
+  },
+  {
+    "query": "1967 Ford Corsair",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CORTINA",
+      "CONSUL"
+    ]
+  },
+  {
+    "query": "1970 Ford Corsair",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CORTINA",
+      "CONSUL"
+    ]
+  },
+  {
+    "query": "2001 Kia Rio Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rio",
+      "RIO HATCHBACK"
+    ]
+  },
+  {
+    "query": "2009 Kia Rio Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rio",
+      "RIO HATCHBACK"
+    ]
+  },
+  {
+    "query": "2011 Kia Rio Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rio",
+      "RIO HATCHBACK"
+    ]
+  },
+  {
+    "query": "2021 Kia Rio Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rio",
+      "RIO HATCHBACK"
+    ]
+  },
+  {
+    "query": "2023 Kia Rio Sedan",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rio",
+      "RIO HATCHBACK"
+    ]
+  },
+  {
+    "query": "2018 Jaguar F-Pace SVR",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-PACE",
+      "F-Type SVR Coupe"
+    ]
+  },
+  {
+    "query": "2019 Jaguar F-Pace SVR",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-PACE",
+      "F-Type SVR Coupe"
+    ]
+  },
+  {
+    "query": "2021 Jaguar F-Pace SVR",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-PACE",
+      "F-Type SVR Coupe"
+    ]
+  },
+  {
+    "query": "2016 Jaguar F-Type SVR Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-TYPE",
+      "F-Type SVR Convertible"
+    ]
+  },
+  {
+    "query": "2020 Jaguar F-Type SVR Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-TYPE",
+      "F-Type SVR Convertible"
+    ]
+  },
+  {
+    "query": "2019 Jaguar F-Type SVR Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-TYPE",
+      "F-Type SVR Coupe",
+      "F-TYPE SVR COUPE"
+    ]
+  },
+  {
+    "query": "2020 Jaguar F-Type SVR Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-TYPE",
+      "F-Type SVR Coupe",
+      "F-TYPE SVR COUPE"
+    ]
+  },
+  {
+    "query": "1978 Chrysler LeBaron",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LeBaron Convertible",
+      "LeBaron GTS"
+    ]
+  },
+  {
+    "query": "1982 Chrysler LeBaron",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LeBaron Convertible",
+      "LeBaron GTS"
+    ]
+  },
+  {
+    "query": "1986 Chrysler LeBaron",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LeBaron Convertible",
+      "LeBaron GTS"
+    ]
+  },
+  {
+    "query": "1989 Chrysler LeBaron",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LeBaron Convertible",
+      "LeBaron GTS"
+    ]
+  },
+  {
+    "query": "1982 Chrysler LeBaron Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LeBaron",
+      "LE BARON",
+      "LeBaron GTS"
+    ]
+  },
+  {
+    "query": "1988 Chrysler LeBaron Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LeBaron",
+      "LE BARON",
+      "LeBaron GTS"
+    ]
+  },
+  {
+    "query": "1995 Chrysler LeBaron Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LeBaron",
+      "LE BARON",
+      "LeBaron GTS"
+    ]
+  },
+  {
+    "query": "1985 Chrysler LeBaron GTS",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LeBaron",
+      "LeBaron Convertible"
+    ]
+  },
+  {
+    "query": "1989 Chrysler LeBaron GTS",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LeBaron",
+      "LeBaron Convertible"
+    ]
   }
 ]
