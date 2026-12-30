@@ -1168,7 +1168,7 @@ test("Suzuki's US soft-tops and hardtop, the Chinese TANK 300, Indonesia's Livin
   expect(years("NISSAN", "Livina", 7)).toEqual([...run(2009, 2014), ...run(2019, 2022)]);
   expect(years("VOLKSWAGEN", "CrossPolo", 2)).toEqual(run(2006, 2018));
   expect(years("VOLKSWAGEN", "CrossTouran", 2)).toEqual(run(2007, 2014));
-  expect(years("VOLKSWAGEN", "CrossGolf", 2)).toEqual([2008]);
+  expect(years("VOLKSWAGEN", "CrossGolf", 2)).toEqual(run(2007, 2013));
   const fendt: Record<string, number[]> = {
     "207": run(2010, 2019), "208": run(2010, 2026), "209": run(2010, 2026), "210": run(2010, 2026), "211": run(2010, 2026),
     "309": run(2006, 2016), "310": run(2003, 2020), "311": run(2006, 2026), "312": run(2006, 2026), "313": run(2012, 2026),
@@ -1875,4 +1875,26 @@ test("US, Rolls-Royce and Maybach body rows keep to their dated years", () => {
   expect(years("MAYBACH", "62 S")).toEqual(run(2007, 2012));
   expect(years("MAYBACH", "Landaulet")).toEqual([2012]);
   expect(years("GMC", "Envoy XUV")).toEqual(run(2004, 2006));
+});
+
+test("Ram, Saleen, TVR, Isuzu and CrossGolf rows keep to their dated years, coupe and open car apart", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("RAM", "3500")).toEqual(run(2010, 2027));
+  expect(years("RAM", "2500")).toEqual(run(2010, 2027));
+  expect(years("SALEEN", "S281")).toEqual(run(1999, 2009));
+  // The 2009 source names the S281 family without a body.
+  expect(years("SALEEN", "S281 Convertible")).toEqual(run(1999, 2008));
+  expect(years("SALEEN", "S331")).toEqual([2007, 2008]);
+  expect(years("TVR", "280i Coupe")).toEqual([1985, 1986]);
+  expect(years("TVR", "280i Convertible")).toEqual([1985, 1986]);
+  expect(years("LAMBORGHINI", "Gallardo Spyder")).toEqual(run(2005, 2014));
+  expect(years("AUDI", "R8 Spyder")).toEqual(run(2011, 2025));
+  expect(years("MERCURY", "Marauder")).toEqual([2003, 2004]);
+  // Not sold from 1995 to 1997; renamed Rodeo Sport for 2001.
+  expect(years("ISUZU", "Amigo")).toEqual([...run(1989, 1994), ...run(1998, 2000)]);
+  expect(years("ISUZU", "Rodeo Sport")).toEqual([2001, 2002, 2003]);
+  expect(years("VOLKSWAGEN", "CrossGolf")).toEqual(run(2007, 2013));
 });
