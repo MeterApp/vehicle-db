@@ -504,7 +504,7 @@
     "options": {
       "market": "GB"
     },
-    "expectedStatus": "YEAR_UNVERIFIED",
+    "expectedStatus": "SCOPE_UNVERIFIED",
     "forbiddenModelNames": [
       "CEED",
       "CEED SW"
@@ -548,7 +548,7 @@
     "options": {
       "market": "GB"
     },
-    "expectedStatus": "YEAR_UNVERIFIED",
+    "expectedStatus": "SCOPE_UNVERIFIED",
     "forbiddenModelNames": [
       "CLIO",
       "CLIO GRANDTOUR"
@@ -592,7 +592,7 @@
     "options": {
       "market": "GB"
     },
-    "expectedStatus": "YEAR_UNVERIFIED",
+    "expectedStatus": "SCOPE_UNVERIFIED",
     "forbiddenModelNames": [
       "406"
     ]
@@ -62688,6 +62688,172 @@
       "Golf",
       "GOLF PLUS",
       "CrossPolo"
+    ]
+  },
+  {
+    "query": "2013 Renault Clio Sport Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CLIO",
+      "CLIO 3-DOOR"
+    ]
+  },
+  {
+    "query": "2020 Renault Clio Sport Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CLIO",
+      "CLIO 3-DOOR"
+    ]
+  },
+  {
+    "query": "2017 Kia Ceed Sportswagon",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CEED",
+      "PROCEED",
+      "XCEED"
+    ]
+  },
+  {
+    "query": "2026 Kia Ceed Sportswagon",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CEED",
+      "PROCEED",
+      "XCEED"
+    ]
+  },
+  {
+    "query": "2017 Kia Optima Sportswagon",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "OPTIMA"
+    ]
+  },
+  {
+    "query": "2020 Kia Optima Sportswagon",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "OPTIMA"
+    ]
+  },
+  {
+    "query": "1997 Peugeot 306 Estate",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "306",
+      "306 3-DOOR"
+    ]
+  },
+  {
+    "query": "2002 Peugeot 306 Estate",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "306",
+      "306 3-DOOR"
+    ]
+  },
+  {
+    "query": "1997 Peugeot 406 Estate",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "406",
+      "406 COUPE"
+    ]
+  },
+  {
+    "query": "2004 Peugeot 406 Estate",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "406",
+      "406 COUPE"
+    ]
+  },
+  {
+    "query": "2010 Saab 9-5 SportCombi",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "9-5"
+    ]
+  },
+  {
+    "query": "2005 Saab 9-3 SportCombi",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "9-3"
+    ]
+  },
+  {
+    "query": "1985 Volvo 740 Estate",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "740",
+      "760 ESTATE"
+    ]
+  },
+  {
+    "query": "1989 Volvo 740 Estate",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "740",
+      "760 ESTATE"
     ]
   }
 ]

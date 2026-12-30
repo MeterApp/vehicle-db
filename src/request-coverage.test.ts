@@ -679,7 +679,9 @@ test("dated Renault UK pages add the Clio Sport Tourer estate without replacing 
     expect(hit?.years).toContain(year);
     expect(resolveVehicle(`${year} Renault Clio Sport Tourer`, { market: "GB" }).status).toBe("MATCHED");
   }
-  for (const year of [2007, 2013]) {
+  // The Dutch register dates it to 2020; Renault UK's pages only to 2012.
+  expect(resolveVehicle("2013 Renault Clio Sport Tourer", { market: "GB" }).status).toBe("SCOPE_UNVERIFIED");
+  for (const year of [2007, 2021]) {
     expect(searchVehicles(`${year} Renault Clio Sport Tourer`, { fuzzy: false }).find(r => r.kind === "model")).toBeUndefined();
     expect(resolveVehicle(`${year} Renault Clio Sport Tourer`, { market: "GB" }).status).toBe("YEAR_UNVERIFIED");
   }
@@ -694,8 +696,9 @@ test("dated Renault UK pages add the Clio Sport Tourer estate without replacing 
 });
 
 test("dated Peugeot UK showroom pages add the 306 Estate and 406 Estate without replacing the 306, 406 or NL 306 Break rows", () => {
-  const ranges: Array<[string, number, number]> = [["306 ESTATE", 1999, 2001], ["406 ESTATE", 1999, 2003]];
-  for (const [model, first, last] of ranges) {
+  // UK pages date the middle years; the Dutch register adds the years either side.
+  const ranges: Array<[string, number, number, number, number]> = [["306 ESTATE", 1999, 2001, 1997, 2002], ["406 ESTATE", 1999, 2003, 1997, 2004]];
+  for (const [model, first, last, registerFirst, registerLast] of ranges) {
     const name = `Peugeot ${model.split(" ")[0]} Estate`;
     for (let year = first; year <= last; year++) {
       const hit = searchVehicles(`${year} ${name}`, { fuzzy: false }).find(r => r.kind === "model");
@@ -704,7 +707,8 @@ test("dated Peugeot UK showroom pages add the 306 Estate and 406 Estate without 
       expect(hit?.years).toContain(year);
       expect(resolveVehicle(`${year} ${name}`, { market: "GB" }).status).toBe("MATCHED");
     }
-    for (const year of [first - 1, last + 1]) {
+    for (const year of [first - 1, last + 1]) expect(resolveVehicle(`${year} ${name}`, { market: "GB" }).status).toBe("SCOPE_UNVERIFIED");
+    for (const year of [registerFirst - 1, registerLast + 1]) {
       expect(searchVehicles(`${year} ${name}`, { fuzzy: false }).find(r => r.kind === "model")).toBeUndefined();
       expect(resolveVehicle(`${year} ${name}`, { market: "GB" }).status).toBe("YEAR_UNVERIFIED");
     }
@@ -1897,4 +1901,24 @@ test("Ram, Saleen, TVR, Isuzu and CrossGolf rows keep to their dated years, coup
   expect(years("ISUZU", "Amigo")).toEqual([...run(1989, 1994), ...run(1998, 2000)]);
   expect(years("ISUZU", "Rodeo Sport")).toEqual([2001, 2002, 2003]);
   expect(years("VOLKSWAGEN", "CrossGolf")).toEqual(run(2007, 2013));
+});
+
+test("estates run through every year the Dutch register dates, and stop where the body left sale", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  // The fifth Clio has no estate.
+  expect(years("RENAULT", "Clio Sport Tourer")).toEqual(run(2008, 2020));
+  expect(years("KIA", "Ceed Sportswagon")).toEqual(run(2012, 2026));
+  // Sold as the K5 saloon only after this body.
+  expect(years("KIA", "Optima Sportswagon")).toEqual(run(2016, 2020));
+  expect(years("PEUGEOT", "306 Estate")).toEqual(run(1997, 2002));
+  expect(years("PEUGEOT", "406 Estate")).toEqual(run(1997, 2004));
+  // One body under two names, never both in a year; the second 9-5 has no estate.
+  expect(years("SAAB", "9-5 Wagon")).toEqual(run(1999, 2005));
+  expect(years("SAAB", "9-5 Estate")).toEqual([]);
+  expect(years("SAAB", "9-5 SportCombi")).toEqual(run(2006, 2010));
+  expect(years("SAAB", "9-3 SportCombi")).toEqual(run(2005, 2012));
+  expect(years("VOLVO", "740 Estate")).toEqual(run(1985, 1992));
 });
