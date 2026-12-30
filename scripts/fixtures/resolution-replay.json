@@ -59526,5 +59526,440 @@
       "LeBaron",
       "LeBaron Convertible"
     ]
+  },
+  {
+    "query": "1976 Lotus Esprit",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Turbo Esprit",
+      "ELITE",
+      "ECLAT",
+      "EXCEL"
+    ]
+  },
+  {
+    "query": "1984 Lotus Esprit",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Turbo Esprit",
+      "ELITE",
+      "ECLAT",
+      "EXCEL"
+    ]
+  },
+  {
+    "query": "1989 Lotus Esprit",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Turbo Esprit",
+      "ELITE",
+      "ECLAT",
+      "EXCEL"
+    ]
+  },
+  {
+    "query": "1981 Lotus Turbo Esprit",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Esprit"
+    ]
+  },
+  {
+    "query": "1989 Lotus Turbo Esprit",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Esprit"
+    ]
+  },
+  {
+    "query": "1968 Jaguar XJ",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJS",
+      "XJ-S",
+      "XJ-SC",
+      "XJ6",
+      "XJ12",
+      "XJR"
+    ]
+  },
+  {
+    "query": "1979 Jaguar XJ",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJS",
+      "XJ-S",
+      "XJ-SC",
+      "XJ6",
+      "XJ12",
+      "XJR"
+    ]
+  },
+  {
+    "query": "1985 Jaguar XJ",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJS",
+      "XJ-S",
+      "XJ-SC",
+      "XJ6",
+      "XJ12",
+      "XJR"
+    ]
+  },
+  {
+    "query": "1989 Jaguar XJ",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJS",
+      "XJ-S",
+      "XJ-SC",
+      "XJ6",
+      "XJ12",
+      "XJR"
+    ]
+  },
+  {
+    "query": "2001 Jaguar XJ",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJS",
+      "XJ-S",
+      "XJ-SC",
+      "XJ6",
+      "XJ12",
+      "XJR"
+    ]
+  },
+  {
+    "query": "1968 Jaguar XJ6",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJ",
+      "XJ12",
+      "XJS"
+    ]
+  },
+  {
+    "query": "1985 Jaguar XJ6",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJ",
+      "XJ12",
+      "XJS"
+    ]
+  },
+  {
+    "query": "1972 Jaguar XJ12",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJ",
+      "XJ6",
+      "XJS"
+    ]
+  },
+  {
+    "query": "1985 Jaguar XJ12",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJ",
+      "XJ6",
+      "XJS"
+    ]
+  },
+  {
+    "query": "1975 Jaguar XJS",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJ",
+      "XJ-SC",
+      "XJ-S CONVERTIBLE"
+    ]
+  },
+  {
+    "query": "1983 Jaguar XJS",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJ",
+      "XJ-SC",
+      "XJ-S CONVERTIBLE"
+    ]
+  },
+  {
+    "query": "1985 Jaguar XJ-SC",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJS",
+      "XJ-S",
+      "XJ-S CONVERTIBLE",
+      "XJ"
+    ]
+  },
+  {
+    "query": "1989 Jaguar XJ-SC",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJS",
+      "XJ-S",
+      "XJ-S CONVERTIBLE",
+      "XJ"
+    ]
+  },
+  {
+    "query": "1988 Jaguar XJ-S Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJS",
+      "XJ-S",
+      "XJ-SC"
+    ]
+  },
+  {
+    "query": "1996 Jaguar XJ-S Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJS",
+      "XJ-S",
+      "XJ-SC"
+    ]
+  },
+  {
+    "query": "1977 Mitsubishi Galant",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galant Hatchback",
+      "Galant Estate",
+      "Galant Sigma",
+      "Colt Galant"
+    ]
+  },
+  {
+    "query": "1985 Mitsubishi Galant",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galant Hatchback",
+      "Galant Estate",
+      "Galant Sigma",
+      "Colt Galant"
+    ]
+  },
+  {
+    "query": "1989 Mitsubishi Galant",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galant Hatchback",
+      "Galant Estate",
+      "Galant Sigma",
+      "Colt Galant"
+    ]
+  },
+  {
+    "query": "1989 Mitsubishi Galant Hatchback",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galant",
+      "Galant Estate"
+    ]
+  },
+  {
+    "query": "1995 Mitsubishi Galant Hatchback",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galant",
+      "Galant Estate"
+    ]
+  },
+  {
+    "query": "1988 Mitsubishi Galant Sigma",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galant",
+      "Sigma"
+    ]
+  },
+  {
+    "query": "1989 Mitsubishi Sigma",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Galant"
+    ]
+  },
+  {
+    "query": "1979 Peugeot 505",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "505 Estate",
+      "504"
+    ]
+  },
+  {
+    "query": "1985 Peugeot 505",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "505 Estate",
+      "504"
+    ]
+  },
+  {
+    "query": "1989 Peugeot 505",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "505 Estate",
+      "504"
+    ]
+  },
+  {
+    "query": "1982 Peugeot 505 Estate",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "505"
+    ]
+  },
+  {
+    "query": "1985 Peugeot 505 Estate",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "505"
+    ]
+  },
+  {
+    "query": "1992 Peugeot 505 Estate",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "505"
+    ]
+  },
+  {
+    "query": "1984 Bitter SC",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": []
+  },
+  {
+    "query": "1985 Bitter SC",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": []
+  },
+  {
+    "query": "1987 Bitter SC",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": []
+  },
+  {
+    "query": "1987 CCC Engineering Duntov GT",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette"
+    ]
+  },
+  {
+    "query": "1988 CCC Engineering Duntov GT",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Corvette"
+    ]
+  },
+  {
+    "query": "2003 Dodge SX 2.0",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Neon",
+      "SRT-4"
+    ]
+  },
+  {
+    "query": "2005 Dodge SX 2.0",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Neon",
+      "SRT-4"
+    ]
+  },
+  {
+    "query": "2011 BAC Mono",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mono R"
+    ]
+  },
+  {
+    "query": "2019 BAC Mono",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mono R"
+    ]
+  },
+  {
+    "query": "2023 BAC Mono",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mono R"
+    ]
+  },
+  {
+    "query": "2027 BAC Mono",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mono R"
+    ]
+  },
+  {
+    "query": "2020 BAC Mono R",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mono"
+    ]
+  },
+  {
+    "query": "2022 BAC Mono R",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mono"
+    ]
   }
 ]
