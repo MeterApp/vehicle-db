@@ -1852,3 +1852,25 @@ test("the Volvo 760 estate is its own row beside the saloon", () => {
   for (let year = 1985; year <= 1990; year += 1) expect(years("760 ESTATE")).toContain(year);
   for (let year = 1982; year <= 1991; year += 1) expect(years("760")).toContain(year);
 });
+
+test("US, Rolls-Royce and Maybach body rows keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  // The five-door of 2001-2005 and the hatchback of 2013-2020; nothing carried the name between them.
+  expect(years("HYUNDAI", "Elantra GT")).toEqual([...run(2001, 2005), ...run(2013, 2020)]);
+  expect(years("HYUNDAI", "Elantra Touring")).toEqual(run(2009, 2012));
+  expect(years("RENAULT", "18i Sportwagon")).toEqual(run(1984, 1986));
+  // The two-door to 2003, then the four-door Sport.
+  expect(years("FORD", "Explorer Sport")).toEqual([...run(1991, 2003), ...run(2012, 2019)]);
+  expect(years("FORD", "ZX2")).toEqual(run(1998, 2003));
+  for (const cab of ["Regular Cab", "Super Cab", "Super Crew"]) expect(years("FORD", `Foose F150 ${cab}`)).toEqual([2008]);
+  expect(years("ROLLS-ROYCE", "Phantom Coupe")).toEqual([...run(2008, 2017), 2020]);
+  expect(years("ROLLS-ROYCE", "Phantom Drophead Coupe").filter(y => y <= 2017)).toEqual(run(2007, 2017));
+  expect(years("ROLLS-ROYCE", "Phantom EWB")).toEqual(run(2005, 2025));
+  expect(years("MAYBACH", "57 S")).toEqual(run(2006, 2012));
+  expect(years("MAYBACH", "62 S")).toEqual(run(2007, 2012));
+  expect(years("MAYBACH", "Landaulet")).toEqual([2012]);
+  expect(years("GMC", "Envoy XUV")).toEqual(run(2004, 2006));
+});

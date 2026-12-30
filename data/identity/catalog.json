@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-09-us-catalog-body-lines",
+  "revision": "2026-12-30-us-appearance-packages",
   "identities": [
     {
       "id": "bmw:4",
@@ -15347,6 +15347,280 @@
       "evidenceIds": [
         "oem:toyota-ca-rav4-gr-sport-2026",
         "oem:car-and-driver-rav4-gr-sport-2026"
+      ]
+    },
+    {
+      "id": "hyundai:palisade",
+      "kind": "line",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "Palisade",
+      "names": [],
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023"
+      ]
+    },
+    {
+      "id": "hyundai:palisade:first",
+      "kind": "generation",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "First generation Palisade",
+      "names": [],
+      "parentId": "hyundai:palisade",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023"
+      ]
+    },
+    {
+      "id": "hyundai:palisade:first:suv",
+      "kind": "derivative",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "Palisade SUV",
+      "names": [],
+      "parentId": "hyundai:palisade:first",
+      "bodyStyle": "suv",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023"
+      ]
+    },
+    {
+      "id": "hyundai:palisade:first:suv:xrt:us:2023",
+      "kind": "specification",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "Palisade XRT",
+      "names": [],
+      "parentId": "hyundai:palisade:first:suv",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "suv",
+      "specification": {
+        "trim": "XRT",
+        "rawText": "Palisade XRT"
+      },
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023",
+        "oem:hyundai-us-palisade-xrt-2024",
+        "oem:hyundai-us-palisade-xrt-2025"
+      ]
+    },
+    {
+      "id": "hyundai:palisade:first:suv:xrt:us:2023:exterior",
+      "kind": "visual",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "Palisade XRT",
+      "names": [],
+      "parentId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "suv",
+      "appearanceRevision": "XRT exterior on the restyled first Palisade: dark grille, lower bumpers, 20-inch wheels, black door garnish and roof rails, liftgate badge",
+      "exteriorDifferences": [
+        "grille",
+        "front_bumper",
+        "rear_bumper",
+        "wheels",
+        "badges",
+        "trim_color"
+      ],
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023",
+        "oem:hyundai-us-palisade-xrt-2024",
+        "oem:hyundai-us-palisade-xrt-2025"
+      ]
+    },
+    {
+      "id": "gmc:canyon",
+      "kind": "line",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon",
+      "names": [],
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2021"
+      ]
+    },
+    {
+      "id": "gmc:canyon:second",
+      "kind": "generation",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Second generation Canyon",
+      "names": [],
+      "parentId": "gmc:canyon",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2021"
+      ]
+    },
+    {
+      "id": "gmc:canyon:second:crew-cab",
+      "kind": "derivative",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon Crew Cab",
+      "names": [],
+      "parentId": "gmc:canyon:second",
+      "bodyStyle": "pickup",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2021"
+      ]
+    },
+    {
+      "id": "gmc:canyon:third",
+      "kind": "generation",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Third generation Canyon",
+      "names": [],
+      "parentId": "gmc:canyon",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2023"
+      ]
+    },
+    {
+      "id": "gmc:canyon:third:crew-cab",
+      "kind": "derivative",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon Crew Cab",
+      "names": [],
+      "parentId": "gmc:canyon:third",
+      "bodyStyle": "pickup",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2023"
+      ]
+    },
+    {
+      "id": "gmc:canyon:second:crew-cab:at4:us:2021",
+      "kind": "specification",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon AT4",
+      "names": [],
+      "parentId": "gmc:canyon:second:crew-cab",
+      "years": [
+        2021,
+        2022
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "pickup",
+      "specification": {
+        "trim": "AT4",
+        "rawText": "Canyon AT4 (Crew Cab, 4WD)"
+      },
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2021",
+        "oem:gmc-us-canyon-at4-2022"
+      ]
+    },
+    {
+      "id": "gmc:canyon:second:crew-cab:at4:us:2021:exterior",
+      "kind": "visual",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon AT4",
+      "names": [],
+      "parentId": "gmc:canyon:second:crew-cab:at4:us:2021",
+      "years": [
+        2021,
+        2022
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "pickup",
+      "appearanceRevision": "AT4 exterior on the 2021 Canyon: black chrome grille and surround, red front recovery hooks, 17-inch dark argent wheels, AT4 badges",
+      "exteriorDifferences": [
+        "grille",
+        "wheels",
+        "badges"
+      ],
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2021",
+        "oem:gmc-us-canyon-at4-2022"
+      ]
+    },
+    {
+      "id": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "kind": "specification",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon AT4",
+      "names": [],
+      "parentId": "gmc:canyon:third:crew-cab",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "pickup",
+      "specification": {
+        "trim": "AT4",
+        "rawText": "Canyon AT4 (Crew Cab, 4WD)"
+      },
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2023",
+        "oem:gmc-us-canyon-at4-2024",
+        "review:cars-com-canyon-at4-2025",
+        "review:cars-com-canyon-at4-2026"
+      ]
+    },
+    {
+      "id": "gmc:canyon:third:crew-cab:at4:us:2023:exterior",
+      "kind": "visual",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon AT4",
+      "names": [],
+      "parentId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "pickup",
+      "appearanceRevision": "AT4 exterior on the 2023 Canyon: its own grille, red front recovery hooks, 18-inch dark gray machined wheels, AT4 badges",
+      "exteriorDifferences": [
+        "grille",
+        "wheels",
+        "badges"
+      ],
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2023",
+        "oem:gmc-us-canyon-at4-2024",
+        "review:cars-com-canyon-at4-2025",
+        "review:cars-com-canyon-at4-2026"
       ]
     }
   ],
@@ -38695,6 +38969,236 @@
         "oem:toyota-ca-rav4-gr-sport-2026",
         "oem:car-and-driver-rav4-gr-sport-2026"
       ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2023,
+      "makeId": 498,
+      "modelId": 25847,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023",
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2023,
+      "makeId": 498,
+      "modelId": 1209100718,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023",
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2023,
+      "makeId": 498,
+      "modelId": 2346352955,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023",
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2024,
+      "makeId": 498,
+      "modelId": 25847,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2024,
+      "makeId": 498,
+      "modelId": 1209100718,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2024,
+      "makeId": 498,
+      "modelId": 2346352955,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2025,
+      "makeId": 498,
+      "modelId": 25847,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2025",
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2025,
+      "makeId": 498,
+      "modelId": 1209100718,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2025",
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2025,
+      "makeId": 498,
+      "modelId": 2346352955,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2025",
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:second:crew-cab:at4:us:2021",
+      "year": 2021,
+      "makeId": 472,
+      "modelId": 4093,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2021"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:second:crew-cab:at4:us:2021",
+      "year": 2022,
+      "makeId": 472,
+      "modelId": 4093,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2022"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:second:crew-cab:at4:us:2021",
+      "year": 2022,
+      "makeId": 472,
+      "modelId": 4366060107,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2022"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2023,
+      "makeId": 472,
+      "modelId": 4093,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2023"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2023,
+      "makeId": 472,
+      "modelId": 4366060107,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2023"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2024,
+      "makeId": 472,
+      "modelId": 4093,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2024"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2024,
+      "makeId": 472,
+      "modelId": 4366060107,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2024"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2025,
+      "makeId": 472,
+      "modelId": 4093,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "review:cars-com-canyon-at4-2025",
+        "oem:gmc-us-canyon-at4-2024"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2025,
+      "makeId": 472,
+      "modelId": 4366060107,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "review:cars-com-canyon-at4-2025",
+        "oem:gmc-us-canyon-at4-2024"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2026,
+      "makeId": 472,
+      "modelId": 4093,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "review:cars-com-canyon-at4-2026",
+        "oem:gmc-us-canyon-at4-2024"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2026,
+      "makeId": 472,
+      "modelId": 4366060107,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "review:cars-com-canyon-at4-2026",
+        "oem:gmc-us-canyon-at4-2024"
+      ]
     }
   ],
   "evidence": [
@@ -42596,6 +43100,69 @@
       "url": "https://www.aol.com/2026-toyota-rav4-gr-sport-010000910.html",
       "retrievedAt": "2026-12-29",
       "note": "Car and Driver, republished by AOL, 21 May 2025, on the US 2026 RAV4 GR Sport: a front bumper of its own with a large grille and side vents, a chin spoiler, black 20-inch wheels and a larger rear wing on the roof. Black roof only as a paint choice (option, not recorded)."
+    },
+    {
+      "id": "oem:hyundai-us-palisade-xrt-2023",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20230206121655/https://www.hyundaiusa.com/us/en/vehicles/palisade",
+      "retrievedAt": "2026-12-30",
+      "note": "Hyundai USA's Palisade page, archived February 2023: the 2023 Palisade XRT trim has its own 20-inch wheels, dark front grille, lower bumpers, skid plates and lower door garnish, and black roof rails."
+    },
+    {
+      "id": "oem:hyundai-us-palisade-xrt-2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20240118053354/https://www.hyundaiusa.com/us/en/vehicles/palisade/xrt",
+      "retrievedAt": "2026-12-30",
+      "note": "Hyundai USA's 2024 Palisade XRT page, archived January 2024: dark front grille, front and rear lower bumpers, 20-inch wheels and lower door garnish exclusive to the XRT, an XRT liftgate badge and black roof rails."
+    },
+    {
+      "id": "oem:hyundai-us-palisade-xrt-2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20250105123842/https://www.hyundaiusa.com/us/en/vehicles/palisade",
+      "retrievedAt": "2026-12-30",
+      "note": "Hyundai USA's Palisade page, archived January 2025: the 2025 Palisade XRT trim keeps its own 20-inch wheels and dark front grille."
+    },
+    {
+      "id": "oem:gmc-us-canyon-at4-2021",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.auto-brochures.com/makes/GMC/Canyon/GMC_US%20Canyon_2021.pdf",
+      "retrievedAt": "2026-12-30",
+      "note": "GMC's US brochure for the 2021 Canyon: the first Canyon AT4 has the AT4 black chrome grille, red front recovery hooks and its own 17-inch dark argent wheels; the other grades have black hooks and other wheels."
+    },
+    {
+      "id": "oem:gmc-us-canyon-at4-2022",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.auto-brochures.com/makes/GMC/Canyon/GMC_US%20Canyon_2022.pdf",
+      "retrievedAt": "2026-12-30",
+      "note": "GMC's US brochure for the 2022 Canyon: the AT4 has the AT4 black chrome grille, red front recovery hooks and black AT4 badges."
+    },
+    {
+      "id": "oem:gmc-us-canyon-at4-2023",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.auto-brochures.com/makes/GMC/Canyon/GMC_US%20Canyon_2023.pdf",
+      "retrievedAt": "2026-12-30",
+      "note": "GMC's US brochure for the 2023 Canyon, the redesigned truck: the AT4 has a unique grille and badging and red recovery hooks. The AT4X is a model of its own and not this grade."
+    },
+    {
+      "id": "oem:gmc-us-canyon-at4-2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.auto-brochures.com/makes/GMC/Canyon/GMC_US%20Canyon_2024-specs.pdf",
+      "retrievedAt": "2026-12-30",
+      "note": "GMC's US features and specifications guide for the 2024 Canyon: red recovery hooks and 18-inch dark gray machined wheels on the AT4, black hooks and painted wheels on the Elevation."
+    },
+    {
+      "id": "review:cars-com-canyon-at4-2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.cars.com/research/gmc-canyon-2025/trims",
+      "retrievedAt": "2026-12-30",
+      "note": "Cars.com lists the 4WD AT4 among the 2025 GMC Canyon trims. It dates the grade; it does not describe its exterior."
+    },
+    {
+      "id": "review:cars-com-canyon-at4-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.cars.com/research/gmc-canyon-2026/trims",
+      "retrievedAt": "2026-12-30",
+      "note": "Cars.com lists the 4WD AT4 among the 2026 GMC Canyon trims. It dates the grade; it does not describe its exterior."
     }
   ],
   "homologation": [],

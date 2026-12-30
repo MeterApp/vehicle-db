@@ -39,6 +39,24 @@ describe("appearance packages (bundled)", () => {
       expect(getAppearancePackages({ makeId: LEXUS, modelId, year: 2026, market: "US" })).toEqual([]);
     }
   });
+  test("Palisade XRT (US 2023-2025) and Canyon AT4 (US 2021-2026) sit on their base rows", () => {
+    const PALISADE = { makeId: 498, modelId: 25847, market: "US" }, CANYON = { makeId: 472, modelId: 4093, market: "US" };
+    for (const year of [2023, 2024, 2025]) {
+      const [pkg, ...rest] = getAppearancePackages({ ...PALISADE, year });
+      expect(rest).toEqual([]);
+      expect(pkg).toMatchObject({ slug: "xrt", name: "XRT", years: [2023, 2024, 2025], markets: ["US"], yearBasis: "model-year" });
+      expect(pkg.exteriorDifferences).toEqual(["grille", "front_bumper", "rear_bumper", "wheels", "badges", "trim_color"]);
+    }
+    // The XRT Pro of 2026 is a catalog row of its own.
+    for (const year of [2022, 2026]) expect(getAppearancePackages({ ...PALISADE, year })).toEqual([]);
+    for (const year of [2021, 2022, 2023, 2024, 2025, 2026]) {
+      const [pkg, ...rest] = getAppearancePackages({ ...CANYON, year });
+      expect(rest).toEqual([]);
+      expect(pkg).toMatchObject({ slug: "at4", specificationId: `gmc:canyon:${year < 2023 ? "second" : "third"}:crew-cab:at4:us:${year < 2023 ? 2021 : 2023}` });
+      expect(pkg.exteriorDifferences).toEqual(["grille", "wheels", "badges"]);
+    }
+    expect(getAppearancePackages({ ...CANYON, year: 2020 })).toEqual([]);
+  });
   test("invalid input returns no packages", () => {
     expect(getAppearancePackages({ makeId: LEXUS, modelId: IS, year: 2022.5, market: "US" })).toEqual([]);
     expect(getAppearancePackages({ makeId: NaN, modelId: IS, year: 2022, market: "US" })).toEqual([]);
