@@ -60871,5 +60871,321 @@
       "Mazda3",
       "Mazda3 Hatchback"
     ]
+  },
+  {
+    "query": "2005 Kia Spectra5",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Spectra"
+    ]
+  },
+  {
+    "query": "2007 Kia Spectra5",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Spectra"
+    ]
+  },
+  {
+    "query": "2008 Kia Spectra5",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Spectra"
+    ]
+  },
+  {
+    "query": "2009 Kia Spectra5",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Spectra"
+    ]
+  },
+  {
+    "query": "2006 Kia Rio5",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rio",
+      "RIO",
+      "Rio Sedan"
+    ]
+  },
+  {
+    "query": "2011 Kia Rio5",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rio",
+      "RIO",
+      "Rio Sedan"
+    ]
+  },
+  {
+    "query": "2005 Jeep TJ Unlimited",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TJ",
+      "WRANGLER",
+      "Wrangler"
+    ]
+  },
+  {
+    "query": "2006 Jeep TJ Unlimited",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TJ",
+      "WRANGLER",
+      "Wrangler"
+    ]
+  },
+  {
+    "query": "2003 Jeep TJ",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TJ Unlimited"
+    ]
+  },
+  {
+    "query": "2004 Jeep Wrangler Unlimited",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "WRANGLER",
+      "Wrangler",
+      "WRANGLER SPORT"
+    ]
+  },
+  {
+    "query": "2006 Jeep Wrangler Unlimited",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "WRANGLER",
+      "Wrangler",
+      "WRANGLER SPORT"
+    ]
+  },
+  {
+    "query": "2024 Mitsubishi L100 EV",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "L300",
+      "MINICAB"
+    ]
+  },
+  {
+    "query": "2025 Mitsubishi L100 EV",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "L300",
+      "MINICAB"
+    ]
+  },
+  {
+    "query": "2026 Mitsubishi L100 EV",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "L300",
+      "MINICAB"
+    ]
+  },
+  {
+    "query": "2007 Lexus LS 460 L",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LS 460",
+      "LS460",
+      "LS"
+    ]
+  },
+  {
+    "query": "2010 Lexus LS 460 L",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LS 460",
+      "LS460",
+      "LS"
+    ]
+  },
+  {
+    "query": "2013 Lexus LS 460 L",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LS 460",
+      "LS460",
+      "LS"
+    ]
+  },
+  {
+    "query": "2017 Lexus LS 460 L",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LS 460",
+      "LS460",
+      "LS"
+    ]
+  },
+  {
+    "query": "2002 Spyker C8 Double 12 S",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8",
+      "C8 Laviolette",
+      "C8 Spyder"
+    ]
+  },
+  {
+    "query": "2007 Spyker C8 Double 12 S",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8",
+      "C8 Laviolette",
+      "C8 Spyder"
+    ]
+  },
+  {
+    "query": "2006 Spyker C8 Laviolette",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8",
+      "C8 Spyder"
+    ]
+  },
+  {
+    "query": "2006 Spyker C8 Spyder",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8",
+      "C8 Laviolette"
+    ]
+  },
+  {
+    "query": "1979 Mercedes-Benz G-Class 5-Door",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G-Class 3-Door",
+      "G CLASS"
+    ]
+  },
+  {
+    "query": "1979 Mercedes-Benz G-Class 3-Door",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G-Class 5-Door",
+      "G CLASS"
+    ]
+  },
+  {
+    "query": "1989 Mercedes-Benz G-Class 5-Door",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G-Class 3-Door",
+      "G CLASS"
+    ]
+  },
+  {
+    "query": "1989 Mercedes-Benz G-Class 3-Door",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G-Class 5-Door",
+      "G CLASS"
+    ]
+  },
+  {
+    "query": "1984 Daihatsu Rugger",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ROCKY",
+      "FEROZA"
+    ]
+  },
+  {
+    "query": "1988 Daihatsu Rugger",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ROCKY",
+      "FEROZA"
+    ]
+  },
+  {
+    "query": "1989 Daihatsu Rugger",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ROCKY",
+      "FEROZA"
+    ]
+  },
+  {
+    "query": "1989 Daihatsu Feroza",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RUGGER",
+      "ROCKY"
+    ]
+  },
+  {
+    "query": "1983 Nissan Micra 3-Door",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MICRA",
+      "Micra",
+      "March"
+    ]
+  },
+  {
+    "query": "1989 Nissan Micra 3-Door",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MICRA",
+      "Micra",
+      "March"
+    ]
+  },
+  {
+    "query": "1996 Nissan Micra 3-Door",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MICRA",
+      "Micra",
+      "March"
+    ]
+  },
+  {
+    "query": "1985 Nissan Micra",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MICRA 3-DOOR",
+      "March"
+    ]
   }
 ]
