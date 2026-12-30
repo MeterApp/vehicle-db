@@ -1723,3 +1723,36 @@ test("Esprit, XJ, Galant, 505, Mono and their bodies keep to their dated years",
   expect(years("BAC", "Mono")).toEqual([...run(2011, 2020), 2023, 2024, 2025, 2027]);
   expect(years("BAC", "Mono R")).toEqual(run(2020, 2024));
 });
+
+test("1980s Chryslers, early Saabs, Holden Commodores and Barinas, Mach 1, Zodiac, Seal and Monza keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("CHRYSLER", "Conquest")).toEqual(run(1987, 1989));
+  expect(years("PLYMOUTH", "Conquest")).toEqual(run(1984, 1986));
+  expect(years("CHRYSLER", "Laser")).toEqual(run(1984, 1986));
+  expect(years("CHRYSLER", "Fifth Avenue")).toEqual(run(1983, 1993));
+  expect(years("CHRYSLER", "New Yorker").filter(y => y <= 1997)).toEqual(run(1983, 1997));
+  expect(years("CHRYSLER", "E Class")).toEqual([1983, 1984]);
+  expect(years("CHRYSLER", "Executive Limousine")).toEqual(run(1983, 1986));
+  expect(years("CHRYSLER", "TC")).toEqual(run(1989, 1991));
+  expect(years("CHRYSLER", "Town and Country Wagon")).toEqual(run(1982, 1988));
+  expect(years("SAAB", "900 Cabriolet")).toEqual(run(1986, 1998));
+  expect(years("SAAB", "900").filter(y => y <= 1998)).toEqual(run(1979, 1998));
+  expect(years("SAAB", "9000").filter(y => y <= 1998)).toEqual(run(1985, 1998));
+  expect(years("SAAB", "9000 CD")).toEqual(run(1988, 1997));
+  expect(years("FERRARI", "Monza SP1")).toEqual(run(2018, 2023));
+  expect(years("FERRARI", "Monza SP2")).toEqual(run(2018, 2024));
+  expect(years("BYD", "Seal")).toEqual(run(2022, 2026));
+  // The register names no Mach 1 between the first Mustangs and the car of 2003.
+  expect(years("FORD", "Mustang Mach 1")).toEqual([...run(1969, 1973), 2003, 2004, ...run(2021, 2023)]);
+  expect(years("FORD", "Mustang").filter(y => y <= 2020)).toEqual(run(1964, 2020));
+  expect(years("FORD", "Zodiac")).toEqual(run(1954, 1972));
+  expect(years("FORD", "Zephyr").filter(y => y <= 1990)).toEqual(run(1951, 1972));
+  expect(years("HOLDEN", "Commodore")).toEqual(run(1978, 2020));
+  expect(years("HOLDEN", "Commodore Wagon")).toEqual(run(1979, 2020));
+  expect(years("HOLDEN", "Barina")).toEqual(run(1985, 2019));
+  expect(years("HOLDEN", "Barina 5-Door")).toEqual(run(2001, 2011));
+  expect(years("HOLDEN", "Barina 3-Door")).toEqual(run(2001, 2011));
+});
