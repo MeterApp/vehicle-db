@@ -66682,5 +66682,71 @@
     "forbiddenModelNames": [
       "960 ESTATE"
     ]
+  },
+  {
+    "query": "2014 Volkswagen Golf 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF"
+    ]
+  },
+  {
+    "query": "2018 Volkswagen Golf 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF"
+    ]
+  },
+  {
+    "query": "2017 Volkswagen Golf",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF 3-DOOR"
+    ]
+  },
+  {
+    "query": "2015 Opel Corsa 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CORSA"
+    ]
+  },
+  {
+    "query": "2019 Opel Corsa 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CORSA"
+    ]
+  },
+  {
+    "query": "2018 Opel Corsa",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CORSA 3-DOOR"
+    ]
   }
 ]
