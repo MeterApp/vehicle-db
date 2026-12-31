@@ -96,6 +96,12 @@
       "make": "VOLVO",
       "model": "GT TRAILERS",
       "reason": "A trailer maker's name."
+    },
+    {
+      "sourceId": "rdw-nl-vehicle-register",
+      "make": "CITROEN",
+      "model": "JUMPY LOW",
+      "reason": "A converter's name: the register's three are tippers on the Jumpy."
     }
   ]
 }
