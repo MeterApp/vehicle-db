@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-30-silverado-ev-years",
+  "revision": "2026-12-31-cayenne-coupe-years",
   "identities": [
     {
       "id": "bmw:4",
@@ -31827,6 +31827,66 @@
         "oem:porsche-cayenne-first",
         "oem:porsche-cayenne-second",
         "oem:porsche-cayenne-third"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe",
+      "year": 2020,
+      "makeId": 584,
+      "modelId": 3807925062,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe:first",
+      "year": 2020,
+      "makeId": 584,
+      "modelId": 3807925062,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe",
+      "year": 2021,
+      "makeId": 584,
+      "modelId": 3807925062,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe:first",
+      "year": 2021,
+      "makeId": 584,
+      "modelId": 3807925062,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe",
+      "year": 2022,
+      "makeId": 584,
+      "modelId": 3807925062,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe:first",
+      "year": 2022,
+      "makeId": 584,
+      "modelId": 3807925062,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
       ]
     },
     {
