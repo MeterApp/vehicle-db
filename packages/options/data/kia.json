@@ -115,6 +115,26 @@
       "url": "https://www.kiamedia.com/us/en/models/ev6/2022/features",
       "retrievedAt": "2026-12-31",
       "note": "Kia's 2022 EV6 features list the wheels standard or optional on each trim."
+    },
+    "soul-2017-specs": {
+      "url": "https://www.kiamedia.com/us/en/models/soul/2017/specifications",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2017 Soul specifications list wheel and tire sizes by trim."
+    },
+    "soul-2017-features": {
+      "url": "https://www.kiamedia.com/us/en/models/soul/2017/features",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2017 Soul features list the wheels standard or optional on each trim."
+    },
+    "rio-2021-specs": {
+      "url": "https://www.kiamedia.com/us/en/models/rio/2021/specifications",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2021 Rio specifications list wheel and tire sizes by trim."
+    },
+    "rio-2021-features": {
+      "url": "https://www.kiamedia.com/us/en/models/rio/2021/features",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2021 Rio features list the wheels standard or optional on each trim."
     }
   },
   "designs": {
@@ -148,7 +168,12 @@
     "wheel:telluride-20-e-type": { "name": "20-inch E-Type design" },
     "wheel:telluride-20-f-type": { "name": "20-inch X-Line F-Type design" },
     "wheel:ev6-19-alloy": { "name": "19-inch alloy" },
-    "wheel:ev6-20-alloy": { "name": "20-inch alloy" }
+    "wheel:ev6-20-alloy": { "name": "20-inch alloy" },
+    "wheel:soul-16-alloy": { "name": "16-inch alloy" },
+    "wheel:soul-17-alloy": { "name": "17-inch alloy" },
+    "wheel:soul-18-alloy": { "name": "18-inch alloy" },
+    "wheel:rio-15-steel-cover": { "name": "15-inch steel with full covers" },
+    "wheel:rio-15-alloy": { "name": "15-inch alloy" }
   },
   "vehicles": [
     {
@@ -304,6 +329,32 @@
       "complete": ["wheel"],
       "wheels": [
         { "design": "wheel:ev6-19-alloy", "diameter": 19, "width": 7.5, "tires": {"front": "235/55R19"}, "availability": "standard", "trims": ["Light", "Wind", "GT-Line"], "evidence": ["ev6-2022-features", "ev6-2022-specs"] }
+      ]
+    },
+    {
+      "id": "kia:soul:2017:us",
+      "models": ["Soul"],
+      "years": [2017, 2017],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:soul-16-alloy", "diameter": 16, "width": 6.5, "tires": {"front": "P205/60R16"}, "availability": "standard", "trims": ["Base"], "evidence": ["soul-2017-features", "soul-2017-specs"] },
+        { "design": "wheel:soul-17-alloy", "diameter": 17, "width": 6.5, "tires": {"front": "P215/55R17"}, "availability": "standard", "trims": ["+"], "evidence": ["soul-2017-features", "soul-2017-specs"] },
+        { "design": "wheel:soul-18-alloy", "diameter": 18, "width": 7.5, "tires": {"front": "P235/45R18"}, "availability": "optional", "trims": ["+"], "evidence": ["soul-2017-features", "soul-2017-specs"] },
+        { "design": "wheel:soul-18-alloy", "diameter": 18, "width": 7.5, "tires": {"front": "P235/45R18"}, "availability": "standard", "trims": ["!"], "evidence": ["soul-2017-features", "soul-2017-specs"] }
+      ]
+    },
+    {
+      "id": "kia:rio:2021:us",
+      "models": ["Rio"],
+      "years": [2021, 2021],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:rio-15-steel-cover", "diameter": 15, "width": 5.5, "tires": {"front": "P185/65R15"}, "availability": "standard", "trims": ["LX", "S"], "evidence": ["rio-2021-features", "rio-2021-specs"] },
+        { "design": "wheel:rio-15-alloy", "diameter": 15, "width": 5.5, "tires": {"front": "P185/65R15"}, "availability": "optional", "trims": ["S"], "evidence": ["rio-2021-features", "rio-2021-specs"] }
       ]
     }
   ]

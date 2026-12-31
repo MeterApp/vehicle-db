@@ -45,6 +45,21 @@
       "url": "https://news.mazdausa.com/download/2023+CX-50+Spec+Deck.pdf",
       "retrievedAt": "2026-12-31",
       "note": "Mazda's 2023 CX-50 specification deck lists wheels, finishes and tires by trim."
+    },
+    "m3-2014-deck": {
+      "url": "https://news.mazdausa.com/download/MAZDA3-14MY-SpecDeck-082613-v2014.6-for-press.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Mazda's 2014 Mazda3 specification deck lists steel and alloy wheels, rim widths and tires by trim and body."
+    },
+    "cx9-2016-brochure": {
+      "url": "https://cdn.dealereprocess.org/cdn/brochures/mazda/2016-cx9.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Mazda's 2016 CX-9 brochure, a dealer-hosted copy: 18-inch alloys on Sport and Touring, 20-inch dark silver on Grand Touring and Signature, with tires."
+    },
+    "cx9-2016-pricing": {
+      "url": "https://news.mazdausa.com/2016-03-17-2016-mazda-cx-9-pricing-elevates-midsize-three-row-crossover-experience",
+      "retrievedAt": "2026-12-31",
+      "note": "Mazda's 2016 CX-9 pricing release: 18-inch wheels on Sport, 20-inch wheels on Grand Touring."
     }
   },
   "designs": {
@@ -67,7 +82,12 @@
     "wheel:cx-50-17-gray-metallic": { "name": "17-inch aluminum alloy, gray" },
     "wheel:cx-50-17-black-metallic": { "name": "17-inch aluminum alloy, black" },
     "wheel:cx-50-20-machined": { "name": "20-inch machined aluminum alloy" },
-    "wheel:cx-50-18-meridian": { "name": "18-inch Meridian Edition alloy" }
+    "wheel:cx-50-18-meridian": { "name": "18-inch Meridian Edition alloy" },
+    "wheel:mazda3-2014-16-steel-cover": { "name": "16-inch steel with full covers" },
+    "wheel:mazda3-2014-16-alloy": { "name": "16-inch alloy (2014)" },
+    "wheel:mazda3-2014-18-alloy": { "name": "18-inch alloy (2014)" },
+    "wheel:cx-9-2016-18": { "name": "18-inch alloy (2016 CX-9)" },
+    "wheel:cx-9-2016-20": { "name": "20-inch silver alloy (2016 CX-9)" }
   },
   "vehicles": [
     {
@@ -195,6 +215,57 @@
         { "design": "wheel:cx-50-17-black-metallic", "finish": "black metallic", "diameter": 17, "width": 7, "tires": {"front": "225/65R17"}, "availability": "standard", "trims": ["2.5 S Select", "2.5 S Preferred", "2.5 S Preferred Plus", "2.5 S Premium"], "evidence": ["cx50-2023-deck"] },
         { "design": "wheel:cx-50-20-machined", "finish": "black metallic with machining cut", "diameter": 20, "width": 8, "tires": {"front": "245/45R20"}, "availability": "standard", "trims": ["2.5 S Premium Plus", "2.5 Turbo", "2.5 Turbo Premium", "2.5 Turbo Premium Plus"], "evidence": ["cx50-2023-deck"] },
         { "design": "wheel:cx-50-18-meridian", "finish": "black metallic", "diameter": 18, "width": 8, "tires": {"front": "225/60R18"}, "availability": "standard", "trims": ["2.5 Turbo Meridian Edition"], "evidence": ["cx50-2023-deck"] }
+      ]
+    },
+    {
+      "id": "mazda:mazda3:2014:us",
+      "models": ["Mazda3"],
+      "years": [2014, 2014],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:mazda3-2014-16-steel-cover", "diameter": 16, "width": 6.5, "tires": {"front": "205/60R16"}, "availability": "standard", "trims": ["i SV", "i Sport"], "evidence": ["m3-2014-deck"] },
+        { "design": "wheel:mazda3-2014-16-alloy", "diameter": 16, "width": 6.5, "tires": {"front": "205/60R16"}, "availability": "standard", "trims": ["i Touring", "i Grand Touring"], "evidence": ["m3-2014-deck"] },
+        { "design": "wheel:mazda3-2014-18-alloy", "diameter": 18, "width": 7, "tires": {"front": "215/45R18"}, "availability": "standard", "trims": ["s Touring", "s Grand Touring"], "evidence": ["m3-2014-deck"] }
+      ]
+    },
+    {
+      "id": "mazda:mazda3-sedan:2014:us",
+      "models": ["Mazda3 Sedan"],
+      "years": [2014, 2014],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:mazda3-2014-16-steel-cover", "diameter": 16, "width": 6.5, "tires": {"front": "205/60R16"}, "availability": "standard", "trims": ["i SV", "i Sport"], "evidence": ["m3-2014-deck"] },
+        { "design": "wheel:mazda3-2014-16-alloy", "diameter": 16, "width": 6.5, "tires": {"front": "205/60R16"}, "availability": "standard", "trims": ["i Touring", "i Grand Touring"], "evidence": ["m3-2014-deck"] },
+        { "design": "wheel:mazda3-2014-18-alloy", "diameter": 18, "width": 7, "tires": {"front": "215/45R18"}, "availability": "standard", "trims": ["s Touring", "s Grand Touring"], "evidence": ["m3-2014-deck"] }
+      ]
+    },
+    {
+      "id": "mazda:mazda3-hatchback:2014:us",
+      "models": ["Mazda3 Hatchback"],
+      "years": [2014, 2014],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:mazda3-2014-16-steel-cover", "diameter": 16, "width": 6.5, "tires": {"front": "205/60R16"}, "availability": "standard", "trims": ["i Sport"], "evidence": ["m3-2014-deck"] },
+        { "design": "wheel:mazda3-2014-16-alloy", "diameter": 16, "width": 6.5, "tires": {"front": "205/60R16"}, "availability": "standard", "trims": ["i Touring", "i Grand Touring"], "evidence": ["m3-2014-deck"] },
+        { "design": "wheel:mazda3-2014-18-alloy", "diameter": 18, "width": 7, "tires": {"front": "215/45R18"}, "availability": "standard", "trims": ["s Touring", "s Grand Touring"], "evidence": ["m3-2014-deck"] }
+      ]
+    },
+    {
+      "id": "mazda:cx-9:2016:us",
+      "models": ["CX-9"],
+      "years": [2016, 2016],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:cx-9-2016-18", "diameter": 18, "tires": {"front": "P255/60R18"}, "availability": "standard", "trims": ["Sport", "Touring"], "evidence": ["cx9-2016-brochure", "cx9-2016-pricing"] },
+        { "design": "wheel:cx-9-2016-20", "finish": "dark silver", "diameter": 20, "tires": {"front": "P255/50R20"}, "availability": "standard", "trims": ["Grand Touring", "Signature"], "evidence": ["cx9-2016-brochure", "cx9-2016-pricing"] }
       ]
     }
   ]
