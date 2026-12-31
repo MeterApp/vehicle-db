@@ -4546,6 +4546,101 @@
       },
       "minVehicles": 20,
       "note": "The estate of the second 9-3, on sale from 2005. Body named in https://en.wikipedia.org/wiki/Saab_9-3 (retrieved 2026-12-30)."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "M6",
+        "M6 CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "M6 CONVERTIBLE",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2006,
+        "to": 2018
+      },
+      "minVehicles": 3,
+      "note": "The open M6, E64 (2006-2010) and F12 (from 2012), beside the coupe and the four-door Gran Coupe: https://en.wikipedia.org/wiki/BMW_M6. Joins the existing M6 Convertible row. Retrieved 2026-12-31."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "418D",
+        "418I",
+        "420D",
+        "420D XDRIVE",
+        "420I",
+        "420I XDRIVE",
+        "425D",
+        "428I",
+        "428I XDRIVE",
+        "430D",
+        "430D XDRIVE",
+        "430I",
+        "430I XDRIVE",
+        "435D XDRIVE",
+        "435I",
+        "435I XDRIVE",
+        "440I",
+        "440I XDRIVE",
+        "M440I",
+        "M440I XDRIVE",
+        "4 SERIES",
+        "4ER REIHE",
+        "428I GRAN COUPE",
+        "430I GRAN COUPE",
+        "435I GRAN COUPE",
+        "440I GRAN COUPE"
+      ],
+      "inrichting": "sedan",
+      "model": "4 SERIES GRAN COUPE",
+      "bodyStyle": "Four-door coupe",
+      "years": {
+        "from": 2014,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The 4 Series with four side doors is the Gran Coupe, on sale from 2014, and the register files it as a sedan: https://en.wikipedia.org/wiki/BMW_4_Series_(F32). The electric i4 is not counted. Joins the existing 4 Series Gran Coupe row. Retrieved 2026-12-31."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "418D",
+        "418I",
+        "420D",
+        "420D XDRIVE",
+        "420I",
+        "420I XDRIVE",
+        "425D",
+        "428I",
+        "428I XDRIVE",
+        "430D",
+        "430D XDRIVE",
+        "430I",
+        "430I XDRIVE",
+        "435D XDRIVE",
+        "435I",
+        "435I XDRIVE",
+        "440I",
+        "440I XDRIVE",
+        "M440I",
+        "M440I XDRIVE",
+        "4 SERIES",
+        "4ER REIHE"
+      ],
+      "inrichting": "coupe",
+      "model": "4 SERIES COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2013,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The two-door 4 Series, on sale from 2013, beside the convertible and the Gran Coupe: https://en.wikipedia.org/wiki/BMW_4_Series_(F32). The M4 is not counted. Joins the existing 4 Series Coupe row. Retrieved 2026-12-31."
     }
   ]
 }
