@@ -65125,5 +65125,1439 @@
       "4 Series Gran Coupe",
       "4 Series Convertible"
     ]
+  },
+  {
+    "query": "2009 Jaguar XJR",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJ8",
+      "XJ",
+      "XJR LWB",
+      "Super V8"
+    ]
+  },
+  {
+    "query": "2008 Jaguar S-TYPE R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S-Type"
+    ]
+  },
+  {
+    "query": "2006 Jaguar XK8 CONVERTIBLE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XK8",
+      "XK8 Coupe",
+      "XKR Convertible"
+    ]
+  },
+  {
+    "query": "2002 Jaguar XKR CONVERTIBLE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XKR",
+      "XKR Coupe",
+      "XK8 Convertible"
+    ]
+  },
+  {
+    "query": "2003 Jaguar XKR CONVERTIBLE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XKR",
+      "XKR Coupe",
+      "XK8 Convertible"
+    ]
+  },
+  {
+    "query": "2005 Jaguar XKR CONVERTIBLE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XKR",
+      "XKR Coupe",
+      "XK8 Convertible"
+    ]
+  },
+  {
+    "query": "2014 Jaguar XKR CONVERTIBLE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XKR",
+      "XKR Coupe",
+      "XK8 Convertible"
+    ]
+  },
+  {
+    "query": "2009 Jaguar XJ8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJR",
+      "XJ",
+      "Super V8"
+    ]
+  },
+  {
+    "query": "1998 Bentley Brooklands R Limo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Brooklands",
+      "Brooklands R"
+    ]
+  },
+  {
+    "query": "1999 Bentley Brooklands R Limo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Brooklands",
+      "Brooklands R"
+    ]
+  },
+  {
+    "query": "1998 Bentley Brooklands R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Brooklands",
+      "Brooklands R Limo"
+    ]
+  },
+  {
+    "query": "1998 Bentley Turbo RT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Turbo R",
+      "Turbo",
+      "Brooklands R"
+    ]
+  },
+  {
+    "query": "1999 Bentley Turbo RT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Turbo R",
+      "Turbo",
+      "Brooklands R"
+    ]
+  },
+  {
+    "query": "1998 Bentley Continental SC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Continental",
+      "Continental T",
+      "Continental R"
+    ]
+  },
+  {
+    "query": "1999 Bentley Continental SC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Continental",
+      "Continental T",
+      "Continental R"
+    ]
+  },
+  {
+    "query": "2000 Bentley Continental SC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Continental",
+      "Continental T",
+      "Continental R"
+    ]
+  },
+  {
+    "query": "2001 Bentley Continental SC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Continental",
+      "Continental T",
+      "Continental R"
+    ]
+  },
+  {
+    "query": "1997 Bentley Continental R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Continental",
+      "Continental T",
+      "Continental SC"
+    ]
+  },
+  {
+    "query": "1998 Bentley Continental R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Continental",
+      "Continental T",
+      "Continental SC"
+    ]
+  },
+  {
+    "query": "1999 Bentley Continental R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Continental",
+      "Continental T",
+      "Continental SC"
+    ]
+  },
+  {
+    "query": "2000 Bentley Continental R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Continental",
+      "Continental T",
+      "Continental SC"
+    ]
+  },
+  {
+    "query": "2001 Bentley Continental R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Continental",
+      "Continental T",
+      "Continental SC"
+    ]
+  },
+  {
+    "query": "2003 Bentley Continental R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Continental",
+      "Continental T",
+      "Continental SC"
+    ]
+  },
+  {
+    "query": "1997 Bentley Continental T",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Continental",
+      "Continental R",
+      "Continental SC"
+    ]
+  },
+  {
+    "query": "1998 Bentley Continental T",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Continental",
+      "Continental R",
+      "Continental SC"
+    ]
+  },
+  {
+    "query": "1999 Bentley Continental T",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Continental",
+      "Continental R",
+      "Continental SC"
+    ]
+  },
+  {
+    "query": "2000 Bentley Continental T",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Continental",
+      "Continental R",
+      "Continental SC"
+    ]
+  },
+  {
+    "query": "2001 Bentley Continental T",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Continental",
+      "Continental R",
+      "Continental SC"
+    ]
+  },
+  {
+    "query": "2003 Bentley Continental T",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Continental",
+      "Continental R",
+      "Continental SC"
+    ]
+  },
+  {
+    "query": "1986 Toyota SUPRA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Celica Supra"
+    ]
+  },
+  {
+    "query": "1987 Toyota SUPRA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Celica Supra"
+    ]
+  },
+  {
+    "query": "1988 Toyota SUPRA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Celica Supra"
+    ]
+  },
+  {
+    "query": "1989 Toyota SUPRA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Celica Supra"
+    ]
+  },
+  {
+    "query": "1984 Toyota CELICA SUPRA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Supra"
+    ]
+  },
+  {
+    "query": "1985 Toyota CELICA SUPRA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Supra"
+    ]
+  },
+  {
+    "query": "1986 Toyota CELICA SUPRA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Supra"
+    ]
+  },
+  {
+    "query": "1983 Toyota SUPRA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Celica Supra"
+    ]
+  },
+  {
+    "query": "1984 Toyota SUPRA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Celica Supra"
+    ]
+  },
+  {
+    "query": "1985 Toyota SUPRA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Celica Supra"
+    ]
+  },
+  {
+    "query": "1986 Toyota SUPRA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Celica Supra"
+    ]
+  },
+  {
+    "query": "1987 Toyota SUPRA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Celica Supra"
+    ]
+  },
+  {
+    "query": "1988 Toyota SUPRA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Celica Supra"
+    ]
+  },
+  {
+    "query": "1989 Toyota SUPRA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Celica Supra"
+    ]
+  },
+  {
+    "query": "1981 Toyota CELICA SUPRA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Supra"
+    ]
+  },
+  {
+    "query": "1982 Toyota CELICA SUPRA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Supra"
+    ]
+  },
+  {
+    "query": "1983 Toyota CELICA SUPRA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Supra"
+    ]
+  },
+  {
+    "query": "1984 Toyota CELICA SUPRA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Supra"
+    ]
+  },
+  {
+    "query": "1985 Toyota CELICA SUPRA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Supra"
+    ]
+  },
+  {
+    "query": "1986 Toyota CELICA SUPRA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica",
+      "Supra"
+    ]
+  },
+  {
+    "query": "1980 Mercedes-Benz 230 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 CE"
+    ]
+  },
+  {
+    "query": "1981 Mercedes-Benz 230 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 CE"
+    ]
+  },
+  {
+    "query": "1982 Mercedes-Benz 230 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 CE"
+    ]
+  },
+  {
+    "query": "1983 Mercedes-Benz 230 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 CE"
+    ]
+  },
+  {
+    "query": "1984 Mercedes-Benz 230 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 CE"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 230 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 CE"
+    ]
+  },
+  {
+    "query": "1986 Mercedes-Benz 230 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 CE"
+    ]
+  },
+  {
+    "query": "1987 Mercedes-Benz 230 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 CE"
+    ]
+  },
+  {
+    "query": "1988 Mercedes-Benz 230 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 CE"
+    ]
+  },
+  {
+    "query": "1989 Mercedes-Benz 230 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 CE"
+    ]
+  },
+  {
+    "query": "1990 Mercedes-Benz 230 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 CE"
+    ]
+  },
+  {
+    "query": "1991 Mercedes-Benz 230 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 CE"
+    ]
+  },
+  {
+    "query": "1993 Mercedes-Benz 230 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 CE"
+    ]
+  },
+  {
+    "query": "1979 Mercedes-Benz 280 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 E"
+    ]
+  },
+  {
+    "query": "1980 Mercedes-Benz 280 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 E"
+    ]
+  },
+  {
+    "query": "1981 Mercedes-Benz 280 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 E"
+    ]
+  },
+  {
+    "query": "1982 Mercedes-Benz 280 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 E"
+    ]
+  },
+  {
+    "query": "1983 Mercedes-Benz 280 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 E"
+    ]
+  },
+  {
+    "query": "1984 Mercedes-Benz 280 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 E"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 280 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 E"
+    ]
+  },
+  {
+    "query": "1978 Mercedes-Benz 300 TD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D",
+      "300 TE"
+    ]
+  },
+  {
+    "query": "1979 Mercedes-Benz 300 TD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D",
+      "300 TE"
+    ]
+  },
+  {
+    "query": "1980 Mercedes-Benz 300 TD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D",
+      "300 TE"
+    ]
+  },
+  {
+    "query": "1981 Mercedes-Benz 300 TD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D",
+      "300 TE"
+    ]
+  },
+  {
+    "query": "1982 Mercedes-Benz 300 TD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D",
+      "300 TE"
+    ]
+  },
+  {
+    "query": "1983 Mercedes-Benz 300 TD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D",
+      "300 TE"
+    ]
+  },
+  {
+    "query": "1984 Mercedes-Benz 300 TD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D",
+      "300 TE"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 300 TD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D",
+      "300 TE"
+    ]
+  },
+  {
+    "query": "1986 Mercedes-Benz 300 TD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D",
+      "300 TE"
+    ]
+  },
+  {
+    "query": "1987 Mercedes-Benz 300 TD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D",
+      "300 TE"
+    ]
+  },
+  {
+    "query": "1988 Mercedes-Benz 300 TD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D",
+      "300 TE"
+    ]
+  },
+  {
+    "query": "1989 Mercedes-Benz 300 TD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D",
+      "300 TE"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 300 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 E",
+      "300 CE",
+      "300 TD"
+    ]
+  },
+  {
+    "query": "1986 Mercedes-Benz 300 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 E",
+      "300 CE",
+      "300 TD"
+    ]
+  },
+  {
+    "query": "1987 Mercedes-Benz 300 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 E",
+      "300 CE",
+      "300 TD"
+    ]
+  },
+  {
+    "query": "1988 Mercedes-Benz 300 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 E",
+      "300 CE",
+      "300 TD"
+    ]
+  },
+  {
+    "query": "1989 Mercedes-Benz 300 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 E",
+      "300 CE",
+      "300 TD"
+    ]
+  },
+  {
+    "query": "1992 Mercedes-Benz 300 TE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 E",
+      "300 CE",
+      "300 TD"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 250 TD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "250 D"
+    ]
+  },
+  {
+    "query": "1986 Mercedes-Benz 250 TD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "250 D"
+    ]
+  },
+  {
+    "query": "1987 Mercedes-Benz 250 TD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "250 D"
+    ]
+  },
+  {
+    "query": "1988 Mercedes-Benz 250 TD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "250 D"
+    ]
+  },
+  {
+    "query": "1989 Mercedes-Benz 250 TD",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "250 D"
+    ]
+  },
+  {
+    "query": "2021 Buick Envision Plus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Envision",
+      "Envision S"
+    ]
+  },
+  {
+    "query": "2022 Buick Envision Plus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Envision",
+      "Envision S"
+    ]
+  },
+  {
+    "query": "2023 Buick Envision Plus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Envision",
+      "Envision S"
+    ]
+  },
+  {
+    "query": "2024 Buick Envision Plus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Envision",
+      "Envision S"
+    ]
+  },
+  {
+    "query": "2025 Buick Envision Plus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Envision",
+      "Envision S"
+    ]
+  },
+  {
+    "query": "2026 Buick Envision Plus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Envision",
+      "Envision S"
+    ]
+  },
+  {
+    "query": "2020 BYD SONG PLUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Song Pro",
+      "Song L EV"
+    ]
+  },
+  {
+    "query": "2021 BYD SONG PLUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Song Pro",
+      "Song L EV"
+    ]
+  },
+  {
+    "query": "1988 Mazda PERSONA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Capella",
+      "Eunos 300"
+    ]
+  },
+  {
+    "query": "1989 Mazda PERSONA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Capella",
+      "Eunos 300"
+    ]
+  },
+  {
+    "query": "1992 Mazda PERSONA",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Capella",
+      "Eunos 300"
+    ]
+  },
+  {
+    "query": "2024 MG Windsor EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ZS EV",
+      "Comet EV"
+    ]
+  },
+  {
+    "query": "2025 MG Windsor EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ZS EV",
+      "Comet EV"
+    ]
+  },
+  {
+    "query": "1999 Bentley Continental",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Continental R",
+      "Continental T",
+      "Continental SC"
+    ]
+  },
+  {
+    "query": "1985 Toyota Celica",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Celica Supra",
+      "Supra"
+    ]
+  },
+  {
+    "query": "2009 Jaguar XJ8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XJR"
+    ]
+  },
+  {
+    "query": "1992 Mercedes-Benz 300 E",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 TE"
+    ]
   }
 ]

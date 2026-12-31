@@ -531,6 +531,35 @@
       ],
       "reason": "California certified the first Superleggera for 2007 and 2008 only; the next one is the LP 570-4 Superleggera, dated from 2010 to 2014.",
       "url": "https://en.wikipedia.org/wiki/Lamborghini_Gallardo"
+    },
+    {
+      "make": "JAGUAR",
+      "model": "XJR",
+      "years": [
+        2010,
+        2011,
+        2012
+      ],
+      "reason": "Natural Resources Canada's ratings list the XJR to 2009 and again from 2014; for 2011 to 2013 the supercharged saloon is the XJ Supercharged and XJ Supersport.",
+      "url": "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/42495676-28b7-40f3-b0e0-3d7fe005ca56/download/my1995-2014-fuel-consumption-ratings-5-cycle.csv"
+    },
+    {
+      "make": "BENTLEY",
+      "model": "Continental R",
+      "years": [
+        2002
+      ],
+      "reason": "The EPA fuel economy file lists only the Arnage for Bentley in 2002; the Continental R is listed to 2001 and again for 2003.",
+      "url": "https://web.archive.org/web/20251130234524id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv"
+    },
+    {
+      "make": "BENTLEY",
+      "model": "Continental T",
+      "years": [
+        2002
+      ],
+      "reason": "The EPA fuel economy file lists only the Arnage for Bentley in 2002; the Continental T is listed to 2001 and again for 2003.",
+      "url": "https://web.archive.org/web/20251130234524id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv"
     }
   ]
 }
