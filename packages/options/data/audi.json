@@ -1,0 +1,62 @@
+{
+  "make": "Audi",
+  "evidence": {
+    "q7-2027-us-buyers-guide": {
+      "url": "https://www.audiworld.com/how-tos/slideshows/2027-audi-q7-buyer-s-guide-every-model-package-explained-1011202",
+      "retrievedAt": "2026-12-31",
+      "note": "AudiWorld lists every 2027 US Q7 and SQ7 wheel by trim, with its name, size, finish and package, and the standard 275/50 R20 tires."
+    },
+    "q7-2027-us-drive": {
+      "url": "https://ooooiykyk.com/blog/2026/11/25/driven-2027-audi-q7-quattro-sq7/",
+      "retrievedAt": "2026-12-31",
+      "note": "Drive report of the 2027 US Q7 and SQ7: rim widths and tire sizes of the 21, 22 and 23-inch wheels, and red calipers with the S sport package."
+    },
+    "sq7-2027-us-reveal": {
+      "url": "https://www.audiworld.com/how-tos/slideshows/2027-audi-q7-and-sq7-audi-upgraded-everything-1007978",
+      "retrievedAt": "2026-12-31",
+      "note": "AudiWorld on the 2027 reveal: the SQ7 has black calipers as standard; its 23-inch wheels come in bicolor platinum (5-Y-spoke) and black metallic (Multispoke-S)."
+    }
+  },
+  "designs": {
+    "wheel:5-arm-aero": { "name": "5-arm aero" },
+    "wheel:6-v-spoke-aero": { "name": "6-V-spoke aero" },
+    "wheel:5-v-spoke": { "name": "5-V-spoke" },
+    "wheel:5-spoke-tripod": { "name": "5-spoke tripod" },
+    "wheel:5-double-spoke": { "name": "5-double-spoke" },
+    "wheel:5-y-spoke": { "name": "5-Y-spoke" },
+    "wheel:multispoke-s": { "name": "Multispoke-S" }
+  },
+  "vehicles": [
+    {
+      "id": "audi:q7:2027:us",
+      "models": ["Q7", "Q7 quattro"],
+      "years": [2027, 2027],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:5-arm-aero", "finish": "bicolor", "diameter": 20, "tires": { "front": "275/50R20" }, "availability": "standard", "trims": ["Premium", "Premium Plus", "Prestige"], "evidence": ["q7-2027-us-buyers-guide"] },
+        { "design": "wheel:6-v-spoke-aero", "finish": "bicolor", "diameter": 21, "tires": { "front": "285/45R21" }, "availability": "optional", "trims": ["Premium Plus", "Prestige"], "evidence": ["q7-2027-us-buyers-guide", "q7-2027-us-drive"] },
+        { "design": "wheel:5-v-spoke", "finish": "bicolor", "diameter": 21, "availability": "optional", "trims": ["Premium Plus", "Prestige"], "package": "Black Optic Package", "evidence": ["q7-2027-us-buyers-guide"] },
+        { "design": "wheel:5-spoke-tripod", "finish": "bicolor", "diameter": 22, "availability": "optional", "trims": ["Prestige"], "package": "Launch Edition", "evidence": ["q7-2027-us-buyers-guide"] }
+      ]
+    },
+    {
+      "id": "audi:sq7:2027:us",
+      "models": ["SQ7"],
+      "years": [2027, 2027],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel", "caliper"],
+      "wheels": [
+        { "design": "wheel:5-double-spoke", "finish": "bicolor", "diameter": 22, "width": 10, "rearWidth": 11, "tires": { "front": "285/40R22", "rear": "305/35R22" }, "availability": "standard", "evidence": ["q7-2027-us-buyers-guide", "q7-2027-us-drive"] },
+        { "design": "wheel:5-y-spoke", "finish": "bicolor platinum", "diameter": 23, "width": 10, "rearWidth": 11.5, "tires": { "front": "285/35R23", "rear": "315/30R23" }, "availability": "optional", "evidence": ["q7-2027-us-buyers-guide", "sq7-2027-us-reveal", "q7-2027-us-drive"] },
+        { "design": "wheel:multispoke-s", "finish": "black metallic", "diameter": 23, "width": 10, "rearWidth": 11.5, "tires": { "front": "285/35R23", "rear": "315/30R23" }, "availability": "optional", "evidence": ["q7-2027-us-buyers-guide", "sq7-2027-us-reveal", "q7-2027-us-drive"] }
+      ],
+      "calipers": [
+        { "color": "black", "availability": "standard", "evidence": ["sq7-2027-us-reveal"] },
+        { "color": "red", "availability": "optional", "package": "S sport package", "evidence": ["q7-2027-us-drive"] }
+      ]
+    }
+  ]
+}

@@ -10,7 +10,10 @@ This package holds **public facts with public evidence**:
 - what vehicles exist (year, make, model, vehicle type: `data/sources/*.json` → `data/compact.json`);
 - what they are called in which market (aliases and make aliases, with market and year scope);
 - which catalog rows are the same shape: generations, facelifts, bodies, market scopes and twins
-  (the identity graph in `data/identity/catalog.json`).
+  (the identity graph in `data/identity/catalog.json`);
+- which factory wheels, brake calipers and wheel fitment a maker offers on those rows, in a package of its own:
+  `@meterapp/vehicle-options` in `packages/options` ([docs/vehicle-options.md](docs/vehicle-options.md)). It never enters
+  the core package.
 
 Everything else belongs to the consumer and never enters this repository:
 
@@ -20,10 +23,11 @@ Everything else belongs to the consumer and never enters this repository:
 
 ## Non-goals
 
-Do not add these, even in good faith:
+Do not add these to the core package, even in good faith (wheels and calipers go to `packages/options`; the rest goes
+nowhere):
 
 - towed trailers and caravans (travel trailers, fifth wheels); a motorhome is a vehicle and belongs here;
-- a trim catalog;
+- a trim catalog (an option names the maker's trims as free text);
 - an option or wheel catalog;
 - factory colours;
 - steering side as a catalog dimension;

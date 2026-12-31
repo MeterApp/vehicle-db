@@ -1,0 +1,65 @@
+{
+  "name": "@meterapp/vehicle-options",
+  "version": "0.1.0",
+  "description": "Factory wheels, brake calipers and wheel fitment for the cars in @meterapp/vehicle-db, by year, model and market, each with its source",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MeterApp/vehicle-db.git",
+    "directory": "packages/options"
+  },
+  "homepage": "https://github.com/MeterApp/vehicle-db/tree/main/packages/options#readme",
+  "bugs": {
+    "url": "https://github.com/MeterApp/vehicle-db/issues"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "DATA-LICENSE.md"
+  ],
+  "scripts": {
+    "build:data": "tsx scripts/build.ts",
+    "check:data": "tsx scripts/build.ts --check",
+    "check:compatibility": "tsx scripts/check-compatibility.ts",
+    "coverage": "tsx scripts/coverage.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.scripts.json",
+    "check:package": "node scripts/check-package.mjs",
+    "prepublishOnly": "pnpm run build"
+  },
+  "keywords": [
+    "wheels",
+    "rims",
+    "oem-wheels",
+    "wheel-fitment",
+    "bolt-pattern",
+    "tire-size",
+    "brake-calipers",
+    "vehicle-options",
+    "vehicle-db",
+    "car-configurator"
+  ],
+  "author": "",
+  "license": "ISC AND CC-BY-4.0",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "@meterapp/vehicle-db": ">=2.287.0"
+  },
+  "peerDependenciesMeta": {
+    "@meterapp/vehicle-db": {
+      "optional": true
+    }
+  }
+}
