@@ -43,7 +43,7 @@ getCalipers({ year, makeId, modelId, market: "US" }).map((caliper) => caliper.co
 
 ## Read the answers right
 
-- **Nothing found means nothing recorded.** It does not mean the maker offers nothing. `getOptionCoverage` says when a list holds everything the source offers.
+- **Nothing found means nothing recorded.** It does not mean the maker offers nothing. `getOptionCoverage` says when a list holds every factory wheel (dealer accessories aside).
 - **`look` is the key to store things under:** the design and its finish, the same on every car that offers it. Published design, look and offer IDs do not change.
 - **`trims` are the maker's own words.** Without them, the offer holds for the whole model.
 - **Leaves out:** prices, because they change, and pictures.

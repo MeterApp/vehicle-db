@@ -40,38 +40,45 @@ jobs:
 
       - name: Check published state
         id: state
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           NAME="$(node -p "require('./package.json').name")"
           VERSION="$(node -p "require('./package.json').version")"
-          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "tag=options-v$VERSION" >> "$GITHUB_OUTPUT"
+          if gh release view "options-v$VERSION" >/dev/null 2>&1; then RELEASE=false; else RELEASE=true; fi
           if npm view "$NAME@$VERSION" version >/dev/null 2>&1; then
-            echo "$NAME@$VERSION is already on npm; nothing to publish."
-            echo "publish=false" >> "$GITHUB_OUTPUT"
-          elif ! npm view "$NAME" version >/dev/null 2>&1; then
+            NPM=false
+          elif npm view "$NAME" version >/dev/null 2>&1; then
+            NPM=true
+          else
             # npm accepts a trusted publisher only for a package that exists, so a person publishes the first version.
             echo "::warning::$NAME is not on npm yet. Publish the first version by hand, then add this workflow as its trusted publisher."
-            echo "publish=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "publish=true" >> "$GITHUB_OUTPUT"
+            NPM=false
           fi
+          echo "$NAME@$VERSION: GitHub release needed: $RELEASE, npm publish needed: $NPM"
+          echo "release=$RELEASE" >> "$GITHUB_OUTPUT"
+          echo "npm=$NPM" >> "$GITHUB_OUTPUT"
 
-      - name: Install, test and build
-        if: steps.state.outputs.publish == 'true'
+      - name: Install, test, build and pack
+        if: steps.state.outputs.release == 'true' || steps.state.outputs.npm == 'true'
         run: |
           pnpm install --frozen-lockfile --prefer-offline
           pnpm run check:data
           (cd ../.. && pnpm exec vitest run packages/options)
           pnpm run build
           pnpm run check:package
+          npm pack --ignore-scripts --pack-destination "$RUNNER_TEMP"
 
-      - name: Publish to npm
-        if: steps.state.outputs.publish == 'true'
-        run: npm publish --access public
-
-      # Never "latest": that badge belongs to the core package.
+      # The packed file is attached, so a release can be installed by its URL as well. Never "latest": that badge
+      # belongs to the core package.
       - name: Create GitHub release
-        if: steps.state.outputs.publish == 'true'
+        if: steps.state.outputs.release == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: options-v${{ steps.state.outputs.version }}
-        run: gh release create "$TAG" --target "$GITHUB_SHA" --title "$TAG" --notes "@meterapp/vehicle-options ${TAG#options-v}" --latest=false
+          TAG: ${{ steps.state.outputs.tag }}
+        run: gh release create "$TAG" "$RUNNER_TEMP"/meterapp-vehicle-options-*.tgz --target "$GITHUB_SHA" --title "$TAG" --notes "@meterapp/vehicle-options ${TAG#options-v}" --latest=false
+
+      - name: Publish to npm
+        if: steps.state.outputs.npm == 'true'
+        run: npm publish --access public

@@ -108,7 +108,7 @@ export interface WheelFitment extends OptionScope {
 }
 
 export interface OptionCoverage extends OptionScope {
-  /** Kinds for which the record lists everything the maker's source offers for that year and market. */
+  /** Kinds for which the record lists everything offered from the factory that year in that market, dealer accessories aside. */
   complete: OptionKind[];
 }
 

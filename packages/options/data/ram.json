@@ -1,0 +1,422 @@
+{
+  "make": "Ram",
+  "evidence": {
+    "1500-2024-us-brochure": {
+      "url": "https://cdn.dealereprocess.org/cdn/brochures/ram/2024-1500.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Ram's 2024 1500 brochure, on a dealer brochure host: a wheel page per trim from Tradesman to TRX with sizes, codes and the packages that include them."
+    }
+  },
+  "designs": {
+    "wheel:1500-18-steel": {
+      "name": "18-inch Steel Painted",
+      "codes": [
+        "WBF"
+      ]
+    },
+    "wheel:1500-18-painted": {
+      "name": "18-inch Painted Aluminum",
+      "codes": [
+        "WBB"
+      ]
+    },
+    "wheel:1500-18-black-warlock": {
+      "name": "18-inch Black-Painted Aluminum",
+      "codes": [
+        "WBP"
+      ]
+    },
+    "wheel:1500-20-black-wrw": {
+      "name": "20-inch Black-Painted Aluminum, WRW",
+      "codes": [
+        "WRW"
+      ]
+    },
+    "wheel:1500-20-chrome-clad": {
+      "name": "20-inch Chrome-Clad Aluminum",
+      "codes": [
+        "WRK"
+      ]
+    },
+    "wheel:1500-20-premium-chrome-clad": {
+      "name": "20-inch Premium Chrome-Clad Aluminum",
+      "codes": [
+        "WRD"
+      ]
+    },
+    "wheel:1500-20-black-wrp": {
+      "name": "20-inch Black-Painted Aluminum, WRP",
+      "codes": [
+        "WRP"
+      ]
+    },
+    "wheel:1500-18-cast": {
+      "name": "18-inch Cast Aluminum",
+      "codes": [
+        "WBC"
+      ]
+    },
+    "wheel:1500-20-painted-polished": {
+      "name": "20-inch Premium Aluminum Painted/Polished",
+      "codes": [
+        "WRB"
+      ]
+    },
+    "wheel:1500-20-polished-inserts": {
+      "name": "20-inch Aluminum with Premium Painted and Polished Inserts",
+      "codes": [
+        "WRJ"
+      ]
+    },
+    "wheel:1500-22-black-wph": {
+      "name": "22-inch Black-Painted Aluminum, WPH",
+      "codes": [
+        "WPH"
+      ]
+    },
+    "wheel:1500-18-diamond-cut": {
+      "name": "18-inch Black-Painted Aluminum with Diamond-Cut finish",
+      "codes": [
+        "WBJ"
+      ]
+    },
+    "wheel:1500-18-gloss-black": {
+      "name": "18-inch Gloss Black-Painted Aluminum",
+      "codes": [
+        "WBS"
+      ]
+    },
+    "wheel:1500-20-gray-polished": {
+      "name": "20-inch Premium Gray-Painted/Polished Aluminum",
+      "codes": [
+        "WRU"
+      ]
+    },
+    "wheel:1500-22-premium-painted": {
+      "name": "22-inch Premium Painted Aluminum",
+      "codes": [
+        "WPZ"
+      ]
+    },
+    "wheel:1500-22-black-wp9": {
+      "name": "22-inch Black-Painted Aluminum, WP9",
+      "codes": [
+        "WP9"
+      ]
+    },
+    "wheel:1500-trx-18-black": {
+      "name": "TRX 18-inch Black-Painted Aluminum",
+      "codes": [
+        "WS4"
+      ]
+    },
+    "wheel:1500-trx-18-beadlock": {
+      "name": "TRX 18-inch Beadlock-Capable Aluminum",
+      "codes": [
+        "WS1"
+      ]
+    }
+  },
+  "vehicles": [
+    {
+      "id": "ram:1500:2024:us",
+      "models": [
+        "1500",
+        "RAM1500"
+      ],
+      "years": [
+        2024,
+        2024
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:1500-18-steel",
+          "finish": "steel painted",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "Tradesman"
+          ],
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-18-painted",
+          "finish": "painted",
+          "diameter": 18,
+          "availability": "optional",
+          "trims": [
+            "Tradesman"
+          ],
+          "package": "Max Tow Package or Chrome Appearance Group",
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-18-black-warlock",
+          "finish": "black-painted",
+          "diameter": 18,
+          "tires": {
+            "front": "LT275/70R18"
+          },
+          "availability": "optional",
+          "trims": [
+            "Tradesman"
+          ],
+          "package": "Warlock Package",
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-20-black-wrw",
+          "finish": "black-painted",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "Tradesman"
+          ],
+          "package": "Night Edition",
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-20-chrome-clad",
+          "finish": "chrome-clad",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "Tradesman"
+          ],
+          "package": "Sport Appearance Package",
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-20-premium-chrome-clad",
+          "finish": "chrome-clad",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "HFE"
+          ],
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-18-painted",
+          "finish": "painted",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "Big Horn",
+            "Lone Star"
+          ],
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-18-black-warlock",
+          "finish": "black-painted",
+          "diameter": 18,
+          "availability": "optional",
+          "trims": [
+            "Big Horn",
+            "Lone Star"
+          ],
+          "package": "BackCountry Package",
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-20-chrome-clad",
+          "finish": "chrome-clad",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "Big Horn",
+            "Lone Star"
+          ],
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-20-premium-chrome-clad",
+          "finish": "chrome-clad",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "Big Horn",
+            "Lone Star"
+          ],
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-20-black-wrp",
+          "finish": "black-painted",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "Big Horn",
+            "Lone Star"
+          ],
+          "package": "Night Edition",
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-18-cast",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "Laramie"
+          ],
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-20-painted-polished",
+          "finish": "painted/polished",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "Laramie"
+          ],
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-22-black-wph",
+          "finish": "black-painted",
+          "diameter": 22,
+          "availability": "optional",
+          "trims": [
+            "Laramie"
+          ],
+          "package": "Night Edition or Sport Appearance Package",
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-20-polished-inserts",
+          "finish": "premium painted and polished inserts",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "Laramie"
+          ],
+          "package": "Sport Appearance Package",
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-18-diamond-cut",
+          "finish": "black-painted/diamond-cut",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "Rebel"
+          ],
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-18-gloss-black",
+          "finish": "gloss black-painted",
+          "diameter": 18,
+          "availability": "optional",
+          "trims": [
+            "Rebel"
+          ],
+          "package": "Night Edition",
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-20-gray-polished",
+          "finish": "gray-painted/polished",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "Limited Longhorn",
+            "Limited"
+          ],
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-22-premium-painted",
+          "finish": "premium painted",
+          "diameter": 22,
+          "availability": "optional",
+          "trims": [
+            "Limited Longhorn",
+            "Limited"
+          ],
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-22-black-wp9",
+          "finish": "black-painted",
+          "diameter": 22,
+          "availability": "optional",
+          "trims": [
+            "Limited"
+          ],
+          "package": "Night Edition",
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-trx-18-black",
+          "finish": "black-painted",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "TRX"
+          ],
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:1500-trx-18-beadlock",
+          "diameter": 18,
+          "availability": "optional",
+          "trims": [
+            "TRX"
+          ],
+          "evidence": [
+            "1500-2024-us-brochure"
+          ]
+        }
+      ]
+    }
+  ]
+}

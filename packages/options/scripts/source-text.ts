@@ -14,15 +14,21 @@ export function pageText(html: string): string {
     .toLowerCase().replace(/\s+/g, " ");
 }
 
-const digits = (text: string) => text.toLowerCase().replace(/^(p|lt)(?=\d)/, "").replace(/zr/g, "r").replace(/(lt|c)$/, "").replace(/[\s-]+/g, "");
-/** Whether the page prints this tire size, however it spaces it. */
+const joined = (text: string) => text.toLowerCase().replace(/zr/g, "r").replace(/[\s()-]+/g, "").replace(/\/r/g, "r").replace(/(\d)r\/(?=\d)/g, "$1r");
+/**
+ * Whether the page prints this tire size, however it spaces it (`P235/45 ZR 19`, `235/45/R19`). Some releases print the
+ * rim apart from the tire (`21-inch … 285/45R`, `20-inch … 265/45 tires`): both halves then count.
+ */
 export function printsTire(text: string, size: string): boolean {
-  return text.replace(/zr/g, "r").replace(/[\s-]+/g, "").replace(/\)/g, "").includes(digits(size));
+  const page = joined(text), tire = joined(size).replace(/^(p|lt)(?=\d)/, "").replace(/(lt|c)$/, "");
+  if (page.includes(tire)) return true;
+  const [, stem, rim] = /^(.*)r(\d+(?:\.5)?)$/.exec(tire)!;
+  return printsDiameter(text, Number(rim)) && new RegExp(`${stem.replace(".", "\\.")}r?(?![\\dr])`).test(page);
 }
 /** Whether the page names a rim of this diameter: `19-inch`, `19 in.`, `19"`, `19x8`, `8.0x19`, or a tire for it. */
 export function printsDiameter(text: string, inches: number): boolean {
   const n = String(inches).replace(".", "\\.");
-  return new RegExp(`(?<![\\d.])${n}(?:\\.0)?(?:\\s*-?\\s*(?:inch|in\\b|")|\\s*x\\s*\\d|''| ')|x\\s*${n}(?![\\d.])|/\\d{2}\\s*z?r\\s*-?\\s*${n}(?!\\d)`).test(text);
+  return new RegExp(`(?<![\\d.])${n}(?:\\.0)?(?:\\s*-?\\s*(?:inch|in\\b|")|\\s*(?:x|by)\\s*\\d|\\s*(?:-|to|and|or)\\s*\\d{2}(?:-|\\s)?(?:inch|")|''| ')|x\\s*${n}(?![\\d.])|/\\d{2}\\s*z?r\\s*-?\\s*${n}(?!\\d)`).test(text);
 }
 const SMALL = new Set(["with", "and", "the", "in", "of", "a", "w", "inch", "wheel", "wheels", "alloy", "design", "finish", "finished", "style"]);
 /** The words of a name that the page does not have. */
@@ -45,4 +51,12 @@ export function caliperGaps(text: string, caliper: SourceCaliper): string[] {
   const gaps = missingWords(text, caliper.color).map((word) => `words: ${word}`);
   if (!/caliper/.test(text)) gaps.push("no mention of calipers");
   return gaps;
+}
+
+/** Rim diameters the page names beside the word wheel, or in a tire size, that a list does not have. */
+export function otherDiameters(text: string, known: readonly number[]): number[] {
+  const found = new Set<number>();
+  for (const [, inches] of text.matchAll(/(?<![\d.])(1[4-9]|2[0-4])(?:\s*-?\s*(?:inch|in\b|")|\s*x\s*\d(?:\.\d)?j?\b)[^.;|]{0,60}?wheel/g)) found.add(Number(inches));
+  for (const [, inches] of text.matchAll(/\d{3}\/\d{2}\s*\/?\s*z?r\s*-?\s*(1[4-9]|2[0-4])(?!\d)/g)) found.add(Number(inches));
+  return [...found].filter((inches) => !known.includes(inches)).sort((a, b) => a - b);
 }

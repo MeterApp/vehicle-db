@@ -1,0 +1,109 @@
+{
+  "make": "Acura",
+  "evidence": {
+    "mdx-2022-specs": {
+      "url": "https://acuranews.com/en-US/releases/release-350e5b1e9407802ab321ef0ddf017ad8-2022-mdx-type-s-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Acura's 2022 MDX specification sheet: wheel size and tires for MDX, the Technology, A-Spec and Advance packages and both Type S versions."
+    },
+    "mdx-2022-press-kit": {
+      "url": "https://acuranews.com/en-US/releases/release-0d4299c7fc28e9f9054be9d007166845-2022-acura-mdx-press-kit",
+      "retrievedAt": "2026-12-31",
+      "note": "Acura's 2022 MDX press kit: the wheel finish of the standard MDX and of the Technology, A-Spec and Advance packages."
+    },
+    "mdx-2022-type-s": {
+      "url": "https://acuranews.com/en-US/releases/release-241c445837083d48adb6cf456402fb54-acuras-new-faster-flagship-high-performance-mdx-type-s-to-arrive-at-dealers-in-december",
+      "retrievedAt": "2026-12-31",
+      "note": "Acura's MDX Type S release: 21-inch alloys painted Shark Gray, or Berlina Black with machined finish on the Advance Package."
+    },
+    "tlx-2021-specs": {
+      "url": "https://acuranews.com/en-US/releases/release-53541be6030b25a47a2899aba1119170-2021-tlx-specifications-features-5202021",
+      "retrievedAt": "2026-12-31",
+      "note": "Acura's 2021 TLX specification sheet: wheel size, finish and tires for TLX, Technology, A-Spec, Advance, Type S and the Type S Performance Wheel & Tire package."
+    }
+  },
+  "designs": {
+    "wheel:mdx-2022-19": { "name": "19-inch MDX alloy" },
+    "wheel:mdx-2022-20-technology": { "name": "20-inch MDX alloy (Technology Package)" },
+    "wheel:mdx-2022-20-a-spec": { "name": "20-inch MDX A-Spec alloy" },
+    "wheel:mdx-2022-20-advance": { "name": "20-inch MDX alloy (Advance Package)" },
+    "wheel:mdx-2022-21-type-s": { "name": "21-inch MDX Type S alloy" },
+    "wheel:mdx-2022-21-type-s-advance": { "name": "21-inch MDX Type S alloy (Advance Package)" },
+    "wheel:tlx-2021-18-multi-spoke": { "name": "18-inch multi-spoke" },
+    "wheel:tlx-2021-19-technology": { "name": "19-inch interwoven (Technology Package)" },
+    "wheel:tlx-2021-19-a-spec": { "name": "19-inch interwoven (A-Spec Package)" },
+    "wheel:tlx-2021-19-advance": { "name": "19-inch interwoven (Advance Package)" },
+    "wheel:tlx-2021-20-type-s": { "name": "20-inch Type S multi-spoke" },
+    "wheel:tlx-2021-20-y-spoke": { "name": "20-inch Light Weight Y-spoke" }
+  },
+  "vehicles": [
+    {
+      "id": "acura:mdx:2022:us",
+      "models": ["MDX", "MDX AWD"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:mdx-2022-19", "finish": "silver", "diameter": 19, "width": 8.5, "tires": { "front": "255/55R19" }, "availability": "standard", "trims": ["MDX"], "evidence": ["mdx-2022-specs", "mdx-2022-press-kit"] },
+        { "design": "wheel:mdx-2022-20-technology", "finish": "shark gray machined", "diameter": 20, "width": 9, "tires": { "front": "255/50R20" }, "availability": "standard", "trims": ["Technology Package"], "evidence": ["mdx-2022-specs", "mdx-2022-press-kit"] },
+        { "design": "wheel:mdx-2022-20-a-spec", "finish": "shark gray", "diameter": 20, "width": 9, "tires": { "front": "255/50R20" }, "availability": "standard", "trims": ["A-Spec Package"], "evidence": ["mdx-2022-specs", "mdx-2022-press-kit"] },
+        { "design": "wheel:mdx-2022-20-advance", "finish": "acura premium silver", "diameter": 20, "width": 9, "tires": { "front": "255/50R20" }, "availability": "standard", "trims": ["Advance Package"], "evidence": ["mdx-2022-specs", "mdx-2022-press-kit"] },
+        { "design": "wheel:mdx-2022-21-type-s", "finish": "shark gray", "diameter": 21, "width": 9.5, "tires": { "front": "275/40R21" }, "availability": "standard", "trims": ["Type S"], "evidence": ["mdx-2022-specs", "mdx-2022-type-s"] },
+        { "design": "wheel:mdx-2022-21-type-s-advance", "finish": "berlina black machined", "diameter": 21, "width": 9.5, "tires": { "front": "275/40R21" }, "availability": "standard", "trims": ["Type S with Advance Package"], "evidence": ["mdx-2022-specs", "mdx-2022-type-s"] }
+      ]
+    },
+    {
+      "id": "acura:mdx-fwd:2022:us",
+      "models": ["MDX FWD"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:mdx-2022-19", "finish": "silver", "diameter": 19, "width": 8.5, "tires": { "front": "255/55R19" }, "availability": "standard", "trims": ["MDX"], "evidence": ["mdx-2022-specs", "mdx-2022-press-kit"] },
+        { "design": "wheel:mdx-2022-20-technology", "finish": "shark gray machined", "diameter": 20, "width": 9, "tires": { "front": "255/50R20" }, "availability": "standard", "trims": ["Technology Package"], "evidence": ["mdx-2022-specs", "mdx-2022-press-kit"] }
+      ]
+    },
+    {
+      "id": "acura:mdx-type-s:2022:us",
+      "models": ["MDX AWD Type-S"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:mdx-2022-21-type-s", "finish": "shark gray", "diameter": 21, "width": 9.5, "tires": { "front": "275/40R21" }, "availability": "standard", "trims": ["Type S"], "evidence": ["mdx-2022-specs", "mdx-2022-type-s"] },
+        { "design": "wheel:mdx-2022-21-type-s-advance", "finish": "berlina black machined", "diameter": 21, "width": 9.5, "tires": { "front": "275/40R21" }, "availability": "standard", "trims": ["Type S with Advance Package"], "evidence": ["mdx-2022-specs", "mdx-2022-type-s"] }
+      ]
+    },
+    {
+      "id": "acura:tlx:2021:us",
+      "models": ["TLX"],
+      "years": [2021, 2021],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:tlx-2021-18-multi-spoke", "finish": "glitter silver", "diameter": 18, "width": 8, "tires": { "front": "235/50R18" }, "availability": "standard", "trims": ["TLX"], "evidence": ["tlx-2021-specs"] },
+        { "design": "wheel:tlx-2021-19-technology", "finish": "sparkle silver metallic", "diameter": 19, "width": 8.5, "tires": { "front": "255/40R19" }, "availability": "standard", "trims": ["Technology Package"], "evidence": ["tlx-2021-specs"] },
+        { "design": "wheel:tlx-2021-19-a-spec", "finish": "shark gray", "diameter": 19, "width": 8.5, "tires": { "front": "255/40R19" }, "availability": "standard", "trims": ["A-Spec Package"], "evidence": ["tlx-2021-specs"] },
+        { "design": "wheel:tlx-2021-19-advance", "finish": "pewter gray metallic machine-finished", "diameter": 19, "width": 8.5, "tires": { "front": "255/40R19" }, "availability": "standard", "trims": ["Advance Package"], "evidence": ["tlx-2021-specs"] },
+        { "design": "wheel:tlx-2021-20-type-s", "finish": "shark gray", "diameter": 20, "width": 9, "tires": { "front": "255/35R20" }, "availability": "standard", "trims": ["Type S"], "evidence": ["tlx-2021-specs"] },
+        { "design": "wheel:tlx-2021-20-y-spoke", "finish": "shark gray", "diameter": 20, "width": 9, "tires": { "front": "255/35R20" }, "availability": "optional", "trims": ["Type S"], "package": "Performance Wheel & Tire", "evidence": ["tlx-2021-specs"] }
+      ]
+    },
+    {
+      "id": "acura:tlx-type-s:2021:us",
+      "models": ["TLX Type-S"],
+      "years": [2021, 2021],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:tlx-2021-20-type-s", "finish": "shark gray", "diameter": 20, "width": 9, "tires": { "front": "255/35R20" }, "availability": "standard", "trims": ["Type S"], "evidence": ["tlx-2021-specs"] },
+        { "design": "wheel:tlx-2021-20-y-spoke", "finish": "shark gray", "diameter": 20, "width": 9, "tires": { "front": "255/35R20" }, "availability": "optional", "trims": ["Type S"], "package": "Performance Wheel & Tire", "evidence": ["tlx-2021-specs"] }
+      ]
+    }
+  ]
+}
