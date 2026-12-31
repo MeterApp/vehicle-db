@@ -579,6 +579,15 @@
       ],
       "reason": "The EPA's 2010 and 2011 lists have only the E63 AMG saloon; Mercedes-Benz brought the wagon back for 2012.",
       "url": "https://webarchive.library.unt.edu/web/20121014012143id_/http://www.fueleconomy.gov/feg/bymake/Mercedes-Benz2011.shtml"
+    },
+    {
+      "make": "PEUGEOT",
+      "model": "308 CC",
+      "years": [
+        2013
+      ],
+      "reason": "Sold in 2013: the catalog already carries that year's car as '308CC', the spelling of the EEA CO2 monitoring data and the Australian Green Vehicle Guide, so a '308 CC' row would list one car twice.",
+      "url": "https://www.greenvehicleguide.gov.au/"
     }
   ]
 }
