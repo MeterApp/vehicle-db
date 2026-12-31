@@ -66748,5 +66748,1912 @@
     "forbiddenModelNames": [
       "CORSA 3-DOOR"
     ]
+  },
+  {
+    "query": "2006 BMW Z4 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Z4",
+      "M Coupe",
+      "Z4 ROADSTER"
+    ]
+  },
+  {
+    "query": "2007 BMW Z4 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Z4",
+      "M Coupe",
+      "Z4 ROADSTER"
+    ]
+  },
+  {
+    "query": "2008 BMW Z4 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Z4",
+      "M Coupe",
+      "Z4 ROADSTER"
+    ]
+  },
+  {
+    "query": "2002 BMW Z3 ROADSTER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Z3",
+      "Z3 COUPE",
+      "M ROADSTER"
+    ]
+  },
+  {
+    "query": "2003 BMW 325XI TOURING",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "325xi",
+      "325i",
+      "325I TOURING"
+    ]
+  },
+  {
+    "query": "2004 BMW 325XI TOURING",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "325xi",
+      "325i",
+      "325I TOURING"
+    ]
+  },
+  {
+    "query": "2005 BMW 325XI TOURING",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "325xi",
+      "325i",
+      "325I TOURING"
+    ]
+  },
+  {
+    "query": "2003 BMW 525I TOURING",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "525i",
+      "530I TOURING"
+    ]
+  },
+  {
+    "query": "2008 BMW 535XI TOURING",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "535xi",
+      "535i",
+      "530XI TOURING"
+    ]
+  },
+  {
+    "query": "2009 BMW 535I XDRIVE TOURING",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "535i",
+      "535i xDrive"
+    ]
+  },
+  {
+    "query": "2010 BMW 535I XDRIVE TOURING",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "535i",
+      "535i xDrive"
+    ]
+  },
+  {
+    "query": "1987 BMW M6",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6 Series",
+      "635 CSi",
+      "M635 CSi"
+    ]
+  },
+  {
+    "query": "1988 BMW M6",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6 Series",
+      "635 CSi",
+      "M635 CSi"
+    ]
+  },
+  {
+    "query": "1989 BMW M6",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6 Series",
+      "635 CSi",
+      "M635 CSi"
+    ]
+  },
+  {
+    "query": "2027 BMW iX3 50 xDrive",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "iX3",
+      "IX3 40",
+      "X3"
+    ]
+  },
+  {
+    "query": "1962 Chevrolet Impala SS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala",
+      "Caprice",
+      "Chevelle SS"
+    ]
+  },
+  {
+    "query": "1963 Chevrolet Impala SS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala",
+      "Caprice",
+      "Chevelle SS"
+    ]
+  },
+  {
+    "query": "1964 Chevrolet Impala SS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala",
+      "Caprice",
+      "Chevelle SS"
+    ]
+  },
+  {
+    "query": "1965 Chevrolet Impala SS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala",
+      "Caprice",
+      "Chevelle SS"
+    ]
+  },
+  {
+    "query": "1966 Chevrolet Impala SS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala",
+      "Caprice",
+      "Chevelle SS"
+    ]
+  },
+  {
+    "query": "1967 Chevrolet Impala SS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala",
+      "Caprice",
+      "Chevelle SS"
+    ]
+  },
+  {
+    "query": "1968 Chevrolet Impala SS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala",
+      "Caprice",
+      "Chevelle SS"
+    ]
+  },
+  {
+    "query": "1969 Chevrolet Impala SS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala",
+      "Caprice",
+      "Chevelle SS"
+    ]
+  },
+  {
+    "query": "1994 Chevrolet Impala SS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala",
+      "Caprice",
+      "Chevelle SS"
+    ]
+  },
+  {
+    "query": "1995 Chevrolet Impala SS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala",
+      "Caprice",
+      "Chevelle SS"
+    ]
+  },
+  {
+    "query": "1959 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1960 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1961 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1962 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1963 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1964 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1965 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1966 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1967 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1968 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1969 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1970 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1971 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1972 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1973 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1974 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1975 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1976 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1977 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1978 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1979 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1980 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1981 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1982 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1984 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1985 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "1983 Chevrolet Impala",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Impala SS",
+      "Caprice",
+      "Bel Air"
+    ]
+  },
+  {
+    "query": "2014 Datsun GO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GO Plus",
+      "on-DO",
+      "mi-DO"
+    ]
+  },
+  {
+    "query": "2015 Datsun GO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GO Plus",
+      "on-DO",
+      "mi-DO"
+    ]
+  },
+  {
+    "query": "2016 Datsun GO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GO Plus",
+      "on-DO",
+      "mi-DO"
+    ]
+  },
+  {
+    "query": "2017 Datsun GO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GO Plus",
+      "on-DO",
+      "mi-DO"
+    ]
+  },
+  {
+    "query": "2018 Datsun GO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GO Plus",
+      "on-DO",
+      "mi-DO"
+    ]
+  },
+  {
+    "query": "2019 Datsun GO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GO Plus",
+      "on-DO",
+      "mi-DO"
+    ]
+  },
+  {
+    "query": "2020 Datsun GO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GO Plus",
+      "on-DO",
+      "mi-DO"
+    ]
+  },
+  {
+    "query": "2021 Datsun GO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GO Plus",
+      "on-DO",
+      "mi-DO"
+    ]
+  },
+  {
+    "query": "2014 Datsun GO Plus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GO",
+      "on-DO",
+      "mi-DO"
+    ]
+  },
+  {
+    "query": "2015 Datsun GO Plus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GO",
+      "on-DO",
+      "mi-DO"
+    ]
+  },
+  {
+    "query": "2016 Datsun GO Plus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GO",
+      "on-DO",
+      "mi-DO"
+    ]
+  },
+  {
+    "query": "2017 Datsun GO Plus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GO",
+      "on-DO",
+      "mi-DO"
+    ]
+  },
+  {
+    "query": "2018 Datsun GO Plus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GO",
+      "on-DO",
+      "mi-DO"
+    ]
+  },
+  {
+    "query": "2019 Datsun GO Plus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GO",
+      "on-DO",
+      "mi-DO"
+    ]
+  },
+  {
+    "query": "2020 Datsun GO Plus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GO",
+      "on-DO",
+      "mi-DO"
+    ]
+  },
+  {
+    "query": "2021 Datsun GO Plus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ZA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GO",
+      "on-DO",
+      "mi-DO"
+    ]
+  },
+  {
+    "query": "2003 Bentley Arnage LWB",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Arnage",
+      "Arnage RL"
+    ]
+  },
+  {
+    "query": "2004 Bentley Arnage LWB",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Arnage",
+      "Arnage RL"
+    ]
+  },
+  {
+    "query": "2005 Bentley Arnage LWB",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Arnage",
+      "Arnage RL"
+    ]
+  },
+  {
+    "query": "2006 Bentley Arnage LWB",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Arnage",
+      "Arnage RL"
+    ]
+  },
+  {
+    "query": "2007 Bentley Arnage LWB",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Arnage",
+      "Arnage RL"
+    ]
+  },
+  {
+    "query": "2008 Bentley Arnage RL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Arnage",
+      "Arnage LWB"
+    ]
+  },
+  {
+    "query": "2009 Bentley Arnage RL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Arnage",
+      "Arnage LWB"
+    ]
+  },
+  {
+    "query": "1997 Toyota RAV4 EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RAV4",
+      "RAV4 HYBRID"
+    ]
+  },
+  {
+    "query": "1998 Toyota RAV4 EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RAV4",
+      "RAV4 HYBRID"
+    ]
+  },
+  {
+    "query": "1999 Toyota RAV4 EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RAV4",
+      "RAV4 HYBRID"
+    ]
+  },
+  {
+    "query": "2000 Toyota RAV4 EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RAV4",
+      "RAV4 HYBRID"
+    ]
+  },
+  {
+    "query": "2001 Toyota RAV4 EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RAV4",
+      "RAV4 HYBRID"
+    ]
+  },
+  {
+    "query": "2002 Toyota RAV4 EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RAV4",
+      "RAV4 HYBRID"
+    ]
+  },
+  {
+    "query": "2003 Toyota RAV4 EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RAV4",
+      "RAV4 HYBRID"
+    ]
+  },
+  {
+    "query": "2012 Toyota RAV4 EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RAV4",
+      "RAV4 HYBRID"
+    ]
+  },
+  {
+    "query": "2013 Toyota RAV4 EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RAV4",
+      "RAV4 HYBRID"
+    ]
+  },
+  {
+    "query": "2014 Toyota RAV4 EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "RAV4",
+      "RAV4 HYBRID"
+    ]
+  },
+  {
+    "query": "2005 Mercedes-Benz E 55 AMG Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E 55 AMG",
+      "E55",
+      "E-Class Wagon"
+    ]
+  },
+  {
+    "query": "2006 Mercedes-Benz E 55 AMG Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E 55 AMG",
+      "E55",
+      "E-Class Wagon"
+    ]
+  },
+  {
+    "query": "2007 Mercedes-Benz E 63 AMG Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E 63 AMG",
+      "E63 AMG",
+      "E63",
+      "E-Class Wagon"
+    ]
+  },
+  {
+    "query": "2008 Mercedes-Benz E 63 AMG Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E 63 AMG",
+      "E63 AMG",
+      "E63",
+      "E-Class Wagon"
+    ]
+  },
+  {
+    "query": "2009 Mercedes-Benz E 63 AMG Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E 63 AMG",
+      "E63 AMG",
+      "E63",
+      "E-Class Wagon"
+    ]
+  },
+  {
+    "query": "2012 Mercedes-Benz E 63 AMG Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E 63 AMG",
+      "E63 AMG",
+      "E63",
+      "E-Class Wagon"
+    ]
+  },
+  {
+    "query": "2013 Mercedes-Benz E 63 AMG Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E 63 AMG",
+      "E63 AMG",
+      "E63",
+      "E-Class Wagon"
+    ]
+  },
+  {
+    "query": "2014 Mercedes-Benz E 63 AMG Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E 63 AMG",
+      "E63 AMG",
+      "E63",
+      "E-Class Wagon"
+    ]
+  },
+  {
+    "query": "2015 Mercedes-Benz E 63 AMG Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E 63 AMG",
+      "E63 AMG",
+      "E63",
+      "E-Class Wagon"
+    ]
+  },
+  {
+    "query": "2016 Mercedes-Benz E 63 AMG Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E 63 AMG",
+      "E63 AMG",
+      "E63",
+      "E-Class Wagon"
+    ]
+  },
+  {
+    "query": "2018 Mercedes-Benz AMG E 63 S Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG E 63 S",
+      "AMG E 63",
+      "E-Class Wagon"
+    ]
+  },
+  {
+    "query": "2019 Mercedes-Benz AMG E 63 S Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG E 63 S",
+      "AMG E 63",
+      "E-Class Wagon"
+    ]
+  },
+  {
+    "query": "2020 Mercedes-Benz AMG E 63 S Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG E 63 S",
+      "AMG E 63",
+      "E-Class Wagon"
+    ]
+  },
+  {
+    "query": "2021 Mercedes-Benz AMG E 63 S Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG E 63 S",
+      "AMG E 63",
+      "E-Class Wagon"
+    ]
+  },
+  {
+    "query": "2022 Mercedes-Benz AMG E 63 S Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG E 63 S",
+      "AMG E 63",
+      "E-Class Wagon"
+    ]
+  },
+  {
+    "query": "2023 Mercedes-Benz AMG E 63 S Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AMG E 63 S",
+      "AMG E 63",
+      "E-Class Wagon"
+    ]
+  },
+  {
+    "query": "2002 Mercedes-Benz CLK 55 AMG Cabriolet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CLK 55 AMG",
+      "CLK CABRIOLET",
+      "CLK-Class"
+    ]
+  },
+  {
+    "query": "2004 Mercedes-Benz CLK 55 AMG Cabriolet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CLK 55 AMG",
+      "CLK CABRIOLET",
+      "CLK-Class"
+    ]
+  },
+  {
+    "query": "2005 Mercedes-Benz CLK 55 AMG Cabriolet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CLK 55 AMG",
+      "CLK CABRIOLET",
+      "CLK-Class"
+    ]
+  },
+  {
+    "query": "2006 Mercedes-Benz CLK 55 AMG Cabriolet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CLK 55 AMG",
+      "CLK CABRIOLET",
+      "CLK-Class"
+    ]
+  },
+  {
+    "query": "2007 Mercedes-Benz CLK 63 AMG Cabriolet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CLK63 AMG BLACK SERIES",
+      "CLK CABRIOLET",
+      "CLK-Class"
+    ]
+  },
+  {
+    "query": "2008 Mercedes-Benz CLK 63 AMG Cabriolet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "CLK63 AMG BLACK SERIES",
+      "CLK CABRIOLET",
+      "CLK-Class"
+    ]
+  },
+  {
+    "query": "2002 Mercedes-Benz C-Class Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C-Class",
+      "C 230 KOMPRESSOR",
+      "C-Class Wagon"
+    ]
+  },
+  {
+    "query": "2003 Mercedes-Benz C-Class Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C-Class",
+      "C 230 KOMPRESSOR",
+      "C-Class Wagon"
+    ]
+  },
+  {
+    "query": "2004 Mercedes-Benz C-Class Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C-Class",
+      "C 230 KOMPRESSOR",
+      "C-Class Wagon"
+    ]
+  },
+  {
+    "query": "2005 Mercedes-Benz C-Class Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C-Class",
+      "C 230 KOMPRESSOR",
+      "C-Class Wagon"
+    ]
+  },
+  {
+    "query": "2021 Ford Mustang Mach-E GT Performance",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mustang Mach-E",
+      "Mustang Mach-E GT"
+    ]
+  },
+  {
+    "query": "1989 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "1990 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "1991 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "1992 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "1993 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "1994 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "1995 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "1996 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "1997 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "1998 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "1999 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "2010 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "2011 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "2012 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "2013 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "2014 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "2015 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "2016 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "2017 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "2018 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "2019 Ford Taurus SHO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taurus",
+      "Taurus Wagon"
+    ]
+  },
+  {
+    "query": "2007 BMW Z4",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "Z4 Coupe"
+    ]
+  },
+  {
+    "query": "2007 BMW Z4 M Coupe",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "Z4",
+      "Z4 Coupe"
+    ]
+  },
+  {
+    "query": "1995 Ford Taurus",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "Taurus SHO"
+    ]
+  },
+  {
+    "query": "2013 Ford Taurus",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "Taurus SHO"
+    ]
+  },
+  {
+    "query": "2013 Toyota RAV4",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "RAV4 EV"
+    ]
+  },
+  {
+    "query": "2005 Bentley Arnage",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "Arnage LWB",
+      "Arnage RL"
+    ]
+  },
+  {
+    "query": "1966 Chevrolet Impala",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "Impala SS"
+    ]
+  },
+  {
+    "query": "2018 Datsun GO+",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "GO"
+    ]
+  },
+  {
+    "query": "2004 Mercedes-Benz C-Class",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "C-Class Coupe"
+    ]
+  },
+  {
+    "query": "2008 Mercedes-Benz E 63 AMG",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "E 63 AMG Wagon"
+    ]
+  },
+  {
+    "query": "1988 BMW 635 CSi",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "M6"
+    ]
   }
 ]
