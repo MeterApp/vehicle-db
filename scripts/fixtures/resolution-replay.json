@@ -68655,5 +68655,1297 @@
     "forbiddenModelNames": [
       "M6"
     ]
+  },
+  {
+    "query": "2009 PORSCHE 911 Targa 4",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "911",
+      "911 Carrera 4",
+      "911 Carrera 4 Cabriolet",
+      "911 Targa 4S"
+    ]
+  },
+  {
+    "query": "2018 DS DS3 Crossback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DS3",
+      "3"
+    ]
+  },
+  {
+    "query": "2014 DS DS 5LS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DS5",
+      "5"
+    ]
+  },
+  {
+    "query": "2015 DS DS 5LS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DS5",
+      "5"
+    ]
+  },
+  {
+    "query": "2016 DS DS 5LS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "DS5",
+      "5"
+    ]
+  },
+  {
+    "query": "2008 SUZUKI SX4 Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SX4"
+    ]
+  },
+  {
+    "query": "2009 SUZUKI SX4 Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SX4"
+    ]
+  },
+  {
+    "query": "2010 SUZUKI SX4 Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SX4"
+    ]
+  },
+  {
+    "query": "2011 SUZUKI SX4 Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SX4"
+    ]
+  },
+  {
+    "query": "2012 SUZUKI SX4 Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SX4"
+    ]
+  },
+  {
+    "query": "2013 SUZUKI SX4 Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SX4"
+    ]
+  },
+  {
+    "query": "1993 MERCEDES-BENZ C 36 AMG SEDAN",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C-Class",
+      "C 280"
+    ]
+  },
+  {
+    "query": "1996 MERCEDES-BENZ E50 AMG",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "E 55 AMG"
+    ]
+  },
+  {
+    "query": "1998 MERCEDES-BENZ C 43 AMG Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C 43 AMG",
+      "C-Class Estate"
+    ]
+  },
+  {
+    "query": "1999 MERCEDES-BENZ C 43 AMG Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C 43 AMG",
+      "C-Class Estate"
+    ]
+  },
+  {
+    "query": "2000 MERCEDES-BENZ C 43 AMG Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C 43 AMG",
+      "C-Class Estate"
+    ]
+  },
+  {
+    "query": "1994 MERCEDES-BENZ E 36 AMG Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "E 36 AMG Cabriolet",
+      "E 36 AMG Estate"
+    ]
+  },
+  {
+    "query": "1995 MERCEDES-BENZ E 36 AMG Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "E 36 AMG Cabriolet",
+      "E 36 AMG Estate"
+    ]
+  },
+  {
+    "query": "1996 MERCEDES-BENZ E 36 AMG Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "E 36 AMG Cabriolet",
+      "E 36 AMG Estate"
+    ]
+  },
+  {
+    "query": "1995 MERCEDES-BENZ E 36 AMG Cabriolet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "E 36 AMG Coupe",
+      "E 36 AMG Estate"
+    ]
+  },
+  {
+    "query": "1996 MERCEDES-BENZ E 36 AMG Cabriolet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "E 36 AMG Coupe",
+      "E 36 AMG Estate"
+    ]
+  },
+  {
+    "query": "1994 MERCEDES-BENZ E 36 AMG Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "E 36 AMG Coupe",
+      "E 36 AMG Cabriolet"
+    ]
+  },
+  {
+    "query": "1995 MERCEDES-BENZ E 36 AMG Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "E 36 AMG Coupe",
+      "E 36 AMG Cabriolet"
+    ]
+  },
+  {
+    "query": "1996 MERCEDES-BENZ E 36 AMG Estate",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "E 36 AMG Coupe",
+      "E 36 AMG Cabriolet"
+    ]
+  },
+  {
+    "query": "2019 PORSCHE Cayenne Turbo Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne Turbo",
+      "Cayenne",
+      "Cayenne Coupe"
+    ]
+  },
+  {
+    "query": "2020 PORSCHE Cayenne Turbo Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne Turbo",
+      "Cayenne Coupe"
+    ]
+  },
+  {
+    "query": "2021 PORSCHE Cayenne Turbo Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne Turbo",
+      "Cayenne Coupe"
+    ]
+  },
+  {
+    "query": "2020 PORSCHE Cayenne Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne",
+      "Cayenne Turbo Coupe"
+    ]
+  },
+  {
+    "query": "2021 PORSCHE Cayenne Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne",
+      "Cayenne Turbo Coupe"
+    ]
+  },
+  {
+    "query": "2022 PORSCHE Cayenne Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne",
+      "Cayenne Turbo Coupe"
+    ]
+  },
+  {
+    "query": "2020 PORSCHE Cayenne S Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne S",
+      "Cayenne Coupe"
+    ]
+  },
+  {
+    "query": "2021 PORSCHE Cayenne S Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne S",
+      "Cayenne Coupe"
+    ]
+  },
+  {
+    "query": "2021 PORSCHE Cayenne GTS Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne GTS",
+      "Cayenne Coupe"
+    ]
+  },
+  {
+    "query": "2024 PORSCHE Cayenne GTS Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne GTS",
+      "Cayenne Coupe"
+    ]
+  },
+  {
+    "query": "2020 PORSCHE Cayenne e-Hybrid Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne E-Hybrid",
+      "Cayenne Coupe"
+    ]
+  },
+  {
+    "query": "2021 PORSCHE Cayenne e-Hybrid Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne E-Hybrid",
+      "Cayenne Coupe"
+    ]
+  },
+  {
+    "query": "2022 PORSCHE Cayenne e-Hybrid Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne E-Hybrid",
+      "Cayenne Coupe"
+    ]
+  },
+  {
+    "query": "2023 PORSCHE Cayenne e-Hybrid Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne E-Hybrid",
+      "Cayenne Coupe"
+    ]
+  },
+  {
+    "query": "2020 PORSCHE Cayenne Turbo S e-Hybrid Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne Turbo S E-Hybrid",
+      "Cayenne Turbo Coupe"
+    ]
+  },
+  {
+    "query": "2021 PORSCHE Cayenne Turbo S e-Hybrid Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne Turbo S E-Hybrid",
+      "Cayenne Turbo Coupe"
+    ]
+  },
+  {
+    "query": "2022 PORSCHE Cayenne Turbo S e-Hybrid Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne Turbo S E-Hybrid",
+      "Cayenne Turbo Coupe"
+    ]
+  },
+  {
+    "query": "2009 JAGUAR XFR",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XF",
+      "XFR-S"
+    ]
+  },
+  {
+    "query": "2012 JAGUAR XFR",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XF",
+      "XFR-S"
+    ]
+  },
+  {
+    "query": "2013 JAGUAR XFR",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XF",
+      "XFR-S"
+    ]
+  },
+  {
+    "query": "2014 JAGUAR XFR",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XF",
+      "XFR-S"
+    ]
+  },
+  {
+    "query": "2015 JAGUAR XFR",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XF",
+      "XFR-S"
+    ]
+  },
+  {
+    "query": "1987 MASERATI 228",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Biturbo",
+      "222"
+    ]
+  },
+  {
+    "query": "1988 MASERATI 228",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Biturbo",
+      "222"
+    ]
+  },
+  {
+    "query": "1989 MASERATI 228",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Biturbo",
+      "222"
+    ]
+  },
+  {
+    "query": "1988 MASERATI Karif",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Biturbo",
+      "228"
+    ]
+  },
+  {
+    "query": "1989 MASERATI Karif",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Biturbo",
+      "228"
+    ]
+  },
+  {
+    "query": "1988 MASERATI 222",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Biturbo",
+      "228"
+    ]
+  },
+  {
+    "query": "1989 MASERATI 222",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Biturbo",
+      "228"
+    ]
+  },
+  {
+    "query": "1988 MASERATI 430",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "222",
+      "228"
+    ]
+  },
+  {
+    "query": "1989 MASERATI 430",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "222",
+      "228"
+    ]
+  },
+  {
+    "query": "1982 MASERATI Biturbo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Spyder",
+      "228"
+    ]
+  },
+  {
+    "query": "1983 MASERATI Biturbo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Spyder",
+      "228"
+    ]
+  },
+  {
+    "query": "1984 MASERATI Biturbo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Spyder",
+      "228"
+    ]
+  },
+  {
+    "query": "1985 MASERATI Biturbo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Spyder",
+      "228"
+    ]
+  },
+  {
+    "query": "1986 MASERATI Biturbo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Spyder",
+      "228"
+    ]
+  },
+  {
+    "query": "1987 MASERATI Biturbo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Spyder",
+      "228"
+    ]
+  },
+  {
+    "query": "1988 MASERATI Biturbo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Spyder",
+      "228"
+    ]
+  },
+  {
+    "query": "1989 MASERATI Biturbo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Spyder",
+      "228"
+    ]
+  },
+  {
+    "query": "1986 MASERATI Spyder",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Biturbo"
+    ]
+  },
+  {
+    "query": "1987 MASERATI Spyder",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Biturbo"
+    ]
+  },
+  {
+    "query": "1988 MASERATI Spyder",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Biturbo"
+    ]
+  },
+  {
+    "query": "1989 MASERATI Spyder",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Biturbo"
+    ]
+  },
+  {
+    "query": "1971 MASERATI Bora",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Merak",
+      "Indy",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1972 MASERATI Bora",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Merak",
+      "Indy",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1973 MASERATI Bora",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Merak",
+      "Indy",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1974 MASERATI Bora",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Merak",
+      "Indy",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1975 MASERATI Bora",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Merak",
+      "Indy",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1976 MASERATI Bora",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Merak",
+      "Indy",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1977 MASERATI Bora",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Merak",
+      "Indy",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1973 MASERATI Merak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bora",
+      "Indy",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1974 MASERATI Merak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bora",
+      "Indy",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1975 MASERATI Merak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bora",
+      "Indy",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1976 MASERATI Merak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bora",
+      "Indy",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1977 MASERATI Merak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bora",
+      "Indy",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1978 MASERATI Merak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bora",
+      "Indy",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1979 MASERATI Merak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bora",
+      "Indy",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1980 MASERATI Merak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bora",
+      "Indy",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1981 MASERATI Merak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bora",
+      "Indy",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1982 MASERATI Merak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bora",
+      "Indy",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1983 MASERATI Merak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bora",
+      "Indy",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1984 MASERATI Merak",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bora",
+      "Indy",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1969 MASERATI Indy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bora",
+      "Merak",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1970 MASERATI Indy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bora",
+      "Merak",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1971 MASERATI Indy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bora",
+      "Merak",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1972 MASERATI Indy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bora",
+      "Merak",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1973 MASERATI Indy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bora",
+      "Merak",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "1974 MASERATI Indy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bora",
+      "Merak",
+      "Khamsin"
+    ]
+  },
+  {
+    "query": "2010 SUZUKI SX4",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "SX4 Sedan"
+    ]
+  },
+  {
+    "query": "2021 PORSCHE Cayenne Turbo",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "Cayenne Turbo Coupe"
+    ]
+  },
+  {
+    "query": "2021 PORSCHE Cayenne",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "Cayenne Coupe"
+    ]
+  },
+  {
+    "query": "2021 PORSCHE Cayenne S",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "Cayenne S Coupe"
+    ]
+  },
+  {
+    "query": "2010 JAGUAR XF",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "XFR"
+    ]
+  },
+  {
+    "query": "1998 MERCEDES-BENZ C 43 AMG",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "C 43 AMG Estate"
+    ]
+  },
+  {
+    "query": "2009 PORSCHE 911 Carrera 4",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "911 Targa 4"
+    ]
+  },
+  {
+    "query": "1988 MASERATI Biturbo",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "228"
+    ]
+  },
+  {
+    "query": "1987 MASERATI Biturbo",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "Spyder"
+    ]
+  },
+  {
+    "query": "2016 DS DS5",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "DS 5LS"
+    ]
   }
 ]

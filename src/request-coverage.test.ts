@@ -2082,3 +2082,35 @@ test("Impala SS, the first M6, Arnage LWB and RL, RAV4 EV, Taurus SHO, Datsun GO
   expect(years("BMW", "Z4 M Coupe")).toEqual([]);
   expect(years("BMW", "M Coupe")).toEqual(expect.arrayContaining([2006, 2007, 2008]));
 });
+
+test("Cayenne Coupes, SX4 Sedan, XFR, DS 5LS, W124 and W202 AMGs and 1970s-1980s Maseratis keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("PORSCHE", "Cayenne Turbo Coupe")).toEqual(run(2019, 2023));
+  expect(years("PORSCHE", "Cayenne Coupe").slice(0, 5)).toEqual(run(2019, 2023));
+  expect(years("PORSCHE", "Cayenne S Coupe").slice(0, 3)).toEqual(run(2020, 2022));
+  expect(years("PORSCHE", "Cayenne GTS Coupe").slice(0, 5)).toEqual(run(2021, 2025));
+  expect(years("PORSCHE", "Cayenne e-Hybrid Coupe").slice(0, 5)).toEqual(run(2020, 2024));
+  expect(years("PORSCHE", "Cayenne Turbo S e-Hybrid Coupe")).toEqual(run(2020, 2023));
+  expect(years("PORSCHE", "911 Targa 4").filter(year => year < 2013)).toEqual(run(2006, 2012));
+  expect(years("SUZUKI", "SX4 Sedan")).toEqual(run(2008, 2013));
+  expect(years("JAGUAR", "XFR")).toEqual(run(2009, 2015));
+  expect(years("DS", "DS3 Crossback")).toEqual(run(2018, 2023));
+  expect(years("DS", "DS 5LS")).toEqual(run(2014, 2016));
+  // One C 36 AMG: the register's saloon name to 1996, C36 AMG in 1997, never both in a year.
+  expect(years("MERCEDES-BENZ", "C 36 AMG SEDAN")).toEqual(run(1993, 1996));
+  expect(years("MERCEDES-BENZ", "C36 AMG")).toEqual([1997]);
+  expect(years("MERCEDES-BENZ", "C 43 AMG Estate")).toEqual(run(1998, 2000));
+  expect(years("MERCEDES-BENZ", "E50 AMG")).toEqual([1996, 1997]);
+  expect(years("MERCEDES-BENZ", "E 36 AMG Coupe")).toEqual(run(1994, 1996));
+  expect(years("MERCEDES-BENZ", "E 36 AMG Estate")).toEqual(run(1994, 1996));
+  expect(years("MERCEDES-BENZ", "E 36 AMG Cabriolet")).toEqual([1995, 1996]);
+  expect(years("MASERATI", "228")).toEqual(run(1987, 1991));
+  expect(years("MASERATI", "Biturbo").slice(0, 9)).toEqual(run(1982, 1990));
+  expect(years("MASERATI", "Spyder").slice(0, 5)).toEqual(run(1986, 1990));
+  expect(years("MASERATI", "Bora")).toEqual(run(1971, 1977));
+  expect(years("MASERATI", "Merak").filter(year => year < 1990)).toEqual(run(1973, 1984));
+  expect(years("MASERATI", "Indy")).toEqual(run(1969, 1974));
+});
