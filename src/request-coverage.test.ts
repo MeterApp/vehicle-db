@@ -1478,7 +1478,7 @@ test("hatchbacks, estates and open bodies counted by the Dutch register are rows
   const names = ["RIO HATCHBACK", "ALMERA 5-DOOR", "AVENSIS LIFTBACK", "COROLLA LIFTBACK", "COROLLA HATCHBACK", "LAGUNA HATCHBACK", "LAGUNA ESTATE", "LAGUNA COUPE", "VECTRA HATCHBACK", "6 HATCHBACK", "MONDEO HATCHBACK", "MONDEO ESTATE", "TIPO HATCHBACK", "RAPID SPACEBACK", "CLK CABRIOLET", "CROSSFIRE ROADSTER", "MEGANE COUPE-CABRIOLET", "MEGANE COUPE", "CLS SHOOTING BRAKE", "ENYAQ COUPE", "UP 5-DOOR", "740 ESTATE", "940 ESTATE", "960 ESTATE", "CIVIC 5 DR"];
   const bodies = observed.derivatives.filter(row => names.includes(row.model));
   expect(bodies.length).toBe(names.length);
-  expect(bodies.reduce((sum, row) => sum + row.years.length, 0)).toBe(265);
+  expect(bodies.reduce((sum, row) => sum + row.years.length, 0)).toBe(268);
   const carried = new Set(getAvailableYears().flatMap(year => getModels({ year }).map(m => `${year} ${m.makeName} ${m.modelName}`.toUpperCase())));
   for (const { make, model: name, years } of bodies) for (const { year } of years) expect(carried.has(`${year} ${make} ${name}`), `${year} ${make} ${name}`).toBe(true);
   // Every row's first and last year is searched in scripts/fixtures/resolution-replay.json.
