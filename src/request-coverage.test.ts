@@ -2028,3 +2028,27 @@ test("1980s Isuzus, Forest River motorhomes and the Alfa 1750 and 2000 keep to t
   expect(years("BMW", "4 Series Gran Coupe")).toEqual(run(2014, 2027));
   expect(years("BMW", "4 Series Coupe")).toEqual(run(2013, 2027));
 });
+
+test("Jaguar R models, late-1990s Bentleys, 1980s Supras and Mercedes estates, Persona and Envision Plus keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  // No XJR between the X350 of 2009 and the X351 of 2013.
+  expect(years("JAGUAR", "XJR").filter(year => year >= 2007)).toEqual([2007, 2008, 2009, ...run(2013, 2017)]);
+  expect(years("JAGUAR", "S-Type R")).toEqual(run(2002, 2008));
+  expect(years("JAGUAR", "XK8 Convertible")).toEqual(run(1996, 2006));
+  expect(years("JAGUAR", "XKR Convertible")).toEqual(run(1998, 2014));
+  expect(years("BENTLEY", "Brooklands R Limo")).toEqual([1998, 1999]);
+  expect(years("BENTLEY", "Continental SC")).toEqual(run(1998, 2001));
+  // The EPA lists only the Arnage for Bentley in 2002.
+  expect(years("BENTLEY", "Continental T")).toEqual([...run(1997, 2001), 2003]);
+  expect(years("TOYOTA", "Celica Supra")).toEqual(run(1981, 1986));
+  expect(years("TOYOTA", "Supra").filter(year => year < 1994)).toEqual(run(1983, 1993));
+  expect(years("MERCEDES-BENZ", "230 TE")).toEqual(run(1980, 1993));
+  expect(years("MERCEDES-BENZ", "300 TD")).toEqual(run(1978, 1993));
+  expect(years("MAZDA", "Persona")).toEqual(run(1988, 1992));
+  expect(years("BUICK", "Envision Plus")).toEqual(run(2021, 2026));
+  expect(years("BYD", "Song PLUS").slice(0, 3)).toEqual([2020, 2021, 2022]);
+  expect(years("MG", "Windsor EV").slice(0, 2)).toEqual([2024, 2025]);
+});

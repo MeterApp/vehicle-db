@@ -1838,9 +1838,13 @@
         "Windsor EV"
       ],
       "evidenceIds": [
-        "cohort:100108:windsor-ev:2026:IN"
+        "cohort:100108:windsor-ev:2026:IN",
+        "cohort:100108:windsor-ev:2024:IN",
+        "cohort:100108:windsor-ev:2025:IN"
       ],
       "years": [
+        2024,
+        2025,
         2026
       ],
       "markets": [
@@ -17035,6 +17039,26 @@
       "vehicleTypeId": 7,
       "evidenceIds": [
         "cohort:100108:windsor-ev:2026:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:100108:windsor-ev:catalog-year:IN",
+      "year": 2025,
+      "makeId": 100108,
+      "modelId": 3345219770,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:100108:windsor-ev:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:100108:windsor-ev:catalog-year:IN",
+      "year": 2024,
+      "makeId": 100108,
+      "modelId": 3345219770,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:100108:windsor-ev:2024:IN"
       ]
     },
     {
@@ -39812,6 +39836,20 @@
       "url": "https://cc.mgmotor.co.in/windsorev",
       "retrievedAt": "2026-10-13",
       "note": "Official India configurator observed 2026-10-13 offers WINDSOR EV ESSENCE. Catalog observation year only; Windsor Pro is not substituted."
+    },
+    {
+      "id": "cohort:100108:windsor-ev:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-windsor-indias-best-selling-ev-inches-closer-to-30,000-sales-mark",
+      "retrievedAt": "2026-12-31",
+      "note": "JSW MG Motor India's release of 2025-06-11 states more than 27,000 Windsors sold in eight months. The electric crossover, not the ZS EV or Comet. Calendar catalog year 2025, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."
+    },
+    {
+      "id": "cohort:100108:windsor-ev:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-windsor-to-disrupt-the-car-industry",
+      "retrievedAt": "2026-12-31",
+      "note": "JSW MG Motor India's release of 2024-09-11 launches the MG Windsor, with bookings from 2024-10-03. The electric crossover, not the ZS EV or Comet. Calendar catalog year 2024, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."
     },
     {
       "id": "cohort:1109672319:splendor:2025:IN",
