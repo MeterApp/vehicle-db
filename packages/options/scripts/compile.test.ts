@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { compile, TIRE, type Catalog, type SourceFile, type SourceRecord } from "./compile";
+import { optionSlug } from "../src/keys";
 import { missingKeys, parseGenerated, publishedKeys } from "./check-compatibility";
 
 // Sedan keeps one ID in 2020-2021 and gets another in 2022; Coupe exists in 2021 only.
@@ -53,6 +54,10 @@ describe("option data", () => {
 
   it("refuses evidence and designs nothing uses", () => {
     expect(() => build([record()], { designs: { "wheel:five": { name: "Five" }, "wheel:six": { name: "Six" } } })).toThrow(/no vehicle offers it/);
+  });
+
+  it("makes one key of a name, whatever stands between its words", () => {
+    expect(["Gloss-Black", " gloss  black ", "GLOSS/BLACK", "Glöss Black--"].map(optionSlug)).toEqual(Array(4).fill("gloss-black"));
   });
 
   it("reads the tire sizes makers print", () => {
