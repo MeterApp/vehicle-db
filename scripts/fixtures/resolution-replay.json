@@ -66559,5 +66559,128 @@
     "forbiddenModelNames": [
       "300 TE"
     ]
+  },
+  {
+    "query": "1998 Mercedes-Benz C-Class Estate",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C-Class"
+    ]
+  },
+  {
+    "query": "2001 Mercedes-Benz C-Class Estate",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C-Class"
+    ]
+  },
+  {
+    "query": "1998 Mercedes-Benz C-Class",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C-CLASS ESTATE"
+    ]
+  },
+  {
+    "query": "2002 Skoda Fabia Combi",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FABIA"
+    ]
+  },
+  {
+    "query": "2006 Skoda Fabia Combi",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FABIA"
+    ]
+  },
+  {
+    "query": "2021 Skoda Fabia Combi",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FABIA"
+    ]
+  },
+  {
+    "query": "2021 Skoda Fabia",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FABIA COMBI"
+    ]
+  },
+  {
+    "query": "2004 BMW 6 Series Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6 SERIES",
+      "6 Series Coupe"
+    ]
+  },
+  {
+    "query": "2005 BMW 6 Series",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "6 SERIES CONVERTIBLE"
+    ]
+  },
+  {
+    "query": "1992 Volvo 960 Estate",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "960",
+      "960 Series"
+    ]
+  },
+  {
+    "query": "1992 Volvo 960",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "960 ESTATE"
+    ]
   }
 ]

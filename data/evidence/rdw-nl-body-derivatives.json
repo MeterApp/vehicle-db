@@ -3742,17 +3742,19 @@
         "960 2,5 24V",
         "960 2.5I 24V AUT",
         "960 2.5I 24V AUT.",
-        "960 3.0 I 24V AUT"
+        "960 3.0 I 24V AUT",
+        "960 TURBO 16V E2",
+        "965 252"
       ],
       "inrichting": "stationwagen",
       "model": "960 ESTATE",
       "bodyStyle": "Estate",
       "years": {
-        "from": 1994,
+        "from": 1991,
         "to": 1997
       },
-      "minVehicles": 20,
-      "note": "The estate Volvo coded 965; it became the V90. Body named in https://en.wikipedia.org/wiki/Volvo_900_Series (retrieved 2026-12-29)."
+      "minVehicles": 5,
+      "note": "The estate Volvo coded 965; it became the V90. Body named in https://en.wikipedia.org/wiki/Volvo_900_Series (retrieved 2026-12-29). Few cars of 1991-1993 are left in the register, so the minimum is five; 1994-1997 each count 25 or more (2026-12-31)."
     },
     {
       "make": "HONDA",
@@ -4641,6 +4643,135 @@
       },
       "minVehicles": 20,
       "note": "The two-door 4 Series, on sale from 2013, beside the convertible and the Gran Coupe: https://en.wikipedia.org/wiki/BMW_4_Series_(F32). The M4 is not counted. Joins the existing 4 Series Coupe row. Retrieved 2026-12-31."
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "registerMake": "MERCEDES-BENZ",
+      "commercialNames": [
+        "C 180",
+        "C 180 T-LIMOUSINE",
+        "C 200",
+        "C 200 CDI",
+        "C 200 KOMPRESSOR",
+        "C 220 CDI",
+        "C 220 DIESEL",
+        "C 230",
+        "C 230 KOMPRESSOR",
+        "C 230 T-LIMOUSINE",
+        "C 240",
+        "C 250 TURBODIESEL",
+        "C 270 CDI",
+        "C 280",
+        "C 280 T",
+        "C 320"
+      ],
+      "inrichting": "stationwagen",
+      "model": "C-CLASS ESTATE",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1996,
+        "to": 2001
+      },
+      "minVehicles": 5,
+      "note": "The first C-Class estate (S202, from 1996) and the first year of the S203: https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W202) and https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W203). AMG names are not counted. Ends in 2001 because the 2002-2005 estate is the published C-Class Wagon row. Retrieved 2026-12-31."
+    },
+    {
+      "make": "SKODA",
+      "registerMake": "SKODA",
+      "commercialNames": [
+        "FABIA",
+        "FABIA COMBI",
+        "FABIA COMBI 1.2"
+      ],
+      "inrichting": "stationwagen",
+      "model": "FABIA COMBI",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2001,
+        "to": 2007
+      },
+      "minVehicles": 20,
+      "note": "Skoda's name for the estate, sold in three generations: https://en.wikipedia.org/wiki/%C5%A0koda_Fabia. The register files most of them as FABIA with the estate body. Joins the existing Fabia Combi rows. Other years are published by another source and keep their row. Retrieved 2026-12-31."
+    },
+    {
+      "make": "SKODA",
+      "registerMake": "SKODA",
+      "commercialNames": [
+        "FABIA",
+        "FABIA COMBI",
+        "FABIA COMBI 1.2"
+      ],
+      "inrichting": "stationwagen",
+      "model": "FABIA COMBI",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2021,
+        "to": 2022
+      },
+      "minVehicles": 20,
+      "note": "Skoda's name for the estate, sold in three generations: https://en.wikipedia.org/wiki/%C5%A0koda_Fabia. The register files most of them as FABIA with the estate body; the few cars of 2023 are the last of the third generation and are left out. Joins the existing Fabia Combi rows. Other years are published by another source and keep their row. Retrieved 2026-12-31."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "630I",
+        "630I CABRIO",
+        "640D",
+        "640D XDRIVE",
+        "640I",
+        "640I XDRIVE",
+        "645CI",
+        "645 CI",
+        "645CI CABRIO",
+        "645 CI CABRIO",
+        "650I",
+        "650 I",
+        "650I CABRIO",
+        "650I XDRIVE",
+        "6ER REIHE",
+        "6 SERIES"
+      ],
+      "inrichting": "cabriolet",
+      "model": "6 SERIES CONVERTIBLE",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2004,
+        "to": 2005
+      },
+      "minVehicles": 5,
+      "note": "The open 6 Series, E64 (from 2004) and F12 (from 2011): https://en.wikipedia.org/wiki/BMW_6_Series_(E63) and https://en.wikipedia.org/wiki/BMW_6_Series_(F06/F12/F13). The M6 is its own model. Joins the existing 6 Series Convertible row. Other years are published by another source and keep their row. Retrieved 2026-12-31."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "630I",
+        "630I CABRIO",
+        "640D",
+        "640D XDRIVE",
+        "640I",
+        "640I XDRIVE",
+        "645CI",
+        "645 CI",
+        "645CI CABRIO",
+        "645 CI CABRIO",
+        "650I",
+        "650 I",
+        "650I CABRIO",
+        "650I XDRIVE",
+        "6ER REIHE",
+        "6 SERIES"
+      ],
+      "inrichting": "cabriolet",
+      "model": "6 SERIES CONVERTIBLE",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2011,
+        "to": 2011
+      },
+      "minVehicles": 5,
+      "note": "The open 6 Series, E64 (from 2004) and F12 (from 2011): https://en.wikipedia.org/wiki/BMW_6_Series_(E63) and https://en.wikipedia.org/wiki/BMW_6_Series_(F06/F12/F13). The M6 is its own model. Joins the existing 6 Series Convertible row. Other years are published by another source and keep their row. Retrieved 2026-12-31."
     }
   ]
 }
