@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-31-cayenne-coupe-years",
+  "revision": "2026-12-31-taycan-cross-turismo-2021",
   "identities": [
     {
       "id": "bmw:4",
@@ -11869,6 +11869,7 @@
         "oem:porsche-taycan-turbo-cross-turismo-first"
       ],
       "years": [
+        2021,
         2022,
         2023,
         2024,
@@ -11898,6 +11899,7 @@
         "oem:porsche-taycan-turbo-cross-turismo-first"
       ],
       "years": [
+        2021,
         2022,
         2023,
         2024
@@ -32491,6 +32493,26 @@
     },
     {
       "identityId": "porsche:taycan-turbo-cross-turismo",
+      "year": 2021,
+      "makeId": 584,
+      "modelId": 4436827934,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-turbo-cross-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-turbo-cross-turismo:first",
+      "year": 2021,
+      "makeId": 584,
+      "modelId": 4436827934,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-turbo-cross-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-turbo-cross-turismo",
       "year": 2022,
       "makeId": 584,
       "modelId": 4166601640,
@@ -41904,7 +41926,7 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://newsroom.porsche.com/en_AU/2021/products/porsche-taycan-cross-turismo-first-electric-cross-utility-vehicle-world-premiere-livestream-23817.html",
       "retrievedAt": "2026-11-05",
-      "note": "Virtual world premiere on 4 March 2021, launched in summer 2021; the catalog's first year is 2022. The facelift was presented in February 2024 and reached European dealers from spring 2024, so the European catalog year 2024 sold both fronts and stays exact. Bodies: five-door electric cross-utility estate. Launched 2021-07."
+      "note": "Virtual world premiere on 4 March 2021, launched in summer 2021; the catalog's first year is 2021, the UK register's first year of manufacture. The facelift was presented in February 2024 and reached European dealers from spring 2024, so the European catalog year 2024 sold both fronts and stays exact. Bodies: five-door electric cross-utility estate. Launched 2021-07."
     },
     {
       "id": "oem:porsche-taycan-turbo-cross-turismo-first-facelift-2025",

@@ -2114,3 +2114,34 @@ test("Cayenne Coupes, SX4 Sedan, XFR, DS 5LS, W124 and W202 AMGs and 1970s-1980s
   expect(years("MASERATI", "Merak").filter(year => year < 1990)).toEqual(run(1973, 1984));
   expect(years("MASERATI", "Indy")).toEqual(run(1969, 1974));
 });
+
+test("Peugeot coupe cabriolets, Taycan estates, classic Lotus, Mazda pickups, Frontier Pro, Marussia and Mounty keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("PEUGEOT", "206 CC")).toEqual(run(2000, 2007));
+  expect(years("PEUGEOT", "207 CC")).toEqual(run(2007, 2014));
+  expect(years("PEUGEOT", "307 CC")).toEqual(run(2003, 2009));
+  // The 2013 car is carried as "308CC": one row a year, never both spellings.
+  expect(years("PEUGEOT", "308 CC")).toEqual([...run(2009, 2012), 2014]);
+  expect(years("PEUGEOT", "308CC")).toEqual([2013]);
+  for (const model of ["Taycan 4 Cross Turismo", "Taycan 4S Cross Turismo", "Taycan Turbo Cross Turismo", "Taycan Turbo S Cross Turismo"])
+    expect(years("PORSCHE", model).slice(0, 5)).toEqual(run(2021, 2025));
+  for (const model of ["Taycan 4S Sport Turismo", "Taycan Turbo Sport Turismo", "Taycan Turbo S Sport Turismo"])
+    expect(years("PORSCHE", model)).toEqual(run(2022, 2025));
+  expect(years("LOTUS", "Excel")).toEqual(run(1982, 1992));
+  expect(years("LOTUS", "Elan").filter(year => year < 1992)).toEqual([...run(1962, 1973), ...run(1989, 1991)]);
+  expect(years("LOTUS", "Elan Plus 2")).toEqual(run(1967, 1974));
+  expect(years("LOTUS", "Elite").filter(year => year < 1990)).toEqual([...run(1958, 1963), ...run(1974, 1982)]);
+  expect(years("LOTUS", "Eclat").filter(year => year < 1990)).toEqual(run(1975, 1982));
+  expect(years("MAZDA", "B1600")).toEqual(run(1972, 1988));
+  expect(years("MAZDA", "B2000")).toEqual(run(1982, 1991));
+  expect(years("MAZDA", "B2200")).toEqual(run(1981, 1997));
+  expect(years("MAZDA", "121").filter(year => year < 1992)).toEqual([...run(1976, 1981), ...run(1987, 1991)]);
+  expect(years("NISSAN", "Frontier Pro")).toEqual([2025, 2026]);
+  expect(years("NISSAN", "Frontier Pro PHEV")).toEqual([2025]);
+  expect(years("MARUSSIA", "B1")).toEqual([2010]);
+  expect(years("MARUSSIA", "B2")).toEqual([2010]);
+  expect(years("REFORM", "Mounty 100")).toEqual([2004, 2011]);
+});

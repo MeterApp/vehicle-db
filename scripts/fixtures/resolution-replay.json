@@ -69947,5 +69947,1907 @@
     "forbiddenModelNames": [
       "DS 5LS"
     ]
+  },
+  {
+    "query": "2000 PEUGEOT 206 CC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "206",
+      "206 SW"
+    ]
+  },
+  {
+    "query": "2006 PEUGEOT 206 CC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "206",
+      "206 SW"
+    ]
+  },
+  {
+    "query": "2007 PEUGEOT 206 CC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "206",
+      "206 SW"
+    ]
+  },
+  {
+    "query": "2012 PEUGEOT 207 CC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "207",
+      "207 SW"
+    ]
+  },
+  {
+    "query": "2013 PEUGEOT 207 CC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "207",
+      "207 SW"
+    ]
+  },
+  {
+    "query": "2014 PEUGEOT 207 CC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "207",
+      "207 SW"
+    ]
+  },
+  {
+    "query": "2003 PEUGEOT 307 CC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "307",
+      "307 SW"
+    ]
+  },
+  {
+    "query": "2006 PEUGEOT 307 CC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "307",
+      "307 SW"
+    ]
+  },
+  {
+    "query": "2008 PEUGEOT 307 CC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "307",
+      "307 SW"
+    ]
+  },
+  {
+    "query": "2009 PEUGEOT 307 CC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "307",
+      "307 SW"
+    ]
+  },
+  {
+    "query": "2009 PEUGEOT 308 CC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "308",
+      "308 SW"
+    ]
+  },
+  {
+    "query": "2011 PEUGEOT 308 CC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "308",
+      "308 SW"
+    ]
+  },
+  {
+    "query": "2012 PEUGEOT 308 CC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "308",
+      "308 SW"
+    ]
+  },
+  {
+    "query": "2014 PEUGEOT 308 CC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "308",
+      "308 SW"
+    ]
+  },
+  {
+    "query": "2021 PORSCHE Taycan 4 Cross Turismo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taycan",
+      "Taycan 4",
+      "Taycan 4S Cross Turismo"
+    ]
+  },
+  {
+    "query": "2021 PORSCHE Taycan 4S Cross Turismo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taycan",
+      "Taycan 4S",
+      "Taycan 4 Cross Turismo"
+    ]
+  },
+  {
+    "query": "2021 PORSCHE Taycan Turbo Cross Turismo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taycan",
+      "Taycan Turbo",
+      "Taycan Turbo S Cross Turismo"
+    ]
+  },
+  {
+    "query": "2021 PORSCHE Taycan Turbo S Cross Turismo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taycan",
+      "Taycan Turbo S",
+      "Taycan Turbo Cross Turismo"
+    ]
+  },
+  {
+    "query": "2022 PORSCHE TAYCAN 4S SPORT TURISMO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taycan",
+      "Taycan 4S",
+      "Taycan 4S Cross Turismo"
+    ]
+  },
+  {
+    "query": "2024 PORSCHE TAYCAN 4S SPORT TURISMO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taycan",
+      "Taycan 4S",
+      "Taycan 4S Cross Turismo"
+    ]
+  },
+  {
+    "query": "2022 PORSCHE Taycan Turbo Sport Turismo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taycan",
+      "Taycan Turbo",
+      "Taycan Turbo Cross Turismo"
+    ]
+  },
+  {
+    "query": "2023 PORSCHE Taycan Turbo Sport Turismo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taycan",
+      "Taycan Turbo",
+      "Taycan Turbo Cross Turismo"
+    ]
+  },
+  {
+    "query": "2024 PORSCHE Taycan Turbo Sport Turismo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taycan",
+      "Taycan Turbo",
+      "Taycan Turbo Cross Turismo"
+    ]
+  },
+  {
+    "query": "2025 PORSCHE Taycan Turbo Sport Turismo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taycan",
+      "Taycan Turbo",
+      "Taycan Turbo Cross Turismo"
+    ]
+  },
+  {
+    "query": "2022 PORSCHE Taycan Turbo S Sport Turismo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taycan",
+      "Taycan Turbo S",
+      "Taycan Turbo S Cross Turismo"
+    ]
+  },
+  {
+    "query": "2023 PORSCHE Taycan Turbo S Sport Turismo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taycan",
+      "Taycan Turbo S",
+      "Taycan Turbo S Cross Turismo"
+    ]
+  },
+  {
+    "query": "2024 PORSCHE Taycan Turbo S Sport Turismo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taycan",
+      "Taycan Turbo S",
+      "Taycan Turbo S Cross Turismo"
+    ]
+  },
+  {
+    "query": "2025 PORSCHE Taycan Turbo S Sport Turismo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Taycan",
+      "Taycan Turbo S",
+      "Taycan Turbo S Cross Turismo"
+    ]
+  },
+  {
+    "query": "1982 LOTUS Excel",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Elite",
+      "Elan"
+    ]
+  },
+  {
+    "query": "1983 LOTUS Excel",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Elite",
+      "Elan"
+    ]
+  },
+  {
+    "query": "1984 LOTUS Excel",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Elite",
+      "Elan"
+    ]
+  },
+  {
+    "query": "1985 LOTUS Excel",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Elite",
+      "Elan"
+    ]
+  },
+  {
+    "query": "1986 LOTUS Excel",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Elite",
+      "Elan"
+    ]
+  },
+  {
+    "query": "1987 LOTUS Excel",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Elite",
+      "Elan"
+    ]
+  },
+  {
+    "query": "1988 LOTUS Excel",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Elite",
+      "Elan"
+    ]
+  },
+  {
+    "query": "1989 LOTUS Excel",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Elite",
+      "Elan"
+    ]
+  },
+  {
+    "query": "1990 LOTUS Excel",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Elite",
+      "Elan"
+    ]
+  },
+  {
+    "query": "1991 LOTUS Excel",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Elite",
+      "Elan"
+    ]
+  },
+  {
+    "query": "1992 LOTUS Excel",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Elite",
+      "Elan"
+    ]
+  },
+  {
+    "query": "1975 LOTUS Eclat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Excel",
+      "Elite"
+    ]
+  },
+  {
+    "query": "1976 LOTUS Eclat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Excel",
+      "Elite"
+    ]
+  },
+  {
+    "query": "1977 LOTUS Eclat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Excel",
+      "Elite"
+    ]
+  },
+  {
+    "query": "1978 LOTUS Eclat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Excel",
+      "Elite"
+    ]
+  },
+  {
+    "query": "1979 LOTUS Eclat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Excel",
+      "Elite"
+    ]
+  },
+  {
+    "query": "1980 LOTUS Eclat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Excel",
+      "Elite"
+    ]
+  },
+  {
+    "query": "1981 LOTUS Eclat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Excel",
+      "Elite"
+    ]
+  },
+  {
+    "query": "1982 LOTUS Eclat",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Excel",
+      "Elite"
+    ]
+  },
+  {
+    "query": "1958 LOTUS Elite",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Elan"
+    ]
+  },
+  {
+    "query": "1959 LOTUS Elite",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Elan"
+    ]
+  },
+  {
+    "query": "1960 LOTUS Elite",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Elan"
+    ]
+  },
+  {
+    "query": "1961 LOTUS Elite",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Elan"
+    ]
+  },
+  {
+    "query": "1962 LOTUS Elite",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Elan"
+    ]
+  },
+  {
+    "query": "1963 LOTUS Elite",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Elan"
+    ]
+  },
+  {
+    "query": "1974 LOTUS Elite",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Excel"
+    ]
+  },
+  {
+    "query": "1975 LOTUS Elite",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Excel"
+    ]
+  },
+  {
+    "query": "1976 LOTUS Elite",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Excel"
+    ]
+  },
+  {
+    "query": "1977 LOTUS Elite",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Excel"
+    ]
+  },
+  {
+    "query": "1978 LOTUS Elite",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Excel"
+    ]
+  },
+  {
+    "query": "1979 LOTUS Elite",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Excel"
+    ]
+  },
+  {
+    "query": "1980 LOTUS Elite",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Excel"
+    ]
+  },
+  {
+    "query": "1981 LOTUS Elite",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Excel"
+    ]
+  },
+  {
+    "query": "1982 LOTUS Elite",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Eclat",
+      "Excel"
+    ]
+  },
+  {
+    "query": "1962 LOTUS Elan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan Plus 2",
+      "Elite"
+    ]
+  },
+  {
+    "query": "1963 LOTUS Elan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan Plus 2",
+      "Elite"
+    ]
+  },
+  {
+    "query": "1964 LOTUS Elan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan Plus 2",
+      "Elite"
+    ]
+  },
+  {
+    "query": "1965 LOTUS Elan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan Plus 2",
+      "Elite"
+    ]
+  },
+  {
+    "query": "1966 LOTUS Elan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan Plus 2",
+      "Elite"
+    ]
+  },
+  {
+    "query": "1967 LOTUS Elan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan Plus 2",
+      "Elite"
+    ]
+  },
+  {
+    "query": "1968 LOTUS Elan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan Plus 2",
+      "Elite"
+    ]
+  },
+  {
+    "query": "1969 LOTUS Elan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan Plus 2",
+      "Elite"
+    ]
+  },
+  {
+    "query": "1970 LOTUS Elan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan Plus 2",
+      "Elite"
+    ]
+  },
+  {
+    "query": "1971 LOTUS Elan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan Plus 2",
+      "Elite"
+    ]
+  },
+  {
+    "query": "1972 LOTUS Elan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan Plus 2",
+      "Elite"
+    ]
+  },
+  {
+    "query": "1973 LOTUS Elan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan Plus 2",
+      "Elite"
+    ]
+  },
+  {
+    "query": "1989 LOTUS Elan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan Plus 2",
+      "Excel"
+    ]
+  },
+  {
+    "query": "1967 LOTUS Elan Plus 2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan"
+    ]
+  },
+  {
+    "query": "1968 LOTUS Elan Plus 2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan"
+    ]
+  },
+  {
+    "query": "1969 LOTUS Elan Plus 2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan"
+    ]
+  },
+  {
+    "query": "1970 LOTUS Elan Plus 2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan"
+    ]
+  },
+  {
+    "query": "1971 LOTUS Elan Plus 2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan"
+    ]
+  },
+  {
+    "query": "1972 LOTUS Elan Plus 2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan"
+    ]
+  },
+  {
+    "query": "1973 LOTUS Elan Plus 2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan"
+    ]
+  },
+  {
+    "query": "1974 LOTUS Elan Plus 2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Elan"
+    ]
+  },
+  {
+    "query": "1972 MAZDA B1600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2200",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1973 MAZDA B1600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2200",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1974 MAZDA B1600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2200",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1975 MAZDA B1600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2200",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1976 MAZDA B1600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2200",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1977 MAZDA B1600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2200",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1978 MAZDA B1600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2200",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1979 MAZDA B1600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2200",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1980 MAZDA B1600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2200",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1981 MAZDA B1600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2200",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1982 MAZDA B1600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2200",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1983 MAZDA B1600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2200",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1984 MAZDA B1600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2200",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1985 MAZDA B1600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2200",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1986 MAZDA B1600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2200",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1987 MAZDA B1600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2200",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1988 MAZDA B1600",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2000",
+      "B2200",
+      "B-Series"
+    ]
+  },
+  {
+    "query": "1982 MAZDA B2000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B1600",
+      "B2200",
+      "B2600"
+    ]
+  },
+  {
+    "query": "1983 MAZDA B2000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B1600",
+      "B2200",
+      "B2600"
+    ]
+  },
+  {
+    "query": "1985 MAZDA B2000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B1600",
+      "B2200",
+      "B2600"
+    ]
+  },
+  {
+    "query": "1988 MAZDA B2000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B1600",
+      "B2200",
+      "B2600"
+    ]
+  },
+  {
+    "query": "1989 MAZDA B2000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B1600",
+      "B2200",
+      "B2600"
+    ]
+  },
+  {
+    "query": "1981 MAZDA B2200",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B1600",
+      "B2000",
+      "B2600"
+    ]
+  },
+  {
+    "query": "1982 MAZDA B2200",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B1600",
+      "B2000",
+      "B2600"
+    ]
+  },
+  {
+    "query": "1983 MAZDA B2200",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B1600",
+      "B2000",
+      "B2600"
+    ]
+  },
+  {
+    "query": "1985 MAZDA B2200",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B1600",
+      "B2000",
+      "B2600"
+    ]
+  },
+  {
+    "query": "1986 MAZDA B2200",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B1600",
+      "B2000",
+      "B2600"
+    ]
+  },
+  {
+    "query": "1984 MAZDA B2000",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B1600",
+      "B2600"
+    ]
+  },
+  {
+    "query": "1984 MAZDA B2200",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B1600",
+      "B2600"
+    ]
+  },
+  {
+    "query": "1987 MAZDA 121",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "323"
+    ]
+  },
+  {
+    "query": "1988 MAZDA 121",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "323"
+    ]
+  },
+  {
+    "query": "1989 MAZDA 121",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "323"
+    ]
+  },
+  {
+    "query": "1976 MAZDA 121",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "323",
+      "626"
+    ]
+  },
+  {
+    "query": "1977 MAZDA 121",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "323",
+      "626"
+    ]
+  },
+  {
+    "query": "1978 MAZDA 121",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "323",
+      "626"
+    ]
+  },
+  {
+    "query": "1979 MAZDA 121",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "323",
+      "626"
+    ]
+  },
+  {
+    "query": "1980 MAZDA 121",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "323",
+      "626"
+    ]
+  },
+  {
+    "query": "1981 MAZDA 121",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "323",
+      "626"
+    ]
+  },
+  {
+    "query": "2025 NISSAN Frontier Pro",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Frontier",
+      "Navara",
+      "Frontier Pro PHEV"
+    ]
+  },
+  {
+    "query": "2026 NISSAN Frontier Pro",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Frontier",
+      "Navara",
+      "Frontier Pro PHEV"
+    ]
+  },
+  {
+    "query": "2025 NISSAN Frontier Pro PHEV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Frontier",
+      "Frontier Pro"
+    ]
+  },
+  {
+    "query": "2010 MARUSSIA B1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B2"
+    ]
+  },
+  {
+    "query": "2010 MARUSSIA B2",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RU",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "B1"
+    ]
+  },
+  {
+    "query": "1999 REFORM Mounty 65",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AT",
+      "vehicleTypeId": 10002
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mounty 80",
+      "Mounty 70",
+      "Mounty 80 S",
+      "Mounty 100",
+      "Mounty 100 V",
+      "Mounty 110 V"
+    ]
+  },
+  {
+    "query": "2001 REFORM Mounty 80",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AT",
+      "vehicleTypeId": 10002
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mounty 65",
+      "Mounty 70",
+      "Mounty 80 S",
+      "Mounty 100",
+      "Mounty 100 V",
+      "Mounty 110 V"
+    ]
+  },
+  {
+    "query": "2003 REFORM Mounty 70",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AT",
+      "vehicleTypeId": 10002
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mounty 65",
+      "Mounty 80",
+      "Mounty 80 S",
+      "Mounty 100",
+      "Mounty 100 V",
+      "Mounty 110 V"
+    ]
+  },
+  {
+    "query": "2003 REFORM Mounty 80 S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AT",
+      "vehicleTypeId": 10002
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mounty 65",
+      "Mounty 80",
+      "Mounty 70",
+      "Mounty 100",
+      "Mounty 100 V",
+      "Mounty 110 V"
+    ]
+  },
+  {
+    "query": "2004 REFORM Mounty 100",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AT",
+      "vehicleTypeId": 10002
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mounty 65",
+      "Mounty 80",
+      "Mounty 70",
+      "Mounty 80 S",
+      "Mounty 100 V",
+      "Mounty 110 V"
+    ]
+  },
+  {
+    "query": "2010 REFORM Mounty 100 V",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AT",
+      "vehicleTypeId": 10002
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mounty 65",
+      "Mounty 80",
+      "Mounty 70",
+      "Mounty 80 S",
+      "Mounty 100",
+      "Mounty 110 V"
+    ]
+  },
+  {
+    "query": "2015 REFORM Mounty 110 V",
+    "cohort": "synthetic",
+    "options": {
+      "market": "AT",
+      "vehicleTypeId": 10002
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mounty 65",
+      "Mounty 80",
+      "Mounty 70",
+      "Mounty 80 S",
+      "Mounty 100",
+      "Mounty 100 V"
+    ]
+  },
+  {
+    "query": "2011 REFORM Mounty 100",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 10002
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mounty 100 V",
+      "Mounty 80"
+    ]
+  },
+  {
+    "query": "2006 PEUGEOT 307",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "307 CC"
+    ]
+  },
+  {
+    "query": "2012 PEUGEOT 308",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "308 CC"
+    ]
+  },
+  {
+    "query": "2013 PEUGEOT 207",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "207 CC"
+    ]
+  },
+  {
+    "query": "2006 PEUGEOT 206",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "206 CC"
+    ]
+  },
+  {
+    "query": "2021 PORSCHE Taycan",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "Taycan 4 Cross Turismo"
+    ]
+  },
+  {
+    "query": "2021 PORSCHE Taycan 4S",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "Taycan 4S Cross Turismo"
+    ]
+  },
+  {
+    "query": "2023 PORSCHE Taycan Turbo",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "Taycan Turbo Sport Turismo"
+    ]
+  },
+  {
+    "query": "1970 LOTUS Elan",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "Elan Plus 2"
+    ]
+  },
+  {
+    "query": "1986 LOTUS Eclat",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "Excel"
+    ]
+  },
+  {
+    "query": "2025 NISSAN Frontier",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "Frontier Pro"
+    ]
+  },
+  {
+    "query": "2026 NISSAN Frontier",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "Frontier Pro"
+    ]
+  },
+  {
+    "query": "1988 MAZDA B2000",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "B2200"
+    ]
+  },
+  {
+    "query": "2010 MARUSSIA B1",
+    "cohort": "synthetic",
+    "forbiddenModelNames": [
+      "B2"
+    ]
   }
 ]
