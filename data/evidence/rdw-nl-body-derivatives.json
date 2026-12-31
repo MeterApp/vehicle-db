@@ -5,7 +5,7 @@
   "license": "Public Domain",
   "reviewedAt": "2026-12-30",
   "yearBasis": "registration-year",
-  "rule": "A body derivative year is published when passenger cars of the reviewed register make, whose normalized commercial name is one of the reviewed commercial names and whose RDW body (inrichting) is the reviewed body, first admitted in that year and inside the reviewed years, add up to at least minVehicles. Years are years of first admission in the Netherlands as the register reports them, never model years, and never extended beyond what the register shows. A body is mapped only when the catalog model name is the maker's own designation for that body of the nameplate in the reviewed years (BMW M3 Coupé from the E36 on, M3 Cabrio from the E30 on); the years field bounds it to those generations, because RDW also records some bodies of earlier generations under that inrichting. Commercial names that are their own catalog models (M3 GT COUPE, M3 CSL, M3 GTS) are not counted. A year without enough registrations is not evidence the body was absent. A mapping with doors counts only cars with that many side doors (aantal_deuren, which leaves out the tailgate): two side doors on a hatchback or short SUV is the body its maker sells as the three-door, and the row is named \"<nameplate> 3-DOOR\" unless the maker has a name of its own for it (C4 Coupe, Ibiza SC). A year without enough of them, and the stragglers after the body left sale, stay out. A mapping with van counts delivery vans (voertuigsoort Bedrijfsauto, inrichting gesloten opbouw) whose commercial name matches namePattern, by recorded seats and size: two or three seats is the panel van, four to seven the crew van, and sizes in centimetres tell the long body from the short. The row is named \"<nameplate> VAN\", \"<nameplate> VAN L2\" and \"<nameplate> CREW VAN\" unless the maker has a name of its own for it (Doblo Cargo, Caddy Cargo, Proace Van Long, Vito Mixto). seatsUnrecorded also counts vans without a seat count, only where the register shows no crew van under that name. A mapping with length counts only cars in that range of lengths (lengte, centimetres), for a body the register files under the same inrichting as a longer one: the Fiat Tipo hatchback and estate are both an MPV. A mapping with wheelbase counts only cars in that range of wheelbases (wielbasis, centimetres), for a short body the register files under the same inrichting as the long one: the two-door Wrangler beside the Unlimited.",
+  "rule": "A body derivative year is published when passenger cars of the reviewed register make, whose normalized commercial name is one of the reviewed commercial names and whose RDW body (inrichting) is the reviewed body, first admitted in that year and inside the reviewed years, add up to at least minVehicles. Years are years of first admission in the Netherlands as the register reports them, never model years, and never extended beyond what the register shows. A body is mapped only when the catalog model name is the maker's own designation for that body of the nameplate in the reviewed years (BMW M3 Coupé from the E36 on, M3 Cabrio from the E30 on); the years field bounds it to those generations, because RDW also records some bodies of earlier generations under that inrichting. Commercial names that are their own catalog models (M3 GT COUPE, M3 CSL, M3 GTS) are not counted. A year without enough registrations is not evidence the body was absent. A mapping with doors counts only cars with that many side doors (aantal_deuren, which leaves out the tailgate): two side doors on a hatchback or short SUV is the body its maker sells as the three-door, and the row is named \"<nameplate> 3-DOOR\" unless the maker has a name of its own for it (C4 Coupe, Ibiza SC). A year without enough of them, and the stragglers after the body left sale, stay out. A mapping with approval counts only cars whose type-approval code (type, or the start of variant) is the one the maker uses for that body. A mapping with van counts delivery vans (voertuigsoort Bedrijfsauto, inrichting gesloten opbouw) whose commercial name matches namePattern, by recorded seats and size: two or three seats is the panel van, four to seven the crew van, and sizes in centimetres tell the long body from the short. The row is named \"<nameplate> VAN\", \"<nameplate> VAN L2\" and \"<nameplate> CREW VAN\" unless the maker has a name of its own for it (Doblo Cargo, Caddy Cargo, Proace Van Long, Vito Mixto). seatsUnrecorded also counts vans without a seat count, only where the register shows no crew van under that name. A mapping with length counts only cars in that range of lengths (lengte, centimetres), for a body the register files under the same inrichting as a longer one: the Fiat Tipo hatchback and estate are both an MPV. A mapping with wheelbase counts only cars in that range of wheelbases (wielbasis, centimetres), for a short body the register files under the same inrichting as the long one: the two-door Wrangler beside the Unlimited.",
   "derivatives": [
     {
       "make": "BMW",
@@ -1175,6 +1175,64 @@
       },
       "minVehicles": 20,
       "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk4 and https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk5 and https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk6 and https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk7 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [
+        "GOLF"
+      ],
+      "inrichting": "stationwagen",
+      "approval": {
+        "variantPrefix": "SE"
+      },
+      "model": "GOLF VARIANT",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1999,
+        "to": 2006
+      },
+      "minVehicles": 20,
+      "note": "The Golf IV estate. Its type-approval variant codes start with SE; the hatchback's start with SC. The register files no SE car as a hatchback and no SC car as a stationwagen in any of these years (counted 2026-12-31). Most Golfs filed as a stationwagen from 2007 on are hatchbacks."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [
+        "GOLF"
+      ],
+      "inrichting": "stationwagen",
+      "approval": {
+        "type": "1KM"
+      },
+      "model": "GOLF VARIANT",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2007,
+        "to": 2009
+      },
+      "minVehicles": 20,
+      "note": "The Golf V and VI estate, approved as type 1KM; the hatchback is type 1K and the Golf Plus 1KP. The register files every Golf of type 1KM as a stationwagen (counted 2026-12-31). Cars without a recorded type are not counted."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [
+        "GOLF"
+      ],
+      "inrichting": "stationwagen",
+      "length": {
+        "from": 450,
+        "to": 470
+      },
+      "model": "GOLF VARIANT",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2016,
+        "to": 2022
+      },
+      "minVehicles": 20,
+      "note": "The Golf VII and VIII estate, recorded at 4.56-4.58 m and 4.63-4.64 m; the hatchback is 4.23-4.30 m and the Sportsvan 4.34-4.36 m, all filed as a stationwagen (counted 2026-12-31)."
     },
     {
       "make": "VOLKSWAGEN",

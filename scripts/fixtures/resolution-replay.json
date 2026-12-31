@@ -71849,5 +71849,129 @@
     "forbiddenModelNames": [
       "B2"
     ]
+  },
+  {
+    "query": "1999 Volkswagen Golf Variant",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF",
+      "GOLF 3-DOOR",
+      "GOLF R VARIANT"
+    ]
+  },
+  {
+    "query": "2006 Volkswagen Golf Variant",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF",
+      "GOLF 3-DOOR",
+      "GOLF R VARIANT"
+    ]
+  },
+  {
+    "query": "2007 Volkswagen Golf Variant",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF",
+      "GOLF 3-DOOR",
+      "GOLF R VARIANT"
+    ]
+  },
+  {
+    "query": "2009 Volkswagen Golf Variant",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF",
+      "GOLF 3-DOOR",
+      "GOLF R VARIANT"
+    ]
+  },
+  {
+    "query": "2016 Volkswagen Golf Variant",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF",
+      "GOLF 3-DOOR",
+      "GOLF R VARIANT"
+    ]
+  },
+  {
+    "query": "2020 Volkswagen Golf Variant",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF",
+      "GOLF 3-DOOR",
+      "GOLF R VARIANT"
+    ]
+  },
+  {
+    "query": "2022 Volkswagen Golf Variant",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF",
+      "GOLF 3-DOOR",
+      "GOLF R VARIANT"
+    ]
+  },
+  {
+    "query": "2004 Volkswagen Golf",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF VARIANT"
+    ]
+  },
+  {
+    "query": "2008 Volkswagen Golf",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF VARIANT"
+    ]
+  },
+  {
+    "query": "2018 Volkswagen Golf",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF VARIANT"
+    ]
   }
 ]
