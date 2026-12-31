@@ -30,6 +30,7 @@
     "build:data": "tsx scripts/build.ts",
     "check:data": "tsx scripts/build.ts --check",
     "check:compatibility": "tsx scripts/check-compatibility.ts",
+    "check:sources": "tsx scripts/check-sources.ts",
     "coverage": "tsx scripts/coverage.ts",
     "build": "tsc",
     "typecheck": "tsc --noEmit && tsc -p tsconfig.scripts.json",

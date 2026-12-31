@@ -27,7 +27,7 @@ every catalog row of the car the source speaks for (`CAMRY`, `CAMRY LE/SE`), and
    prints the maker's list is accepted when the maker's page cannot be read; the note says so.
 2. **Say only what it says.** A size without a design is recorded without one. Never infer a finish, a trim or a year.
 3. **`complete` is a claim.** Set it only when the source lists the whole range for that year and market, with a design for
-   every wheel and at least one standard.
+   every wheel and at least one standard. It covers what comes from the factory, not dealer accessories.
 4. **Carry a record over years only when each year has a source**, or one source names the run.
 5. **Never import** from a database whose terms forbid it (wheel-size.com and its mirrors). An open fitment dataset is a
    lead to check, not evidence.
@@ -35,8 +35,13 @@ every catalog row of the car the source speaks for (`CAMRY`, `CAMRY LE/SE`), and
 
 ## Check and release
 
+`build:data --only <make>` checks one make's file and writes nothing. `check:sources` opens every cited page again and
+lists what it does not print; each `x` line is a wrong fact or a missing citation, and each `!` line is a size a complete
+list may have left out. Run it before the pull request.
+
 ```bash
 pnpm --filter @meterapp/vehicle-options run build:data
+pnpm --filter @meterapp/vehicle-options run check:sources <make>
 pnpm --filter @meterapp/vehicle-options run check:compatibility origin/main
 pnpm --filter @meterapp/vehicle-options run coverage
 pnpm exec vitest run packages/options

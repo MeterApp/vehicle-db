@@ -1,0 +1,167 @@
+{
+  "make": "Subaru",
+  "evidence": {
+    "outback-2026-specs": {
+      "url": "https://www.subaru.com/services/vehicles/pdf/trimComparison/2026/OBK?hideBuildMsrp=false",
+      "retrievedAt": "2026-12-31",
+      "note": "Subaru's 2026 Outback compare-specs sheet lists wheels, finishes and tires for every trim."
+    },
+    "outback-2023-specs": {
+      "url": "https://www.subaru.com/services/vehicles/pdf/trimComparison/2023/OBK?hideBuildMsrp=false",
+      "retrievedAt": "2026-12-31",
+      "note": "Subaru's 2023 Outback compare-specs sheet lists wheels, finishes and tires for every trim."
+    },
+    "outback-2020-specs": {
+      "url": "https://www.subaru.com/services/vehicles/pdf/trimComparison/2020/OBK?hideBuildMsrp=false",
+      "retrievedAt": "2026-12-31",
+      "note": "Subaru's 2020 Outback compare-specs sheet lists wheels, finishes and tires for every trim."
+    },
+    "forester-2025-specs": {
+      "url": "https://www.subaru.com/services/vehicles/pdf/trimComparison/2025/FOR?hideBuildMsrp=false",
+      "retrievedAt": "2026-12-31",
+      "note": "Subaru's 2025 Forester compare-specs sheet lists wheels, finishes and tires for every trim."
+    },
+    "crosstrek-2018-specs": {
+      "url": "https://www.subaru.com/services/vehicles/pdf/trimComparison/2018/CTK",
+      "retrievedAt": "2026-12-31",
+      "note": "Subaru's 2018 Crosstrek compare-specs sheet lists wheels, finishes and tires for every trim."
+    }
+  },
+  "designs": {
+    "wheel:outback-2026-17-wilderness": { "name": "17-inch Wilderness alloy" },
+    "wheel:outback-2026-18-premium": { "name": "18-inch Premium alloy" },
+    "wheel:outback-2026-18-limited": { "name": "18-inch Limited alloy" },
+    "wheel:outback-2026-18-touring": { "name": "18-inch Touring alloy" },
+    "wheel:outback-2026-19-limited-xt": { "name": "19-inch Limited XT alloy" },
+    "wheel:outback-2026-19-touring-xt": { "name": "19-inch Touring XT alloy" },
+    "wheel:outback-17-wilderness": { "name": "17-inch Wilderness alloy" },
+    "wheel:outback-17-alloy": { "name": "17-inch alloy" },
+    "wheel:outback-18-black": { "name": "18-inch black alloy" },
+    "wheel:outback-18-machined": { "name": "18-inch machine finish alloy" },
+    "wheel:forester-2025-17-alloy": { "name": "17-inch alloy" },
+    "wheel:forester-2025-17-wilderness": { "name": "17-inch Wilderness alloy" },
+    "wheel:forester-2025-18-alloy": { "name": "18-inch alloy" },
+    "wheel:forester-2025-19-bronze": { "name": "19-inch Sport alloy" },
+    "wheel:forester-2025-19-touring": { "name": "19-inch Touring alloy" },
+    "wheel:crosstrek-2018-17": { "name": "17-inch alloy" },
+    "wheel:crosstrek-2018-18": { "name": "18-inch alloy" }
+  },
+  "vehicles": [
+    {
+      "id": "subaru:outback:2026:us",
+      "models": ["Outback"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:outback-2026-17-wilderness", "finish": "matte black", "diameter": 17, "width": 7, "tires": {"front": "225/65R17"}, "availability": "standard", "trims": ["Wilderness"], "evidence": ["outback-2026-specs"] },
+        { "design": "wheel:outback-2026-18-premium", "finish": "dark gray", "diameter": 18, "width": 7, "tires": {"front": "225/60R18"}, "availability": "standard", "trims": ["Premium"], "evidence": ["outback-2026-specs"] },
+        { "design": "wheel:outback-2026-18-limited", "finish": "matte black", "diameter": 18, "width": 7, "tires": {"front": "225/60R18"}, "availability": "standard", "trims": ["Limited"], "evidence": ["outback-2026-specs"] },
+        { "design": "wheel:outback-2026-18-touring", "finish": "black with machine finish", "diameter": 18, "width": 7, "tires": {"front": "225/60R18"}, "availability": "standard", "trims": ["Touring"], "evidence": ["outback-2026-specs"] },
+        { "design": "wheel:outback-2026-19-limited-xt", "finish": "black", "diameter": 19, "width": 7, "tires": {"front": "225/55R19"}, "availability": "standard", "trims": ["Limited XT"], "evidence": ["outback-2026-specs"] },
+        { "design": "wheel:outback-2026-19-touring-xt", "finish": "black with machine finish", "diameter": 19, "width": 7, "tires": {"front": "225/55R19"}, "availability": "standard", "trims": ["Touring XT"], "evidence": ["outback-2026-specs"] }
+      ]
+    },
+    {
+      "id": "subaru:outback-wilderness:2026:us",
+      "models": ["Outback Wilderness AWD"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:outback-2026-17-wilderness", "finish": "matte black", "diameter": 17, "width": 7, "tires": {"front": "225/65R17"}, "availability": "standard", "trims": ["Wilderness"], "evidence": ["outback-2026-specs"] }
+      ]
+    },
+    {
+      "id": "subaru:outback:2023:us",
+      "models": ["Outback"],
+      "years": [2023, 2023],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:outback-17-alloy", "finish": "black with machine finish", "diameter": 17, "width": 7, "tires": {"front": "225/65R17"}, "availability": "standard", "trims": ["Base", "Premium"], "evidence": ["outback-2023-specs"] },
+        { "design": "wheel:outback-17-wilderness", "finish": "black with matte black", "diameter": 17, "width": 7, "tires": {"front": "225/65R17"}, "availability": "standard", "trims": ["Wilderness"], "evidence": ["outback-2023-specs"] },
+        { "design": "wheel:outback-18-black", "finish": "black", "diameter": 18, "width": 7, "tires": {"front": "225/60R18"}, "availability": "standard", "trims": ["Onyx Edition", "Onyx Edition XT"], "evidence": ["outback-2023-specs"] },
+        { "design": "wheel:outback-18-machined", "finish": "black with machine finish", "diameter": 18, "width": 7, "tires": {"front": "225/60R18"}, "availability": "standard", "trims": ["Limited", "Touring", "Limited XT", "Touring XT"], "evidence": ["outback-2023-specs"] }
+      ]
+    },
+    {
+      "id": "subaru:outback-wilderness:2023:us",
+      "models": ["Outback Wilderness AWD"],
+      "years": [2023, 2023],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:outback-17-wilderness", "finish": "black with matte black", "diameter": 17, "width": 7, "tires": {"front": "225/65R17"}, "availability": "standard", "trims": ["Wilderness"], "evidence": ["outback-2023-specs"] }
+      ]
+    },
+    {
+      "id": "subaru:outback:2020:us",
+      "models": ["Outback"],
+      "years": [2020, 2020],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:outback-17-alloy", "finish": "black w/ machine finish", "diameter": 17, "width": 7, "tires": {"front": "225/65R17"}, "availability": "standard", "trims": ["Base", "Premium"], "evidence": ["outback-2020-specs"] },
+        { "design": "wheel:outback-18-black", "finish": "black", "diameter": 18, "width": 7, "tires": {"front": "225/60R18"}, "availability": "standard", "trims": ["Onyx Edition XT"], "evidence": ["outback-2020-specs"] },
+        { "design": "wheel:outback-18-machined", "finish": "black w/ machine finish", "diameter": 18, "width": 7, "tires": {"front": "225/60R18"}, "availability": "standard", "trims": ["Limited", "Touring", "Limited XT", "Touring XT"], "evidence": ["outback-2020-specs"] }
+      ]
+    },
+    {
+      "id": "subaru:forester:2025:us",
+      "models": ["Forester"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:forester-2025-17-alloy", "finish": "dark metallic with machine finish", "diameter": 17, "width": 7, "tires": {"front": "225/60R17"}, "availability": "standard", "trims": ["Base", "Premium"], "evidence": ["forester-2025-specs"] },
+        { "design": "wheel:forester-2025-17-wilderness", "finish": "matte black", "diameter": 17, "width": 7, "tires": {"front": "225/60R17"}, "availability": "standard", "trims": ["Wilderness"], "evidence": ["forester-2025-specs"] },
+        { "design": "wheel:forester-2025-18-alloy", "finish": "dark metallic with machine finish", "diameter": 18, "width": 7, "tires": {"front": "225/55R18"}, "availability": "standard", "trims": ["Premium Hybrid", "Limited", "Limited Hybrid"], "evidence": ["forester-2025-specs"] },
+        { "design": "wheel:forester-2025-19-bronze", "finish": "bronze", "diameter": 19, "width": 7.5, "tires": {"front": "235/50R19"}, "availability": "standard", "trims": ["Sport", "Sport Hybrid"], "evidence": ["forester-2025-specs"] },
+        { "design": "wheel:forester-2025-19-touring", "finish": "dark gray with machine finish", "diameter": 19, "width": 7.5, "tires": {"front": "235/50R19"}, "availability": "standard", "trims": ["Touring", "Touring Hybrid"], "evidence": ["forester-2025-specs"] }
+      ]
+    },
+    {
+      "id": "subaru:forester-hybrid:2025:us",
+      "models": ["Forester Hybrid AWD"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:forester-2025-18-alloy", "finish": "dark metallic with machine finish", "diameter": 18, "width": 7, "tires": {"front": "225/55R18"}, "availability": "standard", "trims": ["Premium Hybrid", "Limited Hybrid"], "evidence": ["forester-2025-specs"] },
+        { "design": "wheel:forester-2025-19-bronze", "finish": "bronze", "diameter": 19, "width": 7.5, "tires": {"front": "235/50R19"}, "availability": "standard", "trims": ["Sport Hybrid"], "evidence": ["forester-2025-specs"] },
+        { "design": "wheel:forester-2025-19-touring", "finish": "dark gray with machine finish", "diameter": 19, "width": 7.5, "tires": {"front": "235/50R19"}, "availability": "standard", "trims": ["Touring Hybrid"], "evidence": ["forester-2025-specs"] }
+      ]
+    },
+    {
+      "id": "subaru:forester-wilderness:2025:us",
+      "models": ["Forester Wilderness AWD"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:forester-2025-17-wilderness", "finish": "matte black", "diameter": 17, "width": 7, "tires": {"front": "225/60R17"}, "availability": "standard", "trims": ["Wilderness"], "evidence": ["forester-2025-specs"] }
+      ]
+    },
+    {
+      "id": "subaru:crosstrek:2018:us",
+      "models": ["Crosstrek"],
+      "years": [2018, 2018],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:crosstrek-2018-17", "finish": "black with machine finish", "diameter": 17, "width": 7, "tires": {"front": "225/60R17"}, "availability": "standard", "trims": ["2.0i", "2.0i Premium"], "evidence": ["crosstrek-2018-specs"] },
+        { "design": "wheel:crosstrek-2018-18", "finish": "black with machine finish", "diameter": 18, "width": 7, "tires": {"front": "225/55R18"}, "availability": "standard", "trims": ["2.0i Limited"], "evidence": ["crosstrek-2018-specs"] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "make": "BMW",
+  "evidence": {
+    "x7-2023-us-release": {
+      "url": "https://www.press.bmwgroup.com/usa/article/attachment/T0380774EN_US/536637",
+      "retrievedAt": "2026-12-31",
+      "note": "BMW's US release on the 2023 X7: 21-inch standard on xDrive40i, 22-inch M standard on M60i, 22 and 23-inch options, tires, and black or blue M Sport calipers."
+    }
+  },
+  "designs": {
+    "wheel:double-spoke-21-m": { "name": "Double-spoke 21-inch M light-alloy" },
+    "wheel:m-double-spoke-22": { "name": "M Double-spoke 22-inch light-alloy" }
+  },
+  "vehicles": [
+    {
+      "id": "bmw:x7:2023:us",
+      "models": ["X7"],
+      "years": [2023, 2023],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "diameter": 21, "tires": { "front": "285/45R21" }, "availability": "standard", "trims": ["xDrive40i"], "evidence": ["x7-2023-us-release"] },
+        { "design": "wheel:double-spoke-21-m", "finish": "bi-color", "diameter": 21, "availability": "optional", "trims": ["xDrive40i"], "package": "M Sport Package", "evidence": ["x7-2023-us-release"] },
+        { "design": "wheel:m-double-spoke-22", "finish": "bi-color", "diameter": 22, "tires": { "front": "275/40R22", "rear": "315/35R22" }, "availability": "standard", "trims": ["M60i"], "evidence": ["x7-2023-us-release"] },
+        { "diameter": 22, "availability": "optional", "evidence": ["x7-2023-us-release"] },
+        { "diameter": 23, "tires": { "front": "275/35R23", "rear": "315/30R23" }, "availability": "optional", "evidence": ["x7-2023-us-release"] }
+      ],
+      "calipers": [
+        { "color": "black", "availability": "optional", "package": "M Sport Professional Package", "evidence": ["x7-2023-us-release"] },
+        { "color": "blue", "availability": "optional", "package": "M Sport Professional Package", "evidence": ["x7-2023-us-release"] }
+      ]
+    },
+    {
+      "id": "bmw:x7-xdrive40i:2023:us",
+      "models": ["X7 xDrive40i"],
+      "years": [2023, 2023],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "diameter": 21, "tires": { "front": "285/45R21" }, "availability": "standard", "evidence": ["x7-2023-us-release"] },
+        { "design": "wheel:double-spoke-21-m", "finish": "bi-color", "diameter": 21, "availability": "optional", "package": "M Sport Package", "evidence": ["x7-2023-us-release"] },
+        { "diameter": 22, "availability": "optional", "evidence": ["x7-2023-us-release"] },
+        { "diameter": 23, "tires": { "front": "275/35R23", "rear": "315/30R23" }, "availability": "optional", "evidence": ["x7-2023-us-release"] }
+      ],
+      "calipers": [
+        { "color": "black", "availability": "optional", "package": "M Sport Professional Package", "evidence": ["x7-2023-us-release"] },
+        { "color": "blue", "availability": "optional", "package": "M Sport Professional Package", "evidence": ["x7-2023-us-release"] }
+      ]
+    },
+    {
+      "id": "bmw:x7-m60i:2023:us",
+      "models": ["X7 M60i xDrive"],
+      "years": [2023, 2023],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:m-double-spoke-22", "finish": "bi-color", "diameter": 22, "tires": { "front": "275/40R22", "rear": "315/35R22" }, "availability": "standard", "evidence": ["x7-2023-us-release"] },
+        { "diameter": 22, "availability": "optional", "evidence": ["x7-2023-us-release"] },
+        { "diameter": 23, "tires": { "front": "275/35R23", "rear": "315/30R23" }, "availability": "optional", "evidence": ["x7-2023-us-release"] }
+      ],
+      "calipers": [
+        { "color": "black", "availability": "optional", "package": "M Sport Professional Package", "evidence": ["x7-2023-us-release"] },
+        { "color": "blue", "availability": "optional", "package": "M Sport Professional Package", "evidence": ["x7-2023-us-release"] }
+      ]
+    }
+  ]
+}

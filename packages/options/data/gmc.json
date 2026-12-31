@@ -1,0 +1,305 @@
+{
+  "make": "GMC",
+  "evidence": {
+    "yukon-2021-us-brochure": {
+      "url": "https://cdn.dealereprocess.org/cdn/brochures/gmc/2021-yukon.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "GMC's 2021 Yukon and Yukon XL brochure, on a dealer brochure host: the five factory wheels with their codes by SLE, SLT, AT4 and Denali."
+    },
+    "canyon-2023-us-brochure": {
+      "url": "https://cdn.dealereprocess.org/cdn/brochures/gmc/2023-canyon.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "GMC's 2023 Canyon brochure, on a dealer brochure host: the five factory wheels with their codes by Elevation, AT4, AT4X and Denali."
+    },
+    "gmc-terrain-2025-release": {
+      "url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2024/aug/0812-25terrain.html",
+      "retrievedAt": "2026-12-31",
+      "note": "GMC's 2025 Terrain release, a model year sold as Elevation only, lists the wheel sizes by trim and package and the tire sizes."
+    }
+  },
+  "designs": {
+    "wheel:yukon-18-machined-dark-gray": {
+      "name": "18-inch 6-spoke Machined Aluminum with Dark Gray Metallic accents",
+      "codes": [
+        "UHN"
+      ]
+    },
+    "wheel:yukon-20-polished": {
+      "name": "20-inch 6-spoke Polished Aluminum",
+      "codes": [
+        "NZG"
+      ]
+    },
+    "wheel:yukon-20-machined-carbon-gray": {
+      "name": "20-inch 6-spoke Machined Aluminum with Carbon Gray Metallic accents",
+      "codes": [
+        "NZH"
+      ]
+    },
+    "wheel:yukon-20-multidimensional": {
+      "name": "20-inch 6-spoke Multidimensional Polished Aluminum",
+      "codes": [
+        "RTL"
+      ]
+    },
+    "wheel:yukon-22-bright-machined": {
+      "name": "22-inch Bright Machined Aluminum with Premium Paint",
+      "codes": [
+        "RPU"
+      ]
+    },
+    "wheel:canyon-17-black-machined": {
+      "name": "17-inch Black High-Gloss Machined Aluminum",
+      "codes": [
+        "R34"
+      ]
+    },
+    "wheel:canyon-18-dark-gray-painted": {
+      "name": "18-inch Dark Gray Painted Aluminum",
+      "codes": [
+        "RQ8"
+      ]
+    },
+    "wheel:canyon-18-dark-gray-machined": {
+      "name": "18-inch Dark Gray Machined Aluminum",
+      "codes": [
+        "RQL"
+      ]
+    },
+    "wheel:canyon-20-diamond-cut": {
+      "name": "20-inch Diamond-Cut Dark Gray Aluminum",
+      "codes": [
+        "RD4"
+      ]
+    },
+    "wheel:canyon-20-full-gloss-machined": {
+      "name": "20-inch Full-Gloss Dark Gray Machined Aluminum",
+      "codes": [
+        "RD5"
+      ]
+    }
+  },
+  "vehicles": [
+    {
+      "id": "gmc:yukon:2021:us",
+      "models": [
+        "Yukon",
+        "Yukon XL"
+      ],
+      "years": [
+        2021,
+        2021
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:yukon-18-machined-dark-gray",
+          "finish": "machined",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "SLE"
+          ],
+          "evidence": [
+            "yukon-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:yukon-20-polished",
+          "finish": "polished",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "SLE"
+          ],
+          "evidence": [
+            "yukon-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:yukon-20-polished",
+          "finish": "polished",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "SLT"
+          ],
+          "evidence": [
+            "yukon-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:yukon-20-machined-carbon-gray",
+          "finish": "machined",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "AT4"
+          ],
+          "evidence": [
+            "yukon-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:yukon-20-multidimensional",
+          "finish": "polished",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "Denali"
+          ],
+          "evidence": [
+            "yukon-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:yukon-22-bright-machined",
+          "finish": "bright machined",
+          "diameter": 22,
+          "availability": "optional",
+          "trims": [
+            "Denali"
+          ],
+          "evidence": [
+            "yukon-2021-us-brochure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gmc:canyon:2023:us",
+      "models": [
+        "Canyon"
+      ],
+      "years": [
+        2023,
+        2023
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:canyon-18-dark-gray-painted",
+          "finish": "dark gray painted",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "Elevation"
+          ],
+          "evidence": [
+            "canyon-2023-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:canyon-18-dark-gray-machined",
+          "finish": "dark gray machined",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "AT4"
+          ],
+          "evidence": [
+            "canyon-2023-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:canyon-20-full-gloss-machined",
+          "finish": "full-gloss dark gray machined",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "AT4"
+          ],
+          "evidence": [
+            "canyon-2023-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:canyon-17-black-machined",
+          "finish": "black high-gloss machined",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "AT4X"
+          ],
+          "evidence": [
+            "canyon-2023-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:canyon-20-diamond-cut",
+          "finish": "diamond-cut dark gray",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "Denali"
+          ],
+          "evidence": [
+            "canyon-2023-us-brochure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gmc:terrain:2025:us",
+      "models": [
+        "Terrain",
+        "Terrain AWD",
+        "Terrain FWD"
+      ],
+      "years": [
+        2025,
+        2025
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        {
+          "diameter": 17,
+          "tires": {
+            "front": "235/65R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "Elevation"
+          ],
+          "evidence": [
+            "gmc-terrain-2025-release"
+          ]
+        },
+        {
+          "diameter": 19,
+          "tires": {
+            "front": "235/55R19"
+          },
+          "availability": "optional",
+          "trims": [
+            "Elevation"
+          ],
+          "package": "Elevation Premium Package",
+          "evidence": [
+            "gmc-terrain-2025-release"
+          ]
+        },
+        {
+          "diameter": 19,
+          "availability": "optional",
+          "trims": [
+            "Elevation"
+          ],
+          "package": "Black Edition",
+          "evidence": [
+            "gmc-terrain-2025-release"
+          ]
+        }
+      ]
+    }
+  ]
+}

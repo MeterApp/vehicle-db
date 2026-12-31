@@ -1,0 +1,1989 @@
+{
+  "make": "Toyota",
+  "evidence": {
+    "camry-2025-pi": {
+      "url": "https://web.archive.org/web/20240904072841id_/https://toyota-cms-media.s3.amazonaws.com/wp-content/uploads/2023/11/2025_Toyota_Camry_Product_Information-2.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota 2025 Camry product information (archived copy): wheels by grade with finish, rim width and tire for LE, SE, XLE and XSE."
+    },
+    "corolla-cross-2026-release": {
+      "url": "https://pressroom.toyota.com/assembled-in-america-and-arriving-now-2026-toyota-corolla-cross/",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota release listing 2026 Corolla Cross grade features, gas and hybrid, with each grade's wheel."
+    },
+    "corolla-cross-2026-debut": {
+      "url": "https://pressroom.toyota.com/2026-toyota-corolla-cross-debuts-with-fresh-style-inside-and-out/",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota release: the XLE's 18-inch wheels are dark gray with machined accents, the Hybrid XSE's are gloss black."
+    },
+    "rav4-2019-pi": {
+      "url": "https://web.archive.org/web/20210921074356id_/https://toyota-cms-media.s3.amazonaws.com/wp-content/uploads/2019/05/2019_Toyota_RAV4_Product-_Information_FINAL_11_30_2018.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota 2019 RAV4 product information (archived copy): wheel and tire by grade, LE, XLE, XLE Premium, Adventure and Limited."
+    },
+    "tacoma-2024-pi": {
+      "url": "https://web.archive.org/web/20240529224751id_/https://toyota-cms-media.s3.amazonaws.com/wp-content/uploads/2024/04/2024_Toyota_Tacoma_Product_Information.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota 2024 Tacoma product information (archived copy): wheel and tire by grade in the specification and feature tables."
+    },
+    "land-cruiser-2025-pi": {
+      "url": "https://web.archive.org/web/20250327191452id_/https://toyota-cms-media.s3.amazonaws.com/wp-content/uploads/2024/10/2025_Toyota_Land_Cruiser_Product_Information.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota 2025 Land Cruiser product information (archived copy): 18-inch wheels for the 1958 and Land Cruiser grades and an optional 20-inch."
+    },
+    "sienna-2021-pi": {
+      "url": "https://web.archive.org/web/20210514184303id_/https://toyota-cms-media.s3.amazonaws.com/wp-content/uploads/2020/05/2021-Toyota-Sienna-Product-Info_final.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota 2021 Sienna product information (archived copy): wheel and tire by grade and drivetrain."
+    },
+    "bz-2026-release": {
+      "url": "https://pressroom.toyota.com/toyota-bz-all-electric-suv-adds-range-charging-and-exterior-updates-for-2026/",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota release on the 2026 bZ: XLE has 18-inch black/silver alloys with plastic covers, Limited has 20-inch black multi-spoke alloys."
+    },
+    "prius-2024-pi": {
+      "url": "https://web.archive.org/web/20240904072845id_/https://toyota-cms-media.s3.amazonaws.com/wp-content/uploads/2023/08/2024-Toyota-Prius_Product-Information_Final-1.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota 2024 Prius product information (archived copy): 17-inch alloys with covers on LE, 19-inch alloys on XLE and Limited."
+    },
+    "4runner-2025-pi": {
+      "url": "https://web.archive.org/web/20250423230435id_/https://toyota-cms-media.s3.amazonaws.com/wp-content/uploads/2024/04/2025_Toyota_4Runner_Product_Information-NPP.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota 2025 4Runner product information (archived copy): wheel, finish and tire by grade; its two tables disagree on the SR5 size."
+    },
+    "highlander-2020-pi": {
+      "url": "https://web.archive.org/web/20211026215004id_/https://toyota-cms-media.s3.amazonaws.com/wp-content/uploads/2019/10/2020-Highlander-Product-Information.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota 2020 Highlander product information (archived copy): wheel and tire for L, LE, XLE, Limited and Platinum, gas and hybrid."
+    },
+    "bz4x-2023-pi": {
+      "url": "https://web.archive.org/web/20220412203215id_/https://toyota-cms-media.s3.amazonaws.com/wp-content/uploads/2021/11/2023-Toyota-bZ4X-Product-Information_FINAL.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota 2023 bZ4X product information (archived copy): 18-inch alloys with covers on XLE, 20-inch machine-finished alloys on Limited."
+    },
+    "highlander-2017-release": {
+      "url": "https://pressroom.toyota.com/2017-toyota-highlander-highlander-hybrid-more/",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota release on the 2017 Highlander grades: 18-inch alloys on LE, 19-inch on SE and Limited, dark chrome finish with the Platinum Package."
+    },
+    "c-hr-2018-release": {
+      "url": "https://pressroom.toyota.com/toyota-c-hr-shifts-cuv-paradigm/",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota release on the 2018 C-HR: both grades, XLE and XLE Premium, have 18x7-inch aluminum wheels on 225/50R18 tires."
+    },
+    "rav4-2013-launch": {
+      "url": "https://pressroom.toyota.com/toyota-launches-2013-rav4-suv-dec18/",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota launch release for the 2013 RAV4: wheels and tires of LE, XLE and Limited."
+    },
+    "rav4-2016-reveal": {
+      "url": "https://pressroom.toyota.com/2015-nyias-toyota-rav4-hybrid-reveal-release/",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota's 2016 RAV4 reveal release: the SE grade has 18-inch alloy wheels."
+    },
+    "prius-2016-release": {
+      "url": "https://pressroom.toyota.com/2016-toyota-prius-hybrid-all-new/",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota release on the 2016 Prius: Touring grades have 17-inch five-spoke alloys, other grades 15-inch alloys 6.5 inches wide with aero covers."
+    },
+    "prius-2010-pricing": {
+      "url": "https://pressroom.toyota.com/toyota-announces-prices-for-2010-prius/",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota 2010 Prius pricing release: Prius II has 15-inch-tire alloy wheels with covers carried up to IV; Prius V has 17-inch alloys."
+    },
+    "corolla-2017-release": {
+      "url": "https://pressroom.toyota.com/2017-toyota-corolla-50-n-fabulous/",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota release on the 2017 Corolla: 16-inch wheels on LE and XLE, 17-inch alloys on SE and XSE."
+    },
+    "corolla-50th-release": {
+      "url": "https://pressroom.toyota.com/toyota-corolla-50th-anniversary/",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota release: the 2017 Corolla 50th Anniversary Special Edition has 17-inch alloys with dark gray inserts and machine finish."
+    },
+    "camry-2015-release": {
+      "url": "https://pressroom.toyota.com/2015-toyota-camry-top-class-redesign/",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota release on the 2015 Camry: 16-inch wheel covers on LE, 17-inch alloys on SE, 18-inch wheels with 225/45R18 tires on XSE."
+    },
+    "camry-2015-pricing": {
+      "url": "https://pressroom.toyota.com/2015-toyota-camry-pricing/",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota 2015 Camry pricing release: XLE has 17-inch super chrome alloys, XSE 18-inch alloys with machined face and black paint."
+    },
+    "camry-2018-pi": {
+      "url": "https://web.archive.org/web/2019id_/https://s3.amazonaws.com/toyota-cms-media/toyota-pdfs/2018_Toyota_Camry_Product_Information_November_2_2017.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota 2018 Camry product information (archived copy): wheel, rim width and tire for L, LE, SE, XSE and XLE."
+    },
+    "camry-2018-launch": {
+      "url": "https://pressroom.toyota.com/all-new-2018-toyota-camry-launch/",
+      "retrievedAt": "2026-12-31",
+      "note": "Toyota 2018 Camry launch release: the 19-inch black machined-finish wheels are standard on XSE and optional on SE."
+    }
+  },
+  "designs": {
+    "wheel:camry-16-silver": {
+      "name": "16-inch silver-finished alloy"
+    },
+    "wheel:camry-18-black": {
+      "name": "18-inch black-finished alloy"
+    },
+    "wheel:camry-18-black-machined": {
+      "name": "18-inch black and machine-finished alloy"
+    },
+    "wheel:camry-19-smoke-gray-black": {
+      "name": "19-inch smoke gray and black-finished alloy"
+    },
+    "wheel:corolla-cross-17-steel-covers": {
+      "name": "17-inch steel with silver wheel covers"
+    },
+    "wheel:corolla-cross-17-silver": {
+      "name": "17-inch silver painted alloy"
+    },
+    "wheel:corolla-cross-18-dark-gray-machined": {
+      "name": "18-inch dark gray with machined accents alloy"
+    },
+    "wheel:corolla-cross-17-machined": {
+      "name": "17-inch machined finished alloy"
+    },
+    "wheel:corolla-cross-18-black": {
+      "name": "18-inch black-finished alloy sport"
+    },
+    "wheel:rav4-17-steel-covers": {
+      "name": "17-inch steel with silver six-spoke wheel covers"
+    },
+    "wheel:rav4-17-five-spoke-silver": {
+      "name": "17-inch five-spoke silver alloy"
+    },
+    "wheel:rav4-19-multi-spoke-chrome": {
+      "name": "19-inch multi-spoke super chrome-finished alloy"
+    },
+    "wheel:rav4-19-split-five-spoke": {
+      "name": "19-inch split five-spoke alloy with matte-black accents"
+    },
+    "wheel:tacoma-17-styled-steel": {
+      "name": "17-inch styled steel"
+    },
+    "wheel:tacoma-17-styled-alloy": {
+      "name": "17-inch styled alloy"
+    },
+    "wheel:tacoma-17-prerunner": {
+      "name": "17-inch TRD PreRunner alloy"
+    },
+    "wheel:tacoma-17-off-road": {
+      "name": "17-inch TRD Off-Road alloy"
+    },
+    "wheel:tacoma-18-trd-sport": {
+      "name": "18-inch TRD Sport alloy"
+    },
+    "wheel:tacoma-18-chrome": {
+      "name": "18-inch chrome-finished alloy"
+    },
+    "wheel:tacoma-18-off-road-hybrid": {
+      "name": "18-inch TRD Off-Road i-FORCE MAX alloy"
+    },
+    "wheel:tacoma-18-trd-pro": {
+      "name": "18-inch black TRD Pro alloy"
+    },
+    "wheel:tacoma-18-trailhunter": {
+      "name": "18-inch bronze-finished Trailhunter alloy"
+    },
+    "wheel:land-cruiser-18-dark-gray": {
+      "name": "18-inch dark gray metallic alloy"
+    },
+    "wheel:land-cruiser-18-matte-gray": {
+      "name": "18-inch matte-gray alloy"
+    },
+    "wheel:land-cruiser-20-gray": {
+      "name": "20-inch gray alloy"
+    },
+    "wheel:sienna-17": {
+      "name": "17-inch alloy"
+    },
+    "wheel:sienna-18-metallic": {
+      "name": "18-inch metallic alloy"
+    },
+    "wheel:sienna-18-bright": {
+      "name": "18-inch bright alloy"
+    },
+    "wheel:sienna-20-dark": {
+      "name": "20-inch dark alloy"
+    },
+    "wheel:sienna-20-metallic": {
+      "name": "20-inch metallic alloy"
+    },
+    "wheel:bz-18-multi-spoke-covers": {
+      "name": "18-inch multi-spoke alloy with plastic covers"
+    },
+    "wheel:bz-20-multi-spoke": {
+      "name": "20-inch multi-spoke alloy"
+    },
+    "wheel:prius-17-covers": {
+      "name": "17-inch alloy with wheel covers"
+    },
+    "wheel:prius-19": {
+      "name": "19-inch alloy"
+    },
+    "wheel:4runner-20-dark-gray-machined": {
+      "name": "20-inch dark-gray painted and machine-finished alloy with TRD center caps"
+    },
+    "wheel:4runner-18-matte-black-machined": {
+      "name": "18-inch matte-black painted and machine-finished alloy with TRD center caps"
+    },
+    "wheel:4runner-20-gray-machined": {
+      "name": "20-inch gray painted and machine-finished alloy"
+    },
+    "wheel:4runner-20-gloss-black": {
+      "name": "20-inch gloss-black painted alloy"
+    },
+    "wheel:4runner-18-trd-matte-black": {
+      "name": "18-inch matte-black TRD alloy"
+    },
+    "wheel:4runner-18-bronze": {
+      "name": "18-inch bronze-finished alloy"
+    },
+    "wheel:highlander-18-painted": {
+      "name": "18-inch painted alloy"
+    },
+    "wheel:highlander-18-machined": {
+      "name": "18-inch machined-finish alloy"
+    },
+    "wheel:highlander-20-limited": {
+      "name": "20-inch Limited composite alloy with plastic cap"
+    },
+    "wheel:highlander-20-platinum": {
+      "name": "20-inch Platinum painted alloy"
+    },
+    "wheel:bz4x-18-covers": {
+      "name": "18-inch alloy with two-tone covers"
+    },
+    "wheel:bz4x-20-multi-spoke": {
+      "name": "20-inch multi-spoke alloy with gray accents"
+    },
+    "wheel:highlander-2017-18": {
+      "name": "18-inch alloy"
+    },
+    "wheel:highlander-2017-19-se": {
+      "name": "19-inch split multi-spoke alloy with black center caps"
+    },
+    "wheel:highlander-2017-19-chromtec": {
+      "name": "19-inch Chromtec alloy"
+    },
+    "wheel:c-hr-18": {
+      "name": "18-inch aluminum alloy"
+    },
+    "wheel:rav4-2013-17-steel": {
+      "name": "17-inch steel"
+    },
+    "wheel:rav4-2013-17-alloy": {
+      "name": "17-inch alloy"
+    },
+    "wheel:rav4-2013-18-machine-finished": {
+      "name": "18-inch alloy"
+    },
+    "wheel:rav4-2016-18-se": {
+      "name": "18-inch SE alloy"
+    },
+    "wheel:prius-2016-15-covers": {
+      "name": "15-inch light alloy with aerodynamic wheel covers"
+    },
+    "wheel:prius-2016-17-five-spoke": {
+      "name": "17-inch five-spoke alloy"
+    },
+    "wheel:prius-2010-15-covers": {
+      "name": "15-inch alloy with covers"
+    },
+    "wheel:prius-2010-17": {
+      "name": "17-inch alloy"
+    },
+    "wheel:corolla-2017-16": {
+      "name": "16-inch wheel"
+    },
+    "wheel:corolla-2017-17": {
+      "name": "17-inch alloy"
+    },
+    "wheel:corolla-2017-17-anniversary": {
+      "name": "17-inch 50th Anniversary alloy with dark gray inserts"
+    },
+    "wheel:camry-2015-16-covers": {
+      "name": "16-inch wheel with wheel cover"
+    },
+    "wheel:camry-2015-17-se": {
+      "name": "17-inch SE alloy"
+    },
+    "wheel:camry-2015-17-xle": {
+      "name": "17-inch XLE alloy"
+    },
+    "wheel:camry-2015-18-xse": {
+      "name": "18-inch XSE alloy"
+    },
+    "wheel:camry-2018-16-steel": {
+      "name": "16-inch steel"
+    },
+    "wheel:camry-2018-17": {
+      "name": "17-inch alloy"
+    },
+    "wheel:camry-2018-18-black-machined": {
+      "name": "18-inch black machined-finish alloy"
+    },
+    "wheel:camry-2018-18-chrome-machined": {
+      "name": "18-inch chrome machined-finish alloy"
+    },
+    "wheel:camry-2018-19-black-machined": {
+      "name": "19-inch black machined-finish alloy"
+    }
+  },
+  "vehicles": [
+    {
+      "id": "toyota:camry:2025:us",
+      "models": [
+        "Camry"
+      ],
+      "years": [
+        2025,
+        2025
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:camry-16-silver",
+          "finish": "silver",
+          "diameter": 16,
+          "width": 6.5,
+          "tires": {
+            "front": "205/65R16"
+          },
+          "availability": "standard",
+          "trims": [
+            "LE"
+          ],
+          "evidence": [
+            "camry-2025-pi"
+          ]
+        },
+        {
+          "design": "wheel:camry-18-black",
+          "finish": "black",
+          "diameter": 18,
+          "width": 8,
+          "tires": {
+            "front": "235/45R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "SE"
+          ],
+          "evidence": [
+            "camry-2025-pi"
+          ]
+        },
+        {
+          "design": "wheel:camry-18-black-machined",
+          "finish": "black and machine-finished",
+          "diameter": 18,
+          "width": 8,
+          "tires": {
+            "front": "235/45R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "XLE"
+          ],
+          "evidence": [
+            "camry-2025-pi"
+          ]
+        },
+        {
+          "design": "wheel:camry-19-smoke-gray-black",
+          "finish": "smoke gray and black",
+          "diameter": 19,
+          "width": 9,
+          "tires": {
+            "front": "235/40R19"
+          },
+          "availability": "standard",
+          "trims": [
+            "XSE"
+          ],
+          "evidence": [
+            "camry-2025-pi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:camry:2025:us:hybrid-le",
+      "models": [
+        "Camry HEV AWD LE",
+        "Camry HEV FF LE"
+      ],
+      "years": [
+        2025,
+        2025
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:camry-16-silver",
+          "finish": "silver",
+          "diameter": 16,
+          "width": 6.5,
+          "tires": {
+            "front": "205/65R16"
+          },
+          "availability": "standard",
+          "trims": [
+            "LE"
+          ],
+          "evidence": [
+            "camry-2025-pi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:camry:2025:us:hybrid-se-xle",
+      "models": [
+        "Camry HEV AWD SE/XLE"
+      ],
+      "years": [
+        2025,
+        2025
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:camry-18-black",
+          "finish": "black",
+          "diameter": 18,
+          "width": 8,
+          "tires": {
+            "front": "235/45R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "SE"
+          ],
+          "evidence": [
+            "camry-2025-pi"
+          ]
+        },
+        {
+          "design": "wheel:camry-18-black-machined",
+          "finish": "black and machine-finished",
+          "diameter": 18,
+          "width": 8,
+          "tires": {
+            "front": "235/45R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "XLE"
+          ],
+          "evidence": [
+            "camry-2025-pi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:camry:2025:us:hybrid-xse",
+      "models": [
+        "Camry HEV AWD XSE"
+      ],
+      "years": [
+        2025,
+        2025
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:camry-19-smoke-gray-black",
+          "finish": "smoke gray and black",
+          "diameter": 19,
+          "width": 9,
+          "tires": {
+            "front": "235/40R19"
+          },
+          "availability": "standard",
+          "trims": [
+            "XSE"
+          ],
+          "evidence": [
+            "camry-2025-pi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:camry:2025:us:hybrid-se-xle-xse",
+      "models": [
+        "Camry HEV FF SE/XLE/XSE"
+      ],
+      "years": [
+        2025,
+        2025
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:camry-18-black",
+          "finish": "black",
+          "diameter": 18,
+          "width": 8,
+          "tires": {
+            "front": "235/45R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "SE"
+          ],
+          "evidence": [
+            "camry-2025-pi"
+          ]
+        },
+        {
+          "design": "wheel:camry-18-black-machined",
+          "finish": "black and machine-finished",
+          "diameter": 18,
+          "width": 8,
+          "tires": {
+            "front": "235/45R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "XLE"
+          ],
+          "evidence": [
+            "camry-2025-pi"
+          ]
+        },
+        {
+          "design": "wheel:camry-19-smoke-gray-black",
+          "finish": "smoke gray and black",
+          "diameter": 19,
+          "width": 9,
+          "tires": {
+            "front": "235/40R19"
+          },
+          "availability": "standard",
+          "trims": [
+            "XSE"
+          ],
+          "evidence": [
+            "camry-2025-pi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:corolla-cross:2026:us",
+      "models": [
+        "Corolla Cross",
+        "Corolla Cross AWD"
+      ],
+      "years": [
+        2026,
+        2026
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:corolla-cross-17-steel-covers",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "L"
+          ],
+          "evidence": [
+            "corolla-cross-2026-release"
+          ]
+        },
+        {
+          "design": "wheel:corolla-cross-17-silver",
+          "finish": "silver painted",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "LE"
+          ],
+          "evidence": [
+            "corolla-cross-2026-release"
+          ]
+        },
+        {
+          "design": "wheel:corolla-cross-18-dark-gray-machined",
+          "finish": "dark gray with machined accents",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "XLE"
+          ],
+          "evidence": [
+            "corolla-cross-2026-release",
+            "corolla-cross-2026-debut"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:corolla-cross:2026:us:hybrid",
+      "models": [
+        "Corolla Cross Hybrid AWD"
+      ],
+      "years": [
+        2026,
+        2026
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:corolla-cross-17-machined",
+          "finish": "machined",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "S",
+            "SE"
+          ],
+          "evidence": [
+            "corolla-cross-2026-release"
+          ]
+        },
+        {
+          "design": "wheel:corolla-cross-18-black",
+          "finish": "black",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "XSE"
+          ],
+          "evidence": [
+            "corolla-cross-2026-release",
+            "corolla-cross-2026-debut"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:rav4:2019:us",
+      "models": [
+        "RAV4"
+      ],
+      "years": [
+        2019,
+        2019
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:rav4-17-steel-covers",
+          "diameter": 17,
+          "width": 7,
+          "tires": {
+            "front": "225/65R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "LE"
+          ],
+          "evidence": [
+            "rav4-2019-pi"
+          ]
+        },
+        {
+          "design": "wheel:rav4-17-five-spoke-silver",
+          "finish": "silver",
+          "diameter": 17,
+          "width": 7,
+          "tires": {
+            "front": "225/65R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "XLE"
+          ],
+          "evidence": [
+            "rav4-2019-pi"
+          ]
+        },
+        {
+          "design": "wheel:rav4-19-multi-spoke-chrome",
+          "finish": "super chrome",
+          "diameter": 19,
+          "width": 7.5,
+          "tires": {
+            "front": "235/55R19"
+          },
+          "availability": "standard",
+          "trims": [
+            "XLE Premium",
+            "Limited"
+          ],
+          "evidence": [
+            "rav4-2019-pi"
+          ]
+        },
+        {
+          "design": "wheel:rav4-19-split-five-spoke",
+          "finish": "matte-black accents",
+          "diameter": 19,
+          "width": 7.5,
+          "tires": {
+            "front": "235/55R19"
+          },
+          "availability": "standard",
+          "trims": [
+            "Adventure"
+          ],
+          "evidence": [
+            "rav4-2019-pi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:tacoma:2024:us",
+      "models": [
+        "Tacoma"
+      ],
+      "years": [
+        2024,
+        2024
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        {
+          "design": "wheel:tacoma-17-styled-steel",
+          "diameter": 17,
+          "tires": {
+            "front": "245/70R17"
+          },
+          "availability": "optional",
+          "trims": [
+            "SR"
+          ],
+          "evidence": [
+            "tacoma-2024-pi"
+          ]
+        },
+        {
+          "design": "wheel:tacoma-17-styled-alloy",
+          "diameter": 17,
+          "tires": {
+            "front": "245/70R17"
+          },
+          "availability": "optional",
+          "trims": [
+            "SR"
+          ],
+          "evidence": [
+            "tacoma-2024-pi"
+          ]
+        },
+        {
+          "design": "wheel:tacoma-17-styled-alloy",
+          "diameter": 17,
+          "tires": {
+            "front": "245/70R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "SR5"
+          ],
+          "evidence": [
+            "tacoma-2024-pi"
+          ]
+        },
+        {
+          "design": "wheel:tacoma-17-prerunner",
+          "diameter": 17,
+          "tires": {
+            "front": "265/70R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "TRD PreRunner"
+          ],
+          "evidence": [
+            "tacoma-2024-pi"
+          ]
+        },
+        {
+          "design": "wheel:tacoma-17-off-road",
+          "diameter": 17,
+          "tires": {
+            "front": "265/70R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "TRD Off-Road"
+          ],
+          "evidence": [
+            "tacoma-2024-pi"
+          ]
+        },
+        {
+          "design": "wheel:tacoma-18-trd-sport",
+          "diameter": 18,
+          "tires": {
+            "front": "265/65R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "TRD Sport"
+          ],
+          "evidence": [
+            "tacoma-2024-pi"
+          ]
+        },
+        {
+          "design": "wheel:tacoma-18-chrome",
+          "finish": "chrome",
+          "diameter": 18,
+          "tires": {
+            "front": "265/65R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "Limited"
+          ],
+          "evidence": [
+            "tacoma-2024-pi"
+          ]
+        },
+        {
+          "design": "wheel:tacoma-18-off-road-hybrid",
+          "diameter": 18,
+          "tires": {
+            "front": "265/70R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "TRD Off-Road"
+          ],
+          "evidence": [
+            "tacoma-2024-pi"
+          ]
+        },
+        {
+          "design": "wheel:tacoma-18-trd-pro",
+          "finish": "black",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "TRD Pro"
+          ],
+          "evidence": [
+            "tacoma-2024-pi"
+          ]
+        },
+        {
+          "design": "wheel:tacoma-18-trailhunter",
+          "finish": "bronze",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "Trailhunter"
+          ],
+          "evidence": [
+            "tacoma-2024-pi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:land-cruiser:2025:us",
+      "models": [
+        "Land Cruiser"
+      ],
+      "years": [
+        2025,
+        2025
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:land-cruiser-18-dark-gray",
+          "finish": "dark gray metallic",
+          "diameter": 18,
+          "tires": {
+            "front": "245/70R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "1958"
+          ],
+          "evidence": [
+            "land-cruiser-2025-pi"
+          ]
+        },
+        {
+          "design": "wheel:land-cruiser-18-matte-gray",
+          "finish": "matte-gray",
+          "diameter": 18,
+          "tires": {
+            "front": "265/70R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "Land Cruiser"
+          ],
+          "evidence": [
+            "land-cruiser-2025-pi"
+          ]
+        },
+        {
+          "design": "wheel:land-cruiser-20-gray",
+          "finish": "gray",
+          "diameter": 20,
+          "tires": {
+            "front": "265/60R20"
+          },
+          "availability": "optional",
+          "trims": [
+            "Land Cruiser"
+          ],
+          "evidence": [
+            "land-cruiser-2025-pi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:sienna:2021:us",
+      "models": [
+        "Sienna"
+      ],
+      "years": [
+        2021,
+        2021
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:sienna-17",
+          "diameter": 17,
+          "tires": {
+            "front": "235/65R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "LE",
+            "XLE"
+          ],
+          "evidence": [
+            "sienna-2021-pi"
+          ]
+        },
+        {
+          "design": "wheel:sienna-18-metallic",
+          "finish": "metallic",
+          "diameter": 18,
+          "tires": {
+            "front": "235/60R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "XSE",
+            "Platinum"
+          ],
+          "evidence": [
+            "sienna-2021-pi"
+          ]
+        },
+        {
+          "design": "wheel:sienna-18-bright",
+          "finish": "bright",
+          "diameter": 18,
+          "tires": {
+            "front": "235/60R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "Limited"
+          ],
+          "evidence": [
+            "sienna-2021-pi"
+          ]
+        },
+        {
+          "design": "wheel:sienna-20-dark",
+          "finish": "dark",
+          "diameter": 20,
+          "tires": {
+            "front": "235/50R20"
+          },
+          "availability": "standard",
+          "trims": [
+            "XSE"
+          ],
+          "evidence": [
+            "sienna-2021-pi"
+          ]
+        },
+        {
+          "design": "wheel:sienna-20-metallic",
+          "finish": "metallic",
+          "diameter": 20,
+          "tires": {
+            "front": "235/50R20"
+          },
+          "availability": "standard",
+          "trims": [
+            "Platinum"
+          ],
+          "evidence": [
+            "sienna-2021-pi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:bz:2026:us",
+      "models": [
+        "bZ",
+        "bZ AWD",
+        "bZ (energy capacity 191 Ah)",
+        "bZ (energy capacity 200 Ah)"
+      ],
+      "years": [
+        2026,
+        2026
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:bz-18-multi-spoke-covers",
+          "finish": "black/silver",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "XLE"
+          ],
+          "evidence": [
+            "bz-2026-release"
+          ]
+        },
+        {
+          "design": "wheel:bz-20-multi-spoke",
+          "finish": "black",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "Limited"
+          ],
+          "evidence": [
+            "bz-2026-release"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:bz:2026:us:limited",
+      "models": [
+        "bZ AWD LIMITED",
+        "bZ LIMITED (energy capacity 191 Ah)",
+        "bZ LIMITED (energy capacity 200 Ah)"
+      ],
+      "years": [
+        2026,
+        2026
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:bz-20-multi-spoke",
+          "finish": "black",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "Limited"
+          ],
+          "evidence": [
+            "bz-2026-release"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:prius:2024:us",
+      "models": [
+        "Prius",
+        "Prius AWD"
+      ],
+      "years": [
+        2024,
+        2024
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:prius-17-covers",
+          "diameter": 17,
+          "tires": {
+            "front": "195/60R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "LE"
+          ],
+          "evidence": [
+            "prius-2024-pi"
+          ]
+        },
+        {
+          "design": "wheel:prius-19",
+          "diameter": 19,
+          "tires": {
+            "front": "195/50R19"
+          },
+          "availability": "standard",
+          "trims": [
+            "XLE",
+            "Limited"
+          ],
+          "evidence": [
+            "prius-2024-pi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:prius:2024:us:xle-limited",
+      "models": [
+        "Prius AWD XLE/LTD",
+        "Prius XLE/LTD"
+      ],
+      "years": [
+        2024,
+        2024
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:prius-19",
+          "diameter": 19,
+          "tires": {
+            "front": "195/50R19"
+          },
+          "availability": "standard",
+          "trims": [
+            "XLE",
+            "Limited"
+          ],
+          "evidence": [
+            "prius-2024-pi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:4runner:2025:us",
+      "models": [
+        "4Runner"
+      ],
+      "years": [
+        2025,
+        2025
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        {
+          "design": "wheel:4runner-20-dark-gray-machined",
+          "finish": "dark-gray painted and machine-finished",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "TRD Sport",
+            "TRD Sport Premium"
+          ],
+          "evidence": [
+            "4runner-2025-pi"
+          ],
+          "tires": {
+            "front": "265/55R20"
+          }
+        },
+        {
+          "design": "wheel:4runner-18-matte-black-machined",
+          "finish": "matte-black painted and machine-finished",
+          "diameter": 18,
+          "tires": {
+            "front": "265/70R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "TRD Off-Road",
+            "TRD Off-Road Premium"
+          ],
+          "evidence": [
+            "4runner-2025-pi"
+          ]
+        },
+        {
+          "design": "wheel:4runner-20-gray-machined",
+          "finish": "gray painted and machine-finished",
+          "diameter": 20,
+          "tires": {
+            "front": "265/55R20"
+          },
+          "availability": "standard",
+          "trims": [
+            "Limited"
+          ],
+          "evidence": [
+            "4runner-2025-pi"
+          ]
+        },
+        {
+          "design": "wheel:4runner-20-gloss-black",
+          "finish": "gloss-black",
+          "diameter": 20,
+          "tires": {
+            "front": "265/55R20"
+          },
+          "availability": "standard",
+          "trims": [
+            "Platinum"
+          ],
+          "evidence": [
+            "4runner-2025-pi"
+          ]
+        },
+        {
+          "design": "wheel:4runner-18-trd-matte-black",
+          "finish": "matte-black",
+          "diameter": 18,
+          "tires": {
+            "front": "265/70R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "TRD Pro"
+          ],
+          "evidence": [
+            "4runner-2025-pi"
+          ]
+        },
+        {
+          "design": "wheel:4runner-18-bronze",
+          "finish": "bronze",
+          "diameter": 18,
+          "tires": {
+            "front": "265/70R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "Trailhunter"
+          ],
+          "evidence": [
+            "4runner-2025-pi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:highlander:2020:us",
+      "models": [
+        "Highlander"
+      ],
+      "years": [
+        2020,
+        2020
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:highlander-18-painted",
+          "finish": "painted",
+          "diameter": 18,
+          "tires": {
+            "front": "235/65R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "L",
+            "LE"
+          ],
+          "evidence": [
+            "highlander-2020-pi"
+          ]
+        },
+        {
+          "design": "wheel:highlander-18-machined",
+          "finish": "machined",
+          "diameter": 18,
+          "tires": {
+            "front": "235/65R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "XLE"
+          ],
+          "evidence": [
+            "highlander-2020-pi"
+          ]
+        },
+        {
+          "design": "wheel:highlander-20-limited",
+          "diameter": 20,
+          "tires": {
+            "front": "235/55R20"
+          },
+          "availability": "standard",
+          "trims": [
+            "Limited"
+          ],
+          "evidence": [
+            "highlander-2020-pi"
+          ]
+        },
+        {
+          "design": "wheel:highlander-20-platinum",
+          "finish": "painted",
+          "diameter": 20,
+          "tires": {
+            "front": "235/55R20"
+          },
+          "availability": "standard",
+          "trims": [
+            "Platinum"
+          ],
+          "evidence": [
+            "highlander-2020-pi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:bz4x:2023:us",
+      "models": [
+        "bZ4X",
+        "bZ4X AWD"
+      ],
+      "years": [
+        2023,
+        2023
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:bz4x-18-covers",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "XLE"
+          ],
+          "evidence": [
+            "bz4x-2023-pi"
+          ]
+        },
+        {
+          "design": "wheel:bz4x-20-multi-spoke",
+          "finish": "machine-finished",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "Limited"
+          ],
+          "evidence": [
+            "bz4x-2023-pi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:bz4x:2023:us:limited",
+      "models": [
+        "bZ4X LIMITED",
+        "bZ4X LIMITED AWD"
+      ],
+      "years": [
+        2023,
+        2023
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:bz4x-20-multi-spoke",
+          "finish": "machine-finished",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "Limited"
+          ],
+          "evidence": [
+            "bz4x-2023-pi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:highlander:2017:us",
+      "models": [
+        "Highlander"
+      ],
+      "years": [
+        2017,
+        2017
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:highlander-2017-18",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "LE",
+            "LE Plus",
+            "XLE"
+          ],
+          "evidence": [
+            "highlander-2017-release"
+          ]
+        },
+        {
+          "design": "wheel:highlander-2017-19-se",
+          "finish": "machined-face with black finish",
+          "diameter": 19,
+          "availability": "standard",
+          "trims": [
+            "SE"
+          ],
+          "evidence": [
+            "highlander-2017-release"
+          ]
+        },
+        {
+          "design": "wheel:highlander-2017-19-chromtec",
+          "diameter": 19,
+          "availability": "standard",
+          "trims": [
+            "Limited"
+          ],
+          "evidence": [
+            "highlander-2017-release"
+          ]
+        },
+        {
+          "design": "wheel:highlander-2017-19-chromtec",
+          "finish": "dark chrome",
+          "diameter": 19,
+          "availability": "optional",
+          "trims": [
+            "Limited"
+          ],
+          "package": "Platinum Package",
+          "evidence": [
+            "highlander-2017-release"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:c-hr:2018:us",
+      "models": [
+        "C-HR"
+      ],
+      "years": [
+        2018,
+        2018
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:c-hr-18",
+          "diameter": 18,
+          "width": 7,
+          "tires": {
+            "front": "225/50R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "XLE",
+            "XLE Premium"
+          ],
+          "evidence": [
+            "c-hr-2018-release"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:rav4:2013:us",
+      "models": [
+        "RAV4"
+      ],
+      "years": [
+        2013,
+        2013
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:rav4-2013-17-steel",
+          "diameter": 17,
+          "tires": {
+            "front": "225/65R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "LE"
+          ],
+          "evidence": [
+            "rav4-2013-launch"
+          ]
+        },
+        {
+          "design": "wheel:rav4-2013-17-alloy",
+          "diameter": 17,
+          "tires": {
+            "front": "225/65R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "XLE"
+          ],
+          "evidence": [
+            "rav4-2013-launch"
+          ]
+        },
+        {
+          "design": "wheel:rav4-2013-18-machine-finished",
+          "finish": "machine-finished",
+          "diameter": 18,
+          "tires": {
+            "front": "235/55R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "Limited"
+          ],
+          "evidence": [
+            "rav4-2013-launch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:rav4:2016:us",
+      "models": [
+        "RAV4"
+      ],
+      "years": [
+        2016,
+        2016
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        {
+          "design": "wheel:rav4-2016-18-se",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "SE"
+          ],
+          "evidence": [
+            "rav4-2016-reveal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:prius:2016:us",
+      "models": [
+        "Prius"
+      ],
+      "years": [
+        2016,
+        2016
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:prius-2016-15-covers",
+          "diameter": 15,
+          "width": 6.5,
+          "availability": "standard",
+          "trims": [
+            "Two",
+            "Two Eco",
+            "Three",
+            "Four"
+          ],
+          "evidence": [
+            "prius-2016-release"
+          ]
+        },
+        {
+          "design": "wheel:prius-2016-17-five-spoke",
+          "diameter": 17,
+          "tires": {
+            "front": "215/45R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "Three Touring",
+            "Four Touring"
+          ],
+          "evidence": [
+            "prius-2016-release"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:prius:2010:us",
+      "models": [
+        "Prius"
+      ],
+      "years": [
+        2010,
+        2010
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        {
+          "design": "wheel:prius-2010-15-covers",
+          "diameter": 15,
+          "tires": {
+            "front": "195/65R15"
+          },
+          "availability": "standard",
+          "trims": [
+            "II",
+            "III",
+            "IV"
+          ],
+          "evidence": [
+            "prius-2010-pricing"
+          ]
+        },
+        {
+          "design": "wheel:prius-2010-17",
+          "diameter": 17,
+          "tires": {
+            "front": "215/45R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "V"
+          ],
+          "evidence": [
+            "prius-2010-pricing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:corolla:2017:us",
+      "models": [
+        "Corolla"
+      ],
+      "years": [
+        2017,
+        2017
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        {
+          "design": "wheel:corolla-2017-16",
+          "diameter": 16,
+          "availability": "standard",
+          "trims": [
+            "LE",
+            "XLE"
+          ],
+          "evidence": [
+            "corolla-2017-release"
+          ]
+        },
+        {
+          "design": "wheel:corolla-2017-17",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "SE",
+            "XSE"
+          ],
+          "evidence": [
+            "corolla-2017-release"
+          ]
+        },
+        {
+          "design": "wheel:corolla-2017-17-anniversary",
+          "finish": "machine finish",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "50th Anniversary Special Edition"
+          ],
+          "evidence": [
+            "corolla-50th-release"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:camry:2015:us",
+      "models": [
+        "Camry"
+      ],
+      "years": [
+        2015,
+        2015
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        {
+          "design": "wheel:camry-2015-16-covers",
+          "diameter": 16,
+          "availability": "standard",
+          "trims": [
+            "LE"
+          ],
+          "evidence": [
+            "camry-2015-release"
+          ]
+        },
+        {
+          "design": "wheel:camry-2015-17-se",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "SE"
+          ],
+          "evidence": [
+            "camry-2015-release"
+          ]
+        },
+        {
+          "design": "wheel:camry-2015-17-xle",
+          "finish": "super chrome",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "XLE"
+          ],
+          "evidence": [
+            "camry-2015-pricing"
+          ]
+        },
+        {
+          "design": "wheel:camry-2015-18-xse",
+          "finish": "machined face and black paint",
+          "diameter": 18,
+          "tires": {
+            "front": "225/45R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "XSE"
+          ],
+          "evidence": [
+            "camry-2015-pricing",
+            "camry-2015-release"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota:camry:2018:us",
+      "models": [
+        "Camry"
+      ],
+      "years": [
+        2018,
+        2018
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        {
+          "design": "wheel:camry-2018-16-steel",
+          "diameter": 16,
+          "width": 6.5,
+          "tires": {
+            "front": "205/65R16"
+          },
+          "availability": "standard",
+          "trims": [
+            "L"
+          ],
+          "evidence": [
+            "camry-2018-pi"
+          ]
+        },
+        {
+          "design": "wheel:camry-2018-17",
+          "diameter": 17,
+          "width": 7.5,
+          "tires": {
+            "front": "215/55R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "LE"
+          ],
+          "evidence": [
+            "camry-2018-pi"
+          ]
+        },
+        {
+          "design": "wheel:camry-2018-18-black-machined",
+          "finish": "black machined",
+          "diameter": 18,
+          "width": 8,
+          "tires": {
+            "front": "235/45R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "SE"
+          ],
+          "evidence": [
+            "camry-2018-pi"
+          ]
+        },
+        {
+          "design": "wheel:camry-2018-18-chrome-machined",
+          "finish": "chrome machined",
+          "diameter": 18,
+          "width": 8,
+          "tires": {
+            "front": "235/45R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "XLE"
+          ],
+          "evidence": [
+            "camry-2018-pi"
+          ]
+        },
+        {
+          "design": "wheel:camry-2018-19-black-machined",
+          "finish": "black machined",
+          "diameter": 19,
+          "width": 8,
+          "tires": {
+            "front": "235/40R19"
+          },
+          "availability": "standard",
+          "trims": [
+            "XSE"
+          ],
+          "evidence": [
+            "camry-2018-pi",
+            "camry-2018-launch"
+          ]
+        },
+        {
+          "design": "wheel:camry-2018-19-black-machined",
+          "finish": "black machined",
+          "diameter": 19,
+          "availability": "optional",
+          "trims": [
+            "SE"
+          ],
+          "evidence": [
+            "camry-2018-pi",
+            "camry-2018-launch"
+          ]
+        }
+      ]
+    }
+  ]
+}

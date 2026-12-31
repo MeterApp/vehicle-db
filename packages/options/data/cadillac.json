@@ -1,0 +1,258 @@
+{
+  "make": "Cadillac",
+  "evidence": {
+    "escalade-2021-us-brochure": {
+      "url": "https://cdn.dealereprocess.org/cdn/brochures/cadillac/2021-escalade.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Cadillac's 2021 Escalade brochure, on a dealer brochure host: the standard 22-inch wheel of each trim and three wheels offered on all trims, pictured and named."
+    },
+    "cad-escalade-2025-release": {
+      "url": "https://news.cadillac.com/newsroom.detail.html/Pages/news/us/en/2024/jul/0717-25escalade.html",
+      "retrievedAt": "2026-12-31",
+      "note": "Cadillac's 2025 Escalade release gives the standard and available wheel sizes in its specification tables."
+    },
+    "cad-vistiq-2026-release": {
+      "url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/nov/1112-vistiq.html",
+      "retrievedAt": "2026-12-31",
+      "note": "GM's launch release for the 2026 Vistiq lists 21 and 22 inch wheels as standard, 23 inch as optional, and the three tire sizes."
+    }
+  },
+  "designs": {
+    "wheel:escalade-2021-22-14-spoke": {
+      "name": "22-inch 14-spoke alloy"
+    },
+    "wheel:escalade-2021-22-12-spoke-dark-android": {
+      "name": "22-inch 12-spoke polished alloy, Sport"
+    },
+    "wheel:escalade-2021-22-10-spoke": {
+      "name": "22-inch 10-spoke polished alloy with laser etch"
+    },
+    "wheel:escalade-2021-22-12-spoke": {
+      "name": "22-inch 12-spoke"
+    },
+    "wheel:escalade-2021-22-multi-spoke": {
+      "name": "22-inch multi-spoke"
+    }
+  },
+  "vehicles": [
+    {
+      "id": "cadillac:escalade:2021:us",
+      "models": [
+        "Escalade",
+        "Escalade ESV"
+      ],
+      "years": [
+        2021,
+        2021
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:escalade-2021-22-14-spoke",
+          "finish": "bright silver",
+          "diameter": 22,
+          "availability": "standard",
+          "trims": [
+            "Luxury"
+          ],
+          "evidence": [
+            "escalade-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:escalade-2021-22-14-spoke",
+          "finish": "polished",
+          "diameter": 22,
+          "availability": "standard",
+          "trims": [
+            "Premium Luxury"
+          ],
+          "evidence": [
+            "escalade-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:escalade-2021-22-12-spoke-dark-android",
+          "finish": "dark android",
+          "diameter": 22,
+          "availability": "standard",
+          "trims": [
+            "Sport",
+            "Sport Platinum"
+          ],
+          "evidence": [
+            "escalade-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:escalade-2021-22-10-spoke",
+          "finish": "dark android",
+          "diameter": 22,
+          "availability": "standard",
+          "trims": [
+            "Premium Luxury Platinum"
+          ],
+          "evidence": [
+            "escalade-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:escalade-2021-22-12-spoke",
+          "finish": "chrome",
+          "diameter": 22,
+          "availability": "optional",
+          "trims": [
+            "Luxury",
+            "Premium Luxury",
+            "Sport",
+            "Premium Luxury Platinum",
+            "Sport Platinum"
+          ],
+          "evidence": [
+            "escalade-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:escalade-2021-22-multi-spoke",
+          "finish": "polished and dark android",
+          "diameter": 22,
+          "availability": "optional",
+          "trims": [
+            "Luxury",
+            "Premium Luxury",
+            "Sport",
+            "Premium Luxury Platinum",
+            "Sport Platinum"
+          ],
+          "evidence": [
+            "escalade-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:escalade-2021-22-12-spoke",
+          "finish": "high gloss-black",
+          "diameter": 22,
+          "availability": "optional",
+          "trims": [
+            "Luxury",
+            "Premium Luxury",
+            "Sport",
+            "Premium Luxury Platinum",
+            "Sport Platinum"
+          ],
+          "evidence": [
+            "escalade-2021-us-brochure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cadillac:escalade:2025:us",
+      "models": [
+        "ESCALADE",
+        "ESCALADE ESV",
+        "Escalade 2WD",
+        "Escalade 4WD"
+      ],
+      "years": [
+        2025,
+        2025
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        {
+          "diameter": 22,
+          "tires": {
+            "front": "P275/50R22"
+          },
+          "availability": "standard",
+          "evidence": [
+            "cad-escalade-2025-release"
+          ]
+        },
+        {
+          "diameter": 24,
+          "availability": "optional",
+          "evidence": [
+            "cad-escalade-2025-release"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cadillac:escalade-v:2025:us",
+      "models": [
+        "Escalade V AWD"
+      ],
+      "years": [
+        2025,
+        2025
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        {
+          "diameter": 24,
+          "tires": {
+            "front": "P285/40R24"
+          },
+          "availability": "standard",
+          "evidence": [
+            "cad-escalade-2025-release"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cadillac:vistiq:2026:us",
+      "models": [
+        "Vistiq",
+        "VISTIQ (11 kW Charger)",
+        "VISTIQ (19 kW Charger)"
+      ],
+      "years": [
+        2026,
+        2026
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        {
+          "diameter": 21,
+          "tires": {
+            "front": "285/45R21"
+          },
+          "availability": "standard",
+          "evidence": [
+            "cad-vistiq-2026-release"
+          ]
+        },
+        {
+          "diameter": 22,
+          "tires": {
+            "front": "295/40R22"
+          },
+          "availability": "standard",
+          "evidence": [
+            "cad-vistiq-2026-release"
+          ]
+        },
+        {
+          "diameter": 23,
+          "tires": {
+            "front": "305/35R23"
+          },
+          "availability": "optional",
+          "evidence": [
+            "cad-vistiq-2026-release"
+          ]
+        }
+      ]
+    }
+  ]
+}

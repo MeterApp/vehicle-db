@@ -15,6 +15,21 @@
       "url": "https://www.audiworld.com/how-tos/slideshows/2027-audi-q7-and-sq7-audi-upgraded-everything-1007978",
       "retrievedAt": "2026-12-31",
       "note": "AudiWorld on the 2027 reveal: the SQ7 has black calipers as standard; its 23-inch wheels come in bicolor platinum (5-Y-spoke) and black metallic (Multispoke-S)."
+    },
+    "a5-2025-us-release": {
+      "url": "https://media.audiusa.com/assets/applications/original/14685-2025-audi-a5-press-release-250506.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Audi of America's release on the new 2025 A5 and S5: 18-inch wheels standard on A5 with 19-inch optional."
+    },
+    "lineup-2025-us": {
+      "url": "https://audiclubna.org/?p=24875",
+      "retrievedAt": "2026-12-31",
+      "note": "Audi Club of North America prints Audi's 2025 US lineup release with the wheels of the A5 45 Sportback, Q5 and SQ5 packages."
+    },
+    "q8-2026-us": {
+      "url": "https://www.audiworld.com/articles/2026-audi-q7-and-q8-heres-whats-new-and-notable/",
+      "retrievedAt": "2026-12-31",
+      "note": "AudiWorld on the 2026 Q8: 21-inch wheels in the Premium Convenience Plus package, 23-inch wheels and red calipers in the Prestige Sport Plus package."
     }
   },
   "designs": {
@@ -24,7 +39,18 @@
     "wheel:5-spoke-tripod": { "name": "5-spoke tripod" },
     "wheel:5-double-spoke": { "name": "5-double-spoke" },
     "wheel:5-y-spoke": { "name": "5-Y-spoke" },
-    "wheel:multispoke-s": { "name": "Multispoke-S" }
+    "wheel:multispoke-s": { "name": "Multispoke-S" },
+    "wheel:5-arm-cutter-19": { "name": "19-inch 5-arm-cutter design" },
+    "wheel:5-v-spoke-star-20": { "name": "20-inch 5-V-spoke-star design" },
+    "wheel:10-spoke-star-19": { "name": "19-inch 10-spoke-star design" },
+    "wheel:5-double-arm-19": { "name": "19-inch 5-double-arm design" },
+    "wheel:5-arm-offroad-20": { "name": "20-inch 5-arm-offroad design" },
+    "wheel:5-arm-pylon-19": { "name": "19-inch 5-arm-pylon design" },
+    "wheel:sq5-5-v-spoke-star-20": { "name": "20-inch 5-V spoke-star design" },
+    "wheel:5-v-spoke-offset-21": { "name": "21-inch 5-V-spoke-offset design" },
+    "wheel:5-twin-spoke-turbine-21": { "name": "21-inch 5-twin-spoke turbine design" },
+    "wheel:5-segment-spoke-21": { "name": "21-inch five-segment-spoke design" },
+    "wheel:10-spoke-trapezoid-23": { "name": "23-inch 10-spoke-trapezoid design" }
   },
   "vehicles": [
     {
@@ -56,6 +82,79 @@
       "calipers": [
         { "color": "black", "availability": "standard", "evidence": ["sq7-2027-us-reveal"] },
         { "color": "red", "availability": "optional", "package": "S sport package", "evidence": ["q7-2027-us-drive"] }
+      ]
+    },
+    {
+      "id": "audi:a5:2025:us",
+      "models": ["A5"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "diameter": 18, "availability": "standard", "evidence": ["a5-2025-us-release"] },
+        { "diameter": 19, "availability": "optional", "evidence": ["a5-2025-us-release"] },
+        { "design": "wheel:5-arm-cutter-19", "finish": "bi-color", "diameter": 19, "availability": "standard", "trims": ["Premium Plus"], "evidence": ["lineup-2025-us"] },
+        { "design": "wheel:10-spoke-star-19", "finish": "platinum", "diameter": 19, "availability": "optional", "trims": ["Premium"], "package": "Convenience plus package", "evidence": ["lineup-2025-us"] },
+        { "design": "wheel:5-v-spoke-star-20", "finish": "matte titanium", "diameter": 20, "availability": "optional", "trims": ["Premium Plus", "Prestige"], "package": "S line plus package", "evidence": ["lineup-2025-us"] }
+      ],
+      "calipers": [
+        { "color": "red", "availability": "optional", "trims": ["Premium Plus", "Prestige"], "package": "S line plus package", "evidence": ["lineup-2025-us"] }
+      ]
+    },
+    {
+      "id": "audi:a5-sportback:2025:us",
+      "models": ["A5 Sportback S line quattro"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:5-arm-cutter-19", "finish": "bi-color", "diameter": 19, "availability": "standard", "trims": ["Premium Plus"], "evidence": ["lineup-2025-us"] },
+        { "design": "wheel:10-spoke-star-19", "finish": "platinum", "diameter": 19, "availability": "optional", "trims": ["Premium"], "package": "Convenience plus package", "evidence": ["lineup-2025-us"] },
+        { "design": "wheel:5-v-spoke-star-20", "finish": "matte titanium", "diameter": 20, "availability": "optional", "trims": ["Premium Plus", "Prestige"], "package": "S line plus package", "evidence": ["lineup-2025-us"] }
+      ],
+      "calipers": [
+        { "color": "red", "availability": "optional", "trims": ["Premium Plus", "Prestige"], "package": "S line plus package", "evidence": ["lineup-2025-us"] }
+      ]
+    },
+    {
+      "id": "audi:q5:2025:us",
+      "models": ["Q5"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:5-double-arm-19", "diameter": 19, "availability": "standard", "trims": ["45"], "evidence": ["lineup-2025-us"] },
+        { "design": "wheel:5-arm-offroad-20", "diameter": 20, "availability": "optional", "trims": ["45 Premium"], "package": "Convenience plus package", "evidence": ["lineup-2025-us"] },
+        { "design": "wheel:5-arm-pylon-19", "diameter": 19, "availability": "optional", "trims": ["40"], "package": "Convenience plus package", "evidence": ["lineup-2025-us"] }
+      ]
+    },
+    {
+      "id": "audi:sq5:2025:us",
+      "models": ["SQ5", "SQ5 Sportback"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:sq5-5-v-spoke-star-20", "finish": "bi-color", "diameter": 20, "availability": "optional", "package": "Black optic plus package", "evidence": ["lineup-2025-us"] },
+        { "design": "wheel:5-v-spoke-offset-21", "finish": "phantom black", "diameter": 21, "availability": "optional", "package": "Black optic plus package", "evidence": ["lineup-2025-us"] },
+        { "design": "wheel:5-twin-spoke-turbine-21", "finish": "neodymium gold", "diameter": 21, "availability": "optional", "package": "Magnesium gray package", "evidence": ["lineup-2025-us"] }
+      ],
+      "calipers": [
+        { "color": "red", "availability": "standard", "evidence": ["lineup-2025-us"] }
+      ]
+    },
+    {
+      "id": "audi:q8:2026:us",
+      "models": ["Q8", "Q8 quattro"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:5-segment-spoke-21", "finish": "graphite gray", "diameter": 21, "availability": "optional", "trims": ["Premium"], "package": "Convenience Plus Package", "evidence": ["q8-2026-us"] },
+        { "design": "wheel:10-spoke-trapezoid-23", "finish": "bicolor", "diameter": 23, "availability": "optional", "trims": ["Prestige"], "package": "Sport Plus Package", "evidence": ["q8-2026-us"] }
+      ],
+      "calipers": [
+        { "color": "red", "availability": "optional", "trims": ["Prestige"], "package": "Sport Plus Package", "evidence": ["q8-2026-us"] }
       ]
     }
   ]

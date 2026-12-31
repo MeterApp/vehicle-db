@@ -1,0 +1,121 @@
+{
+  "make": "Jeep",
+  "evidence": {
+    "compass-2026-us-buyers-guide": {
+      "url": "https://cdn.dealereprocess.org/cdn/brochures/jeep/2026-compass.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Jeep's 2026 Compass buyer's guide, on a dealer brochure host: the wheels and tires of Latitude, Limited, Trailhawk and the Altitude editions."
+    }
+  },
+  "designs": {
+    "wheel:compass-17-fine-silver": {
+      "name": "17-inch Fine Silver-painted aluminum"
+    },
+    "wheel:compass-18-gloss-black": {
+      "name": "18-inch Gloss Black-painted aluminum"
+    },
+    "wheel:compass-18-diamond-cut": {
+      "name": "18-inch Diamond-Cut aluminum with Gloss Black pockets"
+    },
+    "wheel:compass-19-satin-granite": {
+      "name": "19-inch Satin Granite Crystal-painted aluminum"
+    },
+    "wheel:compass-17-diamond-cut": {
+      "name": "17-inch Diamond-Cut aluminum with Satin Black pockets"
+    }
+  },
+  "vehicles": [
+    {
+      "id": "jeep:compass:2026:us",
+      "models": [
+        "Compass",
+        "Compass 4WD"
+      ],
+      "years": [
+        2026,
+        2026
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:compass-17-fine-silver",
+          "finish": "fine silver-painted",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "Latitude"
+          ],
+          "evidence": [
+            "compass-2026-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:compass-18-gloss-black",
+          "finish": "gloss black-painted",
+          "diameter": 18,
+          "tires": {
+            "front": "225/55R18"
+          },
+          "availability": "optional",
+          "trims": [
+            "Latitude"
+          ],
+          "package": "Altitude Special Edition",
+          "evidence": [
+            "compass-2026-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:compass-18-diamond-cut",
+          "finish": "diamond-cut",
+          "diameter": 18,
+          "tires": {
+            "front": "225/55R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "Limited"
+          ],
+          "evidence": [
+            "compass-2026-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:compass-19-satin-granite",
+          "finish": "satin granite crystal-painted",
+          "diameter": 19,
+          "tires": {
+            "front": "235/45R19"
+          },
+          "availability": "optional",
+          "trims": [
+            "Limited"
+          ],
+          "package": "Limited Altitude Pack",
+          "evidence": [
+            "compass-2026-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:compass-17-diamond-cut",
+          "finish": "diamond-cut",
+          "diameter": 17,
+          "tires": {
+            "front": "215/65R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "Trailhawk"
+          ],
+          "evidence": [
+            "compass-2026-us-buyers-guide"
+          ]
+        }
+      ]
+    }
+  ]
+}

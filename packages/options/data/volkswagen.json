@@ -1,0 +1,175 @@
+{
+  "make": "Volkswagen",
+  "evidence": {
+    "tiguan-2022-pricing": {
+      "url": "https://www.conceptcarz.com/a42943/view/f1/auction/data.aspx",
+      "retrievedAt": "2026-12-31",
+      "note": "Conceptcarz prints VW's 2022 Tiguan pricing release: 17-inch on S, 18-inch on SE, 19-inch black on SE R-Line Black, 20-inch silver on SEL R-Line."
+    },
+    "taos-2022-release": {
+      "url": "https://www.conceptcarz.com/a41983/2022-volkswagen-taos-compact-suv-space.aspx",
+      "retrievedAt": "2026-12-31",
+      "note": "Conceptcarz prints VW's 2022 Taos release: 17-inch on S, 18-inch machined or black on SE, 18-inch black on SEL FWD, 19-inch on SEL AWD."
+    },
+    "id4-2021-release": {
+      "url": "https://www.conceptcarz.com/a40792/2021-volkswagen-id4-electric-suv.aspx",
+      "retrievedAt": "2026-12-31",
+      "note": "Conceptcarz prints VW's 2021 ID.4 release: 19-inch on Pro and Pro S, 20-inch with the Pro S Gradient package and on 1st Edition."
+    },
+    "buzz-2025-pricing": {
+      "url": "https://www.conceptcarz.com/a54862/volkswagen-2025-id-buzz-pricing.aspx",
+      "retrievedAt": "2026-12-31",
+      "note": "Conceptcarz prints VW's 2025 ID. Buzz release: 20-inch aluminum-alloy wheels standard from Pro S, and unique 20-inch wheels on 1st Edition."
+    },
+    "tiguan-2025-carpro": {
+      "url": "https://www.carpro.com/blog/check-out-the-all-new-2025-vw-tiguan",
+      "retrievedAt": "2026-12-31",
+      "note": "CarPro prints VW's 2025 Tiguan details: 17-inch aluminum-alloy wheels on S and an 18-inch wheel package on S for extra cost."
+    },
+    "tiguan-2025-release": {
+      "url": "https://autoconnectedcar.com/2025/03/volkswagen-2025-tiguan-upgraded-design-and-technology",
+      "retrievedAt": "2026-12-31",
+      "note": "AutoConnectedCar reports VW's 2025 Tiguan lineup: 17-inch on S, 19-inch on SE, 20-inch on SE R-Line Black, 20-inch silver on SEL R-Line."
+    },
+    "gti-r-2022-release": {
+      "url": "https://www.conceptcarz.com/a42729/volkswagen-2022-golf-gti-golf-r-chicago-auto-show.aspx",
+      "retrievedAt": "2026-12-31",
+      "note": "Conceptcarz prints VW's 2022 GTI and Golf R release: 18-inch on GTI S, optional gloss black 18-inch on SE, 19-inch on Autobahn and on Golf R with blue calipers."
+    }
+  },
+  "designs": {
+    "wheel:tiguan-17-alloy": { "name": "17-inch aluminum-alloy" },
+    "wheel:tiguan-18-alloy": { "name": "18-inch alloy" },
+    "wheel:tiguan-19-black": { "name": "19-inch black alloy" },
+    "wheel:tiguan-20-silver": { "name": "20-inch silver alloy" },
+    "wheel:taos-17-alloy": { "name": "17-inch aluminum-alloy" },
+    "wheel:taos-18-machined": { "name": "18-inch machined alloy" },
+    "wheel:taos-18-black": { "name": "18-inch black" },
+    "wheel:taos-19-alloy": { "name": "19-inch" },
+    "wheel:id4-19-alloy": { "name": "19-inch aluminum-alloy" },
+    "wheel:id4-20": { "name": "20-inch" },
+    "wheel:id-buzz-20-alloy": { "name": "20-inch aluminum-alloy" },
+    "wheel:id-buzz-1st-edition-20": { "name": "1st Edition 20-inch" },
+    "wheel:tiguan-2025-17-alloy": { "name": "17-inch aluminum-alloy" },
+    "wheel:tiguan-2025-18": { "name": "18-inch" },
+    "wheel:tiguan-2025-19": { "name": "19-inch" },
+    "wheel:tiguan-2025-20-r-line-black": { "name": "20-inch R-Line black" },
+    "wheel:tiguan-2025-20-silver": { "name": "20-inch silver" },
+    "wheel:gti-18-alloy": { "name": "18-inch aluminum-alloy" },
+    "wheel:gti-18-black": { "name": "18-inch gloss black" },
+    "wheel:gti-19": { "name": "19-inch" },
+    "wheel:golf-r-19-alloy": { "name": "19-inch aluminum-alloy" }
+  },
+  "vehicles": [
+    {
+      "id": "volkswagen:tiguan:2022:us",
+      "models": ["TIGUAN", "Tiguan 4motion"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:tiguan-17-alloy", "diameter": 17, "availability": "standard", "trims": ["S"], "evidence": ["tiguan-2022-pricing"] },
+        { "design": "wheel:tiguan-18-alloy", "diameter": 18, "availability": "standard", "trims": ["SE"], "evidence": ["tiguan-2022-pricing"] },
+        { "design": "wheel:tiguan-19-black", "finish": "black", "diameter": 19, "availability": "standard", "trims": ["SE R-Line Black"], "evidence": ["tiguan-2022-pricing"] },
+        { "design": "wheel:tiguan-20-silver", "finish": "silver", "diameter": 20, "availability": "standard", "trims": ["SEL R-Line"], "evidence": ["tiguan-2022-pricing"] }
+      ]
+    },
+    {
+      "id": "volkswagen:taos:2022:us",
+      "models": ["TAOS"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:taos-17-alloy", "diameter": 17, "availability": "standard", "trims": ["S"], "evidence": ["taos-2022-release"] },
+        { "design": "wheel:taos-18-machined", "finish": "machined", "diameter": 18, "availability": "standard", "trims": ["SE"], "evidence": ["taos-2022-release"] },
+        { "design": "wheel:taos-18-black", "finish": "black", "diameter": 18, "availability": "optional", "trims": ["SE"], "evidence": ["taos-2022-release"] },
+        { "design": "wheel:taos-18-black", "finish": "black", "diameter": 18, "availability": "standard", "trims": ["SEL"], "evidence": ["taos-2022-release"] },
+        { "design": "wheel:taos-19-alloy", "diameter": 19, "availability": "standard", "trims": ["SEL 4Motion"], "evidence": ["taos-2022-release"] }
+      ]
+    },
+    {
+      "id": "volkswagen:taos-4motion:2022:us",
+      "models": ["Taos 4motion"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:taos-17-alloy", "diameter": 17, "availability": "standard", "trims": ["S"], "evidence": ["taos-2022-release"] },
+        { "design": "wheel:taos-18-machined", "finish": "machined", "diameter": 18, "availability": "standard", "trims": ["SE"], "evidence": ["taos-2022-release"] },
+        { "design": "wheel:taos-18-black", "finish": "black", "diameter": 18, "availability": "optional", "trims": ["SE"], "evidence": ["taos-2022-release"] },
+        { "design": "wheel:taos-19-alloy", "diameter": 19, "availability": "standard", "trims": ["SEL 4Motion"], "evidence": ["taos-2022-release"] }
+      ]
+    },
+    {
+      "id": "volkswagen:id4:2021:us",
+      "models": ["ID.4", "ID4"],
+      "years": [2021, 2021],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:id4-19-alloy", "diameter": 19, "availability": "standard", "trims": ["Pro", "Pro S"], "evidence": ["id4-2021-release"] },
+        { "design": "wheel:id4-20", "diameter": 20, "availability": "optional", "trims": ["Pro S"], "package": "Gradient Package", "evidence": ["id4-2021-release"] },
+        { "design": "wheel:id4-20", "diameter": 20, "availability": "standard", "trims": ["1st Edition"], "evidence": ["id4-2021-release"] }
+      ]
+    },
+    {
+      "id": "volkswagen:id-buzz:2025:us",
+      "models": ["ID. Buzz", "ID. Buzz 4motion"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:id-buzz-20-alloy", "diameter": 20, "availability": "standard", "trims": ["Pro S", "Pro S Plus"], "evidence": ["buzz-2025-pricing"] },
+        { "design": "wheel:id-buzz-1st-edition-20", "diameter": 20, "availability": "standard", "trims": ["1st Edition"], "evidence": ["buzz-2025-pricing"] }
+      ]
+    },
+    {
+      "id": "volkswagen:tiguan:2025:us",
+      "models": ["TIGUAN", "Tiguan 4motion"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:tiguan-2025-17-alloy", "diameter": 17, "availability": "standard", "trims": ["S"], "evidence": ["tiguan-2025-release", "tiguan-2025-carpro"] },
+        { "design": "wheel:tiguan-2025-18", "diameter": 18, "availability": "optional", "trims": ["S"], "package": "18-inch wheel package", "evidence": ["tiguan-2025-carpro"] },
+        { "design": "wheel:tiguan-2025-19", "diameter": 19, "availability": "standard", "trims": ["SE"], "evidence": ["tiguan-2025-release"] },
+        { "design": "wheel:tiguan-2025-20-r-line-black", "diameter": 20, "availability": "standard", "trims": ["SE R-Line Black"], "evidence": ["tiguan-2025-release"] },
+        { "design": "wheel:tiguan-2025-20-silver", "finish": "silver", "diameter": 20, "availability": "standard", "trims": ["SEL R-Line"], "evidence": ["tiguan-2025-release"] }
+      ]
+    },
+    {
+      "id": "volkswagen:golf-gti:2022:us",
+      "models": ["Golf GTI", "GTI"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:gti-18-alloy", "diameter": 18, "availability": "standard", "trims": ["S", "SE"], "evidence": ["gti-r-2022-release"] },
+        { "design": "wheel:gti-18-black", "finish": "gloss black", "diameter": 18, "availability": "optional", "trims": ["SE"], "evidence": ["gti-r-2022-release"] },
+        { "design": "wheel:gti-19", "diameter": 19, "availability": "standard", "trims": ["Autobahn"], "evidence": ["gti-r-2022-release"] }
+      ]
+    },
+    {
+      "id": "volkswagen:golf-r:2022:us",
+      "models": ["Golf R"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel", "caliper"],
+      "wheels": [
+        { "design": "wheel:golf-r-19-alloy", "diameter": 19, "availability": "standard", "evidence": ["gti-r-2022-release"] }
+      ],
+      "calipers": [
+        { "color": "blue", "availability": "standard", "evidence": ["gti-r-2022-release"] }
+      ]
+    }
+  ]
+}
