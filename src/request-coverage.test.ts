@@ -2145,3 +2145,37 @@ test("Peugeot coupe cabriolets, Taycan estates, classic Lotus, Mazda pickups, Fr
   expect(years("MARUSSIA", "B2")).toEqual([2010]);
   expect(years("REFORM", "Mounty 100")).toEqual([2004, 2011]);
 });
+
+test("BMW 8 Series and 2 Series bodies, Dacias before the Logan, FAW Chile, Verito, Mahindra electrics, Dodge Atos and Dongfeng Italy keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  for (const base of ["840i", "840i xDrive", "M8 Competition"])
+    for (const body of ["Convertible", "Coupe", "Gran Coupe"])
+      expect(years("BMW", `${base} ${body}`).slice(0, 7)).toEqual(run(2019, 2025));
+  expect(years("BMW", "8 Series Gran Coupe")[0]).toBe(2019);
+  expect(years("BMW", "2 Series Active Tourer")).toEqual(run(2014, 2026));
+  expect(years("BMW", "2 Series Gran Tourer")).toEqual(run(2015, 2022));
+  expect(years("DACIA", "1100")).toEqual(run(1968, 1972));
+  expect(years("DACIA", "1300")).toEqual(run(1969, 1979));
+  expect(years("DACIA", "1325 Liberta")).toEqual(run(1990, 1996));
+  expect(years("DACIA", "Nova")).toEqual(run(1995, 2000));
+  expect(years("DACIA", "SupeRNova")).toEqual(run(2000, 2003));
+  expect(years("DACIA", "Solenza")).toEqual(run(2003, 2005));
+  for (const model of ["F-2250", "F-2650", "F-2650 EV", "F-2655", "F-1724", "F-1726", "F-916", "F-1117 L", "F-1419 L", "F-513", "F-615"])
+    expect(years("FAW", model)).toEqual([2026]);
+  // The register's spelling carries the whole run: never a second "Polo Classic".
+  expect(years("VOLKSWAGEN", "POLO-CLASSIC")).toEqual(run(1995, 2000));
+  expect(years("VOLKSWAGEN", "Polo Classic")).toEqual([]);
+  expect(years("VOLKSWAGEN", "GOLF VI")).toEqual(run(2008, 2012));
+  expect(years("MAHINDRA", "Verito")).toEqual(run(2011, 2018));
+  expect(years("MAHINDRA", "Verito Vibe")).toEqual(run(2013, 2016));
+  expect(years("MAHINDRA", "BE 6")).toEqual([2025, 2026]);
+  expect(years("MAHINDRA", "XEV 9e")).toEqual([2025, 2026]);
+  expect(years("MAHINDRA", "XEV 9S")).toEqual([2026]);
+  expect(years("BYD", "ATTO 1")).toEqual([2025, 2026]);
+  expect(years("DODGE", "Atos")).toEqual([2008, 2009, 2010]);
+  expect(years("DONGFENG", "Huge")).toEqual([2025, 2026]);
+  for (const model of ["Mage", "Mage PHEV", "Shine", "Shine GS"]) expect(years("DONGFENG", model)).toEqual([2026]);
+});

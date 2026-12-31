@@ -71973,5 +71973,1671 @@
     "forbiddenModelNames": [
       "GOLF VARIANT"
     ]
+  },
+  {
+    "query": "2019 BMW 840i Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "840i Coupe",
+      "840i Gran Coupe"
+    ]
+  },
+  {
+    "query": "2020 BMW 840i Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "840i Coupe",
+      "840i Gran Coupe"
+    ]
+  },
+  {
+    "query": "2021 BMW 840i Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "840i Coupe",
+      "840i Gran Coupe"
+    ]
+  },
+  {
+    "query": "2019 BMW 840i Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "840i Convertible",
+      "840i Gran Coupe"
+    ]
+  },
+  {
+    "query": "2020 BMW 840i Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "840i Convertible",
+      "840i Gran Coupe"
+    ]
+  },
+  {
+    "query": "2021 BMW 840i Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "840i Convertible",
+      "840i Gran Coupe"
+    ]
+  },
+  {
+    "query": "2019 BMW 840i Gran Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "840i Convertible",
+      "840i Coupe"
+    ]
+  },
+  {
+    "query": "2020 BMW 840i Gran Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "840i Convertible",
+      "840i Coupe"
+    ]
+  },
+  {
+    "query": "2021 BMW 840i Gran Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "840i Convertible",
+      "840i Coupe"
+    ]
+  },
+  {
+    "query": "2019 BMW 840i xDrive Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "840i xDrive Coupe",
+      "840i xDrive Gran Coupe"
+    ]
+  },
+  {
+    "query": "2020 BMW 840i xDrive Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "840i xDrive Coupe",
+      "840i xDrive Gran Coupe"
+    ]
+  },
+  {
+    "query": "2021 BMW 840i xDrive Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "840i xDrive Coupe",
+      "840i xDrive Gran Coupe"
+    ]
+  },
+  {
+    "query": "2019 BMW 840i xDrive Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "840i xDrive Convertible",
+      "840i xDrive Gran Coupe"
+    ]
+  },
+  {
+    "query": "2020 BMW 840i xDrive Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "840i xDrive Convertible",
+      "840i xDrive Gran Coupe"
+    ]
+  },
+  {
+    "query": "2021 BMW 840i xDrive Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "840i xDrive Convertible",
+      "840i xDrive Gran Coupe"
+    ]
+  },
+  {
+    "query": "2019 BMW 840i xDrive Gran Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "840i xDrive Convertible",
+      "840i xDrive Coupe"
+    ]
+  },
+  {
+    "query": "2020 BMW 840i xDrive Gran Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "840i xDrive Convertible",
+      "840i xDrive Coupe"
+    ]
+  },
+  {
+    "query": "2021 BMW 840i xDrive Gran Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "840i xDrive Convertible",
+      "840i xDrive Coupe"
+    ]
+  },
+  {
+    "query": "2019 BMW M8 Competition Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8 Competition Coupe",
+      "M8 Competition Gran Coupe"
+    ]
+  },
+  {
+    "query": "2020 BMW M8 Competition Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8 Competition Coupe",
+      "M8 Competition Gran Coupe"
+    ]
+  },
+  {
+    "query": "2021 BMW M8 Competition Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8 Competition Coupe",
+      "M8 Competition Gran Coupe"
+    ]
+  },
+  {
+    "query": "2019 BMW M8 Competition Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8 Competition Convertible",
+      "M8 Competition Gran Coupe"
+    ]
+  },
+  {
+    "query": "2020 BMW M8 Competition Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8 Competition Convertible",
+      "M8 Competition Gran Coupe"
+    ]
+  },
+  {
+    "query": "2021 BMW M8 Competition Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8 Competition Convertible",
+      "M8 Competition Gran Coupe"
+    ]
+  },
+  {
+    "query": "2019 BMW M8 Competition Gran Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8 Competition Convertible",
+      "M8 Competition Coupe"
+    ]
+  },
+  {
+    "query": "2020 BMW M8 Competition Gran Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8 Competition Convertible",
+      "M8 Competition Coupe"
+    ]
+  },
+  {
+    "query": "2021 BMW M8 Competition Gran Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M8 Competition Convertible",
+      "M8 Competition Coupe"
+    ]
+  },
+  {
+    "query": "2019 BMW 8 Series Gran Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "8 Series Coupe",
+      "8 Series Convertible"
+    ]
+  },
+  {
+    "query": "2014 BMW 2 Series Active Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Coupe",
+      "2 Series Convertible",
+      "2 Series Gran Coupe",
+      "2 Series Gran Tourer"
+    ]
+  },
+  {
+    "query": "2015 BMW 2 Series Active Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Coupe",
+      "2 Series Convertible",
+      "2 Series Gran Coupe",
+      "2 Series Gran Tourer"
+    ]
+  },
+  {
+    "query": "2016 BMW 2 Series Active Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Coupe",
+      "2 Series Convertible",
+      "2 Series Gran Coupe",
+      "2 Series Gran Tourer"
+    ]
+  },
+  {
+    "query": "2017 BMW 2 Series Active Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Coupe",
+      "2 Series Convertible",
+      "2 Series Gran Coupe",
+      "2 Series Gran Tourer"
+    ]
+  },
+  {
+    "query": "2018 BMW 2 Series Active Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Coupe",
+      "2 Series Convertible",
+      "2 Series Gran Coupe",
+      "2 Series Gran Tourer"
+    ]
+  },
+  {
+    "query": "2019 BMW 2 Series Active Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Coupe",
+      "2 Series Convertible",
+      "2 Series Gran Coupe",
+      "2 Series Gran Tourer"
+    ]
+  },
+  {
+    "query": "2020 BMW 2 Series Active Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Coupe",
+      "2 Series Convertible",
+      "2 Series Gran Coupe",
+      "2 Series Gran Tourer"
+    ]
+  },
+  {
+    "query": "2021 BMW 2 Series Active Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Coupe",
+      "2 Series Convertible",
+      "2 Series Gran Coupe",
+      "2 Series Gran Tourer"
+    ]
+  },
+  {
+    "query": "2015 BMW 2 Series Gran Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Coupe",
+      "2 Series Convertible",
+      "2 Series Gran Coupe",
+      "2 Series Active Tourer"
+    ]
+  },
+  {
+    "query": "2016 BMW 2 Series Gran Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Coupe",
+      "2 Series Convertible",
+      "2 Series Gran Coupe",
+      "2 Series Active Tourer"
+    ]
+  },
+  {
+    "query": "2017 BMW 2 Series Gran Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Coupe",
+      "2 Series Convertible",
+      "2 Series Gran Coupe",
+      "2 Series Active Tourer"
+    ]
+  },
+  {
+    "query": "2018 BMW 2 Series Gran Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Coupe",
+      "2 Series Convertible",
+      "2 Series Gran Coupe",
+      "2 Series Active Tourer"
+    ]
+  },
+  {
+    "query": "2019 BMW 2 Series Gran Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Coupe",
+      "2 Series Convertible",
+      "2 Series Gran Coupe",
+      "2 Series Active Tourer"
+    ]
+  },
+  {
+    "query": "2020 BMW 2 Series Gran Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Coupe",
+      "2 Series Convertible",
+      "2 Series Gran Coupe",
+      "2 Series Active Tourer"
+    ]
+  },
+  {
+    "query": "2021 BMW 2 Series Gran Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Coupe",
+      "2 Series Convertible",
+      "2 Series Gran Coupe",
+      "2 Series Active Tourer"
+    ]
+  },
+  {
+    "query": "2022 BMW 2 Series Gran Tourer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Coupe",
+      "2 Series Convertible",
+      "2 Series Gran Coupe",
+      "2 Series Active Tourer"
+    ]
+  },
+  {
+    "query": "1990 DACIA 1325 Liberta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "Nova"
+    ]
+  },
+  {
+    "query": "1991 DACIA 1325 Liberta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "Nova"
+    ]
+  },
+  {
+    "query": "1992 DACIA 1325 Liberta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "Nova"
+    ]
+  },
+  {
+    "query": "1993 DACIA 1325 Liberta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "Nova"
+    ]
+  },
+  {
+    "query": "1994 DACIA 1325 Liberta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "Nova"
+    ]
+  },
+  {
+    "query": "1995 DACIA 1325 Liberta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "Nova"
+    ]
+  },
+  {
+    "query": "1996 DACIA 1325 Liberta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "Nova"
+    ]
+  },
+  {
+    "query": "1968 DACIA 1100",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300"
+    ]
+  },
+  {
+    "query": "1969 DACIA 1100",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300"
+    ]
+  },
+  {
+    "query": "1970 DACIA 1100",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300"
+    ]
+  },
+  {
+    "query": "1971 DACIA 1100",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300"
+    ]
+  },
+  {
+    "query": "1972 DACIA 1100",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300"
+    ]
+  },
+  {
+    "query": "1969 DACIA 1300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1100"
+    ]
+  },
+  {
+    "query": "1970 DACIA 1300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1100"
+    ]
+  },
+  {
+    "query": "1971 DACIA 1300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1100"
+    ]
+  },
+  {
+    "query": "1972 DACIA 1300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1100"
+    ]
+  },
+  {
+    "query": "1973 DACIA 1300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1100"
+    ]
+  },
+  {
+    "query": "1974 DACIA 1300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1100"
+    ]
+  },
+  {
+    "query": "1975 DACIA 1300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1100"
+    ]
+  },
+  {
+    "query": "1976 DACIA 1300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1100"
+    ]
+  },
+  {
+    "query": "1977 DACIA 1300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1100"
+    ]
+  },
+  {
+    "query": "1978 DACIA 1300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1100"
+    ]
+  },
+  {
+    "query": "1979 DACIA 1300",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1100"
+    ]
+  },
+  {
+    "query": "1995 DACIA Nova",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1325 Liberta",
+      "SupeRNova",
+      "Solenza"
+    ]
+  },
+  {
+    "query": "1996 DACIA Nova",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1325 Liberta",
+      "SupeRNova",
+      "Solenza"
+    ]
+  },
+  {
+    "query": "1997 DACIA Nova",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1325 Liberta",
+      "SupeRNova",
+      "Solenza"
+    ]
+  },
+  {
+    "query": "1998 DACIA Nova",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1325 Liberta",
+      "SupeRNova",
+      "Solenza"
+    ]
+  },
+  {
+    "query": "1999 DACIA Nova",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1325 Liberta",
+      "SupeRNova",
+      "Solenza"
+    ]
+  },
+  {
+    "query": "2000 DACIA Nova",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1325 Liberta",
+      "SupeRNova",
+      "Solenza"
+    ]
+  },
+  {
+    "query": "2000 DACIA SupeRNova",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Nova",
+      "Solenza"
+    ]
+  },
+  {
+    "query": "2001 DACIA SupeRNova",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Nova",
+      "Solenza"
+    ]
+  },
+  {
+    "query": "2002 DACIA SupeRNova",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Nova",
+      "Solenza"
+    ]
+  },
+  {
+    "query": "2003 DACIA SupeRNova",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Nova",
+      "Solenza"
+    ]
+  },
+  {
+    "query": "2003 DACIA Solenza",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Nova",
+      "SupeRNova",
+      "Logan"
+    ]
+  },
+  {
+    "query": "2004 DACIA Solenza",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Nova",
+      "SupeRNova",
+      "Logan"
+    ]
+  },
+  {
+    "query": "2005 DACIA Solenza",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Nova",
+      "SupeRNova",
+      "Logan"
+    ]
+  },
+  {
+    "query": "2026 FAW F-2650",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-2250",
+      "F-2650 EV",
+      "F-2655",
+      "F-1724",
+      "JH6"
+    ]
+  },
+  {
+    "query": "2026 FAW F-2250",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-2650",
+      "F-2650 EV",
+      "F-2655",
+      "F-1724",
+      "JH6"
+    ]
+  },
+  {
+    "query": "2026 FAW F-2655",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-2250",
+      "F-2650",
+      "F-2650 EV",
+      "F-1724",
+      "JH6"
+    ]
+  },
+  {
+    "query": "2026 FAW F-2650 EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-2250",
+      "F-2650",
+      "F-2655",
+      "F-1724",
+      "JH6"
+    ]
+  },
+  {
+    "query": "2026 FAW F-1724",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-2250",
+      "F-2650",
+      "F-2650 EV",
+      "F-2655",
+      "JH6"
+    ]
+  },
+  {
+    "query": "2026 FAW F-1726",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-2250",
+      "F-2650",
+      "F-2650 EV",
+      "F-2655",
+      "JH6"
+    ]
+  },
+  {
+    "query": "2026 FAW F-916",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-2250",
+      "F-2650",
+      "F-2650 EV",
+      "F-2655",
+      "JH6"
+    ]
+  },
+  {
+    "query": "2026 FAW F-1117 L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-2250",
+      "F-2650",
+      "F-2650 EV",
+      "F-2655",
+      "JH6"
+    ]
+  },
+  {
+    "query": "2026 FAW F-1419 L",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-2250",
+      "F-2650",
+      "F-2650 EV",
+      "F-2655",
+      "JH6"
+    ]
+  },
+  {
+    "query": "2026 FAW F-513",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-2250",
+      "F-2650",
+      "F-2650 EV",
+      "F-2655",
+      "JH6"
+    ]
+  },
+  {
+    "query": "2026 FAW F-615",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CL",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "F-2250",
+      "F-2650",
+      "F-2650 EV",
+      "F-2655",
+      "JH6"
+    ]
+  },
+  {
+    "query": "1995 VOLKSWAGEN POLO-CLASSIC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "POLO",
+      "POLO COUPE",
+      "POLO SEDAN"
+    ]
+  },
+  {
+    "query": "1996 VOLKSWAGEN POLO-CLASSIC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "POLO",
+      "POLO COUPE",
+      "POLO SEDAN"
+    ]
+  },
+  {
+    "query": "2008 VOLKSWAGEN GOLF VI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "GOLF",
+      "GOLF PLUS",
+      "GOLF 3-DOOR",
+      "GOLF VARIANT"
+    ]
+  },
+  {
+    "query": "2011 MAHINDRA Verito",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Verito Vibe"
+    ]
+  },
+  {
+    "query": "2012 MAHINDRA Verito",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Verito Vibe"
+    ]
+  },
+  {
+    "query": "2013 MAHINDRA Verito",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Verito Vibe"
+    ]
+  },
+  {
+    "query": "2014 MAHINDRA Verito",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Verito Vibe"
+    ]
+  },
+  {
+    "query": "2015 MAHINDRA Verito",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Verito Vibe"
+    ]
+  },
+  {
+    "query": "2016 MAHINDRA Verito",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Verito Vibe"
+    ]
+  },
+  {
+    "query": "2017 MAHINDRA Verito",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Verito Vibe"
+    ]
+  },
+  {
+    "query": "2018 MAHINDRA Verito",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Verito Vibe"
+    ]
+  },
+  {
+    "query": "2013 MAHINDRA Verito Vibe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Verito"
+    ]
+  },
+  {
+    "query": "2014 MAHINDRA Verito Vibe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Verito"
+    ]
+  },
+  {
+    "query": "2015 MAHINDRA Verito Vibe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Verito"
+    ]
+  },
+  {
+    "query": "2016 MAHINDRA Verito Vibe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Verito"
+    ]
+  },
+  {
+    "query": "2025 MAHINDRA BE 6",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XEV 9e",
+      "XUV400"
+    ]
+  },
+  {
+    "query": "2026 MAHINDRA BE 6",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XEV 9e",
+      "XEV 9S"
+    ]
+  },
+  {
+    "query": "2025 MAHINDRA XEV 9e",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BE 6",
+      "XUV700"
+    ]
+  },
+  {
+    "query": "2026 MAHINDRA XEV 9e",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "BE 6",
+      "XEV 9S"
+    ]
+  },
+  {
+    "query": "2026 MAHINDRA XEV 9S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XEV 9e",
+      "BE 6"
+    ]
+  },
+  {
+    "query": "2025 BYD ATTO 1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "ID",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATTO 2",
+      "ATTO 3"
+    ]
+  },
+  {
+    "query": "2008 DODGE Atos",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Attitude"
+    ]
+  },
+  {
+    "query": "2009 DODGE Atos",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Attitude"
+    ]
+  },
+  {
+    "query": "2010 DODGE Atos",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Attitude"
+    ]
+  },
+  {
+    "query": "2025 DONGFENG Huge",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "VIGO",
+      "BOX"
+    ]
+  },
+  {
+    "query": "2026 DONGFENG Huge",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mage",
+      "VIGO"
+    ]
+  },
+  {
+    "query": "2026 DONGFENG Mage",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mage PHEV",
+      "Huge"
+    ]
+  },
+  {
+    "query": "2026 DONGFENG Mage PHEV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Mage",
+      "Huge"
+    ]
+  },
+  {
+    "query": "2026 DONGFENG Shine GS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Shine",
+      "Huge"
+    ]
+  },
+  {
+    "query": "2026 DONGFENG Shine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Shine GS",
+      "BOX"
+    ]
+  },
+  {
+    "query": "2016 BMW 2 Series",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2 Series Active Tourer",
+      "2 Series Gran Tourer"
+    ]
+  },
+  {
+    "query": "2020 BMW 8 Series",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "840i Convertible",
+      "840i Gran Coupe"
+    ]
+  },
+  {
+    "query": "1996 Volkswagen Polo",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "POLO-CLASSIC"
+    ]
+  },
+  {
+    "query": "2026 BYD ATTO 2",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "ATTO 1"
+    ]
   }
 ]
