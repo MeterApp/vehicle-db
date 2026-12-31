@@ -161,6 +161,24 @@ describe("RDW Netherlands importer", () => {
       expect(observeBodyDerivatives(lengthRows, [{ ...hatchback, length: undefined }])[0]!.years).toEqual([{ year: 2017, vehicles: 600, commercialNames: 1 }]);
     });
 
+    it("tells an estate from the hatchback the register files under the same body by its type-approval code", () => {
+      const golf: RdwBodyDerivative = { ...coupe, make: "VOLKSWAGEN", registerMake: "VOLKSWAGEN", commercialNames: ["GOLF"], inrichting: "stationwagen", model: "GOLF VARIANT", minVehicles: 3 };
+      const mk4: RdwBodyDerivative = { ...golf, approval: { variantPrefix: "SE" }, years: { from: 1999, to: 2006 } };
+      const mk5: RdwBodyDerivative = { ...golf, approval: { type: "1KM" }, years: { from: 2007, to: 2009 } };
+      const row = { merk: "VOLKSWAGEN", handelsbenaming: "GOLF", inrichting: "stationwagen" };
+      expect(observeBodyDerivatives([
+        { ...row, year: 2004, approval: { variantPrefix: "SE" }, n: "336" },
+        { ...row, year: 2008, approval: { type: "1KM" }, n: "903" },
+        // Outside the mapping's years, and rows counted without asking for the code: may be the hatchback.
+        { ...row, year: 2007, approval: { variantPrefix: "SE" }, n: "9" },
+        { ...row, year: 2004, n: "369" },
+        { ...row, year: 2008, n: "7376" },
+      ], [mk4, mk5])).toEqual([
+        { make: "VOLKSWAGEN", model: "GOLF VARIANT", inrichting: "stationwagen", approval: { variantPrefix: "SE" }, years: [{ year: 2004, vehicles: 336, commercialNames: 1 }] },
+        { make: "VOLKSWAGEN", model: "GOLF VARIANT", inrichting: "stationwagen", approval: { type: "1KM" }, years: [{ year: 2008, vehicles: 903, commercialNames: 1 }] },
+      ]);
+    });
+
     it("tells a short body from the long one the register files under the same body by its wheelbase", () => {
       const short: RdwBodyDerivative = { ...coupe, make: "JEEP", registerMake: "JEEP", commercialNames: ["WRANGLER"], inrichting: ["MPV", "cabriolet"], wheelbase: { from: 241, to: 247 }, model: "WRANGLER 2-DOOR", years: { from: 2007, to: 2021 }, minVehicles: 3 };
       const wrangler = { year: 2012, merk: "JEEP", handelsbenaming: "JEEP WRANGLER", inrichting: "MPV" };

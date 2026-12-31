@@ -26,7 +26,8 @@ import { writeEuropeanEvidence } from "./source-evidence";
  * reviewed commercial name registered with the reviewed body (inrichting) count
  * towards the derivative for their year of first admission, and a year inside
  * the reviewed years is kept once it reaches minVehicles. `doors` narrows a
- * mapping to cars with that many side doors ("GOLF 3-DOOR"). `van` maps a delivery
+ * mapping to cars with that many side doors ("GOLF 3-DOOR"), `approval` to a
+ * type-approval code that names the body ("GOLF VARIANT"). `van` maps a delivery
  * van (Bedrijfsauto) by its seats and size instead: "TRAFIC CREW VAN" has a second
  * row, "TRAFIC VAN L2" the long body. The observed years and
  * counts are written to data/evidence/rdw-nl-body-derivatives-observed.json.
@@ -110,6 +111,8 @@ export interface RdwBodyDerivative {
   length?: Range;
   /** Wheelbase in cm (wielbasis), for a short body the register files under the same inrichting as the long one (Wrangler two-door and Unlimited). */
   wheelbase?: Range;
+  /** Type-approval code of the body, where the register files other bodies of the name under the same inrichting (Golf Variant and hatchback). */
+  approval?: RdwApproval;
   /** Set for a delivery van: which commercial names, seats and body sizes are this van. */
   van?: RdwVanBody;
   /** Catalog model name, e.g. "M3 COUPE". */
@@ -124,6 +127,12 @@ export interface RdwBodyDerivative {
 interface Range {
   from: number;
   to: number;
+}
+
+/** The maker's type-approval code: the whole `type` ("1KM"), or the start of the `variant` ("SE" in SEBCBX01). */
+export interface RdwApproval {
+  type?: string;
+  variantPrefix?: string;
 }
 
 /**
@@ -152,6 +161,8 @@ export interface RdwBodyRow {
   length?: Range;
   /** Set when the rows were counted for one range of wheelbases only. */
   wheelbase?: Range;
+  /** Set when the rows were counted for one type-approval code only. */
+  approval?: RdwApproval;
   year: number;
   merk: string | null;
   handelsbenaming: string | null;
@@ -168,6 +179,7 @@ export interface RdwDerivativeObservation {
   doors?: number;
   length?: Range;
   wheelbase?: Range;
+  approval?: RdwApproval;
   van?: RdwVanBody;
   years: { year: number; vehicles: number; commercialNames: number }[];
 }
@@ -189,6 +201,8 @@ const within = (value: number | undefined, range: Range | undefined): boolean =>
   range === undefined || (value !== undefined && value >= range.from && value <= range.to);
 
 const rangeKey = (range: Range | undefined): string => (range ? `${range.from}-${range.to}` : "");
+
+const approvalKey = (approval: RdwApproval | undefined): string => (approval ? `${approval.type ?? ""}/${approval.variantPrefix ?? ""}` : "");
 
 /** Whether a row of delivery vans is the reviewed van body. */
 function isVanBody(van: RdwVanBody, row: NonNullable<RdwBodyRow["van"]>): boolean {
@@ -237,13 +251,13 @@ async function fetchVanRows(derivatives: RdwBodyDerivative[]): Promise<RdwBodyRo
 /** Fetches passenger-car counts per commercial name and year for each reviewed make and body, and the van counts. */
 export async function fetchBodyRows(derivatives: RdwBodyDerivative[]): Promise<RdwBodyRow[]> {
   const rows: RdwBodyRow[] = await fetchVanRows(derivatives);
-  const groups = new Map<string, { registerMake: string; inrichting: string; doors?: number; length?: Range; wheelbase?: Range }>();
+  const groups = new Map<string, { registerMake: string; inrichting: string; doors?: number; length?: Range; wheelbase?: Range; approval?: RdwApproval }>();
   for (const derivative of derivatives) {
     if (derivative.van) continue;
-    const { registerMake, doors, length, wheelbase } = derivative;
-    for (const inrichting of bodiesOf(derivative)) groups.set([registerMake, inrichting, doors ?? "", rangeKey(length), rangeKey(wheelbase)].join("\u0000"), { registerMake, inrichting, doors, length, wheelbase });
+    const { registerMake, doors, length, wheelbase, approval } = derivative;
+    for (const inrichting of bodiesOf(derivative)) groups.set([registerMake, inrichting, doors ?? "", rangeKey(length), rangeKey(wheelbase), approvalKey(approval)].join("\u0000"), { registerMake, inrichting, doors, length, wheelbase, approval });
   }
-  for (const { registerMake, inrichting, doors, length, wheelbase } of groups.values()) {
+  for (const { registerMake, inrichting, doors, length, wheelbase, approval } of groups.values()) {
     for (let offset = 0; ; offset += PAGE_SIZE) {
       const url = new URL(RESOURCE_URL);
       url.searchParams.set("$select", "handelsbenaming,date_extract_y(datum_eerste_toelating_dt) as y,count(*) as n");
@@ -252,7 +266,9 @@ export async function fetchBodyRows(derivatives: RdwBodyDerivative[]): Promise<R
         `merk = ${soqlString(registerMake)} AND voertuigsoort = ${soqlString(PASSENGER_CAR)} AND inrichting = ${soqlString(inrichting)}` +
           (doors === undefined ? "" : ` AND aantal_deuren = ${soqlString(String(doors))}`) +
           (length === undefined ? "" : ` AND lengte between ${length.from} and ${length.to}`) +
-          (wheelbase === undefined ? "" : ` AND wielbasis between ${wheelbase.from} and ${wheelbase.to}`),
+          (wheelbase === undefined ? "" : ` AND wielbasis between ${wheelbase.from} and ${wheelbase.to}`) +
+          (approval?.type === undefined ? "" : ` AND type = ${soqlString(approval.type)}`) +
+          (approval?.variantPrefix === undefined ? "" : ` AND starts_with(variant, ${soqlString(approval.variantPrefix)})`),
       );
       url.searchParams.set("$group", "handelsbenaming,y");
       url.searchParams.set("$order", "y,handelsbenaming");
@@ -260,7 +276,7 @@ export async function fetchBodyRows(derivatives: RdwBodyDerivative[]): Promise<R
       url.searchParams.set("$offset", String(offset));
       const page = (await fetchJson(url)) as { handelsbenaming?: string; y?: string; n: string }[];
       for (const row of page) {
-        rows.push({ year: Number(row.y), merk: registerMake, handelsbenaming: row.handelsbenaming ?? null, inrichting, n: row.n, ...(doors === undefined ? {} : { doors }), ...(length === undefined ? {} : { length }), ...(wheelbase === undefined ? {} : { wheelbase }) });
+        rows.push({ year: Number(row.y), merk: registerMake, handelsbenaming: row.handelsbenaming ?? null, inrichting, n: row.n, ...(doors === undefined ? {} : { doors }), ...(length === undefined ? {} : { length }), ...(wheelbase === undefined ? {} : { wheelbase }), ...(approval === undefined ? {} : { approval }) });
       }
       if (page.length < PAGE_SIZE) break;
     }
@@ -289,7 +305,7 @@ export function observeBodyDerivatives(
     for (const row of rows) {
       const year = Number(row.year);
       if (!Number.isInteger(year) || year < derivative.years.from || year > derivative.years.to) continue;
-      if (!bodies.has((row.inrichting ?? "").toLowerCase()) || row.doors !== derivative.doors || rangeKey(row.length) !== rangeKey(derivative.length) || rangeKey(row.wheelbase) !== rangeKey(derivative.wheelbase)) continue;
+      if (!bodies.has((row.inrichting ?? "").toLowerCase()) || row.doors !== derivative.doors || rangeKey(row.length) !== rangeKey(derivative.length) || rangeKey(row.wheelbase) !== rangeKey(derivative.wheelbase) || approvalKey(row.approval) !== approvalKey(derivative.approval)) continue;
       if (van ? !row.van || !isVanBody(van, row.van) : row.van) continue;
       const make = normalizeMakeName(row.merk);
       if (make !== derivative.make) continue;
@@ -307,8 +323,8 @@ export function observeBodyDerivatives(
       .filter(([, observed]) => observed.vehicles >= derivative.minVehicles)
       .sort(([left], [right]) => left - right)
       .map(([year, observed]) => ({ year, vehicles: observed.vehicles, commercialNames: observed.names.size }));
-    const { make, model, inrichting, doors, length, wheelbase } = derivative;
-    return { make, model, inrichting, ...(doors === undefined ? {} : { doors }), ...(length === undefined ? {} : { length }), ...(wheelbase === undefined ? {} : { wheelbase }), ...(van ? { van } : {}), years };
+    const { make, model, inrichting, doors, length, wheelbase, approval } = derivative;
+    return { make, model, inrichting, ...(doors === undefined ? {} : { doors }), ...(length === undefined ? {} : { length }), ...(wheelbase === undefined ? {} : { wheelbase }), ...(approval === undefined ? {} : { approval }), ...(van ? { van } : {}), years };
   });
 }
 

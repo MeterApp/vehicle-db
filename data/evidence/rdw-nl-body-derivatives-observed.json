@@ -2726,6 +2726,127 @@
     },
     {
       "make": "VOLKSWAGEN",
+      "model": "GOLF VARIANT",
+      "inrichting": "stationwagen",
+      "approval": {
+        "variantPrefix": "SE"
+      },
+      "years": [
+        {
+          "year": 1999,
+          "vehicles": 121,
+          "commercialNames": 1
+        },
+        {
+          "year": 2000,
+          "vehicles": 278,
+          "commercialNames": 1
+        },
+        {
+          "year": 2001,
+          "vehicles": 338,
+          "commercialNames": 1
+        },
+        {
+          "year": 2002,
+          "vehicles": 409,
+          "commercialNames": 1
+        },
+        {
+          "year": 2003,
+          "vehicles": 348,
+          "commercialNames": 1
+        },
+        {
+          "year": 2004,
+          "vehicles": 336,
+          "commercialNames": 1
+        },
+        {
+          "year": 2005,
+          "vehicles": 193,
+          "commercialNames": 1
+        },
+        {
+          "year": 2006,
+          "vehicles": 32,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "model": "GOLF VARIANT",
+      "inrichting": "stationwagen",
+      "approval": {
+        "type": "1KM"
+      },
+      "years": [
+        {
+          "year": 2007,
+          "vehicles": 308,
+          "commercialNames": 1
+        },
+        {
+          "year": 2008,
+          "vehicles": 903,
+          "commercialNames": 1
+        },
+        {
+          "year": 2009,
+          "vehicles": 1422,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "model": "GOLF VARIANT",
+      "inrichting": "stationwagen",
+      "length": {
+        "from": 450,
+        "to": 470
+      },
+      "years": [
+        {
+          "year": 2016,
+          "vehicles": 2402,
+          "commercialNames": 1
+        },
+        {
+          "year": 2017,
+          "vehicles": 2288,
+          "commercialNames": 1
+        },
+        {
+          "year": 2018,
+          "vehicles": 2063,
+          "commercialNames": 1
+        },
+        {
+          "year": 2019,
+          "vehicles": 1945,
+          "commercialNames": 1
+        },
+        {
+          "year": 2020,
+          "vehicles": 1047,
+          "commercialNames": 1
+        },
+        {
+          "year": 2021,
+          "vehicles": 1396,
+          "commercialNames": 1
+        },
+        {
+          "year": 2022,
+          "vehicles": 1175,
+          "commercialNames": 1
+        }
+      ]
+    },
+    {
+      "make": "VOLKSWAGEN",
       "model": "POLO 3-DOOR",
       "inrichting": "hatchback",
       "doors": 2,
