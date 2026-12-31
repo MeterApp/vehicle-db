@@ -1999,3 +1999,32 @@ test("Vitara and Sportage doors, TSX and IS wagons, Pony hatchbacks and GM passe
   expect(years("KIA", "Sportage 4-Door")).toEqual(run(1995, 2002));
   expect(years("KIA", "Sportage 2-Door")).toEqual(run(1998, 2002));
 });
+
+test("1980s Isuzus, Forest River motorhomes and the Alfa 1750 and 2000 keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  // The first series ended with 2008; the next Superleggera is the LP 570-4.
+  expect(years("LAMBORGHINI", "Gallardo Superleggera")).toEqual([2007, 2008, 2010, 2011]);
+  expect(years("ISUZU", "I-Mark")).toEqual(run(1981, 1989));
+  // The coupe was the rear-drive I-Mark; the hatchback came with the front-drive one.
+  expect(years("ISUZU", "I-Mark Coupe")).toEqual(run(1981, 1983));
+  expect(years("ISUZU", "I-Mark Hatchback")).toEqual(run(1985, 1989));
+  expect(years("ISUZU", "Impulse")).toEqual(run(1983, 1992));
+  expect(years("ISUZU", "Pickup")).toEqual(run(1982, 1995));
+  expect(years("ISUZU", "Pickup Space Cab")).toEqual(run(1986, 1989));
+  expect(years("ISUZU", "Trooper II")).toEqual(run(1984, 1991));
+  expect(years("CAN-AM", "Commander")).toEqual(run(2011, 2027));
+  expect(years("FOREST RIVER", "Forester")).toEqual(run(2010, 2027));
+  expect(years("FOREST RIVER", "Sunseeker")).toEqual(run(2010, 2027));
+  expect(years("FOREST RIVER", "Georgetown").filter(year => year >= 2005)).toEqual(run(2005, 2025));
+  expect(years("ALFA ROMEO", "2000 Berlina")).toEqual(run(1971, 1976));
+  expect(years("ALFA ROMEO", "1750 Berlina")).toEqual(run(1968, 1972));
+  expect(years("ALFA ROMEO", "2000 GTV")).toEqual(run(1971, 1976));
+  expect(years("ALFA ROMEO", "1750 GTV")).toEqual(run(1968, 1972));
+  expect(years("ALPINA", "Roadster V8")).toEqual([2002, 2003]);
+  expect(years("BMW", "M6 Convertible")).toEqual([...run(2006, 2010), ...run(2012, 2018)]);
+  expect(years("BMW", "4 Series Gran Coupe")).toEqual(run(2014, 2027));
+  expect(years("BMW", "4 Series Coupe")).toEqual(run(2013, 2027));
+});

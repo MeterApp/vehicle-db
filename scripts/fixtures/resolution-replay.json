@@ -64492,5 +64492,638 @@
       "Sportage",
       "Sportage 4-Door"
     ]
+  },
+  {
+    "query": "2007 Lamborghini Gallardo Superleggera",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Gallardo",
+      "Gallardo Spyder"
+    ]
+  },
+  {
+    "query": "2008 Lamborghini Gallardo Superleggera",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Gallardo",
+      "Gallardo Spyder"
+    ]
+  },
+  {
+    "query": "1981 Isuzu I-Mark",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "I-Mark Coupe",
+      "I-Mark Hatchback",
+      "Impulse"
+    ]
+  },
+  {
+    "query": "1985 Isuzu I-Mark",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "I-Mark Coupe",
+      "I-Mark Hatchback",
+      "Impulse"
+    ]
+  },
+  {
+    "query": "1989 Isuzu I-Mark",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "I-Mark Coupe",
+      "I-Mark Hatchback",
+      "Impulse"
+    ]
+  },
+  {
+    "query": "1981 Isuzu I-Mark Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "I-Mark",
+      "I-Mark Hatchback"
+    ]
+  },
+  {
+    "query": "1983 Isuzu I-Mark Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "I-Mark",
+      "I-Mark Hatchback"
+    ]
+  },
+  {
+    "query": "1985 Isuzu I-Mark Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "I-Mark",
+      "I-Mark Coupe"
+    ]
+  },
+  {
+    "query": "1989 Isuzu I-Mark Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "I-Mark",
+      "I-Mark Coupe"
+    ]
+  },
+  {
+    "query": "1983 Isuzu Impulse",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "I-Mark"
+    ]
+  },
+  {
+    "query": "1986 Isuzu Impulse",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "I-Mark"
+    ]
+  },
+  {
+    "query": "1989 Isuzu Impulse",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "I-Mark"
+    ]
+  },
+  {
+    "query": "1982 Isuzu Pickup",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pickup Space Cab",
+      "Trooper"
+    ]
+  },
+  {
+    "query": "1986 Isuzu Pickup",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pickup Space Cab",
+      "Trooper"
+    ]
+  },
+  {
+    "query": "1989 Isuzu Pickup",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pickup Space Cab",
+      "Trooper"
+    ]
+  },
+  {
+    "query": "1986 Isuzu Pickup Space Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pickup"
+    ]
+  },
+  {
+    "query": "1989 Isuzu Pickup Space Cab",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 3
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pickup"
+    ]
+  },
+  {
+    "query": "1984 Isuzu Trooper",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Trooper II",
+      "Pickup"
+    ]
+  },
+  {
+    "query": "1989 Isuzu Trooper",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Trooper II",
+      "Pickup"
+    ]
+  },
+  {
+    "query": "1984 Isuzu Trooper II",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Trooper",
+      "Pickup"
+    ]
+  },
+  {
+    "query": "1989 Isuzu Trooper II",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Trooper",
+      "Pickup"
+    ]
+  },
+  {
+    "query": "2020 Can-Am Commander",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 10002
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick Sport",
+      "Traxter"
+    ]
+  },
+  {
+    "query": "2024 Can-Am Commander",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 10002
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick Sport",
+      "Traxter"
+    ]
+  },
+  {
+    "query": "2027 Can-Am Commander",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 10002
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Maverick",
+      "Maverick Sport",
+      "Traxter"
+    ]
+  },
+  {
+    "query": "2010 Forest River Forester",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunseeker",
+      "Georgetown"
+    ]
+  },
+  {
+    "query": "2022 Forest River Forester",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunseeker",
+      "Georgetown"
+    ]
+  },
+  {
+    "query": "2027 Forest River Forester",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sunseeker",
+      "Georgetown"
+    ]
+  },
+  {
+    "query": "2010 Forest River Sunseeker",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forester",
+      "Georgetown"
+    ]
+  },
+  {
+    "query": "2020 Forest River Sunseeker",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forester",
+      "Georgetown"
+    ]
+  },
+  {
+    "query": "2027 Forest River Sunseeker",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forester",
+      "Georgetown"
+    ]
+  },
+  {
+    "query": "2010 Forest River Georgetown",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forester",
+      "Sunseeker"
+    ]
+  },
+  {
+    "query": "2018 Forest River Georgetown",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forester",
+      "Sunseeker"
+    ]
+  },
+  {
+    "query": "2025 Forest River Georgetown",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forester",
+      "Sunseeker"
+    ]
+  },
+  {
+    "query": "1971 Alfa Romeo 2000 Berlina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2000 GTV",
+      "2000",
+      "1750 Berlina",
+      "Spider"
+    ]
+  },
+  {
+    "query": "1976 Alfa Romeo 2000 Berlina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2000 GTV",
+      "2000",
+      "1750 Berlina",
+      "Spider"
+    ]
+  },
+  {
+    "query": "1968 Alfa Romeo 1750 Berlina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1750 GTV",
+      "2000 Berlina",
+      "Spider"
+    ]
+  },
+  {
+    "query": "1972 Alfa Romeo 1750 Berlina",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1750 GTV",
+      "2000 Berlina",
+      "Spider"
+    ]
+  },
+  {
+    "query": "1971 Alfa Romeo 2000 GTV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2000 Berlina",
+      "Alfetta GTV",
+      "1750 GTV"
+    ]
+  },
+  {
+    "query": "1976 Alfa Romeo 2000 GTV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "2000 Berlina",
+      "Alfetta GTV",
+      "1750 GTV"
+    ]
+  },
+  {
+    "query": "1968 Alfa Romeo 1750 GTV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1750 Berlina",
+      "2000 GTV"
+    ]
+  },
+  {
+    "query": "1972 Alfa Romeo 1750 GTV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1750 Berlina",
+      "2000 GTV"
+    ]
+  },
+  {
+    "query": "2003 Alpina Roadster V8",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Roadster S"
+    ]
+  },
+  {
+    "query": "2006 BMW M6 Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M6",
+      "M6 Coupe",
+      "M6 Gran Coupe"
+    ]
+  },
+  {
+    "query": "2012 BMW M6 Convertible",
+    "cohort": "synthetic",
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "M6",
+      "M6 Coupe",
+      "M6 Gran Coupe"
+    ]
+  },
+  {
+    "query": "2014 BMW 4 Series Gran Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "4 Series",
+      "4 Series Coupe",
+      "4 Series Convertible"
+    ]
+  },
+  {
+    "query": "2021 BMW 4 Series Gran Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "4 Series",
+      "4 Series Coupe",
+      "4 Series Convertible"
+    ]
+  },
+  {
+    "query": "2023 BMW 4 Series Gran Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "4 Series",
+      "4 Series Coupe",
+      "4 Series Convertible"
+    ]
+  },
+  {
+    "query": "2013 BMW 4 Series Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "4 Series",
+      "4 Series Gran Coupe",
+      "4 Series Convertible"
+    ]
+  },
+  {
+    "query": "2021 BMW 4 Series Coupe",
+    "cohort": "synthetic",
+    "expectedStatus": "SCOPE_UNVERIFIED",
+    "forbiddenModelNames": [
+      "4 Series",
+      "4 Series Gran Coupe",
+      "4 Series Convertible"
+    ]
   }
 ]

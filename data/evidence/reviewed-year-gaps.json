@@ -522,6 +522,15 @@
       ],
       "reason": "FuelEconomy.gov's lists of 1995, 1996 and 1997 Isuzu vehicles (archived in 2009) name the Rodeo and no Amigo; the Amigo is on the lists to 1994 and again from 1998.",
       "url": "https://webarchive.library.unt.edu/eot2008/20090822015122mp_/http://www.fueleconomy.gov/feg/bymake/Isuzu1996.shtml"
+    },
+    {
+      "make": "LAMBORGHINI",
+      "model": "Gallardo Superleggera",
+      "years": [
+        2009
+      ],
+      "reason": "California certified the first Superleggera for 2007 and 2008 only; the next one is the LP 570-4 Superleggera, dated from 2010 to 2014.",
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Gallardo"
     }
   ]
 }
