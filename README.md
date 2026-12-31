@@ -349,6 +349,10 @@ In the graph a package is a `specification` identity whose `specification.trim` 
 | Lexus LX 600 F SPORT | LX, LX 600 | 2022 (model year) | US | grille, wheels | Lexus 2022 LX 600 press release |
 | Lexus LX 600 F SPORT | LX, LX 600 | 2026 (catalog year) | VN | grille, wheels | Lexus Vietnam LX 600 F SPORT page |
 
+## Factory wheels and calipers
+
+Which wheels and brake calipers a maker offered on a car is a separate package, [`@meterapp/vehicle-options`](packages/options/README.md), which answers by the same `makeId` and `modelId`. Install it only if you need it.
+
 ## Where a vehicle was on the road (markets)
 
 `@meterapp/vehicle-db/markets` answers, per market (ISO 3166-1 alpha-2), whether a catalog row was on the road there, without name guessing by the caller:
