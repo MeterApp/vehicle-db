@@ -63898,5 +63898,599 @@
       "Ranger Super Cab Chassis",
       "Ranger Super Cab Pick-Up"
     ]
+  },
+  {
+    "query": "1999 Suzuki Vitara 2-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Vitara 4-Door",
+      "Grand Vitara"
+    ]
+  },
+  {
+    "query": "2001 Suzuki Vitara 2-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Vitara 4-Door",
+      "Grand Vitara"
+    ]
+  },
+  {
+    "query": "2003 Suzuki Vitara 2-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Vitara 4-Door",
+      "Grand Vitara"
+    ]
+  },
+  {
+    "query": "1999 Suzuki Vitara 4-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Vitara 2-Door",
+      "Grand Vitara"
+    ]
+  },
+  {
+    "query": "2002 Suzuki Vitara 4-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Vitara 2-Door",
+      "Grand Vitara"
+    ]
+  },
+  {
+    "query": "2004 Suzuki Vitara 4-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Vitara 2-Door",
+      "Grand Vitara"
+    ]
+  },
+  {
+    "query": "2010 Artega GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": []
+  },
+  {
+    "query": "2011 Artega GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": []
+  },
+  {
+    "query": "2012 Artega GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": []
+  },
+  {
+    "query": "1988 Aurora Cars Ltd Aurora",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": []
+  },
+  {
+    "query": "2011 Acura TSX Sport Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TSX"
+    ]
+  },
+  {
+    "query": "2012 Acura TSX Sport Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TSX"
+    ]
+  },
+  {
+    "query": "2013 Acura TSX Sport Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TSX"
+    ]
+  },
+  {
+    "query": "2014 Acura TSX Sport Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "TSX"
+    ]
+  },
+  {
+    "query": "2025 Acura Integra Type S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Integra",
+      "Integra A-Spec"
+    ]
+  },
+  {
+    "query": "2026 Acura Integra Type S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Integra",
+      "Integra A-Spec"
+    ]
+  },
+  {
+    "query": "2027 Acura Integra Type S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Integra",
+      "Integra A-Spec"
+    ]
+  },
+  {
+    "query": "1987 Hyundai Pony 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PONY",
+      "PONY 5-DOOR"
+    ]
+  },
+  {
+    "query": "1989 Hyundai Pony 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PONY",
+      "PONY 5-DOOR"
+    ]
+  },
+  {
+    "query": "1994 Hyundai Pony 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PONY",
+      "PONY 5-DOOR"
+    ]
+  },
+  {
+    "query": "1985 Hyundai Pony 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PONY",
+      "PONY 3-DOOR"
+    ]
+  },
+  {
+    "query": "1989 Hyundai Pony 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PONY",
+      "PONY 3-DOOR"
+    ]
+  },
+  {
+    "query": "1994 Hyundai Pony 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PONY",
+      "PONY 3-DOOR"
+    ]
+  },
+  {
+    "query": "1988 Hyundai Pony 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PONY",
+      "PONY 3-DOOR"
+    ]
+  },
+  {
+    "query": "1996 Chevrolet Express Passenger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Express",
+      "EXPRESS",
+      "City Express"
+    ]
+  },
+  {
+    "query": "2002 Chevrolet Express Passenger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Express",
+      "EXPRESS",
+      "City Express"
+    ]
+  },
+  {
+    "query": "2008 Chevrolet Express Passenger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Express",
+      "EXPRESS",
+      "City Express"
+    ]
+  },
+  {
+    "query": "2014 Chevrolet Express Passenger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Express",
+      "EXPRESS",
+      "City Express"
+    ]
+  },
+  {
+    "query": "2020 Chevrolet Express Passenger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Express",
+      "EXPRESS",
+      "City Express"
+    ]
+  },
+  {
+    "query": "2027 Chevrolet Express Passenger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Express",
+      "EXPRESS",
+      "City Express"
+    ]
+  },
+  {
+    "query": "1996 GMC Savana Passenger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Savana",
+      "SAVANA"
+    ]
+  },
+  {
+    "query": "2002 GMC Savana Passenger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Savana",
+      "SAVANA"
+    ]
+  },
+  {
+    "query": "2008 GMC Savana Passenger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Savana",
+      "SAVANA"
+    ]
+  },
+  {
+    "query": "2014 GMC Savana Passenger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Savana",
+      "SAVANA"
+    ]
+  },
+  {
+    "query": "2020 GMC Savana Passenger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Savana",
+      "SAVANA"
+    ]
+  },
+  {
+    "query": "2027 GMC Savana Passenger",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Savana",
+      "SAVANA"
+    ]
+  },
+  {
+    "query": "2002 Lexus IS 300 SportCross",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "IS 300",
+      "IS300"
+    ]
+  },
+  {
+    "query": "2003 Lexus IS 300 SportCross",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "IS 300",
+      "IS300"
+    ]
+  },
+  {
+    "query": "2004 Lexus IS 300 SportCross",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "IS 300",
+      "IS300"
+    ]
+  },
+  {
+    "query": "2005 Lexus IS 300 SportCross",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "IS 300",
+      "IS300"
+    ]
+  },
+  {
+    "query": "1995 Kia Sportage 4-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sportage",
+      "Sportage 2-Door"
+    ]
+  },
+  {
+    "query": "1998 Kia Sportage 4-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sportage",
+      "Sportage 2-Door"
+    ]
+  },
+  {
+    "query": "2002 Kia Sportage 4-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sportage",
+      "Sportage 2-Door"
+    ]
+  },
+  {
+    "query": "1998 Kia Sportage 2-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sportage",
+      "Sportage 4-Door"
+    ]
+  },
+  {
+    "query": "2000 Kia Sportage 2-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sportage",
+      "Sportage 4-Door"
+    ]
+  },
+  {
+    "query": "2002 Kia Sportage 2-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Sportage",
+      "Sportage 4-Door"
+    ]
   }
 ]

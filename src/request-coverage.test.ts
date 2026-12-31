@@ -1977,3 +1977,25 @@ test("US Mercedes CL, Volvo 240 and Expedition EL, AU Ranger cab chassis and Chi
   for (const body of ["Single Cab Chassis", "Double Cab Chassis", "Super Cab Chassis", "Super Cab Pick-Up"])
     expect(years("FORD", `Ranger ${body}`)).toEqual(run(2015, 2026));
 });
+
+test("Vitara and Sportage doors, TSX and IS wagons, Pony hatchbacks and GM passenger vans keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  // Suzuki cut the two-door after 2003; only the wagon stayed for 2004.
+  expect(years("SUZUKI", "Vitara 2-Door")).toEqual(run(1999, 2003));
+  expect(years("SUZUKI", "Vitara 4-Door")).toEqual(run(1999, 2004));
+  expect(years("ARTEGA", "GT")).toEqual(run(2010, 2012));
+  expect(years("AURORA CARS LTD", "Aurora")).toEqual([1988]);
+  expect(years("ACURA", "TSX Sport Wagon")).toEqual(run(2011, 2014));
+  expect(years("ACURA", "Integra Type S")).toEqual(run(2024, 2027));
+  expect(years("HYUNDAI", "Pony 3-Door")).toEqual(run(1987, 1994));
+  expect(years("HYUNDAI", "Pony 5-Door")).toEqual(run(1985, 1994));
+  expect(years("CHEVROLET", "Express Passenger")).toEqual(run(1996, 2027));
+  expect(years("GMC", "Savana Passenger")).toEqual(run(1996, 2027));
+  // The SportCross joined the sedan a year after it.
+  expect(years("LEXUS", "IS 300 SportCross")).toEqual(run(2002, 2005));
+  expect(years("KIA", "Sportage 4-Door")).toEqual(run(1995, 2002));
+  expect(years("KIA", "Sportage 2-Door")).toEqual(run(1998, 2002));
+});
