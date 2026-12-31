@@ -560,6 +560,25 @@
       ],
       "reason": "The EPA fuel economy file lists only the Arnage for Bentley in 2002; the Continental T is listed to 2001 and again for 2003.",
       "url": "https://web.archive.org/web/20251130234524id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv"
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "CLK 55 AMG Cabriolet",
+      "years": [
+        2003
+      ],
+      "reason": "The EPA's 2003 list has only the CLK55 AMG coupe; the cabriolet is listed for 2002 and again from 2004.",
+      "url": "https://webarchive.library.unt.edu/eot2008/20090822015122mp_/http://www.fueleconomy.gov/feg/bymake/Mercedes-Benz2003.shtml"
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "E 63 AMG Wagon",
+      "years": [
+        2010,
+        2011
+      ],
+      "reason": "The EPA's 2010 and 2011 lists have only the E63 AMG saloon; Mercedes-Benz brought the wagon back for 2012.",
+      "url": "https://webarchive.library.unt.edu/web/20121014012143id_/http://www.fueleconomy.gov/feg/bymake/Mercedes-Benz2011.shtml"
     }
   ]
 }

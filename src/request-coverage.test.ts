@@ -2052,3 +2052,33 @@ test("Jaguar R models, late-1990s Bentleys, 1980s Supras and Mercedes estates, P
   expect(years("BYD", "Song PLUS").slice(0, 3)).toEqual([2020, 2021, 2022]);
   expect(years("MG", "Windsor EV").slice(0, 2)).toEqual([2024, 2025]);
 });
+
+test("Impala SS, the first M6, Arnage LWB and RL, RAV4 EV, Taurus SHO, Datsun GO and U.S. AMG wagons keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("CHEVROLET", "Impala SS")).toEqual([...run(1962, 1969), 1994, 1995, 1996]);
+  expect(years("CHEVROLET", "Impala").filter(year => year < 1990)).toEqual(run(1959, 1985));
+  expect(years("BMW", "M6").filter(year => year <= 1990)).toEqual(run(1987, 1990));
+  expect(years("BMW", "Z4 Coupe")).toEqual(run(2006, 2008));
+  expect(years("BMW", "Z3 Roadster")).toEqual(run(1996, 2002));
+  expect(years("BMW", "325xi Touring")).toEqual(run(2001, 2007));
+  expect(years("BMW", "535i xDrive Touring")).toEqual([2009, 2010]);
+  // The EPA names the long Arnage LWB to 2007 and RL after it.
+  expect(years("BENTLEY", "Arnage LWB")).toEqual(run(2003, 2007));
+  expect(years("BENTLEY", "Arnage RL")).toEqual([2008, 2009]);
+  expect(years("TOYOTA", "RAV4 EV")).toEqual([...run(1997, 2003), ...run(2012, 2014)]);
+  expect(years("FORD", "Taurus SHO")).toEqual([...run(1989, 1999), ...run(2010, 2019)]);
+  expect(years("FORD", "Mustang Mach-E GT Performance")).toEqual(run(2021, 2023));
+  expect(years("DATSUN", "GO")).toEqual(run(2014, 2021));
+  expect(years("DATSUN", "GO Plus")).toEqual(run(2014, 2021));
+  // No U.S. wagon of the first W212 E 63 AMG.
+  expect(years("MERCEDES-BENZ", "E 63 AMG Wagon")).toEqual([...run(2007, 2009), ...run(2012, 2016)]);
+  expect(years("MERCEDES-BENZ", "AMG E 63 S Wagon")).toEqual(run(2018, 2023));
+  expect(years("MERCEDES-BENZ", "CLK 55 AMG Cabriolet")).toEqual([2002, 2004, 2005, 2006]);
+  expect(years("MERCEDES-BENZ", "C-Class Coupe").filter(year => year < 2012)).toEqual(run(2002, 2005));
+  // The M cars of the Z4 are the catalog's M Coupe and M Roadster: no second row.
+  expect(years("BMW", "Z4 M Coupe")).toEqual([]);
+  expect(years("BMW", "M Coupe")).toEqual(expect.arrayContaining([2006, 2007, 2008]));
+});
