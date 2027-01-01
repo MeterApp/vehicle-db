@@ -73639,5 +73639,2745 @@
     "forbiddenModelNames": [
       "ATTO 1"
     ]
+  },
+  {
+    "query": "1976 MERCEDES-BENZ 200 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "200 TD",
+      "200 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1977 MERCEDES-BENZ 200 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "200 TD",
+      "200 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1978 MERCEDES-BENZ 200 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "200 TD",
+      "200 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1979 MERCEDES-BENZ 200 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "200 TD",
+      "200 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ 200 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "200 TD",
+      "200 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1981 MERCEDES-BENZ 200 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "200 TD",
+      "200 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1982 MERCEDES-BENZ 200 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "200 TD",
+      "200 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1983 MERCEDES-BENZ 200 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "200 TD",
+      "200 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1984 MERCEDES-BENZ 200 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "200 TD",
+      "200 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1985 MERCEDES-BENZ 200 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "200 TD",
+      "200 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1976 MERCEDES-BENZ 220 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "220 TD",
+      "220 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1977 MERCEDES-BENZ 220 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "220 TD",
+      "220 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1978 MERCEDES-BENZ 220 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "220 TD",
+      "220 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1979 MERCEDES-BENZ 220 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "220 TD",
+      "220 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ 230 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 CE",
+      "230 TE"
+    ]
+  },
+  {
+    "query": "1981 MERCEDES-BENZ 230 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 CE",
+      "230 TE"
+    ]
+  },
+  {
+    "query": "1982 MERCEDES-BENZ 230 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 CE",
+      "230 TE"
+    ]
+  },
+  {
+    "query": "1983 MERCEDES-BENZ 230 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 CE",
+      "230 TE"
+    ]
+  },
+  {
+    "query": "1984 MERCEDES-BENZ 230 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 CE",
+      "230 TE"
+    ]
+  },
+  {
+    "query": "1985 MERCEDES-BENZ 230 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 CE",
+      "230 TE"
+    ]
+  },
+  {
+    "query": "1976 MERCEDES-BENZ 240 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240 TD",
+      "240 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1977 MERCEDES-BENZ 240 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240 TD",
+      "240 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1978 MERCEDES-BENZ 240 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240 TD",
+      "240 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1979 MERCEDES-BENZ 240 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240 TD",
+      "240 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ 240 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240 TD",
+      "240 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1981 MERCEDES-BENZ 240 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240 TD",
+      "240 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1982 MERCEDES-BENZ 240 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240 TD",
+      "240 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1983 MERCEDES-BENZ 240 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240 TD",
+      "240 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1984 MERCEDES-BENZ 240 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240 TD",
+      "240 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1985 MERCEDES-BENZ 240 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240 TD",
+      "240 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1975 MERCEDES-BENZ 280 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 CE",
+      "280 TE"
+    ]
+  },
+  {
+    "query": "1976 MERCEDES-BENZ 280 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 CE",
+      "280 TE"
+    ]
+  },
+  {
+    "query": "1977 MERCEDES-BENZ 280 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 CE",
+      "280 TE"
+    ]
+  },
+  {
+    "query": "1978 MERCEDES-BENZ 280 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 CE",
+      "280 TE"
+    ]
+  },
+  {
+    "query": "1979 MERCEDES-BENZ 280 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 CE",
+      "280 TE"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ 280 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 CE",
+      "280 TE"
+    ]
+  },
+  {
+    "query": "1981 MERCEDES-BENZ 280 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 CE",
+      "280 TE"
+    ]
+  },
+  {
+    "query": "1982 MERCEDES-BENZ 280 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 CE",
+      "280 TE"
+    ]
+  },
+  {
+    "query": "1983 MERCEDES-BENZ 280 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 CE",
+      "280 TE"
+    ]
+  },
+  {
+    "query": "1984 MERCEDES-BENZ 280 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 CE",
+      "280 TE"
+    ]
+  },
+  {
+    "query": "1985 MERCEDES-BENZ 280 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 CE",
+      "280 TE"
+    ]
+  },
+  {
+    "query": "1976 MERCEDES-BENZ 300 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 TD",
+      "300 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1977 MERCEDES-BENZ 300 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 TD",
+      "300 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1978 MERCEDES-BENZ 300 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 TD",
+      "300 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1979 MERCEDES-BENZ 300 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 TD",
+      "300 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ 300 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 TD",
+      "300 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1981 MERCEDES-BENZ 300 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 TD",
+      "300 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1982 MERCEDES-BENZ 300 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 TD",
+      "300 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1983 MERCEDES-BENZ 300 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 TD",
+      "300 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1984 MERCEDES-BENZ 300 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 TD",
+      "300 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1985 MERCEDES-BENZ 300 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 TD",
+      "300 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1977 MERCEDES-BENZ 240 D Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240 D"
+    ]
+  },
+  {
+    "query": "1978 MERCEDES-BENZ 240 D Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240 D"
+    ]
+  },
+  {
+    "query": "1979 MERCEDES-BENZ 240 D Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240 D"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ 240 D Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240 D"
+    ]
+  },
+  {
+    "query": "1981 MERCEDES-BENZ 240 D Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240 D"
+    ]
+  },
+  {
+    "query": "1982 MERCEDES-BENZ 240 D Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240 D"
+    ]
+  },
+  {
+    "query": "1983 MERCEDES-BENZ 240 D Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240 D"
+    ]
+  },
+  {
+    "query": "1984 MERCEDES-BENZ 240 D Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240 D"
+    ]
+  },
+  {
+    "query": "1985 MERCEDES-BENZ 240 D Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "240 D"
+    ]
+  },
+  {
+    "query": "1977 MERCEDES-BENZ 250 Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "250"
+    ]
+  },
+  {
+    "query": "1978 MERCEDES-BENZ 250 Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "250"
+    ]
+  },
+  {
+    "query": "1979 MERCEDES-BENZ 250 Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "250"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ 250 Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "250"
+    ]
+  },
+  {
+    "query": "1981 MERCEDES-BENZ 250 Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "250"
+    ]
+  },
+  {
+    "query": "1982 MERCEDES-BENZ 250 Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "250"
+    ]
+  },
+  {
+    "query": "1983 MERCEDES-BENZ 250 Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "250"
+    ]
+  },
+  {
+    "query": "1984 MERCEDES-BENZ 250 Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "250"
+    ]
+  },
+  {
+    "query": "1985 MERCEDES-BENZ 250 Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "250"
+    ]
+  },
+  {
+    "query": "1977 MERCEDES-BENZ 300 D Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D"
+    ]
+  },
+  {
+    "query": "1978 MERCEDES-BENZ 300 D Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D"
+    ]
+  },
+  {
+    "query": "1979 MERCEDES-BENZ 300 D Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ 300 D Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D"
+    ]
+  },
+  {
+    "query": "1981 MERCEDES-BENZ 300 D Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D"
+    ]
+  },
+  {
+    "query": "1982 MERCEDES-BENZ 300 D Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D"
+    ]
+  },
+  {
+    "query": "1983 MERCEDES-BENZ 300 D Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D"
+    ]
+  },
+  {
+    "query": "1984 MERCEDES-BENZ 300 D Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D"
+    ]
+  },
+  {
+    "query": "1985 MERCEDES-BENZ 300 D Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 D"
+    ]
+  },
+  {
+    "query": "1977 MERCEDES-BENZ 230 C",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230"
+    ]
+  },
+  {
+    "query": "1978 MERCEDES-BENZ 230 C",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230"
+    ]
+  },
+  {
+    "query": "1979 MERCEDES-BENZ 230 C",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ 230 C",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ 230 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 TE"
+    ]
+  },
+  {
+    "query": "1981 MERCEDES-BENZ 230 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 TE"
+    ]
+  },
+  {
+    "query": "1982 MERCEDES-BENZ 230 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 TE"
+    ]
+  },
+  {
+    "query": "1983 MERCEDES-BENZ 230 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 TE"
+    ]
+  },
+  {
+    "query": "1984 MERCEDES-BENZ 230 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 TE"
+    ]
+  },
+  {
+    "query": "1985 MERCEDES-BENZ 230 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 TE"
+    ]
+  },
+  {
+    "query": "1977 MERCEDES-BENZ 280 C",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280"
+    ]
+  },
+  {
+    "query": "1978 MERCEDES-BENZ 280 C",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280"
+    ]
+  },
+  {
+    "query": "1979 MERCEDES-BENZ 280 C",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ 280 C",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280"
+    ]
+  },
+  {
+    "query": "1977 MERCEDES-BENZ 280 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 E",
+      "280 TE"
+    ]
+  },
+  {
+    "query": "1978 MERCEDES-BENZ 280 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 E",
+      "280 TE"
+    ]
+  },
+  {
+    "query": "1979 MERCEDES-BENZ 280 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 E",
+      "280 TE"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ 280 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 E",
+      "280 TE"
+    ]
+  },
+  {
+    "query": "1981 MERCEDES-BENZ 280 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 E",
+      "280 TE"
+    ]
+  },
+  {
+    "query": "1982 MERCEDES-BENZ 280 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 E",
+      "280 TE"
+    ]
+  },
+  {
+    "query": "1983 MERCEDES-BENZ 280 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 E",
+      "280 TE"
+    ]
+  },
+  {
+    "query": "1984 MERCEDES-BENZ 280 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 E",
+      "280 TE"
+    ]
+  },
+  {
+    "query": "1985 MERCEDES-BENZ 280 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 E",
+      "280 TE"
+    ]
+  },
+  {
+    "query": "1987 MERCEDES-BENZ 230 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 TE"
+    ]
+  },
+  {
+    "query": "1988 MERCEDES-BENZ 230 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 TE"
+    ]
+  },
+  {
+    "query": "1989 MERCEDES-BENZ 230 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 E",
+      "230 TE"
+    ]
+  },
+  {
+    "query": "1987 MERCEDES-BENZ 300 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 E",
+      "300 TE"
+    ]
+  },
+  {
+    "query": "1988 MERCEDES-BENZ 300 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 E",
+      "300 TE"
+    ]
+  },
+  {
+    "query": "1989 MERCEDES-BENZ 300 CE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 E",
+      "300 TE"
+    ]
+  },
+  {
+    "query": "2009 MERCEDES-BENZ E-Class Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "E-Class Cabriolet"
+    ]
+  },
+  {
+    "query": "2010 MERCEDES-BENZ E-Class Cabriolet",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "E-Class Coupe"
+    ]
+  },
+  {
+    "query": "1995 MERCEDES-BENZ S 600 Pullman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S 600"
+    ]
+  },
+  {
+    "query": "1996 MERCEDES-BENZ S 600 Pullman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S 600"
+    ]
+  },
+  {
+    "query": "1997 MERCEDES-BENZ S 600 Pullman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S 600"
+    ]
+  },
+  {
+    "query": "1998 MERCEDES-BENZ S 600 Pullman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S 600"
+    ]
+  },
+  {
+    "query": "1999 MERCEDES-BENZ S 600 Pullman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S 600"
+    ]
+  },
+  {
+    "query": "2000 MERCEDES-BENZ S 600 Pullman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S 600"
+    ]
+  },
+  {
+    "query": "1997 MERCEDES-BENZ S 500 Pullman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S 500"
+    ]
+  },
+  {
+    "query": "1998 MERCEDES-BENZ S 500 Pullman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S 500"
+    ]
+  },
+  {
+    "query": "1999 MERCEDES-BENZ S 500 Pullman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S 500"
+    ]
+  },
+  {
+    "query": "2000 MERCEDES-BENZ S 500 Pullman",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S 500"
+    ]
+  },
+  {
+    "query": "1986 MERCEDES-BENZ 200 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "200 TD",
+      "200 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1987 MERCEDES-BENZ 200 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "200 TD",
+      "200 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1988 MERCEDES-BENZ 200 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "200 TD",
+      "200 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1989 MERCEDES-BENZ 200 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "200 TD",
+      "200 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1986 MERCEDES-BENZ 230 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 CE",
+      "230 TE"
+    ]
+  },
+  {
+    "query": "1987 MERCEDES-BENZ 230 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 CE",
+      "230 TE"
+    ]
+  },
+  {
+    "query": "1988 MERCEDES-BENZ 230 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 CE",
+      "230 TE"
+    ]
+  },
+  {
+    "query": "1989 MERCEDES-BENZ 230 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "230 CE",
+      "230 TE"
+    ]
+  },
+  {
+    "query": "1986 MERCEDES-BENZ 300 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 TD",
+      "300 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1987 MERCEDES-BENZ 300 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 TD",
+      "300 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1988 MERCEDES-BENZ 300 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 TD",
+      "300 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1989 MERCEDES-BENZ 300 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 TD",
+      "300 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1985 MERCEDES-BENZ 250 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "250 TD",
+      "250 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1986 MERCEDES-BENZ 250 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "250 TD",
+      "250 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1987 MERCEDES-BENZ 250 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "250 TD",
+      "250 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1988 MERCEDES-BENZ 250 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "250 TD",
+      "250 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1989 MERCEDES-BENZ 250 D",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "250 TD",
+      "250 D Long Wheelbase"
+    ]
+  },
+  {
+    "query": "1985 MERCEDES-BENZ 300 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 CE",
+      "300 TE"
+    ]
+  },
+  {
+    "query": "1986 MERCEDES-BENZ 300 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 CE",
+      "300 TE"
+    ]
+  },
+  {
+    "query": "1987 MERCEDES-BENZ 300 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 CE",
+      "300 TE"
+    ]
+  },
+  {
+    "query": "1988 MERCEDES-BENZ 300 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 CE",
+      "300 TE"
+    ]
+  },
+  {
+    "query": "1989 MERCEDES-BENZ 300 E",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 CE",
+      "300 TE"
+    ]
+  },
+  {
+    "query": "1994 CITROEN EVASION",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SYNERGIE"
+    ]
+  },
+  {
+    "query": "1995 CITROEN EVASION",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SYNERGIE"
+    ]
+  },
+  {
+    "query": "1996 CITROEN EVASION",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SYNERGIE"
+    ]
+  },
+  {
+    "query": "2002 CITROEN EVASION",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SYNERGIE"
+    ]
+  },
+  {
+    "query": "1988 CITROEN AX 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX",
+      "AX 3-Door"
+    ]
+  },
+  {
+    "query": "1989 CITROEN AX 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX",
+      "AX 3-Door"
+    ]
+  },
+  {
+    "query": "1990 CITROEN AX 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX",
+      "AX 3-Door"
+    ]
+  },
+  {
+    "query": "1991 CITROEN AX 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX",
+      "AX 3-Door"
+    ]
+  },
+  {
+    "query": "1992 CITROEN AX 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX",
+      "AX 3-Door"
+    ]
+  },
+  {
+    "query": "1993 CITROEN AX 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX",
+      "AX 3-Door"
+    ]
+  },
+  {
+    "query": "1994 CITROEN AX 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX",
+      "AX 3-Door"
+    ]
+  },
+  {
+    "query": "1995 CITROEN AX 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX",
+      "AX 3-Door"
+    ]
+  },
+  {
+    "query": "1996 CITROEN AX 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX",
+      "AX 3-Door"
+    ]
+  },
+  {
+    "query": "1986 CITROEN AX 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX",
+      "AX 5-Door"
+    ]
+  },
+  {
+    "query": "1987 CITROEN AX 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX",
+      "AX 5-Door"
+    ]
+  },
+  {
+    "query": "1988 CITROEN AX 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX",
+      "AX 5-Door"
+    ]
+  },
+  {
+    "query": "1989 CITROEN AX 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX",
+      "AX 5-Door"
+    ]
+  },
+  {
+    "query": "1990 CITROEN AX 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX",
+      "AX 5-Door"
+    ]
+  },
+  {
+    "query": "1991 CITROEN AX 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX",
+      "AX 5-Door"
+    ]
+  },
+  {
+    "query": "1992 CITROEN AX 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX",
+      "AX 5-Door"
+    ]
+  },
+  {
+    "query": "1993 CITROEN AX 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX",
+      "AX 5-Door"
+    ]
+  },
+  {
+    "query": "1994 CITROEN AX 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX",
+      "AX 5-Door"
+    ]
+  },
+  {
+    "query": "1995 CITROEN AX 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX",
+      "AX 5-Door"
+    ]
+  },
+  {
+    "query": "1996 CITROEN AX 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX",
+      "AX 5-Door"
+    ]
+  },
+  {
+    "query": "1986 CITROEN AX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX 3-Door",
+      "AX 5-Door"
+    ]
+  },
+  {
+    "query": "1987 CITROEN AX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX 3-Door",
+      "AX 5-Door"
+    ]
+  },
+  {
+    "query": "1988 CITROEN AX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX 3-Door",
+      "AX 5-Door"
+    ]
+  },
+  {
+    "query": "1989 CITROEN AX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "AX 3-Door",
+      "AX 5-Door"
+    ]
+  },
+  {
+    "query": "2007 PEUGEOT 207 SW",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "207",
+      "207 CC"
+    ]
+  },
+  {
+    "query": "2013 PEUGEOT 207 SW",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "207",
+      "207 CC"
+    ]
+  },
+  {
+    "query": "2002 PEUGEOT 307 SW",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "307",
+      "307 CC"
+    ]
+  },
+  {
+    "query": "2006 PEUGEOT 307 SW",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "307",
+      "307 CC"
+    ]
+  },
+  {
+    "query": "1996 FERRARI 550 Maranello",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "550",
+      "575M Maranello"
+    ]
+  },
+  {
+    "query": "2005 FERRARI FXX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FXX-K",
+      "ENZO"
+    ]
+  },
+  {
+    "query": "2009 FERRARI 599XX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "599",
+      "599 GTO"
+    ]
+  },
+  {
+    "query": "2015 FERRARI FXX-K",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FXX",
+      "LAFERRARI"
+    ]
+  },
+  {
+    "query": "2016 FERRARI FXX-K",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FXX",
+      "LAFERRARI"
+    ]
+  },
+  {
+    "query": "2017 FERRARI FXX-K",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IT",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "FXX",
+      "LAFERRARI"
+    ]
+  },
+  {
+    "query": "1967 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1968 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1969 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1970 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1971 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1972 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1973 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1974 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1977 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1978 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1979 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1980 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1981 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1982 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1983 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1984 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1985 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1986 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1987 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1991 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1992 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1993 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1994 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1995 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1996 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1997 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1998 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "1999 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "2000 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "2001 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "2002 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "2014 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
+  },
+  {
+    "query": "2015 CHEVROLET Camaro Z28",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Camaro",
+      "Camaro SS",
+      "Camaro Convertible"
+    ]
   }
 ]

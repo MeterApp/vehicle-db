@@ -588,6 +588,36 @@
       ],
       "reason": "Sold in 2013: the catalog already carries that year's car as '308CC', the spelling of the EEA CO2 monitoring data and the Australian Green Vehicle Guide, so a '308 CC' row would list one car twice.",
       "url": "https://www.greenvehicleguide.gov.au/"
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "Camaro Z28",
+      "years": [
+        1975,
+        1976
+      ],
+      "reason": "Chevrolet dropped the Z28 option for 1975 and brought the Z28 back as its own model in the spring of 1977.",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(second_generation)"
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "Camaro Z28",
+      "years": [
+        1988,
+        1989,
+        1990
+      ],
+      "reason": "The 1988 line dropped the Z28 and kept the IROC-Z in its place; the Z28 returned for 1991.",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(third_generation)"
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "230 CE",
+      "years": [
+        1986
+      ],
+      "reason": "Series production of the 123 series coupes ended in August 1985 and the 124 series coupe was introduced in March 1987.",
+      "url": "https://web.archive.org/web/2023id_/https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/123-series-coups-1977---1985.xhtml?oid=4589"
     }
   ]
 }
