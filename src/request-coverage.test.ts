@@ -2362,3 +2362,23 @@ test("2.296.0 carries the Korean Equus and its limousine, the first Palisades, t
   expect(years("SSANGYONG", "Kyron")[0]).toBe(2005);
   expect(years("FIAT", "500e")).toEqual([...run(2013, 2019), ...run(2021, 2027)]);
 });
+
+test("2.297.0 carries the Cobalt SS by body, the Geo Spectrum, the Honda That's, the Cayenne S Transsyberia, the Double 12 Spyder, the SX4 S-Cross run and the Peugeot 205 of the 1980s", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase(), type: r.vehicleTypeId })));
+  const years = (make: string, model: string, type = 2) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("CHEVROLET", "Cobalt SS Coupe")).toEqual(run(2005, 2010));
+  // Renamed Sport for 2008, when the turbocharged SS was a coupe only.
+  expect(years("CHEVROLET", "Cobalt SS Sedan")).toEqual([2006, 2007, 2009]);
+  expect(years("GEO", "Spectrum")).toEqual([1989]);
+  expect(years("HONDA", "That's")).toEqual(run(2002, 2007));
+  expect(years("PORSCHE", "Cayenne S Transsyberia", 7)).toEqual([2010]);
+  expect(years("SPYKER", "C8 Double 12 Spyder")).toEqual([2007]);
+  expect(years("SUZUKI", "SX4 S-Cross")).toEqual(run(2013, 2025));
+  expect(years("FERRARI", "599 GTB Fiorano")).toEqual(run(2006, 2011));
+  expect(years("PEUGEOT", "205").slice(0, 7)).toEqual(run(1983, 1989));
+  expect(years("PEUGEOT", "205 GTI")).toEqual(run(1984, 1995));
+  expect(years("PEUGEOT", "205 CTI Cabriolet")).toEqual(run(1986, 1994));
+  expect(years("PEUGEOT", "205 Rallye")).toEqual(run(1988, 1990));
+});

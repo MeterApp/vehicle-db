@@ -645,6 +645,15 @@
       ],
       "reason": "Two cars share the name: the American 500e, which ended with 2019, and the electric 500 sold in Europe, of which the UK registration table counts none before 2021.",
       "url": "https://assets.publishing.service.gov.uk/media/6aad4b1ef1f8d2a39605fa1b/df_VEH0160_UK.csv"
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "Cobalt SS Sedan",
+      "years": [
+        2008
+      ],
+      "reason": "The 2.4-litre SS was renamed Sport for 2008 and the turbocharged SS of 2008 was a coupe only; the sedan returned for 2009.",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Cobalt_SS"
     }
   ]
 }

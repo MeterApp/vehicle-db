@@ -87112,5 +87112,748 @@
       "280 SLC",
       "SL"
     ]
+  },
+  {
+    "query": "2005 Chevrolet Cobalt SS Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2,
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobalt Coupe",
+      "Cobalt SS Sedan",
+      "Cobalt"
+    ]
+  },
+  {
+    "query": "2006 Chevrolet Cobalt SS Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2,
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobalt Coupe",
+      "Cobalt SS Sedan",
+      "Cobalt"
+    ]
+  },
+  {
+    "query": "2007 Chevrolet Cobalt SS Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2,
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobalt Coupe",
+      "Cobalt SS Sedan",
+      "Cobalt"
+    ]
+  },
+  {
+    "query": "2008 Chevrolet Cobalt SS Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2,
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobalt Coupe",
+      "Cobalt SS Sedan",
+      "Cobalt"
+    ]
+  },
+  {
+    "query": "2009 Chevrolet Cobalt SS Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2,
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobalt Coupe",
+      "Cobalt SS Sedan",
+      "Cobalt"
+    ]
+  },
+  {
+    "query": "2010 Chevrolet Cobalt SS Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2,
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobalt Coupe",
+      "Cobalt SS Sedan",
+      "Cobalt"
+    ]
+  },
+  {
+    "query": "2006 Chevrolet Cobalt SS Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2,
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobalt Sedan",
+      "Cobalt SS Coupe",
+      "Cobalt"
+    ]
+  },
+  {
+    "query": "2007 Chevrolet Cobalt SS Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2,
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobalt Sedan",
+      "Cobalt SS Coupe",
+      "Cobalt"
+    ]
+  },
+  {
+    "query": "2009 Chevrolet Cobalt SS Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2,
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobalt Sedan",
+      "Cobalt SS Coupe",
+      "Cobalt"
+    ]
+  },
+  {
+    "query": "1989 Geo Spectrum",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2,
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Metro",
+      "Prizm"
+    ]
+  },
+  {
+    "query": "2002 Honda That's",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Life",
+      "Zest"
+    ]
+  },
+  {
+    "query": "2003 Honda That's",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Life",
+      "Zest"
+    ]
+  },
+  {
+    "query": "2004 Honda That's",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Life",
+      "Zest"
+    ]
+  },
+  {
+    "query": "2005 Honda That's",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Life",
+      "Zest"
+    ]
+  },
+  {
+    "query": "2006 Honda That's",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Life",
+      "Zest"
+    ]
+  },
+  {
+    "query": "2007 Honda That's",
+    "cohort": "synthetic",
+    "options": {
+      "market": "JP",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Life",
+      "Zest"
+    ]
+  },
+  {
+    "query": "2010 Porsche Cayenne S Transsyberia",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7,
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne S",
+      "Cayenne",
+      "Cayenne GTS"
+    ]
+  },
+  {
+    "query": "2007 Spyker C8 Double 12 Spyder",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2,
+      "yearBasis": "model-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8 Double 12 S",
+      "C8 Spyder",
+      "C8"
+    ]
+  },
+  {
+    "query": "2013 Suzuki SX4 S-CROSS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SX4",
+      "SX4 Sedan"
+    ]
+  },
+  {
+    "query": "2014 Suzuki SX4 S-CROSS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SX4",
+      "SX4 Sedan"
+    ]
+  },
+  {
+    "query": "2015 Suzuki SX4 S-CROSS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SX4",
+      "SX4 Sedan"
+    ]
+  },
+  {
+    "query": "2016 Suzuki SX4 S-CROSS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SX4",
+      "SX4 Sedan"
+    ]
+  },
+  {
+    "query": "2018 Suzuki SX4 S-CROSS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SX4",
+      "SX4 Sedan"
+    ]
+  },
+  {
+    "query": "2019 Suzuki SX4 S-CROSS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SX4",
+      "SX4 Sedan"
+    ]
+  },
+  {
+    "query": "2020 Suzuki SX4 S-CROSS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SX4",
+      "SX4 Sedan"
+    ]
+  },
+  {
+    "query": "2021 Suzuki SX4 S-CROSS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SX4",
+      "SX4 Sedan"
+    ]
+  },
+  {
+    "query": "2023 Suzuki SX4 S-CROSS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SX4",
+      "SX4 Sedan"
+    ]
+  },
+  {
+    "query": "2006 Ferrari 599 GTB Fiorano",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "599 GTO",
+      "599 SA",
+      "599XX"
+    ]
+  },
+  {
+    "query": "1983 Peugeot 205",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205 GTI",
+      "205 CTI CABRIOLET",
+      "205 RALLYE"
+    ]
+  },
+  {
+    "query": "1984 Peugeot 205",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205 GTI",
+      "205 CTI CABRIOLET",
+      "205 RALLYE"
+    ]
+  },
+  {
+    "query": "1985 Peugeot 205",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205 GTI",
+      "205 CTI CABRIOLET",
+      "205 RALLYE"
+    ]
+  },
+  {
+    "query": "1986 Peugeot 205",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205 GTI",
+      "205 CTI CABRIOLET",
+      "205 RALLYE"
+    ]
+  },
+  {
+    "query": "1987 Peugeot 205",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205 GTI",
+      "205 CTI CABRIOLET",
+      "205 RALLYE"
+    ]
+  },
+  {
+    "query": "1988 Peugeot 205",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205 GTI",
+      "205 CTI CABRIOLET",
+      "205 RALLYE"
+    ]
+  },
+  {
+    "query": "1989 Peugeot 205",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205 GTI",
+      "205 CTI CABRIOLET",
+      "205 RALLYE"
+    ]
+  },
+  {
+    "query": "1984 Peugeot 205 GTI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205",
+      "205 CTI CABRIOLET"
+    ]
+  },
+  {
+    "query": "1985 Peugeot 205 GTI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205",
+      "205 CTI CABRIOLET"
+    ]
+  },
+  {
+    "query": "1986 Peugeot 205 GTI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205",
+      "205 CTI CABRIOLET"
+    ]
+  },
+  {
+    "query": "1987 Peugeot 205 GTI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205",
+      "205 CTI CABRIOLET"
+    ]
+  },
+  {
+    "query": "1988 Peugeot 205 GTI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205",
+      "205 CTI CABRIOLET"
+    ]
+  },
+  {
+    "query": "1989 Peugeot 205 GTI",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205",
+      "205 CTI CABRIOLET"
+    ]
+  },
+  {
+    "query": "1986 Peugeot 205 CTI CABRIOLET",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205 GTI",
+      "205"
+    ]
+  },
+  {
+    "query": "1987 Peugeot 205 CTI CABRIOLET",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205 GTI",
+      "205"
+    ]
+  },
+  {
+    "query": "1988 Peugeot 205 CTI CABRIOLET",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205 GTI",
+      "205"
+    ]
+  },
+  {
+    "query": "1989 Peugeot 205 CTI CABRIOLET",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205 GTI",
+      "205"
+    ]
+  },
+  {
+    "query": "1988 Peugeot 205 RALLYE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205",
+      "205 GTI"
+    ]
+  },
+  {
+    "query": "1989 Peugeot 205 RALLYE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "205",
+      "205 GTI"
+    ]
+  },
+  {
+    "query": "2007 Chevrolet Cobalt Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobalt SS Coupe"
+    ]
+  },
+  {
+    "query": "2007 Chevrolet Cobalt Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cobalt SS Sedan"
+    ]
+  },
+  {
+    "query": "2007 Spyker C8 Double 12 S",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8 Double 12 Spyder"
+    ]
+  },
+  {
+    "query": "2007 Spyker C8 Spyder",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8 Double 12 Spyder"
+    ]
+  },
+  {
+    "query": "2010 Porsche Cayenne",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Cayenne S Transsyberia"
+    ]
+  },
+  {
+    "query": "2015 Suzuki SX4",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SX4 S-CROSS"
+    ]
   }
 ]
