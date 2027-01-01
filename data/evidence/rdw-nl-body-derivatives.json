@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
-  "dataset": "RDW Gekentekende voertuigen: passenger cars (voertuigsoort Personenauto) and delivery vans (Bedrijfsauto) and delivery vans (Bedrijfsauto) and delivery vans (Bedrijfsauto) licensed in the Netherlands by make (merk), commercial name (handelsbenaming), body (inrichting) and date of first admission (datum eerste toelating)",
+  "dataset": "RDW Gekentekende voertuigen: passenger cars (voertuigsoort Personenauto) and delivery vans (Bedrijfsauto) licensed in the Netherlands by make (merk), commercial name (handelsbenaming), body (inrichting) and date of first admission (datum eerste toelating)",
   "license": "Public Domain",
   "reviewedAt": "2026-12-30",
   "yearBasis": "registration-year",

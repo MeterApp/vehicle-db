@@ -6,6 +6,29 @@ import { getAvailableYears, getModels } from "./index";
 import graph from "./identity-data";
 import { evaluateVisualCompatibility } from "./identity";
 
+type CachedCatalogRow = { year: number; make: string; model: string; type: number; name: string };
+let _cachedRows: CachedCatalogRow[] | undefined;
+let _carriedKeys: Set<string> | undefined;
+function allCatalogRows(): CachedCatalogRow[] {
+  if (!_cachedRows) {
+    _cachedRows = [];
+    for (const year of getAvailableYears()) {
+      for (const r of getModels({ year })) {
+        const make = r.makeName.toUpperCase();
+        const model = r.modelName.toUpperCase();
+        _cachedRows.push({ year, make, model, type: r.vehicleTypeId, name: `${make} ${model}` });
+      }
+    }
+  }
+  return _cachedRows;
+}
+function carriedCatalogKeys(): Set<string> {
+  if (!_carriedKeys) {
+    _carriedKeys = new Set(allCatalogRows().map(r => `${r.year} ${r.name}`));
+  }
+  return _carriedKeys;
+}
+
 const india = { market: "IN", yearBasis: "catalog-year" as const };
 test("reviewed brand names keep catalog IDs and require their market in the resolver", () => {
   const canonical = resolveVehicle("2025 Hero Splendor Plus", india);
@@ -912,7 +935,7 @@ test("Dodge's 1980s range keeps to the years EPA names, each body under its own 
 });
 
 test("1980s US Fords and Subarus, China's Hondas and Japan's Nissans keep to their dated years, each body under its own name", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase(), type: r.vehicleTypeId })))
+  const rows = allCatalogRows()
     .filter(r => ["FORD", "SUBARU", "HONDA", "NISSAN"].includes(r.make));
   const years = (make: string, model: string, type?: number) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && (type === undefined || r.type === type)).map(r => r.year))].sort((a, b) => a - b);
@@ -950,7 +973,7 @@ test("1980s US Fords and Subarus, China's Hondas and Japan's Nissans keep to the
 });
 
 test("1980s US Pontiacs, Audis, Jaguars and Nissans, Cadillac coaches, Mitsuoka and the Gulf X-Terra keep to their dated years, each body under its own name", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+  const rows = allCatalogRows()
     .filter(r => ["VOLKSWAGEN", "PONTIAC", "AUDI", "CADILLAC", "JAGUAR", "NISSAN", "MITSUOKA"].includes(r.make));
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
@@ -988,7 +1011,7 @@ test("1980s US Pontiacs, Audis, Jaguars and Nissans, Cadillac coaches, Mitsuoka 
 });
 
 test("China's Sylphy and Sylphy Classic, BYD e1 to e3, ROX, Mexico's Urvan, India's Rumion, AC's Cobra GT and Can-Am's Mavericks keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+  const rows = allCatalogRows()
     .filter(r => ["NISSAN", "TOYOTA", "AC", "BYD", "ROX", "CAN-AM"].includes(r.make));
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
@@ -1010,7 +1033,7 @@ test("China's Sylphy and Sylphy Classic, BYD e1 to e3, ROX, Mexico's Urvan, Indi
 });
 
 test("1980s US Pontiacs and the Chevrolet Sprint, US Alpinas, Mitsuoka sedans, Brazil's CG 160 Cargo, Haval H6GT and Hongqi HS5 keep to their dated years, each body under its own name", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+  const rows = allCatalogRows()
     .filter(r => ["PONTIAC", "CHEVROLET", "BMW", "MITSUOKA", "HONDA", "HAVAL", "HONGQI", "GREAT WALL"].includes(r.make));
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
@@ -1042,7 +1065,7 @@ test("1980s US Pontiacs and the Chevrolet Sprint, US Alpinas, Mitsuoka sedans, B
 });
 
 test("Ram cabs, Japan's Honda and Toyota kei cars and vans, the US Yukon XL and Sierra 2500, the Golf R, Aixam Coupe and Beijing Mofang keep to their dated years, each body under its own name", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, type: r.vehicleTypeId, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+  const rows = allCatalogRows()
     .filter(r => ["RAM", "HONDA", "TOYOTA", "GMC", "VOLKSWAGEN", "AIXAM", "BAIC"].includes(r.make));
   const years = (make: string, model: string, type: number) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
@@ -1070,7 +1093,7 @@ test("Ram cabs, Japan's Honda and Toyota kei cars and vans, the US Yukon XL and 
 });
 
 test("Dutch BMW bodies, the late F-Type, Newmar's Dutch Star, 1980s Mitsubishis, Nissan's high-roof van, the E36 Alpinas and Chevrolet's medium-duty trucks keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, type: r.vehicleTypeId, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+  const rows = allCatalogRows()
     .filter(r => ["BMW", "JAGUAR", "NEWMAR", "MITSUBISHI", "NISSAN", "RAM", "CHEVROLET"].includes(r.make));
   const years = (make: string, model: string, type: number) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
@@ -1098,7 +1121,7 @@ test("Dutch BMW bodies, the late F-Type, Newmar's Dutch Star, 1980s Mitsubishis,
 });
 
 test("Renault's US Alliance family, the UK Focus Estate and i30 Fastback, Yamaha's sport and adventure bikes, Tiffin's Phaeton, MCI coaches and Chatenet's quadricycles keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, type: r.vehicleTypeId, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+  const rows = allCatalogRows()
     .filter(r => ["RENAULT", "FORD", "HYUNDAI", "YAMAHA", "TIFFIN", "MOTOR COACH INDUSTRIES", "CHATENET"].includes(r.make));
   const years = (make: string, model: string, type: number) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
@@ -1129,7 +1152,7 @@ test("Renault's US Alliance family, the UK Focus Estate and i30 Fastback, Yamaha
 });
 
 test("Volkswagen's Chinese Santana and ID. cars, the Kylaq, Indian's Chiefs, Sterling, Vector, late Hombres and NQR/NRR, the Forte GT and New Zealand's Holdens keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, type: r.vehicleTypeId, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+  const rows = allCatalogRows()
     .filter(r => ["VOLKSWAGEN", "SKODA", "INDIAN", "STERLING MOTOR CAR", "VECTOR AEROMOTIVE CORPORATION", "ISUZU", "KIA", "HOLDEN"].includes(r.make));
   const years = (make: string, model: string, type: number) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
@@ -1159,7 +1182,7 @@ test("Volkswagen's Chinese Santana and ID. cars, the Kylaq, Indian's Chiefs, Ste
 });
 
 test("Suzuki's US soft-tops and hardtop, the Chinese TANK 300, Indonesia's Livina, Volkswagen's Cross models, Fendt's Vario tractors, Korea's first Mohave and Turkey's first Symbol keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, type: r.vehicleTypeId, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+  const rows = allCatalogRows()
     .filter(r => ["SUZUKI", "GWM", "NISSAN", "VOLKSWAGEN", "FENDT", "KIA", "RENAULT"].includes(r.make));
   const years = (make: string, model: string, type: number) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
@@ -1192,7 +1215,7 @@ test("Suzuki's US soft-tops and hardtop, the Chinese TANK 300, Indonesia's Livin
 });
 
 test("Romania's AROs, the Navigator L, Buick's wagons and GNX, Subaru's 3 Door and Impreza bodies, Alfa Romeo's Alfettas and Crosswagon, Mitsuoka's Ryoga and Rock Star, and Suzuki's Every and Landy keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+  const rows = allCatalogRows()
     .filter(r => ["ARO", "LINCOLN", "BUICK", "SUBARU", "BMW", "ALFA ROMEO", "MITSUOKA", "SUZUKI"].includes(r.make));
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
@@ -1224,7 +1247,7 @@ test("Romania's AROs, the Navigator L, Buick's wagons and GNX, Subaru's 3 Door a
 });
 
 test("Volkswagen's Chinese line-up, Ski-Doo's snowmobiles, Chile's Evoltis, Daihatsu's Wake and Sonica and Alfa Romeo's 1970s and 1980s cars keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+  const rows = allCatalogRows()
     .filter(r => ["VOLKSWAGEN", "SKI-DOO", "SUBARU", "DAIHATSU", "ALFA ROMEO"].includes(r.make));
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
@@ -1269,7 +1292,7 @@ test("Bugatti's Bolide and La Voiture Noire and BMW's 2002 Turbo are their own m
 });
 
 test("BMW's first 6 Series and Z1, Honda's Vamos, Buick's GS and the long Kangoo and G 500 keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+  const rows = allCatalogRows()
     .filter(r => ["BMW", "HONDA", "BUICK", "RENAULT", "GENESIS", "MERCEDES-BENZ"].includes(r.make));
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
@@ -1344,7 +1367,7 @@ test("three-door hatchbacks counted by the Dutch register are rows of their own,
   const threeDoors = observed.derivatives.filter(row => row.doors === 2);
   expect(threeDoors.length).toBe(45);
   expect(threeDoors.reduce((sum, row) => sum + row.years.length, 0)).toBe(446);
-  const carried = new Set(getAvailableYears().flatMap(year => getModels({ year }).map(m => `${year} ${m.makeName} ${m.modelName}`.toUpperCase())));
+  const carried = carriedCatalogKeys();
   for (const { make, model: name, years } of threeDoors) {
     const plain = name.replace(/ (3-DOOR|COUPE|SC)$/, "");
     for (const { year } of years) for (const row of [name, plain]) expect(carried.has(`${year} ${make} ${row}`), `${year} ${make} ${row}`).toBe(true);
@@ -1366,7 +1389,7 @@ test("vans counted by the Dutch register are rows of their own by body and lengt
   const vans = observed.derivatives.filter(row => row.van);
   expect(vans.length).toBe(43);
   expect(vans.reduce((sum, row) => sum + row.years.length, 0)).toBe(685);
-  const carried = new Set(getAvailableYears().flatMap(year => getModels({ year }).map(m => `${year} ${m.makeName} ${m.modelName}`.toUpperCase())));
+  const carried = carriedCatalogKeys();
   for (const { make, model: name, years } of vans) {
     const plain = name.replace(/ (CREW VAN|MAXI VAN|VAN|CARGO|MIXTO)( L2| MAXI| XL| LONG| COMPACT)?$/, "");
     for (const { year } of years) for (const row of [name, plain]) {
@@ -1390,7 +1413,7 @@ test("vans counted by the Dutch register are rows of their own by body and lengt
 });
 
 test("Chevrolet's classics, full-size Blazers and heaviest Low Cab Forwards, Audi's 4000, Saturn's L-Series, the Caterham Classic and Supersport and the Africa Twin keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+  const rows = allCatalogRows()
     .filter(r => ["CHEVROLET", "AUDI", "SATURN", "CONSULIER GTP", "CATERHAM", "HONDA"].includes(r.make));
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
@@ -1452,7 +1475,7 @@ test("pickup cabs dated by NHTSA's safety ratings and the makers' own pages are 
 });
 
 test("Daewoo's Korean range, Cadillac's 1980s sedans, the Wagon R and Solio families, the Nexon and Safari Storme, Nissan's older imports and the Starlet keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, name: `${r.makeName} ${r.modelName}`.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (name: string) => [...new Set(rows.filter(r => r.name === name.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
   for (const [name, from, to] of [
@@ -1479,7 +1502,7 @@ test("hatchbacks, estates and open bodies counted by the Dutch register are rows
   const bodies = observed.derivatives.filter(row => names.includes(row.model));
   expect(bodies.length).toBe(names.length);
   expect(bodies.reduce((sum, row) => sum + row.years.length, 0)).toBe(268);
-  const carried = new Set(getAvailableYears().flatMap(year => getModels({ year }).map(m => `${year} ${m.makeName} ${m.modelName}`.toUpperCase())));
+  const carried = carriedCatalogKeys();
   for (const { make, model: name, years } of bodies) for (const { year } of years) expect(carried.has(`${year} ${make} ${name}`), `${year} ${make} ${name}`).toBe(true);
   // Every row's first and last year is searched in scripts/fixtures/resolution-replay.json.
   const model = (query: string) => searchVehicles(query, { fuzzy: false }).find(r => r.kind === "model")?.modelName.toUpperCase();
@@ -1492,7 +1515,7 @@ test("hatchbacks, estates and open bodies counted by the Dutch register are rows
 });
 
 test("Federal Coach's 1995 coaches, the Low Cab Forward HD and XD, the 1958 Chevrolets and the Astra estate keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })))
+  const rows = allCatalogRows()
     .filter(r => ["FEDERAL COACH", "CHEVROLET", "OPEL"].includes(r.make));
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
@@ -1517,7 +1540,7 @@ test("the short, raised and long bodies the Dutch register tells apart by doors,
   const bodies = observed.derivatives.filter(row => names.includes(row.model));
   expect(bodies.length).toBe(names.length);
   expect(bodies.reduce((sum, row) => sum + row.years.length, 0)).toBe(91);
-  const carried = new Set(getAvailableYears().flatMap(year => getModels({ year }).map(m => `${year} ${m.makeName} ${m.modelName}`.toUpperCase())));
+  const carried = carriedCatalogKeys();
   for (const { make, model: name, years } of bodies) for (const { year } of years) expect(carried.has(`${year} ${make} ${name}`), `${year} ${make} ${name}`).toBe(true);
   // Every row's first and last year is searched in scripts/fixtures/resolution-replay.json.
   const model = (query: string) => searchVehicles(query, { fuzzy: false }).find(r => r.kind === "model")?.modelName.toUpperCase();
@@ -1527,7 +1550,7 @@ test("the short, raised and long bodies the Dutch register tells apart by doors,
 });
 
 test("the Mustang GT, Pinto, Police Interceptor Sedan, S-Presso, Omega, Levin and Trueno keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -1554,7 +1577,7 @@ test("the Mustang GT, Pinto, Police Interceptor Sedan, S-Presso, Omega, Levin an
 });
 
 test("the UK three-door Corsa and Astra H, the Astra GTC and the Changan CS15 keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -1568,7 +1591,7 @@ test("the UK three-door Corsa and Astra H, the Astra GTC and the Changan CS15 ke
 });
 
 test("the Vauxhall estates keep to the years of Vauxhall's price guides", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (model: string) => [...new Set(rows.filter(r => r.make === "VAUXHALL" && r.model === model).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
   expect(years("ASTRA ESTATE")).toEqual(run(2007, 2010));
@@ -1580,7 +1603,7 @@ test("the Vauxhall estates keep to the years of Vauxhall's price guides", () => 
 });
 
 test("the plain Mustang runs from 1979 and the Chinese e2 to 2026, each beside its own namesakes", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -1592,7 +1615,7 @@ test("the plain Mustang runs from 1979 and the Chinese e2 to 2026, each beside i
 });
 
 test("Australian cab chassis rows keep to their cab, and the 2.265.0 widenings to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase(), type: r.vehicleTypeId })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -1628,7 +1651,7 @@ test("Australian cab chassis rows keep to their cab, and the 2.265.0 widenings t
 });
 
 test("open 911s, BMW bodies and the 300C keep to their dated years, each beside its parent", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase(), type: r.vehicleTypeId })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -1660,7 +1683,7 @@ test("open 911s, BMW bodies and the 300C keep to their dated years, each beside 
 });
 
 test("A5 and S5 bodies, early Range Rovers, 80s, 90s and 504s keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -1686,7 +1709,7 @@ test("A5 and S5 bodies, early Range Rovers, 80s, 90s and 504s keep to their date
 });
 
 test("Avante, Santa Fe XL, Rio Sedan, LeBaron bodies and SVR Jaguars keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -1704,7 +1727,7 @@ test("Avante, Santa Fe XL, Rio Sedan, LeBaron bodies and SVR Jaguars keep to the
 });
 
 test("Esprit, XJ, Galant, 505, Mono and their bodies keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -1729,7 +1752,7 @@ test("Esprit, XJ, Galant, 505, Mono and their bodies keep to their dated years",
 });
 
 test("1980s Chryslers, early Saabs, Holden Commodores and Barinas, Mach 1, Zodiac, Seal and Monza keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -1762,7 +1785,7 @@ test("1980s Chryslers, early Saabs, Holden Commodores and Barinas, Mach 1, Zodia
 });
 
 test("C-Class coupes, Chairmans, first Alcyone, 300C Touring, Ka Sedan and Excel keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -1781,7 +1804,7 @@ test("C-Class coupes, Chairmans, first Alcyone, 300C Touring, Ka Sedan and Excel
 });
 
 test("US body rows of the 2000s, the Kubvan and the LLV keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -1807,7 +1830,7 @@ test("US body rows of the 2000s, the Kubvan and the LLV keep to their dated year
 });
 
 test("long-wheelbase, five-door and first-generation rows keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -1831,7 +1854,7 @@ test("long-wheelbase, five-door and first-generation rows keep to their dated ye
 });
 
 test("the Vauxhall vans keep their bodies to the years of the UK register and Vauxhall's price guides", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (model: string) => [...new Set(rows.filter(r => r.make === "VAUXHALL" && r.model === model).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
   expect(years("VIVARO VAN")).toEqual(run(2001, 2026));
@@ -1858,7 +1881,7 @@ test("the Volvo 760 estate is its own row beside the saloon", () => {
 });
 
 test("US, Rolls-Royce and Maybach body rows keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -1882,7 +1905,7 @@ test("US, Rolls-Royce and Maybach body rows keep to their dated years", () => {
 });
 
 test("Ram, Saleen, TVR, Isuzu and CrossGolf rows keep to their dated years, coupe and open car apart", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -1904,7 +1927,7 @@ test("Ram, Saleen, TVR, Isuzu and CrossGolf rows keep to their dated years, coup
 });
 
 test("estates run through every year the Dutch register dates, and stop where the body left sale", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -1924,7 +1947,7 @@ test("estates run through every year the Dutch register dates, and stop where th
 });
 
 test("1980s Plymouths, US and Canadian Volkswagens, Blazer doors and Classic trucks keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -1956,7 +1979,7 @@ test("1980s Plymouths, US and Canadian Volkswagens, Blazer doors and Classic tru
 });
 
 test("US Mercedes CL, Volvo 240 and Expedition EL, AU Ranger cab chassis and Chinese CS35 Plus keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -1979,7 +2002,7 @@ test("US Mercedes CL, Volvo 240 and Expedition EL, AU Ranger cab chassis and Chi
 });
 
 test("Vitara and Sportage doors, TSX and IS wagons, Pony hatchbacks and GM passenger vans keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -2001,7 +2024,7 @@ test("Vitara and Sportage doors, TSX and IS wagons, Pony hatchbacks and GM passe
 });
 
 test("1980s Isuzus, Forest River motorhomes and the Alfa 1750 and 2000 keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -2030,7 +2053,7 @@ test("1980s Isuzus, Forest River motorhomes and the Alfa 1750 and 2000 keep to t
 });
 
 test("Jaguar R models, late-1990s Bentleys, 1980s Supras and Mercedes estates, Persona and Envision Plus keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -2054,7 +2077,7 @@ test("Jaguar R models, late-1990s Bentleys, 1980s Supras and Mercedes estates, P
 });
 
 test("Impala SS, the first M6, Arnage LWB and RL, RAV4 EV, Taurus SHO, Datsun GO and U.S. AMG wagons keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -2084,7 +2107,7 @@ test("Impala SS, the first M6, Arnage LWB and RL, RAV4 EV, Taurus SHO, Datsun GO
 });
 
 test("Cayenne Coupes, SX4 Sedan, XFR, DS 5LS, W124 and W202 AMGs and 1970s-1980s Maseratis keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -2116,7 +2139,7 @@ test("Cayenne Coupes, SX4 Sedan, XFR, DS 5LS, W124 and W202 AMGs and 1970s-1980s
 });
 
 test("Peugeot coupe cabriolets, Taycan estates, classic Lotus, Mazda pickups, Frontier Pro, Marussia and Mounty keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -2147,7 +2170,7 @@ test("Peugeot coupe cabriolets, Taycan estates, classic Lotus, Mazda pickups, Fr
 });
 
 test("BMW 8 Series and 2 Series bodies, Dacias before the Logan, FAW Chile, Verito, Mahindra electrics, Dodge Atos and Dongfeng Italy keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -2181,7 +2204,7 @@ test("BMW 8 Series and 2 Series bodies, Dacias before the Logan, FAW Chile, Veri
 });
 
 test("Mercedes-Benz 123 and 124 series, Pullmans, Citroen AX and Evasion, Peugeot estates, Ferrari XX cars and the Camaro Z28 keep to their dated years", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -2230,7 +2253,7 @@ test("the plain Nissan Kicks runs through 2027 beside the Kicks AWD", () => {
 });
 
 test("2.292.0 carries the G6 and Aileron bodies, the Canadian G3 Wave, the Mexican Chevy and two EPA makers", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase(), type: r.vehicleTypeId })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string, type = 2) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -2252,7 +2275,7 @@ test("2.292.0 carries the G6 and Aileron bodies, the Canadian G3 Wave, the Mexic
 });
 
 test("2.293.0 carries the first Pajero and Lancer bodies, the Dacia 1310 family, the 116 and 126 series and the Chevrolet Vitaras of Colombia", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase(), type: r.vehicleTypeId })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string, type = 2) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -2285,7 +2308,7 @@ test("2.293.0 carries the first Pajero and Lancer bodies, the Dacia 1310 family,
 });
 
 test("2.294.0 carries the fortwo BRABUS, the Chinese Viaggio and Ottimo, the European Escort bodies, the Mexican Pointer and Derby and the Indian Innova and Tata EV runs", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase(), type: r.vehicleTypeId })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string, type = 2) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -2312,7 +2335,7 @@ test("2.294.0 carries the fortwo BRABUS, the Chinese Viaggio and Ottimo, the Eur
 });
 
 test("2.295.0 carries the US lines EPA dates for 2027 under badge names only", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase(), type: r.vehicleTypeId })));
+  const rows = allCatalogRows();
   const has = (make: string, model: string, year: number, type: number) => rows.some(r => r.make === make && r.model === model.toUpperCase() && r.year === year && r.type === type);
   for (const model of ["5 Series", "7 Series"]) expect(has("BMW", model, 2027, 2), model).toBe(true);
   for (const model of ["GLE", "GLC", "GLS"]) expect(has("MERCEDES-BENZ", model, 2027, 7), model).toBe(true);
@@ -2337,7 +2360,7 @@ test("the modern Defender 130 resolves in every US model year EPA lists and nowh
 });
 
 test("2.296.0 carries the Korean Equus and its limousine, the first Palisades, the Slingshot, the Dutch Bluebird and Patrol bodies, the 107 series SL and SLC and the Regal GS", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase(), type: r.vehicleTypeId })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string, type = 2) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -2364,7 +2387,7 @@ test("2.296.0 carries the Korean Equus and its limousine, the first Palisades, t
 });
 
 test("2.297.0 carries the Cobalt SS by body, the Geo Spectrum, the Honda That's, the Cayenne S Transsyberia, the Double 12 Spyder, the SX4 S-Cross run and the Peugeot 205 of the 1980s", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase(), type: r.vehicleTypeId })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string, type = 2) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
@@ -2384,7 +2407,7 @@ test("2.297.0 carries the Cobalt SS by body, the Geo Spectrum, the Honda That's,
 });
 
 test("2.298.0 carries the PT Cruiser Convertible, the Ram SRT-10 by cab, the 360 Modena, 360 and F430 Spiders, the 1980s Voyagers, the Sierra EV run and the first 718 Spyder, R8 Spyder and Solutos", () => {
-  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase(), type: r.vehicleTypeId })));
+  const rows = allCatalogRows();
   const years = (make: string, model: string, type = 2) =>
     [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
   const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);

@@ -35,8 +35,8 @@ function changes<T>(before: readonly T[], after: readonly T[], key: (record: T) 
   return { added: only(b, a), removed: only(a, b) };
 }
 
-/** An opaque id from the consumer's request board: no spaces, no addresses, no names. */
-const REQUEST_REF = /^[ \t]*(?:\*[ \t]+)?Request-Ref:[ \t]*(\S.*?)[ \t]*$/gim;
+/** An opaque id from the consumer's request or miss board: no spaces, no addresses, no names. */
+const REQUEST_REF = /^[ \t]*(?:\*[ \t]+)?(?:Request|Miss)-Ref:[ \t]*(\S.*?)[ \t]*$/gim;
 export function collectRequestRefs(commitMessages: readonly string[]): string[] {
   const refs = new Set<string>();
   for (const message of commitMessages) for (const match of message.matchAll(REQUEST_REF)) {
