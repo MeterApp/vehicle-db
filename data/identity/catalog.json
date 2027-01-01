@@ -43362,6 +43362,13 @@
       "url": "https://www.chevrolet.com/electric/2027-silverado-ev",
       "retrievedAt": "2026-12-30",
       "note": "Chevrolet's U.S. site offers the 2027 Silverado EV."
+    },
+    {
+      "id": "epa:excalibur-autos-name",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+      "retrievedAt": "2027-01-01",
+      "note": "The EPA fuel economy file writes the maker of the 1987 Phaeton as 'Excalibur Autos' (record 2950): Excalibur Automobile Corporation of Milwaukee, which vPIC names in full."
     }
   ],
   "homologation": [],
@@ -43884,6 +43891,16 @@
       ],
       "evidenceIds": [
         "im-motors:im-name"
+      ]
+    },
+    {
+      "text": "Excalibur Autos",
+      "makeId": 7477,
+      "markets": [
+        "US"
+      ],
+      "evidenceIds": [
+        "epa:excalibur-autos-name"
       ]
     }
   ]
