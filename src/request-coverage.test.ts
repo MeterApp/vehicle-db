@@ -2228,3 +2228,25 @@ test("the plain Nissan Kicks runs through 2027 beside the Kicks AWD", () => {
   expect(named(2027, "KICKS AWD")).toHaveLength(1);
   expect(named(2027, "KICKS")[0].modelId).not.toBe(named(2027, "KICKS AWD")[0].modelId);
 });
+
+test("2.292.0 carries the G6 and Aileron bodies, the Canadian G3 Wave, the Mexican Chevy and two EPA makers", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase(), type: r.vehicleTypeId })));
+  const years = (make: string, model: string, type = 2) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("PONTIAC", "G6 Convertible")).toEqual(run(2006, 2009));
+  expect(years("PONTIAC", "G6 Coupe")).toEqual(run(2006, 2009));
+  expect(years("PONTIAC", "G3 Wave")).toEqual([2009]);
+  // The Canadian hatchback is the United States G3 under another name, not a second row.
+  expect(years("PONTIAC", "G3 Wave 5")).toEqual([]);
+  expect(years("SPYKER", "C8 Aileron")).toEqual(run(2009, 2016));
+  expect(years("SPYKER", "C8 Aileron Spyder")).toEqual(run(2009, 2016));
+  // The Mexican hatchback is a car; the Brazilian Chevy of 1990-1995 is a pickup.
+  expect(years("CHEVROLET", "Chevy")).toEqual(run(1996, 2012));
+  expect(years("CHEVROLET", "Chevy", 3)).toEqual(run(1990, 1995));
+  expect(years("CHEVROLET", "Chevy Sedan")).toEqual(run(2004, 2012));
+  expect(years("SATURN", "SL")).toEqual(run(1991, 2002));
+  expect(years("VOLVO", "C40 Recharge", 7)).toEqual(run(2021, 2024));
+  expect(years("E. P. DUTTON, INC.", "Funeral Coach")).toEqual([1985]);
+  expect(years("ENVIRONMENTAL RSCH AND DEVP CORP", "ERD 1")).toEqual([1989]);
+});

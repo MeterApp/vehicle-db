@@ -76392,5 +76392,792 @@
       "Kicks AWD",
       "Kicks Play"
     ]
+  },
+  {
+    "query": "2006 PONTIAC G6 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G6",
+      "G6 Coupe"
+    ]
+  },
+  {
+    "query": "2007 PONTIAC G6 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G6",
+      "G6 Coupe"
+    ]
+  },
+  {
+    "query": "2008 PONTIAC G6 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G6",
+      "G6 Coupe"
+    ]
+  },
+  {
+    "query": "2009 PONTIAC G6 Convertible",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G6",
+      "G6 Coupe"
+    ]
+  },
+  {
+    "query": "2006 PONTIAC G6 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G6",
+      "G6 Convertible"
+    ]
+  },
+  {
+    "query": "2007 PONTIAC G6 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G6",
+      "G6 Convertible"
+    ]
+  },
+  {
+    "query": "2008 PONTIAC G6 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G6",
+      "G6 Convertible"
+    ]
+  },
+  {
+    "query": "2009 PONTIAC G6 Coupe",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G6",
+      "G6 Convertible"
+    ]
+  },
+  {
+    "query": "1985 E. P. DUTTON, INC. Funeral Coach",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Funeral Coach/Hearse"
+    ]
+  },
+  {
+    "query": "1989 ENVIRONMENTAL RSCH AND DEVP CORP ERD 1",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": []
+  },
+  {
+    "query": "2009 PONTIAC G3 Wave",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CA",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "G3",
+      "Wave"
+    ]
+  },
+  {
+    "query": "2009 SPYKER C8 Aileron",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8",
+      "C8 Laviolette",
+      "C8 Aileron Spyder"
+    ]
+  },
+  {
+    "query": "2010 SPYKER C8 Aileron",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8",
+      "C8 Laviolette",
+      "C8 Aileron Spyder"
+    ]
+  },
+  {
+    "query": "2011 SPYKER C8 Aileron",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8",
+      "C8 Laviolette",
+      "C8 Aileron Spyder"
+    ]
+  },
+  {
+    "query": "2012 SPYKER C8 Aileron",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8",
+      "C8 Laviolette",
+      "C8 Aileron Spyder"
+    ]
+  },
+  {
+    "query": "2013 SPYKER C8 Aileron",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8",
+      "C8 Laviolette",
+      "C8 Aileron Spyder"
+    ]
+  },
+  {
+    "query": "2014 SPYKER C8 Aileron",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8",
+      "C8 Laviolette",
+      "C8 Aileron Spyder"
+    ]
+  },
+  {
+    "query": "2015 SPYKER C8 Aileron",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8",
+      "C8 Laviolette",
+      "C8 Aileron Spyder"
+    ]
+  },
+  {
+    "query": "2016 SPYKER C8 Aileron",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8",
+      "C8 Laviolette",
+      "C8 Aileron Spyder"
+    ]
+  },
+  {
+    "query": "2009 SPYKER C8 Aileron Spyder",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8",
+      "C8 Spyder",
+      "C8 Aileron"
+    ]
+  },
+  {
+    "query": "2010 SPYKER C8 Aileron Spyder",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8",
+      "C8 Spyder",
+      "C8 Aileron"
+    ]
+  },
+  {
+    "query": "2011 SPYKER C8 Aileron Spyder",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8",
+      "C8 Spyder",
+      "C8 Aileron"
+    ]
+  },
+  {
+    "query": "2012 SPYKER C8 Aileron Spyder",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8",
+      "C8 Spyder",
+      "C8 Aileron"
+    ]
+  },
+  {
+    "query": "2013 SPYKER C8 Aileron Spyder",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8",
+      "C8 Spyder",
+      "C8 Aileron"
+    ]
+  },
+  {
+    "query": "2014 SPYKER C8 Aileron Spyder",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8",
+      "C8 Spyder",
+      "C8 Aileron"
+    ]
+  },
+  {
+    "query": "2015 SPYKER C8 Aileron Spyder",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8",
+      "C8 Spyder",
+      "C8 Aileron"
+    ]
+  },
+  {
+    "query": "2016 SPYKER C8 Aileron Spyder",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "C8",
+      "C8 Spyder",
+      "C8 Aileron"
+    ]
+  },
+  {
+    "query": "1996 CHEVROLET Chevy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy Sedan",
+      "CHEVY VAN",
+      "CORSA"
+    ]
+  },
+  {
+    "query": "1997 CHEVROLET Chevy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy Sedan",
+      "CHEVY VAN",
+      "CORSA"
+    ]
+  },
+  {
+    "query": "1998 CHEVROLET Chevy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy Sedan",
+      "CHEVY VAN",
+      "CORSA"
+    ]
+  },
+  {
+    "query": "1999 CHEVROLET Chevy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy Sedan",
+      "CHEVY VAN",
+      "CORSA"
+    ]
+  },
+  {
+    "query": "2000 CHEVROLET Chevy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy Sedan",
+      "CHEVY VAN",
+      "CORSA"
+    ]
+  },
+  {
+    "query": "2001 CHEVROLET Chevy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy Sedan",
+      "CHEVY VAN",
+      "CORSA"
+    ]
+  },
+  {
+    "query": "2002 CHEVROLET Chevy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy Sedan",
+      "CHEVY VAN",
+      "CORSA"
+    ]
+  },
+  {
+    "query": "2003 CHEVROLET Chevy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy Sedan",
+      "CHEVY VAN",
+      "CORSA"
+    ]
+  },
+  {
+    "query": "2004 CHEVROLET Chevy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy Sedan",
+      "CHEVY VAN",
+      "CORSA"
+    ]
+  },
+  {
+    "query": "2005 CHEVROLET Chevy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy Sedan",
+      "CHEVY VAN",
+      "CORSA"
+    ]
+  },
+  {
+    "query": "2006 CHEVROLET Chevy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy Sedan",
+      "CHEVY VAN",
+      "CORSA"
+    ]
+  },
+  {
+    "query": "2007 CHEVROLET Chevy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy Sedan",
+      "CHEVY VAN",
+      "CORSA"
+    ]
+  },
+  {
+    "query": "2008 CHEVROLET Chevy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy Sedan",
+      "CHEVY VAN",
+      "CORSA"
+    ]
+  },
+  {
+    "query": "2009 CHEVROLET Chevy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy Sedan",
+      "CHEVY VAN",
+      "CORSA"
+    ]
+  },
+  {
+    "query": "2010 CHEVROLET Chevy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy Sedan",
+      "CHEVY VAN",
+      "CORSA"
+    ]
+  },
+  {
+    "query": "2011 CHEVROLET Chevy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy Sedan",
+      "CHEVY VAN",
+      "CORSA"
+    ]
+  },
+  {
+    "query": "2012 CHEVROLET Chevy",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy Sedan",
+      "CHEVY VAN",
+      "CORSA"
+    ]
+  },
+  {
+    "query": "2004 CHEVROLET Chevy Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy",
+      "CORSA SEDAN"
+    ]
+  },
+  {
+    "query": "2005 CHEVROLET Chevy Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy",
+      "CORSA SEDAN"
+    ]
+  },
+  {
+    "query": "2006 CHEVROLET Chevy Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy",
+      "CORSA SEDAN"
+    ]
+  },
+  {
+    "query": "2007 CHEVROLET Chevy Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy",
+      "CORSA SEDAN"
+    ]
+  },
+  {
+    "query": "2008 CHEVROLET Chevy Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy",
+      "CORSA SEDAN"
+    ]
+  },
+  {
+    "query": "2009 CHEVROLET Chevy Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy",
+      "CORSA SEDAN"
+    ]
+  },
+  {
+    "query": "2010 CHEVROLET Chevy Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy",
+      "CORSA SEDAN"
+    ]
+  },
+  {
+    "query": "2011 CHEVROLET Chevy Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy",
+      "CORSA SEDAN"
+    ]
+  },
+  {
+    "query": "2012 CHEVROLET Chevy Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Chevy",
+      "CORSA SEDAN"
+    ]
+  },
+  {
+    "query": "1991 SATURN SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SC1",
+      "SW1",
+      "SL2"
+    ]
+  },
+  {
+    "query": "1992 SATURN SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SC1",
+      "SW1",
+      "SL2"
+    ]
+  },
+  {
+    "query": "1993 SATURN SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SC1",
+      "SW1",
+      "SL2"
+    ]
+  },
+  {
+    "query": "1997 SATURN SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SC1",
+      "SW1",
+      "SL2"
+    ]
+  },
+  {
+    "query": "2021 VOLVO C40 Recharge",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XC40 Recharge",
+      "XC40"
+    ]
   }
 ]
