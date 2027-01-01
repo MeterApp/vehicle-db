@@ -137,6 +137,20 @@ match.status; // "MATCHED"
 
 Node.js 18 or newer, with `import` or `require`. Types are included. The data is about 11 MB, so keep it on your server.
 
+**Next.js:** from 2.301.0 the package reads its data from files beside its code, so keep it out of the bundle. Without this, the build passes and every lookup fails with `Missing compiled runtime asset`:
+
+```js
+// next.config.js
+module.exports = {
+  serverExternalPackages: ["@meterapp/vehicle-db"],
+  outputFileTracingIncludes: {
+    "/**/*": ["./node_modules/@meterapp/vehicle-db/dist/data/**/*"],
+  },
+};
+```
+
+With another bundler, mark `@meterapp/vehicle-db` as external and deploy it in `node_modules`.
+
 ### Python
 
 ```python
