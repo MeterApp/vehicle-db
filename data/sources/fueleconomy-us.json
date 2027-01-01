@@ -5,7 +5,7 @@
     "url": "https://www.fueleconomy.gov/feg/ws/",
     "license": "U.S. government public data",
     "region": "United States",
-    "retrievedAt": "2026-12-08",
+    "retrievedAt": "2027-01-01",
     "description": "EPA model-year configuration names. Body, drivetrain and performance suffixes are preserved; configurations are not assertions of visual equivalence."
   },
   "makes": [

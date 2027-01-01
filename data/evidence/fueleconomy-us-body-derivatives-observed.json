@@ -1,6 +1,6 @@
 {
   "source": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
-  "retrievedAt": "2026-12-11",
+  "retrievedAt": "2027-01-01",
   "sha256": "b8d177982bdee2decec93e06f83dfbae00bb791fcacb3ecac265447e0c59c23a",
   "derivatives": [
     {

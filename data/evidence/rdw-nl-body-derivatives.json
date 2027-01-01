@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "source": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
-  "dataset": "RDW Gekentekende voertuigen: passenger cars (voertuigsoort Personenauto) licensed in the Netherlands by make (merk), commercial name (handelsbenaming), body (inrichting) and date of first admission (datum eerste toelating)",
+  "dataset": "RDW Gekentekende voertuigen: passenger cars (voertuigsoort Personenauto) and delivery vans (Bedrijfsauto) and delivery vans (Bedrijfsauto) and delivery vans (Bedrijfsauto) licensed in the Netherlands by make (merk), commercial name (handelsbenaming), body (inrichting) and date of first admission (datum eerste toelating)",
   "license": "Public Domain",
-  "reviewedAt": "2026-12-24",
+  "reviewedAt": "2026-12-30",
   "yearBasis": "registration-year",
-  "rule": "A body derivative year is published when passenger cars of the reviewed register make, whose normalized commercial name is one of the reviewed commercial names and whose RDW body (inrichting) is the reviewed body, first admitted in that year and inside the reviewed years, add up to at least minVehicles. Years are years of first admission in the Netherlands as the register reports them, never model years, and never extended beyond what the register shows. A body is mapped only when the catalog model name is the maker's own designation for that body of the nameplate in the reviewed years (BMW M3 Coupé from the E36 on, M3 Cabrio from the E30 on); the years field bounds it to those generations, because RDW also records some bodies of earlier generations under that inrichting. Commercial names that are their own catalog models (M3 GT COUPE, M3 CSL, M3 GTS) are not counted. A year without enough registrations is not evidence the body was absent.",
+  "rule": "A body derivative year is published when passenger cars of the reviewed register make, whose normalized commercial name is one of the reviewed commercial names and whose RDW body (inrichting) is the reviewed body, first admitted in that year and inside the reviewed years, add up to at least minVehicles. Years are years of first admission in the Netherlands as the register reports them, never model years, and never extended beyond what the register shows. A body is mapped only when the catalog model name is the maker's own designation for that body of the nameplate in the reviewed years (BMW M3 Coupé from the E36 on, M3 Cabrio from the E30 on); the years field bounds it to those generations, because RDW also records some bodies of earlier generations under that inrichting. Commercial names that are their own catalog models (M3 GT COUPE, M3 CSL, M3 GTS) are not counted. A year without enough registrations is not evidence the body was absent. A mapping with doors counts only cars with that many side doors (aantal_deuren, which leaves out the tailgate): two side doors on a hatchback or short SUV is the body its maker sells as the three-door, and the row is named \"<nameplate> 3-DOOR\" unless the maker has a name of its own for it (C4 Coupe, Ibiza SC). A year without enough of them, and the stragglers after the body left sale, stay out. A mapping with approval counts only cars whose type-approval code (type, or the start of variant) is the one the maker uses for that body. A mapping with van counts delivery vans (voertuigsoort Bedrijfsauto, inrichting gesloten opbouw) whose commercial name matches namePattern, by recorded seats and size: two or three seats is the panel van, four to seven the crew van, and sizes in centimetres tell the long body from the short. The row is named \"<nameplate> VAN\", \"<nameplate> VAN L2\" and \"<nameplate> CREW VAN\" unless the maker has a name of its own for it (Doblo Cargo, Caddy Cargo, Proace Van Long, Vito Mixto). seatsUnrecorded also counts vans without a seat count, only where the register shows no crew van under that name. A mapping with length counts only cars in that range of lengths (lengte, centimetres), for a body the register files under the same inrichting as a longer one: the Fiat Tipo hatchback and estate are both an MPV. A mapping with wheelbase counts only cars in that range of wheelbases (wielbasis, centimetres), for a short body the register files under the same inrichting as the long one: the two-door Wrangler beside the Unlimited.",
   "derivatives": [
     {
       "make": "BMW",
@@ -730,6 +730,4106 @@
       },
       "minVehicles": 3,
       "note": "Mercedes-Benz names the estate CLA the CLA Shooting Brake: its release of 2025-07-15 (https://media.mercedes-benz.com/en/article/634e7912-d659-461a-8c19-b622458b02bf) dates the first one to 2015 and the electric generation's European launch to March 2026. The register lists it under engine designations with inrichting stationwagen. In 2026 cars of the outgoing and the new generation were both first admitted, so the row asserts no generation for that year. Mercedes-AMG 35 and 45 cars are not counted. The estate, not the CLA coupe. Retrieved 2026-12-24."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "120I",
+        "120 I",
+        "120I COUPE",
+        "BMW 120I"
+      ],
+      "inrichting": "coupe",
+      "model": "120I COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2007,
+        "to": 2013
+      },
+      "minVehicles": 3,
+      "note": "BMW names the two-door 1 Series (E82, 2007-2013) with this engine the BMW 120i Coupé: BMW Group PressClub Germany, technical data BMW 1er Coupé, September 2009 and September 2010 (https://www.press.bmwgroup.com/deutschland/article/attachment/T0085573DE/131070). The coupe, not the 120I hatchback or Cabrio. A year with fewer than three registrations is left out. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "125I",
+        "125 I",
+        "125I COUPE",
+        "BMW 125I"
+      ],
+      "inrichting": "coupe",
+      "model": "125I COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2007,
+        "to": 2013
+      },
+      "minVehicles": 3,
+      "note": "BMW names the two-door 1 Series (E82, 2007-2013) with this engine the BMW 125i Coupé: BMW Group PressClub Germany, technical data BMW 1er Coupé, September 2009 and September 2010 (https://www.press.bmwgroup.com/deutschland/article/attachment/T0085573DE/131070). The coupe, not the 125I hatchback or Cabrio. A year with fewer than three registrations is left out. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "135I",
+        "135 I",
+        "135I COUPE",
+        "BMW 135I"
+      ],
+      "inrichting": "coupe",
+      "model": "135I COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2007,
+        "to": 2013
+      },
+      "minVehicles": 3,
+      "note": "BMW names the two-door 1 Series (E82, 2007-2013) with this engine the BMW 135i Coupé: BMW Group PressClub Germany, technical data BMW 1er Coupé, September 2009 and September 2010 (https://www.press.bmwgroup.com/deutschland/article/attachment/T0085573DE/131070). The coupe, not the 135I hatchback or Cabrio. A year with fewer than three registrations is left out. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "118I",
+        "118 I",
+        "118I CABRIO",
+        "BMW 118I",
+        "BMW 118I CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "118I CABRIO",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2008,
+        "to": 2014
+      },
+      "minVehicles": 3,
+      "note": "BMW names the convertible 1 Series (E88) with this engine the BMW 118i Cabrio: BMW Group PressClub Germany, technical data BMW 1er Cabrio, March 2009 (https://www.press.bmwgroup.com/deutschland/article/detail/T0011866DE/technische-daten-bmw-1er-cabrio). The convertible, not the 118I hatchback or Coupe. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "120I",
+        "120 I",
+        "120I CABRIO",
+        "BMW 120I",
+        "BMW 120I CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "120I CABRIO",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2008,
+        "to": 2014
+      },
+      "minVehicles": 3,
+      "note": "BMW names the convertible 1 Series (E88) with this engine the BMW 120i Cabrio: BMW Group PressClub Germany, technical data BMW 1er Cabrio, March 2009 (https://www.press.bmwgroup.com/deutschland/article/detail/T0011866DE/technische-daten-bmw-1er-cabrio). The convertible, not the 120I hatchback or Coupe. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "125I",
+        "125 I",
+        "125I CABRIO",
+        "BMW 125I",
+        "BMW 125I CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "125I CABRIO",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2008,
+        "to": 2014
+      },
+      "minVehicles": 3,
+      "note": "BMW names the convertible 1 Series (E88) with this engine the BMW 125i Cabrio: BMW Group PressClub Germany, technical data BMW 1er Cabrio, March 2009 (https://www.press.bmwgroup.com/deutschland/article/detail/T0011866DE/technische-daten-bmw-1er-cabrio). The convertible, not the 125I hatchback or Coupe. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "135I",
+        "135 I",
+        "135I CABRIO",
+        "BMW 135I",
+        "BMW 135I CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "135I CABRIO",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2008,
+        "to": 2014
+      },
+      "minVehicles": 3,
+      "note": "BMW names the convertible 1 Series (E88) with this engine the BMW 135i Cabrio: BMW Group PressClub Germany, technical data BMW 1er Cabrio, March 2009 (https://www.press.bmwgroup.com/deutschland/article/detail/T0011866DE/technische-daten-bmw-1er-cabrio). The convertible, not the 135I hatchback or Coupe. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "330CI",
+        "330 CI",
+        "330CI CABRIO",
+        "330 CI CABRIO",
+        "BMW 330CI",
+        "BMW 330CI CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "330CI CABRIO",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2000,
+        "to": 2006
+      },
+      "minVehicles": 3,
+      "note": "The E46 3 Series convertible with this engine is the BMW 330Ci Cabrio: BMW Group Classic, BMW 330Ci Convertible (E46), production 06/2000 to 11/2006 (https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1010-1.bmw-330ci-convertible-e46.html). The same Ci badge is on the coupe, which is not counted here. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "325CI",
+        "325 CI",
+        "325CI CABRIO",
+        "325 CI CABRIO",
+        "BMW 325CI",
+        "BMW 325CI CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "325CI CABRIO",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2000,
+        "to": 2006
+      },
+      "minVehicles": 3,
+      "note": "The E46 3 Series convertible with this engine is the BMW 325Ci Cabrio: BMW Group Classic, BMW 330Ci Convertible (E46), production 06/2000 to 11/2006 (https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1010-1.bmw-330ci-convertible-e46.html). The same Ci badge is on the coupe, which is not counted here. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "320CI",
+        "320 CI",
+        "320CI CABRIO",
+        "320 CI CABRIO",
+        "BMW 320CI",
+        "BMW 320CI CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "320CI CABRIO",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2000,
+        "to": 2006
+      },
+      "minVehicles": 3,
+      "note": "The E46 3 Series convertible with this engine is the BMW 320Ci Cabrio: BMW Group Classic, BMW 330Ci Convertible (E46), production 06/2000 to 11/2006 (https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1010-1.bmw-330ci-convertible-e46.html). The same Ci badge is on the coupe, which is not counted here. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "318I",
+        "318 I",
+        "318I TOURING",
+        "318 I TOURING",
+        "318I XDRIVE",
+        "BMW 318I",
+        "BMW 318I TOURING"
+      ],
+      "inrichting": "stationwagen",
+      "model": "318I TOURING",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1988,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "BMW names the estate 3 Series with this engine the BMW 318i Touring: BMW Group PressClub Germany, technical data BMW 3er Touring, March 2009 (https://www.press.bmwgroup.com/deutschland/article/attachment/T0011865DE/16305). 318I XDRIVE is the same body with all-wheel drive. The estate, not the 318I saloon, Coupe or Cabrio. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "320I",
+        "320 I",
+        "320I TOURING",
+        "320 I TOURING",
+        "320I XDRIVE",
+        "BMW 320I",
+        "BMW 320I TOURING"
+      ],
+      "inrichting": "stationwagen",
+      "model": "320I TOURING",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1988,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "BMW names the estate 3 Series with this engine the BMW 320i Touring: BMW Group PressClub Germany, technical data BMW 3er Touring, March 2009 (https://www.press.bmwgroup.com/deutschland/article/attachment/T0011865DE/16305). 320I XDRIVE is the same body with all-wheel drive. The estate, not the 320I saloon, Coupe or Cabrio. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "328I",
+        "328 I",
+        "328I TOURING",
+        "328 I TOURING",
+        "328I XDRIVE",
+        "BMW 328I",
+        "BMW 328I TOURING"
+      ],
+      "inrichting": "stationwagen",
+      "model": "328I TOURING",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1988,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "The register itself names estates 328I TOURING; the 3 SERIES TOURING mapping above records BMW's own name for the body (BMW 3 Series Touring). 328I XDRIVE is the same body with all-wheel drive. The estate, not the 328I saloon, Coupe or Cabrio. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "330I",
+        "330 I",
+        "330I TOURING",
+        "330 I TOURING",
+        "330I XDRIVE",
+        "BMW 330I",
+        "BMW 330I TOURING"
+      ],
+      "inrichting": "stationwagen",
+      "model": "330I TOURING",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1988,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "BMW names the estate 3 Series with this engine the BMW 330i Touring: BMW Group PressClub Germany, technical data BMW 3er Touring, March 2009 (https://www.press.bmwgroup.com/deutschland/article/attachment/T0011865DE/16305). 330I XDRIVE is the same body with all-wheel drive. The estate, not the 330I saloon, Coupe or Cabrio. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "335I",
+        "335 I",
+        "335I TOURING",
+        "335 I TOURING",
+        "335I XDRIVE",
+        "BMW 335I",
+        "BMW 335I TOURING"
+      ],
+      "inrichting": "stationwagen",
+      "model": "335I TOURING",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1988,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "BMW names the estate 3 Series with this engine the BMW 335i Touring: BMW Group PressClub Germany, technical data BMW 3er Touring, March 2009 (https://www.press.bmwgroup.com/deutschland/article/attachment/T0011865DE/16305). 335I XDRIVE is the same body with all-wheel drive. The estate, not the 335I saloon, Coupe or Cabrio. Retrieved 2026-12-27."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "340I",
+        "340 I",
+        "340I TOURING",
+        "340 I TOURING",
+        "340I XDRIVE",
+        "BMW 340I",
+        "BMW 340I TOURING"
+      ],
+      "inrichting": "stationwagen",
+      "model": "340I TOURING",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1988,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "BMW names the estate 3 Series with this engine the BMW 340i Touring: BMW Group press kit for the 2015 3 Series Sedan and Touring (https://www.press.bmwgroup.com/global/article/attachment/T0214827EN/347575) and the 3 SERIES TOURING mapping above. 340I XDRIVE is the same body with all-wheel drive. The estate, not the 340I saloon, Coupe or Cabrio. Retrieved 2026-12-27."
+    },
+    {
+      "make": "ALFA ROMEO",
+      "registerMake": "ALFA ROMEO",
+      "commercialNames": [
+        "147"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "147 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2001,
+        "to": 2008
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Alfa_Romeo_147 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "AUDI",
+      "registerMake": "AUDI",
+      "commercialNames": [
+        "A3"
+      ],
+      "inrichting": [
+        "hatchback",
+        "stationwagen"
+      ],
+      "doors": 2,
+      "model": "A3 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1996,
+        "to": 2017
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Audi_A3 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. The S3 has its own commercial name and is not counted."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "1ER REIHE",
+        "1 SERIES",
+        "114I",
+        "116I",
+        "118I",
+        "120I",
+        "116D",
+        "118D",
+        "120D"
+      ],
+      "inrichting": [
+        "hatchback",
+        "stationwagen"
+      ],
+      "doors": 2,
+      "model": "1 SERIES 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2007,
+        "to": 2019
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/BMW_1_Series_(E87) and https://en.wikipedia.org/wiki/BMW_1_Series_(F20) (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. The E81 (2007-2012) and the F21 (2012-2019); the E82 coupe and E88 convertible are filed as coupe and cabriolet."
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "registerMake": "MERCEDES-BENZ",
+      "commercialNames": [
+        "A 150",
+        "A 160",
+        "A 170",
+        "A 180",
+        "A 200",
+        "A 160 CDI",
+        "A 180 CDI",
+        "A 200 CDI",
+        "A 200 TURBO"
+      ],
+      "inrichting": [
+        "hatchback",
+        "stationwagen"
+      ],
+      "doors": 2,
+      "model": "A CLASS 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2004,
+        "to": 2010
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Mercedes-Benz_A-Class (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. Only the second generation (W169) had a three-door."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [
+        "GOLF"
+      ],
+      "inrichting": [
+        "hatchback",
+        "stationwagen"
+      ],
+      "doors": 2,
+      "model": "GOLF 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1998,
+        "to": 2013
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk4 and https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk5 and https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk6 and https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk7 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [
+        "GOLF"
+      ],
+      "inrichting": "stationwagen",
+      "approval": {
+        "variantPrefix": "SE"
+      },
+      "model": "GOLF VARIANT",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1999,
+        "to": 2006
+      },
+      "minVehicles": 20,
+      "note": "The Golf IV estate. Its type-approval variant codes start with SE; the hatchback's start with SC. The register files no SE car as a hatchback and no SC car as a stationwagen in any of these years (counted 2026-12-31). Most Golfs filed as a stationwagen from 2007 on are hatchbacks."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [
+        "GOLF"
+      ],
+      "inrichting": "stationwagen",
+      "approval": {
+        "type": "1KM"
+      },
+      "model": "GOLF VARIANT",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2007,
+        "to": 2009
+      },
+      "minVehicles": 20,
+      "note": "The Golf V and VI estate, approved as type 1KM; the hatchback is type 1K and the Golf Plus 1KP. The register files every Golf of type 1KM as a stationwagen (counted 2026-12-31). Cars without a recorded type are not counted."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [
+        "GOLF"
+      ],
+      "inrichting": "stationwagen",
+      "length": {
+        "from": 450,
+        "to": 470
+      },
+      "model": "GOLF VARIANT",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2016,
+        "to": 2022
+      },
+      "minVehicles": 20,
+      "note": "The Golf VII and VIII estate, recorded at 4.56-4.58 m and 4.63-4.64 m; the hatchback is 4.23-4.30 m and the Sportsvan 4.34-4.36 m, all filed as a stationwagen (counted 2026-12-31)."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [
+        "POLO"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "POLO 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1999,
+        "to": 2016
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Volkswagen_Polo_Mk3 and https://en.wikipedia.org/wiki/Volkswagen_Polo_Mk4 and https://en.wikipedia.org/wiki/Volkswagen_Polo_Mk5 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [
+        "UP"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "UP 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2011,
+        "to": 2015
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Volkswagen_Up (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "CITROEN",
+      "registerMake": "CITROEN",
+      "commercialNames": [
+        "C1"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "C1 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2005,
+        "to": 2020
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Citro%C3%ABn_C1 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "CITROEN",
+      "registerMake": "CITROEN",
+      "commercialNames": [
+        "SAXO"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "SAXO 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1997,
+        "to": 2003
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Citro%C3%ABn_Saxo (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "FIAT",
+      "registerMake": "FIAT",
+      "commercialNames": [
+        "PUNTO"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "PUNTO 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1998,
+        "to": 2015
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Fiat_Punto (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. The Grande Punto and Punto Evo are filed as Punto too."
+    },
+    {
+      "make": "FIAT",
+      "registerMake": "FIAT",
+      "commercialNames": [
+        "STILO"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "STILO 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2002,
+        "to": 2007
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Fiat_Stilo (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "FORD",
+      "registerMake": "FORD",
+      "commercialNames": [
+        "FIESTA"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "FIESTA 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1998,
+        "to": 2020
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Ford_Fiesta and https://en.wikipedia.org/wiki/Ford_Fiesta_(sixth_generation) and https://en.wikipedia.org/wiki/Ford_Fiesta_(seventh_generation) (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "FORD",
+      "registerMake": "FORD",
+      "commercialNames": [
+        "FOCUS"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "FOCUS 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1999,
+        "to": 2010
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Ford_Focus_(first_generation) and https://en.wikipedia.org/wiki/Ford_Focus_(second_generation,_Europe) (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. The third generation had no three-door."
+    },
+    {
+      "make": "HONDA",
+      "registerMake": "HONDA",
+      "commercialNames": [
+        "HR-V"
+      ],
+      "inrichting": "stationwagen",
+      "doors": 2,
+      "model": "HR-V 3-DOOR",
+      "bodyStyle": "Three-door SUV",
+      "years": {
+        "from": 1999,
+        "to": 2002
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Honda_HR-V (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "HYUNDAI",
+      "registerMake": "HYUNDAI",
+      "commercialNames": [
+        "GETZ"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "GETZ 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2002,
+        "to": 2009
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Hyundai_Getz (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "HYUNDAI",
+      "registerMake": "HYUNDAI",
+      "commercialNames": [
+        "I20"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "I20 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2009,
+        "to": 2014
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Hyundai_i20 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. From 2015 the three-door is the i20 Coupe, another body."
+    },
+    {
+      "make": "KIA",
+      "registerMake": "KIA",
+      "commercialNames": [
+        "PICANTO"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "PICANTO 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2011,
+        "to": 2015
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Kia_Picanto (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. Only the second generation had a three-door."
+    },
+    {
+      "make": "MAZDA",
+      "registerMake": "MAZDA",
+      "commercialNames": [
+        "2"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "2 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2008,
+        "to": 2012
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Mazda2 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "NISSAN",
+      "registerMake": "NISSAN",
+      "commercialNames": [
+        "ALMERA"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "ALMERA 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1996,
+        "to": 2006
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Nissan_Almera and https://en.wikipedia.org/wiki/Nissan_Pulsar (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "NISSAN",
+      "registerMake": "NISSAN",
+      "commercialNames": [
+        "MICRA"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "MICRA 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1997,
+        "to": 2010
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Nissan_Micra (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. The fourth generation had no three-door."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [
+        "CORSA",
+        "CORSA B",
+        "CORSA C"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "CORSA 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1997,
+        "to": 2014
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Opel_Corsa (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [
+        "ASTRA",
+        "ASTRA G CC"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "ASTRA 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1998,
+        "to": 2004
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Opel_Astra (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. From 2005 the three-door is the Astra GTC, its own row."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "106"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "106 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1998,
+        "to": 2003
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Peugeot_106 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "107"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "107 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2005,
+        "to": 2014
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Peugeot_107 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "205"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "205 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1997,
+        "to": 1998
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Peugeot_205 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "206"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "206 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1998,
+        "to": 2009
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Peugeot_206 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "207"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "207 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2006,
+        "to": 2012
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Peugeot_207 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "208"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "208 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2012,
+        "to": 2018
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Peugeot_208 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. The second generation has no three-door."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "306"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "306 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1997,
+        "to": 2001
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Peugeot_306 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "307"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "307 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2001,
+        "to": 2007
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://fr.wikipedia.org/wiki/Peugeot_307 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "308"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "308 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2008,
+        "to": 2010
+      },
+      "minVehicles": 10,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Peugeot_308 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. Sold in few markets, so ten cars are enough."
+    },
+    {
+      "make": "RENAULT",
+      "registerMake": "RENAULT",
+      "commercialNames": [
+        "CLIO"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "CLIO 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1998,
+        "to": 2012
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Renault_Clio (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. The fourth generation had no three-door."
+    },
+    {
+      "make": "RENAULT",
+      "registerMake": "RENAULT",
+      "commercialNames": [
+        "MEGANE"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "MEGANE 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2003,
+        "to": 2008
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Renault_M%C3%A9gane (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. Before and after, the three-door is the Megane Coupe."
+    },
+    {
+      "make": "SEAT",
+      "registerMake": "SEAT",
+      "commercialNames": [
+        "IBIZA"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "IBIZA 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1997,
+        "to": 2008
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/SEAT_Ibiza (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. From 2009 the three-door is the Ibiza SC."
+    },
+    {
+      "make": "SEAT",
+      "registerMake": "SEAT",
+      "commercialNames": [
+        "MII"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "MII 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2012,
+        "to": 2015
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/SEAT_Mii (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "SKODA",
+      "registerMake": "SKODA",
+      "commercialNames": [
+        "CITIGO"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "CITIGO 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2012,
+        "to": 2015
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/%C5%A0koda_Citigo (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "SUZUKI",
+      "registerMake": "SUZUKI",
+      "commercialNames": [
+        "SWIFT"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "SWIFT 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1997,
+        "to": 2016
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Suzuki_Swift (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. 2003 and 2004 fall between two generations."
+    },
+    {
+      "make": "SUZUKI",
+      "registerMake": "SUZUKI",
+      "commercialNames": [
+        "GRAND VITARA"
+      ],
+      "inrichting": "stationwagen",
+      "doors": 2,
+      "model": "GRAND VITARA 3-DOOR",
+      "bodyStyle": "Three-door SUV",
+      "years": {
+        "from": 2005,
+        "to": 2012
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Suzuki_Vitara (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [
+        "AURIS"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "AURIS 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2007,
+        "to": 2010
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Toyota_Auris (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [
+        "COROLLA"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "COROLLA 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1997,
+        "to": 2007
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Toyota_Corolla_(E110) and https://en.wikipedia.org/wiki/Toyota_Corolla_(E120) (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [
+        "YARIS"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "YARIS 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1999,
+        "to": 2017
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Toyota_Vitz and https://en.wikipedia.org/wiki/Toyota_Yaris (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. The GR Yaris has its own commercial name and is not counted."
+    },
+    {
+      "make": "MITSUBISHI",
+      "registerMake": "MITSUBISHI",
+      "commercialNames": [
+        "COLT"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "COLT 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 1996,
+        "to": 2013
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Mitsubishi_Colt and https://en.wikipedia.org/wiki/Mitsubishi_Mirage (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "CHEVROLET",
+      "registerMake": "CHEVROLET",
+      "commercialNames": [
+        "KALOS"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "KALOS 3-DOOR",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2005,
+        "to": 2008
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Daewoo_Kalos (retrieved 2026-12-29); the register counts its two side doors. Never the five-door."
+    },
+    {
+      "make": "CITROEN",
+      "registerMake": "CITROEN",
+      "commercialNames": [
+        "C4"
+      ],
+      "inrichting": "hatchback",
+      "doors": 2,
+      "model": "C4 COUPE",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2005,
+        "to": 2010
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/Citro%C3%ABn_C4 (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. Citroen names the three-door of the first C4 the C4 Coupe."
+    },
+    {
+      "make": "SEAT",
+      "registerMake": "SEAT",
+      "commercialNames": [
+        "IBIZA"
+      ],
+      "inrichting": [
+        "hatchback",
+        "MPV"
+      ],
+      "doors": 2,
+      "model": "IBIZA SC",
+      "bodyStyle": "Three-door hatchback",
+      "years": {
+        "from": 2009,
+        "to": 2017
+      },
+      "minVehicles": 20,
+      "note": "The three-door body of this nameplate, named as such in https://en.wikipedia.org/wiki/SEAT_Ibiza (retrieved 2026-12-29); the register counts its two side doors. Never the five-door. SEAT names the three-door of the fourth Ibiza the Ibiza SC (SportCoupe)."
+    },
+    {
+      "make": "CITROEN",
+      "registerMake": "CITROEN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "BERLINGO",
+        "namePattern": "^BERLINGO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true
+      },
+      "model": "BERLINGO VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 1997,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo (retrieved 2026-12-29); the register counts its seats."
+    },
+    {
+      "make": "CITROEN",
+      "registerMake": "CITROEN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "BERLINGO",
+        "namePattern": "^BERLINGO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "length": {
+              "from": 455,
+              "to": 480
+            }
+          }
+        ]
+      },
+      "model": "BERLINGO VAN L2",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2011,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo (retrieved 2026-12-29); the register counts its seats and size. The long body: 4.63 m on the second Berlingo, 4.75 m on the third."
+    },
+    {
+      "make": "FIAT",
+      "registerMake": "FIAT",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "DOBLO",
+        "namePattern": "^DOBLO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 250,
+              "to": 280
+            }
+          }
+        ]
+      },
+      "model": "DOBLO CARGO",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2001,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Fiat_Dobl%C3%B2 (retrieved 2026-12-29); the register counts its seats and size. Fiat names the van of the Doblo the Doblo Cargo. From 2023 it is the Berlingo's twin."
+    },
+    {
+      "make": "FIAT",
+      "registerMake": "FIAT",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "DOBLO",
+        "namePattern": "^DOBLO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 290,
+              "to": 315
+            }
+          }
+        ]
+      },
+      "model": "DOBLO CARGO MAXI",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2006,
+        "to": 2022
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Fiat_Dobl%C3%B2 (retrieved 2026-12-29); the register counts its seats and size. Fiat names the long wheelbase Maxi."
+    },
+    {
+      "make": "FORD",
+      "registerMake": "FORD",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSIT CONNECT",
+        "namePattern": "^TRANSIT CONNECT\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true,
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 260,
+              "to": 280
+            }
+          }
+        ]
+      },
+      "model": "TRANSIT CONNECT VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2003,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Ford_Transit_Connect (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "FORD",
+      "registerMake": "FORD",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSIT CONNECT",
+        "namePattern": "^TRANSIT CONNECT\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true,
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 290,
+              "to": 310
+            }
+          }
+        ]
+      },
+      "model": "TRANSIT CONNECT VAN L2",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2003,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Ford_Transit_Connect (retrieved 2026-12-29); the register counts its seats and size. The long wheelbase, L2 in Ford price lists from 2013."
+    },
+    {
+      "make": "FORD",
+      "registerMake": "FORD",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSIT COURIER",
+        "namePattern": "^TRANSIT COURIER\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        }
+      },
+      "model": "TRANSIT COURIER VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2014,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Ford_Transit_Courier (retrieved 2026-12-29); the register counts its seats."
+    },
+    {
+      "make": "FORD",
+      "registerMake": "FORD",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSIT CUSTOM",
+        "namePattern": "^TRANSIT CUSTOM\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 290,
+              "to": 315
+            }
+          }
+        ]
+      },
+      "model": "TRANSIT CUSTOM VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2012,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Ford_Transit_Custom (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "FORD",
+      "registerMake": "FORD",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSIT CUSTOM",
+        "namePattern": "^TRANSIT CUSTOM\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 330,
+              "to": 350
+            }
+          }
+        ]
+      },
+      "model": "TRANSIT CUSTOM VAN L2",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2013,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Ford_Transit_Custom (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "FORD",
+      "registerMake": "FORD",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSIT CUSTOM",
+        "namePattern": "^TRANSIT CUSTOM\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "model": "TRANSIT CUSTOM CREW VAN",
+      "bodyStyle": "Crew van",
+      "years": {
+        "from": 2012,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The crew van of this nameplate, a body named in https://en.wikipedia.org/wiki/Ford_Transit_Custom (retrieved 2026-12-29); the register counts its seats. Ford calls the closed van with a second row the double cab-in-van."
+    },
+    {
+      "make": "NISSAN",
+      "registerMake": "NISSAN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "NV300",
+        "namePattern": "^NV300\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 305,
+              "to": 315
+            }
+          }
+        ]
+      },
+      "model": "NV300 VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2017,
+        "to": 2021
+      },
+      "minVehicles": 10,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Trafic (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "NISSAN",
+      "registerMake": "NISSAN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "NV300",
+        "namePattern": "^NV300\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 345,
+              "to": 355
+            }
+          }
+        ]
+      },
+      "model": "NV300 VAN L2",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2017,
+        "to": 2021
+      },
+      "minVehicles": 10,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Trafic (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "NISSAN",
+      "registerMake": "NISSAN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "NV300",
+        "namePattern": "^NV300\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "model": "NV300 CREW VAN",
+      "bodyStyle": "Crew van",
+      "years": {
+        "from": 2017,
+        "to": 2021
+      },
+      "minVehicles": 10,
+      "note": "The crew van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Trafic (retrieved 2026-12-29); the register counts its seats."
+    },
+    {
+      "make": "NISSAN",
+      "registerMake": "NISSAN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PRIMASTAR",
+        "namePattern": "^PRIMASTAR\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 305,
+              "to": 315
+            }
+          }
+        ]
+      },
+      "model": "PRIMASTAR VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2003,
+        "to": 2024
+      },
+      "minVehicles": 10,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Trafic (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "NISSAN",
+      "registerMake": "NISSAN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PRIMASTAR",
+        "namePattern": "^PRIMASTAR\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 345,
+              "to": 355
+            }
+          }
+        ]
+      },
+      "model": "PRIMASTAR VAN L2",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2003,
+        "to": 2024
+      },
+      "minVehicles": 10,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Trafic (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "NISSAN",
+      "registerMake": "NISSAN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PRIMASTAR",
+        "namePattern": "^PRIMASTAR\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "model": "PRIMASTAR CREW VAN",
+      "bodyStyle": "Crew van",
+      "years": {
+        "from": 2003,
+        "to": 2024
+      },
+      "minVehicles": 10,
+      "note": "The crew van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Trafic (retrieved 2026-12-29); the register counts its seats."
+    },
+    {
+      "make": "NISSAN",
+      "registerMake": "NISSAN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "NV400",
+        "namePattern": "^NV400\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 365,
+              "to": 375
+            }
+          }
+        ]
+      },
+      "model": "NV400 VAN L2",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2012,
+        "to": 2021
+      },
+      "minVehicles": 10,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Master (retrieved 2026-12-29); the register counts its seats and size. The L2 body, 3.68 m between the axles; L1 and L3 are too few to date."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "COMBO",
+        "namePattern": "^COMBO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true,
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 245,
+              "to": 277
+            }
+          }
+        ]
+      },
+      "model": "COMBO VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 1996,
+        "to": 2018
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://de.wikipedia.org/wiki/Opel_Combo (retrieved 2026-12-29); the register counts its seats and size. The Combo B, C and D; the van of the Combo E is the Combo Cargo."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "COMBO",
+        "namePattern": "^COMBO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 305,
+              "to": 315
+            }
+          }
+        ]
+      },
+      "model": "COMBO VAN L2",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2012,
+        "to": 2018
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://de.wikipedia.org/wiki/Opel_Combo (retrieved 2026-12-29); the register counts its seats and size. The long wheelbase of the Combo D."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "COMBO",
+        "namePattern": "^COMBO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 278,
+              "to": 280
+            }
+          }
+        ]
+      },
+      "model": "COMBO CARGO",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2019,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://de.wikipedia.org/wiki/Opel_Combo (retrieved 2026-12-29); the register counts its seats and size. Opel names the van of the Combo E the Combo Cargo."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "COMBO",
+        "namePattern": "^COMBO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 295,
+              "to": 300
+            }
+          }
+        ]
+      },
+      "model": "COMBO CARGO XL",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2019,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://de.wikipedia.org/wiki/Opel_Combo (retrieved 2026-12-29); the register counts its seats and size. Opel names the long body XL."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "VIVARO",
+        "namePattern": "^VIVARO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 305,
+              "to": 315
+            }
+          },
+          {
+            "wheelbase": {
+              "from": 326,
+              "to": 330
+            },
+            "length": {
+              "from": 490,
+              "to": 500
+            }
+          }
+        ]
+      },
+      "model": "VIVARO VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2002,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://de.wikipedia.org/wiki/Opel_Vivaro (retrieved 2026-12-29); the register counts its seats and size. L1: the short wheelbase to 2019, the 4.96 m body from 2019."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "VIVARO",
+        "namePattern": "^VIVARO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 345,
+              "to": 355
+            }
+          },
+          {
+            "wheelbase": {
+              "from": 326,
+              "to": 330
+            },
+            "length": {
+              "from": 528,
+              "to": 536
+            }
+          }
+        ]
+      },
+      "model": "VIVARO VAN L2",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2002,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://de.wikipedia.org/wiki/Opel_Vivaro (retrieved 2026-12-29); the register counts its seats and size. L2: the long wheelbase to 2019, the 5.31 m body from 2019."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "VIVARO",
+        "namePattern": "^VIVARO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "model": "VIVARO CREW VAN",
+      "bodyStyle": "Crew van",
+      "years": {
+        "from": 2002,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The crew van of this nameplate, a body named in https://de.wikipedia.org/wiki/Opel_Vivaro (retrieved 2026-12-29); the register counts its seats. Opel names it Doppelkabine."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "MOVANO",
+        "namePattern": "^MOVANO\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "model": "MOVANO CREW VAN",
+      "bodyStyle": "Crew van",
+      "years": {
+        "from": 2011,
+        "to": 2024
+      },
+      "minVehicles": 10,
+      "note": "The crew van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Master (retrieved 2026-12-29); the register counts its seats. Opel names it Doppelkabine."
+    },
+    {
+      "make": "RENAULT",
+      "registerMake": "RENAULT",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRAFIC",
+        "namePattern": "^TRAFIC\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 305,
+              "to": 315
+            }
+          }
+        ]
+      },
+      "model": "TRAFIC VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2002,
+        "to": 2024
+      },
+      "minVehicles": 12,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Trafic (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "RENAULT",
+      "registerMake": "RENAULT",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRAFIC",
+        "namePattern": "^TRAFIC\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 345,
+              "to": 355
+            }
+          }
+        ]
+      },
+      "model": "TRAFIC VAN L2",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2005,
+        "to": 2024
+      },
+      "minVehicles": 15,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Trafic (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "RENAULT",
+      "registerMake": "RENAULT",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRAFIC",
+        "namePattern": "^TRAFIC\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "model": "TRAFIC CREW VAN",
+      "bodyStyle": "Crew van",
+      "years": {
+        "from": 2002,
+        "to": 2024
+      },
+      "minVehicles": 15,
+      "note": "The crew van of this nameplate, a body named in https://en.wikipedia.org/wiki/Renault_Trafic (retrieved 2026-12-29); the register counts its seats."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "CADDY",
+        "namePattern": "^CADDY\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true,
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 255,
+              "to": 272
+            }
+          }
+        ]
+      },
+      "model": "CADDY VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 1996,
+        "to": 2020
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Volkswagen_Caddy (retrieved 2026-12-29); the register counts its seats and size. The Caddy of the types 9K and 2K; the van of the fifth Caddy is the Caddy Cargo."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "CADDY",
+        "namePattern": "^CADDY\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 298,
+              "to": 303
+            }
+          }
+        ]
+      },
+      "model": "CADDY MAXI VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2008,
+        "to": 2020
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Volkswagen_Caddy (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "CADDY",
+        "namePattern": "^CADDY\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 274,
+              "to": 278
+            }
+          }
+        ]
+      },
+      "model": "CADDY CARGO",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2021,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Volkswagen_Caddy (retrieved 2026-12-29); the register counts its seats and size. Volkswagen names the van of the fifth Caddy the Caddy Cargo."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "CADDY",
+        "namePattern": "^CADDY\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 295,
+              "to": 299
+            }
+          }
+        ]
+      },
+      "model": "CADDY CARGO MAXI",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2021,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Volkswagen_Caddy (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSPORTER",
+        "namePattern": "^TRANSPORTER\\b(?!.*(D\\.C|\\bDC\\b|DOUBLE))(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true,
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 290,
+              "to": 312
+            }
+          }
+        ]
+      },
+      "model": "TRANSPORTER VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2000,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Volkswagen_Transporter_(T5) (retrieved 2026-12-29); the register counts its seats and size. T4 vans have no seats recorded; a double cab says so in its commercial name (D.C.) and is left out."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSPORTER",
+        "namePattern": "^TRANSPORTER\\b(?!.*(D\\.C|\\bDC\\b|DOUBLE))(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "seatsUnrecorded": true,
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 330,
+              "to": 352
+            }
+          }
+        ]
+      },
+      "model": "TRANSPORTER VAN L2",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2001,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Volkswagen_Transporter_(T5) (retrieved 2026-12-29); the register counts its seats and size. T4 vans have no seats recorded; a double cab says so in its commercial name (D.C.) and is left out."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "TRANSPORTER",
+        "namePattern": "^TRANSPORTER\\b(?!.*(E-TECH|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "model": "TRANSPORTER CREW VAN",
+      "bodyStyle": "Crew van",
+      "years": {
+        "from": 2003,
+        "to": 2024
+      },
+      "minVehicles": 20,
+      "note": "The crew van of this nameplate, a body named in https://en.wikipedia.org/wiki/Volkswagen_Transporter_(T5) (retrieved 2026-12-29); the register counts its seats. The closed van with a second row, not the pickup (TRANSPORTER DOUBLE CAB)."
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "registerMake": "MERCEDES-BENZ",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "VITO",
+        "namePattern": "^(639 )?VITO\\b(?!.*TOURER)",
+        "seats": {
+          "from": 2,
+          "to": 3
+        }
+      },
+      "model": "VITO VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2004,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Mercedes-Benz_Vito (retrieved 2026-12-29); the register counts its seats. The types 639 and 447; the register names the 638 by its engine only (108 CDI)."
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "registerMake": "MERCEDES-BENZ",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "VITO",
+        "namePattern": "^(639 )?VITO\\b(?!.*TOURER)",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "model": "VITO MIXTO",
+      "bodyStyle": "Crew van",
+      "years": {
+        "from": 2004,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The crew van of this nameplate, a body named in https://en.wikipedia.org/wiki/Mercedes-Benz_Vito (retrieved 2026-12-29); the register counts its seats. Mercedes-Benz names the closed van with a second row the Vito Mixto (https://en.wikipedia.org/wiki/Mercedes-Benz_Vito calls it crewcab)."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PROACE",
+        "namePattern": "^PROACE\\b(?!.*(CITY|MAX|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 298,
+              "to": 302
+            }
+          },
+          {
+            "wheelbase": {
+              "from": 326,
+              "to": 330
+            },
+            "length": {
+              "from": 490,
+              "to": 500
+            }
+          }
+        ]
+      },
+      "model": "PROACE VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2013,
+        "to": 2026
+      },
+      "minVehicles": 15,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Toyota_ProAce (retrieved 2026-12-29); the register counts its seats and size. The short wheelbase to 2016, the Medium body from 2016."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PROACE",
+        "namePattern": "^PROACE\\b(?!.*(CITY|MAX|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "length": {
+              "from": 455,
+              "to": 465
+            }
+          }
+        ]
+      },
+      "model": "PROACE VAN COMPACT",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2017,
+        "to": 2022
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Toyota_ProAce (retrieved 2026-12-29); the register counts its seats and size. Toyota names the 4.61 m body Compact."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PROACE",
+        "namePattern": "^PROACE\\b(?!.*(CITY|MAX|ELECTRIC))",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 310,
+              "to": 314
+            }
+          },
+          {
+            "wheelbase": {
+              "from": 326,
+              "to": 330
+            },
+            "length": {
+              "from": 528,
+              "to": 536
+            }
+          }
+        ]
+      },
+      "model": "PROACE VAN LONG",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2014,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Toyota_ProAce (retrieved 2026-12-29); the register counts its seats and size. Toyota names the 5.31 m body Long; to 2016 the long wheelbase."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PROACE",
+        "namePattern": "^PROACE\\b(?!.*(CITY|MAX|ELECTRIC))",
+        "seats": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "model": "PROACE CREW VAN",
+      "bodyStyle": "Crew van",
+      "years": {
+        "from": 2014,
+        "to": 2025
+      },
+      "minVehicles": 10,
+      "note": "The crew van of this nameplate, a body named in https://en.wikipedia.org/wiki/Toyota_ProAce (retrieved 2026-12-29); the register counts its seats."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PROACE",
+        "namePattern": "^PROACE CITY\\b(?!.*ELECTRIC)",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 278,
+              "to": 280
+            }
+          }
+        ]
+      },
+      "model": "PROACE CITY VAN",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2020,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo (retrieved 2026-12-29); the register counts its seats and size."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [],
+      "inrichting": "gesloten opbouw",
+      "van": {
+        "registerName": "PROACE",
+        "namePattern": "^PROACE CITY\\b(?!.*ELECTRIC)",
+        "seats": {
+          "from": 2,
+          "to": 3
+        },
+        "sizes": [
+          {
+            "wheelbase": {
+              "from": 295,
+              "to": 300
+            }
+          }
+        ]
+      },
+      "model": "PROACE CITY VAN LONG",
+      "bodyStyle": "Panel van",
+      "years": {
+        "from": 2020,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The panel van of this nameplate, a body named in https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo (retrieved 2026-12-29); the register counts its seats and size. Toyota names the 4.75 m body Long."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [
+        "VIVARO",
+        "VIVARO-B",
+        "VIVARO COMBI"
+      ],
+      "inrichting": "MPV",
+      "model": "VIVARO COMBI",
+      "bodyStyle": "Passenger van",
+      "years": {
+        "from": 2004,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The passenger van with side windows and up to nine seats, named the Vivaro Combi in https://de.wikipedia.org/wiki/Opel_Vivaro (retrieved 2026-12-29). The Vivaro Life has its own commercial name and is not counted."
+    },
+    {
+      "make": "KIA",
+      "registerMake": "KIA",
+      "commercialNames": [
+        "RIO"
+      ],
+      "inrichting": [
+        "hatchback",
+        "stationwagen",
+        "MPV"
+      ],
+      "model": "RIO HATCHBACK",
+      "bodyStyle": "Hatchback",
+      "years": {
+        "from": 2001,
+        "to": 2023
+      },
+      "minVehicles": 20,
+      "note": "The hatchback beside the four-door sedan. The register files its body under three labels, by year; the sedan has its own, and the Netherlands sold no other Rio. Body named in https://en.wikipedia.org/wiki/Kia_Rio (retrieved 2026-12-29)."
+    },
+    {
+      "make": "NISSAN",
+      "registerMake": "NISSAN",
+      "commercialNames": [
+        "ALMERA"
+      ],
+      "inrichting": "hatchback",
+      "doors": 4,
+      "model": "ALMERA 5-DOOR",
+      "bodyStyle": "Five-door hatchback",
+      "years": {
+        "from": 1996,
+        "to": 2006
+      },
+      "minVehicles": 20,
+      "note": "The five-door hatchback, by its four side doors: never the three-door, the saloon or the Almera Tino. Body named in https://en.wikipedia.org/wiki/Nissan_Almera (retrieved 2026-12-29)."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [
+        "AVENSIS"
+      ],
+      "inrichting": "hatchback",
+      "model": "AVENSIS LIFTBACK",
+      "bodyStyle": "Liftback",
+      "years": {
+        "from": 1998,
+        "to": 2008
+      },
+      "minVehicles": 20,
+      "note": "The five-door liftback of the first two generations; the third was sold as a saloon and an estate only. Body named in https://en.wikipedia.org/wiki/Toyota_Avensis (retrieved 2026-12-29)."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [
+        "COROLLA"
+      ],
+      "inrichting": "hatchback",
+      "doors": 4,
+      "model": "COROLLA LIFTBACK",
+      "bodyStyle": "Liftback",
+      "years": {
+        "from": 1998,
+        "to": 2001
+      },
+      "minVehicles": 20,
+      "note": "The five-door of the E110, 4.27-4.29 m long in the register against 4.10-4.12 m for the three-door hatchback. Body named in https://en.wikipedia.org/wiki/Toyota_Corolla_(E110) (retrieved 2026-12-29)."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [
+        "COROLLA"
+      ],
+      "inrichting": "hatchback",
+      "doors": 4,
+      "model": "COROLLA HATCHBACK",
+      "bodyStyle": "Hatchback",
+      "years": {
+        "from": 2002,
+        "to": 2007
+      },
+      "minVehicles": 20,
+      "note": "The five-door hatchback of the E120, by its four side doors; the three-door has its own row. Body named in https://en.wikipedia.org/wiki/Toyota_Corolla_(E120) (retrieved 2026-12-29)."
+    },
+    {
+      "make": "RENAULT",
+      "registerMake": "RENAULT",
+      "commercialNames": [
+        "LAGUNA",
+        "LAGUNA RN 1.8 E2",
+        "LAGUNA RT 1.8",
+        "LAGUNA RT 1.8 E2",
+        "LAGUNA RN 1.8",
+        "LAGUNA RT 2.0 E2",
+        "LAGUNA RXE 2.0 E2",
+        "LAGUNA RN 2.0 E2",
+        "LAGUNA V6 3.0 E2",
+        "LAGUNA RN 2.2D",
+        "LAGUNA RT 2.2D",
+        "LAGUNA V6 3.0 AUTOMATIC",
+        "LAGUNA RN",
+        "LAGUNA RT",
+        "LAGUNA RXE",
+        "LAGUNA V6"
+      ],
+      "inrichting": "hatchback",
+      "model": "LAGUNA HATCHBACK",
+      "bodyStyle": "Hatchback",
+      "years": {
+        "from": 1994,
+        "to": 2013
+      },
+      "minVehicles": 20,
+      "note": "The five-door hatchback beside the estate and the coupé. Body named in https://en.wikipedia.org/wiki/Renault_Laguna (retrieved 2026-12-29)."
+    },
+    {
+      "make": "RENAULT",
+      "registerMake": "RENAULT",
+      "commercialNames": [
+        "LAGUNA",
+        "LAGUNA BREAK",
+        "LAGUNA BREAK RT 1.8",
+        "LAGUNA BREAK RT 2.0",
+        "LAGUNA BREAK RN 1.8",
+        "LAGUNA 2.0 DCI",
+        "LAGUNA BREAK FAM. RT 1.8",
+        "LAGUNA BREAK RN 2.2 D",
+        "LAGUNA GRANDTOUR",
+        "LAGUNA GRAND TOUR",
+        "LAGUNA NEVADA",
+        "LAGUNA BREAK RN",
+        "LAGUNA BREAK RT"
+      ],
+      "inrichting": "stationwagen",
+      "model": "LAGUNA ESTATE",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1996,
+        "to": 2014
+      },
+      "minVehicles": 10,
+      "note": "The estate (Break, Grandtour, Sport Tourer in other markets). Body named in https://en.wikipedia.org/wiki/Renault_Laguna (retrieved 2026-12-29)."
+    },
+    {
+      "make": "RENAULT",
+      "registerMake": "RENAULT",
+      "commercialNames": [
+        "LAGUNA"
+      ],
+      "inrichting": "coupe",
+      "model": "LAGUNA COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2009,
+        "to": 2012
+      },
+      "minVehicles": 20,
+      "note": "The two-door coupé of the third generation. Body named in https://en.wikipedia.org/wiki/Renault_Laguna (retrieved 2026-12-29)."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [
+        "VECTRA",
+        "VECTRA-C-CC",
+        "VECTRA-B-CC",
+        "VECTRA C1.8NZ HATCHBACK E2",
+        "VECTRA C1.6NZ HATCHBACK U9",
+        "VECTRA C1.8NZ HATCHBACK U9",
+        "VECTRA 1.7D HATCHBACK",
+        "VECTRA X1.6SZ HATCHBACK E2",
+        "VECTRA C1.8NZ HATCHBACK AUT. E2",
+        "VECTRA C2.0NE HATCHBACK E2",
+        "VECTRA C1.6NZ HATCHBACK E2",
+        "VECTRA C2.0NE HATCHBACK U9",
+        "VECTRA GT C1.8NZ HATCHBACK U9",
+        "VECTRA C2.5XE HATCHBACK E2",
+        "VECTRA C1.7DT HATCHBACK",
+        "VECTRA C2.5XE HATCHBACK AUTOMATIC E2",
+        "VECTRA GT C2.0NE HATCHBACK E2",
+        "VECTRA GT C2.0NE HATCHBACK U9",
+        "VECTRA C 1.6 NZ HATCHBACK U9",
+        "VECTRA C1.7DR HATCHBACK",
+        "VECTRA C2.0NE HATCHBACK AUTOMATIC E2",
+        "VECTRA GT C2.0XE HATCHBACK E2"
+      ],
+      "inrichting": "hatchback",
+      "model": "VECTRA HATCHBACK",
+      "bodyStyle": "Hatchback",
+      "years": {
+        "from": 1990,
+        "to": 2009
+      },
+      "minVehicles": 10,
+      "note": "The five-door hatchback (CC) of the Vectra A, B and C beside the saloon and the estate. The Signum is its own model. Body named in https://en.wikipedia.org/wiki/Opel_Vectra (retrieved 2026-12-29)."
+    },
+    {
+      "make": "MAZDA",
+      "registerMake": "MAZDA",
+      "commercialNames": [
+        "6",
+        "MAZDA6"
+      ],
+      "inrichting": "hatchback",
+      "model": "6 HATCHBACK",
+      "bodyStyle": "Hatchback",
+      "years": {
+        "from": 2002,
+        "to": 2012
+      },
+      "minVehicles": 20,
+      "note": "The five-door hatchback of the first two generations; the later 6 has none, and the electric 6e is its own model. Body named in https://en.wikipedia.org/wiki/Mazda6 (retrieved 2026-12-29)."
+    },
+    {
+      "make": "FORD",
+      "registerMake": "FORD",
+      "commercialNames": [
+        "MONDEO",
+        "MONDEO 1.8 CLX E2",
+        "MONDEO 1.6 CLX E2",
+        "MONDEO 1.8 GLX E2",
+        "MONDEO 1.8I",
+        "MONDEO 2.0I",
+        "MONDEO 1.6I",
+        "MONDEO 1.8I A",
+        "MONDEO 2.0 GHIA E2",
+        "MONDEO 2.0 GLX E2",
+        "MONDEO 1.8TD",
+        "MONDEO 2.0 CLX E2",
+        "MONDEO 1.8TD CLX",
+        "MONDEO 1.8TD GLX",
+        "MONDEO 2.0 SI E2",
+        "MONDEO 2.5 24V",
+        "MONDEO 2.5I",
+        "MONDEO 1.6 GLX E2",
+        "MONDEO 2.5 V6",
+        "MONDEO 2.0I A",
+        "MONDEO 2.5I A"
+      ],
+      "inrichting": "hatchback",
+      "model": "MONDEO HATCHBACK",
+      "bodyStyle": "Hatchback",
+      "years": {
+        "from": 1993,
+        "to": 2019
+      },
+      "minVehicles": 20,
+      "note": "The five-door hatchback beside the saloon and the estate. Body named in https://en.wikipedia.org/wiki/Ford_Mondeo (retrieved 2026-12-29)."
+    },
+    {
+      "make": "FORD",
+      "registerMake": "FORD",
+      "commercialNames": [
+        "MONDEO",
+        "MONDEO 1.8 CLX KOMBI E2",
+        "MONDEO 1.8I KOMBI",
+        "MONDEO 1.8TD KOMBI",
+        "MONDEO 1.8 GLX KOMBI E2",
+        "MONDEO 1.8I WAGON",
+        "MONDEO 1.8TD KOMBI CLX",
+        "MONDEO 1.8TD WAGON",
+        "MONDEO 1.6I KOMBI",
+        "MONDEO 2.0 GLX KOMBI E2",
+        "MONDEO 2.0I KOMBI",
+        "MONDEO 2.5 24V KOMBI",
+        "MONDEO 1.6 CLX KOMBI E2",
+        "MONDEO 2.0I WAGON",
+        "MONDEO 2.5 24V GHIA KOMBI",
+        "MONDEO 1.8TD KOMBI GLX",
+        "MONDEO 1.6I WAGON",
+        "MONDEO 2.0 CLX KOMBI E2",
+        "MONDEO 2.0I A WAGON"
+      ],
+      "inrichting": "stationwagen",
+      "model": "MONDEO ESTATE",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1993,
+        "to": 2005
+      },
+      "minVehicles": 10,
+      "note": "The estate of the first generations; later years come from Ford's own pages. Body named in https://en.wikipedia.org/wiki/Ford_Mondeo (retrieved 2026-12-29)."
+    },
+    {
+      "make": "FIAT",
+      "registerMake": "FIAT",
+      "commercialNames": [
+        "TIPO"
+      ],
+      "inrichting": "MPV",
+      "length": {
+        "from": 430,
+        "to": 445
+      },
+      "model": "TIPO HATCHBACK",
+      "bodyStyle": "Hatchback",
+      "years": {
+        "from": 2016,
+        "to": 2023
+      },
+      "minVehicles": 20,
+      "note": "The five-door hatchback. The register files it with the estate as an MPV: the hatchback is 4.37-4.39 m long, the estate 4.57 m. Body named in https://en.wikipedia.org/wiki/Fiat_Tipo_(2015) (retrieved 2026-12-29)."
+    },
+    {
+      "make": "SKODA",
+      "registerMake": "SKODA",
+      "commercialNames": [
+        "RAPID"
+      ],
+      "inrichting": "hatchback",
+      "model": "RAPID SPACEBACK",
+      "bodyStyle": "Hatchback",
+      "years": {
+        "from": 2013,
+        "to": 2019
+      },
+      "minVehicles": 20,
+      "note": "Skoda's name for the hatchback; the liftback saloon is the plain Rapid. Body named in https://de.wikipedia.org/wiki/%C5%A0koda_Rapid_(2012) (retrieved 2026-12-29)."
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "registerMake": "MERCEDES-BENZ",
+      "commercialNames": [
+        "CLK 200 KOMPRESSOR",
+        "CLK 320",
+        "CLK 230 KOMPRESSOR",
+        "CLK 200",
+        "CLK 240",
+        "CLK 280",
+        "CLK 350",
+        "CLK 500",
+        "CLK 320 CDI",
+        "CLK 430",
+        "CLK",
+        "CLK320",
+        "CLK200 KOMP",
+        "CLK 200 KOMP",
+        "CLK200 KOMPRESSOR",
+        "CLK230",
+        "320 CLK",
+        "CLK 200 K",
+        "CLK 320 CABRIO",
+        "CLK 430 CABRIOLET",
+        "CLK230 KOMP"
+      ],
+      "inrichting": "cabriolet",
+      "model": "CLK CABRIOLET",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 1998,
+        "to": 2009
+      },
+      "minVehicles": 20,
+      "note": "The cabriolet (A208, A209). The CLK 55 AMG and CLK 63 AMG are their own models. Body named in https://de.wikipedia.org/wiki/Mercedes-Benz_CLK (retrieved 2026-12-29)."
+    },
+    {
+      "make": "CHRYSLER",
+      "registerMake": "CHRYSLER",
+      "commercialNames": [
+        "CROSSFIRE",
+        "CROSSFIRE AUTO",
+        "CROSSFIRE CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "CROSSFIRE ROADSTER",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2004,
+        "to": 2007
+      },
+      "minVehicles": 20,
+      "note": "Chrysler's name for the open two-seater, built from 2004. Body named in https://de.wikipedia.org/wiki/Chrysler_Crossfire (retrieved 2026-12-29)."
+    },
+    {
+      "make": "RENAULT",
+      "registerMake": "RENAULT",
+      "commercialNames": [
+        "MEGANE",
+        "MEGANE COUPE CABRIOLET"
+      ],
+      "inrichting": "cabriolet",
+      "model": "MEGANE COUPE-CABRIOLET",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2004,
+        "to": 2015
+      },
+      "minVehicles": 20,
+      "note": "The folding-hardtop convertible of the second and third generations; the soft-top before it is the Megane Cabriolet. Body named in https://en.wikipedia.org/wiki/Renault_M%C3%A9gane (retrieved 2026-12-29)."
+    },
+    {
+      "make": "RENAULT",
+      "registerMake": "RENAULT",
+      "commercialNames": [
+        "MEGANE"
+      ],
+      "inrichting": "coupe",
+      "model": "MEGANE COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2009,
+        "to": 2016
+      },
+      "minVehicles": 20,
+      "note": "Renault's name for the third generation's three-door. Body named in https://de.wikipedia.org/wiki/Renault_M%C3%A9gane_III (retrieved 2026-12-29)."
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "registerMake": "MERCEDES-BENZ",
+      "commercialNames": [
+        "CLS 350",
+        "CLS 350 CDI",
+        "CLS 500 4MATIC",
+        "CLS 350 CDI 4MATIC",
+        "CLS 400 4MATIC",
+        "CLS 220 D",
+        "CLS 250 CDI",
+        "CLS 400",
+        "CLS 500",
+        "CLS 350 BLUETEC",
+        "CLS 350 D 4MATIC",
+        "CLS 350 D",
+        "CLS 250 D",
+        "CLS 350 BLUETEC 4MATIC",
+        "CLS 220 BLUETEC",
+        "CLS 250 BLUETEC",
+        "CLS 250 BLUETEC 4MATIC"
+      ],
+      "inrichting": "stationwagen",
+      "model": "CLS SHOOTING BRAKE",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2012,
+        "to": 2017
+      },
+      "minVehicles": 20,
+      "note": "Mercedes' name for the estate-bodied CLS (X218). The CLS 63 AMG is its own model. Body named in https://de.wikipedia.org/wiki/Mercedes-Benz_CLS (retrieved 2026-12-29)."
+    },
+    {
+      "make": "SKODA",
+      "registerMake": "SKODA",
+      "commercialNames": [
+        "ENYAQ 60",
+        "ENYAQ 80",
+        "ENYAQ 80X",
+        "ENYAQ 85",
+        "ENYAQ 85X"
+      ],
+      "inrichting": "hatchback",
+      "model": "ENYAQ COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2022,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The coupé-roofed Enyaq; the register files the SUV as a stationwagen. The RS is its own model. Body named in https://de.wikipedia.org/wiki/%C5%A0koda_Enyaq (retrieved 2026-12-29)."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [
+        "UP!",
+        "UP",
+        "UP 1.0",
+        "UP !",
+        "UP 1.0 MPI 44KW",
+        "UP! 1.0",
+        "UP 1.0 BMT 44KW",
+        "UP 1.0 MPI",
+        "UP 1.0 MPI 55KW"
+      ],
+      "inrichting": "hatchback",
+      "doors": 4,
+      "model": "UP 5-DOOR",
+      "bodyStyle": "Five-door hatchback",
+      "years": {
+        "from": 2012,
+        "to": 2022
+      },
+      "minVehicles": 20,
+      "note": "The five-door, by its four side doors: never the three-door or the e-up!. Body named in https://en.wikipedia.org/wiki/Volkswagen_Up (retrieved 2026-12-29)."
+    },
+    {
+      "make": "VOLVO",
+      "registerMake": "VOLVO",
+      "commercialNames": [
+        "740 U9",
+        "740 GL U9",
+        "740 GL A U9",
+        "740 GL",
+        "740 GLE U9",
+        "740",
+        "740 TURBO A U9",
+        "740 TURBO U9",
+        "740 GLE 16V U9",
+        "740 GL,GLE",
+        "740 TURBO",
+        "740 GLA.TD",
+        "740 GL DIESEL",
+        "740 GLE.A",
+        "740 GLE A U9",
+        "740 GL K6",
+        "740 GLT",
+        "740 GLT 16V U9",
+        "740 TURBO 16V UG"
+      ],
+      "inrichting": "stationwagen",
+      "model": "740 ESTATE",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1990,
+        "to": 1992
+      },
+      "minVehicles": 10,
+      "note": "The estate Volvo coded 745. Body named in https://en.wikipedia.org/wiki/Volvo_700_Series (retrieved 2026-12-29)."
+    },
+    {
+      "make": "VOLVO",
+      "registerMake": "VOLVO",
+      "commercialNames": [
+        "940",
+        "940 2.3 I.C.",
+        "940 2.3 I.C. AUT.",
+        "940 GL U9",
+        "940 POLAR 2.3 IC AUT.",
+        "940 POLAR U9",
+        "940 POLAR 2.3 IC",
+        "940 POLAR 2.3 I",
+        "940 GLE U9",
+        "940 GL A. U9",
+        "940 GL TURBO U9",
+        "940 SE TURBO U9",
+        "940 GLE A. U9",
+        "940 GL A U9",
+        "940 U9",
+        "940 POLAR 2.3 I AUT.",
+        "945",
+        "940 POLAR A. U9",
+        "940 2.3 T",
+        "940 GL",
+        "940 GL T.D.",
+        "940 2.3 T AUT.",
+        "940 POLAR",
+        "940 TURBO A U9",
+        "945 211",
+        "940 GL AUT",
+        "940 TURBO U9",
+        "940 2.4 T.D. AUT.",
+        "940,-GL",
+        "940 GL,940,-SE",
+        "940 GLE",
+        "940 GLE A T.D.",
+        "940 GLE A U9",
+        "940 GLE TURBO E2",
+        "940 POLAR 2.4 T.D.",
+        "940 POLAR 2.4 T.D.AUT.",
+        "940 POLAR T.D.",
+        "940 TURBO",
+        "945211",
+        "940,GL",
+        "940 GLE TURBO A. E2",
+        "945.211"
+      ],
+      "inrichting": "stationwagen",
+      "model": "940 ESTATE",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1991,
+        "to": 1998
+      },
+      "minVehicles": 20,
+      "note": "The estate Volvo coded 945. Body named in https://en.wikipedia.org/wiki/Volvo_900_Series (retrieved 2026-12-29)."
+    },
+    {
+      "make": "VOLVO",
+      "registerMake": "VOLVO",
+      "commercialNames": [
+        "960 2.5 I 24V AUT.",
+        "960 3.0 I 24V AUT.",
+        "960",
+        "960 2.5 I 24V",
+        "960 U9",
+        "964-965",
+        "965",
+        "960 2,5 24V",
+        "960 2.5I 24V AUT",
+        "960 2.5I 24V AUT.",
+        "960 3.0 I 24V AUT",
+        "960 TURBO 16V E2",
+        "965 252"
+      ],
+      "inrichting": "stationwagen",
+      "model": "960 ESTATE",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1991,
+        "to": 1997
+      },
+      "minVehicles": 5,
+      "note": "The estate Volvo coded 965; it became the V90. Body named in https://en.wikipedia.org/wiki/Volvo_900_Series (retrieved 2026-12-29). Few cars of 1991-1993 are left in the register, so the minimum is five; 1994-1997 each count 25 or more (2026-12-31)."
+    },
+    {
+      "make": "HONDA",
+      "registerMake": "HONDA",
+      "commercialNames": [
+        "CIVIC 5DR",
+        "CIVIC 5 DR",
+        "CIVIC"
+      ],
+      "inrichting": "hatchback",
+      "doors": 4,
+      "model": "CIVIC 5 DR",
+      "bodyStyle": "Five-door hatchback",
+      "years": {
+        "from": 2007,
+        "to": 2016
+      },
+      "minVehicles": 20,
+      "note": "The five-door hatchback, by its four side doors; the register's own name for it carries the earlier years. Body named in https://en.wikipedia.org/wiki/Honda_Civic_(eighth_generation) (retrieved 2026-12-29)."
+    },
+    {
+      "make": "DACIA",
+      "registerMake": "DACIA",
+      "commercialNames": [
+        "LOGAN",
+        "LOGAN MCV STEPWAY SIGNATUE"
+      ],
+      "inrichting": "stationwagen",
+      "length": {
+        "from": 451,
+        "to": 455
+      },
+      "model": "LOGAN MCV STEPWAY",
+      "bodyStyle": "Raised estate",
+      "years": {
+        "from": 2017,
+        "to": 2020
+      },
+      "minVehicles": 20,
+      "note": "The raised estate with wheel-arch and sill cladding. The register writes it and the plain Logan MCV as LOGAN; the Stepway is 4.53 m long, the MCV 4.49 m. Body and both lengths named in https://en.wikipedia.org/wiki/Dacia_Logan (retrieved 2026-12-29)."
+    },
+    {
+      "make": "DACIA",
+      "registerMake": "DACIA",
+      "commercialNames": [
+        "LOGAN",
+        "LOGAN BREAK",
+        "LOGAN MCV",
+        "LOGAN MCV 90"
+      ],
+      "inrichting": "stationwagen",
+      "length": {
+        "from": 447,
+        "to": 450
+      },
+      "model": "LOGAN MCV",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2013,
+        "to": 2020
+      },
+      "minVehicles": 20,
+      "note": "The second-generation estate, 4.49 m long, sold from 2013. Never the 4.53 m Stepway. Body named in https://en.wikipedia.org/wiki/Dacia_Logan (retrieved 2026-12-29)."
+    },
+    {
+      "make": "LAND ROVER",
+      "registerMake": "LAND ROVER",
+      "commercialNames": [
+        "FREELANDER"
+      ],
+      "inrichting": "stationwagen",
+      "doors": 3,
+      "model": "FREELANDER 3-DOOR",
+      "bodyStyle": "Three-door SUV",
+      "years": {
+        "from": 2001,
+        "to": 2006
+      },
+      "minVehicles": 20,
+      "note": "The three-door hardback of the first Freelander; the register counts its tailgate as the third door and files the softback as a cabriolet, which is not counted. The Freelander 2 had no three-door. Body named in https://en.wikipedia.org/wiki/Land_Rover_Freelander (retrieved 2026-12-29)."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [
+        "LAND CRUISER",
+        "LANDCRUISER",
+        "LANDCRUISER 90 SERIES",
+        "LANDCRUISER 90 3.4 V6 AUT. 3D",
+        "LANDCRUISER 90 3.0 D4-D 3D HRB"
+      ],
+      "inrichting": [
+        "MPV",
+        "stationwagen",
+        "terreinvoertuig"
+      ],
+      "wheelbase": {
+        "from": 235,
+        "to": 239
+      },
+      "model": "LAND CRUISER 90 3-DOOR",
+      "bodyStyle": "Three-door SUV",
+      "years": {
+        "from": 1997,
+        "to": 2002
+      },
+      "minVehicles": 3,
+      "note": "The short body of the J90: 2.37 m wheelbase, the five-door 2.675 m. Bodies and wheelbases named in https://en.wikipedia.org/wiki/Toyota_Land_Cruiser_Prado (retrieved 2026-12-29)."
+    },
+    {
+      "make": "TOYOTA",
+      "registerMake": "TOYOTA",
+      "commercialNames": [
+        "LAND CRUISER",
+        "LANDCRUISER",
+        "LAND CRUISER (120SERIES)",
+        "LAND CRUISER 3.0 D-4D 3D VX HRB ATM"
+      ],
+      "inrichting": [
+        "MPV",
+        "stationwagen",
+        "terreinvoertuig",
+        "hatchback"
+      ],
+      "wheelbase": {
+        "from": 244,
+        "to": 247
+      },
+      "model": "LAND CRUISER 120 3-DOOR",
+      "bodyStyle": "Three-door SUV",
+      "years": {
+        "from": 2003,
+        "to": 2009
+      },
+      "minVehicles": 3,
+      "note": "The short body of the J120: 2.455 m wheelbase, the five-door 2.79 m. Bodies and wheelbases named in https://en.wikipedia.org/wiki/Toyota_Land_Cruiser_Prado (retrieved 2026-12-29)."
+    },
+    {
+      "make": "JEEP",
+      "registerMake": "JEEP",
+      "commercialNames": [
+        "WRANGLER",
+        "WRANGLER SPORT",
+        "WRANGLER SAHARA"
+      ],
+      "inrichting": [
+        "MPV",
+        "cabriolet",
+        "stationwagen"
+      ],
+      "wheelbase": {
+        "from": 241,
+        "to": 247
+      },
+      "model": "WRANGLER 2-DOOR",
+      "bodyStyle": "Two-door SUV",
+      "years": {
+        "from": 2007,
+        "to": 2021
+      },
+      "minVehicles": 3,
+      "note": "The two-door sold beside the four-door Wrangler Unlimited since 2007: 2.42 m wheelbase (JK) and 2.46 m (JL), the four-door 2.95 m and 3.01 m. Before 2007 the Wrangler had two doors only, so the plain name is that car. Bodies and wheelbases named in https://en.wikipedia.org/wiki/Jeep_Wrangler_(JK) and https://en.wikipedia.org/wiki/Jeep_Wrangler_(JL) (retrieved 2026-12-29)."
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "registerMake": "MERCEDES-BENZ",
+      "commercialNames": [
+        "A 160",
+        "A 160 D",
+        "A 160 CDI",
+        "A 180",
+        "A 180 D",
+        "A 180 CDI",
+        "A 200",
+        "A 200 D",
+        "A 200 CDI",
+        "A 200 4MATIC",
+        "A 200 D 4MATIC",
+        "A 200 CDI 4MATIC",
+        "A 220",
+        "A 220 D",
+        "A 220 CDI",
+        "A 220 4MATIC",
+        "A 220 D 4MATIC",
+        "A 220 CDI 4MATIC",
+        "A 250",
+        "A 250 E",
+        "A 250 E PLUG-IN HYBRID",
+        "A 250 4MATIC",
+        "A 250 SPORT"
+      ],
+      "inrichting": "stationwagen",
+      "doors": 5,
+      "model": "A CLASS HATCHBACK",
+      "bodyStyle": "Hatchback",
+      "years": {
+        "from": 2018,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The five-door hatchback, from the year the A-Class saloon (V177) joined it; before that the plain name is the hatchback. The register files the hatchback as a stationwagen with five doors and the saloon as a sedan. AMG models are their own models. Bodies named in https://en.wikipedia.org/wiki/Mercedes-Benz_A-Class (retrieved 2026-12-29)."
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "registerMake": "VOLKSWAGEN",
+      "commercialNames": [
+        "TIGUAN",
+        "TIGUAN ALLSPACE"
+      ],
+      "inrichting": "stationwagen",
+      "length": {
+        "from": 469,
+        "to": 474
+      },
+      "model": "TIGUAN ALLSPACE",
+      "bodyStyle": "Long-wheelbase SUV",
+      "years": {
+        "from": 2017,
+        "to": 2024
+      },
+      "minVehicles": 20,
+      "note": "The long body of the second Tiguan, 4.70-4.73 m, which the register writes as TIGUAN; the short one is 4.51 m or less and the third generation 4.54 m. Body and length named in https://en.wikipedia.org/wiki/Volkswagen_Tiguan (retrieved 2026-12-29)."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [
+        "OMEGA",
+        "OMEGA-B-CARAVAN",
+        "OMEGA CARAVAN",
+        "OMEGA-A-CARAVAN",
+        "OMEGA A CARAVAN",
+        "OMEGA CARAVAN C20NE U9",
+        "OMEGA CARAVAN C20NE AUTOMATIC U9",
+        "OMEGA CARAVAN C20NE AUTOMATIC E2",
+        "OMEGA CARAVAN C2.0NE U9",
+        "OMEGA CARAVAN C2.4NE U9",
+        "OMEGA CARAVAN C24NE U9",
+        "OMEGA CARAVAN C26NE U9",
+        "OMEGA CARAVAN C26NE AUTOMATIC U9",
+        "OMEGA CARAVAN 2.3YD",
+        "OMEGA CARAVAN 2.3DTR",
+        "OMEGA CARAVAN C2.3D",
+        "OMEGA CARAVAN C3.0J AUTO-MATIC U9",
+        "OMEGA STATION WAGON",
+        "OMEGA STATION WAGON 2.5DT",
+        "OMEGA STATION WAGON C20NE E2",
+        "OMEGA STATION WAGON C24NE E2",
+        "OMEGA STATION WAGON C26NE E2",
+        "OMEGA STATION WAGON C3.0SEJ E2",
+        "OMEGA STATION WAGON X2.0SE",
+        "OMEGA STATION WAGON X2.0SE AUTOMATIC",
+        "OMEGA STATION WAGON X2.0XEV",
+        "OMEGA STATION WAGON X2.0XEV E2",
+        "OMEGA STATION WAGON X2.5DT",
+        "OMEGA STATION WAGON X2.5XE",
+        "OMEGA STATION WAGON X2.5XE E2",
+        "OMEGA STATION WAGON X2.5XE AUTOMATIC"
+      ],
+      "inrichting": "stationwagen",
+      "model": "OMEGA CARAVAN",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1990,
+        "to": 2003
+      },
+      "minVehicles": 5,
+      "note": "Opel's name for the estate of the Omega A and B, which the Dutch register also writes as STATION WAGON. The MV6 is its own model. Body named in https://en.wikipedia.org/wiki/Opel_Omega (retrieved 2026-12-29)."
+    },
+    {
+      "make": "OPEL",
+      "registerMake": "OPEL",
+      "commercialNames": [
+        "VECTRA",
+        "VECTRA STATION WAGON",
+        "VECTRA-B-CARAVAN",
+        "VECTRA CARAVAN",
+        "VECTRA-C-STATION WAGON",
+        "VECTRA-C-STATIONWAGON"
+      ],
+      "inrichting": "stationwagen",
+      "model": "VECTRA STATION WAGON",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1997,
+        "to": 2010
+      },
+      "minVehicles": 5,
+      "note": "The estate of the Vectra B (Caravan) and C, under the register's most used name for it. The Signum is its own model. Body named in https://en.wikipedia.org/wiki/Opel_Vectra (retrieved 2026-12-29)."
+    },
+    {
+      "make": "PORSCHE",
+      "registerMake": "PORSCHE",
+      "commercialNames": [
+        "911 CARRERA",
+        "911 CARRERA CABRIO",
+        "911 CARRERA CABRIOLET",
+        "911 CARRERA CABRIOLET AUTOMATIC E2",
+        "911 CARRERA CABRIOLET E2",
+        "911 CARRERA CABRIOLET FB",
+        "911 CARRERA CABRIOLET K6",
+        "911 CARRERA CABRIOLET TL",
+        "911 CARRERA CABRIOLET U9",
+        "911 CARRERA 2",
+        "911 CARRERA 2 CABRIOLET",
+        "911 CARRERA 2 CABRIOLET AUTOMATIC U9",
+        "911 CARRERA 2 CABRIOLET TL U9",
+        "911 CARRERA 2 CABRIOLET U9"
+      ],
+      "inrichting": "cabriolet",
+      "model": "911 CARRERA CABRIOLET",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 1990,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "Porsche names the open 911 the Cabriolet: its history of the G series (https://newsroom.porsche.com/en/press-kits/60-Years-Porsche-911/2.-Generation---Design-und-Modellvarianten.html) dates the 911 SC Cabriolet to 1983 and the 911 Carrera, which replaced the SC, to September 1983. The rear-drive Carrera of 1989-1994 is registered as Carrera 2 and is the same body. Not the Targa, the Speedster, the SC or the Carrera 4. Retrieved 2026-12-30."
+    },
+    {
+      "make": "PORSCHE",
+      "registerMake": "PORSCHE",
+      "commercialNames": [
+        "911 CARRERA 4",
+        "911 CARRERA 4 CABRIOLET",
+        "911 CARRERA 4 CABRIOLET U9"
+      ],
+      "inrichting": "cabriolet",
+      "model": "911 CARRERA 4 CABRIOLET",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 1990,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "The all-wheel-drive Carrera as a Cabriolet, named in https://en.wikipedia.org/wiki/Porsche_964 and https://en.wikipedia.org/wiki/Porsche_997. Not the Targa 4 or the 4S. Retrieved 2026-12-30."
+    },
+    {
+      "make": "PORSCHE",
+      "registerMake": "PORSCHE",
+      "commercialNames": [
+        "911 CARRERA S",
+        "911 CARRERA S CABRIO",
+        "911 CARRERA S CABRIOLET"
+      ],
+      "inrichting": "cabriolet",
+      "model": "911 CARRERA S CABRIOLET",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2005,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "Named 911 Carrera S Cabriolet in https://en.wikipedia.org/wiki/Porsche_997 and https://en.wikipedia.org/wiki/Porsche_991 and by Porsche Cars North America on 2019-01-08 (https://newsroom.porsche.com/dam/jcr:3dd42513-0899-4559-b868-611130899d23/3%20-%20The%202020%20Porsche%20911%20Carrera%20S%20and%204S%20Cabriolet.pdf). Retrieved 2026-12-30."
+    },
+    {
+      "make": "PORSCHE",
+      "registerMake": "PORSCHE",
+      "commercialNames": [
+        "911 CARRERA 4S",
+        "911 CARRERA 4S CABRIO",
+        "911 CARRERA 4S CABRIOLET"
+      ],
+      "inrichting": "cabriolet",
+      "model": "911 CARRERA 4S CABRIOLET",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2003,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "Named 911 Carrera 4S Cabriolet in https://en.wikipedia.org/wiki/Porsche_996, https://en.wikipedia.org/wiki/Porsche_997 and https://en.wikipedia.org/wiki/Porsche_991 and by Porsche Cars North America on 2019-01-08 (https://newsroom.porsche.com/dam/jcr:3dd42513-0899-4559-b868-611130899d23/3%20-%20The%202020%20Porsche%20911%20Carrera%20S%20and%204S%20Cabriolet.pdf). Not the Targa 4S. Retrieved 2026-12-30."
+    },
+    {
+      "make": "PORSCHE",
+      "registerMake": "PORSCHE",
+      "commercialNames": [
+        "911 CARRERA GTS",
+        "911 CARRERA GTS CABRIOLET"
+      ],
+      "inrichting": "cabriolet",
+      "model": "911 CARRERA GTS CABRIOLET",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2010,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "Porsche names the body 911 Carrera GTS Cabriolet: technical data for the 2017 Porsche models (https://pnr-prd2-pub2.newsroom.porsche.com/dam/jcr:48c46ea8-77ba-42f0-9891-ddff55e82cb4/PCNA18_1000_us.pdf.PDF). Not the Targa 4 GTS. Retrieved 2026-12-30."
+    },
+    {
+      "make": "PORSCHE",
+      "registerMake": "PORSCHE",
+      "commercialNames": [
+        "911 CARRERA 4 GTS",
+        "911 CARRERA 4 GTS CABRIOLET"
+      ],
+      "inrichting": "cabriolet",
+      "model": "911 CARRERA 4 GTS CABRIOLET",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2011,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "Porsche names the body 911 Carrera 4 GTS Cabriolet: technical data for the 2017 Porsche models (https://pnr-prd2-pub2.newsroom.porsche.com/dam/jcr:48c46ea8-77ba-42f0-9891-ddff55e82cb4/PCNA18_1000_us.pdf.PDF). Not the Targa 4 GTS. Retrieved 2026-12-30."
+    },
+    {
+      "make": "PORSCHE",
+      "registerMake": "PORSCHE",
+      "commercialNames": [
+        "911 TURBO",
+        "911 TURBO CABRIOLET"
+      ],
+      "inrichting": "cabriolet",
+      "model": "911 TURBO CABRIOLET",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2004,
+        "to": 2023
+      },
+      "minVehicles": 3,
+      "note": "Porsche dates the first 911 Turbo Cabriolet to spring 1987 and the next to summer 2003, with one in each generation since: The 911 Turbo generations (https://newsroom.porsche.com/en/press-kits/50-years-porsche-turbo/The-911-Turbo-generations.html). Not the Turbo S. Retrieved 2026-12-30."
+    },
+    {
+      "make": "PORSCHE",
+      "registerMake": "PORSCHE",
+      "commercialNames": [
+        "911 TURBO S",
+        "911 TURBO S CABRIOLET"
+      ],
+      "inrichting": "cabriolet",
+      "model": "911 TURBO S CABRIOLET",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2004,
+        "to": 2026
+      },
+      "minVehicles": 3,
+      "note": "Named 911 Turbo S Cabriolet in https://en.wikipedia.org/wiki/Porsche_996 and https://en.wikipedia.org/wiki/Porsche_991. None between the 996, which ended in 2005, and the Turbo S of 2010. Retrieved 2026-12-30."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "M6",
+        "M6 COUPE"
+      ],
+      "inrichting": "coupe",
+      "model": "M6 COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2005,
+        "to": 2017
+      },
+      "minVehicles": 3,
+      "note": "The two-door M6, E63 (2005-2010) and F13 (from 2012), beside the convertible and the four-door Gran Coupe: https://en.wikipedia.org/wiki/BMW_M6. The register files each body apart. Not the M635CSi of the 1980s. Retrieved 2026-12-30."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "430I",
+        "430I GRAN COUPE"
+      ],
+      "inrichting": "sedan",
+      "model": "430I GRAN COUPE",
+      "bodyStyle": "Four-door coupe",
+      "years": {
+        "from": 2016,
+        "to": 2025
+      },
+      "minVehicles": 3,
+      "note": "The four-door 4 Series is the Gran Coupe and the register files it as a sedan; the 430i replaced the 428i in 2016: https://en.wikipedia.org/wiki/BMW_4_Series_(F32). Joins the existing 430i Gran Coupe row. Retrieved 2026-12-30."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "430I",
+        "430I COUPE"
+      ],
+      "inrichting": "coupe",
+      "model": "430I COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2016,
+        "to": 2025
+      },
+      "minVehicles": 3,
+      "note": "The two-door 430i, on sale from 2016: https://en.wikipedia.org/wiki/BMW_4_Series_(F32). Joins the existing 430i Coupe row; not the Gran Coupe. Retrieved 2026-12-30."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "430I",
+        "430I CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "430I CONVERTIBLE",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2016,
+        "to": 2024
+      },
+      "minVehicles": 3,
+      "note": "The open 430i, on sale from 2016: https://en.wikipedia.org/wiki/BMW_4_Series_(F32). Joins the existing 430i Convertible row. Retrieved 2026-12-30."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "M235I XDRIVE",
+        "M235I XDRIVE GRAN COUPE"
+      ],
+      "inrichting": "sedan",
+      "model": "M235I XDRIVE GRAN COUPE",
+      "bodyStyle": "Four-door coupe",
+      "years": {
+        "from": 2019,
+        "to": 2025
+      },
+      "minVehicles": 3,
+      "note": "The four-door F44 is the BMW M235i xDrive Gran Coupe: https://en.wikipedia.org/wiki/BMW_2_Series_(F44). The coupe and convertible of 2014-2016 carry the same badge and are filed apart. Retrieved 2026-12-30."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "M850I XDRIVE",
+        "M850I XDRIVE COUPE"
+      ],
+      "inrichting": "coupe",
+      "model": "M850I XDRIVE COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2018,
+        "to": 2025
+      },
+      "minVehicles": 3,
+      "note": "The two-door G15: https://en.wikipedia.org/wiki/BMW_8_Series_(G14). Joins the existing M850i xDrive Coupe row; not the convertible or the Gran Coupe. Retrieved 2026-12-30."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "M850I XDRIVE",
+        "M850I XDRIVE CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "M850I XDRIVE CONVERTIBLE",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2018,
+        "to": 2025
+      },
+      "minVehicles": 3,
+      "note": "The open G14: https://en.wikipedia.org/wiki/BMW_8_Series_(G14). Joins the existing M850i xDrive Convertible row. Retrieved 2026-12-30."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "M850I XDRIVE",
+        "M850I XDRIVE GRAN COUPE"
+      ],
+      "inrichting": "sedan",
+      "model": "M850I XDRIVE GRAN COUPE",
+      "bodyStyle": "Four-door coupe",
+      "years": {
+        "from": 2019,
+        "to": 2025
+      },
+      "minVehicles": 3,
+      "note": "The four-door G16, filed as a sedan: https://en.wikipedia.org/wiki/BMW_8_Series_(G14). Joins the existing M850i xDrive Gran Coupe row. Retrieved 2026-12-30."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "M3 CS"
+      ],
+      "inrichting": "sedan",
+      "model": "M3 CS SEDAN",
+      "bodyStyle": "Sedan",
+      "years": {
+        "from": 2018,
+        "to": 2025
+      },
+      "minVehicles": 3,
+      "note": "A limited-run four-door M3: BMW, The new BMW M3 CS, 2018-05-24 (https://www.press.bmwgroup.com/middle-east/article/detail/T0281419EN/the-new-bmw-m3-cs?language=en), and the second one of 2023 (https://en.wikipedia.org/wiki/BMW_M3). The M3 CS Touring is filed as an estate. Retrieved 2026-12-30."
+    },
+    {
+      "make": "AUDI",
+      "registerMake": "AUDI",
+      "commercialNames": [
+        "A5",
+        "AUDI A5",
+        "A5 COUPE"
+      ],
+      "inrichting": "coupe",
+      "model": "A5 COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2007,
+        "to": 2011
+      },
+      "minVehicles": 3,
+      "note": "The two-door 8T, on sale from 2007 and named the A5 Coupé beside the Cabriolet and the five-door Sportback: https://en.wikipedia.org/wiki/Audi_A5. The register used the bare A5 for every body until 2011 and A5 COUPE after. Joins the existing A5 Coupe row; not the Sportback or the Cabriolet. Retrieved 2026-12-30."
+    },
+    {
+      "make": "AUDI",
+      "registerMake": "AUDI",
+      "commercialNames": [
+        "S5",
+        "AUDI S5",
+        "S5 COUPE"
+      ],
+      "inrichting": "coupe",
+      "model": "S5 COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2007,
+        "to": 2011
+      },
+      "minVehicles": 3,
+      "note": "The two-door S5, first sold in 2007 beside the A5 Coupé: https://en.wikipedia.org/wiki/Audi_A5. Joins the existing S5 Coupe row; not the Sportback, the Cabriolet or the RS 5. Retrieved 2026-12-30."
+    },
+    {
+      "make": "AUDI",
+      "registerMake": "AUDI",
+      "commercialNames": [
+        "A5",
+        "AUDI A5",
+        "A5 SPORTBACK"
+      ],
+      "inrichting": "hatchback",
+      "model": "A5 SPORTBACK",
+      "bodyStyle": "Five-door liftback",
+      "years": {
+        "from": 2009,
+        "to": 2010
+      },
+      "minVehicles": 3,
+      "note": "The five-door A5, on sale from September 2009: https://en.wikipedia.org/wiki/Audi_A5. The register files it as a hatchback. Joins the existing A5 Sportback row; not the coupe. Retrieved 2026-12-30."
+    },
+    {
+      "make": "AUDI",
+      "registerMake": "AUDI",
+      "commercialNames": [
+        "S5",
+        "AUDI S5",
+        "S5 SPORTBACK"
+      ],
+      "inrichting": "hatchback",
+      "model": "S5 SPORTBACK",
+      "bodyStyle": "Five-door liftback",
+      "years": {
+        "from": 2010,
+        "to": 2011
+      },
+      "minVehicles": 3,
+      "note": "The five-door S5 beside the A5 Sportback: https://en.wikipedia.org/wiki/Audi_A5. The register files it as a hatchback. Joins the existing S5 Sportback row; not the coupe. Retrieved 2026-12-30."
+    },
+    {
+      "make": "RENAULT",
+      "registerMake": "RENAULT",
+      "commercialNames": [
+        "CLIO",
+        "CLIO 90",
+        "CLIO 1.5"
+      ],
+      "inrichting": "stationwagen",
+      "model": "CLIO SPORT TOURER",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2008,
+        "to": 2020
+      },
+      "minVehicles": 20,
+      "note": "The estate of the third (4.20-4.23 m) and fourth (4.27 m) Clio, sold as the Clio Estate, Grandtour or Sport Tourer by market; the register files the hatchback as a hatchback. The fifth generation has no estate, so the 2021 stragglers stay out. Bodies named in https://en.wikipedia.org/wiki/Renault_Clio (retrieved 2026-12-30)."
+    },
+    {
+      "make": "KIA",
+      "registerMake": "KIA",
+      "commercialNames": [
+        "CEED",
+        "CEE D",
+        "CEE'D"
+      ],
+      "inrichting": "stationwagen",
+      "model": "CEED SPORTSWAGON",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2012,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "length": {
+        "from": 448,
+        "to": 463
+      },
+      "note": "The estate of the second (4.51 m) and third (4.60 m) Ceed, Kia's Ceed Sportswagon; the hatchback is 4.31 m. The ProCeed and XCeed have their own commercial names. Body named in https://en.wikipedia.org/wiki/Kia_Ceed (retrieved 2026-12-30)."
+    },
+    {
+      "make": "KIA",
+      "registerMake": "KIA",
+      "commercialNames": [
+        "OPTIMA"
+      ],
+      "inrichting": "stationwagen",
+      "model": "OPTIMA SPORTSWAGON",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2016,
+        "to": 2020
+      },
+      "minVehicles": 20,
+      "note": "The estate of the fourth Optima, shown in Geneva in 2016. Body named in https://en.wikipedia.org/wiki/Kia_K5 (retrieved 2026-12-30)."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "306",
+        "306 BREAK AUT."
+      ],
+      "inrichting": "stationwagen",
+      "model": "306 ESTATE",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1997,
+        "to": 2002
+      },
+      "minVehicles": 10,
+      "note": "The estate (Break), 4.34 m long. Body named in https://en.wikipedia.org/wiki/Peugeot_306 (retrieved 2026-12-30)."
+    },
+    {
+      "make": "PEUGEOT",
+      "registerMake": "PEUGEOT",
+      "commercialNames": [
+        "406",
+        "406 3.0 V6 BREAK"
+      ],
+      "inrichting": "stationwagen",
+      "model": "406 ESTATE",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1997,
+        "to": 2004
+      },
+      "minVehicles": 10,
+      "note": "The estate (Break), 4.74 m long. Body named in https://en.wikipedia.org/wiki/Peugeot_406 (retrieved 2026-12-30)."
+    },
+    {
+      "make": "SAAB",
+      "registerMake": "SAAB",
+      "commercialNames": [
+        "SAAB 9-5",
+        "9-5",
+        "9-5 2.3T",
+        "9-5 2.3LPT",
+        "9-5 2.0T",
+        "9-5 2.3T BIOPOWER",
+        "9-5 2.0T BIOPOWER"
+      ],
+      "inrichting": "stationwagen",
+      "model": "9-5 SPORTCOMBI",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2006,
+        "to": 2010
+      },
+      "minVehicles": 20,
+      "note": "The estate of the first 9-5 under Saab's later name, sold to 2010; its rows of 1999-2005 are the 9-5 WAGON; the second 9-5 was sold as a saloon only. Body named in https://en.wikipedia.org/wiki/Saab_9-5 (retrieved 2026-12-30)."
+    },
+    {
+      "make": "SAAB",
+      "registerMake": "SAAB",
+      "commercialNames": [
+        "SAAB 9-3",
+        "9-3"
+      ],
+      "inrichting": "stationwagen",
+      "model": "9-3 SPORTCOMBI",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2005,
+        "to": 2012
+      },
+      "minVehicles": 20,
+      "note": "The estate of the second 9-3, on sale from 2005. Body named in https://en.wikipedia.org/wiki/Saab_9-3 (retrieved 2026-12-30)."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "M6",
+        "M6 CABRIO"
+      ],
+      "inrichting": "cabriolet",
+      "model": "M6 CONVERTIBLE",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2006,
+        "to": 2018
+      },
+      "minVehicles": 3,
+      "note": "The open M6, E64 (2006-2010) and F12 (from 2012), beside the coupe and the four-door Gran Coupe: https://en.wikipedia.org/wiki/BMW_M6. Joins the existing M6 Convertible row. Retrieved 2026-12-31."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "418D",
+        "418I",
+        "420D",
+        "420D XDRIVE",
+        "420I",
+        "420I XDRIVE",
+        "425D",
+        "428I",
+        "428I XDRIVE",
+        "430D",
+        "430D XDRIVE",
+        "430I",
+        "430I XDRIVE",
+        "435D XDRIVE",
+        "435I",
+        "435I XDRIVE",
+        "440I",
+        "440I XDRIVE",
+        "M440I",
+        "M440I XDRIVE",
+        "4 SERIES",
+        "4ER REIHE",
+        "428I GRAN COUPE",
+        "430I GRAN COUPE",
+        "435I GRAN COUPE",
+        "440I GRAN COUPE"
+      ],
+      "inrichting": "sedan",
+      "model": "4 SERIES GRAN COUPE",
+      "bodyStyle": "Four-door coupe",
+      "years": {
+        "from": 2014,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The 4 Series with four side doors is the Gran Coupe, on sale from 2014, and the register files it as a sedan: https://en.wikipedia.org/wiki/BMW_4_Series_(F32). The electric i4 is not counted. Joins the existing 4 Series Gran Coupe row. Retrieved 2026-12-31."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "418D",
+        "418I",
+        "420D",
+        "420D XDRIVE",
+        "420I",
+        "420I XDRIVE",
+        "425D",
+        "428I",
+        "428I XDRIVE",
+        "430D",
+        "430D XDRIVE",
+        "430I",
+        "430I XDRIVE",
+        "435D XDRIVE",
+        "435I",
+        "435I XDRIVE",
+        "440I",
+        "440I XDRIVE",
+        "M440I",
+        "M440I XDRIVE",
+        "4 SERIES",
+        "4ER REIHE"
+      ],
+      "inrichting": "coupe",
+      "model": "4 SERIES COUPE",
+      "bodyStyle": "Coupe",
+      "years": {
+        "from": 2013,
+        "to": 2026
+      },
+      "minVehicles": 20,
+      "note": "The two-door 4 Series, on sale from 2013, beside the convertible and the Gran Coupe: https://en.wikipedia.org/wiki/BMW_4_Series_(F32). The M4 is not counted. Joins the existing 4 Series Coupe row. Retrieved 2026-12-31."
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "registerMake": "MERCEDES-BENZ",
+      "commercialNames": [
+        "C 180",
+        "C 180 T-LIMOUSINE",
+        "C 200",
+        "C 200 CDI",
+        "C 200 KOMPRESSOR",
+        "C 220 CDI",
+        "C 220 DIESEL",
+        "C 230",
+        "C 230 KOMPRESSOR",
+        "C 230 T-LIMOUSINE",
+        "C 240",
+        "C 250 TURBODIESEL",
+        "C 270 CDI",
+        "C 280",
+        "C 280 T",
+        "C 320"
+      ],
+      "inrichting": "stationwagen",
+      "model": "C-CLASS ESTATE",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 1996,
+        "to": 2001
+      },
+      "minVehicles": 5,
+      "note": "The first C-Class estate (S202, from 1996) and the first year of the S203: https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W202) and https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W203). AMG names are not counted. Ends in 2001 because the 2002-2005 estate is the published C-Class Wagon row. Retrieved 2026-12-31."
+    },
+    {
+      "make": "SKODA",
+      "registerMake": "SKODA",
+      "commercialNames": [
+        "FABIA",
+        "FABIA COMBI",
+        "FABIA COMBI 1.2"
+      ],
+      "inrichting": "stationwagen",
+      "model": "FABIA COMBI",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2001,
+        "to": 2007
+      },
+      "minVehicles": 20,
+      "note": "Skoda's name for the estate, sold in three generations: https://en.wikipedia.org/wiki/%C5%A0koda_Fabia. The register files most of them as FABIA with the estate body. Joins the existing Fabia Combi rows. Other years are published by another source and keep their row. Retrieved 2026-12-31."
+    },
+    {
+      "make": "SKODA",
+      "registerMake": "SKODA",
+      "commercialNames": [
+        "FABIA",
+        "FABIA COMBI",
+        "FABIA COMBI 1.2"
+      ],
+      "inrichting": "stationwagen",
+      "model": "FABIA COMBI",
+      "bodyStyle": "Estate",
+      "years": {
+        "from": 2021,
+        "to": 2022
+      },
+      "minVehicles": 20,
+      "note": "Skoda's name for the estate, sold in three generations: https://en.wikipedia.org/wiki/%C5%A0koda_Fabia. The register files most of them as FABIA with the estate body; the few cars of 2023 are the last of the third generation and are left out. Joins the existing Fabia Combi rows. Other years are published by another source and keep their row. Retrieved 2026-12-31."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "630I",
+        "630I CABRIO",
+        "640D",
+        "640D XDRIVE",
+        "640I",
+        "640I XDRIVE",
+        "645CI",
+        "645 CI",
+        "645CI CABRIO",
+        "645 CI CABRIO",
+        "650I",
+        "650 I",
+        "650I CABRIO",
+        "650I XDRIVE",
+        "6ER REIHE",
+        "6 SERIES"
+      ],
+      "inrichting": "cabriolet",
+      "model": "6 SERIES CONVERTIBLE",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2004,
+        "to": 2005
+      },
+      "minVehicles": 5,
+      "note": "The open 6 Series, E64 (from 2004) and F12 (from 2011): https://en.wikipedia.org/wiki/BMW_6_Series_(E63) and https://en.wikipedia.org/wiki/BMW_6_Series_(F06/F12/F13). The M6 is its own model. Joins the existing 6 Series Convertible row. Other years are published by another source and keep their row. Retrieved 2026-12-31."
+    },
+    {
+      "make": "BMW",
+      "registerMake": "BMW",
+      "commercialNames": [
+        "630I",
+        "630I CABRIO",
+        "640D",
+        "640D XDRIVE",
+        "640I",
+        "640I XDRIVE",
+        "645CI",
+        "645 CI",
+        "645CI CABRIO",
+        "645 CI CABRIO",
+        "650I",
+        "650 I",
+        "650I CABRIO",
+        "650I XDRIVE",
+        "6ER REIHE",
+        "6 SERIES"
+      ],
+      "inrichting": "cabriolet",
+      "model": "6 SERIES CONVERTIBLE",
+      "bodyStyle": "Convertible",
+      "years": {
+        "from": 2011,
+        "to": 2011
+      },
+      "minVehicles": 5,
+      "note": "The open 6 Series, E64 (from 2004) and F12 (from 2011): https://en.wikipedia.org/wiki/BMW_6_Series_(E63) and https://en.wikipedia.org/wiki/BMW_6_Series_(F06/F12/F13). The M6 is its own model. Joins the existing 6 Series Convertible row. Other years are published by another source and keep their row. Retrieved 2026-12-31."
     }
   ]
 }

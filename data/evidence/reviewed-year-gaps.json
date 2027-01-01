@@ -124,6 +124,536 @@
       ],
       "reason": "Between two cars of the name: the Justy sold in Europe is last registered new in 2012, and in Japan the catalog lists no Justy between the first, which ended in 1994, and the current one, from November 2016.",
       "url": "https://www.carsensor.net/catalog/subaru/justy/"
+    },
+    {
+      "make": "AUDI",
+      "model": "RS 6 Avant",
+      "years": [
+        2005,
+        2006,
+        2007
+      ],
+      "reason": "Audi's RS 6 history: the first RS 6 ended with the C5 line, shortly after the RS 6 plus of 2004, and the second came in 2008.",
+      "url": "https://www.audi.com/en/the-audi-rs-6-avant-and-the-new-audi-rs-6-avant-performance-12345/history-12358"
+    },
+    {
+      "make": "AUDI",
+      "model": "RS 6 Avant",
+      "years": [
+        2011,
+        2012
+      ],
+      "reason": "Audi's RS 6 history: the second RS 6 closed with the plus lines of 2010 and the third generation, an Avant only, came in 2013. Toyota Japan's used-car catalogue dates the end of the second to 2010-09.",
+      "url": "https://www.audi.com/en/the-audi-rs-6-avant-and-the-new-audi-rs-6-avant-performance-12345/history-12358"
+    },
+    {
+      "make": "ACURA",
+      "model": "TL Type-S",
+      "years": [
+        2004,
+        2005,
+        2006
+      ],
+      "reason": "Between two cars of the name: Acura's Type S timeline dates the TL Type S to 2002-2003 and 2007-2008 only.",
+      "url": "https://acuranews.com/en-US/releases/acura-type-s-timeline-and-milestones"
+    },
+    {
+      "make": "HONDA",
+      "model": "CIVIC TYPE R",
+      "years": [
+        2006
+      ],
+      "reason": "Between two Type R generations in Japan: Carsensor's model catalogue dates one to August 2005 and the next from March 2007.",
+      "url": "https://www.carsensor.net/catalog/honda/civic_type_r/"
+    },
+    {
+      "make": "RENAULT",
+      "model": "MEGANE CABRIOLET",
+      "years": [
+        2004
+      ],
+      "reason": "Between two generations: Carsensor's Japanese model catalogue dates one to September 2003 and the next from January 2005.",
+      "url": "https://www.carsensor.net/catalog/renault/megane_cabriolet/"
+    },
+    {
+      "make": "DAIHATSU",
+      "model": "Hijet Deck Van",
+      "years": [
+        1999
+      ],
+      "reason": "Between two generations in Japan: Carsensor's model catalogue dates one to December 1998 and the next from February 2000.",
+      "url": "https://www.carsensor.net/catalog/daihatsu/hijet_deck_van/"
+    },
+    {
+      "make": "MAZDA",
+      "model": "B2300",
+      "years": [
+        1998,
+        1999,
+        2000
+      ],
+      "reason": "The four-cylinder B-Series was the B2500 in these model years: FuelEconomy.gov lists B2300 to 1997 and from 2001, and B2500 (2000: '2500') from 1998 to 2001.",
+      "url": "https://web.archive.org/web/20261129155802id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip"
+    },
+    {
+      "make": "MAZDA",
+      "model": "B3000",
+      "years": [
+        2009
+      ],
+      "reason": "FuelEconomy.gov's last B3000 is model year 2008; its 2009 Mazda pickups are the B2300 and B4000. The 2010 row is a New Zealand registration year.",
+      "url": "https://web.archive.org/web/20261129155802id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip"
+    },
+    {
+      "make": "MAZDA",
+      "model": "B2000",
+      "years": [
+        1988,
+        1989
+      ],
+      "reason": "FuelEconomy.gov's last U.S. B2000 is model year 1987; its 1988 and 1989 Mazda pickups are the B2200 and B2600. The 1990 row is a New Zealand registration year.",
+      "url": "https://web.archive.org/web/20261129155802id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip"
+    },
+    {
+      "make": "MAZDA",
+      "model": "B2500",
+      "years": [
+        2002
+      ],
+      "reason": "FuelEconomy.gov's last U.S. B2500 is model year 2001; the 2002 four-cylinder truck is the B2300. The 2003 row is an Australian and New Zealand year.",
+      "url": "https://web.archive.org/web/20261129155802id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip"
+    },
+    {
+      "make": "DODGE",
+      "model": "Durango SRT Hellcat",
+      "years": [
+        2022
+      ],
+      "reason": "Dodge built the first Durango SRT Hellcat for the 2021 model year only and brought it back for 2023.",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=24059"
+    },
+    {
+      "make": "ROUSH PERFORMANCE",
+      "model": "Stage 3 Mustang",
+      "years": [
+        2005
+      ],
+      "reason": "Roush's release of 2005-02-04 says the next Stage 3 Mustang goes into production in September 2005 and is built as a 2006 model; EPA lists none for 2005.",
+      "url": "https://web.archive.org/web/20120115081647/http://www.roushperformance.com:80/blog/2005/02/roush-serves-up-stage-3-plans-for-hungry-enthusiasts-1/"
+    },
+    {
+      "make": "ROUSH PERFORMANCE",
+      "model": "Stage 3 Mustang",
+      "years": [
+        2018
+      ],
+      "reason": "Roush's 2018 vehicle list has the Stage 1, Stage 2 and JackHammer Mustangs and no Stage 3; EPA lists none for 2018.",
+      "url": "https://web.archive.org/web/20180614175417/https://www.roushperformance.com/"
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Van",
+      "years": [
+        1990
+      ],
+      "reason": "EPA lists the Van through the 1989 model year and its successor, the Previa, from 1991; no Toyota van for 1990.",
+      "url": "https://web.archive.org/web/20251130234524id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv"
+    },
+    {
+      "make": "HONDA",
+      "model": "Inspire",
+      "years": [
+        2017
+      ],
+      "reason": "The Japanese Inspire had ended and the Chinese one was launched on 25 October 2018: Dongfeng Honda's site of 2 October 2017 lists no Inspire in its range. The 2016 row is a Malaysian register entry.",
+      "url": "https://web.archive.org/web/20171002/http://www.dongfeng-honda.com/"
+    },
+    {
+      "make": "AUDI",
+      "model": "100 Wagon",
+      "years": [
+        1990,
+        1991
+      ],
+      "reason": "EPA lists the 100 only as a sedan for 1990 and 1991; the estate of those years is the 200 quattro Wagon.",
+      "url": "https://web.archive.org/web/20251130234524id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv"
+    },
+    {
+      "make": "NISSAN",
+      "model": "200SX",
+      "years": [
+        1989
+      ],
+      "reason": "EPA lists the 200SX through the 1988 model year and its successor, the 240SX, from 1989; the 1990-1994 rows are register entries of other markets.",
+      "url": "https://web.archive.org/web/20251130234524id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv"
+    },
+    {
+      "make": "CADILLAC",
+      "model": "Hearse",
+      "years": [
+        2012,
+        2013,
+        2014
+      ],
+      "reason": "EPA lists the Funeral Coach / Hearse through 2011 and none for 2012; from 2013 it names the XTS Hearse, a row of its own. The later Hearse rows are Dutch register entries.",
+      "url": "https://web.archive.org/web/20251130234524id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv"
+    },
+    {
+      "make": "BMW",
+      "model": "Alpina B7",
+      "years": [
+        2009,
+        2010,
+        2016
+      ],
+      "reason": "Between generations of the U.S. car: EPA lists the Alpina B7 for 2007-2008, 2011-2015 and 2017-2022, none for 2009, 2010 or 2016.",
+      "url": "https://web.archive.org/web/20261001033158/https://www.fueleconomy.gov/feg/epadata/vehicles.csv"
+    },
+    {
+      "make": "MITSUOKA",
+      "model": "Viewt",
+      "years": [
+        2011
+      ],
+      "reason": "Not sold new in 2011: the second generation ended in 2010, Mitsuoka's lineup page of June 2011 shows the Viewt only among its approved used cars, and the third generation came in May 2012.",
+      "url": "https://web.archive.org/web/20110629011659/http://www.mitsuoka-motor.com/lineup/"
+    },
+    {
+      "make": "HONDA",
+      "model": "Today",
+      "years": [
+        1999,
+        2000,
+        2001
+      ],
+      "reason": "Two different vehicles: Honda Japan's archive ends the Today car in 1998, and the Today carried from 2002 is a scooter.",
+      "url": "https://www.honda.co.jp/auto-archive/today/"
+    },
+    {
+      "make": "HONDA",
+      "model": "Z",
+      "years": [
+        1996,
+        1997
+      ],
+      "reason": "Two different vehicles: the Z of 1995 is a motorcycle in a New Zealand register, and Honda put the Z kei car on sale on 9 October 1998.",
+      "url": "https://global.honda/jp/news/1998/498108b.html"
+    },
+    {
+      "make": "FORD",
+      "model": "F-150 SVT Lightning",
+      "years": [
+        1996,
+        1997,
+        1998
+      ],
+      "reason": "Between the two Lightning generations: Ford Performance's year list runs 1993, 1994, 1995, 1999 to 2004.",
+      "url": "https://web.archive.org/web/20210513033210/https://performance.ford.com/enthusiasts/collector-vehicles/svt/f-150-lightning/1999.html"
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "Kodiak",
+      "years": [
+        1997
+      ],
+      "reason": "GM filed its 1997 medium-duty conventional trucks as the C Series: service bulletin 667302 (April 1997, NHTSA communication 52342) covers the Kodiak through 1996 and the Chevrolet C Series for 1997. The name is back in GM's 1998 recall filings in Canada.",
+      "url": "https://api.nhtsa.gov/safetyIssues/byNhtsaId?filter=issueType&filterValue=manufacturerCommunications&nhtsaId=52342"
+    },
+    {
+      "make": "GMC",
+      "model": "TopKick",
+      "years": [
+        1997
+      ],
+      "reason": "GM filed its 1997 medium-duty conventional trucks as the C Series: service bulletin 667302 (April 1997, NHTSA communication 52342) covers the TopKick through 1996 and the GMC C Series for 1997. The name is back in GM's 1998 recall filings in Canada.",
+      "url": "https://api.nhtsa.gov/safetyIssues/byNhtsaId?filter=issueType&filterValue=manufacturerCommunications&nhtsaId=52342"
+    },
+    {
+      "make": "MITSUOKA",
+      "model": "Rock Star",
+      "years": [
+        2022
+      ],
+      "reason": "Mitsuoka built its 200 Rock Stars in 2019, 2020 and 2021. The 2023 row is a Malaysian registration year, and no source dates a car to 2022.",
+      "url": "https://web.archive.org/web/20210820065848/https://www.mitsuoka-motor.com/lineup/rock-star/"
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "Corvette",
+      "years": [
+        1983
+      ],
+      "reason": "Chevrolet sold no 1983 Corvette: GM's Vehicle Information Kits run from 1953 to 1982 and go on with 1984, and none exists for 1983.",
+      "url": "https://www.gm.com/heritage/archive/vehicle-information-kits"
+    },
+    {
+      "make": "DODGE",
+      "model": "Ram 1500 Quad Cab",
+      "years": [
+        2011,
+        2012
+      ],
+      "reason": "The Ram pickup became its own make from the 2011 model year: NHTSA files the 2011 1500 Quad Cab under RAM and no Ram pickup under Dodge. The 2013 Dodge row is a Dutch registration under the old make name.",
+      "url": "https://api.nhtsa.gov/SafetyRatings/modelyear/2011/make/RAM"
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Classic",
+      "years": [
+        1997
+      ],
+      "reason": "Toyota built its 100 Classics in 1996. The 1998 row is a New Zealand register year, and no source dates a car to 1997.",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60011116/index.html"
+    },
+    {
+      "make": "CHANGAN",
+      "model": "CS15",
+      "years": [
+        2018
+      ],
+      "reason": "Changan issued no 2018 model year of the CS15 (Autohome, 2019-03-21): the versions listed go from 2017款 to 2019款.",
+      "url": "https://www.autohome.com.cn/news/201903/931466.html"
+    },
+    {
+      "make": "JAGUAR",
+      "model": "Super V8",
+      "years": [
+        2004
+      ],
+      "reason": "The DriveClean guide lists the Super V8 for 2002, 2003 and 2005 to 2009, and none for 2004.",
+      "url": "https://driveclean.ca.gov/taxonomy/term/36683"
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "Defender 110",
+      "years": [
+        2017,
+        2018,
+        2019
+      ],
+      "reason": "The New Zealand register holds no Defender 110 between vehicle years 2016 and 2020: the first Defender ended in 2016 and the new one began in 2020.",
+      "url": "https://services.arcgis.com/CXBb7LAjgIIdcsPt/arcgis/rest/services/MVR_Mar26/FeatureServer/0/query?where=MAKE%3D%27LAND%20ROVER%27%20AND%20MODEL%20LIKE%20%27%25DEFENDER%25%27%20AND%20SUBMODEL%20LIKE%20%27%25110%25%27&groupByFieldsForStatistics=MODEL%2CSUBMODEL%2CVEHICLE_YEAR&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%5D&f=json"
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HiLux Extra Cab Chassis",
+      "years": [
+        2016
+      ],
+      "reason": "Toyota Australia said in September 2017 that it had brought back the extra cab-chassis, last sold with the previous generation.",
+      "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=e069d93e-0656-48cf-8116-beb02f89a219"
+    },
+    {
+      "make": "PORSCHE",
+      "model": "911 CARRERA GTS CABRIOLET",
+      "years": [
+        2013
+      ],
+      "reason": "Between generations: the Dutch register dates the last 997 GTS cabriolets to 2012, and Porsche presented the second-generation GTS on 2014-10-08.",
+      "url": "https://newsroom.porsche.com/en/products/the-new-porsche-911-carrera-gts-models-10756.html"
+    },
+    {
+      "make": "PORSCHE",
+      "model": "911 CARRERA 4 GTS CABRIOLET",
+      "years": [
+        2013
+      ],
+      "reason": "Between generations: the Dutch register dates the last 997 GTS cabriolets to 2012, and Porsche presented the second-generation GTS on 2014-10-08.",
+      "url": "https://newsroom.porsche.com/en/products/the-new-porsche-911-carrera-gts-models-10756.html"
+    },
+    {
+      "make": "BMW",
+      "model": "M6 COUPE",
+      "years": [
+        2011,
+        2012
+      ],
+      "reason": "Between generations: BMW ended the E63 M6 in 2010 and the F13 coupe followed as a 2013 model.",
+      "url": "https://en.wikipedia.org/wiki/BMW_M6"
+    },
+    {
+      "make": "BMW",
+      "model": "M3 CS SEDAN",
+      "years": [
+        2020,
+        2021,
+        2022
+      ],
+      "reason": "Between the two limited-run cars: the F80 M3 CS of 2018 and the G80 M3 CS presented in 2023.",
+      "url": "https://en.wikipedia.org/wiki/BMW_M3"
+    },
+    {
+      "make": "BAC",
+      "model": "Mono",
+      "years": [
+        2021,
+        2022,
+        2026
+      ],
+      "reason": "BAC dates its Mono 2011-2016, 2016-2020 and 2023-2025, then the Model Year 2027 car. Only the Mono R, its own model, is dated 2021 and 2022.",
+      "url": "https://www.bac-mono.com/model-heritage-evolution"
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "Silverado 1500HD",
+      "years": [
+        2004
+      ],
+      "reason": "Chevrolet badged the 1500HD as the 2500 for the 2004 model year and went back to 1500HD for 2005.",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation)"
+    },
+    {
+      "make": "ROLLS-ROYCE",
+      "model": "Phantom Coupe",
+      "years": [
+        2018,
+        2019
+      ],
+      "reason": "The Phantom VII coupe is last a 2017 model in EPA's file (archived 2026-10-01), and the Phantom VIII has no coupe; the 2020 row is a later registration in Malaysia.",
+      "url": "https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv"
+    },
+    {
+      "make": "ISUZU",
+      "model": "Amigo",
+      "years": [
+        1995,
+        1996,
+        1997
+      ],
+      "reason": "FuelEconomy.gov's lists of 1995, 1996 and 1997 Isuzu vehicles (archived in 2009) name the Rodeo and no Amigo; the Amigo is on the lists to 1994 and again from 1998.",
+      "url": "https://webarchive.library.unt.edu/eot2008/20090822015122mp_/http://www.fueleconomy.gov/feg/bymake/Isuzu1996.shtml"
+    },
+    {
+      "make": "LAMBORGHINI",
+      "model": "Gallardo Superleggera",
+      "years": [
+        2009
+      ],
+      "reason": "California certified the first Superleggera for 2007 and 2008 only; the next one is the LP 570-4 Superleggera, dated from 2010 to 2014.",
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Gallardo"
+    },
+    {
+      "make": "JAGUAR",
+      "model": "XJR",
+      "years": [
+        2010,
+        2011,
+        2012
+      ],
+      "reason": "Natural Resources Canada's ratings list the XJR to 2009 and again from 2014; for 2011 to 2013 the supercharged saloon is the XJ Supercharged and XJ Supersport.",
+      "url": "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/42495676-28b7-40f3-b0e0-3d7fe005ca56/download/my1995-2014-fuel-consumption-ratings-5-cycle.csv"
+    },
+    {
+      "make": "BENTLEY",
+      "model": "Continental R",
+      "years": [
+        2002
+      ],
+      "reason": "The EPA fuel economy file lists only the Arnage for Bentley in 2002; the Continental R is listed to 2001 and again for 2003.",
+      "url": "https://web.archive.org/web/20251130234524id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv"
+    },
+    {
+      "make": "BENTLEY",
+      "model": "Continental T",
+      "years": [
+        2002
+      ],
+      "reason": "The EPA fuel economy file lists only the Arnage for Bentley in 2002; the Continental T is listed to 2001 and again for 2003.",
+      "url": "https://web.archive.org/web/20251130234524id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv"
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "CLK 55 AMG Cabriolet",
+      "years": [
+        2003
+      ],
+      "reason": "The EPA's 2003 list has only the CLK55 AMG coupe; the cabriolet is listed for 2002 and again from 2004.",
+      "url": "https://webarchive.library.unt.edu/eot2008/20090822015122mp_/http://www.fueleconomy.gov/feg/bymake/Mercedes-Benz2003.shtml"
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "E 63 AMG Wagon",
+      "years": [
+        2010,
+        2011
+      ],
+      "reason": "The EPA's 2010 and 2011 lists have only the E63 AMG saloon; Mercedes-Benz brought the wagon back for 2012.",
+      "url": "https://webarchive.library.unt.edu/web/20121014012143id_/http://www.fueleconomy.gov/feg/bymake/Mercedes-Benz2011.shtml"
+    },
+    {
+      "make": "PEUGEOT",
+      "model": "308 CC",
+      "years": [
+        2013
+      ],
+      "reason": "Sold in 2013: the catalog already carries that year's car as '308CC', the spelling of the EEA CO2 monitoring data and the Australian Green Vehicle Guide, so a '308 CC' row would list one car twice.",
+      "url": "https://www.greenvehicleguide.gov.au/"
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "Camaro Z28",
+      "years": [
+        1975,
+        1976
+      ],
+      "reason": "Chevrolet dropped the Z28 option for 1975 and brought the Z28 back as its own model in the spring of 1977.",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(second_generation)"
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "Camaro Z28",
+      "years": [
+        1988,
+        1989,
+        1990
+      ],
+      "reason": "The 1988 line dropped the Z28 and kept the IROC-Z in its place; the Z28 returned for 1991.",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(third_generation)"
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "230 CE",
+      "years": [
+        1986
+      ],
+      "reason": "Series production of the 123 series coupes ended in August 1985 and the 124 series coupe was introduced in March 1987.",
+      "url": "https://web.archive.org/web/2023id_/https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/123-series-coups-1977---1985.xhtml?oid=4589"
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "Vitara",
+      "years": [
+        2001
+      ],
+      "reason": "The Colombian register that dates the Chevrolet Vitara counts cars of model years 1993-2000 and 2002-2014 and none of 2001.",
+      "url": "https://www.datos.gov.co/d/x9pp-pcn5"
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "model": "Pointer",
+      "years": [
+        1997
+      ],
+      "reason": "Two cars share the name: the Escort-based Brazilian Pointer, which the Brazilian register dates to 1996, and the Mexican Pointer, a Gol, which Volkswagen de Mexico sold from 1998.",
+      "url": "https://expansion.mx/autos/2008/12/02/adios-al-pointer-y-al-derby"
+    },
+    {
+      "make": "FIAT",
+      "model": "500e",
+      "years": [
+        2020
+      ],
+      "reason": "Two cars share the name: the American 500e, which ended with 2019, and the electric 500 sold in Europe, of which the UK registration table counts none before 2021.",
+      "url": "https://assets.publishing.service.gov.uk/media/6aad4b1ef1f8d2a39605fa1b/df_VEH0160_UK.csv"
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "Cobalt SS Sedan",
+      "years": [
+        2008
+      ],
+      "reason": "The 2.4-litre SS was renamed Sport for 2008 and the turbocharged SS of 2008 was a coupe only; the sedan returned for 2009.",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Cobalt_SS"
     }
   ]
 }

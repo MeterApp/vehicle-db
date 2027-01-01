@@ -1,0 +1,235 @@
+{
+  "make": "Chrysler",
+  "evidence": {
+    "pacifica-2024-us-buyers-guide": {
+      "url": "https://cdn.dealereprocess.org/cdn/brochures/chrysler/2024-pacifica.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Chrysler's 2024 Pacifica buyer's guide, on a dealer brochure host: the pictured wheels of each gas and plug-in hybrid trim with their codes."
+    }
+  },
+  "designs": {
+    "wheel:pacifica-17-tech-silver": {
+      "name": "17-inch fully painted Tech Silver cast aluminum",
+      "codes": [
+        "WFN"
+      ]
+    },
+    "wheel:pacifica-18-full-polished": {
+      "name": "18-inch full-polished High-Gloss aluminum",
+      "codes": [
+        "WBS"
+      ]
+    },
+    "wheel:pacifica-18-painted": {
+      "name": "18-inch painted cast aluminum",
+      "codes": [
+        "WBA"
+      ]
+    },
+    "wheel:pacifica-20-luster-gray": {
+      "name": "20-inch Luster Gray polished aluminum",
+      "codes": [
+        "WH6"
+      ]
+    },
+    "wheel:pacifica-20-foreshadow": {
+      "name": "20-inch aluminum with Foreshadow finish",
+      "codes": [
+        "WPF"
+      ]
+    },
+    "wheel:pacifica-20-baltic-pockets": {
+      "name": "20-inch polished cast aluminum with Baltic Gray pockets",
+      "codes": [
+        "WH5"
+      ]
+    },
+    "wheel:pacifica-hybrid-17-diamond-cut": {
+      "name": "17-inch diamond-cut cast aluminum with Baltic Gray pockets",
+      "codes": [
+        "WJR"
+      ]
+    },
+    "wheel:pacifica-hybrid-18-foreshadow": {
+      "name": "18-inch cast aluminum with Foreshadow finish",
+      "codes": [
+        "WP6"
+      ]
+    },
+    "wheel:pacifica-hybrid-18-luster-gray": {
+      "name": "18-inch Luster Gray polished aluminum",
+      "codes": [
+        "WBF"
+      ]
+    },
+    "wheel:pacifica-hybrid-18-baltic-pockets": {
+      "name": "18-inch polished cast aluminum with Baltic Gray pockets",
+      "codes": [
+        "WDP"
+      ]
+    }
+  },
+  "vehicles": [
+    {
+      "id": "chrysler:pacifica:2024:us",
+      "models": [
+        "Pacifica"
+      ],
+      "years": [
+        2024,
+        2024
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:pacifica-17-tech-silver",
+          "finish": "tech silver",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "Touring",
+            "Touring L"
+          ],
+          "evidence": [
+            "pacifica-2024-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:pacifica-18-full-polished",
+          "finish": "full-polished",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "Touring L"
+          ],
+          "package": "AWD",
+          "evidence": [
+            "pacifica-2024-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:pacifica-20-luster-gray",
+          "finish": "luster gray polished",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "Touring L"
+          ],
+          "package": "Road Tripper Package",
+          "evidence": [
+            "pacifica-2024-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:pacifica-20-foreshadow",
+          "finish": "foreshadow",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "Touring L",
+            "Limited"
+          ],
+          "package": "S Appearance Package",
+          "evidence": [
+            "pacifica-2024-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:pacifica-18-painted",
+          "finish": "painted",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "Limited"
+          ],
+          "evidence": [
+            "pacifica-2024-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:pacifica-20-baltic-pockets",
+          "finish": "polished",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "Pinnacle"
+          ],
+          "evidence": [
+            "pacifica-2024-us-buyers-guide"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chrysler:pacifica-hybrid:2024:us",
+      "models": [
+        "Pacifica Hybrid"
+      ],
+      "years": [
+        2024,
+        2024
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:pacifica-hybrid-17-diamond-cut",
+          "finish": "diamond-cut",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "Select"
+          ],
+          "evidence": [
+            "pacifica-2024-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:pacifica-hybrid-18-foreshadow",
+          "finish": "foreshadow",
+          "diameter": 18,
+          "availability": "optional",
+          "trims": [
+            "Select"
+          ],
+          "package": "S Appearance Package",
+          "evidence": [
+            "pacifica-2024-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:pacifica-hybrid-18-luster-gray",
+          "finish": "luster gray polished",
+          "diameter": 18,
+          "availability": "optional",
+          "trims": [
+            "Select"
+          ],
+          "package": "Road Tripper",
+          "evidence": [
+            "pacifica-2024-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:pacifica-hybrid-18-baltic-pockets",
+          "finish": "polished",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "Pinnacle"
+          ],
+          "evidence": [
+            "pacifica-2024-us-buyers-guide"
+          ]
+        }
+      ]
+    }
+  ]
+}

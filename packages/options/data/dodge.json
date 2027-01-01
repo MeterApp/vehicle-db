@@ -1,0 +1,861 @@
+{
+  "make": "Dodge",
+  "evidence": {
+    "charger-2023-us-buyers-guide": {
+      "url": "https://cdn.dealereprocess.org/cdn/brochures/dodge/2023-charger.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Dodge's 2023 Charger buyer's guide, on a dealer brochure host: each trim's pictured wheels with sizes and codes, and the brake caliper colours."
+    },
+    "durango-2021-us-buyers-guide": {
+      "url": "https://cdn.dealereprocess.org/cdn/brochures/dodge/2021-durango.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Dodge's 2021 Durango buyer's guide, on a dealer brochure host: seven wheels with sizes and codes, the SXT to SRT Hellcat equipment matrix, tires and calipers."
+    }
+  },
+  "designs": {
+    "wheel:charger-17-fine-silver": {
+      "name": "17-inch Fine Silver",
+      "codes": [
+        "WAE"
+      ]
+    },
+    "wheel:charger-19-satin-carbon": {
+      "name": "19-inch Satin Carbon",
+      "codes": [
+        "WRQ"
+      ]
+    },
+    "wheel:charger-19-black-noise": {
+      "name": "19-inch Black Noise",
+      "codes": [
+        "WP4"
+      ]
+    },
+    "wheel:charger-20-low-gloss-granite": {
+      "name": "20-inch Low-Gloss Granite Crystal",
+      "codes": [
+        "WRP"
+      ]
+    },
+    "wheel:charger-20-black-noise-wre": {
+      "name": "20-inch Black Noise, WRE",
+      "codes": [
+        "WRE"
+      ]
+    },
+    "wheel:charger-20-satin-carbon-wpz": {
+      "name": "20-inch Satin Carbon, WPZ",
+      "codes": [
+        "WPZ"
+      ]
+    },
+    "wheel:charger-20-satin-carbon-whc": {
+      "name": "20-inch Satin Carbon, WHC",
+      "codes": [
+        "WHC"
+      ]
+    },
+    "wheel:charger-20-black-noise-wh4": {
+      "name": "20-inch Black Noise, WH4",
+      "codes": [
+        "WH4"
+      ]
+    },
+    "wheel:charger-20-mid-gloss-black": {
+      "name": "20-inch Mid-Gloss Black",
+      "codes": [
+        "WHT"
+      ]
+    },
+    "wheel:charger-20-granite-pockets": {
+      "name": "20-inch machined face with Granite Pockets",
+      "codes": [
+        "WHH"
+      ]
+    },
+    "wheel:charger-20-carbon-black-wsg": {
+      "name": "20-inch Carbon Black, WSG",
+      "codes": [
+        "WSG"
+      ]
+    },
+    "wheel:charger-20-knurled-bead": {
+      "name": "20-inch Low-Gloss Black with Knurled Bead",
+      "codes": [
+        "WPJ"
+      ]
+    },
+    "wheel:charger-20-carbon-black-wpj": {
+      "name": "20-inch Carbon Black, WPJ",
+      "codes": [
+        "WPJ"
+      ]
+    },
+    "wheel:charger-20-devils-rim": {
+      "name": "20-inch Devil's Rim",
+      "codes": [
+        "WSC"
+      ]
+    },
+    "wheel:charger-20-warp-speed": {
+      "name": "20-inch Carbon Black Warp-Speed",
+      "codes": [
+        "WHW"
+      ]
+    },
+    "wheel:charger-20-brass-monkey": {
+      "name": "20-inch Brass Monkey Widebody",
+      "codes": [
+        "WDF"
+      ]
+    },
+    "wheel:charger-20-lightweight-carbon-black": {
+      "name": "20-inch Carbon Black Lightweight",
+      "codes": [
+        "WHP"
+      ]
+    },
+    "wheel:charger-20-warp-speed-satin": {
+      "name": "20-inch Satin Carbon Warp-Speed",
+      "codes": [
+        "WF9"
+      ]
+    },
+    "wheel:charger-20-lightweight-granite": {
+      "name": "20-inch Lightweight Granite",
+      "codes": [
+        "WHE"
+      ]
+    },
+    "wheel:durango-18-technical-silver": {
+      "name": "18-inch Technical Silver",
+      "codes": [
+        "WP1"
+      ]
+    },
+    "wheel:durango-20-fine-silver": {
+      "name": "20-inch Fine Silver",
+      "codes": [
+        "WHJ"
+      ]
+    },
+    "wheel:durango-20-black-noise": {
+      "name": "20-inch Black Noise",
+      "codes": [
+        "WH4"
+      ]
+    },
+    "wheel:durango-20-satin-carbon": {
+      "name": "20-inch Satin Carbon",
+      "codes": [
+        "WHT"
+      ]
+    },
+    "wheel:durango-20-lights-out": {
+      "name": "20-inch Lights Out",
+      "codes": [
+        "WHE"
+      ]
+    },
+    "wheel:durango-20-hyper-black": {
+      "name": "20-inch Hyper Black",
+      "codes": [
+        "WHW"
+      ]
+    },
+    "wheel:durango-20-mid-gloss-pockets": {
+      "name": "20-inch Mid-Gloss Black pockets with machined face",
+      "codes": [
+        "WHG"
+      ]
+    }
+  },
+  "vehicles": [
+    {
+      "id": "dodge:charger:2023:us",
+      "models": [
+        "Charger"
+      ],
+      "years": [
+        2023,
+        2023
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:charger-17-fine-silver",
+          "finish": "fine silver",
+          "diameter": 17,
+          "width": 7,
+          "availability": "standard",
+          "trims": [
+            "SXT"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-19-satin-carbon",
+          "finish": "satin carbon",
+          "diameter": 19,
+          "width": 7.5,
+          "tires": {
+            "front": "235/55R19"
+          },
+          "availability": "standard",
+          "trims": [
+            "SXT"
+          ],
+          "package": "AWD",
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-19-black-noise",
+          "finish": "black noise",
+          "diameter": 19,
+          "width": 7.5,
+          "availability": "optional",
+          "trims": [
+            "SXT"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-low-gloss-granite",
+          "finish": "low-gloss granite crystal",
+          "diameter": 20,
+          "width": 9,
+          "availability": "optional",
+          "trims": [
+            "SXT",
+            "GT",
+            "R/T"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-black-noise-wre",
+          "finish": "black noise",
+          "diameter": 20,
+          "width": 8,
+          "availability": "optional",
+          "trims": [
+            "SXT",
+            "GT",
+            "R/T"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-satin-carbon-wpz",
+          "finish": "satin carbon",
+          "diameter": 20,
+          "width": 8,
+          "availability": "standard",
+          "trims": [
+            "GT"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-satin-carbon-whc",
+          "finish": "satin carbon",
+          "diameter": 20,
+          "width": 8,
+          "availability": "standard",
+          "trims": [
+            "GT"
+          ],
+          "package": "AWD",
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-black-noise-wh4",
+          "finish": "black noise",
+          "diameter": 20,
+          "width": 8,
+          "availability": "optional",
+          "trims": [
+            "GT"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-mid-gloss-black",
+          "finish": "mid-gloss black",
+          "diameter": 20,
+          "width": 9,
+          "availability": "optional",
+          "trims": [
+            "GT"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-granite-pockets",
+          "finish": "tinted polish",
+          "diameter": 20,
+          "width": 8,
+          "availability": "optional",
+          "trims": [
+            "GT"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-granite-pockets",
+          "finish": "machined-face",
+          "diameter": 20,
+          "width": 8,
+          "availability": "standard",
+          "trims": [
+            "R/T"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-low-gloss-granite",
+          "finish": "low-gloss granite crystal",
+          "diameter": 20,
+          "width": 9,
+          "availability": "standard",
+          "trims": [
+            "Scat Pack"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-carbon-black-wsg",
+          "finish": "carbon black",
+          "diameter": 20,
+          "width": 11,
+          "availability": "optional",
+          "trims": [
+            "Scat Pack",
+            "SRT Hellcat Jailbreak"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-knurled-bead",
+          "finish": "low-gloss black",
+          "diameter": 20,
+          "width": 9.5,
+          "availability": "optional",
+          "trims": [
+            "Scat Pack"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-carbon-black-wsg",
+          "finish": "carbon black",
+          "diameter": 20,
+          "width": 11,
+          "tires": {
+            "front": "305/35ZR20"
+          },
+          "availability": "standard",
+          "trims": [
+            "Scat Pack Widebody"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-carbon-black-wpj",
+          "finish": "carbon black",
+          "diameter": 20,
+          "width": 11,
+          "tires": {
+            "front": "305/35ZR20"
+          },
+          "availability": "optional",
+          "trims": [
+            "Scat Pack Widebody"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-devils-rim",
+          "diameter": 20,
+          "width": 11,
+          "tires": {
+            "front": "305/35ZR20"
+          },
+          "availability": "optional",
+          "trims": [
+            "Scat Pack Widebody",
+            "SRT Hellcat Redeye Jailbreak"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-devils-rim",
+          "diameter": 20,
+          "width": 11,
+          "tires": {
+            "front": "305/35ZR20"
+          },
+          "availability": "standard",
+          "trims": [
+            "SRT Hellcat Jailbreak"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-warp-speed",
+          "finish": "carbon black",
+          "diameter": 20,
+          "width": 11,
+          "tires": {
+            "front": "305/35ZR20"
+          },
+          "availability": "optional",
+          "trims": [
+            "Scat Pack Widebody",
+            "SRT Hellcat Jailbreak",
+            "SRT Hellcat Redeye Jailbreak"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-brass-monkey",
+          "finish": "brass monkey",
+          "diameter": 20,
+          "width": 11,
+          "tires": {
+            "front": "305/35ZR20"
+          },
+          "availability": "optional",
+          "trims": [
+            "SRT Hellcat Jailbreak",
+            "SRT Hellcat Redeye Jailbreak"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-lightweight-carbon-black",
+          "finish": "carbon black",
+          "diameter": 20,
+          "width": 11,
+          "tires": {
+            "front": "305/35ZR20"
+          },
+          "availability": "optional",
+          "trims": [
+            "SRT Hellcat Jailbreak"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-lightweight-carbon-black",
+          "finish": "carbon black",
+          "diameter": 20,
+          "width": 11,
+          "tires": {
+            "front": "305/35ZR20"
+          },
+          "availability": "standard",
+          "trims": [
+            "SRT Hellcat Redeye Jailbreak"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-warp-speed-satin",
+          "finish": "satin carbon",
+          "diameter": 20,
+          "width": 11,
+          "tires": {
+            "front": "305/35ZR20"
+          },
+          "availability": "optional",
+          "trims": [
+            "SRT Hellcat Jailbreak",
+            "SRT Hellcat Redeye Jailbreak"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:charger-20-lightweight-granite",
+          "finish": "granite",
+          "diameter": 20,
+          "width": 11,
+          "tires": {
+            "front": "305/35ZR20"
+          },
+          "availability": "optional",
+          "trims": [
+            "SRT Hellcat Jailbreak",
+            "SRT Hellcat Redeye Jailbreak"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        }
+      ],
+      "calipers": [
+        {
+          "color": "black",
+          "availability": "standard",
+          "trims": [
+            "Scat Pack",
+            "Scat Pack Widebody"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "color": "red",
+          "availability": "optional",
+          "trims": [
+            "GT",
+            "R/T",
+            "Scat Pack",
+            "Scat Pack Widebody"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "color": "red",
+          "availability": "standard",
+          "trims": [
+            "SRT Hellcat Jailbreak",
+            "SRT Hellcat Redeye Jailbreak"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "color": "black",
+          "availability": "optional",
+          "trims": [
+            "SRT Hellcat Jailbreak",
+            "SRT Hellcat Redeye Jailbreak"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "color": "gunmetal",
+          "availability": "optional",
+          "trims": [
+            "SRT Hellcat Jailbreak",
+            "SRT Hellcat Redeye Jailbreak"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "color": "orange",
+          "availability": "optional",
+          "trims": [
+            "SRT Hellcat Jailbreak",
+            "SRT Hellcat Redeye Jailbreak"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "color": "blue",
+          "availability": "optional",
+          "trims": [
+            "SRT Hellcat Jailbreak",
+            "SRT Hellcat Redeye Jailbreak"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        },
+        {
+          "color": "yellow",
+          "availability": "optional",
+          "trims": [
+            "SRT Hellcat Jailbreak",
+            "SRT Hellcat Redeye Jailbreak"
+          ],
+          "evidence": [
+            "charger-2023-us-buyers-guide"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dodge:durango:2021:us",
+      "models": [
+        "Durango"
+      ],
+      "years": [
+        2021,
+        2021
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:durango-18-technical-silver",
+          "finish": "technical silver",
+          "diameter": 18,
+          "width": 8,
+          "tires": {
+            "front": "265/60R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "SXT"
+          ],
+          "evidence": [
+            "durango-2021-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:durango-20-fine-silver",
+          "finish": "fine silver",
+          "diameter": 20,
+          "width": 8,
+          "tires": {
+            "front": "265/50R20"
+          },
+          "availability": "standard",
+          "trims": [
+            "GT",
+            "R/T"
+          ],
+          "evidence": [
+            "durango-2021-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:durango-20-satin-carbon",
+          "finish": "satin carbon",
+          "diameter": 20,
+          "width": 8,
+          "tires": {
+            "front": "265/50R20"
+          },
+          "availability": "standard",
+          "trims": [
+            "Citadel"
+          ],
+          "evidence": [
+            "durango-2021-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:durango-20-satin-carbon",
+          "finish": "satin carbon",
+          "diameter": 20,
+          "width": 8,
+          "tires": {
+            "front": "265/50R20"
+          },
+          "availability": "optional",
+          "trims": [
+            "SXT"
+          ],
+          "package": "Anodized Platinum Package",
+          "evidence": [
+            "durango-2021-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:durango-20-black-noise",
+          "finish": "black noise",
+          "diameter": 20,
+          "width": 8,
+          "tires": {
+            "front": "265/50R20"
+          },
+          "availability": "optional",
+          "trims": [
+            "SXT",
+            "GT",
+            "R/T"
+          ],
+          "package": "Blacktop Package",
+          "evidence": [
+            "durango-2021-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:durango-20-hyper-black",
+          "finish": "hyper black",
+          "diameter": 20,
+          "width": 10,
+          "tires": {
+            "front": "295/45ZR20"
+          },
+          "availability": "standard",
+          "trims": [
+            "SRT 392"
+          ],
+          "evidence": [
+            "durango-2021-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:durango-20-hyper-black",
+          "finish": "hyper black",
+          "diameter": 20,
+          "width": 10,
+          "tires": {
+            "front": "295/45ZR20"
+          },
+          "availability": "optional",
+          "trims": [
+            "R/T"
+          ],
+          "package": "Tow N Go Package",
+          "evidence": [
+            "durango-2021-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:durango-20-mid-gloss-pockets",
+          "finish": "machined face",
+          "diameter": 20,
+          "width": 10,
+          "tires": {
+            "front": "295/45ZR20"
+          },
+          "availability": "standard",
+          "trims": [
+            "SRT Hellcat"
+          ],
+          "evidence": [
+            "durango-2021-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:durango-20-lights-out",
+          "finish": "lights out",
+          "diameter": 20,
+          "width": 10,
+          "tires": {
+            "front": "295/45ZR20"
+          },
+          "availability": "optional",
+          "trims": [
+            "R/T"
+          ],
+          "package": "Blacktop Package with Tow N Go",
+          "evidence": [
+            "durango-2021-us-buyers-guide"
+          ]
+        },
+        {
+          "design": "wheel:durango-20-lights-out",
+          "finish": "lights out",
+          "diameter": 20,
+          "width": 10,
+          "tires": {
+            "front": "295/45ZR20"
+          },
+          "availability": "optional",
+          "trims": [
+            "SRT 392",
+            "SRT Hellcat"
+          ],
+          "package": "SRT Black Package",
+          "evidence": [
+            "durango-2021-us-buyers-guide"
+          ]
+        }
+      ],
+      "calipers": [
+        {
+          "color": "black",
+          "availability": "optional",
+          "trims": [
+            "R/T"
+          ],
+          "package": "Tow N Go Package",
+          "evidence": [
+            "durango-2021-us-buyers-guide"
+          ]
+        },
+        {
+          "color": "red",
+          "availability": "optional",
+          "trims": [
+            "R/T"
+          ],
+          "package": "Tow N Go Package",
+          "evidence": [
+            "durango-2021-us-buyers-guide"
+          ]
+        },
+        {
+          "color": "red",
+          "availability": "standard",
+          "trims": [
+            "SRT 392",
+            "SRT Hellcat"
+          ],
+          "evidence": [
+            "durango-2021-us-buyers-guide"
+          ]
+        }
+      ]
+    }
+  ]
+}

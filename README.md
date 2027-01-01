@@ -8,7 +8,7 @@
 
 An offline, international vehicle make/model catalog for Node.js and TypeScript. The package combines U.S. model-year data, the UK registered fleet, the European Union's new car and van registration register, the daily-updated Dutch vehicle register, Asian-origin vehicles registered in New Zealand, Malaysian registration transactions, the new light vehicles offered for sale in Australia (Green Vehicle Guide), Brazil's national vehicle register, an Indian manufacturer catalog, the Brazil-exclusive Hyundai HB20 family, recent U.S. model configurations from FuelEconomy.gov, and reviewed manufacturer body derivatives and Saudi model-year evidence into one small, zero-dependency API. It never makes runtime network requests.
 
-The current snapshot spans **1931–2027** and includes **1,625 makes** and **42,970 models** in **201,866 model years**, from **24 data sources**. Those are distinct vehicles by name, with case, accents and punctuation normalized while preserving the distinct 03+ badge, which is how the [Car Image API](https://carimage.dev/cars?ref=catalog) counts and lists them. The package's own records number more (1,637 makes from `getMakes()`), because sources spell some makes and models more than one way (`MOTO GUZZI` and `MOTO-GUZZI`) and a few makes have no model in these years; see [Snapshot stats](#snapshot-stats).
+The current snapshot spans **1931–2027** and includes **1,652 makes** and **43,972 models** in **213,746 model years**, from **24 data sources**. Those are distinct vehicles by name, with case, accents and punctuation normalized while preserving the distinct 03+ badge, which is how the [Car Image API](https://carimage.dev/cars?ref=catalog) counts and lists them. The package's own records number more (1,664 makes from `getMakes()`), because sources spell some makes and models more than one way (`MOTO GUZZI` and `MOTO-GUZZI`) and a few makes have no model in these years; see [Snapshot stats](#snapshot-stats).
 
 The catalog covers seven vehicle types: **Motorcycle**, **Passenger Car**, **Truck**, **Bus**, **Multipurpose Passenger Vehicle (MPV)**, **Auto Rickshaw**, and **Other Vehicle**. The European source adds continental models from Dacia, Cupra, DS, Lynk & Co, Alpine, and the Chinese brands entering Europe such as BYD, MG, Omoda, Xpeng, and Nio, as sold in the EU rather than the UK or U.S. The Dutch register keeps that coverage current: vehicles first registered this year appear within days, so 2026 models such as the BYD Atto 2 and Renault 5 E-Tech are already listed. The Asia-Pacific sources add Japanese domestic and kei models, Chinese EVs, Indian and Korean vehicles, Southeast Asian makes such as Perodua and Proton, and additional motorcycles and commercial vehicles. The Brazilian register adds the cars and motorcycles that fill Brazil's roads but are rarely sold elsewhere, such as the Fiat Argo, Mobi and Toro, the Volkswagen Gol and Saveiro, the Renault Kwid, and the Honda Biz and Pop.
 
@@ -84,6 +84,8 @@ createServer((req, res) => {
 ```
 
 Store `year`, `makeId`, `modelId` and `vehicleTypeId` from the chosen model, and the names for display. IDs stay the same across releases.
+
+To show a picture of the chosen vehicle, send the same year, make and model to the [Car Image API](https://carimage.dev/docs/images?ref=catalog). It is a separate hosted service: 30 images are free with an account, then plans are paid.
 
 - **What is included:** cars, SUVs and MPVs, pickups and vans (`vehicleTypeIds: [2, 7, 3]`). Sources classify the same SUV as a car, an MPV or a truck, so ask for all three. For motorcycles pass `vehicleTypeIds: [1]`.
 - **`availability`:** `country` means a source of that country lists the name within a year either way, `region` that a neighbouring source does, and `elsewhere` that neither does. `elsewhere` is not proof that the car was not sold there, so show those models too, lower down.
@@ -347,6 +349,10 @@ In the graph a package is a `specification` identity whose `specification.trim` 
 | Lexus LX 600 F SPORT | LX, LX 600 | 2022 (model year) | US | grille, wheels | Lexus 2022 LX 600 press release |
 | Lexus LX 600 F SPORT | LX, LX 600 | 2026 (catalog year) | VN | grille, wheels | Lexus Vietnam LX 600 F SPORT page |
 
+## Factory wheels and calipers
+
+Which wheels and brake calipers a maker offered on a car is a separate package, [`@meterapp/vehicle-options`](packages/options/README.md), which answers by the same `makeId` and `modelId`. Install it only if you need it.
+
 ## Where a vehicle was on the road (markets)
 
 `@meterapp/vehicle-db/markets` answers, per market (ISO 3166-1 alpha-2), whether a catalog row was on the road there, without name guessing by the caller:
@@ -354,10 +360,11 @@ In the graph a package is a `specification` identity whose `specification.trim` 
 ```typescript
 import { getRowMarkets, isOfferedIn, getMarketCoverage } from "@meterapp/vehicle-db/markets";
 
+const { makeId, modelId } = { makeId: 452, modelId: 2638960540 }; // BMW 320i, from getMakes() and getModels()
 isOfferedIn({ makeId, modelId, year: 2020, market: "GB" }); // "listed" | "absent" | "unknown"
 getRowMarkets({ makeId, modelId, year: 2020, markets: ["GB", "AU"] });
-// [{ market: "AU", answer: "unknown", evidence: [] },
-//  { market: "GB", answer: "listed", evidence: ["uk-dft-vehicle-licensing"], via: "line" }]   // BMW 320i
+// [{ market: "GB", answer: "listed", evidence: ["uk-dft-vehicle-licensing"], via: "line" },
+//  { market: "AU", answer: "listed", evidence: ["au-gvg"], via: "line" }]
 getMarketCoverage(); // reviewed makes, the registers that can answer absent, reviewed offers
 ```
 
@@ -514,7 +521,7 @@ In Postgres, the load script ends with the two statements that add a trigram ind
 | [NHTSA vPIC](https://vpic.nhtsa.dot.gov/api/) | U.S. passenger cars, trucks, and MPVs; model years 1990–2027 | U.S. government public data |
 | [UK DfT/DVLA vehicle licensing statistics](https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-files) | 701 normalized makes across cars, motorcycles, goods vehicles, buses and coaches, and other vehicles; manufacture years 1990–2025 | [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) |
 | [Atul Auto product catalog](https://atulauto.co.in/products/) | Current Indian passenger and cargo auto-rickshaw range; catalog years 2024–2026 | Source attribution; factual product names only |
-| [NZTA Motor Vehicle Register](https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets) | 30,431 Asian-origin car, truck, bus, motorcycle, and moped model-year records from 12 countries of origin; vehicle years 1990–2026 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [NZTA Motor Vehicle Register](https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets) | 30,534 Asian-origin car, truck, bus, motorcycle, and moped model-year records from 12 countries of origin; vehicle years 1990–2026 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Malaysia JPJ registration transactions](https://data.gov.my/data-catalogue/registration_transactions_car) | 6,678 passenger car, MPV, jeep, pickup, and window-van model/registration-year records; 2015–2026 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Australian Green Vehicle Guide](https://www.greenvehicleguide.gov.au/) | 7,159 passenger car, SUV, ute and van model/year records for the new light vehicles (up to 3.5 t) offered in Australia, each guide entry from its release for at most three years; a model the catalog already holds is listed only on its existing rows; 1997–2026 | © Commonwealth of Australia ([terms](https://www.infrastructure.gov.au/copyright)); factual make, model and year names only |
 | [EEA CO2 monitoring of new passenger cars and vans](https://www.eea.europa.eu/en/datahub/datahubitem-view/fa8b1229-3db6-495d-b18e-9c9b3267c02b) | 29,939 passenger car (M1) and van (N1) model/registration-year records from 235 makes reported by EU member states, Iceland, and Norway; 2010–2025 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -580,13 +587,13 @@ New coverage in 2.18.0 adds 112 sourced year/model/type records and four makes (
 | Years | 1931–2027 |
 | Sources | 24 |
 | Vehicle types | 7 |
-| Makes | 1,625 |
-| Models | 42,970 |
-| Model years | 201,866 |
-| Make records (`getMakes()`) | 1,637 |
-| Model records (distinct `modelId`) | 47,798 |
-| Model-year records (`getModels()`) | 223,385 |
-| Bundled TypeScript data | 8.03 MB |
+| Makes | 1,652 |
+| Models | 43,972 |
+| Model years | 213,746 |
+| Make records (`getMakes()`) | 1,664 |
+| Model records (distinct `modelId`) | 49,417 |
+| Model-year records (`getModels()`) | 235,296 |
+| Bundled TypeScript data | 8.51 MB |
 
 ## Refreshing and rebuilding
 
@@ -605,6 +612,8 @@ Refresh either network source independently, then rebuild the combined catalog:
 pnpm run refresh:uk-dft
 pnpm run refresh:nhtsa -- --start-year 2025 --end-year 2027 --merge --cache-dir .cache/nhtsa
 pnpm run refresh:nzta-asia-pacific -- --start-year 1990 --end-year 2027
+# One reviewed name from every year, leaving the rest of the snapshot as it was:
+pnpm run refresh:nzta-asia-pacific -- --only "MITSUBISHI|PAJERO SPORT"
 pnpm run refresh:malaysia-jpj -- --start-year 2015 --end-year 2026
 pnpm run refresh:au-gvg
 pnpm run refresh:eea-co2 -- --start-year 2010 --end-year 2026

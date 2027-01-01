@@ -1,0 +1,1789 @@
+{
+  "make": "Ford",
+  "evidence": {
+    "f-150-2024-us-order-guide": {
+      "url": "https://dealerimages.dealereprocess.com/image/upload/v1700240316/2024_F-150_kyk08p.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Ford's 2024 F-150 order guide dated 10/12/23, on a dealer image host: standard and optional wheels by series and package, with tires; it lists no Tremor wheel."
+    },
+    "ranger-2024-us-order-guide": {
+      "url": "https://dealerimages.dealereprocess.com/image/upload/v1700240834/2024_Ranger_agyc1m.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Ford's 2024 Ranger order guide dated 05/18/23, on a dealer image host: every wheel by series and package for XL, XLT, Lariat and Raptor, with order codes."
+    },
+    "explorer-2020-us-brochure": {
+      "url": "https://xr793.com/wp-content/uploads/2019/11/2020-Ford-Explorer.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Ford's 2020 Explorer brochure, hosted by a third party: wheels by trim from Explorer to Platinum, and the ST packs with 21-inch wheels and red-painted calipers."
+    },
+    "edge-2024-us-order-guide": {
+      "url": "https://dealerimages.dealereprocess.com/image/upload/v1718738926/2024_Edge_Order_Guide_weag2o.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Ford's 2024 Edge order guide dated 04/01/24, on a dealer image host: the whole wheel line-up by series and package, with tires and the ST Performance Brake calipers."
+    },
+    "escape-2020-us-brochure": {
+      "url": "https://pictures.dealer.com/kellehermotorfordfd/a06cc9c80a0e09a7404529c2f3aac1e2.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Ford's 2020 Escape brochure, hosted by a dealer: the wheels of S, SE, SE Sport, SEL and Titanium, including the plug-in hybrid's."
+    },
+    "escape-2020-us-packaging-guide": {
+      "url": "https://pictures.dealer.com/kellehermotorfordfd/a867e0080a0e09a772ab9b79bd452205.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Ford's 2020 Escape packaging guide (June 2019), hosted by a dealer: standard and optional wheels by model with tire sizes."
+    },
+    "bronco-2021-us-order-guide": {
+      "url": "https://fordauthority.com/wp-content/uploads/2021/01/2021-Ford-Bronco-Order-Guide-January-19-2021.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Ford's 2021 Bronco order guide of January 19, 2021, hosted by Ford Authority: a wheel availability page for every series and the Sasquatch package, with tires."
+    },
+    "mach-e-2021-us-brochure": {
+      "url": "https://cdn.dealereprocess.org/cdn/brochures/ford/2021-mustangmache.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Ford's 2021 Mustang Mach-E brochure, on a dealer brochure host: wheels for Select, California Route 1, Premium and GT, the appearance packages and red calipers."
+    },
+    "f-150-2021-us-brochure": {
+      "url": "https://cdn.dealereprocess.org/cdn/brochures/ford/2021-f150.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Ford's 2021 F-150 brochure, on a dealer brochure host: a chart of wheels A to O for XL to Limited with packages and tires; Raptor and Tremor are not in it."
+    }
+  },
+  "designs": {
+    "wheel:f-150-17-silver-steel": {
+      "name": "17-inch silver steel"
+    },
+    "wheel:f-150-17-silver-painted": {
+      "name": "17-inch silver-painted aluminum"
+    },
+    "wheel:f-150-18-chrome-like-pvd": {
+      "name": "18-inch chrome-like PVD"
+    },
+    "wheel:f-150-18-black-painted": {
+      "name": "18-inch Black Painted Aluminum"
+    },
+    "wheel:f-150-18-gloss-black": {
+      "name": "18-inch Gloss Black"
+    },
+    "wheel:f-150-20-chrome-like-pvd": {
+      "name": "20-inch chrome-like PVD"
+    },
+    "wheel:f-150-20-dark-gray-machined": {
+      "name": "20-inch Dark Gray with Machined Aluminum"
+    },
+    "wheel:f-150-20-ebony-black": {
+      "name": "20-inch Painted Gloss Ebony Black"
+    },
+    "wheel:f-150-20-gloss-black": {
+      "name": "20-inch Gloss Black"
+    },
+    "wheel:f-150-20-gloss-black-painted": {
+      "name": "20-inch Gloss Black Painted Aluminum"
+    },
+    "wheel:f-150-22-gloss-black": {
+      "name": "22-inch Gloss Black without inserts"
+    },
+    "wheel:f-150-22-chrome": {
+      "name": "22-inch Chrome without inserts"
+    },
+    "wheel:f-150-22-premium-painted-chrome-inserts": {
+      "name": "22-inch Premium Painted with Chrome Inserts"
+    },
+    "wheel:f-150-22-gloss-black-inserts": {
+      "name": "22-inch Gloss Black with inserts"
+    },
+    "wheel:f-150-raptor-17-cast": {
+      "name": "17-inch Cast-Aluminum"
+    },
+    "wheel:f-150-raptor-17-beadlock-cast": {
+      "name": "Raptor 37 17-inch Cast Aluminum Bead-Lock Capable"
+    },
+    "wheel:f-150-raptor-17-beadlock-forged": {
+      "name": "Raptor R 17-inch Forged Aluminum Bead-Lock Capable"
+    },
+    "wheel:ranger-17-silver-painted": {
+      "name": "17-inch Silver Painted Aluminum",
+      "codes": [
+        "64E"
+      ]
+    },
+    "wheel:ranger-17-gray-sport": {
+      "name": "17-inch Gray-Painted Aluminum Sport",
+      "codes": [
+        "64H"
+      ]
+    },
+    "wheel:ranger-18-chrome-like-pvd": {
+      "name": "18-inch Chrome-Like PVD",
+      "codes": [
+        "64D"
+      ]
+    },
+    "wheel:ranger-18-machined-dark-pockets": {
+      "name": "18-inch Machined Aluminum with Dark Pockets",
+      "codes": [
+        "64C"
+      ]
+    },
+    "wheel:ranger-raptor-17-gray": {
+      "name": "Raptor 17-inch Gray-Painted Aluminum",
+      "codes": [
+        "64X"
+      ]
+    },
+    "wheel:ranger-raptor-17-beadlock": {
+      "name": "Raptor 17-inch Gray-Painted Beadlock Capable",
+      "codes": [
+        "64S"
+      ]
+    },
+    "wheel:explorer-18-painted": {
+      "name": "18-inch painted aluminum"
+    },
+    "wheel:explorer-18-5-spoke-sparkle-silver": {
+      "name": "18-inch 5-spoke Sparkle Silver-painted aluminum"
+    },
+    "wheel:explorer-20-polished": {
+      "name": "20-inch polished aluminum"
+    },
+    "wheel:explorer-20-hand-polished": {
+      "name": "20-inch hand-polished aluminum"
+    },
+    "wheel:explorer-20-machined": {
+      "name": "20-inch machined aluminum"
+    },
+    "wheel:explorer-21-st": {
+      "name": "ST 21-inch aluminum"
+    },
+    "wheel:explorer-20-bright-machined-face": {
+      "name": "20-inch bright machined-face aluminum"
+    },
+    "wheel:explorer-21-premium": {
+      "name": "21-inch premium aluminum"
+    },
+    "wheel:edge-18-sparkle-silver": {
+      "name": "18-inch Sparkle Silver-Painted Aluminum"
+    },
+    "wheel:edge-18-split-spoke": {
+      "name": "18-inch Split-Spoke Sparkle Silver-Painted Aluminum",
+      "codes": [
+        "64F"
+      ]
+    },
+    "wheel:edge-18-bright-machined": {
+      "name": "18-inch Bright-Machined Aluminum with Premium Dark Stainless-Painted Pockets",
+      "codes": [
+        "64M"
+      ]
+    },
+    "wheel:edge-18-carbonized-gray": {
+      "name": "18-inch Carbonized Gray-Painted Aluminum"
+    },
+    "wheel:edge-19-ebony-black": {
+      "name": "19-inch High Gloss Ebony Black-Painted Aluminum"
+    },
+    "wheel:edge-19-luster-nickel": {
+      "name": "19-inch Luster Nickel-Painted Aluminum"
+    },
+    "wheel:edge-20-bright-machined": {
+      "name": "20-inch Bright-Machined Aluminum with Premium Dark Stainless-Painted Pockets",
+      "codes": [
+        "64U"
+      ]
+    },
+    "wheel:edge-20-polished": {
+      "name": "20-inch Polished Aluminum"
+    },
+    "wheel:edge-20-st": {
+      "name": "20-inch Bright-Machined Aluminum with High Gloss Black-Painted Pockets"
+    },
+    "wheel:edge-20-gloss-black": {
+      "name": "20-inch Premium Gloss Black-Painted Aluminum"
+    },
+    "wheel:edge-21-gloss-black": {
+      "name": "21-inch Premium Gloss Black-Painted Aluminum",
+      "codes": [
+        "642"
+      ]
+    },
+    "wheel:escape-17-steel-covers": {
+      "name": "17-inch steel with Sparkle Silver-painted covers"
+    },
+    "wheel:escape-17-shadow-silver": {
+      "name": "17-inch Shadow Silver-painted aluminum",
+      "codes": [
+        "64U"
+      ]
+    },
+    "wheel:escape-18-machined": {
+      "name": "18-inch machined aluminum"
+    },
+    "wheel:escape-17-ebony-black": {
+      "name": "17-inch Ebony Black-painted aluminum"
+    },
+    "wheel:escape-19-ebony-pockets": {
+      "name": "19-inch machined-face aluminum with Ebony-painted pockets"
+    },
+    "wheel:escape-18-dark-stainless-pockets": {
+      "name": "18-inch machined-face aluminum with Dark Stainless-painted pockets"
+    },
+    "wheel:escape-19-dark-tarnish-pockets": {
+      "name": "19-inch machined-face aluminum with Dark Tarnish-painted pockets"
+    },
+    "wheel:bronco-16-silver-steel": {
+      "name": "16-inch Bright Polished Silver-Painted Steel"
+    },
+    "wheel:bronco-17-carbonized-gray": {
+      "name": "17-inch Carbonized Gray-Painted Aluminum"
+    },
+    "wheel:bronco-17-black-steel": {
+      "name": "17-inch Black Gloss-Painted Steel"
+    },
+    "wheel:bronco-17-black-aluminum": {
+      "name": "17-inch Black High Gloss-Painted Aluminum",
+      "codes": [
+        "64H"
+      ]
+    },
+    "wheel:bronco-18-bright-machined": {
+      "name": "18-inch Bright Machined Black High Gloss-Painted Aluminum"
+    },
+    "wheel:bronco-17-machined-carbonized-gray": {
+      "name": "17-inch Machined Carbonized Gray-Painted Aluminum"
+    },
+    "wheel:bronco-17-black-gray-ring": {
+      "name": "17-inch Black High Gloss-Painted Aluminum with Carbonized Gray Beauty Ring",
+      "codes": [
+        "64W"
+      ]
+    },
+    "wheel:bronco-17-beadlock-warm-alloy-ring": {
+      "name": "17-inch Black High Gloss-Painted Aluminum with Warm Alloy Beauty Ring, Beadlock Capable"
+    },
+    "wheel:bronco-17-beadlock-black-ring": {
+      "name": "17-inch Black High Gloss-Painted Aluminum with Black Beauty Ring, Beadlock Capable"
+    },
+    "wheel:mustang-mach-e-18-carbonized-gray": {
+      "name": "18-inch Carbonized Gray-Painted Aluminum"
+    },
+    "wheel:mustang-mach-e-18-black-aero": {
+      "name": "18-inch High-Gloss Black-Painted Aluminum with Low-Gloss Black Aero Cover"
+    },
+    "wheel:mustang-mach-e-19-machined-black-pockets": {
+      "name": "19-inch Machined-Face Aluminum with High-Gloss Black-Painted Pockets"
+    },
+    "wheel:mustang-mach-e-19-shadow-silver-aero": {
+      "name": "19-inch Shadow Silver-Painted Aluminum with High-Gloss Black-Painted Aero Cover"
+    },
+    "wheel:mustang-mach-e-20-aero": {
+      "name": "20-inch Cast-Aluminum with Aero Cover"
+    },
+    "wheel:mustang-mach-e-20-machined-ebony": {
+      "name": "20-inch Machined-Face Ebony Black-Painted Aluminum"
+    },
+    "wheel:f-150-2021-17-silver-steel": {
+      "name": "17-inch Silver Steel"
+    },
+    "wheel:f-150-2021-17-silver-painted": {
+      "name": "17-inch Silver-Painted Aluminum"
+    },
+    "wheel:f-150-2021-18-silver-painted": {
+      "name": "18-inch Silver-Painted Aluminum"
+    },
+    "wheel:f-150-2021-18-6-spoke-magnetic": {
+      "name": "18-inch 6-Spoke Machined Aluminum with Magnetic-Painted Pockets"
+    },
+    "wheel:f-150-2021-18-machined-magnetic": {
+      "name": "18-inch Machined Aluminum with Magnetic-Painted Pockets"
+    },
+    "wheel:f-150-2021-18-6-spoke-gloss-black": {
+      "name": "18-inch 6-Spoke Machined Aluminum with Gloss Black-Painted Pockets"
+    },
+    "wheel:f-150-2021-18-chrome-like-pvd": {
+      "name": "18-inch Chrome-Like PVD Aluminum"
+    },
+    "wheel:f-150-2021-18-king-ranch": {
+      "name": "King Ranch 18-inch Machined Aluminum with Magnetic-Painted Pockets"
+    },
+    "wheel:f-150-2021-20-6-spoke-magnetic": {
+      "name": "20-inch 6-Spoke Machined Aluminum with Magnetic-Painted Pockets"
+    },
+    "wheel:f-150-2021-20-dark-alloy": {
+      "name": "20-inch 6-Spoke Dark Alloy-Painted Aluminum"
+    },
+    "wheel:f-150-2021-20-chrome-like-pvd": {
+      "name": "20-inch Chrome-Like PVD Aluminum"
+    },
+    "wheel:f-150-2021-20-king-ranch-chrome": {
+      "name": "King Ranch 20-inch Chrome-Like PVD Aluminum"
+    },
+    "wheel:f-150-2021-20-caribou": {
+      "name": "20-inch Machined Aluminum with Light Caribou-Painted Pockets"
+    },
+    "wheel:f-150-2021-20-polished": {
+      "name": "20-inch Polished Aluminum"
+    },
+    "wheel:f-150-2021-22-polished": {
+      "name": "22-inch Polished Aluminum"
+    }
+  },
+  "vehicles": [
+    {
+      "id": "ford:f-150:2024:us",
+      "models": [
+        "F-150",
+        "F150",
+        "F-150 SuperCrew"
+      ],
+      "years": [
+        2024,
+        2024
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        {
+          "design": "wheel:f-150-17-silver-steel",
+          "finish": "silver",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "XL"
+          ],
+          "evidence": [
+            "f-150-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:f-150-17-silver-painted",
+          "finish": "silver painted",
+          "diameter": 17,
+          "availability": "optional",
+          "trims": [
+            "XL"
+          ],
+          "package": "XL High (103A)",
+          "evidence": [
+            "f-150-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:f-150-20-dark-gray-machined",
+          "finish": "dark gray with machined aluminum",
+          "diameter": 20,
+          "tires": {
+            "front": "275/60R20"
+          },
+          "availability": "standard",
+          "trims": [
+            "STX"
+          ],
+          "evidence": [
+            "f-150-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:f-150-18-black-painted",
+          "finish": "black painted",
+          "diameter": 18,
+          "tires": {
+            "front": "LT265/70R18"
+          },
+          "availability": "optional",
+          "trims": [
+            "STX"
+          ],
+          "package": "STX FX4 (201A)",
+          "evidence": [
+            "f-150-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:f-150-20-gloss-black",
+          "finish": "gloss black",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "STX"
+          ],
+          "package": "STX Black Appearance Package (191)",
+          "evidence": [
+            "f-150-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:f-150-18-chrome-like-pvd",
+          "finish": "chrome-like pvd",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "XLT"
+          ],
+          "evidence": [
+            "f-150-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:f-150-20-chrome-like-pvd",
+          "finish": "chrome-like pvd",
+          "diameter": 20,
+          "tires": {
+            "front": "275/60R20"
+          },
+          "availability": "optional",
+          "trims": [
+            "XLT"
+          ],
+          "evidence": [
+            "f-150-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:f-150-18-gloss-black",
+          "finish": "gloss black",
+          "diameter": 18,
+          "availability": "optional",
+          "trims": [
+            "XLT"
+          ],
+          "package": "XLT Black Appearance Package (193)",
+          "evidence": [
+            "f-150-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:f-150-20-gloss-black-painted",
+          "finish": "gloss black painted",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "XLT"
+          ],
+          "package": "XLT Black Appearance Package Plus (19P)",
+          "evidence": [
+            "f-150-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:f-150-20-gloss-black",
+          "finish": "gloss black",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "XLT"
+          ],
+          "package": "Heritage Edition (19H)",
+          "evidence": [
+            "f-150-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:f-150-20-chrome-like-pvd",
+          "finish": "chrome-like pvd",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "Lariat",
+            "King Ranch"
+          ],
+          "evidence": [
+            "f-150-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:f-150-20-gloss-black-painted",
+          "finish": "gloss black painted",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "Lariat"
+          ],
+          "package": "Lariat Black Appearance Package (195)",
+          "evidence": [
+            "f-150-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:f-150-22-gloss-black",
+          "finish": "gloss black",
+          "diameter": 22,
+          "availability": "optional",
+          "trims": [
+            "Lariat"
+          ],
+          "evidence": [
+            "f-150-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:f-150-22-chrome",
+          "finish": "chrome",
+          "diameter": 22,
+          "availability": "optional",
+          "trims": [
+            "Lariat"
+          ],
+          "evidence": [
+            "f-150-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:f-150-22-premium-painted-chrome-inserts",
+          "finish": "premium painted",
+          "diameter": 22,
+          "availability": "optional",
+          "trims": [
+            "King Ranch",
+            "Platinum"
+          ],
+          "evidence": [
+            "f-150-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:f-150-20-ebony-black",
+          "finish": "painted gloss ebony black",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "Platinum"
+          ],
+          "evidence": [
+            "f-150-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:f-150-22-gloss-black-inserts",
+          "finish": "gloss black",
+          "diameter": 22,
+          "availability": "optional",
+          "trims": [
+            "Platinum"
+          ],
+          "evidence": [
+            "f-150-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:f-150-raptor-17-cast",
+          "diameter": 17,
+          "tires": {
+            "front": "LT315/70R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "Raptor"
+          ],
+          "evidence": [
+            "f-150-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:f-150-raptor-17-beadlock-cast",
+          "diameter": 17,
+          "tires": {
+            "front": "37x12.5R17"
+          },
+          "availability": "optional",
+          "trims": [
+            "Raptor"
+          ],
+          "package": "Raptor 37 (802A)",
+          "evidence": [
+            "f-150-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:f-150-raptor-17-beadlock-forged",
+          "diameter": 17,
+          "tires": {
+            "front": "37x12.5R17"
+          },
+          "availability": "optional",
+          "trims": [
+            "Raptor R"
+          ],
+          "package": "Raptor R (803A)",
+          "evidence": [
+            "f-150-2024-us-order-guide"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ford:ranger:2024:us",
+      "models": [
+        "RANGER",
+        "Ranger SuperCrew"
+      ],
+      "years": [
+        2024,
+        2024
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:ranger-17-silver-painted",
+          "finish": "silver painted",
+          "diameter": 17,
+          "tires": {
+            "front": "255/70R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "XL"
+          ],
+          "evidence": [
+            "ranger-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:ranger-17-gray-sport",
+          "finish": "gray-painted",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "XLT"
+          ],
+          "evidence": [
+            "ranger-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:ranger-18-chrome-like-pvd",
+          "finish": "chrome-like pvd",
+          "diameter": 18,
+          "availability": "optional",
+          "trims": [
+            "XLT",
+            "Lariat"
+          ],
+          "package": "Chrome Appearance Package (76G)",
+          "evidence": [
+            "ranger-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:ranger-18-machined-dark-pockets",
+          "finish": "machined",
+          "diameter": 18,
+          "tires": {
+            "front": "255/65R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "Lariat"
+          ],
+          "evidence": [
+            "ranger-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:ranger-raptor-17-gray",
+          "finish": "gray-painted",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "Raptor"
+          ],
+          "evidence": [
+            "ranger-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:ranger-raptor-17-beadlock",
+          "finish": "gray-painted",
+          "diameter": 17,
+          "availability": "optional",
+          "trims": [
+            "Raptor"
+          ],
+          "evidence": [
+            "ranger-2024-us-order-guide"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ford:explorer:2020:us",
+      "models": [
+        "EXPLORER"
+      ],
+      "years": [
+        2020,
+        2020
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:explorer-18-painted",
+          "finish": "painted",
+          "diameter": 18,
+          "tires": {
+            "front": "255/65R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "Explorer"
+          ],
+          "evidence": [
+            "explorer-2020-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:explorer-18-5-spoke-sparkle-silver",
+          "finish": "sparkle silver-painted",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "XLT"
+          ],
+          "evidence": [
+            "explorer-2020-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:explorer-20-polished",
+          "finish": "polished",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "XLT"
+          ],
+          "evidence": [
+            "explorer-2020-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:explorer-20-polished",
+          "finish": "polished",
+          "diameter": 20,
+          "tires": {
+            "front": "255/55R20"
+          },
+          "availability": "standard",
+          "trims": [
+            "Limited"
+          ],
+          "evidence": [
+            "explorer-2020-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:explorer-20-hand-polished",
+          "finish": "hand-polished",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "Limited"
+          ],
+          "evidence": [
+            "explorer-2020-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:explorer-20-hand-polished",
+          "finish": "hand-polished",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "Limited Hybrid"
+          ],
+          "evidence": [
+            "explorer-2020-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:explorer-20-machined",
+          "finish": "machined",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "ST"
+          ],
+          "evidence": [
+            "explorer-2020-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:explorer-21-st",
+          "diameter": 21,
+          "tires": {
+            "front": "275/45R21"
+          },
+          "availability": "optional",
+          "trims": [
+            "ST"
+          ],
+          "package": "ST Street Pack",
+          "evidence": [
+            "explorer-2020-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:explorer-21-st",
+          "diameter": 21,
+          "tires": {
+            "front": "275/45R21"
+          },
+          "availability": "optional",
+          "trims": [
+            "ST"
+          ],
+          "package": "ST High-Performance Pack",
+          "evidence": [
+            "explorer-2020-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:explorer-20-bright-machined-face",
+          "finish": "bright machined-face",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "Platinum"
+          ],
+          "evidence": [
+            "explorer-2020-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:explorer-21-premium",
+          "diameter": 21,
+          "availability": "optional",
+          "trims": [
+            "Platinum"
+          ],
+          "evidence": [
+            "explorer-2020-us-brochure"
+          ]
+        }
+      ],
+      "calipers": [
+        {
+          "color": "red",
+          "availability": "optional",
+          "trims": [
+            "ST"
+          ],
+          "package": "ST Street Pack",
+          "evidence": [
+            "explorer-2020-us-brochure"
+          ]
+        },
+        {
+          "color": "red",
+          "availability": "optional",
+          "trims": [
+            "ST"
+          ],
+          "package": "ST High-Performance Pack",
+          "evidence": [
+            "explorer-2020-us-brochure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ford:edge:2024:us",
+      "models": [
+        "Edge",
+        "Edge AWD"
+      ],
+      "years": [
+        2024,
+        2024
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:edge-18-sparkle-silver",
+          "finish": "sparkle silver-painted",
+          "diameter": 18,
+          "tires": {
+            "front": "245/60R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "SE"
+          ],
+          "evidence": [
+            "edge-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:edge-18-split-spoke",
+          "finish": "sparkle silver-painted",
+          "diameter": 18,
+          "availability": "optional",
+          "trims": [
+            "SE"
+          ],
+          "evidence": [
+            "edge-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:edge-19-ebony-black",
+          "finish": "high gloss ebony black-painted",
+          "diameter": 19,
+          "tires": {
+            "front": "245/55R19"
+          },
+          "availability": "optional",
+          "trims": [
+            "SE"
+          ],
+          "package": "Black Appearance Package (512)",
+          "evidence": [
+            "edge-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:edge-18-split-spoke",
+          "finish": "sparkle silver-painted",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "SEL"
+          ],
+          "evidence": [
+            "edge-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:edge-18-bright-machined",
+          "finish": "bright-machined",
+          "diameter": 18,
+          "availability": "optional",
+          "trims": [
+            "SEL"
+          ],
+          "evidence": [
+            "edge-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:edge-18-carbonized-gray",
+          "finish": "carbonized gray-painted",
+          "diameter": 18,
+          "tires": {
+            "front": "245/60R18"
+          },
+          "availability": "optional",
+          "trims": [
+            "SEL"
+          ],
+          "package": "Sport Appearance Package (513)",
+          "evidence": [
+            "edge-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:edge-20-gloss-black",
+          "finish": "premium gloss black-painted",
+          "diameter": 20,
+          "tires": {
+            "front": "245/50R20"
+          },
+          "availability": "standard",
+          "trims": [
+            "ST-Line"
+          ],
+          "evidence": [
+            "edge-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:edge-19-luster-nickel",
+          "finish": "luster nickel-painted",
+          "diameter": 19,
+          "tires": {
+            "front": "245/55R19"
+          },
+          "availability": "standard",
+          "trims": [
+            "Titanium"
+          ],
+          "evidence": [
+            "edge-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:edge-20-bright-machined",
+          "finish": "bright-machined",
+          "diameter": 20,
+          "tires": {
+            "front": "245/50R20"
+          },
+          "availability": "optional",
+          "trims": [
+            "Titanium"
+          ],
+          "evidence": [
+            "edge-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:edge-20-polished",
+          "finish": "polished",
+          "diameter": 20,
+          "tires": {
+            "front": "245/50R20"
+          },
+          "availability": "optional",
+          "trims": [
+            "Titanium"
+          ],
+          "package": "Titanium Elite Package (51E)",
+          "evidence": [
+            "edge-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:edge-20-st",
+          "finish": "bright-machined",
+          "diameter": 20,
+          "tires": {
+            "front": "245/50R20"
+          },
+          "availability": "standard",
+          "trims": [
+            "ST"
+          ],
+          "evidence": [
+            "edge-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:edge-21-gloss-black",
+          "finish": "premium gloss black-painted",
+          "diameter": 21,
+          "tires": {
+            "front": "265/40R21"
+          },
+          "availability": "optional",
+          "trims": [
+            "ST"
+          ],
+          "evidence": [
+            "edge-2024-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:edge-21-gloss-black",
+          "finish": "premium gloss black-painted",
+          "diameter": 21,
+          "tires": {
+            "front": "265/40R21"
+          },
+          "availability": "optional",
+          "trims": [
+            "ST"
+          ],
+          "package": "ST Performance Brake Package (66P)",
+          "evidence": [
+            "edge-2024-us-order-guide"
+          ]
+        }
+      ],
+      "calipers": [
+        {
+          "color": "colorado red",
+          "availability": "optional",
+          "trims": [
+            "ST"
+          ],
+          "package": "ST Performance Brake Package (66P)",
+          "evidence": [
+            "edge-2024-us-order-guide"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ford:escape:2020:us",
+      "models": [
+        "ESCAPE"
+      ],
+      "years": [
+        2020,
+        2020
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:escape-17-steel-covers",
+          "diameter": 17,
+          "tires": {
+            "front": "225/65R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "S"
+          ],
+          "evidence": [
+            "escape-2020-us-brochure",
+            "escape-2020-us-packaging-guide"
+          ]
+        },
+        {
+          "design": "wheel:escape-17-shadow-silver",
+          "finish": "shadow silver-painted",
+          "diameter": 17,
+          "availability": "optional",
+          "trims": [
+            "S"
+          ],
+          "evidence": [
+            "escape-2020-us-brochure",
+            "escape-2020-us-packaging-guide"
+          ]
+        },
+        {
+          "design": "wheel:escape-17-shadow-silver",
+          "finish": "shadow silver-painted",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "SE"
+          ],
+          "evidence": [
+            "escape-2020-us-brochure",
+            "escape-2020-us-packaging-guide"
+          ]
+        },
+        {
+          "design": "wheel:escape-18-machined",
+          "finish": "machined",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "SE Plug-In Hybrid",
+            "SEL Plug-In Hybrid",
+            "Titanium Plug-In Hybrid"
+          ],
+          "evidence": [
+            "escape-2020-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:escape-17-ebony-black",
+          "finish": "ebony black-painted",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "SE Sport"
+          ],
+          "evidence": [
+            "escape-2020-us-brochure",
+            "escape-2020-us-packaging-guide"
+          ]
+        },
+        {
+          "design": "wheel:escape-19-ebony-pockets",
+          "finish": "machined-face",
+          "diameter": 19,
+          "tires": {
+            "front": "225/55R19"
+          },
+          "availability": "optional",
+          "trims": [
+            "SE Sport"
+          ],
+          "package": "SE Sport Premium Package",
+          "evidence": [
+            "escape-2020-us-brochure",
+            "escape-2020-us-packaging-guide"
+          ]
+        },
+        {
+          "design": "wheel:escape-18-dark-stainless-pockets",
+          "finish": "machined-face",
+          "diameter": 18,
+          "tires": {
+            "front": "225/60R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "SEL"
+          ],
+          "evidence": [
+            "escape-2020-us-brochure",
+            "escape-2020-us-packaging-guide"
+          ]
+        },
+        {
+          "design": "wheel:escape-19-ebony-pockets",
+          "finish": "machined-face",
+          "diameter": 19,
+          "availability": "optional",
+          "trims": [
+            "SEL"
+          ],
+          "evidence": [
+            "escape-2020-us-brochure",
+            "escape-2020-us-packaging-guide"
+          ]
+        },
+        {
+          "design": "wheel:escape-19-dark-tarnish-pockets",
+          "finish": "machined-face",
+          "diameter": 19,
+          "tires": {
+            "front": "225/55R19"
+          },
+          "availability": "standard",
+          "trims": [
+            "Titanium"
+          ],
+          "evidence": [
+            "escape-2020-us-brochure",
+            "escape-2020-us-packaging-guide"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ford:bronco:2021:us",
+      "models": [
+        "BRONCO",
+        "Bronco 2-Door",
+        "Bronco 4-Door"
+      ],
+      "years": [
+        2021,
+        2021
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:bronco-16-silver-steel",
+          "finish": "silver-painted",
+          "diameter": 16,
+          "tires": {
+            "front": "P255/70R16"
+          },
+          "availability": "standard",
+          "trims": [
+            "Base"
+          ],
+          "evidence": [
+            "bronco-2021-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:bronco-17-carbonized-gray",
+          "finish": "carbonized gray-painted",
+          "diameter": 17,
+          "tires": {
+            "front": "P255/75R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "Big Bend"
+          ],
+          "evidence": [
+            "bronco-2021-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:bronco-17-black-steel",
+          "finish": "black gloss-painted",
+          "diameter": 17,
+          "tires": {
+            "front": "LT265/70R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "Black Diamond"
+          ],
+          "evidence": [
+            "bronco-2021-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:bronco-17-black-aluminum",
+          "finish": "black high gloss-painted",
+          "diameter": 17,
+          "tires": {
+            "front": "LT265/70R17"
+          },
+          "availability": "optional",
+          "trims": [
+            "Black Diamond"
+          ],
+          "evidence": [
+            "bronco-2021-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:bronco-18-bright-machined",
+          "finish": "bright machined",
+          "diameter": 18,
+          "tires": {
+            "front": "P255/70R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "Outer Banks"
+          ],
+          "evidence": [
+            "bronco-2021-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:bronco-17-machined-carbonized-gray",
+          "finish": "machined carbonized gray-painted",
+          "diameter": 17,
+          "tires": {
+            "front": "LT285/70R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "Badlands"
+          ],
+          "evidence": [
+            "bronco-2021-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:bronco-17-black-gray-ring",
+          "finish": "black high gloss-painted",
+          "diameter": 17,
+          "tires": {
+            "front": "LT285/70R17"
+          },
+          "availability": "optional",
+          "trims": [
+            "Badlands"
+          ],
+          "evidence": [
+            "bronco-2021-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:bronco-17-beadlock-warm-alloy-ring",
+          "finish": "black high gloss-painted",
+          "diameter": 17,
+          "tires": {
+            "front": "LT315/70R17"
+          },
+          "availability": "optional",
+          "trims": [
+            "Base",
+            "Big Bend",
+            "Black Diamond",
+            "Outer Banks",
+            "Badlands"
+          ],
+          "package": "Sasquatch Package (765)",
+          "evidence": [
+            "bronco-2021-us-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:bronco-17-beadlock-black-ring",
+          "finish": "black high gloss-painted",
+          "diameter": 17,
+          "tires": {
+            "front": "LT315/70R17"
+          },
+          "availability": "standard",
+          "trims": [
+            "Wildtrak",
+            "First Edition"
+          ],
+          "package": "Sasquatch Package (765)",
+          "evidence": [
+            "bronco-2021-us-order-guide"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ford:mustang-mach-e:2021:us",
+      "models": [
+        "MUSTANG MACH-E"
+      ],
+      "years": [
+        2021,
+        2021
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:mustang-mach-e-18-carbonized-gray",
+          "finish": "carbonized gray-painted",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "Select"
+          ],
+          "evidence": [
+            "mach-e-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:mustang-mach-e-19-shadow-silver-aero",
+          "finish": "shadow silver-painted",
+          "diameter": 19,
+          "availability": "optional",
+          "trims": [
+            "Select"
+          ],
+          "package": "Comfort/Appearance Package",
+          "evidence": [
+            "mach-e-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:mustang-mach-e-18-black-aero",
+          "finish": "high-gloss black-painted",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "California Route 1"
+          ],
+          "evidence": [
+            "mach-e-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:mustang-mach-e-19-machined-black-pockets",
+          "finish": "machined-face",
+          "diameter": 19,
+          "availability": "standard",
+          "trims": [
+            "Premium"
+          ],
+          "evidence": [
+            "mach-e-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:mustang-mach-e-20-aero",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "GT"
+          ],
+          "evidence": [
+            "mach-e-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:mustang-mach-e-20-machined-ebony",
+          "finish": "machined-face",
+          "diameter": 20,
+          "tires": {
+            "front": "245/45R20"
+          },
+          "availability": "optional",
+          "trims": [
+            "GT"
+          ],
+          "package": "GT Performance Edition",
+          "evidence": [
+            "mach-e-2021-us-brochure"
+          ]
+        }
+      ],
+      "calipers": [
+        {
+          "color": "red",
+          "availability": "standard",
+          "trims": [
+            "GT"
+          ],
+          "evidence": [
+            "mach-e-2021-us-brochure"
+          ]
+        },
+        {
+          "color": "red",
+          "availability": "optional",
+          "trims": [
+            "Premium"
+          ],
+          "package": "First Edition",
+          "evidence": [
+            "mach-e-2021-us-brochure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ford:f-150:2021:us",
+      "models": [
+        "F-150",
+        "F150",
+        "F-150 SuperCrew"
+      ],
+      "years": [
+        2021,
+        2021
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        {
+          "design": "wheel:f-150-2021-17-silver-steel",
+          "finish": "silver",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "XL"
+          ],
+          "evidence": [
+            "f-150-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:f-150-2021-17-silver-painted",
+          "finish": "silver-painted",
+          "diameter": 17,
+          "availability": "optional",
+          "trims": [
+            "XL"
+          ],
+          "package": "XL Chrome Package",
+          "evidence": [
+            "f-150-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:f-150-2021-17-silver-painted",
+          "finish": "silver-painted",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "XLT"
+          ],
+          "evidence": [
+            "f-150-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:f-150-2021-18-silver-painted",
+          "finish": "silver-painted",
+          "diameter": 18,
+          "availability": "optional",
+          "trims": [
+            "XL",
+            "XLT"
+          ],
+          "package": "Heavy-Duty Payload Package",
+          "evidence": [
+            "f-150-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:f-150-2021-18-6-spoke-magnetic",
+          "finish": "machined",
+          "diameter": 18,
+          "availability": "optional",
+          "trims": [
+            "XL"
+          ],
+          "package": "STX Package",
+          "evidence": [
+            "f-150-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:f-150-2021-18-machined-magnetic",
+          "finish": "machined",
+          "diameter": 18,
+          "availability": "optional",
+          "trims": [
+            "XLT"
+          ],
+          "package": "3.0L diesel engine",
+          "evidence": [
+            "f-150-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:f-150-2021-18-machined-magnetic",
+          "finish": "machined",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "Lariat"
+          ],
+          "evidence": [
+            "f-150-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:f-150-2021-18-6-spoke-gloss-black",
+          "finish": "machined",
+          "diameter": 18,
+          "availability": "optional",
+          "trims": [
+            "XLT",
+            "Lariat"
+          ],
+          "package": "Sport Package",
+          "evidence": [
+            "f-150-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:f-150-2021-18-chrome-like-pvd",
+          "finish": "chrome-like pvd",
+          "diameter": 18,
+          "availability": "optional",
+          "trims": [
+            "XLT",
+            "Lariat"
+          ],
+          "package": "Chrome Package",
+          "evidence": [
+            "f-150-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:f-150-2021-18-king-ranch",
+          "finish": "machined",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "King Ranch"
+          ],
+          "evidence": [
+            "f-150-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:f-150-2021-20-6-spoke-magnetic",
+          "finish": "machined",
+          "diameter": 20,
+          "tires": {
+            "front": "275/60R20"
+          },
+          "availability": "optional",
+          "trims": [
+            "XL"
+          ],
+          "package": "STX Package",
+          "evidence": [
+            "f-150-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:f-150-2021-20-dark-alloy",
+          "finish": "dark alloy-painted",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "XLT",
+            "Lariat"
+          ],
+          "package": "Sport Package",
+          "evidence": [
+            "f-150-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:f-150-2021-20-chrome-like-pvd",
+          "finish": "chrome-like pvd",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "XLT",
+            "Lariat"
+          ],
+          "package": "Chrome Package",
+          "evidence": [
+            "f-150-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:f-150-2021-20-king-ranch-chrome",
+          "finish": "chrome-like pvd",
+          "diameter": 20,
+          "tires": {
+            "front": "275/60R20"
+          },
+          "availability": "optional",
+          "trims": [
+            "King Ranch"
+          ],
+          "package": "King Ranch Chrome Package",
+          "evidence": [
+            "f-150-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:f-150-2021-20-caribou",
+          "finish": "machined",
+          "diameter": 20,
+          "tires": {
+            "front": "275/60R20"
+          },
+          "availability": "optional",
+          "trims": [
+            "King Ranch"
+          ],
+          "evidence": [
+            "f-150-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:f-150-2021-20-polished",
+          "finish": "polished",
+          "diameter": 20,
+          "tires": {
+            "front": "275/60R20"
+          },
+          "availability": "standard",
+          "trims": [
+            "Platinum"
+          ],
+          "evidence": [
+            "f-150-2021-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:f-150-2021-22-polished",
+          "finish": "polished",
+          "diameter": 22,
+          "tires": {
+            "front": "275/50R22"
+          },
+          "availability": "standard",
+          "trims": [
+            "Limited"
+          ],
+          "evidence": [
+            "f-150-2021-us-brochure"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -39,6 +39,24 @@ describe("appearance packages (bundled)", () => {
       expect(getAppearancePackages({ makeId: LEXUS, modelId, year: 2026, market: "US" })).toEqual([]);
     }
   });
+  test("Palisade XRT (US 2023-2025) and Canyon AT4 (US 2021-2026) sit on their base rows", () => {
+    const PALISADE = { makeId: 498, modelId: 25847, market: "US" }, CANYON = { makeId: 472, modelId: 4093, market: "US" };
+    for (const year of [2023, 2024, 2025]) {
+      const [pkg, ...rest] = getAppearancePackages({ ...PALISADE, year });
+      expect(rest).toEqual([]);
+      expect(pkg).toMatchObject({ slug: "xrt", name: "XRT", years: [2023, 2024, 2025], markets: ["US"], yearBasis: "model-year" });
+      expect(pkg.exteriorDifferences).toEqual(["grille", "front_bumper", "rear_bumper", "wheels", "badges", "trim_color"]);
+    }
+    // The XRT Pro of 2026 is a catalog row of its own.
+    for (const year of [2022, 2026]) expect(getAppearancePackages({ ...PALISADE, year })).toEqual([]);
+    for (const year of [2021, 2022, 2023, 2024, 2025, 2026]) {
+      const [pkg, ...rest] = getAppearancePackages({ ...CANYON, year });
+      expect(rest).toEqual([]);
+      expect(pkg).toMatchObject({ slug: "at4", specificationId: `gmc:canyon:${year < 2023 ? "second" : "third"}:crew-cab:at4:us:${year < 2023 ? 2021 : 2023}` });
+      expect(pkg.exteriorDifferences).toEqual(["grille", "wheels", "badges"]);
+    }
+    expect(getAppearancePackages({ ...CANYON, year: 2020 })).toEqual([]);
+  });
   test("invalid input returns no packages", () => {
     expect(getAppearancePackages({ makeId: LEXUS, modelId: IS, year: 2022.5, market: "US" })).toEqual([]);
     expect(getAppearancePackages({ makeId: NaN, modelId: IS, year: 2022, market: "US" })).toEqual([]);
@@ -252,5 +270,29 @@ describe("appearance packages in any market", () => {
     g.identities.push(...pkg("late", "Late"));
     g.catalogLinks.push({ ...common, identityId: "late", year: 2024, modelId: 10, relation: "offered-on" });
     expect(listAppearancePackages(g, { ...row }).map(p => p.specificationId)).toEqual(["late", "unscoped"]);
+  });
+
+  test("offers the Camaro IROC-Z on the 1985-1990 US Camaro, and lists the aero panels only while the base car had none", () => {
+    const camaro = (year: number) => getModels({ year, makeId: 467 }).find(m => m.modelName.toUpperCase() === "CAMARO" && m.vehicleTypeId === 2)!.modelId;
+    for (let year = 1985; year <= 1990; year++) {
+      const [pkg, ...rest] = getAppearancePackages({ makeId: 467, modelId: camaro(year), year, market: "US" });
+      expect(rest).toEqual([]);
+      expect(pkg.slug).toBe("iroc-z");
+      expect(pkg.exteriorDifferences.includes("side_skirts")).toBe(year < 1988);
+    }
+    for (const year of [1984, 1991]) expect(getAppearancePackages({ makeId: 467, modelId: camaro(year), year, market: "US" })).toEqual([]);
+  });
+
+  test("offers the RAV4 GR SPORT on the 2026 RAV4 in Canada and the US, never as a row of its own", () => {
+    const rav4 = (year: number) => getModels({ year, makeId: 448 }).find(m => m.modelName === "RAV4" && m.vehicleTypeId === 7)!.modelId;
+    for (const market of ["CA", "US"]) {
+      const [pkg, ...rest] = getAppearancePackages({ makeId: 448, modelId: rav4(2026), year: 2026, market });
+      expect(rest).toEqual([]);
+      expect(pkg.slug).toBe("gr-sport");
+      expect(pkg.exteriorDifferences).toEqual(["grille", "front_bumper", "wheels", "spoiler"]);
+    }
+    expect(getAppearancePackages({ makeId: 448, modelId: rav4(2025), year: 2025, market: "US" })).toEqual([]);
+    expect(getAppearancePackages({ makeId: 448, modelId: rav4(2026), year: 2026, market: "AU" })).toEqual([]);
+    expect(getModels({ year: 2026, makeId: 448 }).filter(m => /RAV4.*GR.?SPORT/i.test(m.modelName))).toEqual([]);
   });
 });

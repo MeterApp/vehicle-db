@@ -1,0 +1,361 @@
+{
+  "make": "Kia",
+  "evidence": {
+    "sportage-2026-specs": {
+      "url": "https://www.kiamedia.com/us/en/models/sportage/2026/specifications",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2026 Sportage specifications list wheel and tire sizes by trim."
+    },
+    "sportage-2026-features": {
+      "url": "https://www.kiamedia.com/us/en/models/sportage/2026/features",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2026 Sportage features list the wheels standard or optional on each trim."
+    },
+    "sportage-2026-debut": {
+      "url": "https://www.prnewswire.com/news-releases/2026-kia-sportage-debuts-at-la-auto-show-advancing-design-innovation-and-technology-302313116.html",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's release gives the X-Line exclusive 19-inch wheels and the X-Pro Prestige 17-inch matte black off-road wheels."
+    },
+    "k4-2025-specs": {
+      "url": "https://www.kiamedia.com/us/en/models/k4/2025/specifications",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2025 K4 specifications list wheel and tire sizes by trim."
+    },
+    "k4-2025-features": {
+      "url": "https://www.kiamedia.com/us/en/models/k4/2025/features",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2025 K4 features list the wheels standard or optional on each trim."
+    },
+    "k4-2026-specs": {
+      "url": "https://www.kiamedia.com/us/en/models/k4/2026/specifications",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2026 K4 specifications list wheel and tire sizes by trim."
+    },
+    "k4-2026-features": {
+      "url": "https://www.kiamedia.com/us/en/models/k4/2026/features",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2026 K4 features list the wheels standard or optional on each trim."
+    },
+    "sorento-2025-specs": {
+      "url": "https://www.kiamedia.com/us/en/models/sorento/2025/specifications",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2025 Sorento specifications list wheel and tire sizes by trim."
+    },
+    "sorento-2025-features": {
+      "url": "https://www.kiamedia.com/us/en/models/sorento/2025/features",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2025 Sorento features list the wheels standard or optional on each trim."
+    },
+    "carnival-2025-specs": {
+      "url": "https://www.kiamedia.com/us/en/models/carnival/2025/specifications",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2025 Carnival specifications list wheel and tire sizes by trim."
+    },
+    "carnival-2025-features": {
+      "url": "https://www.kiamedia.com/us/en/models/carnival/2025/features",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2025 Carnival features list the wheels standard or optional on each trim."
+    },
+    "carnival-2022-specs": {
+      "url": "https://www.kiamedia.com/us/en/models/carnival/2022/specifications",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2022 Carnival specifications list wheel and tire sizes by trim."
+    },
+    "carnival-2022-features": {
+      "url": "https://www.kiamedia.com/us/en/models/carnival/2022/features",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2022 Carnival features list the wheels standard or optional on each trim."
+    },
+    "niro-2023-specs": {
+      "url": "https://www.kiamedia.com/us/en/models/niro-hev/2023/specifications",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2023 Niro hybrid specifications list wheel and tire sizes by trim."
+    },
+    "niro-2023-features": {
+      "url": "https://www.kiamedia.com/us/en/models/niro-hev/2023/features",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2023 Niro hybrid features list the wheels standard or optional on each trim."
+    },
+    "niro-phev-2023-specs": {
+      "url": "https://www.kiamedia.com/us/en/models/niro-phev/2023/specifications",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2023 Niro Plug-In Hybrid specifications list wheel and tire sizes by trim."
+    },
+    "niro-phev-2023-features": {
+      "url": "https://www.kiamedia.com/us/en/models/niro-phev/2023/features",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2023 Niro Plug-In Hybrid features list the wheels standard or optional on each trim."
+    },
+    "niro-ev-2023-specs": {
+      "url": "https://www.kiamedia.com/us/en/models/niro-ev/2023/specifications",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2023 Niro EV specifications list wheel and tire sizes by trim."
+    },
+    "niro-ev-2023-features": {
+      "url": "https://www.kiamedia.com/us/en/models/niro-ev/2023/features",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2023 Niro EV features list the wheels standard or optional on each trim."
+    },
+    "telluride-2023-specs": {
+      "url": "https://www.kiamedia.com/us/en/models/telluride/2023/specifications",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2023 Telluride specifications list wheel and tire sizes by trim."
+    },
+    "telluride-2023-features": {
+      "url": "https://www.kiamedia.com/us/en/models/telluride/2023/features",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2023 Telluride features list the wheels standard or optional on each trim."
+    },
+    "ev6-2022-specs": {
+      "url": "https://www.kiamedia.com/us/en/models/ev6/2022/specifications",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2022 EV6 specifications list wheel and tire sizes by trim."
+    },
+    "ev6-2022-features": {
+      "url": "https://www.kiamedia.com/us/en/models/ev6/2022/features",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2022 EV6 features list the wheels standard or optional on each trim."
+    },
+    "soul-2017-specs": {
+      "url": "https://www.kiamedia.com/us/en/models/soul/2017/specifications",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2017 Soul specifications list wheel and tire sizes by trim."
+    },
+    "soul-2017-features": {
+      "url": "https://www.kiamedia.com/us/en/models/soul/2017/features",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2017 Soul features list the wheels standard or optional on each trim."
+    },
+    "rio-2021-specs": {
+      "url": "https://www.kiamedia.com/us/en/models/rio/2021/specifications",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2021 Rio specifications list wheel and tire sizes by trim."
+    },
+    "rio-2021-features": {
+      "url": "https://www.kiamedia.com/us/en/models/rio/2021/features",
+      "retrievedAt": "2026-12-31",
+      "note": "Kia's 2021 Rio features list the wheels standard or optional on each trim."
+    }
+  },
+  "designs": {
+    "wheel:sportage-17-off-road": { "name": "17-inch off-road alloy" },
+    "wheel:sportage-17-alloy": { "name": "17-inch alloy" },
+    "wheel:sportage-18-alloy": { "name": "18-inch alloy" },
+    "wheel:sportage-19-alloy": { "name": "19-inch alloy" },
+    "wheel:sportage-19-x-line": { "name": "19-inch X-Line alloy" },
+    "wheel:k4-16-steel-cover": { "name": "16-inch steel with covers" },
+    "wheel:k4-16-alloy": { "name": "16-inch alloy" },
+    "wheel:k4-17-alloy": { "name": "17-inch alloy" },
+    "wheel:k4-18-gt-line": { "name": "18-inch GT-Line alloy" },
+    "wheel:k4-18-gt-line-turbo": { "name": "18-inch GT-Line Turbo alloy" },
+    "wheel:sorento-17-alloy": { "name": "17-inch alloy" },
+    "wheel:sorento-18-alloy": { "name": "18-inch alloy" },
+    "wheel:sorento-20-machined": { "name": "20-inch machine finished alloy" },
+    "wheel:sorento-20-alloy": { "name": "20-inch alloy" },
+    "wheel:sorento-17-x-pro": { "name": "17-inch X-Pro alloy" },
+    "wheel:carnival-17-alloy": { "name": "17-inch alloy" },
+    "wheel:carnival-19-alloy": { "name": "19-inch alloy" },
+    "wheel:carnival-19-dark-edition": { "name": "19-inch black Dark Edition design" },
+    "wheel:carnival-17-silver": { "name": "17-inch silver alloy" },
+    "wheel:carnival-19-machined": { "name": "19-inch machine finish alloy" },
+    "wheel:carnival-19-black": { "name": "19-inch black finish alloy" },
+    "wheel:niro-16-alloy": { "name": "16-inch alloy" },
+    "wheel:niro-18-alloy": { "name": "18-inch alloy" },
+    "wheel:niro-ev-17-alloy": { "name": "17-inch Niro EV alloy" },
+    "wheel:telluride-18-silver": { "name": "18-inch silver alloy" },
+    "wheel:telluride-18-x-pro": { "name": "18-inch X-Pro design" },
+    "wheel:telluride-20-d-type": { "name": "20-inch D-Type design" },
+    "wheel:telluride-20-e-type": { "name": "20-inch E-Type design" },
+    "wheel:telluride-20-f-type": { "name": "20-inch X-Line F-Type design" },
+    "wheel:ev6-19-alloy": { "name": "19-inch alloy" },
+    "wheel:ev6-20-alloy": { "name": "20-inch alloy" },
+    "wheel:soul-16-alloy": { "name": "16-inch alloy" },
+    "wheel:soul-17-alloy": { "name": "17-inch alloy" },
+    "wheel:soul-18-alloy": { "name": "18-inch alloy" },
+    "wheel:rio-15-steel-cover": { "name": "15-inch steel with full covers" },
+    "wheel:rio-15-alloy": { "name": "15-inch alloy" }
+  },
+  "vehicles": [
+    {
+      "id": "kia:sportage:2026:us",
+      "models": ["Sportage"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:sportage-17-alloy", "diameter": 17, "width": 7, "tires": {"front": "235/65R17"}, "availability": "standard", "trims": ["LX"], "evidence": ["sportage-2026-features", "sportage-2026-specs"] },
+        { "design": "wheel:sportage-18-alloy", "diameter": 18, "width": 7.5, "tires": {"front": "235/60R18"}, "availability": "standard", "trims": ["EX", "SX"], "evidence": ["sportage-2026-features", "sportage-2026-specs"] },
+        { "design": "wheel:sportage-19-alloy", "diameter": 19, "width": 7.5, "tires": {"front": "235/55R19"}, "availability": "standard", "trims": ["SX Prestige"], "evidence": ["sportage-2026-features", "sportage-2026-specs"] },
+        { "design": "wheel:sportage-19-x-line", "diameter": 19, "width": 7.5, "tires": {"front": "235/55R19"}, "availability": "standard", "trims": ["X-Line"], "evidence": ["sportage-2026-features", "sportage-2026-specs", "sportage-2026-debut"] },
+        { "design": "wheel:sportage-17-off-road", "finish": "matte black", "diameter": 17, "width": 7, "tires": {"front": "235/65R17"}, "availability": "standard", "trims": ["X-Pro Prestige"], "evidence": ["sportage-2026-features", "sportage-2026-specs", "sportage-2026-debut"] }
+      ]
+    },
+    {
+      "id": "kia:sportage-x-pro:2026:us",
+      "models": ["Sportage X-pro"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:sportage-17-off-road", "finish": "matte black", "diameter": 17, "width": 7, "tires": {"front": "235/65R17"}, "availability": "standard", "trims": ["X-Pro Prestige"], "evidence": ["sportage-2026-features", "sportage-2026-specs", "sportage-2026-debut"] }
+      ]
+    },
+    {
+      "id": "kia:k4:2025-2026:us",
+      "models": ["K4"],
+      "years": [2025, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:k4-16-steel-cover", "finish": "dark gray", "diameter": 16, "width": 6.5, "tires": {"front": "205/55R16"}, "availability": "standard", "trims": ["LX"], "evidence": ["k4-2025-features", "k4-2025-specs", "k4-2026-features", "k4-2026-specs"] },
+        { "design": "wheel:k4-16-alloy", "finish": "dark gray", "diameter": 16, "width": 6.5, "tires": {"front": "205/55R16"}, "availability": "standard", "trims": ["LXS"], "evidence": ["k4-2025-features", "k4-2025-specs", "k4-2026-features", "k4-2026-specs"] },
+        { "design": "wheel:k4-17-alloy", "finish": "black, machine finish", "diameter": 17, "width": 7, "tires": {"front": "225/45R17"}, "availability": "standard", "trims": ["EX"], "evidence": ["k4-2025-features", "k4-2025-specs", "k4-2026-features", "k4-2026-specs"] },
+        { "design": "wheel:k4-18-gt-line", "finish": "black, machine finish", "diameter": 18, "width": 8, "tires": {"front": "235/40R18"}, "availability": "standard", "trims": ["GT-Line"], "evidence": ["k4-2025-features", "k4-2025-specs", "k4-2026-features", "k4-2026-specs"] },
+        { "design": "wheel:k4-18-gt-line-turbo", "finish": "black", "diameter": 18, "width": 8, "tires": {"front": "235/40R18"}, "availability": "standard", "trims": ["GT-Line Turbo"], "evidence": ["k4-2025-features", "k4-2025-specs", "k4-2026-features", "k4-2026-specs"] }
+      ]
+    },
+    {
+      "id": "kia:sorento:2025:us",
+      "models": ["Sorento"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:sorento-17-alloy", "diameter": 17, "width": 7, "tires": {"front": "235/65R17"}, "availability": "standard", "trims": ["LX"], "evidence": ["sorento-2025-features", "sorento-2025-specs"] },
+        { "design": "wheel:sorento-18-alloy", "finish": "gloss black", "diameter": 18, "width": 7.5, "tires": {"front": "235/60R18"}, "availability": "standard", "trims": ["S"], "evidence": ["sorento-2025-features", "sorento-2025-specs"] },
+        { "design": "wheel:sorento-20-machined", "finish": "machine finished and gloss black", "diameter": 20, "width": 8.5, "tires": {"front": "255/45R20"}, "availability": "standard", "trims": ["SX"], "evidence": ["sorento-2025-features", "sorento-2025-specs"] },
+        { "design": "wheel:sorento-20-alloy", "finish": "gloss black", "diameter": 20, "width": 8.5, "tires": {"front": "255/45R20"}, "availability": "standard", "trims": ["SX Prestige"], "evidence": ["sorento-2025-features", "sorento-2025-specs"] },
+        { "design": "wheel:sorento-17-x-pro", "finish": "matte black", "diameter": 17, "availability": "optional", "trims": ["SXP"], "evidence": ["sorento-2025-features"] }
+      ]
+    },
+    {
+      "id": "kia:carnival:2025:us",
+      "models": ["Carnival"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:carnival-17-alloy", "diameter": 17, "width": 6.5, "tires": {"front": "P235/65R17"}, "availability": "standard", "trims": ["LX", "LXS"], "evidence": ["carnival-2025-features", "carnival-2025-specs"] },
+        { "design": "wheel:carnival-19-alloy", "diameter": 19, "width": 7.5, "tires": {"front": "P235/55R19"}, "availability": "standard", "trims": ["EX", "SX"], "evidence": ["carnival-2025-features", "carnival-2025-specs"] },
+        { "design": "wheel:carnival-19-dark-edition", "finish": "black", "diameter": 19, "width": 7.5, "tires": {"front": "P235/55R19"}, "availability": "optional", "trims": ["SX"], "evidence": ["carnival-2025-features", "carnival-2025-specs"] },
+        { "design": "wheel:carnival-19-dark-edition", "finish": "black", "diameter": 19, "width": 7.5, "tires": {"front": "P235/55R19"}, "availability": "standard", "trims": ["SX Prestige"], "evidence": ["carnival-2025-features", "carnival-2025-specs"] }
+      ]
+    },
+    {
+      "id": "kia:carnival:2022:us",
+      "models": ["Carnival"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:carnival-17-silver", "finish": "silver", "diameter": 17, "width": 6.5, "tires": {"front": "P235/65R17"}, "availability": "standard", "trims": ["LX"], "evidence": ["carnival-2022-features", "carnival-2022-specs"] },
+        { "design": "wheel:carnival-19-machined", "finish": "machine finish", "diameter": 19, "width": 7.5, "tires": {"front": "P235/55R19"}, "availability": "standard", "trims": ["EX"], "evidence": ["carnival-2022-features", "carnival-2022-specs"] },
+        { "design": "wheel:carnival-19-black", "finish": "black", "diameter": 19, "width": 7.5, "tires": {"front": "P235/55R19"}, "availability": "standard", "trims": ["SX", "SX Prestige"], "evidence": ["carnival-2022-features", "carnival-2022-specs"] }
+      ]
+    },
+    {
+      "id": "kia:niro:2023:us",
+      "models": ["Niro"],
+      "years": [2023, 2023],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:niro-16-alloy", "diameter": 16, "width": 6.5, "tires": {"front": "P205/60R16"}, "availability": "standard", "trims": ["LX", "EX", "SX"], "evidence": ["niro-2023-features", "niro-2023-specs"] },
+        { "design": "wheel:niro-18-alloy", "diameter": 18, "width": 7.5, "tires": {"front": "P225/45R18"}, "availability": "standard", "trims": ["EX Touring", "SX Touring"], "evidence": ["niro-2023-features", "niro-2023-specs"] }
+      ]
+    },
+    {
+      "id": "kia:niro-plug-in-hybrid:2023:us",
+      "models": ["Niro Plug-in Hybrid"],
+      "years": [2023, 2023],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:niro-16-alloy", "diameter": 16, "width": 6.5, "tires": {"front": "P205/60R16"}, "availability": "standard", "trims": ["EX"], "evidence": ["niro-phev-2023-features", "niro-phev-2023-specs"] },
+        { "design": "wheel:niro-18-alloy", "diameter": 18, "width": 7.5, "tires": {"front": "P225/45R18"}, "availability": "standard", "trims": ["SX Touring"], "evidence": ["niro-phev-2023-features", "niro-phev-2023-specs"] }
+      ]
+    },
+    {
+      "id": "kia:niro-ev:2023:us",
+      "models": ["Niro EV", "Niro Electric"],
+      "years": [2023, 2023],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:niro-ev-17-alloy", "diameter": 17, "width": 7, "tires": {"front": "P215/55R17"}, "availability": "standard", "trims": ["Wind", "Wave"], "evidence": ["niro-ev-2023-features", "niro-ev-2023-specs"] }
+      ]
+    },
+    {
+      "id": "kia:telluride:2023:us",
+      "models": ["Telluride"],
+      "years": [2023, 2023],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:telluride-18-silver", "finish": "silver", "diameter": 18, "width": 7.5, "tires": {"front": "P245/60R18"}, "availability": "standard", "trims": ["LX"], "evidence": ["telluride-2023-features", "telluride-2023-specs"] },
+        { "design": "wheel:telluride-18-x-pro", "finish": "black", "diameter": 18, "width": 7.5, "tires": {"front": "P245/60R18"}, "availability": "standard", "trims": ["SX X-Pro", "SXP X-Pro"], "evidence": ["telluride-2023-features", "telluride-2023-specs"] },
+        { "design": "wheel:telluride-20-d-type", "finish": "black with machined accents", "diameter": 20, "width": 7.5, "tires": {"front": "P245/50R20"}, "availability": "standard", "trims": ["S", "EX"], "evidence": ["telluride-2023-features", "telluride-2023-specs"] },
+        { "design": "wheel:telluride-20-e-type", "finish": "black with machined accents", "diameter": 20, "width": 7.5, "tires": {"front": "P245/50R20"}, "availability": "standard", "trims": ["SX", "SXP"], "evidence": ["telluride-2023-features", "telluride-2023-specs"] },
+        { "design": "wheel:telluride-20-f-type", "finish": "black", "diameter": 20, "width": 7.5, "tires": {"front": "P245/50R20"}, "availability": "standard", "trims": ["EX X-Line", "SX X-Line", "SXP X-Line"], "evidence": ["telluride-2023-features", "telluride-2023-specs"] }
+      ]
+    },
+    {
+      "id": "kia:ev6:2022:us",
+      "models": ["EV6"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:ev6-19-alloy", "diameter": 19, "width": 7.5, "tires": {"front": "235/55R19"}, "availability": "standard", "trims": ["Light", "Wind", "GT-Line"], "evidence": ["ev6-2022-features", "ev6-2022-specs"] },
+        { "design": "wheel:ev6-20-alloy", "diameter": 20, "width": 8, "tires": {"front": "255/45R20"}, "availability": "optional", "trims": ["GT-Line"], "evidence": ["ev6-2022-features", "ev6-2022-specs"] }
+      ]
+    },
+    {
+      "id": "kia:ev6-rwd:2022:us",
+      "models": ["EV6 RWD (Long Range)", "EV6 RWD (Standard Range)"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:ev6-19-alloy", "diameter": 19, "width": 7.5, "tires": {"front": "235/55R19"}, "availability": "standard", "trims": ["Light", "Wind", "GT-Line"], "evidence": ["ev6-2022-features", "ev6-2022-specs"] }
+      ]
+    },
+    {
+      "id": "kia:soul:2017:us",
+      "models": ["Soul"],
+      "years": [2017, 2017],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:soul-16-alloy", "diameter": 16, "width": 6.5, "tires": {"front": "P205/60R16"}, "availability": "standard", "trims": ["Base"], "evidence": ["soul-2017-features", "soul-2017-specs"] },
+        { "design": "wheel:soul-17-alloy", "diameter": 17, "width": 6.5, "tires": {"front": "P215/55R17"}, "availability": "standard", "trims": ["+"], "evidence": ["soul-2017-features", "soul-2017-specs"] },
+        { "design": "wheel:soul-18-alloy", "diameter": 18, "width": 7.5, "tires": {"front": "P235/45R18"}, "availability": "optional", "trims": ["+"], "evidence": ["soul-2017-features", "soul-2017-specs"] },
+        { "design": "wheel:soul-18-alloy", "diameter": 18, "width": 7.5, "tires": {"front": "P235/45R18"}, "availability": "standard", "trims": ["!"], "evidence": ["soul-2017-features", "soul-2017-specs"] }
+      ]
+    },
+    {
+      "id": "kia:rio:2021:us",
+      "models": ["Rio"],
+      "years": [2021, 2021],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:rio-15-steel-cover", "diameter": 15, "width": 5.5, "tires": {"front": "P185/65R15"}, "availability": "standard", "trims": ["LX", "S"], "evidence": ["rio-2021-features", "rio-2021-specs"] },
+        { "design": "wheel:rio-15-alloy", "diameter": 15, "width": 5.5, "tires": {"front": "P185/65R15"}, "availability": "optional", "trims": ["S"], "evidence": ["rio-2021-features", "rio-2021-specs"] }
+      ]
+    }
+  ]
+}

@@ -6,7 +6,7 @@
     "license": "U.S. government public data",
     "region": "United States",
     "description": "Model-year catalog from the National Highway Traffic Safety Administration vPIC API.",
-    "retrievedAt": "2026-12-24"
+    "retrievedAt": "2026-12-31"
   },
   "vehicleTypes": [
     {"vehicle_type_id":2,"vehicle_type_name":"Passenger Car"},
@@ -54921,6 +54921,7 @@
     [2027,449,5885,1328,7],
     [2027,449,5886,1330,7],
     [2027,449,14005,1334,7],
+    [2027,449,26498,1327,7],
     [2027,449,29045,1022,2],
     [2027,449,30265,1021,7],
     [2027,449,31097,1019,7],

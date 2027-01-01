@@ -28,6 +28,7 @@ import { createRequire } from "module";
 import data from "../src/data";
 import graph from "../src/identity-data";
 import marketData from "../src/market-data";
+import { reviewedMarketRows } from "../src/reviewed-markets";
 
 export type ColumnType = "integer" | "text" | "json";
 export interface Column { name: string; type: ColumnType; nullable?: boolean; description?: string }
@@ -76,9 +77,8 @@ export function buildTables(): Table[] {
   }
 
   const reviewedMarkets: Cell[][] = [];
-  for (let i = 0; i < data.reviewedMarkets.rows.length; i += 2) {
-    const row = data.models[data.reviewedMarkets.rows[i]];
-    for (const market of data.reviewedMarkets.sets[data.reviewedMarkets.rows[i + 1]]) reviewedMarkets.push([...rowKey(row), market]);
+  for (const [index, markets] of reviewedMarketRows(data.reviewedMarkets)) {
+    for (const market of markets) reviewedMarkets.push([...rowKey(data.models[index]), market]);
   }
 
   const scope = (record: { years?: number[]; markets?: string[]; marketBasis?: string; yearBasis?: string }): Cell[] => [
