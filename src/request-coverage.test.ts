@@ -2283,3 +2283,30 @@ test("2.293.0 carries the first Pajero and Lancer bodies, the Dacia 1310 family,
   expect(years("MERCEDES-BENZ", "280 SEL")).toEqual(run(1974, 1985));
   expect(years("MERCEDES-BENZ", "450 SEL 6.9")).toEqual(run(1975, 1980));
 });
+
+test("2.294.0 carries the fortwo BRABUS, the Chinese Viaggio and Ottimo, the European Escort bodies, the Mexican Pointer and Derby and the Indian Innova and Tata EV runs", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase(), type: r.vehicleTypeId })));
+  const years = (make: string, model: string, type = 2) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("SMART", "Fortwo Brabus")).toEqual(run(2003, 2018));
+  expect(years("SMART", "Fortwo Coupe Brabus")).toEqual(run(2003, 2019));
+  expect(years("SMART", "Fortwo Cabrio Brabus")).toEqual(run(2003, 2019));
+  expect(years("FIAT", "Viaggio")).toEqual(run(2012, 2017));
+  // The hatchback followed the saloon, shown in November 2013.
+  expect(years("FIAT", "Ottimo")).toEqual(run(2014, 2017));
+  expect(years("FORD", "Escort 3-Door")).toEqual(run(1980, 1999));
+  expect(years("FORD", "Escort 5-Door")).toEqual(run(1981, 1999));
+  expect(years("FORD", "Escort")[0]).toBe(1968);
+  expect(years("TOYOTA", "Corolla Altis")).toEqual(run(2001, 2026));
+  // The Escort-based Brazilian Pointer, then the Mexican one, which is a Gol.
+  expect(years("VOLKSWAGEN", "Pointer")).toEqual([...run(1993, 1996), ...run(1998, 2009)]);
+  expect(years("VOLKSWAGEN", "Derby")).toEqual([...run(1995, 2006), 2008, 2009]);
+  expect(years("AUDI", "A3 Sedan")).toEqual(run(2013, 2026));
+  expect(years("TOYOTA", "Innova Crysta", 7)).toEqual(run(2016, 2026));
+  expect(years("TOYOTA", "Innova Hycross", 7)).toEqual(run(2022, 2026));
+  expect(years("TOYOTA", "Innova", 7)).toEqual(run(2005, 2026));
+  expect(years("TATA", "Nexon EV", 7)).toEqual(run(2020, 2026));
+  expect(years("TATA", "Tiago EV")).toEqual(run(2022, 2026));
+  expect(years("TATA", "Punch EV", 7)).toEqual(run(2024, 2026));
+});

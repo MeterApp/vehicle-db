@@ -81097,5 +81097,2304 @@
       "Sedan",
       "Limousine"
     ]
+  },
+  {
+    "query": "2003 SMART FORTWO BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forfour Brabus",
+      "Roadster Brabus",
+      "Fortwo"
+    ]
+  },
+  {
+    "query": "2004 SMART FORTWO BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forfour Brabus",
+      "Roadster Brabus",
+      "Fortwo"
+    ]
+  },
+  {
+    "query": "2005 SMART FORTWO BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forfour Brabus",
+      "Roadster Brabus",
+      "Fortwo"
+    ]
+  },
+  {
+    "query": "2006 SMART FORTWO BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forfour Brabus",
+      "Roadster Brabus",
+      "Fortwo"
+    ]
+  },
+  {
+    "query": "2007 SMART FORTWO BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forfour Brabus",
+      "Roadster Brabus",
+      "Fortwo"
+    ]
+  },
+  {
+    "query": "2008 SMART FORTWO BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forfour Brabus",
+      "Roadster Brabus",
+      "Fortwo"
+    ]
+  },
+  {
+    "query": "2009 SMART FORTWO BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forfour Brabus",
+      "Roadster Brabus",
+      "Fortwo"
+    ]
+  },
+  {
+    "query": "2011 SMART FORTWO BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forfour Brabus",
+      "Roadster Brabus",
+      "Fortwo"
+    ]
+  },
+  {
+    "query": "2012 SMART FORTWO BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forfour Brabus",
+      "Roadster Brabus",
+      "Fortwo"
+    ]
+  },
+  {
+    "query": "2013 SMART FORTWO BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forfour Brabus",
+      "Roadster Brabus",
+      "Fortwo"
+    ]
+  },
+  {
+    "query": "2014 SMART FORTWO BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forfour Brabus",
+      "Roadster Brabus",
+      "Fortwo"
+    ]
+  },
+  {
+    "query": "2015 SMART FORTWO BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forfour Brabus",
+      "Roadster Brabus",
+      "Fortwo"
+    ]
+  },
+  {
+    "query": "2016 SMART FORTWO BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forfour Brabus",
+      "Roadster Brabus",
+      "Fortwo"
+    ]
+  },
+  {
+    "query": "2018 SMART FORTWO BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Forfour Brabus",
+      "Roadster Brabus",
+      "Fortwo"
+    ]
+  },
+  {
+    "query": "2003 SMART FORTWO COUPE BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fortwo Cabrio Brabus",
+      "Fortwo Coupe",
+      "Forfour Brabus"
+    ]
+  },
+  {
+    "query": "2004 SMART FORTWO COUPE BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fortwo Cabrio Brabus",
+      "Fortwo Coupe",
+      "Forfour Brabus"
+    ]
+  },
+  {
+    "query": "2006 SMART FORTWO COUPE BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fortwo Cabrio Brabus",
+      "Fortwo Coupe",
+      "Forfour Brabus"
+    ]
+  },
+  {
+    "query": "2007 SMART FORTWO COUPE BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fortwo Cabrio Brabus",
+      "Fortwo Coupe",
+      "Forfour Brabus"
+    ]
+  },
+  {
+    "query": "2003 SMART FORTWO CABRIO BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fortwo Coupe Brabus",
+      "Fortwo Cabrio",
+      "Forfour Brabus"
+    ]
+  },
+  {
+    "query": "2004 SMART FORTWO CABRIO BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fortwo Coupe Brabus",
+      "Fortwo Cabrio",
+      "Forfour Brabus"
+    ]
+  },
+  {
+    "query": "2006 SMART FORTWO CABRIO BRABUS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Fortwo Coupe Brabus",
+      "Fortwo Cabrio",
+      "Forfour Brabus"
+    ]
+  },
+  {
+    "query": "2012 FIAT Viaggio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ottimo",
+      "Linea",
+      "Bravo"
+    ]
+  },
+  {
+    "query": "2013 FIAT Viaggio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ottimo",
+      "Linea",
+      "Bravo"
+    ]
+  },
+  {
+    "query": "2014 FIAT Viaggio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ottimo",
+      "Linea",
+      "Bravo"
+    ]
+  },
+  {
+    "query": "2015 FIAT Viaggio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ottimo",
+      "Linea",
+      "Bravo"
+    ]
+  },
+  {
+    "query": "2016 FIAT Viaggio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ottimo",
+      "Linea",
+      "Bravo"
+    ]
+  },
+  {
+    "query": "2017 FIAT Viaggio",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Ottimo",
+      "Linea",
+      "Bravo"
+    ]
+  },
+  {
+    "query": "2014 FIAT Ottimo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Viaggio",
+      "Bravo",
+      "Tipo"
+    ]
+  },
+  {
+    "query": "2015 FIAT Ottimo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Viaggio",
+      "Bravo",
+      "Tipo"
+    ]
+  },
+  {
+    "query": "2016 FIAT Ottimo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Viaggio",
+      "Bravo",
+      "Tipo"
+    ]
+  },
+  {
+    "query": "2017 FIAT Ottimo",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Viaggio",
+      "Bravo",
+      "Tipo"
+    ]
+  },
+  {
+    "query": "1980 FORD Escort 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 5-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1981 FORD Escort 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 5-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1982 FORD Escort 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 5-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1983 FORD Escort 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 5-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1984 FORD Escort 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 5-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1985 FORD Escort 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 5-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1986 FORD Escort 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 5-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1987 FORD Escort 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 5-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1988 FORD Escort 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 5-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1989 FORD Escort 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 5-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1990 FORD Escort 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 5-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1991 FORD Escort 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 5-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1992 FORD Escort 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 5-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1993 FORD Escort 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 5-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1994 FORD Escort 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 5-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1995 FORD Escort 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 5-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1996 FORD Escort 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 5-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1997 FORD Escort 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 5-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1998 FORD Escort 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 5-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1999 FORD Escort 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 5-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1981 FORD Escort 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 3-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1982 FORD Escort 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 3-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1983 FORD Escort 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 3-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1984 FORD Escort 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 3-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1985 FORD Escort 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 3-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1986 FORD Escort 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 3-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1987 FORD Escort 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 3-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1988 FORD Escort 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 3-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1989 FORD Escort 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 3-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1990 FORD Escort 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 3-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1991 FORD Escort 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 3-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1992 FORD Escort 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 3-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1993 FORD Escort 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 3-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1994 FORD Escort 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 3-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1995 FORD Escort 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 3-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1996 FORD Escort 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 3-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1997 FORD Escort 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 3-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1998 FORD Escort 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 3-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1999 FORD Escort 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Escort 3-Door",
+      "Escort Wagon",
+      "Escort Cabriolet"
+    ]
+  },
+  {
+    "query": "1968 FORD Escort",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Orion",
+      "Fiesta",
+      "Cortina"
+    ]
+  },
+  {
+    "query": "1969 FORD Escort",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Orion",
+      "Fiesta",
+      "Cortina"
+    ]
+  },
+  {
+    "query": "1970 FORD Escort",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Orion",
+      "Fiesta",
+      "Cortina"
+    ]
+  },
+  {
+    "query": "1971 FORD Escort",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Orion",
+      "Fiesta",
+      "Cortina"
+    ]
+  },
+  {
+    "query": "1972 FORD Escort",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Orion",
+      "Fiesta",
+      "Cortina"
+    ]
+  },
+  {
+    "query": "1973 FORD Escort",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Orion",
+      "Fiesta",
+      "Cortina"
+    ]
+  },
+  {
+    "query": "1974 FORD Escort",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Orion",
+      "Fiesta",
+      "Cortina"
+    ]
+  },
+  {
+    "query": "1975 FORD Escort",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Orion",
+      "Fiesta",
+      "Cortina"
+    ]
+  },
+  {
+    "query": "1976 FORD Escort",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Orion",
+      "Fiesta",
+      "Cortina"
+    ]
+  },
+  {
+    "query": "1977 FORD Escort",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Orion",
+      "Fiesta",
+      "Cortina"
+    ]
+  },
+  {
+    "query": "1978 FORD Escort",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Orion",
+      "Fiesta",
+      "Cortina"
+    ]
+  },
+  {
+    "query": "1979 FORD Escort",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Orion",
+      "Fiesta",
+      "Cortina"
+    ]
+  },
+  {
+    "query": "1980 FORD Escort",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Orion",
+      "Fiesta",
+      "Cortina"
+    ]
+  },
+  {
+    "query": "1981 FORD Escort",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Orion",
+      "Fiesta",
+      "Cortina"
+    ]
+  },
+  {
+    "query": "1982 FORD Escort",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Orion",
+      "Fiesta",
+      "Cortina"
+    ]
+  },
+  {
+    "query": "1983 FORD Escort",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Orion",
+      "Fiesta",
+      "Cortina"
+    ]
+  },
+  {
+    "query": "2001 TOYOTA Corolla Altis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TH",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Altis",
+      "Corolla Cross",
+      "Corolla Hatchback"
+    ]
+  },
+  {
+    "query": "2002 TOYOTA Corolla Altis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TH",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Altis",
+      "Corolla Cross",
+      "Corolla Hatchback"
+    ]
+  },
+  {
+    "query": "2003 TOYOTA Corolla Altis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TH",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Altis",
+      "Corolla Cross",
+      "Corolla Hatchback"
+    ]
+  },
+  {
+    "query": "2004 TOYOTA Corolla Altis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TH",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Altis",
+      "Corolla Cross",
+      "Corolla Hatchback"
+    ]
+  },
+  {
+    "query": "2005 TOYOTA Corolla Altis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TH",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Altis",
+      "Corolla Cross",
+      "Corolla Hatchback"
+    ]
+  },
+  {
+    "query": "2006 TOYOTA Corolla Altis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TH",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Altis",
+      "Corolla Cross",
+      "Corolla Hatchback"
+    ]
+  },
+  {
+    "query": "2007 TOYOTA Corolla Altis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TH",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Altis",
+      "Corolla Cross",
+      "Corolla Hatchback"
+    ]
+  },
+  {
+    "query": "2008 TOYOTA Corolla Altis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TH",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Altis",
+      "Corolla Cross",
+      "Corolla Hatchback"
+    ]
+  },
+  {
+    "query": "2009 TOYOTA Corolla Altis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TH",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Altis",
+      "Corolla Cross",
+      "Corolla Hatchback"
+    ]
+  },
+  {
+    "query": "2010 TOYOTA Corolla Altis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TH",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Altis",
+      "Corolla Cross",
+      "Corolla Hatchback"
+    ]
+  },
+  {
+    "query": "2011 TOYOTA Corolla Altis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TH",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Altis",
+      "Corolla Cross",
+      "Corolla Hatchback"
+    ]
+  },
+  {
+    "query": "2012 TOYOTA Corolla Altis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TH",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Altis",
+      "Corolla Cross",
+      "Corolla Hatchback"
+    ]
+  },
+  {
+    "query": "2013 TOYOTA Corolla Altis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TH",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Altis",
+      "Corolla Cross",
+      "Corolla Hatchback"
+    ]
+  },
+  {
+    "query": "2014 TOYOTA Corolla Altis",
+    "cohort": "synthetic",
+    "options": {
+      "market": "TH",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Altis",
+      "Corolla Cross",
+      "Corolla Hatchback"
+    ]
+  },
+  {
+    "query": "1998 VOLKSWAGEN Pointer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Derby",
+      "Parati",
+      "Saveiro"
+    ]
+  },
+  {
+    "query": "1999 VOLKSWAGEN Pointer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Derby",
+      "Parati",
+      "Saveiro"
+    ]
+  },
+  {
+    "query": "2000 VOLKSWAGEN Pointer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Derby",
+      "Parati",
+      "Saveiro"
+    ]
+  },
+  {
+    "query": "2001 VOLKSWAGEN Pointer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Derby",
+      "Parati",
+      "Saveiro"
+    ]
+  },
+  {
+    "query": "2002 VOLKSWAGEN Pointer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Derby",
+      "Parati",
+      "Saveiro"
+    ]
+  },
+  {
+    "query": "2003 VOLKSWAGEN Pointer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Derby",
+      "Parati",
+      "Saveiro"
+    ]
+  },
+  {
+    "query": "2004 VOLKSWAGEN Pointer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Derby",
+      "Parati",
+      "Saveiro"
+    ]
+  },
+  {
+    "query": "2005 VOLKSWAGEN Pointer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Derby",
+      "Parati",
+      "Saveiro"
+    ]
+  },
+  {
+    "query": "2006 VOLKSWAGEN Pointer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Derby",
+      "Parati",
+      "Saveiro"
+    ]
+  },
+  {
+    "query": "2007 VOLKSWAGEN Pointer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Derby",
+      "Parati",
+      "Saveiro"
+    ]
+  },
+  {
+    "query": "2008 VOLKSWAGEN Pointer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Derby",
+      "Parati",
+      "Saveiro"
+    ]
+  },
+  {
+    "query": "2009 VOLKSWAGEN Pointer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Derby",
+      "Parati",
+      "Saveiro"
+    ]
+  },
+  {
+    "query": "1995 VOLKSWAGEN Derby",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Polo",
+      "Pointer",
+      "Jetta"
+    ]
+  },
+  {
+    "query": "1996 VOLKSWAGEN Derby",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Polo",
+      "Pointer",
+      "Jetta"
+    ]
+  },
+  {
+    "query": "1997 VOLKSWAGEN Derby",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Polo",
+      "Pointer",
+      "Jetta"
+    ]
+  },
+  {
+    "query": "1998 VOLKSWAGEN Derby",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Polo",
+      "Pointer",
+      "Jetta"
+    ]
+  },
+  {
+    "query": "1999 VOLKSWAGEN Derby",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Polo",
+      "Pointer",
+      "Jetta"
+    ]
+  },
+  {
+    "query": "2008 VOLKSWAGEN Derby",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Polo",
+      "Pointer",
+      "Jetta"
+    ]
+  },
+  {
+    "query": "2009 VOLKSWAGEN Derby",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Polo",
+      "Pointer",
+      "Jetta"
+    ]
+  },
+  {
+    "query": "2013 AUDI A3 Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A3 Sportback",
+      "A3 Cabriolet",
+      "A3 3-Door"
+    ]
+  },
+  {
+    "query": "2014 AUDI A3 Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A3 Sportback",
+      "A3 Cabriolet",
+      "A3 3-Door"
+    ]
+  },
+  {
+    "query": "2015 AUDI A3 Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A3 Sportback",
+      "A3 Cabriolet",
+      "A3 3-Door"
+    ]
+  },
+  {
+    "query": "2017 AUDI A3 Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A3 Sportback",
+      "A3 Cabriolet",
+      "A3 3-Door"
+    ]
+  },
+  {
+    "query": "2018 AUDI A3 Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A3 Sportback",
+      "A3 Cabriolet",
+      "A3 3-Door"
+    ]
+  },
+  {
+    "query": "2022 AUDI A3 Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A3 Sportback",
+      "A3 Cabriolet",
+      "A3 3-Door"
+    ]
+  },
+  {
+    "query": "2026 AUDI A3 Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A3 Sportback",
+      "A3 Cabriolet",
+      "A3 3-Door"
+    ]
+  },
+  {
+    "query": "2016 TOYOTA Innova Crysta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova HyCross",
+      "Innova Zenix",
+      "Fortuner"
+    ]
+  },
+  {
+    "query": "2017 TOYOTA Innova Crysta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova HyCross",
+      "Innova Zenix",
+      "Fortuner"
+    ]
+  },
+  {
+    "query": "2018 TOYOTA Innova Crysta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova HyCross",
+      "Innova Zenix",
+      "Fortuner"
+    ]
+  },
+  {
+    "query": "2019 TOYOTA Innova Crysta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova HyCross",
+      "Innova Zenix",
+      "Fortuner"
+    ]
+  },
+  {
+    "query": "2020 TOYOTA Innova Crysta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova HyCross",
+      "Innova Zenix",
+      "Fortuner"
+    ]
+  },
+  {
+    "query": "2021 TOYOTA Innova Crysta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova HyCross",
+      "Innova Zenix",
+      "Fortuner"
+    ]
+  },
+  {
+    "query": "2022 TOYOTA Innova Crysta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova HyCross",
+      "Innova Zenix",
+      "Fortuner"
+    ]
+  },
+  {
+    "query": "2023 TOYOTA Innova Crysta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova HyCross",
+      "Innova Zenix",
+      "Fortuner"
+    ]
+  },
+  {
+    "query": "2024 TOYOTA Innova Crysta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova HyCross",
+      "Innova Zenix",
+      "Fortuner"
+    ]
+  },
+  {
+    "query": "2022 TOYOTA Innova Hycross",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova Crysta",
+      "Innova Zenix",
+      "Fortuner"
+    ]
+  },
+  {
+    "query": "2023 TOYOTA Innova Hycross",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova Crysta",
+      "Innova Zenix",
+      "Fortuner"
+    ]
+  },
+  {
+    "query": "2024 TOYOTA Innova Hycross",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova Crysta",
+      "Innova Zenix",
+      "Fortuner"
+    ]
+  },
+  {
+    "query": "2005 TOYOTA Innova",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova Crysta",
+      "Innova HyCross",
+      "Avanza"
+    ]
+  },
+  {
+    "query": "2006 TOYOTA Innova",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova Crysta",
+      "Innova HyCross",
+      "Avanza"
+    ]
+  },
+  {
+    "query": "2007 TOYOTA Innova",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova Crysta",
+      "Innova HyCross",
+      "Avanza"
+    ]
+  },
+  {
+    "query": "2008 TOYOTA Innova",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova Crysta",
+      "Innova HyCross",
+      "Avanza"
+    ]
+  },
+  {
+    "query": "2009 TOYOTA Innova",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova Crysta",
+      "Innova HyCross",
+      "Avanza"
+    ]
+  },
+  {
+    "query": "2010 TOYOTA Innova",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova Crysta",
+      "Innova HyCross",
+      "Avanza"
+    ]
+  },
+  {
+    "query": "2011 TOYOTA Innova",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova Crysta",
+      "Innova HyCross",
+      "Avanza"
+    ]
+  },
+  {
+    "query": "2012 TOYOTA Innova",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova Crysta",
+      "Innova HyCross",
+      "Avanza"
+    ]
+  },
+  {
+    "query": "2013 TOYOTA Innova",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova Crysta",
+      "Innova HyCross",
+      "Avanza"
+    ]
+  },
+  {
+    "query": "2014 TOYOTA Innova",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Innova Crysta",
+      "Innova HyCross",
+      "Avanza"
+    ]
+  },
+  {
+    "query": "2020 TATA Nexon EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Nexon",
+      "Punch EV",
+      "Tiago EV"
+    ]
+  },
+  {
+    "query": "2021 TATA Nexon EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Nexon",
+      "Punch EV",
+      "Tiago EV"
+    ]
+  },
+  {
+    "query": "2022 TATA Nexon EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Nexon",
+      "Punch EV",
+      "Tiago EV"
+    ]
+  },
+  {
+    "query": "2023 TATA Nexon EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Nexon",
+      "Punch EV",
+      "Tiago EV"
+    ]
+  },
+  {
+    "query": "2024 TATA Nexon EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Nexon",
+      "Punch EV",
+      "Tiago EV"
+    ]
+  },
+  {
+    "query": "2025 TATA Nexon EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Nexon",
+      "Punch EV",
+      "Tiago EV"
+    ]
+  },
+  {
+    "query": "2022 TATA Tiago EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tiago",
+      "Tigor",
+      "Nexon EV"
+    ]
+  },
+  {
+    "query": "2023 TATA Tiago EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tiago",
+      "Tigor",
+      "Nexon EV"
+    ]
+  },
+  {
+    "query": "2024 TATA Tiago EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tiago",
+      "Tigor",
+      "Nexon EV"
+    ]
+  },
+  {
+    "query": "2026 TATA Tiago EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Tiago",
+      "Tigor",
+      "Nexon EV"
+    ]
+  },
+  {
+    "query": "2024 TATA Punch EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Punch",
+      "Nexon EV",
+      "Tiago EV"
+    ]
+  },
+  {
+    "query": "2025 TATA Punch EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Punch",
+      "Nexon EV",
+      "Tiago EV"
+    ]
+  },
+  {
+    "query": "2015 TOYOTA Innova Crysta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "forbiddenModelNames": [
+      "Innova",
+      "Innova Hycross",
+      "Innova Crysta"
+    ]
+  },
+  {
+    "query": "2019 TATA Nexon EV",
+    "cohort": "synthetic",
+    "options": {
+      "market": "IN",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "forbiddenModelNames": [
+      "Nexon",
+      "Nexon EV"
+    ]
+  },
+  {
+    "query": "1997 VOLKSWAGEN Pointer",
+    "cohort": "synthetic",
+    "options": {
+      "market": "MX",
+      "vehicleTypeId": 2
+    },
+    "forbiddenModelNames": [
+      "Pointer",
+      "Gol"
+    ]
   }
 ]

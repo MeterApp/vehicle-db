@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-31-taycan-cross-turismo-2021",
+  "revision": "2027-01-01-innova-crysta-nexon-ev-years",
   "identities": [
     {
       "id": "bmw:4",
@@ -1286,9 +1286,21 @@
         "Nexon.ev"
       ],
       "evidenceIds": [
-        "cohort:4217729568:nexon-ev:2026:IN"
+        "cohort:4217729568:nexon-ev:2026:IN",
+        "cohort:4217729568:nexon-ev:2020:IN",
+        "cohort:4217729568:nexon-ev:2021:IN",
+        "cohort:4217729568:nexon-ev:2022:IN",
+        "cohort:4217729568:nexon-ev:2023:IN",
+        "cohort:4217729568:nexon-ev:2024:IN",
+        "cohort:4217729568:nexon-ev:2025:IN"
       ],
       "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
         2026
       ],
       "markets": [
@@ -1306,9 +1318,13 @@
         "Punch.ev"
       ],
       "evidenceIds": [
-        "cohort:4217729568:punch-ev:2026:IN"
+        "cohort:4217729568:punch-ev:2026:IN",
+        "cohort:4217729568:punch-ev:2024:IN",
+        "cohort:4217729568:punch-ev:2025:IN"
       ],
       "years": [
+        2024,
+        2025,
         2026
       ],
       "markets": [
@@ -1366,9 +1382,15 @@
         "Innova Hycross"
       ],
       "evidenceIds": [
-        "cohort:448:innova-hycross:2025:IN"
+        "cohort:448:innova-hycross:2025:IN",
+        "cohort:448:innova-hycross:2022:IN",
+        "cohort:448:innova-hycross:2023:IN",
+        "cohort:448:innova-hycross:2024:IN"
       ],
       "years": [
+        2022,
+        2023,
+        2024,
         2025
       ],
       "markets": [
@@ -1386,9 +1408,27 @@
         "Innova Crysta"
       ],
       "evidenceIds": [
-        "cohort:448:innova-crysta:2025:IN"
+        "cohort:448:innova-crysta:2025:IN",
+        "cohort:448:innova-crysta:2016:IN",
+        "cohort:448:innova-crysta:2017:IN",
+        "cohort:448:innova-crysta:2018:IN",
+        "cohort:448:innova-crysta:2019:IN",
+        "cohort:448:innova-crysta:2020:IN",
+        "cohort:448:innova-crysta:2021:IN",
+        "cohort:448:innova-crysta:2022:IN",
+        "cohort:448:innova-crysta:2023:IN",
+        "cohort:448:innova-crysta:2024:IN"
       ],
       "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
         2025
       ],
       "markets": [
@@ -39370,6 +39410,206 @@
         "review:cars-com-canyon-at4-2026",
         "oem:gmc-us-canyon-at4-2024"
       ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2016,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2016:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2017,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2017:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2018,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2018:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2019,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2019:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2020,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2020:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2021,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2021:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2022,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2022:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2023,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2023:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2024,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2024:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-hycross:catalog-year:IN",
+      "year": 2022,
+      "makeId": 448,
+      "modelId": 3895839429,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-hycross:2022:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-hycross:catalog-year:IN",
+      "year": 2023,
+      "makeId": 448,
+      "modelId": 3895839429,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-hycross:2023:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-hycross:catalog-year:IN",
+      "year": 2024,
+      "makeId": 448,
+      "modelId": 3895839429,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-hycross:2024:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nexon-ev:catalog-year:IN",
+      "year": 2020,
+      "makeId": 4217729568,
+      "modelId": 1045991330,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:nexon-ev:2020:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nexon-ev:catalog-year:IN",
+      "year": 2021,
+      "makeId": 4217729568,
+      "modelId": 1045991330,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:nexon-ev:2021:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nexon-ev:catalog-year:IN",
+      "year": 2022,
+      "makeId": 4217729568,
+      "modelId": 1045991330,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:nexon-ev:2022:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nexon-ev:catalog-year:IN",
+      "year": 2023,
+      "makeId": 4217729568,
+      "modelId": 1045991330,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:nexon-ev:2023:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nexon-ev:catalog-year:IN",
+      "year": 2024,
+      "makeId": 4217729568,
+      "modelId": 1045991330,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:nexon-ev:2024:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nexon-ev:catalog-year:IN",
+      "year": 2025,
+      "makeId": 4217729568,
+      "modelId": 1045991330,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:nexon-ev:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:punch-ev:catalog-year:IN",
+      "year": 2024,
+      "makeId": 4217729568,
+      "modelId": 4883574636,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:punch-ev:2024:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:punch-ev:catalog-year:IN",
+      "year": 2025,
+      "makeId": 4217729568,
+      "modelId": 4883574636,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:punch-ev:2025:IN"
+      ]
     }
   ],
   "evidence": [
@@ -43369,6 +43609,146 @@
       "url": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
       "retrievedAt": "2027-01-01",
       "note": "The EPA fuel economy file writes the maker of the 1987 Phaeton as 'Excalibur Autos' (record 2950): Excalibur Automobile Corporation of Milwaukee, which vPIC names in full."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2016:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2016/toyota-launches-the-most-anticipated-all-new-innova-crysta-in-india.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor launched the Innova Crysta in India in May 2016. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2016, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2017:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2019/toyota-kirloskar-motor-launches-improved-innova-crysta-and-fortuner.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor's April 2019 release counts Innova Crysta sales since its 2016 launch; 2017 falls in that run. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2017, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2018:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2019/toyota-kirloskar-motor-launches-improved-innova-crysta-and-fortuner.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor's April 2019 release counts Innova Crysta sales since its 2016 launch; 2018 falls in that run. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2018, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2019:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2019/toyota-kirloskar-motor-launches-improved-innova-crysta-and-fortuner.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor launched the improved Innova Crysta on April 8, 2019, and dates its launch to 2016. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2019, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2020:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2020/celebrating-15-years-of-remarkable-leadership-tkm-opens-bookings-for-bs-vi-compliant-innova-crysta.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor opened bookings for the BS-VI Innova Crysta in 2020. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2020, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2021:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Innova",
+      "retrievedAt": "2027-01-01",
+      "note": "Wikipedia dates the facelifted Innova Crysta in India from November 24, 2020 until its January 2023 restyle; 2021 falls in that run. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2021, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Innova",
+      "retrievedAt": "2027-01-01",
+      "note": "Wikipedia dates the facelifted Innova Crysta in India from November 24, 2020 until its January 2023 restyle; 2022 falls in that run. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2022, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2023/tkm-commences-bookings-for-the-new-innova-crysta.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor opened bookings for the New Innova Crysta on January 27, 2023. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2023, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2024/tkm-introduces-innova-crysta-gx-as-a-new-standard-grade.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor added a grade to the Innova Crysta line on May 6, 2024. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2024, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-hycross:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2024/toyota-innova-hycross-surpasses-50000-sales-milestone.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor's February 22, 2024 release counts Innova HyCross sales since its launch in November 2022; 2022 falls in that run. The monocoque Innova HyCross; not the Innova Crysta sold beside it. Calendar catalog year 2022, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-hycross:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2024/toyota-innova-hycross-surpasses-50000-sales-milestone.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor's February 22, 2024 release counts Innova HyCross sales since its launch in November 2022; 2023 falls in that run. The monocoque Innova HyCross; not the Innova Crysta sold beside it. Calendar catalog year 2023, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-hycross:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2024/toyota-innova-hycross-surpasses-50000-sales-milestone.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor's February 22, 2024 release counts Innova HyCross sales since its launch in November 2022; 2024 falls in that run. The monocoque Innova HyCross; not the Innova Crysta sold beside it. Calendar catalog year 2024, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:4217729568:nexon-ev:2020:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tatamotors.com/press-releases/tata-motors-ushers-in-a-new-wave-of-e-mobility-in-india-launches-the-nexon-ev-at-inr-13-99-lakhs/",
+      "retrievedAt": "2027-01-01",
+      "note": "Tata Motors launched the Nexon EV in India on January 28, 2020. The electric Nexon; not the petrol, diesel or CNG Nexon. Calendar catalog year 2020, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:4217729568:nexon-ev:2021:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tatamotors.com/press-releases/tata-motors-repositions-nexon-ev-portfolio-with-aggressive-pricing-enhances-range-of-max-variants-to-453-kms/",
+      "retrievedAt": "2027-01-01",
+      "note": "Tata Motors' January 2023 release marks three years of the Nexon EV on sale in India since 2020; 2021 falls in that run. The electric Nexon; not the petrol, diesel or CNG Nexon. Calendar catalog year 2021, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:4217729568:nexon-ev:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tatamotors.com/press-releases/tata-motors-repositions-nexon-ev-portfolio-with-aggressive-pricing-enhances-range-of-max-variants-to-453-kms/",
+      "retrievedAt": "2027-01-01",
+      "note": "Tata Motors' January 2023 release marks three years of the Nexon EV on sale in India since 2020; 2022 falls in that run. The electric Nexon; not the petrol, diesel or CNG Nexon. Calendar catalog year 2022, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:4217729568:nexon-ev:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tatamotors.com/press-releases/gadget-on-wheels-for-the-evolved-launched-new-nexon-ev-the-game-changer-ev-redefines-advanced-mobility/",
+      "retrievedAt": "2027-01-01",
+      "note": "Tata Passenger Electric Mobility launched the restyled Nexon.ev on September 14, 2023. The electric Nexon; not the petrol, diesel or CNG Nexon. Calendar catalog year 2023, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:4217729568:nexon-ev:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tatamotors.com/press-releases/tata-motors-boosts-the-nexons-appeal-launches-nexon-icng-and-nexon-ev-45-kwh/",
+      "retrievedAt": "2027-01-01",
+      "note": "Tata Motors added the 45 kWh Nexon.ev on September 24, 2024. The electric Nexon; not the petrol, diesel or CNG Nexon. Calendar catalog year 2024, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:4217729568:nexon-ev:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://static-assets.tatamotors.com/Production/www-tatamotors-com-NEW/wp-content/uploads/2025/09/PR-Indias-No1-Next-Level-Nexon-Ev-Launched-With-ADAS.pdf",
+      "retrievedAt": "2027-01-01",
+      "note": "TATA.ev launched the Nexon.ev with ADAS in September 2025. The electric Nexon; not the petrol, diesel or CNG Nexon. Calendar catalog year 2025, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:4217729568:punch-ev:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tatamotors.com/press-releases/tata-passenger-electric-mobility-launches-its-first-pure-ev-punch-ev-powered-by-acti-ev/",
+      "retrievedAt": "2027-01-01",
+      "note": "Tata Passenger Electric Mobility launched the Punch.ev on January 17, 2024. The electric Punch; not the petrol or CNG Punch. Calendar catalog year 2024, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:4217729568:punch-ev:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://en.wikipedia.org/wiki/Tata_Punch",
+      "retrievedAt": "2027-01-01",
+      "note": "Wikipedia dates the first Punch.ev in India from January 2024 until its facelift of February 2026; 2025 falls in that run. The electric Punch; not the petrol or CNG Punch. Calendar catalog year 2025, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
     }
   ],
   "homologation": [],
