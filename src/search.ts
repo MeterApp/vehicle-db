@@ -1,14 +1,16 @@
-import data from "./data";
 import {
-  buildSearchIndex,
-  normalizeSearchText,
-  type IndexedMakeRow,
-  type IndexedModelRow,
-  type SearchIndex,
-  type SearchText,
-} from "./search-index";
+  buildFastSearchIndex,
+  fuzzyCandidateModels,
+  makeCombinedForm,
+  nonFuzzyCandidateModels,
+  type FastMake,
+  type FastModel,
+  type FastSearchIndex,
+} from "./search-fast";
+import { normalizeSearchText, type SearchText } from "./search-index";
 import { tokenPrefixCloseness } from "./search-token";
 import { allowedEdits, editDistance, typoTokenDistance } from "./search-typo";
+import { getCatalogStore } from "./store";
 
 export type VehicleSearchMatchKind = "exact" | "prefix" | "token" | "contains" | "fuzzy";
 
@@ -85,9 +87,12 @@ interface ParsedQuery {
   interpretationRank: number;
 }
 
-interface SelectedModelVariant extends VehicleSearchVariant {
+interface SelectedModelVariant {
+  year: number;
+  modelId: number;
   modelName: string;
-  sourceMask: number;
+  firstSourceIndex: number;
+  sourceWords: Uint32Array;
 }
 
 const MATCH_RANK: Record<VehicleSearchMatchKind, number> = {
@@ -98,11 +103,12 @@ const MATCH_RANK: Record<VehicleSearchMatchKind, number> = {
   fuzzy: 4,
 };
 
-const sourceMaskById = new Map(
-  data.sources.map((source, index) => [source.source_id, 2 ** index]),
-);
+let _fastIndex: FastSearchIndex | null = null;
 
-let _searchIndex: SearchIndex | null = null;
+function getSearchIndex(): FastSearchIndex {
+  if (!_fastIndex) _fastIndex = buildFastSearchIndex(getCatalogStore());
+  return _fastIndex;
+}
 
 /**
  * Finds canonical make and model candidates for a driver-entered query.
@@ -122,20 +128,18 @@ export function searchVehicles(
   const parsedQueries = parseQueries(query, options.year);
   if (parsedQueries.length === 0) return [];
 
-  const sourceMask = options.sourceId == null ? undefined : sourceMaskById.get(options.sourceId);
-  if (options.sourceId != null && sourceMask == null) return [];
+  const store = getCatalogStore();
+  const sourceIdx = options.sourceId == null ? undefined : store.sourceIdxById.get(options.sourceId);
+  if (options.sourceId != null && sourceIdx == null) return [];
+
+  const typeIdx = options.vehicleTypeId == null ? undefined : store.typeIdxById.get(options.vehicleTypeId);
+  if (options.vehicleTypeId != null && typeIdx == null) return [];
 
   const limit = normalizeLimit(options.limit);
   if (limit === 0) return [];
 
   const index = getSearchIndex();
-  const rankedByKey = collectQueryInterpretations(
-    index,
-    parsedQueries,
-    options,
-    sourceMask,
-    false,
-  );
+  const rankedByKey = collectQueryInterpretations(index, parsedQueries, typeIdx, sourceIdx, false);
   preferUnmodifiedInterpretation(rankedByKey);
 
   // Typo matching is a fallback, not filler after a good lexical match. This
@@ -144,8 +148,8 @@ export function searchVehicles(
     for (const [key, result] of collectQueryInterpretations(
       index,
       parsedQueries,
-      options,
-      sourceMask,
+      typeIdx,
+      sourceIdx,
       true,
     )) {
       rankedByKey.set(key, result);
@@ -166,10 +170,10 @@ function preferUnmodifiedInterpretation(results: Map<string, RankedResult>): voi
 }
 
 function collectQueryInterpretations(
-  index: SearchIndex,
+  index: FastSearchIndex,
   parsedQueries: ParsedQuery[],
-  options: SearchVehiclesOptions,
-  sourceMask: number | undefined,
+  typeIdx: number | undefined,
+  sourceIdx: number | undefined,
   fuzzyOnly: boolean,
 ): Map<string, RankedResult> {
   const rankedByKey = new Map<string, RankedResult>();
@@ -180,8 +184,8 @@ function collectQueryInterpretations(
       parsed.text,
       parsed.year,
       parsed.interpretationRank,
-      options,
-      sourceMask,
+      typeIdx,
+      sourceIdx,
       fuzzyOnly,
       interpretationResults,
       new Set(),
@@ -197,29 +201,29 @@ function collectQueryInterpretations(
 }
 
 function collectMatches(
-  index: SearchIndex,
+  index: FastSearchIndex,
   query: SearchText,
   year: number | undefined,
   interpretationRank: number,
-  options: SearchVehiclesOptions,
-  sourceMask: number | undefined,
+  typeIdx: number | undefined,
+  sourceIdx: number | undefined,
   fuzzyOnly: boolean,
   results: RankedResult[],
   includedKeys: Set<string>,
 ): void {
-  for (const make of index.makes) {
+  const { store } = index;
+  const matchedMakeFlags = new Uint8Array(index.makes.length);
+
+  for (let m = 0; m < index.makes.length; m++) {
+    const make = index.makes[m]!;
+    const match = matchForms(query, make.forms, fuzzyOnly);
+    if (match) matchedMakeFlags[m] = 1;
+    if (!match || (fuzzyOnly && match.kind !== "fuzzy")) continue;
+
     const key = `make\u0000${make.makeId}`;
     if (includedKeys.has(key)) continue;
 
-    const match = matchForms(query, make.forms, fuzzyOnly);
-    if (!match || (fuzzyOnly && match.kind !== "fuzzy")) continue;
-
-    const availability = selectMakeAvailability(
-      make.rows,
-      year,
-      options.vehicleTypeId,
-      sourceMask,
-    );
+    const availability = selectMakeAvailability(index, make, year, typeIdx, sourceIdx);
     if (availability.years.length === 0) continue;
 
     includedKeys.add(key);
@@ -233,41 +237,41 @@ function collectMatches(
         makeId: make.makeId,
         makeName: make.makeName,
         years: availability.years,
-        sourceIds: getSourceIds(availability.sourceMask),
+        sourceIds: sourceWordsToIds(store, availability.sourceWords),
         matchKind: match.kind,
         popularity: make.popularity,
       },
     });
   }
 
-  // Models of one make share its forms array: match the make once per call.
-  const makeMatches = new Map<SearchText[], LexicalMatch | undefined>();
-  for (const model of index.models) {
-    if (options.vehicleTypeId != null && model.vehicleTypeId !== options.vehicleTypeId) continue;
+  const candidateIds = fuzzyOnly
+    ? fuzzyCandidateModels(index, query, matchedMakeFlags)
+    : nonFuzzyCandidateModels(index, query, matchedMakeFlags);
+
+  for (const id of candidateIds) {
+    const model = index.models[id]!;
+    if (typeIdx != null && model.typeIdx !== typeIdx) continue;
 
     // The make and combined forms only matter when the model name does not match.
     let match = matchForms(query, model.modelForms, fuzzyOnly);
-    if (!match) {
-      let makeMatch = makeMatches.get(model.makeForms);
-      if (makeMatch === undefined && !makeMatches.has(model.makeForms)) {
-        makeMatch = matchForms(query, model.makeForms, fuzzyOnly);
-        makeMatches.set(model.makeForms, makeMatch);
-      }
-      if (!makeMatch) match = matchForms(query, model.combinedForms, fuzzyOnly);
+    if (!match && matchedMakeFlags[model.makeIdx] === 0) {
+      match = matchCombinedForms(query, model.makeForms, model.modelForms, fuzzyOnly);
     }
     if (!match || (fuzzyOnly && match.kind !== "fuzzy")) continue;
 
-    // Built only for a match: a skipped key and a non-match both continue.
-    const key = `model\u0000${model.makeId}\u0000${model.modelForms[0].compact}\u0000${model.vehicleTypeId}`;
+    const key = `model\u0000${model.makeId}\u0000${model.modelForms[0]!.compact}\u0000${model.vehicleTypeId}`;
     if (includedKeys.has(key)) continue;
 
-    const variants = selectModelVariants(model.rows, year, sourceMask);
+    const variants = selectModelVariants(index, model, year, sourceIdx);
     if (variants.length === 0) continue;
 
     const representative = variants.reduce((best, variant) =>
       compareRepresentativeVariants(variant, best) < 0 ? variant : best,
     );
-    const combinedSourceMask = variants.reduce((mask, variant) => mask | variant.sourceMask, 0);
+    const combinedWords = new Uint32Array(store.wordsPerSourceSet);
+    for (const variant of variants) {
+      for (let w = 0; w < combinedWords.length; w++) combinedWords[w]! |= variant.sourceWords[w]!;
+    }
 
     includedKeys.add(key);
     results.push({
@@ -283,22 +287,17 @@ function collectMatches(
         vehicleTypeId: model.vehicleTypeId,
         vehicleTypeName: model.vehicleTypeName,
         years: variants.map((variant) => variant.year),
-        sourceIds: getSourceIds(combinedSourceMask),
+        sourceIds: sourceWordsToIds(store, combinedWords),
         matchKind: match.kind,
         popularity: model.popularity,
-        variants: variants.map(({ year: variantYear, modelId, sourceIds }) => ({
-          year: variantYear,
-          modelId,
-          sourceIds,
+        variants: variants.map((v) => ({
+          year: v.year,
+          modelId: v.modelId,
+          sourceIds: sourceWordsToIds(store, v.sourceWords),
         })),
       },
     });
   }
-}
-
-function getSearchIndex(): SearchIndex {
-  if (!_searchIndex) _searchIndex = buildSearchIndex();
-  return _searchIndex;
 }
 
 function parseQueries(query: string, optionYear: number | undefined): ParsedQuery[] {
@@ -309,10 +308,12 @@ function parseQueries(query: string, optionYear: number | undefined): ParsedQuer
     Number(match[0]),
   );
   const uniqueYears = [...new Set(detectedYears)];
-  const onlyYearTokens = fullText.tokens.length > 0 && fullText.tokens.every((token) => {
-    const value = Number(token);
-    return Number.isInteger(value) && uniqueYears.includes(value);
-  });
+  const onlyYearTokens =
+    fullText.tokens.length > 0 &&
+    fullText.tokens.every((token) => {
+      const value = Number(token);
+      return Number.isInteger(value) && uniqueYears.includes(value);
+    });
   if (onlyYearTokens) return [];
 
   const interpretations: ParsedQuery[] = [
@@ -338,13 +339,31 @@ function normalizeLimit(limit: number | undefined): number {
 
 function matchForms(
   query: SearchText,
-  forms: SearchText[],
+  forms: readonly SearchText[],
   fuzzyOnly: boolean,
 ): LexicalMatch | undefined {
   let best: LexicalMatch | undefined;
-  for (const form of forms) {
+  for (let i = 0; i < forms.length; i++) {
+    const form = forms[i]!;
     const match = fuzzyOnly ? fuzzyMatch(query, form) : nonFuzzyMatch(query, form);
     if (match && (!best || compareMatches(match, best) < 0)) best = match;
+  }
+  return best;
+}
+
+function matchCombinedForms(
+  query: SearchText,
+  makeForms: readonly SearchText[],
+  modelForms: readonly SearchText[],
+  fuzzyOnly: boolean,
+): LexicalMatch | undefined {
+  let best: LexicalMatch | undefined;
+  for (let i = 0; i < makeForms.length; i++) {
+    for (let j = 0; j < modelForms.length; j++) {
+      const combined = makeCombinedForm(makeForms[i]!, modelForms[j]!);
+      const match = fuzzyOnly ? fuzzyMatch(query, combined) : nonFuzzyMatch(query, combined);
+      if (match && (!best || compareMatches(match, best) < 0)) best = match;
+    }
   }
   return best;
 }
@@ -394,54 +413,103 @@ function compareMatches(left: LexicalMatch, right: LexicalMatch): number {
 }
 
 function selectMakeAvailability(
-  rows: IndexedMakeRow[],
+  index: FastSearchIndex,
+  make: FastMake,
   year: number | undefined,
-  vehicleTypeId: number | undefined,
-  sourceMask: number | undefined,
-): { years: number[]; sourceMask: number } {
+  typeIdx: number | undefined,
+  sourceIdx: number | undefined,
+): { years: number[]; sourceWords: Uint32Array } {
+  const { store } = index;
+  const { raw, wordsPerSourceSet, sourceSetWords } = store;
   const years = new Set<number>();
-  let combinedSourceMask = 0;
-  for (const row of rows) {
-    if (year != null && row.year !== year) continue;
-    if (vehicleTypeId != null && row.vehicleTypeId !== vehicleTypeId) continue;
-    if (sourceMask != null && (row.sourceMask & sourceMask) === 0) continue;
-    years.add(row.year);
-    combinedSourceMask |= row.sourceMask;
+  const combinedWords = new Uint32Array(wordsPerSourceSet);
+
+  for (let g = make.groupFrom; g < make.groupTo; g++) {
+    if (typeIdx != null && raw.typeIdx[g] !== typeIdx) continue;
+    const ssIdx = raw.sourceSetIdx[g]!;
+    if (sourceIdx != null && !store.sourceSetHas(ssIdx, sourceIdx)) continue;
+    if (year != null) {
+      if (!store.groupHasYear(g, year)) continue;
+      years.add(year);
+      const base = ssIdx * wordsPerSourceSet;
+      for (let w = 0; w < wordsPerSourceSet; w++) combinedWords[w]! |= sourceSetWords[base + w]!;
+    } else {
+      const rFrom = raw.rangeOffset[g]!;
+      const rTo = raw.rangeOffset[g + 1]!;
+      for (let r = rFrom; r < rTo; r++) {
+        const start = raw.rangeStart[r]!;
+        const len = raw.rangeLen[r]!;
+        for (let k = 0; k < len; k++) years.add(start + k);
+      }
+      const base = ssIdx * wordsPerSourceSet;
+      for (let w = 0; w < wordsPerSourceSet; w++) combinedWords[w]! |= sourceSetWords[base + w]!;
+    }
   }
-  return { years: [...years].sort((left, right) => left - right), sourceMask: combinedSourceMask };
+
+  return { years: [...years].sort((a, b) => a - b), sourceWords: combinedWords };
 }
 
 function selectModelVariants(
-  rows: IndexedModelRow[],
+  index: FastSearchIndex,
+  model: FastModel,
   year: number | undefined,
-  sourceMask: number | undefined,
+  sourceIdx: number | undefined,
 ): SelectedModelVariant[] {
+  const { store } = index;
+  const { raw, wordsPerSourceSet, sourceSetWords } = store;
   const variantsByYear = new Map<number, SelectedModelVariant>();
-  for (const row of rows) {
-    const [rowYear, , modelId, modelNameIndex, , rowSourceMask] = row;
-    if (year != null && rowYear !== year) continue;
-    if (sourceMask != null && (rowSourceMask & sourceMask) === 0) continue;
 
+  const addYear = (rowYear: number, g: number, ssIdx: number) => {
+    const ssBase = ssIdx * wordsPerSourceSet;
+    const firstSrc = raw.sourceSets[ssIdx]![0] ?? Number.MAX_SAFE_INTEGER;
     const existing = variantsByYear.get(rowYear);
-    const candidate: SelectedModelVariant = {
-      year: rowYear,
-      modelId,
-      modelName: data.modelNames[modelNameIndex],
-      sourceMask: rowSourceMask,
-      sourceIds: getSourceIds(rowSourceMask),
-    };
     if (!existing) {
-      variantsByYear.set(rowYear, candidate);
-      continue;
+      const words = new Uint32Array(wordsPerSourceSet);
+      for (let w = 0; w < wordsPerSourceSet; w++) words[w] = sourceSetWords[ssBase + w]!;
+      variantsByYear.set(rowYear, {
+        year: rowYear,
+        modelId: raw.modelIds[g]!,
+        modelName: raw.modelNames[raw.nameIdx[g]!]!,
+        firstSourceIndex: firstSrc,
+        sourceWords: words,
+      });
+      return;
     }
 
-    const combinedSourceMask = existing.sourceMask | rowSourceMask;
+    const combinedWords = new Uint32Array(wordsPerSourceSet);
+    for (let w = 0; w < wordsPerSourceSet; w++) {
+      combinedWords[w] = existing.sourceWords[w]! | sourceSetWords[ssBase + w]!;
+    }
+    const candidate: SelectedModelVariant = {
+      year: rowYear,
+      modelId: raw.modelIds[g]!,
+      modelName: raw.modelNames[raw.nameIdx[g]!]!,
+      firstSourceIndex: firstSrc,
+      sourceWords: combinedWords,
+    };
     const preferred = compareRepresentativeVariants(candidate, existing) < 0 ? candidate : existing;
     variantsByYear.set(rowYear, {
       ...preferred,
-      sourceMask: combinedSourceMask,
-      sourceIds: getSourceIds(combinedSourceMask),
+      firstSourceIndex: Math.min(existing.firstSourceIndex, firstSrc),
+      sourceWords: combinedWords,
     });
+  };
+
+  for (let i = 0; i < model.groupIds.length; i++) {
+    const g = model.groupIds[i]!;
+    const ssIdx = raw.sourceSetIdx[g]!;
+    if (sourceIdx != null && !store.sourceSetHas(ssIdx, sourceIdx)) continue;
+    if (year != null) {
+      if (store.groupHasYear(g, year)) addYear(year, g, ssIdx);
+    } else {
+      const rFrom = raw.rangeOffset[g]!;
+      const rTo = raw.rangeOffset[g + 1]!;
+      for (let r = rFrom; r < rTo; r++) {
+        const start = raw.rangeStart[r]!;
+        const len = raw.rangeLen[r]!;
+        for (let k = 0; k < len; k++) addYear(start + k, g, ssIdx);
+      }
+    }
   }
 
   return [...variantsByYear.values()].sort((left, right) => left.year - right.year);
@@ -452,7 +520,7 @@ function compareRepresentativeVariants(
   right: SelectedModelVariant,
 ): number {
   return (
-    firstSourceIndex(left.sourceMask) - firstSourceIndex(right.sourceMask) ||
+    left.firstSourceIndex - right.firstSourceIndex ||
     displayNameRank(left.modelName) - displayNameRank(right.modelName) ||
     left.modelName.length - right.modelName.length ||
     compareStrings(left.modelName, right.modelName) ||
@@ -460,23 +528,17 @@ function compareRepresentativeVariants(
   );
 }
 
-function firstSourceIndex(sourceMask: number): number {
-  for (let index = 0; index < data.sources.length; index++) {
-    if ((sourceMask & 2 ** index) !== 0) return index;
-  }
-  return Number.MAX_SAFE_INTEGER;
-}
-
 function displayNameRank(value: string): number {
   return /[a-z]/.test(value) && /[A-Z]/.test(value) ? 0 : 1;
 }
 
-function getSourceIds(sourceMask: number): string[] {
-  const sourceIds: string[] = [];
-  for (let index = 0; index < data.sources.length; index++) {
-    if ((sourceMask & 2 ** index) !== 0) sourceIds.push(data.sources[index].source_id);
+function sourceWordsToIds(store: ReturnType<typeof getCatalogStore>, words: Uint32Array): string[] {
+  const out: string[] = [];
+  const { sources } = store.raw;
+  for (let i = 0; i < sources.length; i++) {
+    if ((words[i >>> 5]! & (1 << (i & 31))) !== 0) out.push(sources[i]!.source_id);
   }
-  return sourceIds;
+  return out;
 }
 
 function compareRankedResults(left: RankedResult, right: RankedResult): number {
