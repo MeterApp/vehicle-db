@@ -627,6 +627,15 @@
       ],
       "reason": "The Colombian register that dates the Chevrolet Vitara counts cars of model years 1993-2000 and 2002-2014 and none of 2001.",
       "url": "https://www.datos.gov.co/d/x9pp-pcn5"
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "model": "Pointer",
+      "years": [
+        1997
+      ],
+      "reason": "Two cars share the name: the Escort-based Brazilian Pointer, which the Brazilian register dates to 1996, and the Mexican Pointer, a Gol, which Volkswagen de Mexico sold from 1998.",
+      "url": "https://expansion.mx/autos/2008/12/02/adios-al-pointer-y-al-derby"
     }
   ]
 }
