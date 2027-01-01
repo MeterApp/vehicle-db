@@ -24,7 +24,7 @@ describe("picker", () => {
     ["GB", 2022, "VAUXHALL", "Corsa", "country"],
     ["GB", 2026, "FORD", "Puma", "country"], // the register ends in 2025: a year either way counts
     ["IN", 2026, "MARUTI", "Alto K10", "country"],
-    ["IN", 2022, "SUZUKI", "Swift", "elsewhere"], // the README says so
+    ["IN", 2022, "SUZUKI", "Swift", "elsewhere"], // docs/picker.md says so
     ["BR", 2022, "FIAT", "Argo", "country"],
     ["JP", 2022, "HONDA", "N-BOX", "region"],
     ["AU", 2016, "HOLDEN", "Commodore", "country"],
@@ -72,9 +72,9 @@ describe("picker", () => {
     expect(getPickerModels({ year: 2022, makeId: -1 })).toEqual([]);
   });
 
-  it("has a README server that parses and calls only what exists", async () => {
-    const readme = readFileSync(new URL("../README.md", import.meta.url), "utf8");
-    const code = /## Build a year, make and model picker[\s\S]*?```js\n([\s\S]*?)```/.exec(readme)![1];
+  it("has a documented server that parses and calls only what exists", async () => {
+    const guide = readFileSync(new URL("../docs/picker.md", import.meta.url), "utf8");
+    const code = /## Build a year, make and model picker[\s\S]*?```js\n([\s\S]*?)```/.exec(guide)![1];
     const dir = mkdtempSync(join(tmpdir(), "vehicle-db-readme-"));
     try {
       writeFileSync(join(dir, "server.mjs"), code);

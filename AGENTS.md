@@ -21,6 +21,8 @@ Everything else belongs to the consumer and never enters this repository:
   review state of an image, repairs;
 - everything about a **customer**: requests, lists, names, emails, companies.
 
+The one exception is `docs/images/`, the pictures the README shows. They stay out of the npm package.
+
 ## Non-goals
 
 Do not add these to the core package, even in good faith (wheels and calipers go to `packages/options`; the rest goes
