@@ -135,21 +135,9 @@ const match = resolveVehicle("2024 BMW 4 Series Gran Coupé", { market: "US", de
 match.status; // "MATCHED"
 ```
 
-Node.js 18 or newer, with `import` or `require`. Types are included. The data is about 11 MB, so keep it on your server.
+Node.js 18 or newer, with `import` or `require`. Types are included. The package is about 4.5 MB installed, so keep it on your server.
 
-**Next.js:** from 2.301.0 the package reads its data from files beside its code, so keep it out of the bundle. Without this, the build passes and every lookup fails with `Missing compiled runtime asset`:
-
-```js
-// next.config.js
-module.exports = {
-  serverExternalPackages: ["@meterapp/vehicle-db"],
-  outputFileTracingIncludes: {
-    "/**/*": ["./node_modules/@meterapp/vehicle-db/dist/data/**/*"],
-  },
-};
-```
-
-With another bundler, mark `@meterapp/vehicle-db` as external and deploy it in `node_modules`.
+**Bundlers:** Next.js, webpack, esbuild and other bundlers need no configuration. Only versions 2.301.0 to 2.303.0 read their data from files beside the code and fail in a bundle with `Missing compiled runtime asset`; upgrade, and remove any `serverExternalPackages` or `outputFileTracingIncludes` entry you added for them.
 
 ### Python
 
@@ -244,7 +232,7 @@ Use it for delivery zones, dealer territories, fleet geofences and fare areas. I
 | Make records (`getMakes()`) | 1,664 |
 | Model records (distinct `modelId`) | 49,446 |
 | Model-year records (`getModels()`) | 235,417 |
-| Bundled TypeScript data | 8.51 MB |
+| Bundled data | 4.2 MB |
 
 Makes and models are counted by distinct name, ignoring case, accents and punctuation. The package holds more records (1,664 makes from `getMakes()`) because sources spell some names differently.
 

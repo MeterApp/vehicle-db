@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Install the published shape outside the checkout: no workspace/source aliases.
 import { execFileSync } from "node:child_process";
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { mkdtempSync, readFileSync, realpathSync, rmSync, writeFileSync } from "node:fs";
+import { createRequire } from "node:module";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -67,6 +68,23 @@ assert.ok(getMarketCoverage().reviewedMakes.length >= 13);
 assert.equal(resolveVehicle("2024 Tesla Cybertruck", { market: "AU" }).marketEvidence, "unscoped");
 `);
   run(process.execPath, [join(work, "consumer.mjs")]);
+  writeFileSync(join(work, "consumer-bundled.mjs"), `
+import { getMakes } from "@meterapp/vehicle-db";
+import { getPickerMakes } from "@meterapp/vehicle-db/picker";
+import { searchVehicles } from "@meterapp/vehicle-db/search";
+import { resolveVehicle } from "@meterapp/vehicle-db/resolve";
+import { getAppearancePackages } from "@meterapp/vehicle-db/packages";
+import { getMarketCoverage } from "@meterapp/vehicle-db/markets";
+import { getModelLabelEvidence } from "@meterapp/vehicle-db/labels";
+const check = (ok, what) => { if (!ok) throw new Error("Bundled lookup failed: " + what); };
+check(getMakes({ year: 2024 }).length > 100, "makes");
+check(getPickerMakes({ year: 2024 }).length > 100, "picker");
+check(searchVehicles("2024 Toyota Camry").length > 0, "search");
+check(resolveVehicle("2024 Toyota Camry").status === "MATCHED", "resolve");
+check(getMarketCoverage().reviewedMakes.length > 0, "markets");
+check(Array.isArray(getAppearancePackages({ makeId: 515, modelId: 2184, year: 2022, market: "US" })), "packages");
+check(getModelLabelEvidence({ makeId: 2741930987, modelId: 1057428879, year: 2024, vehicleTypeId: 1 }).length > 0, "labels");
+`);
   const types = `
 import { getMakes, getModels, type Make } from "@meterapp/vehicle-db";
 import { getPickerModels, type PickerModel } from "@meterapp/vehicle-db/picker";
@@ -93,7 +111,15 @@ void [makes, getModels({year:2024}), searchVehicles("2024 Toyota Camry"), resolv
   writeFileSync(join(work, "consumer.ts"), types);
   writeFileSync(join(work, "consumer.cts"), types);
   run(process.execPath, [join(root, "node_modules/typescript/bin/tsc"), "--strict", "--noEmit", "--module", "NodeNext", "--moduleResolution", "NodeNext", "--target", "ES2022", "consumer.ts", "consumer.cts"]);
-  console.log(`Packed ${manifest.name}@${manifest.version}: every export works via ESM/CommonJS, offline lookups and strict consumer types passed.`);
+  // A bundled app has no node_modules beside it: one file, in an empty folder, must still answer.
+  const esbuild = createRequire(realpathSync(join(root, "node_modules/tsx/package.json")))("esbuild");
+  const alone = join(work, "bundled");
+  for (const format of ["cjs", "esm"]) {
+    const outfile = join(alone, format === "cjs" ? "app.cjs" : "app.mjs");
+    esbuild.buildSync({ entryPoints: [join(work, "consumer-bundled.mjs")], bundle: true, platform: "node", format, outfile, logLevel: "error" });
+    run(process.execPath, [outfile], alone);
+  }
+  console.log(`Packed ${manifest.name}@${manifest.version}: every export works via ESM/CommonJS, offline lookups, a single-file bundle and strict consumer types passed.`);
 } finally {
   rmSync(work, { recursive: true, force: true });
 }
