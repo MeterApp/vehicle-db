@@ -1,0 +1,864 @@
+{
+  "make": "Chevrolet",
+  "evidence": {
+    "equinox-2018-us-brochure": {
+      "url": "https://cdn.dealereprocess.org/cdn/brochures/chevrolet/2018-equinox.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Chevrolet's 2018 Equinox brochure, on a dealer brochure host: the wheels of L, LS, LT, Premier and the Redline Edition."
+    },
+    "traverse-2022-us-brochure": {
+      "url": "https://cdn.dealereprocess.org/cdn/brochures/chevrolet/2022-traverse.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Chevrolet's 2022 Traverse brochure, on a dealer brochure host: standard and available wheels for LS through High Country, with tires."
+    },
+    "chev-trax-2024-release": {
+      "url": "https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2022/oct/1012-trax.html",
+      "retrievedAt": "2026-12-31",
+      "note": "Chevrolet's release for the redesigned 2024 Trax describes the wheel of each of its five trims."
+    },
+    "chev-silverado-2024-order-guide": {
+      "url": "https://www.autoevolution.com/pdf/news_attachements/2024-chevrolet-silverado-1500-build-price-goes-live-here-s-what-changed-from-my23-218868.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "GM's 2024 Silverado 1500 order guide dated July 21, 2023, attached to an autoevolution article, marks each factory wheel by trim; dealer-installed 22 inch accessory wheels are left out."
+    },
+    "chev-equinox-2026-page": {
+      "url": "https://www.chevrolet.com/suvs/previous-year/equinox",
+      "retrievedAt": "2026-12-31",
+      "note": "Chevrolet's 2026 Equinox model page states the RS and ACTIV wheels and the LT Midnight Edition wheel, but not the LT's standard wheel."
+    },
+    "chev-tahoe-2025-summary": {
+      "url": "https://s3.amazonaws.com/cdn.autoipacket.com/data/module_templates/16/16_3bc078c6-0127-11f0-931f-9e229a05f93e.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "An AutoiPacket PDF of Chevrolet.com content for the 2025 Tahoe, dated March 2025, names the wheels for a few trims and packages only."
+    }
+  },
+  "designs": {
+    "wheel:equinox-17-painted": {
+      "name": "17-inch painted aluminum"
+    },
+    "wheel:equinox-18-machined-painted-pockets": {
+      "name": "18-inch machined-face aluminum with painted pockets"
+    },
+    "wheel:equinox-19-black-red": {
+      "name": "19-inch Black-painted aluminum with Red accents"
+    },
+    "wheel:equinox-19-ultra-bright-machined": {
+      "name": "19-inch Ultra Bright machined-face aluminum with Sparkle Silver-painted pockets"
+    },
+    "wheel:traverse-18-bright-silver": {
+      "name": "18-inch Bright Silver-painted aluminum"
+    },
+    "wheel:traverse-18-gloss-black": {
+      "name": "18-inch Gloss Black-painted aluminum"
+    },
+    "wheel:traverse-20-bright-machined": {
+      "name": "20-inch Bright Machined-Face aluminum with painted pockets"
+    },
+    "wheel:traverse-20-dark": {
+      "name": "20-inch Dark Aluminum"
+    },
+    "wheel:traverse-20-metallic-machined": {
+      "name": "20-inch Metallic Machined-Face aluminum"
+    },
+    "wheel:traverse-20-gloss-black-red": {
+      "name": "20-inch Gloss Black-painted aluminum with Red accents"
+    },
+    "wheel:traverse-20-polished": {
+      "name": "20-inch Polished aluminum"
+    },
+    "wheel:trax-17-steel": {
+      "name": "Trax 17-inch steel wheel"
+    },
+    "wheel:trax-17-machined-aluminum": {
+      "name": "Trax 17-inch machined aluminum wheel"
+    },
+    "wheel:trax-18-machine-faced": {
+      "name": "Trax 18-inch machine-faced aluminum wheel"
+    },
+    "wheel:trax-18-activ": {
+      "name": "Trax ACTIV 18-inch wheel"
+    },
+    "wheel:trax-19-machine-faced": {
+      "name": "Trax 19-inch machine-faced aluminum wheel"
+    },
+    "wheel:silverado-rd6": {
+      "name": "Silverado 17-inch Ultra Silver painted steel wheel",
+      "codes": [
+        "RD6"
+      ]
+    },
+    "wheel:silverado-q5u": {
+      "name": "Silverado 17-inch Bright Silver painted aluminum wheel",
+      "codes": [
+        "Q5U"
+      ]
+    },
+    "wheel:silverado-rcv": {
+      "name": "Silverado 18-inch Bright Silver painted aluminum wheel",
+      "codes": [
+        "RCV"
+      ]
+    },
+    "wheel:silverado-rd1": {
+      "name": "Silverado 18-inch High Gloss Black painted aluminum wheel",
+      "codes": [
+        "RD1"
+      ]
+    },
+    "wheel:silverado-rcw": {
+      "name": "Silverado ZR2 18-inch machined face wheel with black spokes and Oxide Gold ring",
+      "codes": [
+        "RCW"
+      ]
+    },
+    "wheel:silverado-rql": {
+      "name": "Silverado ZR2 18-inch Gloss Black wheel",
+      "codes": [
+        "RQL"
+      ]
+    },
+    "wheel:silverado-q81": {
+      "name": "Silverado ZR2 Bison 18-inch Gloss Black AEV wheel",
+      "codes": [
+        "Q81"
+      ]
+    },
+    "wheel:silverado-nzp": {
+      "name": "Silverado 20-inch Bright Silver painted aluminum wheel",
+      "codes": [
+        "NZP"
+      ]
+    },
+    "wheel:silverado-rd5": {
+      "name": "Silverado 20-inch High Gloss Black painted aluminum wheel",
+      "codes": [
+        "RD5"
+      ]
+    },
+    "wheel:silverado-nzn": {
+      "name": "Silverado 20-inch machine face aluminum wheel with Grazen pockets",
+      "codes": [
+        "NZN"
+      ]
+    },
+    "wheel:silverado-rps": {
+      "name": "Silverado 20-inch High Gloss Black wheel with red stripes",
+      "codes": [
+        "RPS"
+      ]
+    },
+    "wheel:silverado-rho": {
+      "name": "Silverado 20-inch Sterling Silver painted aluminum wheel",
+      "codes": [
+        "RHO"
+      ]
+    },
+    "wheel:silverado-nzv": {
+      "name": "Silverado 20-inch machined aluminum wheel with Charcoal pockets",
+      "codes": [
+        "NZV"
+      ]
+    },
+    "wheel:silverado-rpt": {
+      "name": "Silverado 22-inch painted aluminum wheel with chrome inserts",
+      "codes": [
+        "RPT"
+      ]
+    },
+    "wheel:equinox-rs-19-machined": {
+      "name": "Equinox RS 19-inch machined wheel"
+    },
+    "wheel:equinox-rs-20-machined": {
+      "name": "Equinox RS 20-inch machined wheel"
+    },
+    "wheel:equinox-activ-17-machined": {
+      "name": "Equinox ACTIV 17-inch machined wheel"
+    },
+    "wheel:equinox-midnight-19-black": {
+      "name": "Equinox Midnight Edition 19-inch Black wheel"
+    },
+    "wheel:tahoe-18-bright-silver": {
+      "name": "Tahoe 18-inch Bright Silver-painted aluminum wheel"
+    },
+    "wheel:tahoe-rst-performance-20": {
+      "name": "Tahoe RST Performance Edition 20-inch wheel"
+    },
+    "wheel:tahoe-rst-24": {
+      "name": "Tahoe RST 24-inch wheel"
+    },
+    "wheel:tahoe-high-country-24": {
+      "name": "Tahoe High Country 24-inch wheel"
+    }
+  },
+  "vehicles": [
+    {
+      "id": "chevrolet:equinox:2018:us",
+      "models": [
+        "Equinox"
+      ],
+      "years": [
+        2018,
+        2018
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:equinox-17-painted",
+          "finish": "painted",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "L",
+            "LS",
+            "LT"
+          ],
+          "evidence": [
+            "equinox-2018-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:equinox-18-machined-painted-pockets",
+          "finish": "machined-face",
+          "diameter": 18,
+          "availability": "optional",
+          "trims": [
+            "LT"
+          ],
+          "package": "2.0L turbo engine",
+          "evidence": [
+            "equinox-2018-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:equinox-18-machined-painted-pockets",
+          "finish": "machined-face",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "Premier"
+          ],
+          "evidence": [
+            "equinox-2018-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:equinox-19-black-red",
+          "finish": "black-painted",
+          "diameter": 19,
+          "availability": "optional",
+          "trims": [
+            "LT"
+          ],
+          "package": "Redline Edition",
+          "evidence": [
+            "equinox-2018-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:equinox-19-ultra-bright-machined",
+          "finish": "machined-face",
+          "diameter": 19,
+          "availability": "optional",
+          "trims": [
+            "Premier"
+          ],
+          "evidence": [
+            "equinox-2018-us-brochure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chevrolet:traverse:2022:us",
+      "models": [
+        "Traverse",
+        "Traverse AWD",
+        "Traverse FWD"
+      ],
+      "years": [
+        2022,
+        2022
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:traverse-18-bright-silver",
+          "finish": "bright silver-painted",
+          "diameter": 18,
+          "tires": {
+            "front": "255/65R18"
+          },
+          "availability": "standard",
+          "trims": [
+            "LS",
+            "LT Cloth",
+            "LT Leather"
+          ],
+          "evidence": [
+            "traverse-2022-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:traverse-18-gloss-black",
+          "finish": "gloss black-painted",
+          "diameter": 18,
+          "availability": "optional",
+          "trims": [
+            "LS",
+            "LT Cloth",
+            "LT Leather"
+          ],
+          "package": "Midnight/Sport Edition",
+          "evidence": [
+            "traverse-2022-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:traverse-20-bright-machined",
+          "finish": "machined-face",
+          "diameter": 20,
+          "tires": {
+            "front": "255/55R20"
+          },
+          "availability": "optional",
+          "trims": [
+            "LT Leather"
+          ],
+          "package": "LT Premium Package",
+          "evidence": [
+            "traverse-2022-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:traverse-20-dark",
+          "finish": "dark",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "RS"
+          ],
+          "evidence": [
+            "traverse-2022-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:traverse-20-metallic-machined",
+          "finish": "machined-face",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "Premier"
+          ],
+          "evidence": [
+            "traverse-2022-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:traverse-20-gloss-black-red",
+          "finish": "gloss black-painted",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "Premier"
+          ],
+          "package": "Redline Edition",
+          "evidence": [
+            "traverse-2022-us-brochure"
+          ]
+        },
+        {
+          "design": "wheel:traverse-20-polished",
+          "finish": "polished",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "High Country"
+          ],
+          "evidence": [
+            "traverse-2022-us-brochure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chevrolet:trax:2024:us",
+      "models": [
+        "Trax"
+      ],
+      "years": [
+        2024,
+        2024
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:trax-17-steel",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "LS"
+          ],
+          "evidence": [
+            "chev-trax-2024-release"
+          ]
+        },
+        {
+          "design": "wheel:trax-17-machined-aluminum",
+          "finish": "machined",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "LT"
+          ],
+          "evidence": [
+            "chev-trax-2024-release"
+          ]
+        },
+        {
+          "design": "wheel:trax-18-machine-faced",
+          "finish": "machine-faced",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "1RS"
+          ],
+          "evidence": [
+            "chev-trax-2024-release"
+          ]
+        },
+        {
+          "design": "wheel:trax-18-activ",
+          "finish": "black",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "ACTIV"
+          ],
+          "evidence": [
+            "chev-trax-2024-release"
+          ]
+        },
+        {
+          "design": "wheel:trax-19-machine-faced",
+          "finish": "machine-faced",
+          "diameter": 19,
+          "availability": "standard",
+          "trims": [
+            "2RS"
+          ],
+          "evidence": [
+            "chev-trax-2024-release"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chevrolet:silverado-1500:2024:us",
+      "models": [
+        "SILVERADO 1500"
+      ],
+      "years": [
+        2024,
+        2024
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:silverado-rd6",
+          "finish": "ultra silver",
+          "diameter": 17,
+          "width": 8,
+          "availability": "standard",
+          "trims": [
+            "WT"
+          ],
+          "evidence": [
+            "chev-silverado-2024-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:silverado-q5u",
+          "finish": "bright silver",
+          "diameter": 17,
+          "width": 8,
+          "availability": "optional",
+          "trims": [
+            "WT"
+          ],
+          "evidence": [
+            "chev-silverado-2024-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:silverado-q5u",
+          "finish": "bright silver",
+          "diameter": 17,
+          "width": 8,
+          "availability": "standard",
+          "trims": [
+            "LT"
+          ],
+          "evidence": [
+            "chev-silverado-2024-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:silverado-rcv",
+          "finish": "bright silver",
+          "diameter": 18,
+          "width": 8.5,
+          "availability": "optional",
+          "trims": [
+            "WT",
+            "LT"
+          ],
+          "package": "Z71 Off-Road Package",
+          "evidence": [
+            "chev-silverado-2024-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:silverado-rcv",
+          "finish": "bright silver",
+          "diameter": 18,
+          "width": 8.5,
+          "availability": "standard",
+          "trims": [
+            "LT (2FL)",
+            "RST"
+          ],
+          "evidence": [
+            "chev-silverado-2024-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:silverado-rd1",
+          "finish": "high gloss black",
+          "diameter": 18,
+          "width": 8.5,
+          "availability": "standard",
+          "trims": [
+            "Custom Trail Boss",
+            "LT Trail Boss"
+          ],
+          "evidence": [
+            "chev-silverado-2024-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:silverado-rcw",
+          "finish": "machined face with black spokes",
+          "diameter": 18,
+          "width": 8.5,
+          "availability": "standard",
+          "trims": [
+            "ZR2"
+          ],
+          "evidence": [
+            "chev-silverado-2024-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:silverado-rql",
+          "finish": "gloss black",
+          "diameter": 18,
+          "width": 8.5,
+          "availability": "optional",
+          "trims": [
+            "ZR2"
+          ],
+          "evidence": [
+            "chev-silverado-2024-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:silverado-q81",
+          "finish": "gloss black",
+          "diameter": 18,
+          "width": 8.5,
+          "availability": "optional",
+          "trims": [
+            "ZR2"
+          ],
+          "package": "ZR2 Bison Edition",
+          "evidence": [
+            "chev-silverado-2024-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:silverado-nzp",
+          "finish": "bright silver",
+          "diameter": 20,
+          "width": 9,
+          "availability": "standard",
+          "trims": [
+            "Custom"
+          ],
+          "evidence": [
+            "chev-silverado-2024-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:silverado-rd5",
+          "finish": "high gloss black",
+          "diameter": 20,
+          "width": 9,
+          "availability": "optional",
+          "trims": [
+            "Custom",
+            "Custom Trail Boss",
+            "RST",
+            "LT Trail Boss"
+          ],
+          "evidence": [
+            "chev-silverado-2024-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:silverado-rd5",
+          "finish": "high gloss black",
+          "diameter": 20,
+          "width": 9,
+          "availability": "optional",
+          "trims": [
+            "High Country"
+          ],
+          "package": "Midnight Edition",
+          "evidence": [
+            "chev-silverado-2024-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:silverado-nzn",
+          "finish": "machine face",
+          "diameter": 20,
+          "width": 9,
+          "availability": "optional",
+          "trims": [
+            "LT",
+            "LT (2FL)",
+            "RST"
+          ],
+          "evidence": [
+            "chev-silverado-2024-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:silverado-rps",
+          "finish": "high gloss black",
+          "diameter": 20,
+          "width": 9,
+          "availability": "optional",
+          "trims": [
+            "RST"
+          ],
+          "package": "Redline Edition",
+          "evidence": [
+            "chev-silverado-2024-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:silverado-rho",
+          "finish": "sterling silver",
+          "diameter": 20,
+          "width": 9,
+          "availability": "standard",
+          "trims": [
+            "LTZ"
+          ],
+          "evidence": [
+            "chev-silverado-2024-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:silverado-nzv",
+          "finish": "machined",
+          "diameter": 20,
+          "width": 9,
+          "availability": "standard",
+          "trims": [
+            "High Country"
+          ],
+          "evidence": [
+            "chev-silverado-2024-order-guide"
+          ]
+        },
+        {
+          "design": "wheel:silverado-rpt",
+          "finish": "painted with chrome inserts",
+          "diameter": 22,
+          "width": 9,
+          "tires": {
+            "front": "275/50R22"
+          },
+          "availability": "optional",
+          "trims": [
+            "High Country"
+          ],
+          "evidence": [
+            "chev-silverado-2024-order-guide"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chevrolet:equinox:2026:us",
+      "models": [
+        "Equinox",
+        "Equinox AWD",
+        "Equinox FWD"
+      ],
+      "years": [
+        2026,
+        2026
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        {
+          "design": "wheel:equinox-activ-17-machined",
+          "finish": "machined",
+          "diameter": 17,
+          "availability": "standard",
+          "trims": [
+            "ACTIV"
+          ],
+          "evidence": [
+            "chev-equinox-2026-page"
+          ]
+        },
+        {
+          "design": "wheel:equinox-rs-19-machined",
+          "finish": "machined",
+          "diameter": 19,
+          "availability": "standard",
+          "trims": [
+            "RS"
+          ],
+          "evidence": [
+            "chev-equinox-2026-page"
+          ]
+        },
+        {
+          "design": "wheel:equinox-midnight-19-black",
+          "finish": "black",
+          "diameter": 19,
+          "availability": "optional",
+          "trims": [
+            "LT"
+          ],
+          "package": "Midnight Edition",
+          "evidence": [
+            "chev-equinox-2026-page"
+          ]
+        },
+        {
+          "design": "wheel:equinox-rs-20-machined",
+          "finish": "machined",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "RS"
+          ],
+          "evidence": [
+            "chev-equinox-2026-page"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chevrolet:tahoe:2025:us",
+      "models": [
+        "TAHOE",
+        "Tahoe 2WD",
+        "Tahoe 4WD"
+      ],
+      "years": [
+        2025,
+        2025
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        {
+          "design": "wheel:tahoe-18-bright-silver",
+          "finish": "bright silver",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "LS"
+          ],
+          "evidence": [
+            "chev-tahoe-2025-summary"
+          ]
+        },
+        {
+          "design": "wheel:tahoe-rst-performance-20",
+          "finish": "high gloss black",
+          "diameter": 20,
+          "availability": "optional",
+          "trims": [
+            "RST"
+          ],
+          "package": "RST Performance Edition",
+          "evidence": [
+            "chev-tahoe-2025-summary"
+          ]
+        },
+        {
+          "design": "wheel:tahoe-rst-24",
+          "finish": "machined and painted carbon flash metallic",
+          "diameter": 24,
+          "availability": "optional",
+          "trims": [
+            "RST"
+          ],
+          "evidence": [
+            "chev-tahoe-2025-summary"
+          ]
+        },
+        {
+          "design": "wheel:tahoe-high-country-24",
+          "finish": "bright machined and high gloss black",
+          "diameter": 24,
+          "availability": "optional",
+          "trims": [
+            "High Country"
+          ],
+          "evidence": [
+            "chev-tahoe-2025-summary"
+          ]
+        }
+      ],
+      "calipers": [
+        {
+          "color": "torch red",
+          "availability": "optional",
+          "trims": [
+            "RST"
+          ],
+          "package": "RST Performance Edition",
+          "evidence": [
+            "chev-tahoe-2025-summary"
+          ]
+        }
+      ]
+    }
+  ]
+}

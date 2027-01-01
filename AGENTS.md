@@ -10,7 +10,10 @@ This package holds **public facts with public evidence**:
 - what vehicles exist (year, make, model, vehicle type: `data/sources/*.json` → `data/compact.json`);
 - what they are called in which market (aliases and make aliases, with market and year scope);
 - which catalog rows are the same shape: generations, facelifts, bodies, market scopes and twins
-  (the identity graph in `data/identity/catalog.json`).
+  (the identity graph in `data/identity/catalog.json`);
+- which factory wheels, brake calipers and wheel fitment a maker offers on those rows, in a package of its own:
+  `@meterapp/vehicle-options` in `packages/options` ([docs/vehicle-options.md](docs/vehicle-options.md)). It never enters
+  the core package.
 
 Everything else belongs to the consumer and never enters this repository:
 
@@ -20,9 +23,11 @@ Everything else belongs to the consumer and never enters this repository:
 
 ## Non-goals
 
-Do not add these, even in good faith:
+Do not add these to the core package, even in good faith (wheels and calipers go to `packages/options`; the rest goes
+nowhere):
 
-- a trim catalog;
+- towed trailers and caravans (travel trailers, fifth wheels); a motorhome is a vehicle and belongs here;
+- a trim catalog (an option names the maker's trims as free text);
 - an option or wheel catalog;
 - factory colours;
 - steering side as a catalog dimension;
@@ -70,6 +75,19 @@ data, one file per make in `data/evidence/market-lines/`, and reviewed offers fo
 `data/evidence/market-offers.json`. A run reviews one make and ends in one small pull request: follow
 [docs/market-lines.md](docs/market-lines.md) (`pnpm run market-lines queue | show | propose | adopt | check | measure`).
 
+## Whole model runs, not single years
+
+Add every year a source dates for a model in one change. `pnpm run years show --make Ford --model Bronco --live`
+prints the years the catalog carries, its holes, and the years vPIC lists (`add` is what is missing). CI runs
+`pnpm run years check`: a row added by hand that leaves up to three missing years beside it fails. If the model was
+really not sold in such a year, list it with its source in `data/evidence/reviewed-year-gaps.json`.
+
+`pnpm run refresh:current` reads the current and next model year from every bulk source at once (NHTSA,
+FuelEconomy.gov, RDW, NZTA); `--max-age-days 7` skips the ones read this week, `--check` only prints their age. Then
+`pnpm run refresh:settle <prior-release-ref>` pins every published ID the new rows would move, and must end with
+`"compatible": true`. A
+register's misspelling goes into `data/evidence/register-name-exclusions.json` before its first release.
+
 ## Shipping a batch
 
 1. Add the data with its evidence, then rebuild: `pnpm run build:data`.
@@ -85,6 +103,7 @@ data, one file per make in `data/evidence/market-lines/`, and reviewed offers fo
    pnpm install --frozen-lockfile --prefer-offline
    pnpm run build:data && git diff --exit-code -- data/compact.json src/data.ts src/identity-data.ts src/market-data.ts src/label-data.ts
    pnpm run check:compatibility <prior-release-ref>   # for example v2.51.0
+   pnpm run years check <prior-release-ref>
    pnpm run replay
    pnpm test
    pnpm run typecheck

@@ -18,13 +18,18 @@ import { writeEuropeanEvidence } from "./source-evidence";
  *   npx tsx scripts/import-rdw-nl.ts --prune                # drop entries the register no longer lists
  *   npx tsx scripts/import-rdw-nl.ts --volume-only          # rewrite only the register volume evidence
  *   npx tsx scripts/import-rdw-nl.ts --derivatives-only     # add only the reviewed body derivatives
+ *   npx tsx scripts/import-rdw-nl.ts --start-year 2026 --rows-only   # add one window's rows; register volume and body evidence stay whole
  *   npx tsx scripts/import-rdw-nl.ts --body-raw-out body.json / --body-input body.json
  *
  * Body derivatives such as "M3 COUPE" are added only through the reviewed
  * mappings in data/evidence/rdw-nl-body-derivatives.json: passenger cars of a
  * reviewed commercial name registered with the reviewed body (inrichting) count
  * towards the derivative for their year of first admission, and a year inside
- * the reviewed years is kept once it reaches minVehicles. The observed years and
+ * the reviewed years is kept once it reaches minVehicles. `doors` narrows a
+ * mapping to cars with that many side doors ("GOLF 3-DOOR"), `approval` to a
+ * type-approval code that names the body ("GOLF VARIANT"). `van` maps a delivery
+ * van (Bedrijfsauto) by its seats and size instead: "TRAFIC CREW VAN" has a second
+ * row, "TRAFIC VAN L2" the long body. The observed years and
  * counts are written to data/evidence/rdw-nl-body-derivatives-observed.json.
  *
  * Set RDW_APP_TOKEN to raise the anonymous Socrata rate limit if needed.
@@ -36,6 +41,7 @@ import {
   compareStrings,
   normalizeName,
   stableSourceId,
+  withoutReviewedNames,
   writeSnapshot,
   type SourceCatalog,
 } from "./catalog-types";
@@ -57,6 +63,8 @@ const PAGE_SIZE = 50_000;
 const DERIVATIVES_PATH = path.join(__dirname, "..", "data", "evidence", "rdw-nl-body-derivatives.json");
 const OBSERVED_PATH = path.join(__dirname, "..", "data", "evidence", "rdw-nl-body-derivatives-observed.json");
 const PASSENGER_CAR = "Personenauto";
+
+const DELIVERY_VAN = "Bedrijfsauto";
 
 /** RDW vehicle kind (voertuigsoort) to catalog vehicle type. */
 const VEHICLE_TYPE_MAP = new Map<string, { id: number; name: string }>([
@@ -93,10 +101,20 @@ export interface RdwBodyDerivative {
   make: string;
   /** RDW merk value queried for the body rows. */
   registerMake: string;
-  /** Commercial names (after normalizeModelName) whose registrations count. */
+  /** Commercial names (after normalizeModelName) whose registrations count. Empty only for a `van`, which has a pattern. */
   commercialNames: string[];
-  /** RDW inrichting value, e.g. "coupe". */
-  inrichting: string;
+  /** RDW inrichting value, e.g. "coupe", or every value the register files the body under. */
+  inrichting: string | string[];
+  /** RDW side doors (aantal_deuren, tailgate not counted): 2 is the three-door hatchback. Unset counts every car. */
+  doors?: number;
+  /** Length in cm (lengte), for a body the register files under the same inrichting as a longer one (Fiat Tipo hatchback and estate). */
+  length?: Range;
+  /** Wheelbase in cm (wielbasis), for a short body the register files under the same inrichting as the long one (Wrangler two-door and Unlimited). */
+  wheelbase?: Range;
+  /** Type-approval code of the body, where the register files other bodies of the name under the same inrichting (Golf Variant and hatchback). */
+  approval?: RdwApproval;
+  /** Set for a delivery van: which commercial names, seats and body sizes are this van. */
+  van?: RdwVanBody;
   /** Catalog model name, e.g. "M3 COUPE". */
   model: string;
   bodyStyle: string;
@@ -106,19 +124,63 @@ export interface RdwBodyDerivative {
   note?: string;
 }
 
-/** Passenger cars of one make and body, grouped by commercial name and year of first admission. */
+interface Range {
+  from: number;
+  to: number;
+}
+
+/** The maker's type-approval code: the whole `type` ("1KM"), or the start of the `variant` ("SE" in SEBCBX01). */
+export interface RdwApproval {
+  type?: string;
+  variantPrefix?: string;
+}
+
+/**
+ * A delivery van body. The register files every closed van as "gesloten opbouw", under hundreds of
+ * commercial names that spell out the engine and payload ("TRAFIC T27 L1/H1 2.0 DCI 66KW E4"), so a
+ * van is told by pattern, seats and size.
+ */
+export interface RdwVanBody {
+  /** Text every commercial name of the van contains, used to query the register. */
+  registerName: string;
+  /** Regular expression the normalized commercial name matches. */
+  namePattern: string;
+  /** Seats: 2-3 is the panel van, 4-7 the crew van with a second row. */
+  seats: Range;
+  /** Count vans without recorded seats too. Only where no crew van of the name is in the register. */
+  seatsUnrecorded?: boolean;
+  /** Sizes in cm; a van of any of them counts. Unset counts every size. */
+  sizes?: { wheelbase?: Range; length?: Range }[];
+}
+
+/** Passenger cars of one make and body (and door count, when asked), grouped by commercial name and year of first admission. */
 export interface RdwBodyRow {
+  /** Set when the rows were counted for one number of side doors only. */
+  doors?: number;
+  /** Set when the rows were counted for one range of lengths only. */
+  length?: Range;
+  /** Set when the rows were counted for one range of wheelbases only. */
+  wheelbase?: Range;
+  /** Set when the rows were counted for one type-approval code only. */
+  approval?: RdwApproval;
   year: number;
   merk: string | null;
   handelsbenaming: string | null;
   inrichting: string | null;
   n: number | string;
+  /** Set when the rows are delivery vans: the registerName they were queried by, and their seats and size (cm). */
+  van?: { registerName: string; seats?: number; wheelbase?: number; length?: number };
 }
 
 export interface RdwDerivativeObservation {
   make: string;
   model: string;
-  inrichting: string;
+  inrichting: string | string[];
+  doors?: number;
+  length?: Range;
+  wheelbase?: Range;
+  approval?: RdwApproval;
+  van?: RdwVanBody;
   years: { year: number; vehicles: number; commercialNames: number }[];
 }
 
@@ -131,18 +193,82 @@ function soqlString(value: string): string {
   return `'${value.replace(/'/g, "''")}'`;
 }
 
-/** Fetches passenger-car counts per commercial name and year for each reviewed make and body. */
-export async function fetchBodyRows(derivatives: RdwBodyDerivative[]): Promise<RdwBodyRow[]> {
+function bodiesOf(derivative: RdwBodyDerivative): string[] {
+  return Array.isArray(derivative.inrichting) ? derivative.inrichting : [derivative.inrichting];
+}
+
+const within = (value: number | undefined, range: Range | undefined): boolean =>
+  range === undefined || (value !== undefined && value >= range.from && value <= range.to);
+
+const rangeKey = (range: Range | undefined): string => (range ? `${range.from}-${range.to}` : "");
+
+const approvalKey = (approval: RdwApproval | undefined): string => (approval ? `${approval.type ?? ""}/${approval.variantPrefix ?? ""}` : "");
+
+/** Whether a row of delivery vans is the reviewed van body. */
+function isVanBody(van: RdwVanBody, row: NonNullable<RdwBodyRow["van"]>): boolean {
+  if (row.registerName !== van.registerName) return false;
+  if (row.seats === undefined ? !van.seatsUnrecorded : !within(row.seats, van.seats)) return false;
+  return !van.sizes || van.sizes.some((size) => within(row.wheelbase, size.wheelbase) && within(row.length, size.length));
+}
+
+/** Fetches delivery-van counts per commercial name, year, seats and size for each reviewed van name. */
+async function fetchVanRows(derivatives: RdwBodyDerivative[]): Promise<RdwBodyRow[]> {
   const rows: RdwBodyRow[] = [];
-  const groups = new Map<string, RdwBodyDerivative>();
-  for (const derivative of derivatives) groups.set(`${derivative.registerMake}\u0000${derivative.inrichting}`, derivative);
-  for (const { registerMake, inrichting } of groups.values()) {
+  const groups = new Map<string, { registerMake: string; inrichting: string; registerName: string }>();
+  for (const derivative of derivatives) {
+    if (!derivative.van) continue;
+    const { registerMake, van: { registerName } } = derivative;
+    for (const inrichting of bodiesOf(derivative)) groups.set([registerMake, inrichting, registerName].join("\u0000"), { registerMake, inrichting, registerName });
+  }
+  // The register writes an unknown size or seat count as 0 or leaves it out.
+  const known = (value: string | undefined): number | undefined => Number(value) || undefined;
+  for (const { registerMake, inrichting, registerName } of groups.values()) {
+    for (let offset = 0; ; offset += PAGE_SIZE) {
+      const url = new URL(RESOURCE_URL);
+      const fields = "handelsbenaming,y,aantal_zitplaatsen,wielbasis,lengte";
+      url.searchParams.set("$select", fields.replace(",y,", ",date_extract_y(datum_eerste_toelating_dt) as y,") + ",count(*) as n");
+      url.searchParams.set(
+        "$where",
+        `merk = ${soqlString(registerMake)} AND voertuigsoort = ${soqlString(DELIVERY_VAN)} AND inrichting = ${soqlString(inrichting)}` +
+          ` AND handelsbenaming like ${soqlString(`%${registerName}%`)} AND datum_eerste_toelating_dt IS NOT NULL`,
+      );
+      url.searchParams.set("$group", fields);
+      url.searchParams.set("$order", fields);
+      url.searchParams.set("$limit", String(PAGE_SIZE));
+      url.searchParams.set("$offset", String(offset));
+      const page = (await fetchJson(url)) as { handelsbenaming?: string; y: string; aantal_zitplaatsen?: string; wielbasis?: string; lengte?: string; n: string }[];
+      for (const row of page) {
+        const van = { registerName, seats: known(row.aantal_zitplaatsen), wheelbase: known(row.wielbasis), length: known(row.lengte) };
+        rows.push({ year: Number(row.y), merk: registerMake, handelsbenaming: row.handelsbenaming ?? null, inrichting, n: row.n, van });
+      }
+      if (page.length < PAGE_SIZE) break;
+    }
+    console.log(`${registerMake} ${registerName} vans: ${rows.length.toLocaleString()} grouped van rows so far`);
+  }
+  return rows;
+}
+
+/** Fetches passenger-car counts per commercial name and year for each reviewed make and body, and the van counts. */
+export async function fetchBodyRows(derivatives: RdwBodyDerivative[]): Promise<RdwBodyRow[]> {
+  const rows: RdwBodyRow[] = await fetchVanRows(derivatives);
+  const groups = new Map<string, { registerMake: string; inrichting: string; doors?: number; length?: Range; wheelbase?: Range; approval?: RdwApproval }>();
+  for (const derivative of derivatives) {
+    if (derivative.van) continue;
+    const { registerMake, doors, length, wheelbase, approval } = derivative;
+    for (const inrichting of bodiesOf(derivative)) groups.set([registerMake, inrichting, doors ?? "", rangeKey(length), rangeKey(wheelbase), approvalKey(approval)].join("\u0000"), { registerMake, inrichting, doors, length, wheelbase, approval });
+  }
+  for (const { registerMake, inrichting, doors, length, wheelbase, approval } of groups.values()) {
     for (let offset = 0; ; offset += PAGE_SIZE) {
       const url = new URL(RESOURCE_URL);
       url.searchParams.set("$select", "handelsbenaming,date_extract_y(datum_eerste_toelating_dt) as y,count(*) as n");
       url.searchParams.set(
         "$where",
-        `merk = ${soqlString(registerMake)} AND voertuigsoort = ${soqlString(PASSENGER_CAR)} AND inrichting = ${soqlString(inrichting)}`,
+        `merk = ${soqlString(registerMake)} AND voertuigsoort = ${soqlString(PASSENGER_CAR)} AND inrichting = ${soqlString(inrichting)}` +
+          (doors === undefined ? "" : ` AND aantal_deuren = ${soqlString(String(doors))}`) +
+          (length === undefined ? "" : ` AND lengte between ${length.from} and ${length.to}`) +
+          (wheelbase === undefined ? "" : ` AND wielbasis between ${wheelbase.from} and ${wheelbase.to}`) +
+          (approval?.type === undefined ? "" : ` AND type = ${soqlString(approval.type)}`) +
+          (approval?.variantPrefix === undefined ? "" : ` AND starts_with(variant, ${soqlString(approval.variantPrefix)})`),
       );
       url.searchParams.set("$group", "handelsbenaming,y");
       url.searchParams.set("$order", "y,handelsbenaming");
@@ -150,13 +276,18 @@ export async function fetchBodyRows(derivatives: RdwBodyDerivative[]): Promise<R
       url.searchParams.set("$offset", String(offset));
       const page = (await fetchJson(url)) as { handelsbenaming?: string; y?: string; n: string }[];
       for (const row of page) {
-        rows.push({ year: Number(row.y), merk: registerMake, handelsbenaming: row.handelsbenaming ?? null, inrichting, n: row.n });
+        rows.push({ year: Number(row.y), merk: registerMake, handelsbenaming: row.handelsbenaming ?? null, inrichting, n: row.n, ...(doors === undefined ? {} : { doors }), ...(length === undefined ? {} : { length }), ...(wheelbase === undefined ? {} : { wheelbase }), ...(approval === undefined ? {} : { approval }) });
       }
       if (page.length < PAGE_SIZE) break;
     }
-    console.log(`${registerMake} ${inrichting}: ${rows.length.toLocaleString()} grouped body rows so far`);
+    console.log(`${registerMake} ${inrichting}${doors === undefined ? "" : ` with ${doors} side doors`}: ${rows.length.toLocaleString()} grouped body rows so far`);
   }
   return rows;
+}
+
+/** The catalog vehicle type a derivative is published under: the one its register kind has. */
+function derivativeTypeId({ van }: { van?: RdwVanBody }): number {
+  return VEHICLE_TYPE_MAP.get(van ? DELIVERY_VAN : PASSENGER_CAR)!.id;
 }
 
 /** Years each reviewed derivative is published in, with the register counts behind them. */
@@ -167,28 +298,33 @@ export function observeBodyDerivatives(
 ): RdwDerivativeObservation[] {
   return derivatives.map((derivative) => {
     const names = new Set(derivative.commercialNames.map((name) => spellingKey(name)));
+    const bodies = new Set(bodiesOf(derivative).map((body) => body.toLowerCase()));
+    const { van } = derivative;
+    const pattern = van && new RegExp(van.namePattern);
     const byYear = new Map<number, { vehicles: number; names: Set<string> }>();
     for (const row of rows) {
       const year = Number(row.year);
       if (!Number.isInteger(year) || year < derivative.years.from || year > derivative.years.to) continue;
-      if ((row.inrichting ?? "").toLowerCase() !== derivative.inrichting.toLowerCase()) continue;
+      if (!bodies.has((row.inrichting ?? "").toLowerCase()) || row.doors !== derivative.doors || rangeKey(row.length) !== rangeKey(derivative.length) || rangeKey(row.wheelbase) !== rangeKey(derivative.wheelbase) || approvalKey(row.approval) !== approvalKey(derivative.approval)) continue;
+      if (van ? !row.van || !isVanBody(van, row.van) : row.van) continue;
       const make = normalizeMakeName(row.merk);
       if (make !== derivative.make) continue;
       const model = normalizeModelName(row.handelsbenaming, make);
-      if (!model || !names.has(spellingKey(model))) continue;
+      if (!model || !(pattern ? pattern.test(model) : names.has(spellingKey(model)))) continue;
       const count = Number(row.n) || 0;
       const observed = byYear.get(year) ?? { vehicles: 0, names: new Set<string>() };
       observed.vehicles += count;
       observed.names.add(model);
       byYear.set(year, observed);
       // Rows already named as the derivative are counted by the base import.
-      if (spellingKey(model) !== spellingKey(derivative.model)) volume?.add(derivative.make, derivative.model, 2, count);
+      if (spellingKey(model) !== spellingKey(derivative.model)) volume?.add(derivative.make, derivative.model, derivativeTypeId(derivative), count);
     }
     const years = [...byYear.entries()]
       .filter(([, observed]) => observed.vehicles >= derivative.minVehicles)
       .sort(([left], [right]) => left - right)
       .map(([year, observed]) => ({ year, vehicles: observed.vehicles, commercialNames: observed.names.size }));
-    return { make: derivative.make, model: derivative.model, inrichting: derivative.inrichting, years };
+    const { make, model, inrichting, doors, length, wheelbase, approval } = derivative;
+    return { make, model, inrichting, ...(doors === undefined ? {} : { doors }), ...(length === undefined ? {} : { length }), ...(wheelbase === undefined ? {} : { wheelbase }), ...(approval === undefined ? {} : { approval }), ...(van ? { van } : {}), years };
   });
 }
 
@@ -297,12 +433,13 @@ export function buildSourceCatalog(
   const kept = [...entries.values()].filter((entry) => entry.count >= minCount);
   const keptKeys = new Set(kept.map((entry) => [entry.year, entry.makeName, entry.modelName, entry.vehicleTypeId].join("\u0000")));
   for (const observation of options.derivatives ?? []) {
+    const vehicleTypeId = derivativeTypeId(observation);
     for (const { year } of observation.years) {
-      const key = [year, observation.make, observation.model, 2].join("\u0000");
+      const key = [year, observation.make, observation.model, vehicleTypeId].join("\u0000");
       if (keptKeys.has(key)) continue;
       keptKeys.add(key);
       // Counted towards the volume by observeBodyDerivatives, not here.
-      kept.push({ year, makeName: observation.make, modelName: observation.model, vehicleTypeId: 2, count: 0 });
+      kept.push({ year, makeName: observation.make, modelName: observation.model, vehicleTypeId, count: 0 });
     }
   }
   for (const entry of kept) options.volume?.add(entry.makeName, entry.modelName, entry.vehicleTypeId, entry.count);
@@ -380,6 +517,7 @@ function parseArguments(): {
   minCount: number;
   prune: boolean;
   volumeOnly: boolean;
+  rowsOnly: boolean;
 } {
   const args = process.argv.slice(2);
   let bodyInputPath: string | undefined;
@@ -394,6 +532,7 @@ function parseArguments(): {
   let minCount = DEFAULT_MIN_COUNT;
   let prune = false;
   let volumeOnly = false;
+  let rowsOnly = false;
 
   for (let index = 0; index < args.length; index++) {
     if (args[index] === "--body-input") bodyInputPath = path.resolve(args[++index]);
@@ -408,6 +547,7 @@ function parseArguments(): {
     else if (args[index] === "--min-count") minCount = Number(args[++index]);
     else if (args[index] === "--prune") prune = true;
     else if (args[index] === "--volume-only") volumeOnly = true;
+    else if (args[index] === "--rows-only") rowsOnly = true;
     else throw new Error(`Unknown argument: ${args[index]}`);
   }
 
@@ -419,6 +559,9 @@ function parseArguments(): {
   }
   if (derivativesOnly && (prune || volumeOnly || inputPath)) {
     throw new Error("--derivatives-only adds the reviewed body derivatives to the current snapshot; it cannot be combined with --prune, --volume-only or --input");
+  }
+  if (rowsOnly && (prune || volumeOnly || derivativesOnly)) {
+    throw new Error("--rows-only adds a year window's rows; it cannot be combined with --prune, --volume-only or --derivatives-only");
   }
   return {
     bodyInputPath,
@@ -433,6 +576,7 @@ function parseArguments(): {
     minCount,
     prune,
     volumeOnly,
+    rowsOnly,
   };
 }
 
@@ -475,6 +619,7 @@ async function main(): Promise<void> {
     minCount,
     prune,
     volumeOnly,
+    rowsOnly,
   } = parseArguments();
   const bodyDerivatives = loadBodyDerivatives();
 
@@ -508,13 +653,20 @@ async function main(): Promise<void> {
     fs.writeFileSync(rawOutPath, JSON.stringify(rows));
   }
 
+  if (rowsOnly) {
+    // Volume and body evidence describe the whole register: a partial window must not overwrite them.
+    const catalog = writeSnapshot(outPath, withoutReviewedNames(buildSourceCatalog(rows, { minCount })), false);
+    console.log(`Model entries: ${catalog.models.length.toLocaleString()} (${outPath})`);
+    return;
+  }
+
   const volume = new VolumeCounter();
   const observations = observeBodyDerivatives(
     await readBodyRows(bodyDerivatives, bodyInputPath, bodyRawOutPath, startYear, endYear),
     bodyDerivatives,
     volume,
   );
-  const fresh = buildSourceCatalog(rows, { minCount, volume, derivatives: observations });
+  const fresh = withoutReviewedNames(buildSourceCatalog(rows, { minCount, volume, derivatives: observations }));
   writeRegisterVolume(
     registerVolumePath(outPath),
     {

@@ -197,6 +197,25 @@ export function writeSnapshot(outPath: string, fresh: SourceCatalog, prune: bool
   return catalog;
 }
 
+export interface RegisterNameExclusion { sourceId: string; make: string; model: string; reason: string }
+const EXCLUSIONS_PATH = path.join(__dirname, "..", "data", "evidence", "register-name-exclusions.json");
+
+/**
+ * Leaves out names a register spells wrongly ("YWINGO") that a person reviewed.
+ * A published row is permanent, so the misspelling is stopped before its first
+ * release; the correctly spelled model is unaffected.
+ */
+export function withoutReviewedNames(
+  catalog: SourceCatalog,
+  exclusions = (JSON.parse(fs.readFileSync(EXCLUSIONS_PATH, "utf8")) as { exclusions: RegisterNameExclusion[] }).exclusions,
+): SourceCatalog {
+  const key = (make: string, model: string) => `${normalizeName(make)}|${normalizeName(model)}`;
+  const drop = new Set(exclusions.filter((row) => row.sourceId === catalog.metadata.id).map((row) => key(row.make, row.model)));
+  if (!drop.size) return catalog;
+  const makes = new Map(catalog.makes.map((make) => [make.make_id, make.make_name]));
+  return { ...catalog, models: catalog.models.filter((row) => !drop.has(key(makes.get(row[1]) ?? "", catalog.modelNames[row[3]]!))) };
+}
+
 export function assertNoIdCollision(
   ids: Map<number, string>,
   id: number,

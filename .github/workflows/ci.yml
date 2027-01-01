@@ -60,6 +60,11 @@ jobs:
           fi
           echo "Checking published selections against $BASE_REF"
           pnpm run check:compatibility "$BASE_REF"
+          pnpm run years check "$BASE_REF"
+          pnpm --filter @meterapp/vehicle-options run check:compatibility "$BASE_REF"
+
+      - name: Verify generated vehicle options
+        run: pnpm --filter @meterapp/vehicle-options run check:data
 
       - name: Replay identity assertions
         run: pnpm run replay
@@ -75,6 +80,12 @@ jobs:
 
       - name: Verify packed JavaScript and TypeScript consumers
         run: node scripts/check-package-api.mjs
+
+      - name: Typecheck, build and pack the vehicle options
+        run: |
+          pnpm --filter @meterapp/vehicle-options run typecheck
+          pnpm --filter @meterapp/vehicle-options run build
+          pnpm --filter @meterapp/vehicle-options run check:package
 
       - name: Audit production dependencies
         run: pnpm audit --prod

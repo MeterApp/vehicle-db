@@ -1,0 +1,665 @@
+{
+  "make": "Honda",
+  "evidence": {
+    "civic-sedan-2022-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-53541be6030b25a47a2899aba12a8f7a-2022-civic-sedan-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2022 Civic Sedan specification sheet: wheels and tires for LX, Sport, EX and Touring."
+    },
+    "civic-hatch-2022-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-cb177600e922c8a5fcfa01b9b80149e2-2022-honda-civic-hatchback-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2022 Civic Hatchback specification sheet: wheel size and tires for LX, Sport, EX-L and Sport Touring."
+    },
+    "civic-hatch-2022-launch": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-cb177600e922c8a5fcfa01b9b80058c5-all-new-2022-civic-hatchback-goes-on-sale-with-euro-inspired-design-enhanced-sporty-driving-character-and-an-available-manual-transmission",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's on-sale release: gloss Berlina Black 18-inch wheels on the hatchback Sport, machine-finished 18-inch alloys on Sport Touring."
+    },
+    "civic-si-2022-reveal": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/all-new-2022-honda-civic-si-brings-the-passionsets-new-benchmark-for-sport-compact-sedans",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2022 Civic Si release: standard 18-inch 10-spoke alloys in matte black with 235/40R18 tires."
+    },
+    "civic-sedan-2025-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-c28e8d1efb94e520fef21ff3f800cb30-2025-honda-civic-sedan-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2025 Civic Sedan specification sheet: wheels and tires for LX, Sport, Sport Hybrid and Sport Touring Hybrid."
+    },
+    "civic-hatch-2025-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-008e554add341b8444085beaa2041012-2025-honda-civic-hatchback-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2025 Civic Hatchback specification sheet: wheels and tires for Sport, Sport Hybrid and Sport Touring Hybrid."
+    },
+    "civic-si-2025-specs": {
+      "url": "https://hondanews.com/en-US/releases/release-410d07897fdd63d8043cb7275002c6b3-2025-honda-civic-si-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2025 Civic Si specification sheet: 18-inch matte black alloy with all-season or summer 235/40R18 tires."
+    },
+    "civic-type-r-2025-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-a0290fb377b9a07ba1686b65910857e4-2025-honda-civic-type-r-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2025 Civic Type R specification sheet: 19 x 9.5J matte black wheels with 265/30ZR19 tires."
+    },
+    "civic-sedan-2016-specs": {
+      "url": "https://hondanews.com/en-US/releases/release-a0b13952fb564f87a2ff62a578cab50a-2016-honda-civic-sedan-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2016 Civic Sedan specification sheet: wheels and tires for LX, EX, EX-T, EX-L and Touring."
+    },
+    "civic-coupe-2016-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-1dcc888b0bf847efafc51e6a3d2597b7-2016-honda-civic-coupe-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2016 Civic Coupe specification sheet: wheels and tires for LX, LX-P, EX-T, EX-L and Touring."
+    },
+    "civic-sedan-2015-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-371514b891434858b7cbacd8f9f4e109-2015-civic-sedan-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2015 Civic Sedan specification sheet: wheels and tires for LX, HF, SE, EX and EX-L."
+    },
+    "civic-coupe-2015-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-c9203fc538a74c1899b98eca38b66c73-2015-civic-coupe-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2015 Civic Coupe specification sheet: wheels and tires for LX, EX and EX-L."
+    },
+    "civic-si-2015-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-f1bee6892c014e2582c6dfaf6461f989-2015-civic-si-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2015 Civic Si specification sheet: 18-inch alloys with 225/40R18 tires on coupe and sedan."
+    },
+    "civic-hybrid-2015-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-effec58ddd6f42d094e10221f4b2e60e-2015-honda-civic-hybrid-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2015 Civic Hybrid specification sheet: 15-inch lightweight alloys with 195/65R15 tires, with or without leather."
+    },
+    "civic-natural-gas-2015-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-968847c34b6b41978e7076d1e8b0d6aa-2015-honda-civic-natural-gas-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2015 Civic Natural Gas specification sheet: 15-inch lightweight alloys with 195/65R15 tires."
+    },
+    "prelude-2026-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-0af91089c672e8c7eef0558d76011ab6-2026-honda-prelude-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2026 Prelude specification sheet: 19 x 8.5J Berlina Black alloys with 235/40R19 tires."
+    },
+    "prelude-2026-launch": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-0af91089c672e8c7eef0558d7600fbde-new-2026-honda-prelude-sports-coupe-expands-honda-hybrid-electric-lineup-to-four-fun-to-drive-and-fuel-efficient-models",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2026 Prelude release: 19-inch machine-finished Berlina Black wheels sold as a Genuine Accessory."
+    },
+    "pilot-2022-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-f8bfb43dd94cc82c09a8314c0b1422af-2022-honda-pilot-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2022 Pilot specification sheet: wheels and tires for Sport, EX-L, Special Edition, TrailSport, Touring, Elite and Black Edition, and which have AWD."
+    },
+    "hr-v-2023-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-db2492147c55da663fd32edfea06d888-2023-honda-hr-v-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2023 HR-V specification sheet: wheels and tires for LX, Sport and EX-L, each with available AWD."
+    },
+    "accord-2023-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-4e58b4e0fcd795affa5685a66a387e28-2023-honda-accord-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2023 Accord specification sheet: wheel size, width, color and tires for LX, EX, Sport, EX-L, Sport-L and Touring."
+    },
+    "passport-2025-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-410d07897fdd63d8043cb72750018efe-2025-honda-passport-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2025 Passport specification sheet: wheels and tires for EX-L, TrailSport and Black Edition."
+    },
+    "passport-2022-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-bc2bc74408027960dba69cafec2336b4-2022-honda-passport-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2022 Passport specification sheet: wheels and tires for EX-L, TrailSport and Elite."
+    },
+    "accord-2013-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-9a5303528ee94832b3fd52bf3761eefd-2013-honda-accord-specifications-and-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2013 Accord specification sheet: wheel size, width and tires for each sedan and coupe trim."
+    },
+    "prologue-2024-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-666c3c7cdec3ddc036feddcbc201801e-2024-honda-prologue-specifications-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2024 Prologue specification sheet: 19 x 8.5 wheels on EX and Touring, 21 x 9.5 on Elite, with tire sizes."
+    },
+    "pilot-2012-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-4509ac20f72a429d892191934c064ecc-2012-honda-pilot-specifications-and-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2012 Pilot specification sheet: 17-inch steel wheels on LX, 18-inch alloys on EX, EX-L and Touring."
+    },
+    "ridgeline-2022-specs": {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-5a5ddb882af3d7df640d387a53001f34-2022-honda-ridgeline-specifications-and-features",
+      "retrievedAt": "2026-12-31",
+      "note": "Honda's 2022 Ridgeline specification sheet: wheels and tires for Sport, RTL, RTL-E and Black Edition."
+    }
+  },
+  "designs": {
+    "wheel:civic-2022-sedan-16-covers": { "name": "16-inch with full covers" },
+    "wheel:civic-2022-sedan-18-gloss-black": { "name": "18-inch alloy (sedan Sport)" },
+    "wheel:civic-2022-sedan-17-inserts": { "name": "17-inch alloy with gloss black inserts" },
+    "wheel:civic-2022-sedan-18-inserts": { "name": "18-inch alloy with gloss shark gray inserts" },
+    "wheel:civic-2022-hatchback-16": { "name": "16-inch hatchback alloy" },
+    "wheel:civic-2022-hatchback-18-sport": { "name": "18-inch alloy (hatchback Sport)" },
+    "wheel:civic-2022-hatchback-17": { "name": "17-inch hatchback alloy" },
+    "wheel:civic-2022-hatchback-18-machined": { "name": "18-inch alloy (hatchback Sport Touring)" },
+    "wheel:civic-2022-si-18": { "name": "18-inch 10-spoke alloy" },
+    "wheel:civic-2025-sedan-16-covers": { "name": "16-inch with full covers" },
+    "wheel:civic-2025-sedan-18-gloss-black": { "name": "18-inch alloy (sedan Sport)" },
+    "wheel:civic-2025-sedan-18-inserts": { "name": "18-inch alloy with matte shark gray inserts" },
+    "wheel:civic-2025-hatchback-18-gloss-black": { "name": "18-inch alloy (hatchback Sport)" },
+    "wheel:civic-2025-hatchback-18-inserts": { "name": "18-inch hatchback alloy with matte shark gray inserts" },
+    "wheel:civic-2025-si-18": { "name": "18-inch Si alloy" },
+    "wheel:civic-type-r-19": { "name": "19-inch Type R wheel" },
+    "wheel:civic-2016-sedan-16-covers": { "name": "16-inch with full covers" },
+    "wheel:civic-2016-sedan-16": { "name": "16-inch sedan alloy" },
+    "wheel:civic-2016-sedan-17": { "name": "17-inch sedan alloy" },
+    "wheel:civic-2016-coupe-16": { "name": "16-inch coupe alloy" },
+    "wheel:civic-2016-coupe-17": { "name": "17-inch coupe alloy" },
+    "wheel:civic-2015-sedan-15-covers": { "name": "15-inch with full covers" },
+    "wheel:civic-2015-sedan-15-lightweight": { "name": "15-inch lightweight alloy" },
+    "wheel:civic-2015-sedan-15-unique": { "name": "Unique 15-inch alloy" },
+    "wheel:civic-2015-sedan-16": { "name": "16-inch sedan alloy" },
+    "wheel:civic-2015-sedan-17": { "name": "17-inch sedan alloy" },
+    "wheel:civic-2015-coupe-16-covers": { "name": "16-inch coupe with full covers" },
+    "wheel:civic-2015-coupe-16": { "name": "16-inch coupe alloy" },
+    "wheel:civic-2015-coupe-17": { "name": "17-inch coupe alloy" },
+    "wheel:civic-2015-si-18": { "name": "18-inch Si alloy" },
+    "wheel:civic-2015-hybrid-15": { "name": "15-inch hybrid lightweight alloy" },
+    "wheel:civic-2015-natural-gas-15": { "name": "15-inch Natural Gas lightweight alloy" },
+    "wheel:prelude-19": { "name": "19-inch Prelude alloy" },
+    "wheel:prelude-19-accessory": { "name": "19-inch Prelude machine-finished wheel" },
+    "wheel:pilot-2022-20-pewter": { "name": "20-inch alloy (Pilot Sport)" },
+    "wheel:pilot-2022-18-machined": { "name": "18-inch machine-finished alloy" },
+    "wheel:pilot-2022-20-gloss-black": { "name": "Exclusive 20-inch alloy (Special Edition)" },
+    "wheel:pilot-2022-18-trailsport": { "name": "Exclusive 18-inch TrailSport alloy" },
+    "wheel:pilot-2022-20-machined": { "name": "20-inch machine-finished alloy" },
+    "wheel:pilot-2022-20-black-edition": { "name": "Exclusive 20-inch alloy (Black Edition)" },
+    "wheel:hr-v-17-silver": { "name": "17-inch painted alloy" },
+    "wheel:hr-v-18-gloss-black": { "name": "18-inch HR-V alloy" },
+    "wheel:hr-v-17-machined": { "name": "17-inch alloy with gloss shark gray inserts" },
+    "wheel:accord-2023-17-blade-silver": { "name": "17-inch Accord wheel (LX)" },
+    "wheel:accord-2023-17-pewter": { "name": "17-inch Accord wheel (EX, EX-L)" },
+    "wheel:accord-2023-19-machined": { "name": "19-inch Accord wheel with machined face" },
+    "wheel:accord-2023-19-matte": { "name": "19-inch Accord wheel (Sport-L)" },
+    "wheel:passport-2025-20-silver": { "name": "20-inch Passport alloy (EX-L)" },
+    "wheel:passport-2025-18-pewter": { "name": "18-inch Passport TrailSport alloy" },
+    "wheel:passport-2025-20-berlina": { "name": "20-inch Passport Black Edition alloy" },
+    "wheel:passport-2022-20-pewter": { "name": "20-inch Passport alloy (EX-L)" },
+    "wheel:passport-2022-18-trailsport": { "name": "18-inch machine-finished alloy with pewter gray inserts" },
+    "wheel:passport-2022-20-elite": { "name": "20-inch machine-finished alloy with gloss black inserts" },
+    "wheel:accord-2013-sedan-16": { "name": "16-inch sedan alloy" },
+    "wheel:accord-2013-sedan-18": { "name": "18-inch sedan alloy" },
+    "wheel:accord-2013-sedan-17": { "name": "17-inch sedan alloy" },
+    "wheel:accord-2013-coupe-17": { "name": "17-inch coupe alloy" },
+    "wheel:accord-2013-coupe-18": { "name": "18-inch coupe alloy" },
+    "wheel:prologue-19": { "name": "19-inch Prologue wheel" },
+    "wheel:prologue-21": { "name": "21-inch Prologue wheel" },
+    "wheel:pilot-2012-17-steel": { "name": "17-inch steel" },
+    "wheel:pilot-2012-18-alloy": { "name": "18-inch Pilot alloy" },
+    "wheel:ridgeline-18-shark-gray": { "name": "18-inch Ridgeline alloy (Sport)" },
+    "wheel:ridgeline-18-pewter": { "name": "Exclusive 18-inch Ridgeline alloy (RTL, RTL-E)" },
+    "wheel:ridgeline-18-gloss-black": { "name": "Exclusive 18-inch Ridgeline alloy (Black Edition)" }
+  },
+  "vehicles": [
+    {
+      "id": "honda:civic:2022:us",
+      "models": ["Civic"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:civic-2022-sedan-16-covers", "diameter": 16, "tires": { "front": "215/55R16" }, "availability": "standard", "trims": ["LX"], "evidence": ["civic-sedan-2022-specs"] },
+        { "design": "wheel:civic-2022-sedan-18-gloss-black", "finish": "gloss black", "diameter": 18, "tires": { "front": "235/40R18" }, "availability": "standard", "trims": ["Sport"], "evidence": ["civic-sedan-2022-specs"] },
+        { "design": "wheel:civic-2022-sedan-17-inserts", "diameter": 17, "tires": { "front": "215/50R17" }, "availability": "standard", "trims": ["EX"], "evidence": ["civic-sedan-2022-specs"] },
+        { "design": "wheel:civic-2022-sedan-18-inserts", "diameter": 18, "tires": { "front": "235/40R18" }, "availability": "standard", "trims": ["Touring"], "evidence": ["civic-sedan-2022-specs"] },
+        { "design": "wheel:civic-2022-hatchback-16", "diameter": 16, "tires": { "front": "215/55R16" }, "availability": "standard", "trims": ["LX"], "evidence": ["civic-hatch-2022-specs"] },
+        { "design": "wheel:civic-2022-hatchback-18-sport", "finish": "gloss berlina black", "diameter": 18, "tires": { "front": "235/40R18" }, "availability": "standard", "trims": ["Sport"], "evidence": ["civic-hatch-2022-specs", "civic-hatch-2022-launch"] },
+        { "design": "wheel:civic-2022-hatchback-17", "diameter": 17, "tires": { "front": "215/50R17" }, "availability": "standard", "trims": ["EX-L"], "evidence": ["civic-hatch-2022-specs"] },
+        { "design": "wheel:civic-2022-hatchback-18-machined", "finish": "machine-finished", "diameter": 18, "tires": { "front": "235/40R18" }, "availability": "standard", "trims": ["Sport Touring"], "evidence": ["civic-hatch-2022-specs", "civic-hatch-2022-launch"] },
+        { "design": "wheel:civic-2022-si-18", "finish": "matte black", "diameter": 18, "tires": { "front": "235/40R18" }, "availability": "standard", "trims": ["Si"], "evidence": ["civic-si-2022-reveal"] }
+      ]
+    },
+    {
+      "id": "honda:civic-sedan:2022:us",
+      "models": ["Civic Sedan", "Civic 4Dr"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:civic-2022-sedan-16-covers", "diameter": 16, "tires": { "front": "215/55R16" }, "availability": "standard", "trims": ["LX"], "evidence": ["civic-sedan-2022-specs"] },
+        { "design": "wheel:civic-2022-sedan-18-gloss-black", "finish": "gloss black", "diameter": 18, "tires": { "front": "235/40R18" }, "availability": "standard", "trims": ["Sport"], "evidence": ["civic-sedan-2022-specs"] },
+        { "design": "wheel:civic-2022-sedan-17-inserts", "diameter": 17, "tires": { "front": "215/50R17" }, "availability": "standard", "trims": ["EX"], "evidence": ["civic-sedan-2022-specs"] },
+        { "design": "wheel:civic-2022-sedan-18-inserts", "diameter": 18, "tires": { "front": "235/40R18" }, "availability": "standard", "trims": ["Touring"], "evidence": ["civic-sedan-2022-specs"] }
+      ]
+    },
+    {
+      "id": "honda:civic-hatchback:2022:us",
+      "models": ["Civic Hatchback", "Civic 5Dr"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:civic-2022-hatchback-16", "diameter": 16, "tires": { "front": "215/55R16" }, "availability": "standard", "trims": ["LX"], "evidence": ["civic-hatch-2022-specs"] },
+        { "design": "wheel:civic-2022-hatchback-18-sport", "finish": "gloss berlina black", "diameter": 18, "tires": { "front": "235/40R18" }, "availability": "standard", "trims": ["Sport"], "evidence": ["civic-hatch-2022-specs", "civic-hatch-2022-launch"] },
+        { "design": "wheel:civic-2022-hatchback-17", "diameter": 17, "tires": { "front": "215/50R17" }, "availability": "standard", "trims": ["EX-L"], "evidence": ["civic-hatch-2022-specs"] },
+        { "design": "wheel:civic-2022-hatchback-18-machined", "finish": "machine-finished", "diameter": 18, "tires": { "front": "235/40R18" }, "availability": "standard", "trims": ["Sport Touring"], "evidence": ["civic-hatch-2022-specs", "civic-hatch-2022-launch"] }
+      ]
+    },
+    {
+      "id": "honda:civic-si:2022:us",
+      "models": ["Civic Si"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:civic-2022-si-18", "finish": "matte black", "diameter": 18, "tires": { "front": "235/40R18" }, "availability": "standard", "trims": ["Si"], "evidence": ["civic-si-2022-reveal"] }
+      ]
+    },
+    {
+      "id": "honda:civic:2025:us",
+      "models": ["Civic"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:civic-2025-sedan-16-covers", "diameter": 16, "tires": { "front": "215/55R16" }, "availability": "standard", "trims": ["LX"], "evidence": ["civic-sedan-2025-specs"] },
+        { "design": "wheel:civic-2025-sedan-18-gloss-black", "finish": "gloss black", "diameter": 18, "tires": { "front": "235/40R18" }, "availability": "standard", "trims": ["Sport", "Sport Hybrid"], "evidence": ["civic-sedan-2025-specs"] },
+        { "design": "wheel:civic-2025-sedan-18-inserts", "diameter": 18, "tires": { "front": "235/40R18" }, "availability": "standard", "trims": ["Sport Touring Hybrid"], "evidence": ["civic-sedan-2025-specs"] },
+        { "design": "wheel:civic-2025-hatchback-18-gloss-black", "finish": "gloss black", "diameter": 18, "tires": { "front": "235/40R18" }, "availability": "standard", "trims": ["Sport", "Sport Hybrid"], "evidence": ["civic-hatch-2025-specs"] },
+        { "design": "wheel:civic-2025-hatchback-18-inserts", "diameter": 18, "tires": { "front": "235/40R18" }, "availability": "standard", "trims": ["Sport Touring Hybrid"], "evidence": ["civic-hatch-2025-specs"] },
+        { "design": "wheel:civic-2025-si-18", "finish": "matte black", "diameter": 18, "tires": { "front": "235/40R18" }, "availability": "standard", "trims": ["Si"], "evidence": ["civic-si-2025-specs"] },
+        { "design": "wheel:civic-type-r-19", "finish": "matte black", "diameter": 19, "width": 9.5, "tires": { "front": "265/30ZR19" }, "availability": "standard", "trims": ["Type R"], "evidence": ["civic-type-r-2025-specs"] }
+      ]
+    },
+    {
+      "id": "honda:civic-sedan:2025:us",
+      "models": ["Civic Sedan", "Civic 4Dr"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:civic-2025-sedan-16-covers", "diameter": 16, "tires": { "front": "215/55R16" }, "availability": "standard", "trims": ["LX"], "evidence": ["civic-sedan-2025-specs"] },
+        { "design": "wheel:civic-2025-sedan-18-gloss-black", "finish": "gloss black", "diameter": 18, "tires": { "front": "235/40R18" }, "availability": "standard", "trims": ["Sport", "Sport Hybrid"], "evidence": ["civic-sedan-2025-specs"] },
+        { "design": "wheel:civic-2025-sedan-18-inserts", "diameter": 18, "tires": { "front": "235/40R18" }, "availability": "standard", "trims": ["Sport Touring Hybrid"], "evidence": ["civic-sedan-2025-specs"] }
+      ]
+    },
+    {
+      "id": "honda:civic-hatchback:2025:us",
+      "models": ["Civic Hatchback", "Civic 5Dr"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:civic-2025-hatchback-18-gloss-black", "finish": "gloss black", "diameter": 18, "tires": { "front": "235/40R18" }, "availability": "standard", "trims": ["Sport", "Sport Hybrid"], "evidence": ["civic-hatch-2025-specs"] },
+        { "design": "wheel:civic-2025-hatchback-18-inserts", "diameter": 18, "tires": { "front": "235/40R18" }, "availability": "standard", "trims": ["Sport Touring Hybrid"], "evidence": ["civic-hatch-2025-specs"] }
+      ]
+    },
+    {
+      "id": "honda:civic-si:2025:us",
+      "models": ["Civic Si"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:civic-2025-si-18", "finish": "matte black", "diameter": 18, "tires": { "front": "235/40R18" }, "availability": "standard", "trims": ["Si"], "evidence": ["civic-si-2025-specs"] }
+      ]
+    },
+    {
+      "id": "honda:civic-type-r:2025:us",
+      "models": ["Civic Type R"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:civic-type-r-19", "finish": "matte black", "diameter": 19, "width": 9.5, "tires": { "front": "265/30ZR19" }, "availability": "standard", "trims": ["Type R"], "evidence": ["civic-type-r-2025-specs"] }
+      ]
+    },
+    {
+      "id": "honda:civic:2016:us",
+      "models": ["Civic"],
+      "years": [2016, 2016],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:civic-2016-sedan-16-covers", "diameter": 16, "tires": { "front": "215/55R16" }, "availability": "standard", "trims": ["LX"], "evidence": ["civic-sedan-2016-specs"] },
+        { "design": "wheel:civic-2016-sedan-16", "diameter": 16, "tires": { "front": "215/55R16" }, "availability": "standard", "trims": ["EX"], "evidence": ["civic-sedan-2016-specs"] },
+        { "design": "wheel:civic-2016-sedan-17", "diameter": 17, "tires": { "front": "215/50R17" }, "availability": "standard", "trims": ["EX-T", "EX-L", "Touring"], "evidence": ["civic-sedan-2016-specs"] },
+        { "design": "wheel:civic-2016-coupe-16", "diameter": 16, "tires": { "front": "215/55R16" }, "availability": "standard", "trims": ["LX", "LX-P"], "evidence": ["civic-coupe-2016-specs"] },
+        { "design": "wheel:civic-2016-coupe-17", "diameter": 17, "tires": { "front": "215/50R17" }, "availability": "standard", "trims": ["EX-T", "EX-L", "Touring"], "evidence": ["civic-coupe-2016-specs"] }
+      ]
+    },
+    {
+      "id": "honda:civic-sedan:2016:us",
+      "models": ["Civic Sedan"],
+      "years": [2016, 2016],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:civic-2016-sedan-16-covers", "diameter": 16, "tires": { "front": "215/55R16" }, "availability": "standard", "trims": ["LX"], "evidence": ["civic-sedan-2016-specs"] },
+        { "design": "wheel:civic-2016-sedan-16", "diameter": 16, "tires": { "front": "215/55R16" }, "availability": "standard", "trims": ["EX"], "evidence": ["civic-sedan-2016-specs"] },
+        { "design": "wheel:civic-2016-sedan-17", "diameter": 17, "tires": { "front": "215/50R17" }, "availability": "standard", "trims": ["EX-T", "EX-L", "Touring"], "evidence": ["civic-sedan-2016-specs"] }
+      ]
+    },
+    {
+      "id": "honda:civic-coupe:2016:us",
+      "models": ["Civic Coupe"],
+      "years": [2016, 2016],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:civic-2016-coupe-16", "diameter": 16, "tires": { "front": "215/55R16" }, "availability": "standard", "trims": ["LX", "LX-P"], "evidence": ["civic-coupe-2016-specs"] },
+        { "design": "wheel:civic-2016-coupe-17", "diameter": 17, "tires": { "front": "215/50R17" }, "availability": "standard", "trims": ["EX-T", "EX-L", "Touring"], "evidence": ["civic-coupe-2016-specs"] }
+      ]
+    },
+    {
+      "id": "honda:civic:2015:us",
+      "models": ["Civic"],
+      "years": [2015, 2015],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:civic-2015-sedan-15-covers", "diameter": 15, "tires": { "front": "P195/65R15" }, "availability": "standard", "trims": ["LX"], "evidence": ["civic-sedan-2015-specs"] },
+        { "design": "wheel:civic-2015-sedan-15-lightweight", "diameter": 15, "tires": { "front": "P195/65R15" }, "availability": "standard", "trims": ["HF"], "evidence": ["civic-sedan-2015-specs"] },
+        { "design": "wheel:civic-2015-sedan-15-unique", "diameter": 15, "tires": { "front": "P195/65R15" }, "availability": "standard", "trims": ["SE"], "evidence": ["civic-sedan-2015-specs"] },
+        { "design": "wheel:civic-2015-sedan-16", "diameter": 16, "tires": { "front": "P205/55R16" }, "availability": "standard", "trims": ["EX"], "evidence": ["civic-sedan-2015-specs"] },
+        { "design": "wheel:civic-2015-sedan-17", "diameter": 17, "tires": { "front": "P215/45R17" }, "availability": "standard", "trims": ["EX-L"], "evidence": ["civic-sedan-2015-specs"] },
+        { "design": "wheel:civic-2015-coupe-16-covers", "diameter": 16, "tires": { "front": "P205/55R16" }, "availability": "standard", "trims": ["LX"], "evidence": ["civic-coupe-2015-specs"] },
+        { "design": "wheel:civic-2015-coupe-16", "diameter": 16, "tires": { "front": "P205/55R16" }, "availability": "standard", "trims": ["EX"], "evidence": ["civic-coupe-2015-specs"] },
+        { "design": "wheel:civic-2015-coupe-17", "diameter": 17, "tires": { "front": "P215/45R17" }, "availability": "standard", "trims": ["EX-L"], "evidence": ["civic-coupe-2015-specs"] },
+        { "design": "wheel:civic-2015-si-18", "diameter": 18, "tires": { "front": "225/40R18" }, "availability": "standard", "trims": ["Si"], "evidence": ["civic-si-2015-specs"] },
+        { "design": "wheel:civic-2015-hybrid-15", "diameter": 15, "tires": { "front": "P195/65R15" }, "availability": "standard", "trims": ["Hybrid", "Hybrid with Leather"], "evidence": ["civic-hybrid-2015-specs"] },
+        { "design": "wheel:civic-2015-natural-gas-15", "diameter": 15, "tires": { "front": "P195/65R15" }, "availability": "standard", "trims": ["Natural Gas", "Natural Gas with Leather"], "evidence": ["civic-natural-gas-2015-specs"] }
+      ]
+    },
+    {
+      "id": "honda:civic-coupe:2015:us",
+      "models": ["Civic Coupe"],
+      "years": [2015, 2015],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:civic-2015-coupe-16-covers", "diameter": 16, "tires": { "front": "P205/55R16" }, "availability": "standard", "trims": ["LX"], "evidence": ["civic-coupe-2015-specs"] },
+        { "design": "wheel:civic-2015-coupe-16", "diameter": 16, "tires": { "front": "P205/55R16" }, "availability": "standard", "trims": ["EX"], "evidence": ["civic-coupe-2015-specs"] },
+        { "design": "wheel:civic-2015-coupe-17", "diameter": 17, "tires": { "front": "P215/45R17" }, "availability": "standard", "trims": ["EX-L"], "evidence": ["civic-coupe-2015-specs"] }
+      ]
+    },
+    {
+      "id": "honda:civic-si:2015:us",
+      "models": ["Civic Si"],
+      "years": [2015, 2015],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:civic-2015-si-18", "diameter": 18, "tires": { "front": "225/40R18" }, "availability": "standard", "trims": ["Si"], "evidence": ["civic-si-2015-specs"] }
+      ]
+    },
+    {
+      "id": "honda:civic-sedan:2015:us",
+      "models": ["Civic Sedan"],
+      "years": [2015, 2015],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:civic-2015-sedan-15-covers", "diameter": 15, "tires": { "front": "P195/65R15" }, "availability": "standard", "trims": ["LX"], "evidence": ["civic-sedan-2015-specs"] },
+        { "design": "wheel:civic-2015-sedan-15-lightweight", "diameter": 15, "tires": { "front": "P195/65R15" }, "availability": "standard", "trims": ["HF"], "evidence": ["civic-sedan-2015-specs"] },
+        { "design": "wheel:civic-2015-sedan-15-unique", "diameter": 15, "tires": { "front": "P195/65R15" }, "availability": "standard", "trims": ["SE"], "evidence": ["civic-sedan-2015-specs"] },
+        { "design": "wheel:civic-2015-sedan-16", "diameter": 16, "tires": { "front": "P205/55R16" }, "availability": "standard", "trims": ["EX"], "evidence": ["civic-sedan-2015-specs"] },
+        { "design": "wheel:civic-2015-sedan-17", "diameter": 17, "tires": { "front": "P215/45R17" }, "availability": "standard", "trims": ["EX-L"], "evidence": ["civic-sedan-2015-specs"] }
+      ]
+    },
+    {
+      "id": "honda:prelude:2026:us",
+      "models": ["Prelude"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:prelude-19", "finish": "berlina black", "diameter": 19, "width": 8.5, "tires": { "front": "235/40R19" }, "availability": "standard", "evidence": ["prelude-2026-specs"] },
+        { "design": "wheel:prelude-19-accessory", "finish": "machine-finished berlina black", "diameter": 19, "availability": "accessory", "evidence": ["prelude-2026-launch"] }
+      ]
+    },
+    {
+      "id": "honda:pilot:2022:us",
+      "models": ["Pilot", "Pilot AWD"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:pilot-2022-20-pewter", "finish": "pewter gray", "diameter": 20, "tires": { "front": "245/50R20" }, "availability": "standard", "trims": ["Sport"], "evidence": ["pilot-2022-specs"] },
+        { "design": "wheel:pilot-2022-18-machined", "diameter": 18, "tires": { "front": "245/60R18" }, "availability": "standard", "trims": ["EX-L"], "evidence": ["pilot-2022-specs"] },
+        { "design": "wheel:pilot-2022-20-gloss-black", "finish": "gloss black", "diameter": 20, "tires": { "front": "245/50R20" }, "availability": "standard", "trims": ["Special Edition"], "evidence": ["pilot-2022-specs"] },
+        { "design": "wheel:pilot-2022-18-trailsport", "finish": "gloss black", "diameter": 18, "tires": { "front": "245/60R18" }, "availability": "standard", "trims": ["TrailSport"], "evidence": ["pilot-2022-specs"] },
+        { "design": "wheel:pilot-2022-20-machined", "diameter": 20, "tires": { "front": "245/50R20" }, "availability": "standard", "trims": ["Touring", "Elite"], "evidence": ["pilot-2022-specs"] },
+        { "design": "wheel:pilot-2022-20-black-edition", "finish": "gloss black", "diameter": 20, "tires": { "front": "245/50R20" }, "availability": "standard", "trims": ["Black Edition"], "evidence": ["pilot-2022-specs"] }
+      ]
+    },
+    {
+      "id": "honda:pilot-fwd:2022:us",
+      "models": ["Pilot FWD"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:pilot-2022-20-pewter", "finish": "pewter gray", "diameter": 20, "tires": { "front": "245/50R20" }, "availability": "standard", "trims": ["Sport"], "evidence": ["pilot-2022-specs"] },
+        { "design": "wheel:pilot-2022-18-machined", "diameter": 18, "tires": { "front": "245/60R18" }, "availability": "standard", "trims": ["EX-L"], "evidence": ["pilot-2022-specs"] },
+        { "design": "wheel:pilot-2022-20-gloss-black", "finish": "gloss black", "diameter": 20, "tires": { "front": "245/50R20" }, "availability": "standard", "trims": ["Special Edition"], "evidence": ["pilot-2022-specs"] },
+        { "design": "wheel:pilot-2022-20-machined", "diameter": 20, "tires": { "front": "245/50R20" }, "availability": "standard", "trims": ["Touring"], "evidence": ["pilot-2022-specs"] }
+      ]
+    },
+    {
+      "id": "honda:pilot-trailsport:2022:us",
+      "models": ["Pilot AWD TrailSport"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:pilot-2022-18-trailsport", "finish": "gloss black", "diameter": 18, "tires": { "front": "245/60R18" }, "availability": "standard", "trims": ["TrailSport"], "evidence": ["pilot-2022-specs"] }
+      ]
+    },
+    {
+      "id": "honda:hr-v:2023:us",
+      "models": ["HR-V", "HR-V AWD", "HR-V FWD"],
+      "years": [2023, 2023],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:hr-v-17-silver", "finish": "silver", "diameter": 17, "tires": { "front": "215/60R17" }, "availability": "standard", "trims": ["LX"], "evidence": ["hr-v-2023-specs"] },
+        { "design": "wheel:hr-v-18-gloss-black", "finish": "gloss black", "diameter": 18, "tires": { "front": "225/55R18" }, "availability": "standard", "trims": ["Sport"], "evidence": ["hr-v-2023-specs"] },
+        { "design": "wheel:hr-v-17-machined", "finish": "machine-finished", "diameter": 17, "tires": { "front": "215/60R17" }, "availability": "standard", "trims": ["EX-L"], "evidence": ["hr-v-2023-specs"] }
+      ]
+    },
+    {
+      "id": "honda:accord:2023:us",
+      "models": ["Accord"],
+      "years": [2023, 2023],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:accord-2023-17-blade-silver", "finish": "blade silver", "diameter": 17, "width": 7.5, "tires": { "front": "225/50R17" }, "availability": "standard", "trims": ["LX"], "evidence": ["accord-2023-specs"] },
+        { "design": "wheel:accord-2023-17-pewter", "finish": "pewter gray", "diameter": 17, "width": 7.5, "tires": { "front": "225/50R17" }, "availability": "standard", "trims": ["EX", "EX-L"], "evidence": ["accord-2023-specs"] },
+        { "design": "wheel:accord-2023-19-machined", "finish": "berlina black with machined face", "diameter": 19, "width": 8.5, "tires": { "front": "235/40R19" }, "availability": "standard", "trims": ["Sport", "Touring"], "evidence": ["accord-2023-specs"] },
+        { "design": "wheel:accord-2023-19-matte", "finish": "matte berlina black", "diameter": 19, "width": 8.5, "tires": { "front": "235/40R19" }, "availability": "standard", "trims": ["Sport-L"], "evidence": ["accord-2023-specs"] }
+      ]
+    },
+    {
+      "id": "honda:accord-hybrid:2023:us",
+      "models": ["Accord Hybrid"],
+      "years": [2023, 2023],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:accord-2023-17-pewter", "finish": "pewter gray", "diameter": 17, "width": 7.5, "tires": { "front": "225/50R17" }, "availability": "standard", "trims": ["EX-L"], "evidence": ["accord-2023-specs"] },
+        { "design": "wheel:accord-2023-19-machined", "finish": "berlina black with machined face", "diameter": 19, "width": 8.5, "tires": { "front": "235/40R19" }, "availability": "standard", "trims": ["Sport", "Touring"], "evidence": ["accord-2023-specs"] },
+        { "design": "wheel:accord-2023-19-matte", "finish": "matte berlina black", "diameter": 19, "width": 8.5, "tires": { "front": "235/40R19" }, "availability": "standard", "trims": ["Sport-L"], "evidence": ["accord-2023-specs"] }
+      ]
+    },
+    {
+      "id": "honda:accord-hybrid-sport-touring:2023:us",
+      "models": ["Accord Hybrid Sport/Touring"],
+      "years": [2023, 2023],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:accord-2023-19-machined", "finish": "berlina black with machined face", "diameter": 19, "width": 8.5, "tires": { "front": "235/40R19" }, "availability": "standard", "trims": ["Sport", "Touring"], "evidence": ["accord-2023-specs"] },
+        { "design": "wheel:accord-2023-19-matte", "finish": "matte berlina black", "diameter": 19, "width": 8.5, "tires": { "front": "235/40R19" }, "availability": "standard", "trims": ["Sport-L"], "evidence": ["accord-2023-specs"] }
+      ]
+    },
+    {
+      "id": "honda:passport:2025:us",
+      "models": ["Passport", "Passport AWD"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:passport-2025-20-silver", "finish": "sparkle silver", "diameter": 20, "tires": { "front": "265/45R20" }, "availability": "standard", "trims": ["EX-L"], "evidence": ["passport-2025-specs"] },
+        { "design": "wheel:passport-2025-18-pewter", "finish": "pewter gray", "diameter": 18, "tires": { "front": "245/60R18" }, "availability": "standard", "trims": ["TrailSport"], "evidence": ["passport-2025-specs"] },
+        { "design": "wheel:passport-2025-20-berlina", "finish": "berlina black", "diameter": 20, "tires": { "front": "265/45R20" }, "availability": "standard", "trims": ["Black Edition"], "evidence": ["passport-2025-specs"] }
+      ]
+    },
+    {
+      "id": "honda:passport:2022:us",
+      "models": ["Passport", "Passport AWD"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:passport-2022-20-pewter", "finish": "pewter gray", "diameter": 20, "tires": { "front": "265/45R20" }, "availability": "standard", "trims": ["EX-L"], "evidence": ["passport-2022-specs"] },
+        { "design": "wheel:passport-2022-18-trailsport", "diameter": 18, "tires": { "front": "245/60R18" }, "availability": "standard", "trims": ["TrailSport"], "evidence": ["passport-2022-specs"] },
+        { "design": "wheel:passport-2022-20-elite", "diameter": 20, "tires": { "front": "265/45R20" }, "availability": "standard", "trims": ["Elite"], "evidence": ["passport-2022-specs"] }
+      ]
+    },
+    {
+      "id": "honda:passport-fwd:2022:us",
+      "models": ["Passport FWD"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:passport-2022-20-pewter", "finish": "pewter gray", "diameter": 20, "tires": { "front": "265/45R20" }, "availability": "standard", "trims": ["EX-L"], "evidence": ["passport-2022-specs"] }
+      ]
+    },
+    {
+      "id": "honda:accord:2013:us",
+      "models": ["Accord"],
+      "years": [2013, 2013],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:accord-2013-sedan-16", "diameter": 16, "width": 6.5, "tires": { "front": "205/65R16" }, "availability": "standard", "trims": ["LX"], "evidence": ["accord-2013-specs"] },
+        { "design": "wheel:accord-2013-sedan-18", "diameter": 18, "width": 8, "tires": { "front": "235/45R18" }, "availability": "standard", "trims": ["Sport"], "evidence": ["accord-2013-specs"] },
+        { "design": "wheel:accord-2013-sedan-17", "diameter": 17, "width": 7.5, "tires": { "front": "215/55R17" }, "availability": "standard", "trims": ["EX", "EX-L", "EX-L V-6", "Touring"], "evidence": ["accord-2013-specs"] },
+        { "design": "wheel:accord-2013-coupe-17", "diameter": 17, "width": 7.5, "tires": { "front": "P215/55R17" }, "availability": "standard", "trims": ["LX-S", "EX", "EX-L"], "evidence": ["accord-2013-specs"] },
+        { "design": "wheel:accord-2013-coupe-18", "diameter": 18, "width": 8, "tires": { "front": "P235/45R18" }, "availability": "standard", "trims": ["EX-L V-6"], "evidence": ["accord-2013-specs"] }
+      ]
+    },
+    {
+      "id": "honda:accord-coupe:2013:us",
+      "models": ["Accord Coupe"],
+      "years": [2013, 2013],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:accord-2013-coupe-17", "diameter": 17, "width": 7.5, "tires": { "front": "P215/55R17" }, "availability": "standard", "trims": ["LX-S", "EX", "EX-L"], "evidence": ["accord-2013-specs"] },
+        { "design": "wheel:accord-2013-coupe-18", "diameter": 18, "width": 8, "tires": { "front": "P235/45R18" }, "availability": "standard", "trims": ["EX-L V-6"], "evidence": ["accord-2013-specs"] }
+      ]
+    },
+    {
+      "id": "honda:prologue:2024:us",
+      "models": ["Prologue"],
+      "years": [2024, 2024],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:prologue-19", "diameter": 19, "width": 8.5, "tires": { "front": "255/60R19" }, "availability": "standard", "trims": ["EX", "Touring"], "evidence": ["prologue-2024-specs"] },
+        { "design": "wheel:prologue-21", "diameter": 21, "width": 9.5, "tires": { "front": "275/45R21" }, "availability": "standard", "trims": ["Elite"], "evidence": ["prologue-2024-specs"] }
+      ]
+    },
+    {
+      "id": "honda:prologue-fwd:2024:us",
+      "models": ["Prologue FWD"],
+      "years": [2024, 2024],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:prologue-19", "diameter": 19, "width": 8.5, "tires": { "front": "255/60R19" }, "availability": "standard", "trims": ["EX", "Touring"], "evidence": ["prologue-2024-specs"] }
+      ]
+    },
+    {
+      "id": "honda:prologue-touring:2024:us",
+      "models": ["Prologue AWD Touring"],
+      "years": [2024, 2024],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:prologue-19", "diameter": 19, "width": 8.5, "tires": { "front": "255/60R19" }, "availability": "standard", "trims": ["Touring"], "evidence": ["prologue-2024-specs"] }
+      ]
+    },
+    {
+      "id": "honda:prologue-elite:2024:us",
+      "models": ["Prologue AWD Elite"],
+      "years": [2024, 2024],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:prologue-21", "diameter": 21, "width": 9.5, "tires": { "front": "275/45R21" }, "availability": "standard", "trims": ["Elite"], "evidence": ["prologue-2024-specs"] }
+      ]
+    },
+    {
+      "id": "honda:pilot:2012:us",
+      "models": ["Pilot"],
+      "years": [2012, 2012],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:pilot-2012-17-steel", "diameter": 17, "width": 6.5, "tires": { "front": "P235/65R17" }, "availability": "standard", "trims": ["LX"], "evidence": ["pilot-2012-specs"] },
+        { "design": "wheel:pilot-2012-18-alloy", "diameter": 18, "width": 6.5, "tires": { "front": "P235/60R18" }, "availability": "standard", "trims": ["EX", "EX-L", "Touring"], "evidence": ["pilot-2012-specs"] }
+      ]
+    },
+    {
+      "id": "honda:ridgeline:2022:us",
+      "models": ["Ridgeline", "Ridgeline AWD"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:ridgeline-18-shark-gray", "finish": "shark gray", "diameter": 18, "tires": { "front": "245/60R18" }, "availability": "standard", "trims": ["Sport"], "evidence": ["ridgeline-2022-specs"] },
+        { "design": "wheel:ridgeline-18-pewter", "finish": "pewter gray", "diameter": 18, "tires": { "front": "245/60R18" }, "availability": "standard", "trims": ["RTL", "RTL-E"], "evidence": ["ridgeline-2022-specs"] },
+        { "design": "wheel:ridgeline-18-gloss-black", "finish": "gloss black", "diameter": 18, "tires": { "front": "245/60R18" }, "availability": "standard", "trims": ["Black Edition"], "evidence": ["ridgeline-2022-specs"] }
+      ]
+    }
+  ]
+}

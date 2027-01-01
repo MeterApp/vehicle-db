@@ -193,7 +193,11 @@
       "line": "HILUX",
       "patterns": [
         "^HI ?LUX( |$)"
-      ]
+      ],
+      "exclude": [
+        "^HILUX CHAMP( |$)"
+      ],
+      "note": "The Hilux Champ is the Thai-market IMV 0 truck, a line of its own."
     },
     {
       "line": "IPSUM",
@@ -379,7 +383,10 @@
         "^GR ?YARIS( |$)",
         "^GRMN YARIS( |$)"
       ],
-      "note": "UK files the GR Yaris and the Yaris Cross under YARIS."
+      "exclude": [
+        "^YARIS ATIV( |$)"
+      ],
+      "note": "UK files the GR Yaris and the Yaris Cross under YARIS. The Yaris ATIV is the Thai-market sedan, a line of its own."
     }
   ],
   "own": {
@@ -440,6 +447,7 @@
       "GRAND HIGHLANDER LE XLE",
       "GRAND HIGHLANDER LIMITED",
       "GRANDE",
+      "HILUX CHAMP",
       "INNOVA",
       "INNOVA CRYSTA",
       "INNOVA HYCROSS",
@@ -544,7 +552,8 @@
       "WILL",
       "WILL VI",
       "WINDOM",
-      "WISH"
+      "WISH",
+      "YARIS ATIV"
     ]
   },
   "unknown": {

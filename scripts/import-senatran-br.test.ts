@@ -83,6 +83,10 @@ describe("SENATRAN RENAVAM importer", () => {
     // "TIGGO 2.0" is the original Tiggo with a 2.0 engine, not the Tiggo 2.
     expect(model("I/CHERY TIGGO 2.0")).toBe("CHERY TIGGO 7");
     expect(model("CHERY/TIGGO 2 1.5 LOOK")).toBe("CHERY TIGGO 2 7");
+    // The Tiggo 7 Pro is its own model, never folded into the Tiggo 7.
+    expect(model("CAOACHERY/TIGGO7 PRO16TA")).toBe("CHERY TIGGO 7 PRO 7");
+    expect(model("CAOACHERY/TIGGO7 PRO HA")).toBe("CHERY TIGGO 7 PRO 7");
+    expect(model("CAOACHERY/TIGGO7 TXS")).toBe("CHERY TIGGO 7 7");
     // Heavy trucks, bus bodies, and trailers are not mapped.
     expect(model("VW/24.280 CRM 6X2")).toBeUndefined();
     expect(model("M.BENZ/MPOLO TORINO U")).toBeUndefined();

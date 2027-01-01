@@ -5,9 +5,11 @@
  */
 import fs from "fs";
 import path from "path";
+import { MAKE_NAME_ALIASES } from "./make-names";
 import { compareStrings, normalizeName, type SourceCatalog } from "./catalog-types";
 import { compilePopularity, loadRegisterVolumes } from "./register-volume";
 import { SOURCE_MARKETS } from "./source-markets";
+import { toReviewedSteps } from "../src/reviewed-markets";
 
 const SOURCES_DIRECTORY = path.join(__dirname, "..", "data", "sources");
 const COMPACT_JSON_PATH = path.join(__dirname, "..", "data", "compact.json");
@@ -53,24 +55,9 @@ const SOURCE_PRIORITY = [
 ];
 // Preserve previously shipped make IDs as source coverage expands, so stored
 // selections remain valid even when an earlier-priority source gains a make.
-const LEGACY_MAKE_IDS = new Map<string, number>([
-  ["BORGWARD", 3026144727],
-  ["VAUXHALL", 100101],
-  ["CITROEN", 100102],
-  ["MAXUS", 100103],
-  ["IVECO", 100104],
-  ["SKODA", 100105],
-  ["DACIA", 100106],
-  ["RANGE ROVER", 100107],
-  ["MG", 100108],
-]);
-const MAKE_NAME_ALIASES = new Map<string, string>([
-  ["DONG FENG", "DONGFENG"],
-  ["HARLEY DAVIDSON", "HARLEY-DAVIDSON"],
-  ["MERCEDES", "MERCEDES-BENZ"],
-  ["MERCEDES BENZ", "MERCEDES-BENZ"],
-  ["ROLLS ROYCE", "ROLLS-ROYCE"],
-]);
+const LEGACY_MAKE_IDS = new Map<string, number>(
+  Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data", "make-id-compatibility.json"), "utf8")) as Record<string, number>),
+);
 
 interface CompiledSource {
   source_id: string;
@@ -105,9 +92,10 @@ interface CompactData {
   models: [number, number, number, number, number, number][];
   /**
    * Markets the reviewed manufacturer rows were evidenced for: `sets` are sorted market lists,
-   * `rows` are flat pairs of (index into `models`, index into `sets`), ordered by row.
+   * `steps` are flat pairs of (index into `models`, index into `sets`) ordered by row, each row number
+   * stored as its difference from the previous one (src/reviewed-markets.ts).
    */
-  reviewedMarkets: { sets: string[][]; rows: number[] };
+  reviewedMarkets: { sets: string[][]; steps: number[] };
   /**
    * Register volume as a bucket from 1 to 15 (scripts/register-volume.ts); absent means no register
    * counted it. `models` are flat pairs of (index into `models` of the first row of a make, model
@@ -369,7 +357,7 @@ function compile(sources: SourceCatalog[]): CompactData {
     makes,
     modelNames,
     models,
-    reviewedMarkets: { sets: marketSets, rows: marketRows },
+    reviewedMarkets: { sets: marketSets, steps: toReviewedSteps(marketRows) },
     popularity: { models: modelPopularity, makes: makePopularity },
   };
 }
@@ -421,8 +409,8 @@ interface CompactData {
   makes: { make_id: number; make_name: string }[];
   modelNames: string[];
   models: [number, number, number, number, number, number][];
-  /** Markets of reviewed manufacturer rows: rows holds (index into models, index into sets) pairs. */
-  reviewedMarkets: { sets: string[][]; rows: number[] };
+  /** Markets of reviewed manufacturer rows: steps holds (index into models, as the difference from the previous pair's; index into sets) pairs. */
+  reviewedMarkets: { sets: string[][]; steps: number[] };
   /** Register volume buckets (1–15): models holds (index into models, bucket) pairs, makes (index into makes, bucket). */
   popularity: { models: number[]; makes: number[] };
 }
@@ -455,7 +443,7 @@ function main(): void {
   console.log(`  Model names:   ${data.modelNames.length.toLocaleString()}`);
   console.log(`  Model entries: ${data.models.length.toLocaleString()}`);
   console.log(
-    `  Reviewed rows with a market: ${(data.reviewedMarkets.rows.length / 2).toLocaleString()} (${data.reviewedMarkets.sets.length} market sets, ${JSON.stringify(data.reviewedMarkets).length.toLocaleString()} bytes)`,
+    `  Reviewed rows with a market: ${(data.reviewedMarkets.steps.length / 2).toLocaleString()} (${data.reviewedMarkets.sets.length} market sets, ${JSON.stringify(data.reviewedMarkets).length.toLocaleString()} bytes)`,
   );
   console.log(
     `  Popularity:    ${(data.popularity.models.length / 2).toLocaleString()} models, ${(data.popularity.makes.length / 2).toLocaleString()} makes (${JSON.stringify(data.popularity).length.toLocaleString()} bytes)`,

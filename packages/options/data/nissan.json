@@ -1,0 +1,360 @@
+{
+  "make": "Nissan",
+  "evidence": {
+    "leaf-2026-press-kit": {
+      "url": "https://usa.nissannews.com/en-US/releases/2026-nissan-leaf-press-kit",
+      "retrievedAt": "2026-12-31",
+      "note": "Nissan's 2026 LEAF press kit: wheels and tires for S+, SV+ and Platinum+."
+    },
+    "sentra-2026-press-kit": {
+      "url": "https://usa.nissannews.com/en-US/releases/2026-nissan-sentra-press-kit",
+      "retrievedAt": "2026-12-31",
+      "note": "Nissan's 2026 Sentra press kit: wheels, rim widths and tires for S, SV, SR and SL, and the black 18-inch option on SR."
+    },
+    "rogue-2021-press-kit": {
+      "url": "https://usa.nissannews.com/en-US/releases/2021-nissan-rogue-press-kit",
+      "retrievedAt": "2026-12-31",
+      "note": "Nissan's 2021 Rogue press kit: wheel sizes and tires for S, SV, SL and Platinum."
+    },
+    "rogue-2024-press-kit": {
+      "url": "https://usa.nissannews.com/en-US/releases/2024-nissan-rogue-press-kit",
+      "retrievedAt": "2026-12-31",
+      "note": "Nissan's 2024 Rogue press kit: wheels and tires for S, SV, SL and Platinum."
+    },
+    "kicks-2021-press-kit": {
+      "url": "https://usa.nissannews.com/en-US/releases/2021-nissan-kicks-press-kit",
+      "retrievedAt": "2026-12-31",
+      "note": "Nissan's 2021 Kicks press kit: wheels and tires for S, SV and SR, and the optional 17-inch black alloy on SV and SR."
+    },
+    "sentra-2020-press-kit": {
+      "url": "https://usa.nissannews.com/en-US/releases/2020-nissan-sentra-press-kit",
+      "retrievedAt": "2026-12-31",
+      "note": "Nissan's 2020 Sentra press kit: wheels, rim widths and tires for S, SV and SR, and the 17-inch wheel of the SV Premium Package."
+    },
+    "altima-2016-press-kit": {
+      "url": "https://usa.nissannews.com/en-US/releases/release-d61057d4955144f8a3cd0f9171566d4e-us-2016-nissan-altima-press-kit",
+      "retrievedAt": "2026-12-31",
+      "note": "Nissan's 2016 Altima press kit: wheels and tires for every 2.5 and 3.5 grade, and the 16-inch alloy option on 2.5 S."
+    },
+    "altima-2023-press-kit": {
+      "url": "https://usa.nissannews.com/en-US/releases/2023-nissan-altima-press-kit",
+      "retrievedAt": "2026-12-31",
+      "note": "Nissan's 2023 Altima press kit: wheels and tires for S, SV, SR, SL and SR VC-Turbo, with separate 19-inch designs for SR, SL and SR VC-Turbo."
+    },
+    "armada-2025-press-kit": {
+      "url": "https://usa.nissannews.com/en-US/releases/2025-armada-press-kit",
+      "retrievedAt": "2026-12-31",
+      "note": "Nissan's 2025 Armada press kit: wheels and tires for SV, SL, Platinum, PRO-4X and Platinum Reserve, and which come in 4x2."
+    },
+    "pathfinder-2022-press-kit": {
+      "url": "https://usa.nissannews.com/en-US/releases/2022-nissan-pathfinder-press-kit",
+      "retrievedAt": "2026-12-31",
+      "note": "Nissan's 2022 Pathfinder press kit: wheels and tires for S, SV, SL and Platinum, with the optional 20-inch wheel on SL."
+    },
+    "murano-2019-press-kit": {
+      "url": "https://usa.nissannews.com/en-US/releases/release-9d4defcc1675489faa7a9b87e918500f-us-2019-nissan-murano-press-kit",
+      "retrievedAt": "2026-12-31",
+      "note": "Nissan's 2019 Murano press kit: wheels and tires for S, SV, SL and Platinum, and the 20-inch Satin Black option on SL and Platinum."
+    }
+  },
+  "designs": {
+    "wheel:leaf-18-steel": { "name": "18-inch steel with full wheel covers" },
+    "wheel:leaf-18-alloy": { "name": "18-inch LEAF alloy" },
+    "wheel:leaf-19-alloy": { "name": "19-inch LEAF alloy" },
+    "wheel:sentra-2026-18-10-spoke": { "name": "18-inch 10-spoke alloy" },
+    "wheel:sentra-2026-18-black": { "name": "18-inch Sentra SR optional alloy" },
+    "wheel:sentra-2026-17-machined": { "name": "17-inch Sentra alloy" },
+    "wheel:sentra-2026-16-steel": { "name": "16-inch steel with cover" },
+    "wheel:sentra-2026-16-machined": { "name": "16-inch Sentra alloy" },
+    "wheel:rogue-2021-17": { "name": "17-inch Rogue alloy (2021)" },
+    "wheel:rogue-2021-18": { "name": "18-inch Rogue alloy (2021)" },
+    "wheel:rogue-2021-19": { "name": "19-inch Rogue alloy (2021)" },
+    "wheel:rogue-2024-17": { "name": "17-inch Rogue alloy (2024)" },
+    "wheel:rogue-2024-18": { "name": "18-inch Rogue alloy (2024)" },
+    "wheel:rogue-2024-19": { "name": "19-inch Rogue alloy (2024)" },
+    "wheel:rogue-2024-19-platinum": { "name": "19-inch Rogue Platinum alloy" },
+    "wheel:kicks-2021-16-steel": { "name": "16-inch steel with covers" },
+    "wheel:kicks-2021-17": { "name": "17-inch Kicks alloy" },
+    "wheel:kicks-2021-17-black": { "name": "17-inch Kicks option alloy" },
+    "wheel:sentra-2020-16-steel": { "name": "16-inch steel with cover" },
+    "wheel:sentra-2020-16-machined": { "name": "16-inch Sentra alloy (2020)" },
+    "wheel:sentra-2020-17-10-spoke": { "name": "17-inch 10-spoke alloy" },
+    "wheel:sentra-2020-18-10-spoke": { "name": "18-inch 10-spoke alloy (2020)" },
+    "wheel:altima-2016-16-steel": { "name": "16-inch steel with covers" },
+    "wheel:altima-2016-16-alloy": { "name": "16-inch Altima alloy" },
+    "wheel:altima-2016-17-machined": { "name": "17-inch Altima alloy" },
+    "wheel:altima-2016-18-sport": { "name": "18-inch Sport design alloy" },
+    "wheel:altima-2016-18-sl": { "name": "18-inch Altima 3.5 SL alloy" },
+    "wheel:altima-2023-16-steel": { "name": "16-inch steel with full wheel cover" },
+    "wheel:altima-2023-17": { "name": "17-inch alloy with painted inserts" },
+    "wheel:altima-2023-19-sr": { "name": "19-inch Altima SR alloy" },
+    "wheel:altima-2023-19-sl": { "name": "19-inch Altima SL alloy" },
+    "wheel:altima-2023-19-vc-turbo": { "name": "19-inch Altima SR VC-Turbo alloy" },
+    "wheel:armada-2025-18": { "name": "18-inch Armada alloy" },
+    "wheel:armada-2025-20-machined": { "name": "20-inch machined and painted alloy" },
+    "wheel:armada-2025-20-pro-4x": { "name": "20-inch PRO-4X wheel" },
+    "wheel:armada-2025-22-machined": { "name": "22-inch machined and painted alloy" },
+    "wheel:pathfinder-2022-18-painted": { "name": "18-inch Pathfinder alloy" },
+    "wheel:pathfinder-2022-18-machined": { "name": "18-inch alloy with medium metallic gray finish" },
+    "wheel:pathfinder-2022-20-painted": { "name": "20-inch Pathfinder alloy" },
+    "wheel:pathfinder-2022-20-machined": { "name": "20-inch alloy with dark metallic gray finish" },
+    "wheel:murano-2019-18": { "name": "18-inch Murano alloy" },
+    "wheel:murano-2019-20-sl": { "name": "20-inch Murano SL alloy" },
+    "wheel:murano-2019-20-platinum": { "name": "20-inch Murano Platinum alloy" },
+    "wheel:murano-2019-20-satin-black": { "name": "20-inch Murano optional alloy" }
+  },
+  "vehicles": [
+    {
+      "id": "nissan:leaf:2026:us",
+      "models": ["Leaf"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:leaf-18-steel", "diameter": 18, "tires": { "front": "215/55R18" }, "availability": "standard", "trims": ["S+"], "evidence": ["leaf-2026-press-kit"] },
+        { "design": "wheel:leaf-18-alloy", "diameter": 18, "tires": { "front": "215/55R18" }, "availability": "standard", "trims": ["SV+"], "evidence": ["leaf-2026-press-kit"] },
+        { "design": "wheel:leaf-19-alloy", "diameter": 19, "tires": { "front": "235/45R19" }, "availability": "standard", "trims": ["Platinum+"], "evidence": ["leaf-2026-press-kit"] }
+      ]
+    },
+    {
+      "id": "nissan:sentra:2026:us",
+      "models": ["Sentra"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:sentra-2026-16-steel", "diameter": 16, "width": 6.5, "tires": { "front": "205/60R16" }, "availability": "standard", "trims": ["S"], "evidence": ["sentra-2026-press-kit"] },
+        { "design": "wheel:sentra-2026-16-machined", "finish": "machined", "diameter": 16, "width": 6.5, "tires": { "front": "205/60R16" }, "availability": "standard", "trims": ["SV"], "evidence": ["sentra-2026-press-kit"] },
+        { "design": "wheel:sentra-2026-18-10-spoke", "diameter": 18, "width": 6.5, "tires": { "front": "215/45R18" }, "availability": "standard", "trims": ["SR"], "evidence": ["sentra-2026-press-kit"] },
+        { "design": "wheel:sentra-2026-18-black", "finish": "black", "diameter": 18, "width": 6.5, "availability": "optional", "trims": ["SR"], "evidence": ["sentra-2026-press-kit"] },
+        { "design": "wheel:sentra-2026-17-machined", "finish": "machined", "diameter": 17, "width": 6.5, "tires": { "front": "215/50R17" }, "availability": "standard", "trims": ["SL"], "evidence": ["sentra-2026-press-kit"] }
+      ]
+    },
+    {
+      "id": "nissan:sentra-sl-sr:2026:us",
+      "models": ["Sentra SL/SR"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:sentra-2026-18-10-spoke", "diameter": 18, "width": 6.5, "tires": { "front": "215/45R18" }, "availability": "standard", "trims": ["SR"], "evidence": ["sentra-2026-press-kit"] },
+        { "design": "wheel:sentra-2026-18-black", "finish": "black", "diameter": 18, "width": 6.5, "availability": "optional", "trims": ["SR"], "evidence": ["sentra-2026-press-kit"] },
+        { "design": "wheel:sentra-2026-17-machined", "finish": "machined", "diameter": 17, "width": 6.5, "tires": { "front": "215/50R17" }, "availability": "standard", "trims": ["SL"], "evidence": ["sentra-2026-press-kit"] }
+      ]
+    },
+    {
+      "id": "nissan:rogue:2021:us",
+      "models": ["Rogue"],
+      "years": [2021, 2021],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:rogue-2021-17", "diameter": 17, "width": 7.5, "tires": { "front": "235/65R17" }, "availability": "standard", "trims": ["S"], "evidence": ["rogue-2021-press-kit"] },
+        { "design": "wheel:rogue-2021-18", "diameter": 18, "width": 7.5, "tires": { "front": "235/60R18" }, "availability": "standard", "trims": ["SV"], "evidence": ["rogue-2021-press-kit"] },
+        { "design": "wheel:rogue-2021-19", "diameter": 19, "width": 7, "tires": { "front": "235/55R19" }, "availability": "standard", "trims": ["SL", "Platinum"], "evidence": ["rogue-2021-press-kit"] }
+      ]
+    },
+    {
+      "id": "nissan:rogue:2024:us",
+      "models": ["Rogue", "Rogue AWD", "Rogue FWD"],
+      "years": [2024, 2024],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:rogue-2024-17", "diameter": 17, "width": 7.5, "tires": { "front": "235/65R17" }, "availability": "standard", "trims": ["S"], "evidence": ["rogue-2024-press-kit"] },
+        { "design": "wheel:rogue-2024-18", "diameter": 18, "width": 7.5, "tires": { "front": "235/60R18" }, "availability": "standard", "trims": ["SV"], "evidence": ["rogue-2024-press-kit"] },
+        { "design": "wheel:rogue-2024-19", "diameter": 19, "width": 7.5, "tires": { "front": "235/55R19" }, "availability": "standard", "trims": ["SL"], "evidence": ["rogue-2024-press-kit"] },
+        { "design": "wheel:rogue-2024-19-platinum", "finish": "dark painted and machine-finished", "diameter": 19, "width": 7.5, "tires": { "front": "235/55R19" }, "availability": "standard", "trims": ["Platinum"], "evidence": ["rogue-2024-press-kit"] }
+      ]
+    },
+    {
+      "id": "nissan:rogue-sl-platinum:2024:us",
+      "models": ["Rogue AWD SL/Platinum", "Rogue FWD SL/Platinum"],
+      "years": [2024, 2024],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:rogue-2024-19", "diameter": 19, "width": 7.5, "tires": { "front": "235/55R19" }, "availability": "standard", "trims": ["SL"], "evidence": ["rogue-2024-press-kit"] },
+        { "design": "wheel:rogue-2024-19-platinum", "finish": "dark painted and machine-finished", "diameter": 19, "width": 7.5, "tires": { "front": "235/55R19" }, "availability": "standard", "trims": ["Platinum"], "evidence": ["rogue-2024-press-kit"] }
+      ]
+    },
+    {
+      "id": "nissan:kicks:2021:us",
+      "models": ["Kicks"],
+      "years": [2021, 2021],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:kicks-2021-16-steel", "diameter": 16, "width": 6, "tires": { "front": "205/60R16" }, "availability": "standard", "trims": ["S"], "evidence": ["kicks-2021-press-kit"] },
+        { "design": "wheel:kicks-2021-17", "diameter": 17, "width": 6.5, "tires": { "front": "205/55R17" }, "availability": "standard", "trims": ["SV", "SR"], "evidence": ["kicks-2021-press-kit"] },
+        { "design": "wheel:kicks-2021-17-black", "finish": "black", "diameter": 17, "availability": "optional", "trims": ["SV", "SR"], "evidence": ["kicks-2021-press-kit"] }
+      ]
+    },
+    {
+      "id": "nissan:sentra:2020:us",
+      "models": ["Sentra"],
+      "years": [2020, 2020],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:sentra-2020-16-steel", "diameter": 16, "width": 6.5, "tires": { "front": "205/55R16" }, "availability": "standard", "trims": ["S"], "evidence": ["sentra-2020-press-kit"] },
+        { "design": "wheel:sentra-2020-16-machined", "finish": "machined", "diameter": 16, "width": 6.5, "tires": { "front": "205/55R16" }, "availability": "standard", "trims": ["SV"], "evidence": ["sentra-2020-press-kit"] },
+        { "design": "wheel:sentra-2020-17-10-spoke", "finish": "machined", "diameter": 17, "width": 7, "tires": { "front": "205/50R17" }, "availability": "optional", "trims": ["SV"], "package": "SV Premium Package", "evidence": ["sentra-2020-press-kit"] },
+        { "design": "wheel:sentra-2020-18-10-spoke", "diameter": 18, "width": 7.5, "tires": { "front": "215/45R18" }, "availability": "standard", "trims": ["SR"], "evidence": ["sentra-2020-press-kit"] }
+      ]
+    },
+    {
+      "id": "nissan:altima:2016:us",
+      "models": ["Altima"],
+      "years": [2016, 2016],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:altima-2016-16-steel", "diameter": 16, "width": 7, "tires": { "front": "215/60R16" }, "availability": "standard", "trims": ["2.5", "2.5 S"], "evidence": ["altima-2016-press-kit"] },
+        { "design": "wheel:altima-2016-16-alloy", "diameter": 16, "availability": "optional", "trims": ["2.5 S"], "evidence": ["altima-2016-press-kit"] },
+        { "design": "wheel:altima-2016-17-machined", "finish": "machine finished", "diameter": 17, "width": 7.5, "tires": { "front": "215/55R17" }, "availability": "standard", "trims": ["2.5 SV", "2.5 SL"], "evidence": ["altima-2016-press-kit"] },
+        { "design": "wheel:altima-2016-18-sport", "finish": "machine-finished", "diameter": 18, "width": 7.5, "tires": { "front": "235/45R18" }, "availability": "standard", "trims": ["2.5 SR", "3.5 SR"], "evidence": ["altima-2016-press-kit"] },
+        { "design": "wheel:altima-2016-18-sl", "diameter": 18, "width": 7.5, "tires": { "front": "235/45R18" }, "availability": "standard", "trims": ["3.5 SL"], "evidence": ["altima-2016-press-kit"] }
+      ]
+    },
+    {
+      "id": "nissan:altima:2023:us",
+      "models": ["Altima"],
+      "years": [2023, 2023],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:altima-2023-16-steel", "diameter": 16, "tires": { "front": "215/60R16" }, "availability": "standard", "trims": ["S"], "evidence": ["altima-2023-press-kit"] },
+        { "design": "wheel:altima-2023-17", "finish": "machined", "diameter": 17, "tires": { "front": "215/55R17" }, "availability": "standard", "trims": ["SV"], "evidence": ["altima-2023-press-kit"] },
+        { "design": "wheel:altima-2023-19-sr", "finish": "machined", "diameter": 19, "tires": { "front": "235/40R19" }, "availability": "standard", "trims": ["SR"], "evidence": ["altima-2023-press-kit"] },
+        { "design": "wheel:altima-2023-19-sl", "finish": "machined", "diameter": 19, "tires": { "front": "235/40R19" }, "availability": "standard", "trims": ["SL"], "evidence": ["altima-2023-press-kit"] },
+        { "design": "wheel:altima-2023-19-vc-turbo", "finish": "dark finish", "diameter": 19, "tires": { "front": "235/40R19" }, "availability": "standard", "trims": ["SR VC-Turbo"], "evidence": ["altima-2023-press-kit"] }
+      ]
+    },
+    {
+      "id": "nissan:altima-awd:2023:us",
+      "models": ["Altima AWD"],
+      "years": [2023, 2023],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:altima-2023-17", "finish": "machined", "diameter": 17, "tires": { "front": "215/55R17" }, "availability": "standard", "trims": ["SV"], "evidence": ["altima-2023-press-kit"] },
+        { "design": "wheel:altima-2023-19-sr", "finish": "machined", "diameter": 19, "tires": { "front": "235/40R19" }, "availability": "standard", "trims": ["SR"], "evidence": ["altima-2023-press-kit"] },
+        { "design": "wheel:altima-2023-19-sl", "finish": "machined", "diameter": 19, "tires": { "front": "235/40R19" }, "availability": "standard", "trims": ["SL"], "evidence": ["altima-2023-press-kit"] }
+      ]
+    },
+    {
+      "id": "nissan:altima-sl-sr:2023:us",
+      "models": ["Altima SL/SR"],
+      "years": [2023, 2023],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:altima-2023-19-sr", "finish": "machined", "diameter": 19, "tires": { "front": "235/40R19" }, "availability": "standard", "trims": ["SR"], "evidence": ["altima-2023-press-kit"] },
+        { "design": "wheel:altima-2023-19-sl", "finish": "machined", "diameter": 19, "tires": { "front": "235/40R19" }, "availability": "standard", "trims": ["SL"], "evidence": ["altima-2023-press-kit"] },
+        { "design": "wheel:altima-2023-19-vc-turbo", "finish": "dark finish", "diameter": 19, "tires": { "front": "235/40R19" }, "availability": "standard", "trims": ["SR VC-Turbo"], "evidence": ["altima-2023-press-kit"] }
+      ]
+    },
+    {
+      "id": "nissan:altima-sr:2023:us",
+      "models": ["Altima SR"],
+      "years": [2023, 2023],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:altima-2023-19-sr", "finish": "machined", "diameter": 19, "tires": { "front": "235/40R19" }, "availability": "standard", "trims": ["SR"], "evidence": ["altima-2023-press-kit"] },
+        { "design": "wheel:altima-2023-19-vc-turbo", "finish": "dark finish", "diameter": 19, "tires": { "front": "235/40R19" }, "availability": "standard", "trims": ["SR VC-Turbo"], "evidence": ["altima-2023-press-kit"] }
+      ]
+    },
+    {
+      "id": "nissan:armada:2025:us",
+      "models": ["Armada", "Armada 4WD"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:armada-2025-18", "diameter": 18, "tires": { "front": "265/70R18" }, "availability": "standard", "trims": ["SV"], "evidence": ["armada-2025-press-kit"] },
+        { "design": "wheel:armada-2025-20-machined", "diameter": 20, "tires": { "front": "275/60R20" }, "availability": "standard", "trims": ["SL", "Platinum"], "evidence": ["armada-2025-press-kit"] },
+        { "design": "wheel:armada-2025-20-pro-4x", "diameter": 20, "tires": { "front": "275/60R20" }, "availability": "standard", "trims": ["PRO-4X"], "evidence": ["armada-2025-press-kit"] },
+        { "design": "wheel:armada-2025-22-machined", "diameter": 22, "tires": { "front": "275/50R22" }, "availability": "standard", "trims": ["Platinum Reserve"], "evidence": ["armada-2025-press-kit"] }
+      ]
+    },
+    {
+      "id": "nissan:armada-2wd:2025:us",
+      "models": ["Armada 2WD"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:armada-2025-18", "diameter": 18, "tires": { "front": "265/70R18" }, "availability": "standard", "trims": ["SV"], "evidence": ["armada-2025-press-kit"] },
+        { "design": "wheel:armada-2025-20-machined", "diameter": 20, "tires": { "front": "275/60R20" }, "availability": "standard", "trims": ["SL", "Platinum"], "evidence": ["armada-2025-press-kit"] },
+        { "design": "wheel:armada-2025-22-machined", "diameter": 22, "tires": { "front": "275/50R22" }, "availability": "standard", "trims": ["Platinum Reserve"], "evidence": ["armada-2025-press-kit"] }
+      ]
+    },
+    {
+      "id": "nissan:armada-pro-4x:2025:us",
+      "models": ["Armada 4WD PRO-4X"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:armada-2025-20-pro-4x", "diameter": 20, "tires": { "front": "275/60R20" }, "availability": "standard", "trims": ["PRO-4X"], "evidence": ["armada-2025-press-kit"] }
+      ]
+    },
+    {
+      "id": "nissan:pathfinder:2022:us",
+      "models": ["Pathfinder", "Pathfinder 2WD", "Pathfinder 4WD"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:pathfinder-2022-18-painted", "finish": "painted", "diameter": 18, "tires": { "front": "255/60R18" }, "availability": "standard", "trims": ["S", "SV"], "evidence": ["pathfinder-2022-press-kit"] },
+        { "design": "wheel:pathfinder-2022-18-machined", "finish": "machined", "diameter": 18, "tires": { "front": "255/60R18" }, "availability": "standard", "trims": ["SL"], "evidence": ["pathfinder-2022-press-kit"] },
+        { "design": "wheel:pathfinder-2022-20-painted", "finish": "painted", "diameter": 20, "tires": { "front": "255/50R20" }, "availability": "optional", "trims": ["SL"], "evidence": ["pathfinder-2022-press-kit"] },
+        { "design": "wheel:pathfinder-2022-20-machined", "finish": "machined", "diameter": 20, "tires": { "front": "255/50R20" }, "availability": "standard", "trims": ["Platinum"], "evidence": ["pathfinder-2022-press-kit"] }
+      ]
+    },
+    {
+      "id": "nissan:pathfinder-platinum:2022:us",
+      "models": ["Pathfinder 4WD Platinum"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:pathfinder-2022-20-machined", "finish": "machined", "diameter": 20, "tires": { "front": "255/50R20" }, "availability": "standard", "trims": ["Platinum"], "evidence": ["pathfinder-2022-press-kit"] }
+      ]
+    },
+    {
+      "id": "nissan:murano:2019:us",
+      "models": ["Murano"],
+      "years": [2019, 2019],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:murano-2019-18", "finish": "machine-finished", "diameter": 18, "tires": { "front": "235/65R18" }, "availability": "standard", "trims": ["S", "SV"], "evidence": ["murano-2019-press-kit"] },
+        { "design": "wheel:murano-2019-20-sl", "finish": "machine finished, dark metallic gray", "diameter": 20, "tires": { "front": "235/55R20" }, "availability": "standard", "trims": ["SL"], "evidence": ["murano-2019-press-kit"] },
+        { "design": "wheel:murano-2019-20-platinum", "finish": "dark hyper silver", "diameter": 20, "tires": { "front": "235/55R20" }, "availability": "standard", "trims": ["Platinum"], "evidence": ["murano-2019-press-kit"] },
+        { "design": "wheel:murano-2019-20-satin-black", "finish": "satin black", "diameter": 20, "availability": "optional", "trims": ["SL", "Platinum"], "evidence": ["murano-2019-press-kit"] }
+      ]
+    }
+  ]
+}
