@@ -154092,6 +154092,17 @@
       "yearBasis": "catalog-year",
       "url": "https://www.kia.com/aw/showroom/soluto-2022/specification.html",
       "note": "Kia's Aruba site lists the Soluto 2022 with its specifications, as a sedan. The four-door sedan; not the Rio. Calendar catalog year 2022, Aruba; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "year": 2025,
+      "makeId": 2485975730,
+      "make": "BAJAJ",
+      "vehicleTypeId": 10001,
+      "yearBasis": "catalog-year",
+      "model": "RE",
+      "market": "IN",
+      "url": "https://web.archive.org/web/20250117212236/https://www.bajajauto.com/three-wheelers/re",
+      "note": "Bajaj Auto official Indian product page for the RE passenger auto rickshaw (bajajauto.com/three-wheelers/re), Internet Archive capture 2025-01-17 (also 2025-05-12 /specifications): titled 'Bajaj RE - Price, Mileage, Features, Colours | Bajaj Three Wheelers', presenting the RE 4-stroke auto for sale in India. Calendar catalog observation for India in 2025 only; not a factory model year. Same nameplate as the published RE row; fuel options do not create models. No trim or visual-generation inference. Facts only; no text or images copied. Retrieved 2026-12-15. Bajaj Auto also names RE as a current combustion-engine auto in its domestic commercial vehicle discussion on May 29, 2025 (page 4 of https://www.bajajauto.com/-/media/images/bajajauto/media-kit/press-release/new-quarter-results/fy2024-25/bajaj-auto-earnings-call-q4-fy25.pdf, checked 2027-01-01)."
     }
   ],
   "catalogYearMetadata": {
