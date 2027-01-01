@@ -154103,6 +154103,17 @@
       "market": "IN",
       "url": "https://web.archive.org/web/20250117212236/https://www.bajajauto.com/three-wheelers/re",
       "note": "Bajaj Auto official Indian product page for the RE passenger auto rickshaw (bajajauto.com/three-wheelers/re), Internet Archive capture 2025-01-17 (also 2025-05-12 /specifications): titled 'Bajaj RE - Price, Mileage, Features, Colours | Bajaj Three Wheelers', presenting the RE 4-stroke auto for sale in India. Calendar catalog observation for India in 2025 only; not a factory model year. Same nameplate as the published RE row; fuel options do not create models. No trim or visual-generation inference. Facts only; no text or images copied. Retrieved 2026-12-15. Bajaj Auto also names RE as a current combustion-engine auto in its domestic commercial vehicle discussion on May 29, 2025 (page 4 of https://www.bajajauto.com/-/media/images/bajajauto/media-kit/press-release/new-quarter-results/fy2024-25/bajaj-auto-earnings-call-q4-fy25.pdf, checked 2027-01-01)."
+    },
+    {
+      "year": 2027,
+      "makeId": 1991,
+      "make": "BYD",
+      "model": "YUAN PRO",
+      "vehicleTypeId": 7,
+      "market": "BR",
+      "yearBasis": "model-year",
+      "url": "https://www.byd.com/br/historico-condicoes",
+      "note": "BYD Brazil's official archive of sales conditions offers the new 'BYD YUAN PRO, 0 km, 2026/2027' for purchases from 2026-11-01 to 2026-11-30 (also in the August, September and October 2026 conditions), beside an earlier '2025/2026' car. The Brazilian pair is year of manufacture / model year, so 2027 is the factory model year. Same nameplate as the published YUAN PRO rows of the SENATRAN register; the electric Yuan Pro, not the Yuan Plus or the Yuan Pro DM-i. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
     }
   ],
   "catalogYearMetadata": {
