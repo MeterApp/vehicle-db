@@ -1622,9 +1622,9 @@ test("Australian cab chassis rows keep to their cab, and the 2.265.0 widenings t
   expect(years("HONDA", "Accord Sedan")).toEqual(expect.arrayContaining(run(1984, 1992)));
   expect(years("LAND ROVER", "Range Rover Sport SVR")).toEqual(run(2015, 2022));
   // No Defender was built between the first one, which ended in 2016, and the new one of 2020.
-  expect(years("LAND ROVER", "Defender 90")).toEqual([...run(1984, 2016), ...run(2021, 2026)]);
-  expect(years("LAND ROVER", "Defender 110")).toEqual([...run(1983, 2016), ...run(2020, 2026)]);
-  expect(years("LAND ROVER", "Defender 130")).toEqual([...run(1992, 2016), ...run(2022, 2026)]);
+  expect(years("LAND ROVER", "Defender 90")).toEqual([...run(1984, 2016), ...run(2021, 2027)]);
+  expect(years("LAND ROVER", "Defender 110")).toEqual([...run(1983, 2016), ...run(2020, 2027)]);
+  expect(years("LAND ROVER", "Defender 130")).toEqual([...run(1992, 2016), ...run(2022, 2027)]);
 });
 
 test("open 911s, BMW bodies and the 300C keep to their dated years, each beside its parent", () => {
@@ -2309,4 +2309,29 @@ test("2.294.0 carries the fortwo BRABUS, the Chinese Viaggio and Ottimo, the Eur
   expect(years("TATA", "Nexon EV", 7)).toEqual(run(2020, 2026));
   expect(years("TATA", "Tiago EV")).toEqual(run(2022, 2026));
   expect(years("TATA", "Punch EV", 7)).toEqual(run(2024, 2026));
+});
+
+test("2.295.0 carries the US lines EPA dates for 2027 under badge names only", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase(), type: r.vehicleTypeId })));
+  const has = (make: string, model: string, year: number, type: number) => rows.some(r => r.make === make && r.model === model.toUpperCase() && r.year === year && r.type === type);
+  for (const model of ["5 Series", "7 Series"]) expect(has("BMW", model, 2027, 2), model).toBe(true);
+  for (const model of ["GLE", "GLC", "GLS"]) expect(has("MERCEDES-BENZ", model, 2027, 7), model).toBe(true);
+  for (const model of ["CLA", "EQS"]) expect(has("MERCEDES-BENZ", model, 2027, 2), model).toBe(true);
+  for (const model of ["Q5 Sportback", "Q6 e-tron", "SQ6 e-tron"]) for (const year of [2026, 2027]) expect(has("AUDI", model, year, 7), `${model} ${year}`).toBe(true);
+  for (const year of [2026, 2027]) expect(has("AUDI", "S6 e-tron", year, 2), `S6 e-tron ${year}`).toBe(true);
+  expect(has("AUDI", "A8", 2027, 2)).toBe(true);
+  // Cars EPA does not list for 2027 stay out.
+  for (const model of ["Z4", "i4", "8 Series"]) expect(rows.some(r => r.make === "BMW" && r.model === model.toUpperCase() && r.year === 2027), model).toBe(false);
+  expect(rows.some(r => r.make === "TESLA" && r.model === "MODEL X" && r.year === 2027)).toBe(false);
+});
+
+test("the modern Defender 130 resolves in every US model year EPA lists and nowhere it is not evidenced", () => {
+  for (const year of [2023, 2024, 2025, 2026, 2027]) {
+    const r = resolveVehicle(`${year} Land Rover Defender 130`, { market: "US" });
+    expect(r.status, String(year)).toBe("MATCHED");
+    if (r.status === "MATCHED") expect(r.selection.identityId).toBe("lr:defender:l663:130");
+  }
+  // The exterior is evidenced for 2023 only, and the 2005 truck is another vehicle.
+  expect(resolveVehicle("2026 Land Rover Defender 130", { market: "US", depth: "visual" }).status).not.toBe("MATCHED");
+  for (const [year, market] of [[2005, "US"], [2026, "GB"]] as const) expect(resolveVehicle(`${year} Land Rover Defender 130`, { market }).status).not.toBe("MATCHED");
 });

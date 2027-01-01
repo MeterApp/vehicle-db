@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2027-01-01-innova-crysta-nexon-ev-years",
+  "revision": "2027-01-01-us-2027-lines-defender-130",
   "identities": [
     {
       "id": "bmw:4",
@@ -812,11 +812,15 @@
       "names": [],
       "evidenceIds": [
         "coverage:defender-130",
-        "coverage:defender-modern-shape"
+        "coverage:defender-modern-shape",
+        "coverage:defender-130-epa"
       ],
       "years": [
         2023,
-        2025
+        2024,
+        2025,
+        2026,
+        2027
       ],
       "markets": [
         "US"
@@ -838,10 +842,15 @@
       ],
       "evidenceIds": [
         "coverage:defender-130",
-        "coverage:defender-modern-shape"
+        "coverage:defender-modern-shape",
+        "coverage:defender-130-epa"
       ],
       "years": [
-        2023
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
       ],
       "yearBasis": "model-year",
       "bodyStyle": "Five-door extended SUV",
@@ -16614,6 +16623,46 @@
       ]
     },
     {
+      "identityId": "lr:defender:l663:130",
+      "year": 2024,
+      "makeId": 444,
+      "modelId": 3231631023,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:defender-130-epa"
+      ]
+    },
+    {
+      "identityId": "lr:defender:l663:130",
+      "year": 2025,
+      "makeId": 444,
+      "modelId": 2341902269,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:defender-130-epa"
+      ]
+    },
+    {
+      "identityId": "lr:defender:l663:130",
+      "year": 2026,
+      "makeId": 444,
+      "modelId": 2341902269,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:defender-130-epa"
+      ]
+    },
+    {
+      "identityId": "lr:defender:l663:130",
+      "year": 2027,
+      "makeId": 444,
+      "modelId": 2889693437,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:defender-130-epa"
+      ]
+    },
+    {
       "identityId": "lr:defender:l663:octa",
       "year": 2025,
       "makeId": 444,
@@ -29138,6 +29187,16 @@
       ]
     },
     {
+      "identityId": "mercedes-benz:cla",
+      "year": 2027,
+      "makeId": 449,
+      "modelId": 3019201177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "coverage:mercedes-benz-us-2027-epa"
+      ]
+    },
+    {
       "identityId": "mercedes-benz:eqb",
       "year": 2022,
       "makeId": 449,
@@ -29435,6 +29494,16 @@
       "vehicleTypeId": 2,
       "evidenceIds": [
         "oem:mercedes-benz-eqs-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqs",
+      "year": 2027,
+      "makeId": 449,
+      "modelId": 1153503736,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "coverage:mercedes-benz-us-2027-epa"
       ]
     },
     {
@@ -43749,6 +43818,20 @@
       "url": "https://en.wikipedia.org/wiki/Tata_Punch",
       "retrievedAt": "2027-01-01",
       "note": "Wikipedia dates the first Punch.ev in India from January 2024 until its facelift of February 2026; 2025 falls in that run. The electric Punch; not the petrol or CNG Punch. Calendar catalog year 2025, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "coverage:defender-130-epa",
+      "sourceId": "fueleconomy-us",
+      "url": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+      "retrievedAt": "2027-01-01",
+      "note": "EPA lists Defender 130 configurations for US model years 2023 to 2027 (P300 MHEV and P400 MHEV from 2023, Outbound from 2024). Dates the name and body in the US; asserts no facelift or visual equivalence between the years."
+    },
+    {
+      "id": "coverage:mercedes-benz-us-2027-epa",
+      "sourceId": "fueleconomy-us",
+      "url": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+      "retrievedAt": "2027-01-01",
+      "note": "EPA lists the CLA 220, CLA250 Plus with EQ Tech and CLA350 4matic with EQ Tech, and the EQS 500 4matic and EQS 580 4matic sedans, for US model year 2027. Dates the line names only; asserts no generation, facelift or visual equivalence."
     }
   ],
   "homologation": [],
