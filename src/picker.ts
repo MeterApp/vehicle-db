@@ -1,3 +1,4 @@
+import { pickerNameKey as nameKey } from "./normalize";
 import { getCatalogStore } from "./store";
 
 /**
@@ -66,16 +67,7 @@ const EEA_SOURCES = ["eea-co2-monitoring", "rdw-nl-vehicle-register"];
 // No Japanese register is bundled. New Zealand's holds Asian-origin vehicles, Japanese-market imports among them.
 const JP_SOURCES = ["nzta-asia-pacific-mvr"];
 
-/** Case, accents, spaces and punctuation ignored; `+` and a decimal point carry meaning (03+, 1.5). */
-function nameKey(name: string): string {
-  const key = name
-    .normalize("NFKD")
-    .replace(/\p{M}+/gu, "")
-    .toLowerCase()
-    .replace(/(\d)\.(?=\d)/g, "$1\u0000")
-    .replace(/[^\p{L}\p{N}+\u0000]+/gu, "");
-  return key || name;
-}
+// `nameKey` is imported from `./normalize`.
 
 let _makeKeys: string[] | undefined;
 let _makeIdxByKey: Map<string, number[]> | undefined;

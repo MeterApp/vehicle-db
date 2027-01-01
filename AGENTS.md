@@ -92,6 +92,12 @@ FuelEconomy.gov, RDW, NZTA); `--max-age-days 7` skips the ones read this week, `
 `"compatible": true`. A
 register's misspelling goes into `data/evidence/register-name-exclusions.json` before its first release.
 
+## Authoring commands
+
+`pnpm run vehicle check --make <make> --model <model>` prints the years carried, the holes and near spellings.
+`pnpm run vehicle add ...` writes a reviewed run with its evidence ([CONTRIBUTING.md](CONTRIBUTING.md)).
+`pnpm run vehicle query "<SQL>"` queries the built catalog as SQLite; prefer it to a throwaway script.
+
 ## Shipping a batch
 
 1. Add the data with its evidence (per-make files under `data/evidence/reviewed/` and
@@ -126,7 +132,9 @@ register's misspelling goes into `data/evidence/register-name-exclusions.json` b
 5. **A version bump on `main` publishes.** `.github/workflows/publish.yml` publishes to npm whenever
    the `version` in `package.json` is not on npm yet, and skips otherwise. Bump it (minor for new
    data) only in a pull request that should ship; leave it alone in every other one.
-6. In the pull request that bumps the version, run `pnpm run changelog` and commit `CHANGELOG.md`.
+6. In the pull request that bumps the version, run `pnpm run readme:sync` and `pnpm run changelog` and commit
+   `README.md` and `CHANGELOG.md`. In every other pull request leave both alone: the `Release train` workflow
+   (started by hand) bumps the version and writes them once for everything merged since the last release.
 7. Open the pull request with the Why / Change / Checks / Measure template
    (`.github/pull_request_template.md`).
 

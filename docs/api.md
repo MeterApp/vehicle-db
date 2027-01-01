@@ -197,3 +197,18 @@ getAvailableYears({ modelId: 2469, sourceId: "nhtsa-vpic" });
 Import from `@meterapp/vehicle-db/search`. Returns deterministic make and grouped model candidates for free-form input. Options include `year`, `vehicleTypeId`, `sourceId`, `limit` (default 10, maximum 100), and `fuzzy` (default `true`).
 
 Every result has `popularity` (0–15, register volume; see [Driver search and autocomplete](search.md#driver-search-and-autocomplete)). Model results contain `years` and a year-specific `variants` array. Make results intentionally omit models, allowing applications to transition into the existing `getModels` flow after the driver chooses a make.
+
+### `getVehicleProfile(query): VehicleProfile | null`
+
+Everything the package knows about one catalog row, in one call: its selections, market answers, source labels, appearance packages and linked identities. `null` when the catalog has no such row.
+
+```typescript
+import { getVehicleProfile } from "@meterapp/vehicle-db/profile";
+
+const profile = getVehicleProfile({ makeId: 515, modelId: 2184, year: 2022, market: "US" });
+profile?.modelName; // "IS"
+profile?.markets; // [{ market: "US", answer: "listed", ... }]
+profile?.appearancePackages.map((p) => p.slug); // ["f-sport"]
+```
+
+`market` narrows the market answers, the packages and the identities to that market. Leave it out to get every market's answer; identities then carry their own `markets` scope, and packages with a market scope need `anyMarket: true`. `vehicleTypeId` picks one type when a model id is published under two.

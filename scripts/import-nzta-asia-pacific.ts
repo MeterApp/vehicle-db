@@ -134,7 +134,7 @@ async function fetchServiceUrl(): Promise<string> {
 
 async function fetchCountryRecords(
   queryUrl: string,
-  country: string,
+  country: string | undefined,
   startYear: number,
   endYear: number,
 ): Promise<NztaRecord[]> {
@@ -144,7 +144,7 @@ async function fetchCountryRecords(
   const where = [
     `VEHICLE_YEAR >= ${startYear}`,
     `VEHICLE_YEAR <= ${endYear}`,
-    `ORIGINAL_COUNTRY = '${country}'`,
+    ...(country ? [`ORIGINAL_COUNTRY = '${country}'`] : []),
     `VEHICLE_TYPE IN (${supportedTypes})`,
     "MAKE IS NOT NULL",
     "MODEL IS NOT NULL",
@@ -175,7 +175,7 @@ async function fetchCountryRecords(
     if (!response.exceededTransferLimit || page.length === 0) break;
   }
 
-  console.log(`${country}: ${records.length.toLocaleString()} distinct model-year entries`);
+  console.log(`${country ?? "ALL"}: ${records.length.toLocaleString()} distinct model-year entries`);
   return records;
 }
 
@@ -280,6 +280,7 @@ function parseArguments(): {
   endYear: number;
   prune: boolean;
   only: string[];
+  allOrigins: boolean;
 } {
   const args = process.argv.slice(2);
   let inputPath: string | undefined;
@@ -287,6 +288,7 @@ function parseArguments(): {
   let startYear = DEFAULT_START_YEAR;
   let endYear = new Date().getUTCFullYear() + 1;
   let prune = false;
+  let allOrigins = false;
   const only: string[] = [];
 
   for (let index = 0; index < args.length; index++) {
@@ -296,6 +298,7 @@ function parseArguments(): {
     else if (args[index] === "--end-year") endYear = Number(args[++index]);
     else if (args[index] === "--prune") prune = true;
     else if (args[index] === "--only") only.push(args[++index] ?? "");
+    else if (args[index] === "--all-origins") allOrigins = true;
     else throw new Error(`Unknown argument: ${args[index]}`);
   }
 
@@ -303,23 +306,27 @@ function parseArguments(): {
     throw new Error(`Invalid year range: ${startYear}–${endYear}`);
   }
   if (prune && only.length > 0) throw new Error("--only adds names; it cannot be combined with --prune");
-  return { inputPath, outPath, startYear, endYear, prune, only };
+  return { inputPath, outPath, startYear, endYear, prune, only, allOrigins };
 }
 
 async function main(): Promise<void> {
-  const { inputPath, outPath, startYear, endYear, prune, only } = parseArguments();
+  const { inputPath, outPath, startYear, endYear, prune, only, allOrigins } = parseArguments();
   let records: NztaRecord[];
 
   if (inputPath) {
     records = JSON.parse(fs.readFileSync(inputPath, "utf8")) as NztaRecord[];
   } else {
     const queryUrl = await fetchServiceUrl();
-    const groups = await Promise.all(
-      ASIAN_COUNTRIES.map((country) =>
-        fetchCountryRecords(queryUrl, country, startYear, endYear),
-      ),
-    );
-    records = groups.flat();
+    if (allOrigins) {
+      records = await fetchCountryRecords(queryUrl, undefined, startYear, endYear);
+    } else {
+      const groups = await Promise.all(
+        ASIAN_COUNTRIES.map((country) =>
+          fetchCountryRecords(queryUrl, country, startYear, endYear),
+        ),
+      );
+      records = groups.flat();
+    }
   }
 
   const previousDate = only.length > 0 ? readSnapshot(outPath)?.metadata.retrievedAt : undefined;

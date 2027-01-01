@@ -12,6 +12,9 @@ app that needs an offline make/model/year list. The image API consumes this cata
    node -e "console.log(require('./dist/search.js').searchVehicles('2024 rivian r1s'))"
    ```
 
+   Or, for the years carried, the holes and near spellings of one model:
+   `pnpm run vehicle check --make Chrysler --model "PT Cruiser Convertible"`.
+
    (Run `pnpm run build` first if `dist/` does not exist.) Spelling variants such
    as `f150` / `F-150` are already handled by search; do not add duplicates for
    punctuation or case.
@@ -39,7 +42,7 @@ For observations about what a register calls a model, see `data/evidence/vpic-mo
 Review exact vPIC make and model wording against `data/sources/nhtsa.json`. The build binds each designation to the model years and types carrying that source.
 For UK families, review the model code patterns in `scripts/uk-model-families.ts` against VEH0124. Count distinct model codes within one make, GenModel, year and vehicle type. A trim or paint variation alone is insufficient.
 The regular UK download writes the observations, or use `pnpm run refresh:uk-dft --families-only` to regenerate just that evidence from the published files.
-Run `pnpm run build:data` to regenerate `src/label-data.ts`. Keep consumer decisions out of this dataset.
+Run `pnpm run build:data` to regenerate the labels in `data/runtime/`. Keep consumer decisions out of this dataset.
 
 Search popularity comes from register volume. The UK DfT, RDW, EEA, SENATRAN and Malaysia JPJ importers write the vehicles they count per make, model and vehicle type to `data/evidence/register-volume/<source>.json` on every refresh (`--volume-only` rewrites that file without touching the snapshot), and `pnpm run build:data` turns them into the 0–15 `popularity` bucket in `data/compact.json` (`scripts/register-volume.ts`). Never hand-edit a count or a bucket; a source without counts (vPIC, FuelEconomy.gov, manufacturer catalogs) contributes none, and no count from a consumer's usage belongs here.
 
@@ -63,6 +66,14 @@ Broad historical Indian portfolios refresh with `pnpm run refresh:india-history`
    and the attribution line its license asks for; a test fails until it has one. Use only
    sources whose terms allow redistribution, or factual names from a manufacturer's public
    catalog.
+
+   For a manufacturer record, `pnpm run vehicle add` writes the run of years, its evidence and the substitutions it
+   must never resolve to into `data/evidence/reviewed/<make-slug>.json`:
+
+   ```bash
+   pnpm run vehicle add --make Chrysler --model "PT Cruiser Convertible" --years 2005-2008 --type 2 --market US \
+     --url https://www.fueleconomy.gov/... --note "EPA model year listing" --forbid "PT Cruiser"
+   ```
 
 4. **Rebuild and test.**
 
@@ -88,8 +99,10 @@ Broad historical Indian portfolios refresh with `pnpm run refresh:india-history`
    number of makes/models added, and the license. Bump `version` in
    `package.json` (minor for new data). Merging to `main` publishes the new
    version to npm automatically through trusted publishing.
-   In the same pull request run `pnpm run changelog`, which writes that
-   version's section of `CHANGELOG.md`. If the change answers a request on a
+   In the same pull request run `pnpm run readme:sync` and `pnpm run changelog`, which
+   write the README's figures and that version's section of `CHANGELOG.md`. A pull request
+   that leaves the version alone touches neither: the `Release train` workflow, started by
+   hand, opens one release pull request for everything merged since the last version. If the change answers a request on a
    consumer's board, end a commit message with `Request-Ref: <opaque id>`
    (see [AGENTS.md](AGENTS.md)); the publish workflow attaches a
    machine-readable `release.json` to the GitHub release.

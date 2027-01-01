@@ -1,0 +1,89 @@
+name: Weekly bulk source refresh
+
+# Refreshes current and next model years from bulk sources (NHTSA vPIC, FuelEconomy.gov,
+# Dutch RDW, NZTA), settles compatibility pins automatically, and opens a reviewable PR.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * 1"
+
+concurrency:
+  group: refresh-current
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+jobs:
+  refresh:
+    name: Refresh current model years
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 12.14.0
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile --prefer-offline
+
+      - name: Refresh bulk sources and settle IDs
+        id: refresh
+        run: |
+          pnpm run refresh:current --max-age-days 6
+          pnpm run build:data
+          pnpm run refresh:settle origin/main
+          pnpm run build:data
+          if [[ -z "$(git status --porcelain -- data/)" ]]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Verify refreshed catalog
+        if: steps.refresh.outputs.changed == 'true'
+        run: |
+          pnpm run check:sources
+          pnpm run check:compatibility origin/main
+          pnpm run years check origin/main
+          pnpm run replay
+          pnpm test
+          pnpm run typecheck
+          pnpm run build
+          node scripts/check-package-api.mjs
+
+      - name: Open refresh PR
+        if: steps.refresh.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          DATE="$(date -u +%Y-%m-%d)"
+          BRANCH="refresh/current-$DATE"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add data/
+          git commit -m "chore(data): refresh current model years ($DATE)"
+          git push --force origin "$BRANCH"
+          # A pull request opened with the workflow token starts no workflow, so the required checks are started here.
+          gh workflow run ci.yml --ref "$BRANCH"
+          TITLE="chore(data): refresh current model years ($DATE)"
+          BODY="Weekly \`refresh:current\` and \`refresh:settle origin/main\`. \`check:compatibility\` passed: no row removed, no published ID changed. Read the new names before merging: a published row stays."
+          if ! gh pr view "$BRANCH" --json number >/dev/null 2>&1; then
+            if ! gh pr create --head "$BRANCH" --base main --title "$TITLE" --body "$BODY"; then
+              echo "::error::The branch $BRANCH is pushed, but no pull request was opened. Allow it under Settings > Actions > General > Workflow permissions > 'Allow GitHub Actions to create and approve pull requests', or open it by hand: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$BRANCH?expand=1"
+              exit 1
+            fi
+          fi

@@ -1,0 +1,104 @@
+name: Release train
+
+# Cuts a clean batched release PR (bumping package.json, syncing README.md stats, and
+# updating CHANGELOG.md) so data PRs never collide on package.json / README.md / CHANGELOG.md.
+# Started by hand: merging its pull request publishes, and that stays a person's decision.
+on:
+  workflow_dispatch:
+    inputs:
+      bump:
+        description: "Semver bump type"
+        type: choice
+        default: minor
+        options:
+          - minor
+          - patch
+
+concurrency:
+  group: release-train
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+jobs:
+  prepare-release:
+    name: Prepare release PR
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 12.14.0
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile --prefer-offline
+
+      - name: Compute next version and regenerate release metadata
+        id: release
+        env:
+          BUMP: ${{ github.event.inputs.bump || 'minor' }}
+        run: |
+          CURRENT="$(node -p "require('./package.json').version")"
+          NEXT="$(node -e '
+            const [maj, min, pat] = process.argv[1].split(".").map(Number);
+            const bump = process.argv[2];
+            console.log(bump === "patch" ? `${maj}.${min}.${pat + 1}` : `${maj}.${min + 1}.0`);
+          ' "$CURRENT" "$BUMP")"
+          BRANCH="release/v$NEXT"
+          echo "current=$CURRENT" >> "$GITHUB_OUTPUT"
+          echo "next=$NEXT" >> "$GITHUB_OUTPUT"
+          echo "branch=$BRANCH" >> "$GITHUB_OUTPUT"
+
+          git checkout -B "$BRANCH"
+          node -e '
+            const fs = require("fs");
+            const pkg = JSON.parse(fs.readFileSync("package.json", "utf8"));
+            pkg.version = process.argv[1];
+            fs.writeFileSync("package.json", JSON.stringify(pkg, null, 2) + "\n");
+          ' "$NEXT"
+
+          pnpm run build:data
+          pnpm run readme:sync
+          pnpm run changelog
+          pnpm run check:compatibility "refs/tags/v$CURRENT"
+          pnpm run years check "refs/tags/v$CURRENT"
+          pnpm run replay
+          pnpm test
+          pnpm run typecheck
+          pnpm run build
+          node scripts/check-package-api.mjs
+
+      - name: Push release branch and open PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NEXT: ${{ steps.release.outputs.next }}
+          BRANCH: ${{ steps.release.outputs.branch }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add package.json README.md CHANGELOG.md
+          git commit -m "chore(release): prepare v$NEXT"
+          git push --force origin "$BRANCH"
+          # A pull request opened with the workflow token starts no workflow, so the required checks are started here.
+          gh workflow run ci.yml --ref "$BRANCH"
+          TITLE="chore(release): v$NEXT"
+          BODY="Release v$NEXT: version bump, README figures and changelog for everything merged since the last release. Merging publishes to npm (\`publish.yml\`)."
+          if ! gh pr view "$BRANCH" --json number >/dev/null 2>&1; then
+            if ! gh pr create --head "$BRANCH" --base main --title "$TITLE" --body "$BODY"; then
+              echo "::error::The branch $BRANCH is pushed, but no pull request was opened. Allow it under Settings > Actions > General > Workflow permissions > 'Allow GitHub Actions to create and approve pull requests', or open it by hand: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$BRANCH?expand=1"
+              exit 1
+            fi
+          fi

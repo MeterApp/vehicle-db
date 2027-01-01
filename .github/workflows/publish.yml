@@ -89,7 +89,9 @@ jobs:
 
       - name: Build runtime data
         if: steps.state.outputs.npm_exists == 'false'
-        run: pnpm run build:data
+        run: |
+          pnpm run build:data
+          pnpm run readme:sync --check
 
       - name: Run tests
         if: steps.state.outputs.npm_exists == 'false'

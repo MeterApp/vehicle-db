@@ -1,4 +1,5 @@
 import data from "./data";
+import { searchTextKey } from "./normalize";
 
 // Internal to searchVehicles: this module is not a package export.
 
@@ -217,21 +218,7 @@ export function buildSearchIndex(): SearchIndex {
 }
 
 export function normalizeSearchText(value: string): SearchText {
-  const spaced = value
-    .normalize("NFKD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLocaleLowerCase("en-US")
-    .replace(/&/g, " and ")
-    .replace(/[\u2019']/g, "")
-    .replace(/[^a-z0-9]+/g, " ")
-    .trim()
-    .replace(/\s+/g, " ");
-
-  return {
-    spaced,
-    compact: spaced.replace(/\s/g, ""),
-    tokens: spaced.length === 0 ? [] : spaced.split(" "),
-  };
+  return searchTextKey(value);
 }
 
 /**

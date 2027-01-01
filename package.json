@@ -53,6 +53,11 @@
       "types": "./dist/labels.d.ts",
       "require": "./dist/labels.js",
       "default": "./dist/labels.js"
+    },
+    "./profile": {
+      "types": "./dist/profile.d.ts",
+      "require": "./dist/profile.js",
+      "default": "./dist/profile.js"
     }
   },
   "typesVersions": {
@@ -77,6 +82,9 @@
       ],
       "labels": [
         "dist/labels.d.ts"
+      ],
+      "profile": [
+        "dist/profile.d.ts"
       ]
     }
   },
@@ -113,6 +121,9 @@
     "refresh:reviewed": "tsx scripts/import-reviewed-models.ts data/evidence/reviewed",
     "replay": "tsx scripts/replay-catalog.ts",
     "export:db": "tsx scripts/export-db.ts",
+    "build:sqlite": "tsx scripts/export-db.ts --out build",
+    "readme:sync": "tsx scripts/update-readme-stats.ts",
+    "vehicle": "tsx scripts/vehicle-cli.ts",
     "release:diff": "tsx scripts/release-diff.ts",
     "changelog": "tsx scripts/release-diff.ts --worktree --changelog",
     "refresh:manufacturer-catalogs": "tsx scripts/import-manufacturer-catalogs.ts",

@@ -22,6 +22,7 @@ import { Readable } from "stream";
 import { pipeline } from "stream/promises";
 import { parseCsvLine } from "./catalog-types";
 import { loadIdentityGraph } from "./identity-store";
+import { marketLineKey } from "../src/normalize";
 import { createMarketAnswerer, type MarketAnswer } from "../src/markets";
 import type { MarketData } from "../src/market-data";
 import type { IdentityGraph } from "../src/identity";
@@ -117,7 +118,7 @@ export interface Compact {
 
 /** Upper case, accents dropped, anything but letters and digits a single space. */
 export function lineKey(name: string): string {
-  return name.normalize("NFKD").replace(/[̀-ͯ]/g, "").toUpperCase().replace(/[^A-Z0-9]+/g, " ").trim();
+  return marketLineKey(name);
 }
 
 export function makeSlug(name: string): string {

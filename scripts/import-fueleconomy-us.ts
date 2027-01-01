@@ -44,6 +44,27 @@ export function bodyDerivativeRows(rows: Record<string, string>[], derivatives: 
   }
   return out;
 }
+/**
+ * Classifies an EPA configuration name to distinguish legitimate body/model names from
+ * wheel-size, tire-type, and charger-kW configuration suffixes (e.g. `iX4 50 xDrive 20 inch All-Season Tires`,
+ * `TZ 450e 11kW 20 inch Wheels`).
+ */
+export function classifyEpaModelName(modelName: string): {
+  isConfigNoise: boolean;
+  reasons: string[];
+} {
+  const reasons: string[] = [];
+  if (/\b\d{2}\s*(?:inch|in\b|")\s*(?:wheels?|tires?|all[- ]season|summer|winter)/i.test(modelName)) {
+    reasons.push("wheel-or-tire-config");
+  }
+  if (/\b\d+(?:\.\d+)?\s*kW\b/i.test(modelName)) {
+    reasons.push("charger-kw-config");
+  }
+  if (/\b(?:all[- ]season|summer|winter|performance|all[- ]terrain)\s+tires?\b/i.test(modelName)) {
+    reasons.push("tire-type-config");
+  }
+  return { isConfigNoise: reasons.length > 0, reasons };
+}
 export function parseCsv(text: string): Record<string, string>[] {
   const rows: string[][] = []; let row: string[] = [], field = "", quoted = false;
   for (let i = 0; i < text.length; i++) {
@@ -99,7 +120,7 @@ export function buildSourceCatalog(rows: Record<string, string>[], retrievedAt: 
     makes, modelNames, models, vehicleTypes: [{ vehicle_type_id: 10002, vehicle_type_name: "Other Vehicle" }, { vehicle_type_id: 2, vehicle_type_name: "Passenger Car" }, { vehicle_type_id: 3, vehicle_type_name: "Truck" }, { vehicle_type_id: 7, vehicle_type_name: "Multipurpose Passenger Vehicle (MPV)" }].filter(t => models.some(r => r[4] === t.vehicle_type_id)) };
 }
 async function main() {
-  const { values: args } = parseArgs({ options: { input: { type: "string" }, out: { type: "string", default: "data/sources/fueleconomy-us.json" }, "start-year": { type: "string", default: "2022" }, "end-year": { type: "string", default: String(new Date().getUTCFullYear() + 1) }, "retrieved-at": { type: "string" }, "evidence-out": { type: "string", default: "data/evidence/fueleconomy-us.json" }, prune: { type: "boolean", default: false }, "derivatives-only": { type: "boolean", default: false } } });
+  const { values: args } = parseArgs({ options: { input: { type: "string" }, out: { type: "string", default: "data/sources/fueleconomy-us.json" }, "start-year": { type: "string", default: "2022" }, "end-year": { type: "string", default: String(new Date().getUTCFullYear() + 1) }, "retrieved-at": { type: "string" }, "evidence-out": { type: "string", default: "data/evidence/fueleconomy-us.json" }, prune: { type: "boolean", default: false }, "derivatives-only": { type: "boolean", default: false }, "exclude-config-noise": { type: "boolean", default: false } } });
   const start = Number(args["start-year"]), end = Number(args["end-year"]);
   if (!Number.isInteger(start) || !Number.isInteger(end) || start < 1984 || end > 2200 || start > end) throw new Error("Invalid year range");
   let csv: string;
@@ -117,7 +138,9 @@ async function main() {
     fs.mkdirSync(".cache/fueleconomy", { recursive: true }); fs.writeFileSync(".cache/fueleconomy/vehicles.csv", csv);
   }
   const allRows = parseCsv(csv);
-  const rows = allRows.filter(r => Number(r.year) >= start && Number(r.year) <= end);
+  const rows = allRows.filter(
+    r => Number(r.year) >= start && Number(r.year) <= end && (!args["exclude-config-noise"] || !classifyEpaModelName(r.model).isConfigNoise),
+  );
   if (!rows.length) throw new Error("EPA returned no rows in requested range");
   const observations: DerivativeObservation[] = [];
   const derivativeRows = bodyDerivativeRows(allRows, [...loadBodyDerivatives(), ...loadBodyFamilies()], observations);
