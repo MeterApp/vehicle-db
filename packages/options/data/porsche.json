@@ -1,0 +1,203 @@
+{
+  "make": "Porsche",
+  "evidence": {
+    "cayenne-2026-tech-specs": {
+      "url": "https://newsroom.porsche.com/dam/jcr:6394d492-ae2d-42b8-be4e-2b53efef8ce8/260106_Cayenne_TechSpecs.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Porsche's MY2026 US Cayenne technical data lists each model's standard wheel, rim widths, tires and caliper colour."
+    },
+    "macan-gts-2020": {
+      "url": "https://newsroom.porsche.com/en_US/products/2020-porsche-macan-gts-19591.html",
+      "retrievedAt": "2026-12-31",
+      "note": "Porsche on the 2020 Macan GTS: standard 20-inch RS Spyder Design wheels in Satin Black and red brake calipers."
+    },
+    "macan-turbo-2020-kit": {
+      "url": "https://newsroom.porsche.com/dam/jcr:2f9c9727-8126-4393-b0a0-d925cb77a7ad/PCNA_Press_Kit_2019_Macan_Turbo.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Porsche's US press kit for the 2020 Macan Turbo: standard 20-inch Macan Turbo wheels, 9 and 10-inch rims with 265/45 and 295/40 tires, up to 21-inch optional."
+    },
+    "macan-turbo-2020-release": {
+      "url": "https://newsroom.porsche.com/en_US/products/porsche-macan-turbo-returns-for-2020-model-year-18677.html",
+      "retrievedAt": "2026-12-31",
+      "note": "Porsche on the 2020 Macan Turbo: standard Porsche Surface Coated Brakes with white calipers."
+    }
+  },
+  "designs": {
+    "wheel:cayenne-design-20": { "name": "20-inch Cayenne Design" },
+    "wheel:aerodesign-20": { "name": "20-inch AeroDesign" },
+    "wheel:cayenne-s-20": { "name": "20-inch Cayenne S" },
+    "wheel:cayenne-turbo-21": { "name": "21-inch Cayenne Turbo" },
+    "wheel:gt-design-22": { "name": "22-inch GT Design" },
+    "wheel:rs-spyder-design-20": { "name": "20-inch RS Spyder Design" },
+    "wheel:macan-turbo-20": { "name": "20-inch Macan Turbo" }
+  },
+  "vehicles": [
+    {
+      "id": "porsche:cayenne:2026:us",
+      "models": ["CAYENNE"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:cayenne-design-20", "diameter": 20, "width": 9, "rearWidth": 10.5, "tires": { "front": "255/55R20", "rear": "295/45R20" }, "availability": "standard", "trims": ["Cayenne", "Cayenne Coupe"], "evidence": ["cayenne-2026-tech-specs"] },
+        { "design": "wheel:aerodesign-20", "diameter": 20, "width": 9, "rearWidth": 10.5, "tires": { "front": "255/55R20", "rear": "295/45R20" }, "availability": "standard", "trims": ["E-Hybrid", "E-Hybrid Coupe"], "evidence": ["cayenne-2026-tech-specs"] },
+        { "design": "wheel:cayenne-s-20", "diameter": 20, "width": 9, "rearWidth": 10.5, "tires": { "front": "255/55R20", "rear": "295/45R20" }, "availability": "standard", "trims": ["S", "S E-Hybrid", "S Coupe", "S E-Hybrid Coupe"], "evidence": ["cayenne-2026-tech-specs"] },
+        { "diameter": 21, "width": 9.5, "rearWidth": 11, "tires": { "front": "285/45R21", "rear": "315/40R21" }, "availability": "standard", "trims": ["GTS", "GTS Coupe"], "evidence": ["cayenne-2026-tech-specs"] },
+        { "design": "wheel:cayenne-turbo-21", "diameter": 21, "width": 9.5, "rearWidth": 11, "tires": { "front": "285/45R21", "rear": "315/40R21" }, "availability": "standard", "trims": ["Turbo E-Hybrid", "Turbo E-Hybrid Coupe"], "evidence": ["cayenne-2026-tech-specs"] },
+        { "design": "wheel:gt-design-22", "finish": "satin neodyme", "diameter": 22, "width": 10.5, "rearWidth": 11.5, "tires": { "front": "285/40R22", "rear": "315/35R22" }, "availability": "standard", "trims": ["Turbo GT"], "evidence": ["cayenne-2026-tech-specs"] }
+      ],
+      "calipers": [
+        { "color": "black", "availability": "standard", "trims": ["Cayenne", "E-Hybrid"], "evidence": ["cayenne-2026-tech-specs"] },
+        { "color": "red", "availability": "standard", "trims": ["S", "S E-Hybrid", "GTS", "Turbo E-Hybrid"], "evidence": ["cayenne-2026-tech-specs"] },
+        { "color": "yellow", "availability": "standard", "trims": ["Turbo GT"], "evidence": ["cayenne-2026-tech-specs"] }
+      ]
+    },
+    {
+      "id": "porsche:cayenne-coupe:2026:us",
+      "models": ["Cayenne Coupe"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:cayenne-design-20", "diameter": 20, "width": 9, "rearWidth": 10.5, "tires": { "front": "255/55R20", "rear": "295/45R20" }, "availability": "standard", "evidence": ["cayenne-2026-tech-specs"] }
+      ],
+      "calipers": [
+        { "color": "black", "availability": "standard", "evidence": ["cayenne-2026-tech-specs"] }
+      ]
+    },
+    {
+      "id": "porsche:cayenne-e-hybrid:2026:us",
+      "models": ["CAYENNE E-HYBRID"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:aerodesign-20", "diameter": 20, "width": 9, "rearWidth": 10.5, "tires": { "front": "255/55R20", "rear": "295/45R20" }, "availability": "standard", "evidence": ["cayenne-2026-tech-specs"] }
+      ],
+      "calipers": [
+        { "color": "black", "availability": "standard", "evidence": ["cayenne-2026-tech-specs"] }
+      ]
+    },
+    {
+      "id": "porsche:cayenne-s:2026:us",
+      "models": ["Cayenne S"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:cayenne-s-20", "diameter": 20, "width": 9, "rearWidth": 10.5, "tires": { "front": "255/55R20", "rear": "295/45R20" }, "availability": "standard", "evidence": ["cayenne-2026-tech-specs"] }
+      ],
+      "calipers": [
+        { "color": "red", "availability": "standard", "evidence": ["cayenne-2026-tech-specs"] }
+      ]
+    },
+    {
+      "id": "porsche:cayenne-s-coupe:2026:us",
+      "models": ["Cayenne S Coupe"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:cayenne-s-20", "finish": "vesuvius grey", "diameter": 20, "width": 9, "rearWidth": 10.5, "tires": { "front": "255/55R20", "rear": "295/45R20" }, "availability": "standard", "evidence": ["cayenne-2026-tech-specs"] }
+      ],
+      "calipers": [
+        { "color": "red", "availability": "standard", "evidence": ["cayenne-2026-tech-specs"] }
+      ]
+    },
+    {
+      "id": "porsche:cayenne-s-e-hybrid:2026:us",
+      "models": ["CAYENNE S E-HYBRID"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:cayenne-s-20", "diameter": 20, "width": 9, "rearWidth": 10.5, "tires": { "front": "255/55R20", "rear": "295/45R20" }, "availability": "standard", "evidence": ["cayenne-2026-tech-specs"] }
+      ],
+      "calipers": [
+        { "color": "red", "availability": "standard", "evidence": ["cayenne-2026-tech-specs"] }
+      ]
+    },
+    {
+      "id": "porsche:cayenne-gts:2026:us",
+      "models": ["Cayenne GTS", "Cayenne GTS Coupe"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "diameter": 21, "width": 9.5, "rearWidth": 11, "tires": { "front": "285/45R21", "rear": "315/40R21" }, "availability": "standard", "evidence": ["cayenne-2026-tech-specs"] }
+      ],
+      "calipers": [
+        { "color": "red", "availability": "standard", "evidence": ["cayenne-2026-tech-specs"] }
+      ]
+    },
+    {
+      "id": "porsche:cayenne-turbo-e-hybrid:2026:us",
+      "models": ["CAYENNE TURBO E-HYBRID"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:cayenne-turbo-21", "diameter": 21, "width": 9.5, "rearWidth": 11, "tires": { "front": "285/45R21", "rear": "315/40R21" }, "availability": "standard", "evidence": ["cayenne-2026-tech-specs"] }
+      ],
+      "calipers": [
+        { "color": "red", "availability": "standard", "evidence": ["cayenne-2026-tech-specs"] }
+      ]
+    },
+    {
+      "id": "porsche:cayenne-turbo-gt:2026:us",
+      "models": ["Cayenne Turbo GT"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:gt-design-22", "finish": "satin neodyme", "diameter": 22, "width": 10.5, "rearWidth": 11.5, "tires": { "front": "285/40R22", "rear": "315/35R22" }, "availability": "standard", "evidence": ["cayenne-2026-tech-specs"] }
+      ],
+      "calipers": [
+        { "color": "yellow", "availability": "standard", "evidence": ["cayenne-2026-tech-specs"] }
+      ]
+    },
+    {
+      "id": "porsche:macan:2020:us",
+      "models": ["MACAN"],
+      "years": [2020, 2020],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:rs-spyder-design-20", "finish": "satin black", "diameter": 20, "availability": "standard", "trims": ["GTS"], "evidence": ["macan-gts-2020"] },
+        { "design": "wheel:macan-turbo-20", "diameter": 20, "width": 9, "rearWidth": 10, "tires": { "front": "265/45R20", "rear": "295/40R20" }, "availability": "standard", "trims": ["Turbo"], "evidence": ["macan-turbo-2020-kit"] },
+        { "diameter": 21, "availability": "optional", "trims": ["Turbo"], "evidence": ["macan-turbo-2020-kit"] }
+      ],
+      "calipers": [
+        { "color": "red", "availability": "standard", "trims": ["GTS"], "evidence": ["macan-gts-2020"] },
+        { "color": "white", "availability": "standard", "trims": ["Turbo"], "evidence": ["macan-turbo-2020-release"] }
+      ]
+    },
+    {
+      "id": "porsche:macan-gts:2020:us",
+      "models": ["MACAN GTS"],
+      "years": [2020, 2020],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:rs-spyder-design-20", "finish": "satin black", "diameter": 20, "availability": "standard", "evidence": ["macan-gts-2020"] }
+      ],
+      "calipers": [
+        { "color": "red", "availability": "standard", "evidence": ["macan-gts-2020"] }
+      ]
+    },
+    {
+      "id": "porsche:macan-turbo:2020:us",
+      "models": ["MACAN TURBO"],
+      "years": [2020, 2020],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:macan-turbo-20", "diameter": 20, "width": 9, "rearWidth": 10, "tires": { "front": "265/45R20", "rear": "295/40R20" }, "availability": "standard", "evidence": ["macan-turbo-2020-kit"] },
+        { "diameter": 21, "availability": "optional", "evidence": ["macan-turbo-2020-kit"] }
+      ],
+      "calipers": [
+        { "color": "white", "availability": "standard", "evidence": ["macan-turbo-2020-release"] }
+      ]
+    }
+  ]
+}

@@ -1378,6 +1378,13 @@
         "2026:4783111891:TIGGO 4:2",
         "2026:4783111891:TIGGO7 PHEV:2"
       ]
+    },
+    {
+      "release": "2.4.0",
+      "reason": "NHTSA vPIC listed an Acura TLX for model year 2026 when its snapshots were taken, and was the row's only source; every release from 2.4.0 or earlier to 2.190.0 carried it. vPIC no longer lists it (read 2026-12-24: the 2026 Acura models are ZDX, RDX, MDX, Integra and ADX; 2025 still lists TLX), and FuelEconomy.gov's 2026-12-08 file has no 2026 TLX among its 2026 Acura records while it has the 2025 ones. The TLX ends with model year 2025.",
+      "selections": [
+        "2026:475:TLX:2"
+      ]
     }
   ]
 }

@@ -1,4 +1,5 @@
 import data from "./data";
+import { reviewedMarketRows, type ReviewedMarkets } from "./reviewed-markets";
 import graph from "./identity-data";
 import marketData, { type MarketData } from "./market-data";
 import type { IdentityGraph, VehicleIdentity } from "./identity";
@@ -79,7 +80,7 @@ interface Catalog {
   modelNames: string[];
   models: readonly (readonly number[])[];
   sources: MarketSource[];
-  reviewedMarkets?: { sets: readonly (readonly string[])[]; rows: readonly number[] };
+  reviewedMarkets?: ReviewedMarkets;
 }
 
 /** A register's year is a year of manufacture or first registration, a model year runs ahead of it. */
@@ -102,7 +103,7 @@ export function createMarketAnswerer(catalog: Catalog, markets: MarketData, iden
   // Reviewed rows: the market each was evidenced for.
   const reviewedRow = new Map<readonly number[], readonly string[]>();
   const mask = catalog.reviewedMarkets;
-  if (mask) for (let i = 0; i + 1 < mask.rows.length; i += 2) reviewedRow.set(catalog.models[mask.rows[i]], mask.sets[mask.rows[i + 1]] ?? []);
+  if (mask) for (const [row, listed] of reviewedMarketRows(mask)) reviewedRow.set(catalog.models[row], listed);
   // Market-scoped identities: a row linked to an identity whose chain names markets is listed there.
   const nodes = new Map(identities.identities.map((n) => [n.id, n]));
   const scopedRow = new Map<string, { markets: string[]; identityId: string }[]>();

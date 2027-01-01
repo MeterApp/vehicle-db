@@ -1,4 +1,5 @@
 import data from "./data";
+import { reviewedMarketRows, type ReviewedMarkets } from "./reviewed-markets";
 import graph from "./identity-data";
 import { normalizeIdentityText as norm, scopeMatches, type IdentityGraph, type IdentityKind, type ScopeContext, type VehicleIdentity, type VisualCompatibility } from "./identity";
 export type { IdentityGraph, VehicleIdentity } from "./identity";
@@ -33,8 +34,8 @@ interface Catalog {
   modelNames: string[];
   models: readonly (readonly number[])[];
   sources: { source_id: string }[];
-  /** Markets the reviewed manufacturer rows were evidenced for: `rows` holds (index into `models`, index into `sets`) pairs. */
-  reviewedMarkets?: { sets: readonly (readonly string[])[]; rows: readonly number[] };
+  /** Markets the reviewed manufacturer rows were evidenced for. */
+  reviewedMarkets?: ReviewedMarkets;
 }
 const rank = { catalog: 0, line: 1, generation: 2, derivative: 3, specification: 4, visual: 5 };
 /** Create an isolated resolver for a validated graph and catalog, including test fixtures. */
@@ -61,7 +62,7 @@ export function createVehicleResolver(catalog: Catalog, identities: IdentityGrap
   // A flat row is verified for a market by its reviewed evidence or by a scoped identity linked to it.
   const reviewed = new Map<readonly number[], readonly string[]>();
   const mask = catalog.reviewedMarkets;
-  if (mask) for (let i = 0; i + 1 < mask.rows.length; i += 2) reviewed.set(catalog.models[mask.rows[i]], mask.sets[mask.rows[i + 1]] ?? []);
+  if (mask) for (const [row, listed] of reviewedMarketRows(mask)) reviewed.set(catalog.models[row], listed);
   const rowKey = (year: number, makeId: number, modelId: number, vehicleTypeId: number) => `${year}:${makeId}:${modelId}:${vehicleTypeId}`;
   let linkIndex: Map<string, VehicleIdentity[]> | undefined;
   const linkedTo = (r: readonly number[]): VehicleIdentity[] => {

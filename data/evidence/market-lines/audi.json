@@ -37,7 +37,10 @@
         "A3SLINE S ED",
         "A3SLINE SP ED TDI168 QUAT"
       ],
-      "note": "Platform codes the Dutch register files: 8L, 8P."
+      "note": "Platform codes the Dutch register files: 8L, 8P. The A3L is the long-wheelbase car sold only in China, a line of its own.",
+      "exclude": [
+        "^A3L( |$)"
+      ]
     },
     {
       "line": "A4",
@@ -48,13 +51,20 @@
         "8E",
         "8H"
       ],
-      "note": "Platform codes the Dutch register files: 8E, 8H."
+      "note": "Platform codes the Dutch register files: 8E, 8H. The A4L is the long-wheelbase car sold only in China, a line of its own.",
+      "exclude": [
+        "^A4L( |$)"
+      ]
     },
     {
       "line": "A5",
       "patterns": [
         "^([0-9][A-Z] )?(AUDI )?A ?5L?( |$)"
-      ]
+      ],
+      "exclude": [
+        "^A5L( |$)"
+      ],
+      "note": "The A5L is the long-wheelbase car sold only in China, a line of its own."
     },
     {
       "line": "A6",
@@ -65,13 +75,20 @@
         "4B",
         "4F"
       ],
-      "note": "Platform codes the Dutch register files: 4B, 4F."
+      "note": "Platform codes the Dutch register files: 4B, 4F. The A6L is the long-wheelbase car sold only in China, a line of its own.",
+      "exclude": [
+        "^A6L( |$)"
+      ]
     },
     {
       "line": "A7",
       "patterns": [
         "^([0-9][A-Z] )?(AUDI )?A ?7L?( |$)"
-      ]
+      ],
+      "exclude": [
+        "^A7L( |$)"
+      ],
+      "note": "The A7L is the long-wheelbase car sold only in China, a line of its own."
     },
     {
       "line": "A8",
@@ -183,13 +200,21 @@
       "line": "Q5",
       "patterns": [
         "^([0-9][A-Z] )?(AUDI )?Q ?5( |$)"
-      ]
+      ],
+      "exclude": [
+        "^Q5 E TRON$"
+      ],
+      "note": "The Q5 e-tron is SAIC Audi's electric SUV for China, no Q5: a line of its own."
     },
     {
       "line": "Q6",
       "patterns": [
         "^([0-9][A-Z] )?(AUDI )?Q ?6( |$)"
-      ]
+      ],
+      "exclude": [
+        "^Q6 ROADJET$"
+      ],
+      "note": "The Q6 Roadjet is SAIC Audi's combustion SUV for China: a line of its own."
     },
     {
       "line": "Q7",
@@ -282,9 +307,16 @@
   ],
   "own": {
     "patterns": [
-      "^(100|200|50|60|70|80|90|V8|C|COUPE|CABRIOLET|QUATTRO|AVANT|SUPER 90|Q9|SQ9)( |$)"
+      "^(100|200|50|60|70|80|90|V8|C|COUPE|CABRIOLET|QUATTRO|AVANT|SUPER 90|Q9|SQ9)( |$)",
+      "^(A[34567]L|Q[256]L)( |$)"
     ],
-    "note": "Older models the UK files under their own names (80, 100, 200, V8, Coupe, Cabriolet, quattro). Also the 2027 Q9 and SQ9 (after the register's last year)."
+    "note": "Older models the UK files under their own names (80, 100, 200, V8, Coupe, Cabriolet, quattro). Also the 2027 Q9 and SQ9 (after the register's last year). And the cars built and sold only in China: the long-wheelbase A3L to A7L, Q2L, Q5L and Q6L, the Q5 e-tron, the Q6 Roadjet, and the E5 Sportback and E7X of the AUDI sister brand (Audi's annual reports 2016-2025).",
+    "names": [
+      "Q5 E TRON",
+      "Q6 ROADJET",
+      "E5 SPORTBACK",
+      "E7X"
+    ]
   },
   "unknown": {
     "names": [

@@ -1,6 +1,7 @@
 import { expect, test } from "vitest";
 import { getAvailableYears, getMakes, getModels } from "./index";
 import { searchVehicles } from "./search";
+import { isOfferedIn } from "./markets";
 
 const catalogSource = "manufacturer-reviewed-catalog";
 const modelYearSource = "manufacturer-reviewed";
@@ -31,6 +32,15 @@ test("regional additions preserve published makes and use only evidenced years a
     const evidencedYears = makeName === "BAJAJ" && modelName === "RE" ? [2025, 2026] : [2026];
     expect(getAvailableYears({ makeId, modelId: rows[0].modelId, sourceId })).toEqual(evidencedYears);
   }
+});
+
+test("the Indian 2025 Bajaj RE keeps its model ID, distinct from the Nepal RE 4S", () => {
+  const models = getModels({ makeId: 2485975730, year: 2025, sourceId: catalogSource });
+  expect(models.filter(row => row.modelName === "RE")).toEqual([
+    expect.objectContaining({ modelId: 3410518338, vehicleTypeId: 10001 }),
+  ]);
+  expect(models.find(row => row.modelName === "RE 4S")?.modelId).toBe(2848470079);
+  expect(isOfferedIn({ makeId: 2485975730, modelId: 3410518338, year: 2025, market: "IN" })).toBe("listed");
 });
 
 test("Wuling queries find the Malaysian brand while keeping Indonesia and Malaysia separate", () => {
