@@ -6,7 +6,7 @@
     "url": "https://www.kia.com/saudiarabia/en.html",
     "license": "Source attribution (factual product names only)",
     "region": "Saudi Arabia, United States, China and India, Mexico, Canada, Argentina, Brazil (Honda), China (Great Wall, Hongqi)",
-    "retrievedAt": "2026-12-30",
+    "retrievedAt": "2027-01-01",
     "description": "Individually reviewed marketed models and body derivatives with explicit model-year evidence. Evidence URLs and market scopes are retained in data/evidence/manufacturer-reviewed.json. Published Changan/Wuling/Bajaj regional entries are retained for source-filter compatibility; their original evidence is now in data/evidence/manufacturer-catalogs/legacy-regional.json and maintained by refresh:manufacturer-catalogs.",
     "yearBasis": "model-year"
   },
@@ -144632,6 +144632,17 @@
       "yearBasis": "model-year",
       "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10138689-9999.pdf",
       "note": "Chevrolet's service guide filed with NHTSA covers the 2014-2015 Camaro Z/28 and introduces it as its own car. The Z/28 coupe, not the base Camaro, the SS or the ZL1. Model year 2015, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "year": 2027,
+      "makeId": 478,
+      "make": "NISSAN",
+      "model": "KICKS",
+      "vehicleTypeId": 7,
+      "market": "US",
+      "yearBasis": "model-year",
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/50766",
+      "note": "FuelEconomy.gov record 50766 lists the model year 2027 Nissan 'Kicks FWD' (2.0 L, front-wheel drive) under base model 'Kicks'; the 2025 and 2026 records name the same front-wheel-drive car plainly 'Kicks'. Nissan USA's 2027 Kicks press kit (https://usa.nissannews.com/en-US/releases/2027-nissan-kicks-press-kit) names the '2027 Nissan Kicks' in S, SV and SR grades with front-wheel drive or Intelligent All-Wheel Drive. The plain nameplate, not the Kicks AWD row or the Kicks Play. Model year 2027, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
     }
   ],
   "catalogYearMetadata": {
