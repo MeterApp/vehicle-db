@@ -115,6 +115,7 @@ In the graph a package is a `specification` identity whose `specification.trim` 
 | Lexus IS F SPORT | IS, IS 350, IS 350 AWD, IS350; IS 300, IS 300 AWD, IS300 (2024) | 2021–2024 (model year) | US | grille, front and rear bumper, side skirts, spoiler, wheels, badges, exhaust | Lexus USA newsroom, 2021–2024 releases |
 | Lexus LX 600 F SPORT | LX, LX 600 | 2022 (model year) | US | grille, wheels | Lexus 2022 LX 600 press release |
 | Lexus LX 600 F SPORT | LX, LX 600 | 2026 (catalog year) | VN | grille, wheels | Lexus Vietnam LX 600 F SPORT page |
+| Ford F-150 XLT | F-150 SuperCrew | 2026 (model year) | US | grille, front bumper, wheels, mirrors, lamps, trim colour | Ford's US 2026 F-150 order guide, XLT and Lariat pages |
 
 ## Factory wheels and calipers
 
