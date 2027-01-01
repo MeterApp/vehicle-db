@@ -77179,5 +77179,3923 @@
       "XC40 Recharge",
       "XC40"
     ]
+  },
+  {
+    "query": "2018 LEXUS UX",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "NX",
+      "RX"
+    ]
+  },
+  {
+    "query": "1985 EXCALIBUR AUTOMOBILE CORPORATION Phaeton",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Roadster",
+      "Sedan",
+      "Limousine"
+    ]
+  },
+  {
+    "query": "1986 EXCALIBUR AUTOMOBILE CORPORATION Phaeton",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Roadster",
+      "Sedan",
+      "Limousine"
+    ]
+  },
+  {
+    "query": "1987 EXCALIBUR AUTOMOBILE CORPORATION Phaeton",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Roadster",
+      "Sedan",
+      "Limousine"
+    ]
+  },
+  {
+    "query": "1988 EXCALIBUR AUTOMOBILE CORPORATION Phaeton",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Roadster",
+      "Sedan",
+      "Limousine"
+    ]
+  },
+  {
+    "query": "1989 EXCALIBUR AUTOMOBILE CORPORATION Phaeton",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Roadster",
+      "Sedan",
+      "Limousine"
+    ]
+  },
+  {
+    "query": "2000 CHEVROLET Grand Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Tracker",
+      "Grand Vitara XL7"
+    ]
+  },
+  {
+    "query": "2001 CHEVROLET Grand Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Tracker",
+      "Grand Vitara XL7"
+    ]
+  },
+  {
+    "query": "2002 CHEVROLET Grand Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Tracker",
+      "Grand Vitara XL7"
+    ]
+  },
+  {
+    "query": "2003 CHEVROLET Grand Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Tracker",
+      "Grand Vitara XL7"
+    ]
+  },
+  {
+    "query": "2004 CHEVROLET Grand Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Tracker",
+      "Grand Vitara XL7"
+    ]
+  },
+  {
+    "query": "2005 CHEVROLET Grand Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Tracker",
+      "Grand Vitara XL7"
+    ]
+  },
+  {
+    "query": "2006 CHEVROLET Grand Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Tracker",
+      "Grand Vitara XL7"
+    ]
+  },
+  {
+    "query": "2007 CHEVROLET Grand Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Tracker",
+      "Grand Vitara XL7"
+    ]
+  },
+  {
+    "query": "2008 CHEVROLET Grand Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Tracker",
+      "Grand Vitara XL7"
+    ]
+  },
+  {
+    "query": "2009 CHEVROLET Grand Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Tracker",
+      "Grand Vitara XL7"
+    ]
+  },
+  {
+    "query": "2010 CHEVROLET Grand Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Tracker",
+      "Grand Vitara XL7"
+    ]
+  },
+  {
+    "query": "2011 CHEVROLET Grand Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Tracker",
+      "Grand Vitara XL7"
+    ]
+  },
+  {
+    "query": "2012 CHEVROLET Grand Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Tracker",
+      "Grand Vitara XL7"
+    ]
+  },
+  {
+    "query": "2013 CHEVROLET Grand Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Tracker",
+      "Grand Vitara XL7"
+    ]
+  },
+  {
+    "query": "2004 CHEVROLET Grand Vitara XL7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "2005 CHEVROLET Grand Vitara XL7",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Vitara",
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "1993 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "1994 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "1995 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "1996 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "1997 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "1998 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "1999 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "2000 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "2002 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "2003 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "2004 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "2005 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "2006 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "2007 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "2008 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "2009 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "2010 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "2011 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "2012 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "2013 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "2014 CHEVROLET Vitara",
+    "cohort": "synthetic",
+    "options": {
+      "market": "CO",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Grand Vitara",
+      "Tracker"
+    ]
+  },
+  {
+    "query": "2020 VOLVO XC40 Recharge",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "XC40",
+      "C40 Recharge",
+      "XC40 T5 TWIN ENGINE"
+    ]
+  },
+  {
+    "query": "2003 VOLVO S60 R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S60",
+      "V70 R",
+      "S60 T5"
+    ]
+  },
+  {
+    "query": "2004 VOLVO S60 R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S60",
+      "V70 R",
+      "S60 T5"
+    ]
+  },
+  {
+    "query": "2005 VOLVO S60 R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S60",
+      "V70 R",
+      "S60 T5"
+    ]
+  },
+  {
+    "query": "2006 VOLVO S60 R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S60",
+      "V70 R",
+      "S60 T5"
+    ]
+  },
+  {
+    "query": "2007 VOLVO S60 R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "S60",
+      "V70 R",
+      "S60 T5"
+    ]
+  },
+  {
+    "query": "2007 VOLVO V70 R",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "V70",
+      "S60 R",
+      "V70 2.5T"
+    ]
+  },
+  {
+    "query": "2004 FERRARI 612 Scaglietti",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "456M",
+      "456",
+      "575M Maranello"
+    ]
+  },
+  {
+    "query": "1993 FERRARI 456 GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "456M",
+      "550 Maranello"
+    ]
+  },
+  {
+    "query": "1998 FERRARI 456 GT",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "456M",
+      "550 Maranello"
+    ]
+  },
+  {
+    "query": "1982 MITSUBISHI PAJERO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pajero Sport",
+      "PAJERO PININ",
+      "Montero Sport"
+    ]
+  },
+  {
+    "query": "1983 MITSUBISHI PAJERO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pajero Sport",
+      "PAJERO PININ",
+      "Montero Sport"
+    ]
+  },
+  {
+    "query": "1984 MITSUBISHI PAJERO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pajero Sport",
+      "PAJERO PININ",
+      "Montero Sport"
+    ]
+  },
+  {
+    "query": "1985 MITSUBISHI PAJERO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pajero Sport",
+      "PAJERO PININ",
+      "Montero Sport"
+    ]
+  },
+  {
+    "query": "1986 MITSUBISHI PAJERO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pajero Sport",
+      "PAJERO PININ",
+      "Montero Sport"
+    ]
+  },
+  {
+    "query": "1987 MITSUBISHI PAJERO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pajero Sport",
+      "PAJERO PININ",
+      "Montero Sport"
+    ]
+  },
+  {
+    "query": "1988 MITSUBISHI PAJERO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pajero Sport",
+      "PAJERO PININ",
+      "Montero Sport"
+    ]
+  },
+  {
+    "query": "1989 MITSUBISHI PAJERO",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Pajero Sport",
+      "PAJERO PININ",
+      "Montero Sport"
+    ]
+  },
+  {
+    "query": "1982 MITSUBISHI Pajero 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero 5-Door",
+      "Pajero Sport"
+    ]
+  },
+  {
+    "query": "1983 MITSUBISHI Pajero 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero 5-Door",
+      "Pajero Sport"
+    ]
+  },
+  {
+    "query": "1984 MITSUBISHI Pajero 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero 5-Door",
+      "Pajero Sport"
+    ]
+  },
+  {
+    "query": "1985 MITSUBISHI Pajero 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero 5-Door",
+      "Pajero Sport"
+    ]
+  },
+  {
+    "query": "1986 MITSUBISHI Pajero 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero 5-Door",
+      "Pajero Sport"
+    ]
+  },
+  {
+    "query": "1987 MITSUBISHI Pajero 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero 5-Door",
+      "Pajero Sport"
+    ]
+  },
+  {
+    "query": "1988 MITSUBISHI Pajero 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero 5-Door",
+      "Pajero Sport"
+    ]
+  },
+  {
+    "query": "1989 MITSUBISHI Pajero 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero 5-Door",
+      "Pajero Sport"
+    ]
+  },
+  {
+    "query": "1990 MITSUBISHI Pajero 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero 5-Door",
+      "Pajero Sport"
+    ]
+  },
+  {
+    "query": "1991 MITSUBISHI Pajero 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero 5-Door",
+      "Pajero Sport"
+    ]
+  },
+  {
+    "query": "1983 MITSUBISHI Pajero 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero 3-Door",
+      "Pajero Sport"
+    ]
+  },
+  {
+    "query": "1984 MITSUBISHI Pajero 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero 3-Door",
+      "Pajero Sport"
+    ]
+  },
+  {
+    "query": "1985 MITSUBISHI Pajero 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero 3-Door",
+      "Pajero Sport"
+    ]
+  },
+  {
+    "query": "1986 MITSUBISHI Pajero 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero 3-Door",
+      "Pajero Sport"
+    ]
+  },
+  {
+    "query": "1987 MITSUBISHI Pajero 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero 3-Door",
+      "Pajero Sport"
+    ]
+  },
+  {
+    "query": "1988 MITSUBISHI Pajero 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero 3-Door",
+      "Pajero Sport"
+    ]
+  },
+  {
+    "query": "1989 MITSUBISHI Pajero 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero 3-Door",
+      "Pajero Sport"
+    ]
+  },
+  {
+    "query": "1990 MITSUBISHI Pajero 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero 3-Door",
+      "Pajero Sport"
+    ]
+  },
+  {
+    "query": "1991 MITSUBISHI Pajero 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "PAJERO",
+      "Pajero 3-Door",
+      "Pajero Sport"
+    ]
+  },
+  {
+    "query": "1988 MITSUBISHI Lancer Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANCER",
+      "LANCER WAGON"
+    ]
+  },
+  {
+    "query": "1989 MITSUBISHI Lancer Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANCER",
+      "LANCER WAGON"
+    ]
+  },
+  {
+    "query": "1990 MITSUBISHI Lancer Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANCER",
+      "LANCER WAGON"
+    ]
+  },
+  {
+    "query": "1991 MITSUBISHI Lancer Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANCER",
+      "LANCER WAGON"
+    ]
+  },
+  {
+    "query": "1992 MITSUBISHI Lancer Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANCER",
+      "LANCER WAGON"
+    ]
+  },
+  {
+    "query": "1976 MITSUBISHI LANCER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lancer Hatchback",
+      "LANCER WAGON"
+    ]
+  },
+  {
+    "query": "1977 MITSUBISHI LANCER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lancer Hatchback",
+      "LANCER WAGON"
+    ]
+  },
+  {
+    "query": "1978 MITSUBISHI LANCER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lancer Hatchback",
+      "LANCER WAGON"
+    ]
+  },
+  {
+    "query": "1979 MITSUBISHI LANCER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lancer Hatchback",
+      "LANCER WAGON"
+    ]
+  },
+  {
+    "query": "1980 MITSUBISHI LANCER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lancer Hatchback",
+      "LANCER WAGON"
+    ]
+  },
+  {
+    "query": "1981 MITSUBISHI LANCER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lancer Hatchback",
+      "LANCER WAGON"
+    ]
+  },
+  {
+    "query": "1982 MITSUBISHI LANCER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lancer Hatchback",
+      "LANCER WAGON"
+    ]
+  },
+  {
+    "query": "1983 MITSUBISHI LANCER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lancer Hatchback",
+      "LANCER WAGON"
+    ]
+  },
+  {
+    "query": "1984 MITSUBISHI LANCER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lancer Hatchback",
+      "LANCER WAGON"
+    ]
+  },
+  {
+    "query": "1985 MITSUBISHI LANCER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lancer Hatchback",
+      "LANCER WAGON"
+    ]
+  },
+  {
+    "query": "1986 MITSUBISHI LANCER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lancer Hatchback",
+      "LANCER WAGON"
+    ]
+  },
+  {
+    "query": "1987 MITSUBISHI LANCER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lancer Hatchback",
+      "LANCER WAGON"
+    ]
+  },
+  {
+    "query": "1988 MITSUBISHI LANCER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lancer Hatchback",
+      "LANCER WAGON"
+    ]
+  },
+  {
+    "query": "1989 MITSUBISHI LANCER",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Lancer Hatchback",
+      "LANCER WAGON"
+    ]
+  },
+  {
+    "query": "1984 MITSUBISHI LANCER WAGON",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANCER",
+      "Lancer Hatchback"
+    ]
+  },
+  {
+    "query": "1985 MITSUBISHI LANCER WAGON",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANCER",
+      "Lancer Hatchback"
+    ]
+  },
+  {
+    "query": "1986 MITSUBISHI LANCER WAGON",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANCER",
+      "Lancer Hatchback"
+    ]
+  },
+  {
+    "query": "1987 MITSUBISHI LANCER WAGON",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANCER",
+      "Lancer Hatchback"
+    ]
+  },
+  {
+    "query": "1988 MITSUBISHI LANCER WAGON",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANCER",
+      "Lancer Hatchback"
+    ]
+  },
+  {
+    "query": "1989 MITSUBISHI LANCER WAGON",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANCER",
+      "Lancer Hatchback"
+    ]
+  },
+  {
+    "query": "1990 MITSUBISHI LANCER WAGON",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANCER",
+      "Lancer Hatchback"
+    ]
+  },
+  {
+    "query": "1991 MITSUBISHI LANCER WAGON",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NZ",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LANCER",
+      "Lancer Hatchback"
+    ]
+  },
+  {
+    "query": "1979 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1980 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1981 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1982 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1983 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1984 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1985 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1986 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1987 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1988 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1989 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1990 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1991 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1992 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1993 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1994 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1995 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1996 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1997 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1998 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1999 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "2000 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "2001 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "2002 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "2003 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "2004 DACIA 1310",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1325 Liberta",
+      "1310 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1979 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1980 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1981 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1982 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1983 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1984 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1985 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1986 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1987 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1988 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1989 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1990 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1991 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1992 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1993 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1994 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1995 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1996 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1997 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1998 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1999 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "2000 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "2001 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "2002 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "2003 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "2004 DACIA 1310 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1300",
+      "1300 Break",
+      "1410 Sport"
+    ]
+  },
+  {
+    "query": "1973 DACIA 1300 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1310",
+      "1310 Break"
+    ]
+  },
+  {
+    "query": "1974 DACIA 1300 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1310",
+      "1310 Break"
+    ]
+  },
+  {
+    "query": "1975 DACIA 1300 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1310",
+      "1310 Break"
+    ]
+  },
+  {
+    "query": "1976 DACIA 1300 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1310",
+      "1310 Break"
+    ]
+  },
+  {
+    "query": "1977 DACIA 1300 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1310",
+      "1310 Break"
+    ]
+  },
+  {
+    "query": "1978 DACIA 1300 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1310",
+      "1310 Break"
+    ]
+  },
+  {
+    "query": "1979 DACIA 1300 Break",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1300",
+      "1310",
+      "1310 Break"
+    ]
+  },
+  {
+    "query": "1983 DACIA 1410 Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1310 Break",
+      "1300"
+    ]
+  },
+  {
+    "query": "1984 DACIA 1410 Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1310 Break",
+      "1300"
+    ]
+  },
+  {
+    "query": "1985 DACIA 1410 Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1310 Break",
+      "1300"
+    ]
+  },
+  {
+    "query": "1986 DACIA 1410 Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1310 Break",
+      "1300"
+    ]
+  },
+  {
+    "query": "1987 DACIA 1410 Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1310 Break",
+      "1300"
+    ]
+  },
+  {
+    "query": "1988 DACIA 1410 Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1310 Break",
+      "1300"
+    ]
+  },
+  {
+    "query": "1989 DACIA 1410 Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1310 Break",
+      "1300"
+    ]
+  },
+  {
+    "query": "1990 DACIA 1410 Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1310 Break",
+      "1300"
+    ]
+  },
+  {
+    "query": "1991 DACIA 1410 Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1310 Break",
+      "1300"
+    ]
+  },
+  {
+    "query": "1992 DACIA 1410 Sport",
+    "cohort": "synthetic",
+    "options": {
+      "market": "RO",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "1310",
+      "1310 Break",
+      "1300"
+    ]
+  },
+  {
+    "query": "1972 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1973 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1974 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1975 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1976 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1977 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1978 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1979 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1981 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1982 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1983 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1984 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1985 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1986 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1987 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1988 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1989 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1990 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1991 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1992 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1993 MERCEDES-BENZ S-Class",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "E-Class",
+      "S-Class Coupe",
+      "500 SEC"
+    ]
+  },
+  {
+    "query": "1972 MERCEDES-BENZ 280 S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1973 MERCEDES-BENZ 280 S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1974 MERCEDES-BENZ 280 S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1975 MERCEDES-BENZ 280 S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1976 MERCEDES-BENZ 280 S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1977 MERCEDES-BENZ 280 S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1978 MERCEDES-BENZ 280 S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1979 MERCEDES-BENZ 280 S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ 280 S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1981 MERCEDES-BENZ 280 S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1982 MERCEDES-BENZ 280 S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1983 MERCEDES-BENZ 280 S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1984 MERCEDES-BENZ 280 S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1985 MERCEDES-BENZ 280 S",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1972 MERCEDES-BENZ 280 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1973 MERCEDES-BENZ 280 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1974 MERCEDES-BENZ 280 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1975 MERCEDES-BENZ 280 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1976 MERCEDES-BENZ 280 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1977 MERCEDES-BENZ 280 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1978 MERCEDES-BENZ 280 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1979 MERCEDES-BENZ 280 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ 280 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1981 MERCEDES-BENZ 280 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1982 MERCEDES-BENZ 280 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1983 MERCEDES-BENZ 280 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1984 MERCEDES-BENZ 280 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1985 MERCEDES-BENZ 280 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1974 MERCEDES-BENZ 280 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1975 MERCEDES-BENZ 280 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1976 MERCEDES-BENZ 280 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1977 MERCEDES-BENZ 280 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1978 MERCEDES-BENZ 280 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1979 MERCEDES-BENZ 280 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ 280 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1981 MERCEDES-BENZ 280 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1982 MERCEDES-BENZ 280 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1983 MERCEDES-BENZ 280 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1984 MERCEDES-BENZ 280 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1985 MERCEDES-BENZ 280 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 S",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1972 MERCEDES-BENZ 350 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SEL",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1973 MERCEDES-BENZ 350 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SEL",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1974 MERCEDES-BENZ 350 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SEL",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1975 MERCEDES-BENZ 350 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SEL",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1976 MERCEDES-BENZ 350 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SEL",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1977 MERCEDES-BENZ 350 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SEL",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1978 MERCEDES-BENZ 350 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SEL",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1979 MERCEDES-BENZ 350 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SEL",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ 350 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SEL",
+      "280 SE"
+    ]
+  },
+  {
+    "query": "1973 MERCEDES-BENZ 350 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1974 MERCEDES-BENZ 350 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1975 MERCEDES-BENZ 350 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1976 MERCEDES-BENZ 350 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1977 MERCEDES-BENZ 350 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1978 MERCEDES-BENZ 350 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1979 MERCEDES-BENZ 350 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ 350 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SE",
+      "280 SEL"
+    ]
+  },
+  {
+    "query": "1972 MERCEDES-BENZ 450 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SEL",
+      "350 SE"
+    ]
+  },
+  {
+    "query": "1973 MERCEDES-BENZ 450 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SEL",
+      "350 SE"
+    ]
+  },
+  {
+    "query": "1974 MERCEDES-BENZ 450 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SEL",
+      "350 SE"
+    ]
+  },
+  {
+    "query": "1975 MERCEDES-BENZ 450 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SEL",
+      "350 SE"
+    ]
+  },
+  {
+    "query": "1976 MERCEDES-BENZ 450 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SEL",
+      "350 SE"
+    ]
+  },
+  {
+    "query": "1977 MERCEDES-BENZ 450 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SEL",
+      "350 SE"
+    ]
+  },
+  {
+    "query": "1978 MERCEDES-BENZ 450 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SEL",
+      "350 SE"
+    ]
+  },
+  {
+    "query": "1979 MERCEDES-BENZ 450 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SEL",
+      "350 SE"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ 450 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SEL",
+      "350 SE"
+    ]
+  },
+  {
+    "query": "1973 MERCEDES-BENZ 450 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SE",
+      "450 SEL 6.9"
+    ]
+  },
+  {
+    "query": "1974 MERCEDES-BENZ 450 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SE",
+      "450 SEL 6.9"
+    ]
+  },
+  {
+    "query": "1975 MERCEDES-BENZ 450 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SE",
+      "450 SEL 6.9"
+    ]
+  },
+  {
+    "query": "1976 MERCEDES-BENZ 450 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SE",
+      "450 SEL 6.9"
+    ]
+  },
+  {
+    "query": "1977 MERCEDES-BENZ 450 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SE",
+      "450 SEL 6.9"
+    ]
+  },
+  {
+    "query": "1978 MERCEDES-BENZ 450 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SE",
+      "450 SEL 6.9"
+    ]
+  },
+  {
+    "query": "1979 MERCEDES-BENZ 450 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SE",
+      "450 SEL 6.9"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ 450 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SE",
+      "450 SEL 6.9"
+    ]
+  },
+  {
+    "query": "1975 MERCEDES-BENZ 450 SEL 6.9",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SEL",
+      "450 SE"
+    ]
+  },
+  {
+    "query": "1976 MERCEDES-BENZ 450 SEL 6.9",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SEL",
+      "450 SE"
+    ]
+  },
+  {
+    "query": "1977 MERCEDES-BENZ 450 SEL 6.9",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SEL",
+      "450 SE"
+    ]
+  },
+  {
+    "query": "1978 MERCEDES-BENZ 450 SEL 6.9",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SEL",
+      "450 SE"
+    ]
+  },
+  {
+    "query": "1979 MERCEDES-BENZ 450 SEL 6.9",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SEL",
+      "450 SE"
+    ]
+  },
+  {
+    "query": "1980 MERCEDES-BENZ 450 SEL 6.9",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SEL",
+      "450 SE"
+    ]
+  },
+  {
+    "query": "1985 MERCEDES-BENZ 260 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "300 SE"
+    ]
+  },
+  {
+    "query": "1986 MERCEDES-BENZ 260 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "300 SE"
+    ]
+  },
+  {
+    "query": "1987 MERCEDES-BENZ 260 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "300 SE"
+    ]
+  },
+  {
+    "query": "1988 MERCEDES-BENZ 260 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "300 SE"
+    ]
+  },
+  {
+    "query": "1989 MERCEDES-BENZ 260 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "300 SE"
+    ]
+  },
+  {
+    "query": "1990 MERCEDES-BENZ 260 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "300 SE"
+    ]
+  },
+  {
+    "query": "1991 MERCEDES-BENZ 260 SE",
+    "cohort": "synthetic",
+    "options": {
+      "market": "DE",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SE",
+      "300 SE"
+    ]
+  },
+  {
+    "query": "1987 Excalibur Autos Phaeton",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Roadster",
+      "Sedan",
+      "Limousine"
+    ]
   }
 ]

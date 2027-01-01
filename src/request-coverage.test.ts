@@ -2250,3 +2250,36 @@ test("2.292.0 carries the G6 and Aileron bodies, the Canadian G3 Wave, the Mexic
   expect(years("E. P. DUTTON, INC.", "Funeral Coach")).toEqual([1985]);
   expect(years("ENVIRONMENTAL RSCH AND DEVP CORP", "ERD 1")).toEqual([1989]);
 });
+
+test("2.293.0 carries the first Pajero and Lancer bodies, the Dacia 1310 family, the 116 and 126 series and the Chevrolet Vitaras of Colombia", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase(), type: r.vehicleTypeId })));
+  const years = (make: string, model: string, type = 2) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("LEXUS", "UX")[0]).toBe(2018);
+  // EPA's "Excalibur Autos" is the maker vPIC names in full, not a second make.
+  expect(years("EXCALIBUR AUTOMOBILE CORPORATION", "Phaeton")).toEqual(run(1985, 2026));
+  expect(rows.some(r => r.make === "EXCALIBUR AUTOS")).toBe(false);
+  expect(years("CHEVROLET", "Grand Vitara", 7)).toEqual(run(2000, 2013));
+  expect(years("CHEVROLET", "Grand Vitara XL7", 7)).toEqual([2004, 2005]);
+  expect(years("CHEVROLET", "Vitara", 7)).toEqual([...run(1993, 2000), ...run(2002, 2014)]);
+  expect(years("VOLVO", "XC40 Recharge", 7)).toEqual(run(2020, 2024));
+  expect(years("VOLVO", "S60 R")).toEqual(run(2003, 2007));
+  expect(years("VOLVO", "V70 R")).toEqual(run(2003, 2007));
+  expect(years("FERRARI", "612 Scaglietti")).toEqual(run(2004, 2011));
+  expect(years("FERRARI", "456 GT")).toEqual(run(1993, 1998));
+  expect(years("MITSUBISHI", "Pajero 3-Door")).toEqual(run(1982, 1991));
+  // The long wheelbase followed in July 1983.
+  expect(years("MITSUBISHI", "Pajero 5-Door")).toEqual(run(1983, 1991));
+  expect(years("MITSUBISHI", "Pajero")[0]).toBe(1982);
+  expect(years("MITSUBISHI", "Lancer Hatchback")).toEqual(run(1988, 1992));
+  expect(years("MITSUBISHI", "Lancer")[0]).toBe(1976);
+  expect(years("MITSUBISHI", "Lancer Wagon")[0]).toBe(1984);
+  expect(years("DACIA", "1310")).toEqual(run(1979, 2004));
+  expect(years("DACIA", "1310 Break")).toEqual(run(1979, 2004));
+  expect(years("DACIA", "1300 Break")).toEqual(run(1973, 1979));
+  expect(years("DACIA", "1410 Sport")).toEqual(run(1983, 1992));
+  expect(years("MERCEDES-BENZ", "S-Class")).toEqual(run(1972, 2027));
+  expect(years("MERCEDES-BENZ", "280 SEL")).toEqual(run(1974, 1985));
+  expect(years("MERCEDES-BENZ", "450 SEL 6.9")).toEqual(run(1975, 1980));
+});

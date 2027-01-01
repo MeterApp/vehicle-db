@@ -618,6 +618,15 @@
       ],
       "reason": "Series production of the 123 series coupes ended in August 1985 and the 124 series coupe was introduced in March 1987.",
       "url": "https://web.archive.org/web/2023id_/https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/123-series-coups-1977---1985.xhtml?oid=4589"
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "Vitara",
+      "years": [
+        2001
+      ],
+      "reason": "The Colombian register that dates the Chevrolet Vitara counts cars of model years 1993-2000 and 2002-2014 and none of 2001.",
+      "url": "https://www.datos.gov.co/d/x9pp-pcn5"
     }
   ]
 }
