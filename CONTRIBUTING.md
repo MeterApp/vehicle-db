@@ -18,8 +18,8 @@ app that needs an offline make/model/year list. The image API consumes this cata
 
 2. **Prefer an official source.** New records must be traceable to a public
    dataset or manufacturer catalog. The bundled sources live in
-   `data/sources/*.json` and are described in the README's *Data sources*
-   table. If your vehicle is in a source we already import, refresh that source
+   `data/sources/*.json` and are described in
+   [docs/data-sources.md](docs/data-sources.md). If your vehicle is in a source we already import, refresh that source
    (`pnpm run refresh:<source>`) instead of hand-editing. A refresh only adds:
    entries the previous snapshot published and the source no longer reports
    are kept, because applications store the year/make/model they were given.
