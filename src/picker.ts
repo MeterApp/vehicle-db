@@ -1,5 +1,4 @@
-import data from "./data";
-import { reviewedMarketRows } from "./reviewed-markets";
+import { getCatalogStore } from "./store";
 
 /**
  * Year → make → model lists ready for a form: one entry per name (sources spell and classify the same car
@@ -57,8 +56,6 @@ export interface PickerSources {
   regionSourceIds: string[];
 }
 
-type Row = (typeof data.models)[number];
-
 const DEFAULT_TYPES: readonly number[] = [2, 7, 3];
 const YEAR_TOLERANCE = 1;
 const ORDER: PickerAvailability[] = ["country", "region", "elsewhere"];
@@ -71,82 +68,170 @@ const JP_SOURCES = ["nzta-asia-pacific-mvr"];
 
 /** Case, accents, spaces and punctuation ignored; `+` and a decimal point carry meaning (03+, 1.5). */
 function nameKey(name: string): string {
-  const key = name.normalize("NFKD").replace(/\p{M}+/gu, "").toLowerCase()
-    .replace(/(\d)\.(?=\d)/g, "$1\u0000").replace(/[^\p{L}\p{N}+\u0000]+/gu, "");
+  const key = name
+    .normalize("NFKD")
+    .replace(/\p{M}+/gu, "")
+    .toLowerCase()
+    .replace(/(\d)\.(?=\d)/g, "$1\u0000")
+    .replace(/[^\p{L}\p{N}+\u0000]+/gu, "");
   return key || name;
 }
 
-const makeNames = new Map(data.makes.map((make) => [make.make_id, make.make_name]));
-const makeKeys = new Map(data.makes.map((make) => [make.make_id, nameKey(make.make_name)]));
+let _makeKeys: string[] | undefined;
+let _makeIdxByKey: Map<string, number[]> | undefined;
 const modelKeys = new Map<number, string>();
-function modelKey(row: Row): string {
-  let key = modelKeys.get(row[3]);
-  if (key === undefined) modelKeys.set(row[3], (key = nameKey(data.modelNames[row[3]])));
-  return key;
-}
 
-let rowsByYear: Map<number, Row[]> | undefined;
-function yearRows(year: number): Row[] {
-  if (!rowsByYear) {
-    rowsByYear = new Map();
-    for (const row of data.models) {
-      const rows = rowsByYear.get(row[0]);
-      if (rows) rows.push(row);
-      else rowsByYear.set(row[0], [row]);
+function ensureMakeKeys(): { makeKeys: string[]; makeIdxByKey: Map<string, number[]> } {
+  if (!_makeKeys) {
+    const { makes } = getCatalogStore().raw;
+    _makeKeys = new Array(makes.length);
+    _makeIdxByKey = new Map();
+    for (let i = 0; i < makes.length; i++) {
+      const key = nameKey(makes[i]!.make_name);
+      _makeKeys[i] = key;
+      const list = _makeIdxByKey.get(key);
+      if (list) list.push(i);
+      else _makeIdxByKey.set(key, [i]);
     }
   }
-  return rowsByYear.get(year) ?? [];
+  return { makeKeys: _makeKeys, makeIdxByKey: _makeIdxByKey! };
+}
+
+function modelKey(nameIndex: number): string {
+  let key = modelKeys.get(nameIndex);
+  if (key === undefined) {
+    key = nameKey(getCatalogStore().raw.modelNames[nameIndex]!);
+    modelKeys.set(nameIndex, key);
+  }
+  return key;
 }
 
 function normalizeCountry(country: string): string {
   const code = country.trim().toUpperCase();
-  if (!/^[A-Z]{2}$/.test(code)) throw new RangeError(`country must be an ISO 3166-1 alpha-2 code such as "DE", got "${country}"`);
+  if (!/^[A-Z]{2}$/.test(code)) {
+    throw new RangeError(`country must be an ISO 3166-1 alpha-2 code such as "DE", got "${country}"`);
+  }
   return code === "UK" ? "GB" : code;
 }
 
-const maskOf = (ids: readonly string[]) =>
-  data.sources.reduce((mask, source, index) => (ids.includes(source.source_id) ? mask | (2 ** index) : mask), 0);
-
 function sourcesFor(country: string): PickerSources {
-  const countrySourceIds = data.sources.filter((source) => source.markets.includes(country)).map((source) => source.source_id);
+  const { raw } = getCatalogStore();
+  const countrySourceIds = raw.sources
+    .filter((source) => source.markets.includes(country))
+    .map((source) => source.source_id);
   const region = EEA.has(country) ? EEA_SOURCES : country === "JP" ? JP_SOURCES : [];
   return {
     country,
     countrySourceIds,
-    reviewedRows: data.reviewedMarkets.sets.some((set) => set.includes(country)),
+    reviewedRows: raw.reviewedMarketSets.some((set) => set.includes(country)),
     regionSourceIds: region.filter((id) => !countrySourceIds.includes(id)),
   };
 }
 
-interface Scope { country: number; region: number; reviewed: Set<Row> }
+interface Scope {
+  countryMask: Uint32Array;
+  regionMask: Uint32Array;
+  hasCountry: boolean;
+  hasRegion: boolean;
+  /** 1-based `reviewedMarketSetIdx` flags: `reviewedSets[idx] === 1` iff that set includes `country`. */
+  reviewedSets: Uint8Array;
+  hasReviewed: boolean;
+}
+
 const scopes = new Map<string, Scope>();
 function scopeOf(country: string): Scope {
   let scope = scopes.get(country);
   if (!scope) {
+    const store = getCatalogStore();
+    const { raw } = store;
     const sources = sourcesFor(country);
-    const reviewed = new Set<Row>();
-    for (const [row, markets] of reviewedMarketRows(data.reviewedMarkets)) if (markets.includes(country)) reviewed.add(data.models[row]);
-    scope = { country: maskOf(sources.countrySourceIds), region: maskOf(sources.regionSourceIds), reviewed };
-    // Codes come from callers' input: only remember countries that some source covers.
-    if (scope.country || scope.region || reviewed.size) scopes.set(country, scope);
+    const toIndices = (ids: readonly string[]) =>
+      ids.map((id) => store.sourceIdxById.get(id)).filter((i): i is number => i !== undefined);
+    const cIdx = toIndices(sources.countrySourceIds);
+    const rIdx = toIndices(sources.regionSourceIds);
+    const reviewedSets = new Uint8Array(raw.reviewedMarketSets.length + 1);
+    let hasReviewed = false;
+    for (let i = 0; i < raw.reviewedMarketSets.length; i++) {
+      if (raw.reviewedMarketSets[i]!.includes(country)) {
+        reviewedSets[i + 1] = 1;
+        hasReviewed = true;
+      }
+    }
+    scope = {
+      countryMask: store.makeSourceMaskWords(cIdx),
+      regionMask: store.makeSourceMaskWords(rIdx),
+      hasCountry: cIdx.length > 0,
+      hasRegion: rIdx.length > 0,
+      reviewedSets,
+      hasReviewed,
+    };
+    if (scope.hasCountry || scope.hasRegion || hasReviewed) scopes.set(country, scope);
   }
   return scope;
 }
 
-function rowRank(row: Row, scope: Scope): number {
-  if (row[5] & scope.country || scope.reviewed.has(row)) return 0;
-  return row[5] & scope.region ? 1 : 2;
+function groupRank(g: number, scope: Scope): number {
+  const store = getCatalogStore();
+  const { raw } = store;
+  const ssIdx = raw.sourceSetIdx[g]!;
+  if (
+    (scope.hasCountry && store.sourceSetMatchesMask(ssIdx, scope.countryMask)) ||
+    (scope.hasReviewed && scope.reviewedSets[raw.reviewedMarketSetIdx[g]!] === 1)
+  ) {
+    return 0;
+  }
+  return scope.hasRegion && store.sourceSetMatchesMask(ssIdx, scope.regionMask) ? 1 : 2;
+}
+
+function allowedTypeFlags(types: readonly number[]): Uint8Array {
+  const store = getCatalogStore();
+  const flags = new Uint8Array(store.raw.vehicleTypes.length);
+  for (const id of types) {
+    const idx = store.typeIdxById.get(id);
+    if (idx !== undefined) flags[idx] = 1;
+  }
+  return flags;
 }
 
 /** Best evidence per make and model name around a year. */
-function evidence(year: number, types: readonly number[], scope: Scope, make?: string): Map<string, number> {
+function evidence(year: number, typeFlags: Uint8Array, scope: Scope, make?: string): Map<string, number> {
+  const store = getCatalogStore();
+  const { raw } = store;
+  const { makeKeys, makeIdxByKey } = ensureMakeKeys();
   const best = new Map<string, number>();
+
+  if (make !== undefined) {
+    const indices = makeIdxByKey.get(make) ?? [];
+    for (const mIdx of indices) {
+      const from = raw.makeOffsets[mIdx]!;
+      const to = raw.makeOffsets[mIdx + 1]!;
+      for (let g = from; g < to; g++) {
+        if (typeFlags[raw.typeIdx[g]!] === 0) continue;
+        const rank = groupRank(g, scope);
+        if (rank === 2) continue;
+        let inWindow = false;
+        for (let y = year - YEAR_TOLERANCE; y <= year + YEAR_TOLERANCE; y++) {
+          if (store.groupHasYear(g, y)) {
+            inWindow = true;
+            break;
+          }
+        }
+        if (!inWindow) continue;
+        const key = `${make}:${modelKey(raw.nameIdx[g]!)}`;
+        if (rank < (best.get(key) ?? 2)) best.set(key, rank);
+      }
+    }
+    return best;
+  }
+
   for (let y = year - YEAR_TOLERANCE; y <= year + YEAR_TOLERANCE; y++) {
-    for (const row of yearRows(y)) {
-      if (!types.includes(row[4]) || (make !== undefined && makeKeys.get(row[1]) !== make)) continue;
-      const rank = rowRank(row, scope);
+    const groups = store.getYearGroups(y);
+    for (let i = 0; i < groups.length; i++) {
+      const g = groups[i]!;
+      if (typeFlags[raw.typeIdx[g]!] === 0) continue;
+      const rank = groupRank(g, scope);
       if (rank === 2) continue;
-      const key = `${makeKeys.get(row[1])}:${modelKey(row)}`;
+      const key = `${makeKeys[raw.makeIdx[g]!]!}:${modelKey(raw.nameIdx[g]!)}`;
       if (rank < (best.get(key) ?? 2)) best.set(key, rank);
     }
   }
@@ -160,61 +245,100 @@ const hasLowerCase = (name: string) => /\p{Ll}/u.test(name);
 
 /** Years that have at least one vehicle, newest first. Years are worldwide: a country only orders the lists. */
 export function getPickerYears(options: Pick<PickerOptions, "vehicleTypeIds"> = {}): number[] {
-  const types = options.vehicleTypeIds ?? DEFAULT_TYPES;
-  yearRows(0);
-  return [...rowsByYear!].filter(([, rows]) => rows.some((row) => types.includes(row[4]))).map(([year]) => year).sort((a, b) => b - a);
+  const store = getCatalogStore();
+  const { raw } = store;
+  const typeFlags = allowedTypeFlags(options.vehicleTypeIds ?? DEFAULT_TYPES);
+  const years: number[] = [];
+  for (const year of store.yearsSorted) {
+    const groups = store.getYearGroups(year);
+    for (let i = 0; i < groups.length; i++) {
+      if (typeFlags[raw.typeIdx[groups[i]!]!] === 1) {
+        years.push(year);
+        break;
+      }
+    }
+  }
+  return years.sort((a, b) => b - a);
 }
 
 /** The makes of a year, one entry per name; with `country`, those known there or in its region first. */
 export function getPickerMakes(options: PickerMakesOptions): PickerMake[] {
-  const types = options.vehicleTypeIds ?? DEFAULT_TYPES;
+  const store = getCatalogStore();
+  const { raw, makeIds } = store;
+  const { makeKeys } = ensureMakeKeys();
+  const typeFlags = allowedTypeFlags(options.vehicleTypeIds ?? DEFAULT_TYPES);
   const scope = options.country === undefined ? undefined : scopeOf(normalizeCountry(options.country));
-  const found = scope && evidence(options.year, types, scope);
+  const found = scope && evidence(options.year, typeFlags, scope);
   const makes = new Map<string, { makeId: number; rank: number }>();
-  for (const row of yearRows(options.year)) {
-    if (!types.includes(row[4])) continue;
-    const make = makeKeys.get(row[1])!;
-    const rank = found?.get(`${make}:${modelKey(row)}`) ?? 2;
+
+  const groups = store.getYearGroups(options.year);
+  for (let i = 0; i < groups.length; i++) {
+    const g = groups[i]!;
+    if (typeFlags[raw.typeIdx[g]!] === 0) continue;
+    const mIdx = raw.makeIdx[g]!;
+    const make = makeKeys[mIdx]!;
+    const makeId = makeIds[mIdx]!;
+    const rank = found?.get(`${make}:${modelKey(raw.nameIdx[g]!)}`) ?? 2;
     const entry = makes.get(make);
-    if (!entry) makes.set(make, { makeId: row[1], rank });
+    if (!entry) makes.set(make, { makeId, rank });
     else {
       entry.rank = Math.min(entry.rank, rank);
-      entry.makeId = Math.min(entry.makeId, row[1]);
+      entry.makeId = Math.min(entry.makeId, makeId);
     }
   }
+
   return [...makes.values()]
-    .map(({ makeId, rank }) => ({ makeId, makeName: makeNames.get(makeId)!, rank }))
+    .map(({ makeId, rank }) => ({ makeId, makeName: store.makeNameById.get(makeId)!, rank }))
     .sort((a, b) => known(a.rank) - known(b.rank) || byName.compare(a.makeName, b.makeName))
     .map(({ rank, ...make }) => (scope ? { ...make, availability: ORDER[rank] } : make));
 }
 
 /** The models of a make and year, one entry per name; with `country`, those known there or in its region first. */
 export function getPickerModels(options: PickerModelsOptions): PickerModel[] {
+  const store = getCatalogStore();
+  const { raw, makeIds, typeIds } = store;
+  const { makeKeys, makeIdxByKey } = ensureMakeKeys();
   const types = options.vehicleTypeIds ?? DEFAULT_TYPES;
+  const typeFlags = allowedTypeFlags(types);
   const scope = options.country === undefined ? undefined : scopeOf(normalizeCountry(options.country));
-  const make = makeKeys.get(options.makeId);
-  if (make === undefined) return [];
-  const found = scope && evidence(options.year, types, scope, make);
-  const groups = new Map<string, Row[]>();
-  for (const row of yearRows(options.year)) {
-    if (!types.includes(row[4]) || makeKeys.get(row[1]) !== make) continue;
-    const rows = groups.get(modelKey(row));
-    if (rows) rows.push(row);
-    else groups.set(modelKey(row), [row]);
+
+  const mIdx = store.makeIdxById.get(options.makeId);
+  if (mIdx === undefined) return [];
+  const make = makeKeys[mIdx]!;
+  const found = scope && evidence(options.year, typeFlags, scope, make);
+
+  const grouped = new Map<string, number[]>();
+  for (const idx of makeIdxByKey.get(make) ?? []) {
+    const from = raw.makeOffsets[idx]!;
+    const to = raw.makeOffsets[idx + 1]!;
+    for (let g = from; g < to; g++) {
+      if (typeFlags[raw.typeIdx[g]!] === 0 || !store.groupHasYear(g, options.year)) continue;
+      const key = modelKey(raw.nameIdx[g]!);
+      const list = grouped.get(key);
+      if (list) list.push(g);
+      else grouped.set(key, [g]);
+    }
   }
-  return [...groups]
-    .map(([key, rows]) => {
-      // The row to store: the country's own first, then the caller's type order, then the lowest id.
-      const [row] = rows.sort((a, b) =>
-        (scope ? rowRank(a, scope) - rowRank(b, scope) : 0) || types.indexOf(a[4]) - types.indexOf(b[4]) || a[2] - b[2]);
-      const names = rows.map((r) => data.modelNames[r[3]]);
+
+  return [...grouped]
+    .map(([key, gs]) => {
+      // Preserve legacy tie-break: country rank, caller's type order, lowest modelId.
+      gs.sort(
+        (a, b) =>
+          (scope ? groupRank(a, scope) - groupRank(b, scope) : 0) ||
+          types.indexOf(typeIds[raw.typeIdx[a]!]!) - types.indexOf(typeIds[raw.typeIdx[b]!]!) ||
+          raw.modelIds[a]! - raw.modelIds[b]!,
+      );
+      const best = gs[0]!;
+      const names = gs.map((g) => raw.modelNames[raw.nameIdx[g]!]!);
+      const chosenMakeId = makeIds[raw.makeIdx[best]!]!;
       return {
         rank: found?.get(`${make}:${key}`) ?? 2,
-        modelId: row[2],
-        modelName: names.find(hasLowerCase) ?? names[0],
-        makeId: row[1],
-        makeName: makeNames.get(row[1])!,
-        vehicleTypeId: row[4],
+        modelId: raw.modelIds[best]!,
+        modelName: names.find(hasLowerCase) ?? names[0]!,
+        makeId: chosenMakeId,
+        makeName: store.makeNameById.get(chosenMakeId)!,
+        vehicleTypeId: typeIds[raw.typeIdx[best]!]!,
       };
     })
     .sort((a, b) => known(a.rank) - known(b.rank) || byName.compare(a.modelName, b.modelName))

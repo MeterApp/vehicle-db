@@ -87,6 +87,10 @@ jobs:
         if: steps.state.outputs.npm_exists == 'false'
         run: pnpm install --frozen-lockfile --prefer-offline
 
+      - name: Build runtime data
+        if: steps.state.outputs.npm_exists == 'false'
+        run: pnpm run build:data
+
       - name: Run tests
         if: steps.state.outputs.npm_exists == 'false'
         run: pnpm test

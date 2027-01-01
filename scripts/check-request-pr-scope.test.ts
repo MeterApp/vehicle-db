@@ -2,15 +2,15 @@ import { expect, test } from "vitest";
 import { outOfScopePaths, packageJsonChangesBeyondVersion, requestScopeProblems } from "./check-request-pr-scope";
 
 const pkg = (over: object = {}) => JSON.stringify({ name: "@meterapp/vehicle-db", version: "2.68.0", scripts: { test: "vitest run" }, devDependencies: { vitest: "1.0.0" }, ...over });
-// The files every merged request pull request has touched (#84, #86, #88, #89).
-const dataRelease = ["CHANGELOG.md", "README.md", "data/compact.json", "data/evidence/manufacturer-reviewed.json", "data/sources/manufacturer-reviewed-catalog.json", "package.json", "scripts/fixtures/resolution-replay.json", "src/data.ts"];
+// The files a merged request pull request may touch (src/*-data.ts are now static runtime loaders).
+const dataRelease = ["CHANGELOG.md", "README.md", "data/compact.json", "data/evidence/manufacturer-reviewed.json", "data/sources/manufacturer-reviewed-catalog.json", "package.json", "scripts/fixtures/resolution-replay.json"];
 
 test("a data release with a version bump is in scope", () => {
   expect(requestScopeProblems({ headRef: "request/67a61efe-vinfast-vf-5", paths: dataRelease, basePackageJson: pkg(), headPackageJson: pkg({ version: "2.69.0" }) })).toEqual([]);
 });
-test("a release that adds a model name also regenerates src/market-data.ts and stays in scope", () => {
-  // #138: new model names (141, Tiba) shift the name indexes that market-data.ts stores.
-  expect(outOfScopePaths([...dataRelease, "src/market-data.ts"])).toEqual([]);
+test("runtime loaders under src/ are out of scope for request PRs", () => {
+  expect(outOfScopePaths([...dataRelease, "src/data.ts", "src/market-data.ts", "src/identity-data.ts"]))
+    .toEqual(["src/data.ts", "src/identity-data.ts", "src/market-data.ts"]);
   expect(outOfScopePaths(["src/markets.ts", "src/market-data.test.ts"])).toEqual(["src/market-data.test.ts", "src/markets.ts"]);
 });
 test("code, workflows, dependencies and the lockfile are out of scope", () => {

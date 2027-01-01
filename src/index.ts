@@ -1,4 +1,4 @@
-import data from "./data";
+import { getCatalogStore } from "./store";
 
 // ---------------------------------------------------------------------------
 // Public types
@@ -75,91 +75,6 @@ export interface GetAvailableYearsOptions {
 }
 
 // ---------------------------------------------------------------------------
-// Internal lookup maps (lazy)
-// ---------------------------------------------------------------------------
-let _makeMap: Map<number, string> | null = null;
-let _typeMap: Map<number, string> | null = null;
-let _sourceMaskMap: Map<string, number> | null = null;
-
-function getMakeMap(): Map<number, string> {
-  if (!_makeMap) {
-    _makeMap = new Map(data.makes.map((m) => [m.make_id, m.make_name]));
-  }
-  return _makeMap;
-}
-
-function getTypeMap(): Map<number, string> {
-  if (!_typeMap) {
-    _typeMap = new Map(data.vehicleTypes.map((t) => [t.vehicle_type_id, t.vehicle_type_name]));
-  }
-  return _typeMap;
-}
-
-function getSourceMaskMap(): Map<string, number> {
-  if (!_sourceMaskMap) {
-    _sourceMaskMap = new Map(data.sources.map((source, index) => [source.source_id, 2 ** index]));
-  }
-  return _sourceMaskMap;
-}
-
-const _sourceIds = new Map<number, string[]>();
-
-/** The source ids of a mask, a fresh array each call (callers own what `getModels` returns). */
-function getSourceIds(sourceMask: number): string[] {
-  let sourceIds = _sourceIds.get(sourceMask);
-  if (!sourceIds) {
-    sourceIds = [];
-    for (let index = 0; index < data.sources.length; index++) {
-      if ((sourceMask & 2 ** index) !== 0) sourceIds.push(data.sources[index].source_id);
-    }
-    _sourceIds.set(sourceMask, sourceIds);
-  }
-  return sourceIds.slice();
-}
-
-type CompactModel = (typeof data.models)[number];
-
-/** Model name, then vehicle type: the order `getModels` answers in. */
-function compareCompactModels(a: CompactModel, b: CompactModel): number {
-  const an = data.modelNames[a[3]];
-  const bn = data.modelNames[b[3]];
-  return (an < bn ? -1 : an > bn ? 1 : 0) || a[4] - b[4];
-}
-
-let _modelsByYear: Map<number, CompactModel[]> | null = null;
-const _sortedYears = new Set<number>();
-
-/** The compact rows of each year, in the table's order: one pass over the table. */
-function getModelsByYear(): Map<number, CompactModel[]> {
-  if (!_modelsByYear) {
-    _modelsByYear = new Map();
-    for (const m of data.models) {
-      const rows = _modelsByYear.get(m[0]);
-      if (rows) rows.push(m);
-      else _modelsByYear.set(m[0], [m]);
-    }
-  }
-  return _modelsByYear;
-}
-
-/**
- * The compact rows of one year in answer order. A consumer that walks the catalog asks
- * `getModels({ year })` once per year; scanning every row for each of them read the whole table
- * some seventy times over (15 million row checks to return 220,000 rows). A year is put in order
- * the first time it is asked for, so a caller that needs one year does not pay for the rest.
- */
-function getYearModels(year: number): CompactModel[] {
-  const rows = getModelsByYear().get(year);
-  if (!rows) return [];
-  if (!_sortedYears.has(year)) {
-    // Array.prototype.sort is stable, so ties keep the table's order, as sorting the answer did.
-    rows.sort(compareCompactModels);
-    _sortedYears.add(year);
-  }
-  return rows;
-}
-
-// ---------------------------------------------------------------------------
 // Public API
 // ---------------------------------------------------------------------------
 
@@ -167,7 +82,7 @@ function getYearModels(year: number): CompactModel[] {
  * Returns all vehicle types in the database.
  */
 export function getVehicleTypes(): VehicleType[] {
-  return data.vehicleTypes.map((t) => ({
+  return getCatalogStore().raw.vehicleTypes.map((t) => ({
     vehicleTypeId: t.vehicle_type_id,
     vehicleTypeName: t.vehicle_type_name,
   }));
@@ -177,7 +92,7 @@ export function getVehicleTypes(): VehicleType[] {
  * Returns provenance and coverage metadata for every bundled source.
  */
 export function getDataSources(): DataSource[] {
-  return data.sources.map((source) => ({
+  return getCatalogStore().raw.sources.map((source) => ({
     sourceId: source.source_id,
     sourceName: source.source_name,
     sourceUrl: source.source_url,
@@ -195,7 +110,13 @@ export function getDataSources(): DataSource[] {
     markets: [...source.markets],
     ...(source.row_markets ? { rowMarkets: true } : {}),
     ...(source.complete_from !== undefined
-      ? { complete: { yearFrom: source.complete_from, yearTo: source.complete_to!, vehicleTypeIds: [...source.complete_vehicle_type_ids!] } }
+      ? {
+          complete: {
+            yearFrom: source.complete_from,
+            yearTo: source.complete_to!,
+            vehicleTypeIds: [...source.complete_vehicle_type_ids!],
+          },
+        }
       : {}),
   }));
 }
@@ -204,85 +125,169 @@ export function getDataSources(): DataSource[] {
  * Returns makes, optionally filtered by year and/or vehicle type.
  */
 export function getMakes(options: GetMakesOptions = {}): Make[] {
+  const store = getCatalogStore();
+  const { raw } = store;
   const { year, vehicleTypeId, sourceId } = options;
 
   if (year == null && vehicleTypeId == null && sourceId == null) {
-    return data.makes.map((m) => ({ makeId: m.make_id, makeName: m.make_name }));
+    return raw.makes.map((m) => ({ makeId: m.make_id, makeName: m.make_name }));
   }
 
-  const sourceMask = sourceId == null ? undefined : getSourceMaskMap().get(sourceId);
-  if (sourceId != null && sourceMask == null) return [];
+  const typeIdx = vehicleTypeId == null ? undefined : store.typeIdxById.get(vehicleTypeId);
+  if (vehicleTypeId != null && typeIdx == null) return [];
 
-  const makeIds = new Set<number>();
-  for (const m of data.models) {
-    if (year != null && m[0] !== year) continue;
-    if (vehicleTypeId != null && m[4] !== vehicleTypeId) continue;
-    if (sourceMask != null && (m[5] & sourceMask) === 0) continue;
-    makeIds.add(m[1]);
+  const sourceIdx = sourceId == null ? undefined : store.sourceIdxById.get(sourceId);
+  if (sourceId != null && sourceIdx == null) return [];
+
+  const seen = new Uint8Array(raw.makes.length);
+  if (year != null) {
+    const groups = store.getYearGroups(year);
+    for (let i = 0; i < groups.length; i++) {
+      const g = groups[i]!;
+      if (typeIdx != null && raw.typeIdx[g] !== typeIdx) continue;
+      if (sourceIdx != null && !store.sourceSetHas(raw.sourceSetIdx[g]!, sourceIdx)) continue;
+      seen[raw.makeIdx[g]!] = 1;
+    }
+  } else {
+    for (let g = 0; g < raw.groupCount; g++) {
+      if (typeIdx != null && raw.typeIdx[g] !== typeIdx) continue;
+      if (sourceIdx != null && !store.sourceSetHas(raw.sourceSetIdx[g]!, sourceIdx)) continue;
+      seen[raw.makeIdx[g]!] = 1;
+    }
   }
 
-  const makeMap = getMakeMap();
-  return [...makeIds]
-    .map((id) => ({ makeId: id, makeName: makeMap.get(id)! }))
-    .sort((a, b) => (a.makeName < b.makeName ? -1 : a.makeName > b.makeName ? 1 : 0));
+  // `raw.makes` is already sorted ascending by `make_name`.
+  const results: Make[] = [];
+  for (let m = 0; m < raw.makes.length; m++) {
+    if (seen[m] === 1) {
+      const make = raw.makes[m]!;
+      results.push({ makeId: make.make_id, makeName: make.make_name });
+    }
+  }
+  return results;
 }
 
 /**
  * Returns models, optionally filtered by year, vehicle type, and/or make.
  */
 export function getModels(options: GetModelsOptions = {}): Model[] {
-  const makeMap = getMakeMap();
-  const typeMap = getTypeMap();
+  const store = getCatalogStore();
+  const { raw, typeIds, sourceSetIds } = store;
   const { year, vehicleTypeId, makeId, modelId, sourceId } = options;
-  const sourceMask = sourceId == null ? undefined : getSourceMaskMap().get(sourceId);
-  if (sourceId != null && sourceMask == null) return [];
 
-  // One year: read that year's rows, kept in answer order.
-  const yearRows = year == null ? undefined : getYearModels(year);
-  const results: Model[] = [];
-  for (const m of yearRows ?? data.models) {
-    if (makeId != null && m[1] !== makeId) continue;
-    if (modelId != null && m[2] !== modelId) continue;
-    if (vehicleTypeId != null && m[4] !== vehicleTypeId) continue;
-    if (sourceMask != null && (m[5] & sourceMask) === 0) continue;
-    results.push({
-      modelId: m[2],
-      modelName: data.modelNames[m[3]],
-      makeId: m[1],
-      makeName: makeMap.get(m[1])!,
-      vehicleTypeId: m[4],
-      vehicleTypeName: typeMap.get(m[4])!,
-      sourceIds: getSourceIds(m[5]),
-    });
+  const makeIdx = makeId == null ? undefined : store.makeIdxById.get(makeId);
+  if (makeId != null && makeIdx == null) return [];
+
+  const typeIdx = vehicleTypeId == null ? undefined : store.typeIdxById.get(vehicleTypeId);
+  if (vehicleTypeId != null && typeIdx == null) return [];
+
+  const sourceIdx = sourceId == null ? undefined : store.sourceIdxById.get(sourceId);
+  if (sourceId != null && sourceIdx == null) return [];
+
+  const makeModel = (g: number): Model => {
+    const mk = raw.makes[raw.makeIdx[g]!]!;
+    const vt = raw.vehicleTypes[raw.typeIdx[g]!]!;
+    return {
+      modelId: raw.modelIds[g]!,
+      modelName: raw.modelNames[raw.nameIdx[g]!]!,
+      makeId: mk.make_id,
+      makeName: mk.make_name,
+      vehicleTypeId: vt.vehicle_type_id,
+      vehicleTypeName: vt.vehicle_type_name,
+      sourceIds: sourceSetIds[raw.sourceSetIdx[g]!]!.slice(),
+    };
+  };
+
+  // Fast path 1: one make + one year (groups for a make are contiguous and already in answer order).
+  if (makeIdx != null && year != null) {
+    const from = raw.makeOffsets[makeIdx]!;
+    const to = raw.makeOffsets[makeIdx + 1]!;
+    const results: Model[] = [];
+    for (let g = from; g < to; g++) {
+      if (modelId != null && raw.modelIds[g] !== modelId) continue;
+      if (typeIdx != null && raw.typeIdx[g] !== typeIdx) continue;
+      if (sourceIdx != null && !store.sourceSetHas(raw.sourceSetIdx[g]!, sourceIdx)) continue;
+      if (!store.groupHasYear(g, year)) continue;
+      results.push(makeModel(g));
+    }
+    return results;
   }
-  if (yearRows) return results;
 
-  return results.sort(
+  // Fast path 2: one year across all makes (sorted once per year in answer order).
+  if (year != null) {
+    const groups = store.getYearGroupsSorted(year);
+    const results: Model[] = [];
+    for (let i = 0; i < groups.length; i++) {
+      const g = groups[i]!;
+      if (modelId != null && raw.modelIds[g] !== modelId) continue;
+      if (typeIdx != null && raw.typeIdx[g] !== typeIdx) continue;
+      if (sourceIdx != null && !store.sourceSetHas(raw.sourceSetIdx[g]!, sourceIdx)) continue;
+      results.push(makeModel(g));
+    }
+    return results;
+  }
+
+  // No year filter: expand matching groups across their years, preserving `(modelName, vehicleTypeId, year, makeId)` order.
+  const gFrom = makeIdx == null ? 0 : raw.makeOffsets[makeIdx]!;
+  const gTo = makeIdx == null ? raw.groupCount : raw.makeOffsets[makeIdx + 1]!;
+  const hits: { g: number; year: number }[] = [];
+  for (let g = gFrom; g < gTo; g++) {
+    if (modelId != null && raw.modelIds[g] !== modelId) continue;
+    if (typeIdx != null && raw.typeIdx[g] !== typeIdx) continue;
+    if (sourceIdx != null && !store.sourceSetHas(raw.sourceSetIdx[g]!, sourceIdx)) continue;
+    const rFrom = raw.rangeOffset[g]!;
+    const rTo = raw.rangeOffset[g + 1]!;
+    for (let r = rFrom; r < rTo; r++) {
+      const start = raw.rangeStart[r]!;
+      const len = raw.rangeLen[r]!;
+      for (let k = 0; k < len; k++) hits.push({ g, year: start + k });
+    }
+  }
+  hits.sort(
     (a, b) =>
-      (a.modelName < b.modelName ? -1 : a.modelName > b.modelName ? 1 : 0) ||
-      a.vehicleTypeId - b.vehicleTypeId,
+      raw.nameIdx[a.g]! - raw.nameIdx[b.g]! ||
+      typeIds[raw.typeIdx[a.g]!]! - typeIds[raw.typeIdx[b.g]!]! ||
+      a.year - b.year ||
+      store.makeIds[raw.makeIdx[a.g]!]! - store.makeIds[raw.makeIdx[b.g]!]!,
   );
+  return hits.map(({ g }) => makeModel(g));
 }
 
 /**
  * Gets available years, optionally filtered by vehicle identity and source.
  */
 export function getAvailableYears(options: GetAvailableYearsOptions = {}): number[] {
+  const store = getCatalogStore();
+  const { raw } = store;
   const { vehicleTypeId, makeId, modelId, sourceId } = options;
-  const sourceMask = sourceId == null ? undefined : getSourceMaskMap().get(sourceId);
-  if (sourceId != null && sourceMask == null) return [];
 
-  if (makeId == null && modelId == null && vehicleTypeId == null && sourceMask == null) {
-    return [...getModelsByYear().keys()].sort((a, b) => a - b);
+  const makeIdx = makeId == null ? undefined : store.makeIdxById.get(makeId);
+  if (makeId != null && makeIdx == null) return [];
+
+  const typeIdx = vehicleTypeId == null ? undefined : store.typeIdxById.get(vehicleTypeId);
+  if (vehicleTypeId != null && typeIdx == null) return [];
+
+  const sourceIdx = sourceId == null ? undefined : store.sourceIdxById.get(sourceId);
+  if (sourceId != null && sourceIdx == null) return [];
+
+  if (makeIdx == null && modelId == null && typeIdx == null && sourceIdx == null) {
+    return store.yearsSorted.slice();
   }
 
   const years = new Set<number>();
-  for (const m of data.models) {
-    if (makeId != null && m[1] !== makeId) continue;
-    if (modelId != null && m[2] !== modelId) continue;
-    if (vehicleTypeId != null && m[4] !== vehicleTypeId) continue;
-    if (sourceMask != null && (m[5] & sourceMask) === 0) continue;
-    years.add(m[0]);
+  const gFrom = makeIdx == null ? 0 : raw.makeOffsets[makeIdx]!;
+  const gTo = makeIdx == null ? raw.groupCount : raw.makeOffsets[makeIdx + 1]!;
+  for (let g = gFrom; g < gTo; g++) {
+    if (modelId != null && raw.modelIds[g] !== modelId) continue;
+    if (typeIdx != null && raw.typeIdx[g] !== typeIdx) continue;
+    if (sourceIdx != null && !store.sourceSetHas(raw.sourceSetIdx[g]!, sourceIdx)) continue;
+    const rFrom = raw.rangeOffset[g]!;
+    const rTo = raw.rangeOffset[g + 1]!;
+    for (let r = rFrom; r < rTo; r++) {
+      const start = raw.rangeStart[r]!;
+      const len = raw.rangeLen[r]!;
+      for (let k = 0; k < len; k++) years.add(start + k);
+    }
   }
   return [...years].sort((a, b) => a - b);
 }
