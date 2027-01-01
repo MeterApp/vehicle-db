@@ -1,0 +1,485 @@
+{
+  "make": "Hyundai",
+  "evidence": {
+    "tucson-2025-specs": {
+      "url": "https://www.hyundainews.com/assets/documents/original/64494-2025TucsonSpecsFeatures121224.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Hyundai's 2025 Tucson features guide lists wheel sizes, rim widths and tires by trim, with a picture of each wheel."
+    },
+    "tucson-2022-guide": {
+      "url": "https://www.hyundainews.com/assets/documents/original/47953-2022TucsonProductGuidefeatures080521.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Hyundai's 2022 Tucson features guide lists wheel sizes, rim widths and tires by trim, with a picture of each wheel."
+    },
+    "tucson-2022-guide-march": {
+      "url": "https://www.hyundainews.com/assets/documents/original/45431-2022TucsonProductGuideFeatures032621.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Hyundai's earlier 2022 Tucson guide: 17-inch on SE, SEL and Blue, 19-inch on SEL PHEV and on SEL Convenience and above."
+    },
+    "tucson-2022-xrt": {
+      "url": "https://www.hyundainews.com/assets/documents/original/48915-2022TucsonXRTReleaseDec2021FINAL.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Hyundai's XRT release: the 2022 Tucson XRT adds XRT-exclusive black 19-inch alloy wheels."
+    },
+    "palisade-2026-specs": {
+      "url": "https://www.hyundainews.com/assets/documents/original/67179-2026PalisadeSpecsFeaures20260706.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Hyundai's 2026 Palisade features guide lists wheel sizes, rim widths and tires by trim, with a picture of each wheel."
+    },
+    "palisade-2020-features": {
+      "url": "https://www.hyundainews.com/assets/documents/original/36534-2020PalisadeFeatures16Jun2019docx.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Hyundai's 2020 Palisade features sheet lists 18 and 20-inch wheels and tires for SE, SEL and Limited."
+    },
+    "sonata-2026-specs": {
+      "url": "https://www.hyundainews.com/assets/documents/original/68169-2026SonataSpecsFeatures20250722A.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Hyundai's 2026 Sonata features guide lists wheel sizes, rim widths and tires by trim, with a picture of each wheel."
+    },
+    "sonata-2024-specs": {
+      "url": "https://www.hyundainews.com/assets/documents/original/57218-2024SonataSpecs092123.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Hyundai's 2024 Sonata features guide lists wheel sizes, rim widths and tires by trim, with a picture of each wheel."
+    },
+    "kona-2024-features": {
+      "url": "https://www.hyundainews.com/assets/documents/original/56236-2024KonaFeatures040523.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Hyundai's 2024 Kona features guide lists wheel sizes, rim widths and tires by trim, with a picture of each wheel."
+    },
+    "santa-fe-2024-features": {
+      "url": "https://www.hyundainews.com/assets/documents/original/58647-2024SantaFeFeaturesGuide022324.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Hyundai's 2024 Santa Fe features guide lists wheel sizes, rim widths and tires by trim, with a picture of each wheel."
+    },
+    "elantra-2021-features": {
+      "url": "https://www.hyundainews.com/assets/documents/original/44453-2021ElantraProductGuideFeatures113020.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Hyundai's 2021 Elantra features guide lists wheel sizes, rim widths and tires by trim."
+    },
+    "ioniq-5-2025-specs": {
+      "url": "https://www.hyundainews.com/assets/documents/original/64493-2025IONIQ5SpecsFeatures121124.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Hyundai's 2025 IONIQ 5 product guide lists 18, 19 and 20-inch wheels and tires by trim and drivetrain."
+    },
+    "tucson-2019-specs": {
+      "url": "https://www.hyundainews.com/assets/documents/original/32209-2019TucsonSpecifications.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Hyundai's 2019 Tucson specifications list 17, 18 and 19-inch wheels and tires for SE, Value, SEL, Sport and Limited."
+    },
+    "tucson-2019-pricing": {
+      "url": "https://www.hyundainews.com/assets/documents/original/34607-34603HyundaiAnnouncesPricingforRedesigned2019TucsonStandardHyundaiSmartSenseMeansSafetyComesFirstwithlegaledits102518.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Hyundai's 2019 Tucson pricing release: 17-inch alloys on SE, 18-inch on SEL, 19-inch on Sport."
+    },
+    "santa-fe-2021-features": {
+      "url": "https://www.hyundainews.com/assets/documents/original/43637-2021SantaFeFeatures.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Hyundai's 2021 Santa Fe features guide lists wheels, rim widths and tires by trim, with a picture of each wheel."
+    },
+    "santa-fe-2021-pricing": {
+      "url": "https://www.hyundainews.com/assets/documents/original/44485-2021SantaFePricingRelease4Dec20FINAL.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Hyundai's 2021 Santa Fe pricing release lists Calligraphy with either 19-inch or 20-inch alloys."
+    },
+    "elantra-2019-specs": {
+      "url": "https://www.hyundainews.com/assets/documents/original/33956-2019ElantraSpecificationsFINAL.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Hyundai's 2019 Elantra specifications list wheels, rim widths and tires for SE, SEL, Value, Limited, Eco and Sport."
+    },
+    "veloster-2019-specs": {
+      "url": "https://www.hyundainews.com/assets/documents/original/32486-2019VelosterSpecifications.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Hyundai's 2019 Veloster specifications list 17 and 18-inch wheels, rim widths and tires by trim."
+    },
+    "veloster-n-2019-specs": {
+      "url": "https://www.hyundainews.com/assets/documents/original/34548-2019VelosterNSpecificationsFINAL101618docx.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Hyundai's 2019 Veloster N specifications list 18-inch standard and 19-inch optional alloys with tires."
+    }
+  },
+  "designs": {
+    "wheel:tucson-2025-17": { "name": "17-inch alloy, gas SE" },
+    "wheel:tucson-2025-17-hybrid": { "name": "17-inch alloy, HEV Blue" },
+    "wheel:tucson-2025-18": { "name": "18-inch alloy" },
+    "wheel:tucson-2025-18-xrt": { "name": "18-inch XRT alloy" },
+    "wheel:tucson-2025-19": { "name": "19-inch alloy" },
+    "wheel:tucson-2025-19-n-line": { "name": "19-inch N Line alloy" },
+    "wheel:tucson-2022-17": { "name": "17-inch alloy, gas" },
+    "wheel:tucson-2022-17-hybrid": { "name": "17-inch alloy, HEV Blue" },
+    "wheel:tucson-2022-19": { "name": "19-inch alloy" },
+    "wheel:tucson-2022-19-n-line": { "name": "19-inch N Line alloy" },
+    "wheel:tucson-2022-19-xrt": { "name": "19-inch XRT alloy" },
+    "wheel:palisade-2026-18": { "name": "18-inch alloy" },
+    "wheel:palisade-2026-18-hybrid": { "name": "18-inch alloy, hybrid SEL Premium" },
+    "wheel:palisade-2026-18-xrt-pro": { "name": "18-inch XRT PRO alloy" },
+    "wheel:palisade-2026-20": { "name": "20-inch alloy" },
+    "wheel:palisade-2026-21": { "name": "21-inch alloy" },
+    "wheel:palisade-2020-18": { "name": "18-inch alloy" },
+    "wheel:palisade-2020-20": { "name": "20-inch alloy" },
+    "wheel:sonata-2026-16": { "name": "16-inch alloy" },
+    "wheel:sonata-2026-18": { "name": "18-inch alloy" },
+    "wheel:sonata-2026-19-n-line": { "name": "19-inch N Line alloy" },
+    "wheel:sonata-2026-16-hybrid": { "name": "16-inch alloy, hybrid Blue" },
+    "wheel:sonata-2026-17-hybrid": { "name": "17-inch alloy, hybrid" },
+    "wheel:sonata-2024-17-hybrid": { "name": "17-inch alloy, hybrid" },
+    "wheel:sonata-2024-17": { "name": "17-inch alloy" },
+    "wheel:sonata-2024-18": { "name": "18-inch alloy" },
+    "wheel:sonata-2024-19-n-line": { "name": "19-inch N Line alloy" },
+    "wheel:kona-2024-17": { "name": "17-inch alloy" },
+    "wheel:kona-2024-18": { "name": "18-inch alloy" },
+    "wheel:kona-2024-19-n-line": { "name": "19-inch N Line alloy" },
+    "wheel:kona-2024-19-limited": { "name": "19-inch Limited alloy" },
+    "wheel:santa-fe-2024-18": { "name": "18-inch alloy" },
+    "wheel:santa-fe-2024-18-hybrid": { "name": "18-inch alloy, hybrid SEL" },
+    "wheel:santa-fe-2024-18-xrt": { "name": "18-inch XRT alloy" },
+    "wheel:santa-fe-2024-20": { "name": "20-inch alloy" },
+    "wheel:santa-fe-2024-21": { "name": "21-inch Calligraphy alloy" },
+    "wheel:santa-fe-2024-20-calligraphy-hybrid": { "name": "20-inch Calligraphy hybrid alloy" },
+    "wheel:elantra-2021-15": { "name": "15-inch alloy" },
+    "wheel:elantra-2021-16": { "name": "16-inch alloy" },
+    "wheel:elantra-2021-17": { "name": "17-inch alloy" },
+    "wheel:elantra-2021-18-n-line": { "name": "18-inch N Line alloy" },
+    "wheel:ioniq-5-2025-18-xrt": { "name": "18-inch XRT alloy" },
+    "wheel:ioniq-5-2025-19": { "name": "19-inch alloy" },
+    "wheel:ioniq-5-2025-20": { "name": "20-inch alloy" },
+    "wheel:tucson-2019-17": { "name": "17-inch alloy" },
+    "wheel:tucson-2019-18": { "name": "18-inch alloy" },
+    "wheel:tucson-2019-19": { "name": "19-inch alloy" },
+    "wheel:santa-fe-2021-17-hybrid": { "name": "17-inch alloy, HEV SEL" },
+    "wheel:santa-fe-2021-18": { "name": "18-inch alloy" },
+    "wheel:santa-fe-2021-19": { "name": "19-inch alloy" },
+    "wheel:santa-fe-2021-19-calligraphy": { "name": "19-inch Calligraphy alloy" },
+    "wheel:santa-fe-2021-20": { "name": "20-inch alloy" },
+    "wheel:elantra-2019-15-steel": { "name": "15-inch steel" },
+    "wheel:elantra-2019-15-eco": { "name": "15-inch Eco alloy" },
+    "wheel:elantra-2019-16": { "name": "16-inch alloy" },
+    "wheel:elantra-2019-17": { "name": "17-inch alloy" },
+    "wheel:elantra-2019-18-sport": { "name": "18-inch Sport alloy" },
+    "wheel:veloster-2019-17": { "name": "17-inch alloy" },
+    "wheel:veloster-2019-18-premium": { "name": "18-inch 2.0 Premium alloy" },
+    "wheel:veloster-2019-18-r-spec": { "name": "18-inch R-Spec alloy" },
+    "wheel:veloster-2019-18-turbo": { "name": "18-inch Turbo alloy" },
+    "wheel:veloster-n-2019-18": { "name": "18-inch N alloy" },
+    "wheel:veloster-n-2019-19": { "name": "19-inch N alloy" }
+  },
+  "vehicles": [
+    {
+      "id": "hyundai:tucson:2025:us",
+      "models": ["Tucson"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:tucson-2025-17", "diameter": 17, "width": 7, "tires": {"front": "235/65R17"}, "availability": "standard", "trims": ["SE"], "evidence": ["tucson-2025-specs"] },
+        { "design": "wheel:tucson-2025-17-hybrid", "diameter": 17, "width": 7, "tires": {"front": "235/65R17"}, "availability": "standard", "trims": ["HEV Blue"], "evidence": ["tucson-2025-specs"] },
+        { "design": "wheel:tucson-2025-18", "diameter": 18, "width": 7.5, "tires": {"front": "245/60R18"}, "availability": "standard", "trims": ["SEL", "PHEV SEL", "HEV SEL Convenience"], "evidence": ["tucson-2025-specs"] },
+        { "design": "wheel:tucson-2025-18-xrt", "diameter": 18, "width": 7.5, "tires": {"front": "245/60R18"}, "availability": "standard", "trims": ["XRT"], "evidence": ["tucson-2025-specs"] },
+        { "design": "wheel:tucson-2025-19", "diameter": 19, "width": 7.5, "tires": {"front": "235/55R19"}, "availability": "standard", "trims": ["Limited"], "evidence": ["tucson-2025-specs"] },
+        { "design": "wheel:tucson-2025-19-n-line", "diameter": 19, "width": 7.5, "tires": {"front": "235/55R19"}, "availability": "standard", "trims": ["N Line"], "evidence": ["tucson-2025-specs"] }
+      ]
+    },
+    {
+      "id": "hyundai:tucson:2022:us",
+      "models": ["Tucson"],
+      "years": [2022, 2022],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:tucson-2022-17", "diameter": 17, "width": 7, "tires": {"front": "235/65R17"}, "availability": "standard", "trims": ["SE", "SEL"], "evidence": ["tucson-2022-guide", "tucson-2022-guide-march"] },
+        { "design": "wheel:tucson-2022-17-hybrid", "diameter": 17, "width": 7, "tires": {"front": "235/65R17"}, "availability": "standard", "trims": ["Blue"], "evidence": ["tucson-2022-guide", "tucson-2022-guide-march"] },
+        { "design": "wheel:tucson-2022-19", "diameter": 19, "width": 7.5, "tires": {"front": "235/55R19"}, "availability": "standard", "trims": ["SEL PHEV", "SEL Convenience", "Limited"], "evidence": ["tucson-2022-guide", "tucson-2022-guide-march"] },
+        { "design": "wheel:tucson-2022-19-n-line", "diameter": 19, "width": 7.5, "tires": {"front": "235/55R19"}, "availability": "standard", "trims": ["N Line"], "evidence": ["tucson-2022-guide", "tucson-2022-guide-march"] },
+        { "design": "wheel:tucson-2022-19-xrt", "finish": "black", "diameter": 19, "availability": "standard", "trims": ["XRT"], "evidence": ["tucson-2022-xrt"] }
+      ]
+    },
+    {
+      "id": "hyundai:palisade:2026:us",
+      "models": ["Palisade"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:palisade-2026-18", "diameter": 18, "width": 8, "tires": {"front": "235/65R18"}, "availability": "standard", "trims": ["SE", "SEL", "SEL Premium"], "evidence": ["palisade-2026-specs"] },
+        { "design": "wheel:palisade-2026-18-hybrid", "diameter": 18, "width": 8, "tires": {"front": "235/65R18"}, "availability": "standard", "trims": ["Blue HEV SEL Premium"], "evidence": ["palisade-2026-specs"] },
+        { "design": "wheel:palisade-2026-18-xrt-pro", "diameter": 18, "width": 7.5, "tires": {"front": "255/60R18"}, "availability": "standard", "trims": ["XRT PRO"], "evidence": ["palisade-2026-specs"] },
+        { "design": "wheel:palisade-2026-20", "diameter": 20, "width": 8, "tires": {"front": "255/50R20"}, "availability": "standard", "trims": ["Limited"], "evidence": ["palisade-2026-specs"] },
+        { "design": "wheel:palisade-2026-21", "diameter": 21, "width": 8.5, "tires": {"front": "265/45R21"}, "availability": "standard", "trims": ["Calligraphy"], "evidence": ["palisade-2026-specs"] }
+      ]
+    },
+    {
+      "id": "hyundai:palisade-hybrid:2026:us",
+      "models": ["Palisade Hybrid AWD", "Palisade Hybrid FWD"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:palisade-2026-18-hybrid", "diameter": 18, "width": 8, "tires": {"front": "235/65R18"}, "availability": "standard", "trims": ["Blue HEV SEL Premium"], "evidence": ["palisade-2026-specs"] },
+        { "design": "wheel:palisade-2026-20", "diameter": 20, "width": 8, "tires": {"front": "255/50R20"}, "availability": "standard", "trims": ["Limited"], "evidence": ["palisade-2026-specs"] },
+        { "design": "wheel:palisade-2026-21", "diameter": 21, "width": 8.5, "tires": {"front": "265/45R21"}, "availability": "standard", "trims": ["Calligraphy"], "evidence": ["palisade-2026-specs"] }
+      ]
+    },
+    {
+      "id": "hyundai:palisade-hybrid-blue:2026:us",
+      "models": ["Palisade Hybrid FWD Blue"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:palisade-2026-18-hybrid", "diameter": 18, "width": 8, "tires": {"front": "235/65R18"}, "availability": "standard", "trims": ["Blue HEV SEL Premium"], "evidence": ["palisade-2026-specs"] }
+      ]
+    },
+    {
+      "id": "hyundai:palisade-xrt-pro:2026:us",
+      "models": ["Palisade XRT Pro"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:palisade-2026-18-xrt-pro", "diameter": 18, "width": 7.5, "tires": {"front": "255/60R18"}, "availability": "standard", "trims": ["XRT PRO"], "evidence": ["palisade-2026-specs"] }
+      ]
+    },
+    {
+      "id": "hyundai:palisade:2020:us",
+      "models": ["Palisade"],
+      "years": [2020, 2020],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:palisade-2020-18", "diameter": 18, "width": 7.5, "tires": {"front": "245/60R18"}, "availability": "standard", "trims": ["SE", "SEL"], "evidence": ["palisade-2020-features"] },
+        { "design": "wheel:palisade-2020-20", "diameter": 20, "width": 7.5, "tires": {"front": "245/50R20"}, "availability": "optional", "trims": ["SEL"], "evidence": ["palisade-2020-features"] },
+        { "design": "wheel:palisade-2020-20", "diameter": 20, "width": 7.5, "tires": {"front": "245/50R20"}, "availability": "standard", "trims": ["Limited"], "evidence": ["palisade-2020-features"] }
+      ]
+    },
+    {
+      "id": "hyundai:sonata:2026:us",
+      "models": ["Sonata"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:sonata-2026-16", "diameter": 16, "width": 6.5, "tires": {"front": "205/65R16"}, "availability": "standard", "trims": ["SE"], "evidence": ["sonata-2026-specs"] },
+        { "design": "wheel:sonata-2026-18", "diameter": 18, "width": 7.5, "tires": {"front": "235/45R18"}, "availability": "standard", "trims": ["SEL Sport"], "evidence": ["sonata-2026-specs"] },
+        { "design": "wheel:sonata-2026-19-n-line", "diameter": 19, "width": 8, "tires": {"front": "245/40R19"}, "availability": "standard", "trims": ["N Line"], "evidence": ["sonata-2026-specs"] },
+        { "design": "wheel:sonata-2026-16-hybrid", "diameter": 16, "width": 6.5, "tires": {"front": "205/65R16"}, "availability": "standard", "trims": ["Blue Hybrid"], "evidence": ["sonata-2026-specs"] },
+        { "design": "wheel:sonata-2026-17-hybrid", "diameter": 17, "width": 7, "tires": {"front": "215/55R17"}, "availability": "standard", "trims": ["SEL Hybrid", "Limited Hybrid"], "evidence": ["sonata-2026-specs"] }
+      ]
+    },
+    {
+      "id": "hyundai:sonata-hybrid:2026:us",
+      "models": ["Sonata Hybrid"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:sonata-2026-16-hybrid", "diameter": 16, "width": 6.5, "tires": {"front": "205/65R16"}, "availability": "standard", "trims": ["Blue Hybrid"], "evidence": ["sonata-2026-specs"] },
+        { "design": "wheel:sonata-2026-17-hybrid", "diameter": 17, "width": 7, "tires": {"front": "215/55R17"}, "availability": "standard", "trims": ["SEL Hybrid", "Limited Hybrid"], "evidence": ["sonata-2026-specs"] }
+      ]
+    },
+    {
+      "id": "hyundai:sonata:2024:us",
+      "models": ["Sonata"],
+      "years": [2024, 2024],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:sonata-2024-17", "diameter": 17, "width": 7, "tires": {"front": "215/55R17"}, "availability": "standard", "trims": ["SEL"], "evidence": ["sonata-2024-specs"] },
+        { "design": "wheel:sonata-2024-18", "diameter": 18, "width": 7.5, "tires": {"front": "235/45R18"}, "availability": "optional", "trims": ["SEL"], "package": "SEL Convenience", "evidence": ["sonata-2024-specs"] },
+        { "design": "wheel:sonata-2024-19-n-line", "diameter": 19, "width": 8, "tires": {"front": "245/40R19"}, "availability": "standard", "trims": ["N Line"], "evidence": ["sonata-2024-specs"] },
+        { "design": "wheel:sonata-2024-17-hybrid", "diameter": 17, "width": 7, "tires": {"front": "215/55R17"}, "availability": "standard", "trims": ["SEL Hybrid", "Limited Hybrid"], "evidence": ["sonata-2024-specs"] }
+      ]
+    },
+    {
+      "id": "hyundai:sonata-hybrid:2024:us",
+      "models": ["Sonata Hybrid"],
+      "years": [2024, 2024],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:sonata-2024-17-hybrid", "diameter": 17, "width": 7, "tires": {"front": "215/55R17"}, "availability": "standard", "trims": ["SEL Hybrid", "Limited Hybrid"], "evidence": ["sonata-2024-specs"] }
+      ]
+    },
+    {
+      "id": "hyundai:kona:2024:us",
+      "models": ["Kona"],
+      "years": [2024, 2024],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:kona-2024-17", "diameter": 17, "width": 7, "tires": {"front": "215/60R17"}, "availability": "standard", "trims": ["SE"], "evidence": ["kona-2024-features"] },
+        { "design": "wheel:kona-2024-18", "diameter": 18, "width": 7, "tires": {"front": "215/55R18"}, "availability": "standard", "trims": ["SEL", "SEL Convenience"], "evidence": ["kona-2024-features"] },
+        { "design": "wheel:kona-2024-19-n-line", "diameter": 19, "width": 7.5, "tires": {"front": "235/45R19"}, "availability": "standard", "trims": ["N Line"], "evidence": ["kona-2024-features"] },
+        { "design": "wheel:kona-2024-19-limited", "diameter": 19, "width": 7.5, "tires": {"front": "235/45R19"}, "availability": "standard", "trims": ["Limited"], "evidence": ["kona-2024-features"] }
+      ]
+    },
+    {
+      "id": "hyundai:santa-fe:2024:us",
+      "models": ["Santa Fe"],
+      "years": [2024, 2024],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:santa-fe-2024-18", "diameter": 18, "width": 7.5, "tires": {"front": "235/60R18"}, "availability": "standard", "trims": ["SE", "SEL"], "evidence": ["santa-fe-2024-features"] },
+        { "design": "wheel:santa-fe-2024-18-hybrid", "diameter": 18, "width": 7.5, "tires": {"front": "235/60R18"}, "availability": "standard", "trims": ["HEV SEL"], "evidence": ["santa-fe-2024-features"] },
+        { "design": "wheel:santa-fe-2024-18-xrt", "diameter": 18, "width": 7.5, "tires": {"front": "245/60R18"}, "availability": "standard", "trims": ["XRT"], "evidence": ["santa-fe-2024-features"] },
+        { "design": "wheel:santa-fe-2024-20", "diameter": 20, "width": 8.5, "tires": {"front": "255/45R20"}, "availability": "standard", "trims": ["Limited", "Limited HEV"], "evidence": ["santa-fe-2024-features"] },
+        { "design": "wheel:santa-fe-2024-21", "diameter": 21, "width": 8.5, "tires": {"front": "245/45R21"}, "availability": "standard", "trims": ["Calligraphy"], "evidence": ["santa-fe-2024-features"] },
+        { "design": "wheel:santa-fe-2024-20-calligraphy-hybrid", "diameter": 20, "width": 8.5, "tires": {"front": "255/45R20"}, "availability": "standard", "trims": ["Calligraphy HEV"], "evidence": ["santa-fe-2024-features"] }
+      ]
+    },
+    {
+      "id": "hyundai:santa-fe-hybrid:2024:us",
+      "models": ["Santa Fe Hybrid AWD", "Santa Fe Hybrid FWD"],
+      "years": [2024, 2024],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:santa-fe-2024-18-hybrid", "diameter": 18, "width": 7.5, "tires": {"front": "235/60R18"}, "availability": "standard", "trims": ["HEV SEL"], "evidence": ["santa-fe-2024-features"] },
+        { "design": "wheel:santa-fe-2024-20", "diameter": 20, "width": 8.5, "tires": {"front": "255/45R20"}, "availability": "standard", "trims": ["Limited HEV"], "evidence": ["santa-fe-2024-features"] },
+        { "design": "wheel:santa-fe-2024-20-calligraphy-hybrid", "diameter": 20, "width": 8.5, "tires": {"front": "255/45R20"}, "availability": "standard", "trims": ["Calligraphy HEV"], "evidence": ["santa-fe-2024-features"] }
+      ]
+    },
+    {
+      "id": "hyundai:santa-fe-xrt:2024:us",
+      "models": ["Santa Fe AWD XRT"],
+      "years": [2024, 2024],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:santa-fe-2024-18-xrt", "diameter": 18, "width": 7.5, "tires": {"front": "245/60R18"}, "availability": "standard", "trims": ["XRT"], "evidence": ["santa-fe-2024-features"] }
+      ]
+    },
+    {
+      "id": "hyundai:elantra:2021:us",
+      "models": ["Elantra"],
+      "years": [2021, 2021],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:elantra-2021-15", "diameter": 15, "width": 6, "tires": {"front": "195/65R15"}, "availability": "standard", "trims": ["SE"], "evidence": ["elantra-2021-features"] },
+        { "design": "wheel:elantra-2021-16", "diameter": 16, "width": 6.5, "tires": {"front": "205/55R16"}, "availability": "standard", "trims": ["SEL", "SEL HEV"], "evidence": ["elantra-2021-features"] },
+        { "design": "wheel:elantra-2021-17", "diameter": 17, "width": 7, "tires": {"front": "225/45R17"}, "availability": "optional", "trims": ["SEL"], "evidence": ["elantra-2021-features"] },
+        { "design": "wheel:elantra-2021-17", "diameter": 17, "width": 7, "tires": {"front": "225/45R17"}, "availability": "standard", "trims": ["Limited", "Limited HEV"], "evidence": ["elantra-2021-features"] },
+        { "design": "wheel:elantra-2021-18-n-line", "diameter": 18, "width": 7.5, "tires": {"front": "235/40R18"}, "availability": "standard", "trims": ["N Line"], "evidence": ["elantra-2021-features"] }
+      ]
+    },
+    {
+      "id": "hyundai:ioniq-5:2025:us",
+      "models": ["Ioniq 5"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:ioniq-5-2025-18-xrt", "diameter": 18, "width": 7.5, "tires": {"front": "235/60R18"}, "availability": "standard", "trims": ["XRT"], "evidence": ["ioniq-5-2025-specs"] },
+        { "design": "wheel:ioniq-5-2025-19", "diameter": 19, "width": 7.5, "tires": {"front": "235/55R19"}, "availability": "standard", "trims": ["SE", "SEL", "Limited RWD"], "evidence": ["ioniq-5-2025-specs"] },
+        { "design": "wheel:ioniq-5-2025-20", "diameter": 20, "width": 8.5, "tires": {"front": "255/45R20"}, "availability": "standard", "trims": ["Limited AWD"], "evidence": ["ioniq-5-2025-specs"] }
+      ]
+    },
+    {
+      "id": "hyundai:ioniq-5-rwd:2025:us",
+      "models": ["Ioniq 5 RWD"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:ioniq-5-2025-19", "diameter": 19, "width": 7.5, "tires": {"front": "235/55R19"}, "availability": "standard", "trims": ["SE", "SEL", "Limited RWD"], "evidence": ["ioniq-5-2025-specs"] }
+      ]
+    },
+    {
+      "id": "hyundai:ioniq-5-xrt:2025:us",
+      "models": ["Ioniq 5 AWD XRT"],
+      "years": [2025, 2025],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:ioniq-5-2025-18-xrt", "diameter": 18, "width": 7.5, "tires": {"front": "235/60R18"}, "availability": "standard", "trims": ["XRT"], "evidence": ["ioniq-5-2025-specs"] }
+      ]
+    },
+    {
+      "id": "hyundai:tucson:2019:us",
+      "models": ["Tucson"],
+      "years": [2019, 2019],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:tucson-2019-17", "diameter": 17, "width": 7, "tires": {"front": "225/60R17"}, "availability": "standard", "trims": ["SE", "Value"], "evidence": ["tucson-2019-specs", "tucson-2019-pricing"] },
+        { "design": "wheel:tucson-2019-18", "diameter": 18, "tires": {"front": "225/55R18"}, "availability": "standard", "trims": ["SEL"], "evidence": ["tucson-2019-specs", "tucson-2019-pricing"] },
+        { "design": "wheel:tucson-2019-19", "diameter": 19, "width": 7.5, "tires": {"front": "245/45R19"}, "availability": "standard", "trims": ["Sport", "Limited"], "evidence": ["tucson-2019-specs", "tucson-2019-pricing"] }
+      ]
+    },
+    {
+      "id": "hyundai:santa-fe:2021:us",
+      "models": ["Santa Fe"],
+      "years": [2021, 2021],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:santa-fe-2021-17-hybrid", "diameter": 17, "width": 7, "tires": {"front": "235/65R17"}, "availability": "standard", "trims": ["SEL HEV"], "evidence": ["santa-fe-2021-features"] },
+        { "design": "wheel:santa-fe-2021-18", "diameter": 18, "width": 7.5, "tires": {"front": "235/60R18"}, "availability": "standard", "trims": ["SE", "SEL"], "evidence": ["santa-fe-2021-features"] },
+        { "design": "wheel:santa-fe-2021-19", "diameter": 19, "width": 7.5, "tires": {"front": "235/55R19"}, "availability": "standard", "trims": ["Limited", "Limited HEV"], "evidence": ["santa-fe-2021-features"] },
+        { "design": "wheel:santa-fe-2021-19-calligraphy", "diameter": 19, "availability": "optional", "trims": ["Calligraphy"], "evidence": ["santa-fe-2021-pricing"] },
+        { "design": "wheel:santa-fe-2021-20", "diameter": 20, "width": 8, "tires": {"front": "255/45R20"}, "availability": "standard", "trims": ["Calligraphy"], "evidence": ["santa-fe-2021-features", "santa-fe-2021-pricing"] }
+      ]
+    },
+    {
+      "id": "hyundai:elantra:2019:us",
+      "models": ["Elantra"],
+      "years": [2019, 2019],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:elantra-2019-15-steel", "diameter": 15, "width": 6, "tires": {"front": "P195/65R15"}, "availability": "standard", "trims": ["SE"], "evidence": ["elantra-2019-specs"] },
+        { "design": "wheel:elantra-2019-15-eco", "diameter": 15, "width": 6, "tires": {"front": "P195/65R15"}, "availability": "standard", "trims": ["Eco"], "evidence": ["elantra-2019-specs"] },
+        { "design": "wheel:elantra-2019-16", "diameter": 16, "width": 6.5, "tires": {"front": "P205/55R16"}, "availability": "standard", "trims": ["SEL", "Value"], "evidence": ["elantra-2019-specs"] },
+        { "design": "wheel:elantra-2019-17", "diameter": 17, "width": 7, "tires": {"front": "P225/45R17"}, "availability": "standard", "trims": ["Limited"], "evidence": ["elantra-2019-specs"] },
+        { "design": "wheel:elantra-2019-18-sport", "diameter": 18, "width": 7.5, "tires": {"front": "P225/40R18"}, "availability": "standard", "trims": ["Sport"], "evidence": ["elantra-2019-specs"] }
+      ]
+    },
+    {
+      "id": "hyundai:veloster:2019:us",
+      "models": ["Veloster"],
+      "years": [2019, 2019],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:veloster-2019-17", "diameter": 17, "width": 7, "tires": {"front": "215/45R17"}, "availability": "standard", "trims": ["2.0"], "evidence": ["veloster-2019-specs"] },
+        { "design": "wheel:veloster-2019-18-premium", "diameter": 18, "width": 7.5, "tires": {"front": "225/40R18"}, "availability": "standard", "trims": ["2.0 Premium"], "evidence": ["veloster-2019-specs"] },
+        { "design": "wheel:veloster-2019-18-r-spec", "diameter": 18, "width": 7.5, "tires": {"front": "225/40R18"}, "availability": "standard", "trims": ["R-Spec"], "evidence": ["veloster-2019-specs"] },
+        { "design": "wheel:veloster-2019-18-turbo", "diameter": 18, "width": 7.5, "tires": {"front": "225/40R18"}, "availability": "standard", "trims": ["Turbo", "Turbo Ultimate"], "evidence": ["veloster-2019-specs"] }
+      ]
+    },
+    {
+      "id": "hyundai:veloster-n:2019:us",
+      "models": ["Veloster N"],
+      "years": [2019, 2019],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": ["wheel"],
+      "wheels": [
+        { "design": "wheel:veloster-n-2019-18", "diameter": 18, "width": 7.5, "tires": {"front": "225/40R18"}, "availability": "standard", "evidence": ["veloster-n-2019-specs"] },
+        { "design": "wheel:veloster-n-2019-19", "diameter": 19, "width": 8, "tires": {"front": "235/35R19"}, "availability": "optional", "evidence": ["veloster-n-2019-specs"] }
+      ]
+    }
+  ]
+}

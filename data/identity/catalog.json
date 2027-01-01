@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-09-us-catalog-body-lines",
+  "revision": "2027-01-01-us-2027-lines-defender-130",
   "identities": [
     {
       "id": "bmw:4",
@@ -211,7 +211,7 @@
       "kind": "line",
       "makeId": 502,
       "vehicleTypeId": 2,
-      "name": "Hurac\u00e1n",
+      "name": "Huracán",
       "names": [
         "Huracan"
       ],
@@ -224,7 +224,7 @@
       "kind": "generation",
       "makeId": 502,
       "vehicleTypeId": 2,
-      "name": "Hurac\u00e1n generation",
+      "name": "Huracán generation",
       "names": [],
       "evidenceIds": [
         "oem:4"
@@ -570,9 +570,27 @@
         "Dzire"
       ],
       "evidenceIds": [
-        "coverage:16"
+        "coverage:16",
+        "cohort:3233934283:dzire:2017:IN",
+        "cohort:3233934283:dzire:2018:IN",
+        "cohort:3233934283:dzire:2019:IN",
+        "cohort:3233934283:dzire:2020:IN",
+        "cohort:3233934283:dzire:2021:IN",
+        "cohort:3233934283:dzire:2022:IN",
+        "cohort:3233934283:dzire:2023:IN",
+        "cohort:3233934283:dzire:2024:IN",
+        "cohort:3233934283:dzire:2025:IN"
       ],
       "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
         2026
       ],
       "markets": [
@@ -590,9 +608,23 @@
         "S-Presso"
       ],
       "evidenceIds": [
-        "coverage:17"
+        "coverage:17",
+        "cohort:3233934283:s-presso:2019:IN",
+        "cohort:3233934283:s-presso:2020:IN",
+        "cohort:3233934283:s-presso:2021:IN",
+        "cohort:3233934283:s-presso:2022:IN",
+        "cohort:3233934283:s-presso:2023:IN",
+        "cohort:3233934283:s-presso:2024:IN",
+        "cohort:3233934283:s-presso:2025:IN"
       ],
       "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
         2026
       ],
       "markets": [
@@ -610,9 +642,17 @@
         "Brezza"
       ],
       "evidenceIds": [
-        "coverage:18"
+        "coverage:18",
+        "cohort:3233934283:brezza:2022:IN",
+        "cohort:3233934283:brezza:2023:IN",
+        "cohort:3233934283:brezza:2024:IN",
+        "cohort:3233934283:brezza:2025:IN"
       ],
       "years": [
+        2022,
+        2023,
+        2024,
+        2025,
         2026
       ],
       "markets": [
@@ -630,9 +670,27 @@
         "Ertiga"
       ],
       "evidenceIds": [
-        "coverage:19"
+        "coverage:19",
+        "cohort:3233934283:ertiga:2017:IN",
+        "cohort:3233934283:ertiga:2018:IN",
+        "cohort:3233934283:ertiga:2019:IN",
+        "cohort:3233934283:ertiga:2020:IN",
+        "cohort:3233934283:ertiga:2021:IN",
+        "cohort:3233934283:ertiga:2022:IN",
+        "cohort:3233934283:ertiga:2023:IN",
+        "cohort:3233934283:ertiga:2024:IN",
+        "cohort:3233934283:ertiga:2025:IN"
       ],
       "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
         2026
       ],
       "markets": [
@@ -650,9 +708,23 @@
         "XL6"
       ],
       "evidenceIds": [
-        "coverage:20"
+        "coverage:20",
+        "cohort:3233934283:xl6:2019:IN",
+        "cohort:3233934283:xl6:2020:IN",
+        "cohort:3233934283:xl6:2021:IN",
+        "cohort:3233934283:xl6:2022:IN",
+        "cohort:3233934283:xl6:2023:IN",
+        "cohort:3233934283:xl6:2024:IN",
+        "cohort:3233934283:xl6:2025:IN"
       ],
       "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
         2026
       ],
       "markets": [
@@ -740,11 +812,15 @@
       "names": [],
       "evidenceIds": [
         "coverage:defender-130",
-        "coverage:defender-modern-shape"
+        "coverage:defender-modern-shape",
+        "coverage:defender-130-epa"
       ],
       "years": [
         2023,
-        2025
+        2024,
+        2025,
+        2026,
+        2027
       ],
       "markets": [
         "US"
@@ -766,10 +842,15 @@
       ],
       "evidenceIds": [
         "coverage:defender-130",
-        "coverage:defender-modern-shape"
+        "coverage:defender-modern-shape",
+        "coverage:defender-130-epa"
       ],
       "years": [
-        2023
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
       ],
       "yearBasis": "model-year",
       "bodyStyle": "Five-door extended SUV",
@@ -1140,9 +1221,23 @@
         "Nexon"
       ],
       "evidenceIds": [
-        "cohort:4217729568:nexon:2026:IN"
+        "cohort:4217729568:nexon:2026:IN",
+        "cohort:4217729568:nexon:2017:IN",
+        "cohort:4217729568:nexon:2018:IN",
+        "cohort:4217729568:nexon:2020:IN",
+        "cohort:4217729568:nexon:2021:IN",
+        "cohort:4217729568:nexon:2023:IN",
+        "cohort:4217729568:nexon:2024:IN"
       ],
       "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
         2026
       ],
       "markets": [
@@ -1200,9 +1295,21 @@
         "Nexon.ev"
       ],
       "evidenceIds": [
-        "cohort:4217729568:nexon-ev:2026:IN"
+        "cohort:4217729568:nexon-ev:2026:IN",
+        "cohort:4217729568:nexon-ev:2020:IN",
+        "cohort:4217729568:nexon-ev:2021:IN",
+        "cohort:4217729568:nexon-ev:2022:IN",
+        "cohort:4217729568:nexon-ev:2023:IN",
+        "cohort:4217729568:nexon-ev:2024:IN",
+        "cohort:4217729568:nexon-ev:2025:IN"
       ],
       "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
         2026
       ],
       "markets": [
@@ -1220,9 +1327,13 @@
         "Punch.ev"
       ],
       "evidenceIds": [
-        "cohort:4217729568:punch-ev:2026:IN"
+        "cohort:4217729568:punch-ev:2026:IN",
+        "cohort:4217729568:punch-ev:2024:IN",
+        "cohort:4217729568:punch-ev:2025:IN"
       ],
       "years": [
+        2024,
+        2025,
         2026
       ],
       "markets": [
@@ -1280,9 +1391,15 @@
         "Innova Hycross"
       ],
       "evidenceIds": [
-        "cohort:448:innova-hycross:2025:IN"
+        "cohort:448:innova-hycross:2025:IN",
+        "cohort:448:innova-hycross:2022:IN",
+        "cohort:448:innova-hycross:2023:IN",
+        "cohort:448:innova-hycross:2024:IN"
       ],
       "years": [
+        2022,
+        2023,
+        2024,
         2025
       ],
       "markets": [
@@ -1300,9 +1417,27 @@
         "Innova Crysta"
       ],
       "evidenceIds": [
-        "cohort:448:innova-crysta:2025:IN"
+        "cohort:448:innova-crysta:2025:IN",
+        "cohort:448:innova-crysta:2016:IN",
+        "cohort:448:innova-crysta:2017:IN",
+        "cohort:448:innova-crysta:2018:IN",
+        "cohort:448:innova-crysta:2019:IN",
+        "cohort:448:innova-crysta:2020:IN",
+        "cohort:448:innova-crysta:2021:IN",
+        "cohort:448:innova-crysta:2022:IN",
+        "cohort:448:innova-crysta:2023:IN",
+        "cohort:448:innova-crysta:2024:IN"
       ],
       "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
         2025
       ],
       "markets": [
@@ -1620,9 +1755,21 @@
         "Triber"
       ],
       "evidenceIds": [
+        "cohort:13647:triber:2019:IN",
+        "cohort:13647:triber:2020:IN",
+        "cohort:13647:triber:2021:IN",
+        "cohort:13647:triber:2022:IN",
+        "cohort:13647:triber:2023:IN",
+        "cohort:13647:triber:2024:IN",
         "cohort:13647:triber:2025:IN"
       ],
       "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
         2025
       ],
       "markets": [
@@ -1740,9 +1887,13 @@
         "Windsor EV"
       ],
       "evidenceIds": [
-        "cohort:100108:windsor-ev:2026:IN"
+        "cohort:100108:windsor-ev:2026:IN",
+        "cohort:100108:windsor-ev:2024:IN",
+        "cohort:100108:windsor-ev:2025:IN"
       ],
       "years": [
+        2024,
+        2025,
         2026
       ],
       "markets": [
@@ -2438,7 +2589,7 @@
       "parentId": "lexus:lx570:third:suv",
       "specification": {
         "trim": "Peak Special Edition",
-        "rawText": "LX 570 \u5dc5\u5cf0\u7279\u522b\u7248"
+        "rawText": "LX 570 巅峰特别版"
       },
       "bodyStyle": "suv"
     },
@@ -2652,9 +2803,17 @@
         "Alto K10"
       ],
       "evidenceIds": [
-        "cohort:3233934283:alto-k10:2026:IN"
+        "cohort:3233934283:alto-k10:2026:IN",
+        "cohort:3233934283:alto-k10:2022:IN",
+        "cohort:3233934283:alto-k10:2023:IN",
+        "cohort:3233934283:alto-k10:2024:IN",
+        "cohort:3233934283:alto-k10:2025:IN"
       ],
       "years": [
+        2022,
+        2023,
+        2024,
+        2025,
         2026
       ],
       "markets": [
@@ -2672,9 +2831,25 @@
         "Ciaz"
       ],
       "evidenceIds": [
-        "cohort:3233934283:ciaz:2025:IN"
+        "cohort:3233934283:ciaz:2025:IN",
+        "cohort:3233934283:ciaz:2017:IN",
+        "cohort:3233934283:ciaz:2018:IN",
+        "cohort:3233934283:ciaz:2019:IN",
+        "cohort:3233934283:ciaz:2020:IN",
+        "cohort:3233934283:ciaz:2021:IN",
+        "cohort:3233934283:ciaz:2022:IN",
+        "cohort:3233934283:ciaz:2023:IN",
+        "cohort:3233934283:ciaz:2024:IN"
       ],
       "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
         2025
       ],
       "markets": [
@@ -4417,6 +4592,7 @@
         "oem:audi-a5-sportback-first"
       ],
       "years": [
+        2009,
         2010,
         2011,
         2012,
@@ -4450,6 +4626,7 @@
         "oem:audi-a5-sportback-first"
       ],
       "years": [
+        2009,
         2010,
         2011,
         2012
@@ -4605,6 +4782,10 @@
         "oem:audi-a5-coupe-first"
       ],
       "years": [
+        2007,
+        2008,
+        2009,
+        2010,
         2011,
         2012,
         2013,
@@ -4636,6 +4817,10 @@
         "oem:audi-a5-coupe-first"
       ],
       "years": [
+        2007,
+        2008,
+        2009,
+        2010,
         2011,
         2012
       ],
@@ -7389,10 +7574,15 @@
       "names": [],
       "parentId": "chevrolet:silverado-ev",
       "evidenceIds": [
-        "oem:chevrolet-silverado-ev-first"
+        "oem:chevrolet-silverado-ev-first",
+        "nhtsa:chevrolet-silverado-ev-2025-2026",
+        "oem:chevrolet-silverado-ev-2027"
       ],
       "years": [
-        2024
+        2024,
+        2025,
+        2026,
+        2027
       ],
       "yearBasis": "catalog-year",
       "markets": [
@@ -7561,13 +7751,15 @@
       "names": [],
       "parentId": "genesis:electrified-gv70",
       "evidenceIds": [
-        "oem:genesis-electrified-gv70-first"
+        "oem:genesis-electrified-gv70-first",
+        "oem:genesis-electrified-gv70-first-facelift-2026"
       ],
       "years": [
         2022,
         2023,
         2024,
-        2025
+        2025,
+        2026
       ],
       "yearBasis": "catalog-year",
       "markets": [
@@ -7605,6 +7797,27 @@
         "US"
       ],
       "marketBasis": "registers"
+    },
+    {
+      "id": "genesis:electrified-gv70:first:facelift-2026",
+      "kind": "visual",
+      "makeId": 5083,
+      "vehicleTypeId": 7,
+      "name": "Genesis Electrified GV70 first generation 2026 facelift",
+      "names": [],
+      "parentId": "genesis:electrified-gv70:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first",
+        "oem:genesis-electrified-gv70-first-facelift-2026"
+      ],
+      "years": [
+        2026
+      ],
+      "yearBasis": "model-year",
+      "markets": [
+        "US"
+      ]
     },
     {
       "id": "genesis:gv60",
@@ -11705,6 +11918,7 @@
         "oem:porsche-taycan-turbo-cross-turismo-first"
       ],
       "years": [
+        2021,
         2022,
         2023,
         2024,
@@ -11734,6 +11948,7 @@
         "oem:porsche-taycan-turbo-cross-turismo-first"
       ],
       "years": [
+        2021,
         2022,
         2023,
         2024
@@ -14871,6 +15086,12 @@
         "Silverado 2500HD"
       ],
       "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
         2015,
         2016,
         2017,
@@ -14887,6 +15108,7 @@
       ],
       "yearBasis": "model-year",
       "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006",
         "gm:silverado-2500hd-name:2015-2019",
         "gm:silverado-2500hd-name:2020-2024"
       ]
@@ -14902,6 +15124,563 @@
       ],
       "evidenceIds": [
         "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "id": "suzuki:gsx1300r",
+      "kind": "line",
+      "makeId": 509,
+      "vehicleTypeId": 1,
+      "name": "GSX1300R",
+      "names": [
+        "GSX1300R"
+      ],
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "id": "kia:k9",
+      "kind": "line",
+      "makeId": 499,
+      "vehicleTypeId": 2,
+      "name": "K9",
+      "names": [
+        "K9"
+      ],
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "id": "chevrolet:camaro",
+      "kind": "line",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Camaro",
+      "names": [],
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1985-kit"
+      ]
+    },
+    {
+      "id": "chevrolet:camaro:third",
+      "kind": "generation",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Third generation Camaro",
+      "names": [],
+      "parentId": "chevrolet:camaro",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1985-kit",
+        "oem:chevrolet-camaro-1986-kit",
+        "oem:chevrolet-camaro-1987-kit",
+        "oem:chevrolet-camaro-1988-kit",
+        "oem:chevrolet-camaro-1989-kit",
+        "oem:chevrolet-camaro-1990-kit"
+      ]
+    },
+    {
+      "id": "chevrolet:camaro:third:coupe",
+      "kind": "derivative",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Camaro coupe",
+      "names": [],
+      "parentId": "chevrolet:camaro:third",
+      "bodyStyle": "coupe",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1985-kit",
+        "oem:chevrolet-camaro-1986-kit",
+        "oem:chevrolet-camaro-1987-kit",
+        "oem:chevrolet-camaro-1988-kit",
+        "oem:chevrolet-camaro-1989-kit",
+        "oem:chevrolet-camaro-1990-kit"
+      ]
+    },
+    {
+      "id": "chevrolet:camaro:third:coupe:iroc-z:us:1985",
+      "kind": "specification",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Camaro IROC-Z",
+      "names": [],
+      "parentId": "chevrolet:camaro:third:coupe",
+      "years": [
+        1985,
+        1986,
+        1987
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "coupe",
+      "specification": {
+        "trim": "IROC-Z",
+        "rawText": "Camaro Z28 with IROC Sport Equipment Package (RPO B4Z)"
+      },
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1985-kit",
+        "oem:chevrolet-camaro-1986-kit",
+        "oem:chevrolet-camaro-1987-kit"
+      ]
+    },
+    {
+      "id": "chevrolet:camaro:third:coupe:iroc-z:us:1985:exterior",
+      "kind": "visual",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Camaro IROC-Z",
+      "names": [],
+      "parentId": "chevrolet:camaro:third:coupe:iroc-z:us:1985",
+      "years": [
+        1985,
+        1986,
+        1987
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "coupe",
+      "appearanceRevision": "IROC-Z exterior on the 1985 front: air dam with fog lamps, ground-effects rocker moldings, 16-inch five-spoke aluminum wheels, IROC-Z door decals, rear spoiler",
+      "exteriorDifferences": [
+        "front_bumper",
+        "side_skirts",
+        "wheels",
+        "badges",
+        "lamps",
+        "spoiler"
+      ],
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1985-kit",
+        "oem:chevrolet-camaro-1986-kit",
+        "oem:chevrolet-camaro-1987-kit"
+      ]
+    },
+    {
+      "id": "chevrolet:camaro:third:coupe:iroc-z:us:1988",
+      "kind": "specification",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Camaro IROC-Z",
+      "names": [],
+      "parentId": "chevrolet:camaro:third:coupe",
+      "years": [
+        1988,
+        1989,
+        1990
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "coupe",
+      "specification": {
+        "trim": "IROC-Z",
+        "rawText": "Camaro IROC-Z Coupe"
+      },
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1988-kit",
+        "oem:chevrolet-camaro-1989-kit",
+        "oem:chevrolet-camaro-1990-kit"
+      ]
+    },
+    {
+      "id": "chevrolet:camaro:third:coupe:iroc-z:us:1988:exterior",
+      "kind": "visual",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Camaro IROC-Z",
+      "names": [],
+      "parentId": "chevrolet:camaro:third:coupe:iroc-z:us:1988",
+      "years": [
+        1988,
+        1989,
+        1990
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "coupe",
+      "appearanceRevision": "IROC-Z exterior from 1988: CAMARO lettering and fog lamps in the grille opening, black headlamp openings, IROC-Z door decals, specific tail lamps and rear spoiler",
+      "exteriorDifferences": [
+        "grille",
+        "badges",
+        "lamps",
+        "spoiler"
+      ],
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1988-kit",
+        "oem:chevrolet-camaro-1989-kit",
+        "oem:chevrolet-camaro-1990-kit"
+      ]
+    },
+    {
+      "id": "toyota:rav4",
+      "kind": "line",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "RAV4",
+      "names": [],
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026"
+      ]
+    },
+    {
+      "id": "toyota:rav4:sixth",
+      "kind": "generation",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "Sixth generation RAV4",
+      "names": [],
+      "parentId": "toyota:rav4",
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026"
+      ]
+    },
+    {
+      "id": "toyota:rav4:sixth:suv",
+      "kind": "derivative",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "RAV4 SUV",
+      "names": [],
+      "parentId": "toyota:rav4:sixth",
+      "bodyStyle": "suv",
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026"
+      ]
+    },
+    {
+      "id": "toyota:rav4:sixth:suv:gr-sport:na:2026",
+      "kind": "specification",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "RAV4 GR SPORT",
+      "names": [],
+      "parentId": "toyota:rav4:sixth:suv",
+      "years": [
+        2026
+      ],
+      "markets": [
+        "CA",
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "suv",
+      "specification": {
+        "trim": "GR SPORT",
+        "rawText": "RAV4 GR SPORT (plug-in hybrid, AWD)"
+      },
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026",
+        "oem:car-and-driver-rav4-gr-sport-2026"
+      ]
+    },
+    {
+      "id": "toyota:rav4:sixth:suv:gr-sport:na:2026:exterior",
+      "kind": "visual",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "RAV4 GR SPORT",
+      "names": [],
+      "parentId": "toyota:rav4:sixth:suv:gr-sport:na:2026",
+      "years": [
+        2026
+      ],
+      "markets": [
+        "CA",
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "suv",
+      "appearanceRevision": "GR SPORT exterior on the 2026 RAV4: front bumper and grille, black 20-inch wheels, larger rear spoiler",
+      "exteriorDifferences": [
+        "grille",
+        "front_bumper",
+        "wheels",
+        "spoiler"
+      ],
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026",
+        "oem:car-and-driver-rav4-gr-sport-2026"
+      ]
+    },
+    {
+      "id": "hyundai:palisade",
+      "kind": "line",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "Palisade",
+      "names": [],
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023"
+      ]
+    },
+    {
+      "id": "hyundai:palisade:first",
+      "kind": "generation",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "First generation Palisade",
+      "names": [],
+      "parentId": "hyundai:palisade",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023"
+      ]
+    },
+    {
+      "id": "hyundai:palisade:first:suv",
+      "kind": "derivative",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "Palisade SUV",
+      "names": [],
+      "parentId": "hyundai:palisade:first",
+      "bodyStyle": "suv",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023"
+      ]
+    },
+    {
+      "id": "hyundai:palisade:first:suv:xrt:us:2023",
+      "kind": "specification",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "Palisade XRT",
+      "names": [],
+      "parentId": "hyundai:palisade:first:suv",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "suv",
+      "specification": {
+        "trim": "XRT",
+        "rawText": "Palisade XRT"
+      },
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023",
+        "oem:hyundai-us-palisade-xrt-2024",
+        "oem:hyundai-us-palisade-xrt-2025"
+      ]
+    },
+    {
+      "id": "hyundai:palisade:first:suv:xrt:us:2023:exterior",
+      "kind": "visual",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "Palisade XRT",
+      "names": [],
+      "parentId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "suv",
+      "appearanceRevision": "XRT exterior on the restyled first Palisade: dark grille, lower bumpers, 20-inch wheels, black door garnish and roof rails, liftgate badge",
+      "exteriorDifferences": [
+        "grille",
+        "front_bumper",
+        "rear_bumper",
+        "wheels",
+        "badges",
+        "trim_color"
+      ],
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023",
+        "oem:hyundai-us-palisade-xrt-2024",
+        "oem:hyundai-us-palisade-xrt-2025"
+      ]
+    },
+    {
+      "id": "gmc:canyon",
+      "kind": "line",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon",
+      "names": [],
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2021"
+      ]
+    },
+    {
+      "id": "gmc:canyon:second",
+      "kind": "generation",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Second generation Canyon",
+      "names": [],
+      "parentId": "gmc:canyon",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2021"
+      ]
+    },
+    {
+      "id": "gmc:canyon:second:crew-cab",
+      "kind": "derivative",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon Crew Cab",
+      "names": [],
+      "parentId": "gmc:canyon:second",
+      "bodyStyle": "pickup",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2021"
+      ]
+    },
+    {
+      "id": "gmc:canyon:third",
+      "kind": "generation",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Third generation Canyon",
+      "names": [],
+      "parentId": "gmc:canyon",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2023"
+      ]
+    },
+    {
+      "id": "gmc:canyon:third:crew-cab",
+      "kind": "derivative",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon Crew Cab",
+      "names": [],
+      "parentId": "gmc:canyon:third",
+      "bodyStyle": "pickup",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2023"
+      ]
+    },
+    {
+      "id": "gmc:canyon:second:crew-cab:at4:us:2021",
+      "kind": "specification",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon AT4",
+      "names": [],
+      "parentId": "gmc:canyon:second:crew-cab",
+      "years": [
+        2021,
+        2022
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "pickup",
+      "specification": {
+        "trim": "AT4",
+        "rawText": "Canyon AT4 (Crew Cab, 4WD)"
+      },
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2021",
+        "oem:gmc-us-canyon-at4-2022"
+      ]
+    },
+    {
+      "id": "gmc:canyon:second:crew-cab:at4:us:2021:exterior",
+      "kind": "visual",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon AT4",
+      "names": [],
+      "parentId": "gmc:canyon:second:crew-cab:at4:us:2021",
+      "years": [
+        2021,
+        2022
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "pickup",
+      "appearanceRevision": "AT4 exterior on the 2021 Canyon: black chrome grille and surround, red front recovery hooks, 17-inch dark argent wheels, AT4 badges",
+      "exteriorDifferences": [
+        "grille",
+        "wheels",
+        "badges"
+      ],
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2021",
+        "oem:gmc-us-canyon-at4-2022"
+      ]
+    },
+    {
+      "id": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "kind": "specification",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon AT4",
+      "names": [],
+      "parentId": "gmc:canyon:third:crew-cab",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "pickup",
+      "specification": {
+        "trim": "AT4",
+        "rawText": "Canyon AT4 (Crew Cab, 4WD)"
+      },
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2023",
+        "oem:gmc-us-canyon-at4-2024",
+        "review:cars-com-canyon-at4-2025",
+        "review:cars-com-canyon-at4-2026"
+      ]
+    },
+    {
+      "id": "gmc:canyon:third:crew-cab:at4:us:2023:exterior",
+      "kind": "visual",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon AT4",
+      "names": [],
+      "parentId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "pickup",
+      "appearanceRevision": "AT4 exterior on the 2023 Canyon: its own grille, red front recovery hooks, 18-inch dark gray machined wheels, AT4 badges",
+      "exteriorDifferences": [
+        "grille",
+        "wheels",
+        "badges"
+      ],
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2023",
+        "oem:gmc-us-canyon-at4-2024",
+        "review:cars-com-canyon-at4-2025",
+        "review:cars-com-canyon-at4-2026"
       ]
     }
   ],
@@ -15055,6 +15834,28 @@
       "kind": "marketing-name",
       "evidenceIds": [
         "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "text": "Hayabusa",
+      "targetId": "suzuki:gsx1300r",
+      "kind": "marketing-name",
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "text": "Quoris",
+      "targetId": "kia:k9",
+      "kind": "marketing-name",
+      "years": [
+        2013,
+        2014,
+        2015
+      ],
+      "yearBasis": "model-year",
+      "evidenceIds": [
+        "kia:k9-quoris-name"
       ]
     }
   ],
@@ -15822,6 +16623,46 @@
       ]
     },
     {
+      "identityId": "lr:defender:l663:130",
+      "year": 2024,
+      "makeId": 444,
+      "modelId": 3231631023,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:defender-130-epa"
+      ]
+    },
+    {
+      "identityId": "lr:defender:l663:130",
+      "year": 2025,
+      "makeId": 444,
+      "modelId": 2341902269,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:defender-130-epa"
+      ]
+    },
+    {
+      "identityId": "lr:defender:l663:130",
+      "year": 2026,
+      "makeId": 444,
+      "modelId": 2341902269,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:defender-130-epa"
+      ]
+    },
+    {
+      "identityId": "lr:defender:l663:130",
+      "year": 2027,
+      "makeId": 444,
+      "modelId": 2889693437,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:defender-130-epa"
+      ]
+    },
+    {
       "identityId": "lr:defender:l663:octa",
       "year": 2025,
       "makeId": 444,
@@ -16163,6 +17004,66 @@
     },
     {
       "identityId": "cohort:13647:triber:catalog-year:IN",
+      "year": 2019,
+      "makeId": 13647,
+      "modelId": 4629267242,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:13647:triber:2019:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:13647:triber:catalog-year:IN",
+      "year": 2020,
+      "makeId": 13647,
+      "modelId": 4629267242,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:13647:triber:2020:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:13647:triber:catalog-year:IN",
+      "year": 2021,
+      "makeId": 13647,
+      "modelId": 4629267242,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:13647:triber:2021:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:13647:triber:catalog-year:IN",
+      "year": 2022,
+      "makeId": 13647,
+      "modelId": 4629267242,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:13647:triber:2022:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:13647:triber:catalog-year:IN",
+      "year": 2023,
+      "makeId": 13647,
+      "modelId": 4629267242,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:13647:triber:2023:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:13647:triber:catalog-year:IN",
+      "year": 2024,
+      "makeId": 13647,
+      "modelId": 4629267242,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:13647:triber:2024:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:13647:triber:catalog-year:IN",
       "year": 2025,
       "makeId": 13647,
       "modelId": 4629267242,
@@ -16229,6 +17130,26 @@
       "vehicleTypeId": 7,
       "evidenceIds": [
         "cohort:100108:windsor-ev:2026:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:100108:windsor-ev:catalog-year:IN",
+      "year": 2025,
+      "makeId": 100108,
+      "modelId": 3345219770,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:100108:windsor-ev:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:100108:windsor-ev:catalog-year:IN",
+      "year": 2024,
+      "makeId": 100108,
+      "modelId": 3345219770,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:100108:windsor-ev:2024:IN"
       ]
     },
     {
@@ -18929,6 +19850,26 @@
     },
     {
       "identityId": "audi:a5-sportback",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 3060558422,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback:first",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 3060558422,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback",
       "year": 2010,
       "makeId": 582,
       "modelId": 2109385260,
@@ -19256,6 +20197,86 @@
       "vehicleTypeId": 2,
       "evidenceIds": [
         "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2007,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:first",
+      "year": 2007,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2008,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:first",
+      "year": 2008,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:first",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2010,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:first",
+      "year": 2010,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
       ]
     },
     {
@@ -24377,6 +25398,66 @@
       ]
     },
     {
+      "identityId": "chevrolet:silverado-ev",
+      "year": 2025,
+      "makeId": 467,
+      "modelId": 2050842347,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "nhtsa:chevrolet-silverado-ev-2025-2026"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-ev:first",
+      "year": 2025,
+      "makeId": 467,
+      "modelId": 2050842347,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "nhtsa:chevrolet-silverado-ev-2025-2026"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-ev",
+      "year": 2026,
+      "makeId": 467,
+      "modelId": 2050842347,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "nhtsa:chevrolet-silverado-ev-2025-2026"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-ev:first",
+      "year": 2026,
+      "makeId": 467,
+      "modelId": 2050842347,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "nhtsa:chevrolet-silverado-ev-2025-2026"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-ev",
+      "year": 2027,
+      "makeId": 467,
+      "modelId": 2050842347,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:chevrolet-silverado-ev-2027"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-ev:first",
+      "year": 2027,
+      "makeId": 467,
+      "modelId": 2050842347,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:chevrolet-silverado-ev-2027"
+      ]
+    },
+    {
       "identityId": "ford:mustang-mach-e",
       "year": 2020,
       "makeId": 460,
@@ -24514,6 +25595,46 @@
       "vehicleTypeId": 2,
       "evidenceIds": [
         "oem:ford-mustang-mach-e-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-g80",
+      "year": 2021,
+      "makeId": 5083,
+      "modelId": 1547991358,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-g80:first",
+      "year": 2021,
+      "makeId": 5083,
+      "modelId": 1547991358,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-g80",
+      "year": 2022,
+      "makeId": 5083,
+      "modelId": 1547991358,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-g80:first",
+      "year": 2022,
+      "makeId": 5083,
+      "modelId": 1547991358,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
       ]
     },
     {
@@ -24656,6 +25777,38 @@
       "vehicleTypeId": 7,
       "evidenceIds": [
         "oem:genesis-electrified-gv70-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-gv70",
+      "year": 2026,
+      "makeId": 5083,
+      "modelId": 3023423525,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first-facelift-2026",
+        "fueleconomy-us:genesis-electrified-gv70-2026-2027"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-gv70:first",
+      "year": 2026,
+      "makeId": 5083,
+      "modelId": 3023423525,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first-facelift-2026",
+        "fueleconomy-us:genesis-electrified-gv70-2026-2027"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-gv70",
+      "year": 2027,
+      "makeId": 5083,
+      "modelId": 3023423525,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "fueleconomy-us:genesis-electrified-gv70-2026-2027"
       ]
     },
     {
@@ -28034,6 +29187,16 @@
       ]
     },
     {
+      "identityId": "mercedes-benz:cla",
+      "year": 2027,
+      "makeId": 449,
+      "modelId": 3019201177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "coverage:mercedes-benz-us-2027-epa"
+      ]
+    },
+    {
       "identityId": "mercedes-benz:eqb",
       "year": 2022,
       "makeId": 449,
@@ -28331,6 +29494,16 @@
       "vehicleTypeId": 2,
       "evidenceIds": [
         "oem:mercedes-benz-eqs-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqs",
+      "year": 2027,
+      "makeId": 449,
+      "modelId": 1153503736,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "coverage:mercedes-benz-us-2027-epa"
       ]
     },
     {
@@ -30769,6 +31942,66 @@
     },
     {
       "identityId": "porsche:cayenne-coupe",
+      "year": 2020,
+      "makeId": 584,
+      "modelId": 3807925062,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe:first",
+      "year": 2020,
+      "makeId": 584,
+      "modelId": 3807925062,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe",
+      "year": 2021,
+      "makeId": 584,
+      "modelId": 3807925062,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe:first",
+      "year": 2021,
+      "makeId": 584,
+      "modelId": 3807925062,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe",
+      "year": 2022,
+      "makeId": 584,
+      "modelId": 3807925062,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe:first",
+      "year": 2022,
+      "makeId": 584,
+      "modelId": 3807925062,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe",
       "year": 2023,
       "makeId": 584,
       "modelId": 1101256102,
@@ -31365,6 +32598,26 @@
       "vehicleTypeId": 2,
       "evidenceIds": [
         "oem:porsche-taycan-sport-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-turbo-cross-turismo",
+      "year": 2021,
+      "makeId": 584,
+      "modelId": 4436827934,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-turbo-cross-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-turbo-cross-turismo:first",
+      "year": 2021,
+      "makeId": 584,
+      "modelId": 4436827934,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-turbo-cross-turismo-first"
       ]
     },
     {
@@ -36469,6 +37722,66 @@
     },
     {
       "identityId": "chevrolet:silverado-2500hd",
+      "year": 2001,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2002,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2003,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2004,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2005,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2006,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
       "year": 2015,
       "makeId": 467,
       "modelId": 2286227581,
@@ -36845,6 +38158,1526 @@
       "vehicleTypeId": 2,
       "evidenceIds": [
         "suzuki:lapin-name:jp"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:dzire",
+      "year": 2017,
+      "makeId": 3233934283,
+      "modelId": 2021639177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:dzire:2017:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:dzire",
+      "year": 2018,
+      "makeId": 3233934283,
+      "modelId": 2021639177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:dzire:2018:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:dzire",
+      "year": 2019,
+      "makeId": 3233934283,
+      "modelId": 2021639177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:dzire:2019:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:dzire",
+      "year": 2020,
+      "makeId": 3233934283,
+      "modelId": 2021639177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:dzire:2020:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:dzire",
+      "year": 2021,
+      "makeId": 3233934283,
+      "modelId": 2021639177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:dzire:2021:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:dzire",
+      "year": 2022,
+      "makeId": 3233934283,
+      "modelId": 2021639177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:dzire:2022:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:dzire",
+      "year": 2023,
+      "makeId": 3233934283,
+      "modelId": 2021639177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:dzire:2023:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:dzire",
+      "year": 2024,
+      "makeId": 3233934283,
+      "modelId": 2021639177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:dzire:2024:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:dzire",
+      "year": 2025,
+      "makeId": 3233934283,
+      "modelId": 2021639177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:dzire:2025:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:s-presso",
+      "year": 2019,
+      "makeId": 3233934283,
+      "modelId": 1194879807,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:s-presso:2019:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:s-presso",
+      "year": 2020,
+      "makeId": 3233934283,
+      "modelId": 1194879807,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:s-presso:2020:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:s-presso",
+      "year": 2021,
+      "makeId": 3233934283,
+      "modelId": 1194879807,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:s-presso:2021:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:s-presso",
+      "year": 2022,
+      "makeId": 3233934283,
+      "modelId": 1194879807,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:s-presso:2022:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:s-presso",
+      "year": 2023,
+      "makeId": 3233934283,
+      "modelId": 1194879807,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:s-presso:2023:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:s-presso",
+      "year": 2024,
+      "makeId": 3233934283,
+      "modelId": 1194879807,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:s-presso:2024:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:s-presso",
+      "year": 2025,
+      "makeId": 3233934283,
+      "modelId": 1194879807,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:s-presso:2025:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:brezza",
+      "year": 2022,
+      "makeId": 3233934283,
+      "modelId": 3546204113,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:brezza:2022:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:brezza",
+      "year": 2023,
+      "makeId": 3233934283,
+      "modelId": 3546204113,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:brezza:2023:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:brezza",
+      "year": 2024,
+      "makeId": 3233934283,
+      "modelId": 3546204113,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:brezza:2024:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:brezza",
+      "year": 2025,
+      "makeId": 3233934283,
+      "modelId": 3546204113,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:brezza:2025:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:ertiga",
+      "year": 2017,
+      "makeId": 3233934283,
+      "modelId": 1035954311,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:ertiga:2017:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:ertiga",
+      "year": 2018,
+      "makeId": 3233934283,
+      "modelId": 1035954311,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:ertiga:2018:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:ertiga",
+      "year": 2019,
+      "makeId": 3233934283,
+      "modelId": 1035954311,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:ertiga:2019:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:ertiga",
+      "year": 2020,
+      "makeId": 3233934283,
+      "modelId": 1035954311,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:ertiga:2020:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:ertiga",
+      "year": 2021,
+      "makeId": 3233934283,
+      "modelId": 1035954311,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:ertiga:2021:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:ertiga",
+      "year": 2022,
+      "makeId": 3233934283,
+      "modelId": 1035954311,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:ertiga:2022:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:ertiga",
+      "year": 2023,
+      "makeId": 3233934283,
+      "modelId": 1035954311,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:ertiga:2023:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:ertiga",
+      "year": 2024,
+      "makeId": 3233934283,
+      "modelId": 1035954311,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:ertiga:2024:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:ertiga",
+      "year": 2025,
+      "makeId": 3233934283,
+      "modelId": 1035954311,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:ertiga:2025:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:xl6",
+      "year": 2019,
+      "makeId": 3233934283,
+      "modelId": 3945721295,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:xl6:2019:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:xl6",
+      "year": 2020,
+      "makeId": 3233934283,
+      "modelId": 3945721295,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:xl6:2020:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:xl6",
+      "year": 2021,
+      "makeId": 3233934283,
+      "modelId": 3945721295,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:xl6:2021:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:xl6",
+      "year": 2022,
+      "makeId": 3233934283,
+      "modelId": 3945721295,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:xl6:2022:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:xl6",
+      "year": 2023,
+      "makeId": 3233934283,
+      "modelId": 3945721295,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:xl6:2023:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:xl6",
+      "year": 2024,
+      "makeId": 3233934283,
+      "modelId": 3945721295,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:xl6:2024:IN"
+      ]
+    },
+    {
+      "identityId": "catalog:3233934283:xl6",
+      "year": 2025,
+      "makeId": 3233934283,
+      "modelId": 3945721295,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:3233934283:xl6:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:alto-k10:catalog-year:IN",
+      "year": 2022,
+      "makeId": 3233934283,
+      "modelId": 2940401595,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:alto-k10:2022:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:alto-k10:catalog-year:IN",
+      "year": 2023,
+      "makeId": 3233934283,
+      "modelId": 2940401595,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:alto-k10:2023:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:alto-k10:catalog-year:IN",
+      "year": 2024,
+      "makeId": 3233934283,
+      "modelId": 2940401595,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:alto-k10:2024:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:alto-k10:catalog-year:IN",
+      "year": 2025,
+      "makeId": 3233934283,
+      "modelId": 2940401595,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:alto-k10:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:ciaz:catalog-year:IN",
+      "year": 2017,
+      "makeId": 3233934283,
+      "modelId": 2910038416,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:ciaz:2017:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:ciaz:catalog-year:IN",
+      "year": 2018,
+      "makeId": 3233934283,
+      "modelId": 2910038416,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:ciaz:2018:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:ciaz:catalog-year:IN",
+      "year": 2019,
+      "makeId": 3233934283,
+      "modelId": 2910038416,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:ciaz:2019:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:ciaz:catalog-year:IN",
+      "year": 2020,
+      "makeId": 3233934283,
+      "modelId": 2910038416,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:ciaz:2020:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:ciaz:catalog-year:IN",
+      "year": 2021,
+      "makeId": 3233934283,
+      "modelId": 2910038416,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:ciaz:2021:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:ciaz:catalog-year:IN",
+      "year": 2022,
+      "makeId": 3233934283,
+      "modelId": 2910038416,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:ciaz:2022:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:ciaz:catalog-year:IN",
+      "year": 2023,
+      "makeId": 3233934283,
+      "modelId": 2910038416,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:ciaz:2023:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3233934283:ciaz:catalog-year:IN",
+      "year": 2024,
+      "makeId": 3233934283,
+      "modelId": 2910038416,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3233934283:ciaz:2024:IN"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 1999,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2000,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2001,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2002,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2003,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2004,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2005,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2006,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2007,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2008,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2009,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2010,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2011,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2012,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2013,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2014,
+      "makeId": 509,
+      "modelId": 2129057642,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2015,
+      "makeId": 509,
+      "modelId": 2129057642,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2016,
+      "makeId": 509,
+      "modelId": 2129057642,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2017,
+      "makeId": 509,
+      "modelId": 2129057642,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2018,
+      "makeId": 509,
+      "modelId": 2129057642,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2019,
+      "makeId": 509,
+      "modelId": 2129057642,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2020,
+      "makeId": 509,
+      "modelId": 2129057642,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2021,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2022,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2023,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2024,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2025,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2026,
+      "makeId": 509,
+      "modelId": 4032180045,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "suzuki:gsx1300r",
+      "year": 2027,
+      "makeId": 509,
+      "modelId": 2129057642,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "suzuki:gsx1300r-hayabusa-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2012,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2013,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2014,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2015,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2016,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2017,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2018,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2019,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2020,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2021,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2022,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2023,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2024,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2025,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2026,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "chevrolet:camaro:third:coupe:iroc-z:us:1985",
+      "year": 1985,
+      "makeId": 467,
+      "modelId": 2882142922,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1985-kit"
+      ]
+    },
+    {
+      "identityId": "chevrolet:camaro:third:coupe:iroc-z:us:1985",
+      "year": 1986,
+      "makeId": 467,
+      "modelId": 2882142922,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1986-kit"
+      ]
+    },
+    {
+      "identityId": "chevrolet:camaro:third:coupe:iroc-z:us:1985",
+      "year": 1987,
+      "makeId": 467,
+      "modelId": 2882142922,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1987-kit"
+      ]
+    },
+    {
+      "identityId": "chevrolet:camaro:third:coupe:iroc-z:us:1988",
+      "year": 1988,
+      "makeId": 467,
+      "modelId": 2882142922,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1988-kit"
+      ]
+    },
+    {
+      "identityId": "chevrolet:camaro:third:coupe:iroc-z:us:1988",
+      "year": 1989,
+      "makeId": 467,
+      "modelId": 2882142922,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1989-kit"
+      ]
+    },
+    {
+      "identityId": "chevrolet:camaro:third:coupe:iroc-z:us:1988",
+      "year": 1990,
+      "makeId": 467,
+      "modelId": 1829,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1990-kit"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nexon:catalog-year:IN",
+      "year": 2017,
+      "makeId": 4217729568,
+      "modelId": 4002707879,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:nexon:2017:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nexon:catalog-year:IN",
+      "year": 2018,
+      "makeId": 4217729568,
+      "modelId": 4002707879,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:nexon:2018:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nexon:catalog-year:IN",
+      "year": 2019,
+      "makeId": 4217729568,
+      "modelId": 4002707879,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:nexon:2018:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nexon:catalog-year:IN",
+      "year": 2020,
+      "makeId": 4217729568,
+      "modelId": 4002707879,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:nexon:2020:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nexon:catalog-year:IN",
+      "year": 2021,
+      "makeId": 4217729568,
+      "modelId": 4002707879,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:nexon:2021:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nexon:catalog-year:IN",
+      "year": 2022,
+      "makeId": 4217729568,
+      "modelId": 4002707879,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:nexon:2021:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nexon:catalog-year:IN",
+      "year": 2023,
+      "makeId": 4217729568,
+      "modelId": 4002707879,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:nexon:2023:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nexon:catalog-year:IN",
+      "year": 2024,
+      "makeId": 4217729568,
+      "modelId": 4002707879,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:nexon:2024:IN"
+      ]
+    },
+    {
+      "identityId": "toyota:rav4:sixth:suv:gr-sport:na:2026",
+      "year": 2026,
+      "makeId": 448,
+      "modelId": 2217,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026",
+        "oem:car-and-driver-rav4-gr-sport-2026"
+      ]
+    },
+    {
+      "identityId": "toyota:rav4:sixth:suv:gr-sport:na:2026",
+      "year": 2026,
+      "makeId": 448,
+      "modelId": 28070,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026",
+        "oem:car-and-driver-rav4-gr-sport-2026"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2023,
+      "makeId": 498,
+      "modelId": 25847,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023",
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2023,
+      "makeId": 498,
+      "modelId": 1209100718,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023",
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2023,
+      "makeId": 498,
+      "modelId": 2346352955,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023",
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2024,
+      "makeId": 498,
+      "modelId": 25847,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2024,
+      "makeId": 498,
+      "modelId": 1209100718,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2024,
+      "makeId": 498,
+      "modelId": 2346352955,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2025,
+      "makeId": 498,
+      "modelId": 25847,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2025",
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2025,
+      "makeId": 498,
+      "modelId": 1209100718,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2025",
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2025,
+      "makeId": 498,
+      "modelId": 2346352955,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2025",
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:second:crew-cab:at4:us:2021",
+      "year": 2021,
+      "makeId": 472,
+      "modelId": 4093,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2021"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:second:crew-cab:at4:us:2021",
+      "year": 2022,
+      "makeId": 472,
+      "modelId": 4093,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2022"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:second:crew-cab:at4:us:2021",
+      "year": 2022,
+      "makeId": 472,
+      "modelId": 4366060107,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2022"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2023,
+      "makeId": 472,
+      "modelId": 4093,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2023"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2023,
+      "makeId": 472,
+      "modelId": 4366060107,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2023"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2024,
+      "makeId": 472,
+      "modelId": 4093,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2024"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2024,
+      "makeId": 472,
+      "modelId": 4366060107,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2024"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2025,
+      "makeId": 472,
+      "modelId": 4093,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "review:cars-com-canyon-at4-2025",
+        "oem:gmc-us-canyon-at4-2024"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2025,
+      "makeId": 472,
+      "modelId": 4366060107,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "review:cars-com-canyon-at4-2025",
+        "oem:gmc-us-canyon-at4-2024"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2026,
+      "makeId": 472,
+      "modelId": 4093,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "review:cars-com-canyon-at4-2026",
+        "oem:gmc-us-canyon-at4-2024"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2026,
+      "makeId": 472,
+      "modelId": 4366060107,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "review:cars-com-canyon-at4-2026",
+        "oem:gmc-us-canyon-at4-2024"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2016,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2016:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2017,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2017:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2018,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2018:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2019,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2019:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2020,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2020:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2021,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2021:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2022,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2022:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2023,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2023:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2024,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2024:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-hycross:catalog-year:IN",
+      "year": 2022,
+      "makeId": 448,
+      "modelId": 3895839429,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-hycross:2022:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-hycross:catalog-year:IN",
+      "year": 2023,
+      "makeId": 448,
+      "modelId": 3895839429,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-hycross:2023:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-hycross:catalog-year:IN",
+      "year": 2024,
+      "makeId": 448,
+      "modelId": 3895839429,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-hycross:2024:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nexon-ev:catalog-year:IN",
+      "year": 2020,
+      "makeId": 4217729568,
+      "modelId": 1045991330,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:nexon-ev:2020:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nexon-ev:catalog-year:IN",
+      "year": 2021,
+      "makeId": 4217729568,
+      "modelId": 1045991330,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:nexon-ev:2021:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nexon-ev:catalog-year:IN",
+      "year": 2022,
+      "makeId": 4217729568,
+      "modelId": 1045991330,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:nexon-ev:2022:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nexon-ev:catalog-year:IN",
+      "year": 2023,
+      "makeId": 4217729568,
+      "modelId": 1045991330,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:nexon-ev:2023:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nexon-ev:catalog-year:IN",
+      "year": 2024,
+      "makeId": 4217729568,
+      "modelId": 1045991330,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:nexon-ev:2024:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:nexon-ev:catalog-year:IN",
+      "year": 2025,
+      "makeId": 4217729568,
+      "modelId": 1045991330,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:nexon-ev:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:punch-ev:catalog-year:IN",
+      "year": 2024,
+      "makeId": 4217729568,
+      "modelId": 4883574636,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:punch-ev:2024:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:4217729568:punch-ev:catalog-year:IN",
+      "year": 2025,
+      "makeId": 4217729568,
+      "modelId": 4883574636,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:4217729568:punch-ev:2025:IN"
       ]
     }
   ],
@@ -37305,6 +40138,48 @@
       "note": "September 2021 India market introduction begins deliveries of Taigun SUV. Catalog delivery year only; not Tiguan and not a blanket later-year/facelift assertion."
     },
     {
+      "id": "cohort:13647:triber:2019:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.autocarpro.in/analysis-sales/renault-triber-drives-past-100-000sales-mark-but-sees-demand-slowing-92207",
+      "retrievedAt": "2026-12-25",
+      "note": "Autocar Professional's analysis of 15 July 2022 dates the Triber's launch in India to 28 August 2019. The seven-seat MPV; not the Lodgy or the Kiger. Calendar catalog year 2019, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:13647:triber:2020:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.autocarpro.in/analysis-sales/renault-triber-drives-past-100-000sales-mark-but-sees-demand-slowing-92207",
+      "retrievedAt": "2026-12-25",
+      "note": "Autocar Professional's analysis of 15 July 2022 gives the Triber's Indian sales for each fiscal year from FY2020 to FY2022, after its launch on 28 August 2019. The seven-seat MPV; not the Lodgy or the Kiger. Calendar catalog year 2020, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:13647:triber:2021:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.autocarpro.in/analysis-sales/renault-triber-drives-past-100-000sales-mark-but-sees-demand-slowing-92207",
+      "retrievedAt": "2026-12-25",
+      "note": "Autocar Professional's analysis of 15 July 2022 gives the Triber's Indian sales for each fiscal year from FY2020 to FY2022, after its launch on 28 August 2019. The seven-seat MPV; not the Lodgy or the Kiger. Calendar catalog year 2021, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:13647:triber:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.renault.co.in/discover-renault/renault-in-india.html",
+      "retrievedAt": "2026-12-25",
+      "note": "Renault India's own history lists new Triber versions under 2022. The seven-seat MPV; not the Lodgy or the Kiger. Calendar catalog year 2022, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:13647:triber:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.rushlane.com/amp/renault-india-sales-dec-2022-decline-kwid-kiger-triber-12456977.html",
+      "retrievedAt": "2026-12-25",
+      "note": "Rushlane's sales report of 7 January 2023 names the Triber in Renault India's line-up at that date. The seven-seat MPV; not the Lodgy or the Kiger. Calendar catalog year 2023, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:13647:triber:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.autocarpro.in/analysis-sales/india-ranked-12th-in-renaults-top-15-markets-plots-new-models-to-regain-growth-121688",
+      "retrievedAt": "2026-12-25",
+      "note": "Autocar Professional gives the Triber's Indian sales for January to June 2024. The seven-seat MPV; not the Lodgy or the Kiger. Calendar catalog year 2024, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
       "id": "cohort:13647:triber:2025:IN",
       "sourceId": "manufacturer-reviewed-catalog",
       "url": "https://media.renault.com/new-renault-triber-launched-with-complete-design-and-feature-overhaul/?lang=eng",
@@ -37352,6 +40227,20 @@
       "url": "https://cc.mgmotor.co.in/windsorev",
       "retrievedAt": "2026-10-13",
       "note": "Official India configurator observed 2026-10-13 offers WINDSOR EV ESSENCE. Catalog observation year only; Windsor Pro is not substituted."
+    },
+    {
+      "id": "cohort:100108:windsor-ev:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-windsor-indias-best-selling-ev-inches-closer-to-30,000-sales-mark",
+      "retrievedAt": "2026-12-31",
+      "note": "JSW MG Motor India's release of 2025-06-11 states more than 27,000 Windsors sold in eight months. The electric crossover, not the ZS EV or Comet. Calendar catalog year 2025, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."
+    },
+    {
+      "id": "cohort:100108:windsor-ev:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-windsor-to-disrupt-the-car-industry",
+      "retrievedAt": "2026-12-31",
+      "note": "JSW MG Motor India's release of 2024-09-11 launches the MG Windsor, with bookings from 2024-10-03. The electric crossover, not the ZS EV or Comet. Calendar catalog year 2024, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."
     },
     {
       "id": "cohort:1109672319:splendor:2025:IN",
@@ -37589,7 +40478,7 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://www.lexus.com.cn/node/3625",
       "retrievedAt": "2026-10-13",
-      "note": "Lexus China explicitly identifies 2019\u6b3e LX570 \u5dc5\u5cf0\u7279\u522b\u7248 (translated Peak Special Edition), reusing 2018 special edition spindle grille, front/rear bumpers and dark mirrors. Exact China model year; not generic LX570 or a VN official trim."
+      "note": "Lexus China explicitly identifies 2019款 LX570 巅峰特别版 (translated Peak Special Edition), reusing 2018 special edition spindle grille, front/rear bumpers and dark mirrors. Exact China model year; not generic LX570 or a VN official trim."
     },
     {
       "id": "cohort:499:sportage-x-line:2022:VN",
@@ -38149,7 +41038,7 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://www.audi.com/en/company/history/",
       "retrievedAt": "2026-11-04",
-      "note": "Typ 8T coupe; this slug's catalog years start in 2011. Bodies: two-door coupe. Launched 2007-06."
+      "note": "Typ 8T coupe; this slug's catalog years start in 2007. Bodies: two-door coupe. Launched 2007-06."
     },
     {
       "id": "oem:audi-a5-coupe-first-facelift-2013",
@@ -39346,7 +42235,7 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://newsroom.porsche.com/en_AU/2021/products/porsche-taycan-cross-turismo-first-electric-cross-utility-vehicle-world-premiere-livestream-23817.html",
       "retrievedAt": "2026-11-05",
-      "note": "Virtual world premiere on 4 March 2021, launched in summer 2021; the catalog's first year is 2022. The facelift was presented in February 2024 and reached European dealers from spring 2024, so the European catalog year 2024 sold both fronts and stays exact. Bodies: five-door electric cross-utility estate. Launched 2021-07."
+      "note": "Virtual world premiere on 4 March 2021, launched in summer 2021; the catalog's first year is 2021, the UK register's first year of manufacture. The facelift was presented in February 2024 and reached European dealers from spring 2024, so the European catalog year 2024 sold both fronts and stays exact. Bodies: five-door electric cross-utility estate. Launched 2021-07."
     },
     {
       "id": "oem:porsche-taycan-turbo-cross-turismo-first-facelift-2025",
@@ -39843,7 +42732,7 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20241116214013/https://www.media.stellantis.com/em-en/opel/press/new-mokka-from-opel-sister-vauxhall-named-top-gear-s-design-of-the-year",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, R\u00fcsselsheim, 1 December 2021 (Internet Archive capture 2024-11-16): 'The new Mokka from Opel's sister brand Vauxhall' wins Top Gear's Design of the Year. Opel describes the Vauxhall-badged car as 'the Mokka': the Vizor front integrates the LED headlights, the wing signature lights and 'the all-new brand emblem'; 'the new brand logo' is also at the rear with the Mokka lettering across the tailgate. The release is illustrated with the Vauxhall-badged, UK-registered car (the same picture file as the Vauxhall release of 30 November 2021). Quoted designer title: 'Opel/Vauxhall Vice President Design'."
+      "note": "Opel release, Rüsselsheim, 1 December 2021 (Internet Archive capture 2024-11-16): 'The new Mokka from Opel's sister brand Vauxhall' wins Top Gear's Design of the Year. Opel describes the Vauxhall-badged car as 'the Mokka': the Vizor front integrates the LED headlights, the wing signature lights and 'the all-new brand emblem'; 'the new brand logo' is also at the rear with the Mokka lettering across the tailgate. The release is illustrated with the Vauxhall-badged, UK-registered car (the same picture file as the Vauxhall release of 30 November 2021). Quoted designer title: 'Opel/Vauxhall Vice President Design'."
     },
     {
       "id": "oem:vauxhall-mokka-2021",
@@ -39857,14 +42746,14 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20210512111258/https://www.opel.de/fahrzeuge/mokka-modelle/mokka/uebersicht.html",
       "retrievedAt": "2026-11-12",
-      "note": "Opel Deutschland's Mokka model page ('Opel Mokka | Fakten im \u00dcberblick | Opel Deutschland', with configurator and price list), Internet Archive captures 2021-05-12, 2022-05-26, 2023-03-21 and 2024-06-02: the Mokka is offered in Germany in each of those calendar years. Opel's launch campaign for the new Mokka began on 1 March 2021 (Opel release of that date). Calendar years of the dated captures, not factory model years."
+      "note": "Opel Deutschland's Mokka model page ('Opel Mokka | Fakten im Überblick | Opel Deutschland', with configurator and price list), Internet Archive captures 2021-05-12, 2022-05-26, 2023-03-21 and 2024-06-02: the Mokka is offered in Germany in each of those calendar years. Opel's launch campaign for the new Mokka began on 1 March 2021 (Opel release of that date). Calendar years of the dated captures, not factory model years."
     },
     {
       "id": "oem:opel-mokka-2024-facelift",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260710083635/https://www.media.stellantis.com/em-en/opel/press/crisper-more-modern-and-digital-new-opel-mokka-available-from-26-740",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, 23 October 2024 (Internet Archive capture 2026-07-10): the new Opel Mokka, with the new Opel Blitz and a new LED lighting signature, can be ordered from \u20ac26,740 (RRP in Germany). The Mokka launched in 2021 is therefore the car in German showrooms until late 2024; 2024 holds both."
+      "note": "Opel release, 23 October 2024 (Internet Archive capture 2026-07-10): the new Opel Mokka, with the new Opel Blitz and a new LED lighting signature, can be ordered from €26,740 (RRP in Germany). The Mokka launched in 2021 is therefore the car in German showrooms until late 2024; 2024 holds both."
     },
     {
       "id": "oem:vauxhall-mokka-2024-facelift",
@@ -39885,21 +42774,21 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260314140648/https://www.media.stellantis.com/em-en/opel/press/and-the-winners-are-opel-and-vauxhall-collect-numerous-international-awards-in-2023",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, R\u00fcsselsheim, 9 January 2024 (Internet Archive capture 2026-03-14), 'Opel and Vauxhall Collect Numerous International Awards in 2023': Opel counts the awards won in the United Kingdom, where the cars are sold as Vauxhalls, as awards of 'the new Astra' ('Best Car of the Year' from Ireland and the United Kingdom to Portugal) and of 'the new Corsa' ('Best Small Car' in the UK, 'autonis' in Germany), in one list of 'Opel and Vauxhall awards 2023'. Opel treats each as one car under two brands."
+      "note": "Opel release, Rüsselsheim, 9 January 2024 (Internet Archive capture 2026-03-14), 'Opel and Vauxhall Collect Numerous International Awards in 2023': Opel counts the awards won in the United Kingdom, where the cars are sold as Vauxhalls, as awards of 'the new Astra' ('Best Car of the Year' from Ireland and the United Kingdom to Portugal) and of 'the new Corsa' ('Best Small Car' in the UK, 'autonis' in Germany), in one list of 'Opel and Vauxhall awards 2023'. Opel treats each as one car under two brands."
     },
     {
       "id": "oem:opel-vauxhall-corsa-2019-generation",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20250326064930/https://www.media.stellantis.com/em-en/opel/press/first-fully-electric-opel-vauxhall-corsa-will-be-made-in-zaragoza-1632575978",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, R\u00fcsselsheim, 14 February 2018 (Internet Archive capture 2025-03-26): 'the next generation of the Opel/Vauxhall Corsa will be produced exclusively in Zaragoza as of 2019'. Opel names the car of both brands as one model from one plant. The release gives no series code, so none is recorded."
+      "note": "Opel release, Rüsselsheim, 14 February 2018 (Internet Archive capture 2025-03-26): 'the next generation of the Opel/Vauxhall Corsa will be produced exclusively in Zaragoza as of 2019'. Opel names the car of both brands as one model from one plant. The release gives no series code, so none is recorded."
     },
     {
       "id": "oem:opel-corsa-2023-front",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260227022253/https://www.media.stellantis.com/em-en/opel/press/small-car-bestseller-opel-unveils-new-corsa",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, R\u00fcsselsheim, 24 May 2023 (Internet Archive capture 2026-02-27): the new Corsa has the Opel Vizor, which integrates the grille, the LED headlights and the central Opel Blitz in one element, larger optical air inlets in the front bumper, and the Corsa nameplate in the centre of the tailgate; 'coming this year still'. The 2023 changeover year is not dated here."
+      "note": "Opel release, Rüsselsheim, 24 May 2023 (Internet Archive capture 2026-02-27): the new Corsa has the Opel Vizor, which integrates the grille, the LED headlights and the central Opel Blitz in one element, larger optical air inlets in the front bumper, and the Corsa nameplate in the centre of the tailgate; 'coming this year still'. The 2023 changeover year is not dated here."
     },
     {
       "id": "oem:vauxhall-corsa-2023-front",
@@ -39913,14 +42802,14 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20240911123029/https://www.opel.de/fahrzeuge/corsa-modelle/corsa/uebersicht.html",
       "retrievedAt": "2026-11-12",
-      "note": "Opel Deutschland's Corsa model page ('Opel Corsa | Corsa 5-T\u00fcrer im \u00dcberblick | Opel Deutschland', with configurator and price list), Internet Archive capture 2024-09-11: the Corsa is offered in Germany in calendar year 2024."
+      "note": "Opel Deutschland's Corsa model page ('Opel Corsa | Corsa 5-Türer im Überblick | Opel Deutschland', with configurator and price list), Internet Archive capture 2024-09-11: the Corsa is offered in Germany in calendar year 2024."
     },
     {
       "id": "oem:opel-corsa-de-2025",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260616185553/https://www.media.stellantis.com/em-en/opel/press/available-to-order-now-opel-corsa-electric-with-even-more-range",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, 24 March 2025 (Internet Archive capture 2026-06-16): the Corsa Electric with more range can be ordered from \u20ac32,485 (RRP in Germany). The Corsa is on sale in Germany in calendar year 2025."
+      "note": "Opel release, 24 March 2025 (Internet Archive capture 2026-06-16): the Corsa Electric with more range can be ordered from €32,485 (RRP in Germany). The Corsa is on sale in Germany in calendar year 2025."
     },
     {
       "id": "oem:vauxhall-corsa-gb-2024",
@@ -39934,21 +42823,21 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260615134224/https://www.media.stellantis.com/uk-en/vauxhall/press/vauxhall-opens-orders-for-2025-corsa-yes-edition",
       "retrievedAt": "2026-11-12",
-      "note": "Vauxhall release, 5 February 2025 (Internet Archive capture 2026-06-15): orders open for the 2025 Corsa YES Edition, from \u00a318,995. The Corsa is on sale in the United Kingdom in calendar year 2025."
+      "note": "Vauxhall release, 5 February 2025 (Internet Archive capture 2026-06-15): orders open for the 2025 Corsa YES Edition, from £18,995. The Corsa is on sale in the United Kingdom in calendar year 2025."
     },
     {
       "id": "oem:opel-astra-2021-premiere",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260610160241/https://www.media.stellantis.com/em-en/opel/press/new-opel-astra-makes-world-premiere-in-russelsheim",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, R\u00fcsselsheim, 1 September 2021 (Internet Archive capture 2026-06-10): world premiere of 'the all-new sixth generation of the Astra', designed, developed and produced in R\u00fcsselsheim; order books open in October 2021. Opel counts this car as its sixth Astra generation; Vauxhall counts the same car as its eighth."
+      "note": "Opel release, Rüsselsheim, 1 September 2021 (Internet Archive capture 2026-06-10): world premiere of 'the all-new sixth generation of the Astra', designed, developed and produced in Rüsselsheim; order books open in October 2021. Opel counts this car as its sixth Astra generation; Vauxhall counts the same car as its eighth."
     },
     {
       "id": "oem:opel-astra-de-2021-orders",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20260606120102/https://www.media.stellantis.com/em-en/opel/press/available-to-order-now-new-opel-astra-from-22-465-in-germany",
       "retrievedAt": "2026-11-12",
-      "note": "Opel release, 13 October 2021 (Internet Archive capture 2026-06-06): the new Astra can be ordered from \u20ac22,465 (RRP in Germany). Orders in late 2021 are not counted as a year on sale here; the first year dated is 2022."
+      "note": "Opel release, 13 October 2021 (Internet Archive capture 2026-06-06): the new Astra can be ordered from €22,465 (RRP in Germany). Orders in late 2021 are not counted as a year on sale here; the first year dated is 2022."
     },
     {
       "id": "oem:vauxhall-astra-2021-reveal",
@@ -40018,7 +42907,7 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://global.toyota/jp/newsroom/lexus/34258837.html",
       "retrievedAt": "2026-11-13",
-      "note": "Toyota/Lexus Japan release, 5 November 2020: the new IS goes on sale as a minor change (\u30de\u30a4\u30ca\u30fc\u30c1\u30a7\u30f3\u30b8) of the compact rear-drive sedan, so the 2020 restyle (US model year 2021) stays within the third generation. The F SPORT has an exclusive F mesh spindle grille, rear spoiler, rear bumper lower garnish and staggered 19-inch wheels."
+      "note": "Toyota/Lexus Japan release, 5 November 2020: the new IS goes on sale as a minor change (マイナーチェンジ) of the compact rear-drive sedan, so the 2020 restyle (US model year 2021) stays within the third generation. The F SPORT has an exclusive F mesh spindle grille, rear spoiler, rear bumper lower garnish and staggered 19-inch wheels."
     },
     {
       "id": "oem:lexus-is-fsport-2021-us",
@@ -40053,21 +42942,21 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20151220090836/http://www.ford.com.br:80/carros/ka-mais/compare-as-versoes",
       "retrievedAt": "2026-11-23",
-      "note": "Official Ford Brasil KA+ 'Compare as Vers\u00f5es' page captured 2015-12-20, headed 'Explore o Ford KA+ 2016'. Ford Brasil's KA+ is a four-door sedan (the KA+ technical specifications page captured 2015-09-09 lists a 4,254 mm length and a 445 L boot), not the European five-door Ka+ hatch. Model year 2016."
+      "note": "Official Ford Brasil KA+ 'Compare as Versões' page captured 2015-12-20, headed 'Explore o Ford KA+ 2016'. Ford Brasil's KA+ is a four-door sedan (the KA+ technical specifications page captured 2015-09-09 lists a 4,254 mm length and a 445 L boot), not the European five-door Ka+ hatch. Model year 2016."
     },
     {
       "id": "ford:ka-sedan-br:2017-01",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20170106102247/http://www.ford.com.br/carros/ka-mais/compare-as-versoes",
       "retrievedAt": "2026-11-23",
-      "note": "Official Ford Brasil page titled 'KA+ Sedan: Compare as Vers\u00f5es' captured 2017-01-06, headed 'Explore o Ka+ Sedan 2017'. Model year 2017, Brazil."
+      "note": "Official Ford Brasil page titled 'KA+ Sedan: Compare as Versões' captured 2017-01-06, headed 'Explore o Ka+ Sedan 2017'. Model year 2017, Brazil."
     },
     {
       "id": "ford:ka-sedan-br:2017-04",
       "sourceId": "manufacturer-reviewed",
       "url": "https://web.archive.org/web/20170424125910/http://www.ford.com.br:80/carros/ka-mais/compare-as-versoes",
       "retrievedAt": "2026-11-23",
-      "note": "Official Ford Brasil page titled 'KA+ Sedan: Compare as Vers\u00f5es' captured 2017-04-24, headed 'Explore o Ka+ Sedan 2018'. Model year 2018, Brazil."
+      "note": "Official Ford Brasil page titled 'KA+ Sedan: Compare as Versões' captured 2017-04-24, headed 'Explore o Ka+ Sedan 2018'. Model year 2018, Brazil."
     },
     {
       "id": "ford:ka-sedan-br:2018-08",
@@ -40179,7 +43068,7 @@
       "sourceId": "manufacturer-reviewed",
       "url": "https://www.prnewswire.com/news-releases/hyundai-reveals-redesigned-2022-kona-and-kona-electric-suvs-301228819.html",
       "retrievedAt": "2026-12-09",
-      "note": "Hyundai Motor America dates the revised Kona Electric exterior to US model year 2022, while the European facelift is dated calendar year 2021. US first-generation visuals are therefore scoped separately by model year: original 2019\u20132021, facelift 2022\u20132023; model year 2024 begins the second generation."
+      "note": "Hyundai Motor America dates the revised Kona Electric exterior to US model year 2022, while the European facelift is dated calendar year 2021. US first-generation visuals are therefore scoped separately by model year: original 2019–2021, facelift 2022–2023; model year 2024 begins the second generation."
     },
     {
       "id": "oem:hyundai-kona-electric-us:2019-launch",
@@ -40189,18 +43078,25 @@
       "note": "Hyundai Motor America introduces the first US Kona Electric as model year 2019. Its original exterior precedes the separately announced US model-year 2022 restyle. Model-year scope is limited to the first generation before the explicitly new second-generation model year 2024."
     },
     {
+      "id": "gm:silverado-2500hd-name:2001-2006",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/heritage/archive/vehicle-information-kits",
+      "retrievedAt": "2026-12-24",
+      "note": "GM's Heritage Archive Vehicle Information Kits for the 2001, 2002, 2003, 2004, 2005 and 2006 Chevrolet Silverado each name the 2500HD series. Through 2005 a light-duty 2500 was sold beside it, so the bare name 'Silverado 2500' is not an abbreviation of the 2500HD in these years."
+    },
+    {
       "id": "gm:silverado-2500hd-name:2015-2019",
       "sourceId": "manufacturer-reviewed",
       "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10160642-9999.pdf",
       "retrievedAt": "2026-12-09",
-      "note": "GM bulletin PIT5540A explicitly names Chevrolet Silverado 2500/3500 for model years 2015\u20132019 in North America. Chevrolet US brochures for the same years identify the distinct 2500HD and 3500HD series. The abbreviated Silverado 2500 name is scoped only to the 2500HD line and these US model years, never to Silverado 3500HD or the light-duty Silverado."
+      "note": "GM bulletin PIT5540A explicitly names Chevrolet Silverado 2500/3500 for model years 2015–2019 in North America. Chevrolet US brochures for the same years identify the distinct 2500HD and 3500HD series. The abbreviated Silverado 2500 name is scoped only to the 2500HD line and these US model years, never to Silverado 3500HD or the light-duty Silverado."
     },
     {
       "id": "gm:silverado-2500hd-name:2020-2024",
       "sourceId": "manufacturer-reviewed",
       "url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V060-3862.PDF",
       "retrievedAt": "2026-12-09",
-      "note": "GM Part 573 report 24V-060 explicitly identifies Chevrolet Silverado 2500/3500 as the HD series for model years 2020\u20132024. Silverado 2500 is the shortened name for the 2500HD series in this US scope; the 3500HD series remains distinct. No cab, bed, equipment or visual equivalence is asserted."
+      "note": "GM Part 573 report 24V-060 explicitly identifies Chevrolet Silverado 2500/3500 as the HD series for model years 2020–2024. Silverado 2500 is the shortened name for the 2500HD series in this US scope; the 3500HD series remains distinct. No cab, bed, equipment or visual equivalence is asserted."
     },
     {
       "id": "oem:lamborghini-huracan-sto-it:2021",
@@ -40236,6 +43132,706 @@
       "url": "https://www.suzuki.co.jp/suzuki_digital_library/1_auto/altolapin.html",
       "retrievedAt": "2026-12-23",
       "note": "Suzuki's Digital Library lists one car, the Alto Lapin, in three generations from 2002, 2008 and 2015; Suzuki's Japanese model page (suzuki.co.jp/car/lapin/) names the same car Lapin. Two names of one car, sold in Japan only, not the Alto."
+    },
+    {
+      "id": "cohort:3233934283:dzire:2017:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/CorpAttachment/2018/4/329434bc-2b95-40cd-aef3-9a4ad5ea387e.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2018 sales release names the model in a category with positive domestic sales for March 2017 (comparison column). The sedan; not the Swift. Calendar catalog year 2017, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:dzire:2018:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/CorpAttachment/2018/4/329434bc-2b95-40cd-aef3-9a4ad5ea387e.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Manufacturer March 2018 sales press release filed with BSE on April 1, 2018 explicitly includes the model in the Compact category with positive March 2018 sales. Calendar catalog year of marketed range, not model year; existing Maruti make ID preserved."
+    },
+    {
+      "id": "cohort:3233934283:dzire:2019:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/f03800ff-7d2e-4579-bab9-931200012b79.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Manufacturer March 2019 sales press release filed with BSE on April 1, 2019 explicitly includes the model in the Compact category with positive March 2019 sales. Calendar catalog year of marketed range, not model year; existing Maruti make ID preserved."
+    },
+    {
+      "id": "cohort:3233934283:dzire:2020:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/3b4d6cb6-9777-4619-a255-e0b0cfc4a7e7.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "The same April 1, 2021 manufacturer release reports that Compact category (WagonR, Swift, Celerio, Ignis, Baleno, Dzire, Tour S) with positive March 2020 sales. Calendar catalog year of marketed range, not model year; existing Maruti make ID preserved."
+    },
+    {
+      "id": "cohort:3233934283:dzire:2021:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/3b4d6cb6-9777-4619-a255-e0b0cfc4a7e7.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Manufacturer March 2021 sales press release filed with BSE on April 1, 2021 explicitly includes the model in the Compact category with positive March 2021 sales. Calendar catalog year of marketed range, not model year; existing Maruti make ID preserved."
+    },
+    {
+      "id": "cohort:3233934283:dzire:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/950432ff-8674-4140-944b-bce89224afd1.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Manufacturer March 2022 sales press release filed with BSE on April 1, 2022 explicitly includes the model in the Compact category with positive March 2022 sales. Calendar catalog year of marketed range, not model year; existing Maruti make ID preserved."
+    },
+    {
+      "id": "cohort:3233934283:dzire:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2023/april/Press_Release_-_Maruti_Suzuki_sales_in_March_2023_and_FY_2022-23.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Manufacturer March 2023 sales table (April 1, 2023) explicitly includes the model in the Compact category with positive March 2023 sales. Calendar catalog year of marketed range, not model year; existing Maruti make ID preserved."
+    },
+    {
+      "id": "cohort:3233934283:dzire:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/83aec808-0653-49a3-97de-520b89f4e40b.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Manufacturer March 2024 sales press release filed with BSE on April 1, 2024 explicitly includes the model in the Compact category with positive March 2024 sales. Calendar catalog year of marketed range, not model year; existing Maruti make ID preserved."
+    },
+    {
+      "id": "cohort:3233934283:dzire:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/april/PressRelease-Maruti_Suzuki_sales_in_March_2025_and_FY_2024-25.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Manufacturer March 2025 sales table (April 1, 2025) explicitly includes the model in the Compact category with positive March 2025 sales. Calendar catalog year of marketed range, not model year; existing Maruti make ID preserved."
+    },
+    {
+      "id": "cohort:3233934283:s-presso:2019:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2019/september/maruti-suzuki-brews-its-mini-suv-s-presso-ahead-of-the-festive-season",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's release of September 2019 launches the S-Presso. Calendar catalog year 2019, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:s-presso:2020:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/3b4d6cb6-9777-4619-a255-e0b0cfc4a7e7.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2021 sales release names the model in a category with positive domestic sales for March 2020 (comparison column). Calendar catalog year 2020, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:s-presso:2021:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/3b4d6cb6-9777-4619-a255-e0b0cfc4a7e7.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2021 sales release names the model in a category with positive domestic sales for March 2021. Calendar catalog year 2021, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:s-presso:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/950432ff-8674-4140-944b-bce89224afd1.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2022 sales release names the model in a category with positive domestic sales for March 2022. Calendar catalog year 2022, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:s-presso:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2023/april/Press_Release_-_Maruti_Suzuki_sales_in_March_2023_and_FY_2022-23.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2023 sales release names the model in a category with positive domestic sales for March 2023. Calendar catalog year 2023, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:s-presso:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/83aec808-0653-49a3-97de-520b89f4e40b.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2024 sales release names the model in a category with positive domestic sales for March 2024. Calendar catalog year 2024, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:s-presso:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/april/PressRelease-Maruti_Suzuki_sales_in_March_2025_and_FY_2024-25.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2025 sales release names the model in a category with positive domestic sales for March 2025. Calendar catalog year 2025, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:brezza:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2022/june/indias-most-admired-suv-now-in-a-hot-and-techy-avatar",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's release of June 2022 launches the All New Brezza. Not the earlier Vitara Brezza. Calendar catalog year 2022, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:brezza:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2023/april/Press_Release_-_Maruti_Suzuki_sales_in_March_2023_and_FY_2022-23.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2023 sales release names the model in a category with positive domestic sales for March 2023. Not the earlier Vitara Brezza. Calendar catalog year 2023, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:brezza:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/83aec808-0653-49a3-97de-520b89f4e40b.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2024 sales release names the model in a category with positive domestic sales for March 2024. Not the earlier Vitara Brezza. Calendar catalog year 2024, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:brezza:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/april/PressRelease-Maruti_Suzuki_sales_in_March_2025_and_FY_2024-25.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2025 sales release names the model in a category with positive domestic sales for March 2025. Not the earlier Vitara Brezza. Calendar catalog year 2025, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ertiga:2017:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/CorpAttachment/2018/4/329434bc-2b95-40cd-aef3-9a4ad5ea387e.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2018 sales release names the model in a category with positive domestic sales for March 2017 (comparison column). Calendar catalog year 2017, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ertiga:2018:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/CorpAttachment/2018/4/329434bc-2b95-40cd-aef3-9a4ad5ea387e.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2018 sales release names the model in a category with positive domestic sales for March 2018. Calendar catalog year 2018, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ertiga:2019:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/f03800ff-7d2e-4579-bab9-931200012b79.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2019 sales release names the model in a category with positive domestic sales for March 2019. Calendar catalog year 2019, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ertiga:2020:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/3b4d6cb6-9777-4619-a255-e0b0cfc4a7e7.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2021 sales release names the model in a category with positive domestic sales for March 2020 (comparison column). Calendar catalog year 2020, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ertiga:2021:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/3b4d6cb6-9777-4619-a255-e0b0cfc4a7e7.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2021 sales release names the model in a category with positive domestic sales for March 2021. Calendar catalog year 2021, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ertiga:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/950432ff-8674-4140-944b-bce89224afd1.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2022 sales release names the model in a category with positive domestic sales for March 2022. Calendar catalog year 2022, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ertiga:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2023/april/Press_Release_-_Maruti_Suzuki_sales_in_March_2023_and_FY_2022-23.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2023 sales release names the model in a category with positive domestic sales for March 2023. Calendar catalog year 2023, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ertiga:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/83aec808-0653-49a3-97de-520b89f4e40b.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2024 sales release names the model in a category with positive domestic sales for March 2024. Calendar catalog year 2024, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ertiga:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/april/PressRelease-Maruti_Suzuki_sales_in_March_2025_and_FY_2024-25.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2025 sales release names the model in a category with positive domestic sales for March 2025. Calendar catalog year 2025, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:xl6:2019:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2019/august/introducing-maruti-suzuki-nexas-new-premium-mpv-the-xl6",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's release of August 2019 launches the XL6. Calendar catalog year 2019, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:xl6:2020:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/3b4d6cb6-9777-4619-a255-e0b0cfc4a7e7.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2021 sales release names the model in a category with positive domestic sales for March 2020 (comparison column). Calendar catalog year 2020, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:xl6:2021:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/3b4d6cb6-9777-4619-a255-e0b0cfc4a7e7.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2021 sales release names the model in a category with positive domestic sales for March 2021. Calendar catalog year 2021, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:xl6:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/950432ff-8674-4140-944b-bce89224afd1.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2022 sales release names the model in a category with positive domestic sales for March 2022. Calendar catalog year 2022, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:xl6:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2023/april/Press_Release_-_Maruti_Suzuki_sales_in_March_2023_and_FY_2022-23.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2023 sales release names the model in a category with positive domestic sales for March 2023. Calendar catalog year 2023, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:xl6:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/83aec808-0653-49a3-97de-520b89f4e40b.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2024 sales release names the model in a category with positive domestic sales for March 2024. Calendar catalog year 2024, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:xl6:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/april/PressRelease-Maruti_Suzuki_sales_in_March_2025_and_FY_2024-25.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2025 sales release names the model in a category with positive domestic sales for March 2025. Calendar catalog year 2025, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:alto-k10:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2022/august/introducing-the-maruti-suzuki-all-new-alto-k10",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's release of August 2022 launches the All-New Alto K10. Calendar catalog year 2022, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:alto-k10:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://web.archive.org/web/20230207143020/https://www.marutisuzuki.com/alto-k10",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's Indian Alto K10 page, archived 2023-02-07, offers the model. Calendar catalog year 2023, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:alto-k10:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://web.archive.org/web/20240117131044/https://www.marutisuzuki.com/alto-k10",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's Indian Alto K10 page, archived 2024-01-17, offers the model. Calendar catalog year 2024, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:alto-k10:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://web.archive.org/web/20250107095234/https://www.marutisuzuki.com/alto-k10",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's Indian Alto K10 page, archived 2025-01-07, offers the model. Calendar catalog year 2025, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ciaz:2017:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/CorpAttachment/2018/4/329434bc-2b95-40cd-aef3-9a4ad5ea387e.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2018 sales release names the model in a category with positive domestic sales for March 2017 (comparison column). Calendar catalog year 2017, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ciaz:2018:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/CorpAttachment/2018/4/329434bc-2b95-40cd-aef3-9a4ad5ea387e.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2018 sales release names the model in a category with positive domestic sales for March 2018. Calendar catalog year 2018, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ciaz:2019:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/f03800ff-7d2e-4579-bab9-931200012b79.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2019 sales release names the model in a category with positive domestic sales for March 2019. Calendar catalog year 2019, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ciaz:2020:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/3b4d6cb6-9777-4619-a255-e0b0cfc4a7e7.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2021 sales release names the model in a category with positive domestic sales for March 2020 (comparison column). Calendar catalog year 2020, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ciaz:2021:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/3b4d6cb6-9777-4619-a255-e0b0cfc4a7e7.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2021 sales release names the model in a category with positive domestic sales for March 2021. Calendar catalog year 2021, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ciaz:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/950432ff-8674-4140-944b-bce89224afd1.pdf",
+      "retrievedAt": "2026-12-25",
+      "note": "Maruti Suzuki's March 2022 sales release names the model in a category with positive domestic sales for March 2022. Calendar catalog year 2022, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:3233934283:ciaz:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Press_Release_Maruti_Suzuki_sales_in_January_2024.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "January 2024 monthly manufacturer sales report, page 1, individual Mid-Size Ciaz row: 1000 domestic sales in January 2023. Calendar-year sales presence only; fiscal YTD totals and combined-model rows are not split. Official PDF was verified through the web reader; direct fetch currently returns HTML, so this reviewed fact is not an automated refresh claim."
+    },
+    {
+      "id": "cohort:3233934283:ciaz:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Press_Release_Maruti_Suzuki_sales_in_January_2024.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "January 2024 monthly manufacturer sales report, page 1, individual Mid-Size Ciaz row: 363 domestic sales in January 2024. Calendar-year sales presence only; fiscal YTD totals and combined-model rows are not split. Official PDF was verified through the web reader; direct fetch currently returns HTML, so this reviewed fact is not an automated refresh claim."
+    },
+    {
+      "id": "suzuki:gsx1300r-hayabusa-name",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.globalsuzuki.com/globalnews/2023/0630.html",
+      "retrievedAt": "2026-12-25",
+      "note": "Suzuki's release of 30 June 2023 says the motorcycle was unveiled in 1998 as the \"Hayabusa (GSX1300R)\", with sales from 1999 and new generations in 2007 and 2021. Two names of one motorcycle; not the B-King (GSX1300BK) and not a GSX-R. No generation or visual equivalence asserted."
+    },
+    {
+      "id": "kia:k9-quoris-name",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.kia.com/pe/util/news/quoris-advertencia.html",
+      "retrievedAt": "2026-12-26",
+      "note": "Kia's Peruvian distributor dates the Quoris to model years 2013 to 2015 in its safety notice of 7 November 2024. Paul Tan's report of 18 July 2012 (paultan.org/2012/07/18/kia-quoris-the-k9-gets-a-name-for-global-markets/) gives Quoris as the export name of the K9 sedan. Two names of one car; the U.S. car is the K900 and keeps its own row. No other year of the Quoris name is dated here. No generation or visual equivalence asserted."
+    },
+    {
+      "id": "im-motors:im-name",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://web.archive.org/web/20250117143523/https://www.immotors.com/website/ls6_detail",
+      "retrievedAt": "2026-12-27",
+      "note": "IM Motors' own site writes the brand as IM (IM LS6, IM L6, IM LS7, IM L7) and calls the company IM. One make under a short and a long name; not a model of MG, which sells IM5 and IM6 abroad. No generation or visual equivalence asserted."
+    },
+    {
+      "id": "fueleconomy-us:genesis-electrified-gv70-2026-2027",
+      "sourceId": "fueleconomy-us",
+      "url": "https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+      "retrievedAt": "2026-12-28",
+      "note": "The EPA fuel economy file lists the Genesis Electrified GV70 AWD as a 2026 model (records 49656 and 49657) and a 2027 model (record 50634)."
+    },
+    {
+      "id": "oem:chevrolet-camaro-1985-kit",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/1985-Chevrolet-Camaro.pdf",
+      "retrievedAt": "2026-12-29",
+      "note": "GM's Vehicle Information Kit '1985 Chevrolet Camaro' (US, model year 1985). The IROC Sport Equipment Package (RPO B4Z) debuts as an option on the Z28, not a separate model: lower ride, fog lamps, 16x8 aluminum wheels and its own graphics. The Z28 adds a front air dam, ground-effects rocker moldings and a rear spoiler to the Sport Coupe."
+    },
+    {
+      "id": "oem:chevrolet-camaro-1986-kit",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/1986-Chevrolet-Camaro.pdf",
+      "retrievedAt": "2026-12-29",
+      "note": "GM's Vehicle Information Kit '1986 Chevrolet Camaro' (US, model year 1986). The IROC-Z page draws the fog lamps, 16-inch aluminum wheels with IROC-Z hubcaps, IROC-Z door decals and striping, body-color air dam and rocker extensions, and the rear spoiler."
+    },
+    {
+      "id": "oem:chevrolet-camaro-1987-kit",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/1987-Chevrolet-Camaro.pdf",
+      "retrievedAt": "2026-12-29",
+      "note": "GM's Vehicle Information Kit '1987 Chevrolet Camaro' (US, model year 1987). The IROC-Z page draws the fog lamps, 16-inch aluminum wheels, IROC-Z door decal, lower-body striping, air dam and rocker extensions, and the rear spoiler; the Sport Coupe has no air dam or ground-effects moldings."
+    },
+    {
+      "id": "oem:chevrolet-camaro-1988-kit",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/1988-Chevrolet-Camaro.pdf",
+      "retrievedAt": "2026-12-29",
+      "note": "GM's Vehicle Information Kit '1988 Chevrolet Camaro' (US, model year 1988). The IROC-Z adds to the Camaro, which now has ground effects of its own: black headlamp openings, hood louvers, CAMARO letters on the grille, fog lamps, a specific rear spoiler, IROC-Z door decals and specific tail lamps."
+    },
+    {
+      "id": "oem:chevrolet-camaro-1989-kit",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/1989-Chevrolet-Camaro.pdf",
+      "retrievedAt": "2026-12-29",
+      "note": "GM's Vehicle Information Kit '1989 Chevrolet Camaro' (US, model year 1989). The IROC-Z Coupe adds to the RS Coupe: fog lamps and CAMARO lettering in the grille opening, hood louvers, black headlamp openings, IROC-Z badges and door decals, and a specific rear spoiler."
+    },
+    {
+      "id": "oem:chevrolet-camaro-1990-kit",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/1990-Chevrolet-Camaro.pdf",
+      "retrievedAt": "2026-12-29",
+      "note": "GM's Vehicle Information Kit '1990 Chevrolet Camaro' (US, model year 1990). The IROC-Z adds to the RS: hood louvers, CAMARO lettering on the front fascia, fog lamps, specific striping, IROC-Z door badging, specific tail lamps and a three-piece rear spoiler."
+    },
+    {
+      "id": "cohort:4217729568:nexon:2017:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tatamotors.com/?p=30830",
+      "retrievedAt": "2026-12-29",
+      "note": "Tata Motors' release of 21 September 2017 starts sales of the Nexon. The compact SUV; not the electric Nexon.ev. Calendar year of sale, not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."
+    },
+    {
+      "id": "cohort:4217729568:nexon:2018:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tatamotors.com/?p=29079",
+      "retrievedAt": "2026-12-29",
+      "note": "Tata Motors' release of 19 July 2019 marks the 100,000th Nexon within 22 months of the first sale in September 2017. The compact SUV; not the electric Nexon.ev. Calendar year of sale, not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."
+    },
+    {
+      "id": "cohort:4217729568:nexon:2020:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tatamotors.com/?p=28420",
+      "retrievedAt": "2026-12-29",
+      "note": "Tata Motors' release of 5 November 2020 marks the 150,000th Nexon and its best sales month. The compact SUV; not the electric Nexon.ev. Calendar year of sale, not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."
+    },
+    {
+      "id": "cohort:4217729568:nexon:2021:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tatamotors.com/?p=8163",
+      "retrievedAt": "2026-12-29",
+      "note": "Tata Motors' release of 28 February 2022 marks the 300,000th Nexon, 100,000 of them since June 2021. The compact SUV; not the electric Nexon.ev. Calendar year of sale, not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."
+    },
+    {
+      "id": "cohort:4217729568:nexon:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tatamotors.com/press/tata-motors-registers-total-sales-of-251822-units-in-q4-fy23-up-3-over-q4-fy22/",
+      "retrievedAt": "2026-12-29",
+      "note": "Tata Motors' sales release for January to March 2023 names the Nexon among its four SUVs. The compact SUV; not the electric Nexon.ev. Calendar year of sale, not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."
+    },
+    {
+      "id": "cohort:4217729568:nexon:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tatamotors.com/wp-content/uploads/2024/09/PR-tata-motors-boosts-the-nexons-appeal-launches-nexon-icng-and-nexon-ev-45-kwh.pdf",
+      "retrievedAt": "2026-12-29",
+      "note": "Tata Motors' release of 24 September 2024 adds a CNG Nexon beside the petrol and diesel ones. The compact SUV; not the electric Nexon.ev. Calendar year of sale, not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."
+    },
+    {
+      "id": "oem:toyota-ca-rav4-gr-sport-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.toyota.ca/en/releases/2025/three---two---one--toyota-debuts-amazing-all-new-rav4.html",
+      "retrievedAt": "2026-12-29",
+      "note": "Toyota Canada, May 2025: the 2026 RAV4, sixth generation, adds North America's first RAV4 GR SPORT, sold only as a plug-in hybrid with AWD, with an exterior style of its own beside the SE and XSE."
+    },
+    {
+      "id": "oem:car-and-driver-rav4-gr-sport-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.aol.com/2026-toyota-rav4-gr-sport-010000910.html",
+      "retrievedAt": "2026-12-29",
+      "note": "Car and Driver, republished by AOL, 21 May 2025, on the US 2026 RAV4 GR Sport: a front bumper of its own with a large grille and side vents, a chin spoiler, black 20-inch wheels and a larger rear wing on the roof. Black roof only as a paint choice (option, not recorded)."
+    },
+    {
+      "id": "oem:hyundai-us-palisade-xrt-2023",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20230206121655/https://www.hyundaiusa.com/us/en/vehicles/palisade",
+      "retrievedAt": "2026-12-30",
+      "note": "Hyundai USA's Palisade page, archived February 2023: the 2023 Palisade XRT trim has its own 20-inch wheels, dark front grille, lower bumpers, skid plates and lower door garnish, and black roof rails."
+    },
+    {
+      "id": "oem:hyundai-us-palisade-xrt-2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20240118053354/https://www.hyundaiusa.com/us/en/vehicles/palisade/xrt",
+      "retrievedAt": "2026-12-30",
+      "note": "Hyundai USA's 2024 Palisade XRT page, archived January 2024: dark front grille, front and rear lower bumpers, 20-inch wheels and lower door garnish exclusive to the XRT, an XRT liftgate badge and black roof rails."
+    },
+    {
+      "id": "oem:hyundai-us-palisade-xrt-2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20250105123842/https://www.hyundaiusa.com/us/en/vehicles/palisade",
+      "retrievedAt": "2026-12-30",
+      "note": "Hyundai USA's Palisade page, archived January 2025: the 2025 Palisade XRT trim keeps its own 20-inch wheels and dark front grille."
+    },
+    {
+      "id": "oem:gmc-us-canyon-at4-2021",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.auto-brochures.com/makes/GMC/Canyon/GMC_US%20Canyon_2021.pdf",
+      "retrievedAt": "2026-12-30",
+      "note": "GMC's US brochure for the 2021 Canyon: the first Canyon AT4 has the AT4 black chrome grille, red front recovery hooks and its own 17-inch dark argent wheels; the other grades have black hooks and other wheels."
+    },
+    {
+      "id": "oem:gmc-us-canyon-at4-2022",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.auto-brochures.com/makes/GMC/Canyon/GMC_US%20Canyon_2022.pdf",
+      "retrievedAt": "2026-12-30",
+      "note": "GMC's US brochure for the 2022 Canyon: the AT4 has the AT4 black chrome grille, red front recovery hooks and black AT4 badges."
+    },
+    {
+      "id": "oem:gmc-us-canyon-at4-2023",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.auto-brochures.com/makes/GMC/Canyon/GMC_US%20Canyon_2023.pdf",
+      "retrievedAt": "2026-12-30",
+      "note": "GMC's US brochure for the 2023 Canyon, the redesigned truck: the AT4 has a unique grille and badging and red recovery hooks. The AT4X is a model of its own and not this grade."
+    },
+    {
+      "id": "oem:gmc-us-canyon-at4-2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.auto-brochures.com/makes/GMC/Canyon/GMC_US%20Canyon_2024-specs.pdf",
+      "retrievedAt": "2026-12-30",
+      "note": "GMC's US features and specifications guide for the 2024 Canyon: red recovery hooks and 18-inch dark gray machined wheels on the AT4, black hooks and painted wheels on the Elevation."
+    },
+    {
+      "id": "review:cars-com-canyon-at4-2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.cars.com/research/gmc-canyon-2025/trims",
+      "retrievedAt": "2026-12-30",
+      "note": "Cars.com lists the 4WD AT4 among the 2025 GMC Canyon trims. It dates the grade; it does not describe its exterior."
+    },
+    {
+      "id": "review:cars-com-canyon-at4-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.cars.com/research/gmc-canyon-2026/trims",
+      "retrievedAt": "2026-12-30",
+      "note": "Cars.com lists the 4WD AT4 among the 2026 GMC Canyon trims. It dates the grade; it does not describe its exterior."
+    },
+    {
+      "id": "nhtsa:chevrolet-silverado-ev-2025-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://api.nhtsa.gov/SafetyRatings/modelyear/2026/make/chevrolet",
+      "retrievedAt": "2026-12-30",
+      "note": "NHTSA's safety ratings list the Chevrolet Silverado EV beside the Silverado 1500 for 2026, and the 2025 list (same address with 2025) does too."
+    },
+    {
+      "id": "oem:chevrolet-silverado-ev-2027",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.chevrolet.com/electric/2027-silverado-ev",
+      "retrievedAt": "2026-12-30",
+      "note": "Chevrolet's U.S. site offers the 2027 Silverado EV."
+    },
+    {
+      "id": "epa:excalibur-autos-name",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+      "retrievedAt": "2027-01-01",
+      "note": "The EPA fuel economy file writes the maker of the 1987 Phaeton as 'Excalibur Autos' (record 2950): Excalibur Automobile Corporation of Milwaukee, which vPIC names in full."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2016:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2016/toyota-launches-the-most-anticipated-all-new-innova-crysta-in-india.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor launched the Innova Crysta in India in May 2016. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2016, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2017:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2019/toyota-kirloskar-motor-launches-improved-innova-crysta-and-fortuner.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor's April 2019 release counts Innova Crysta sales since its 2016 launch; 2017 falls in that run. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2017, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2018:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2019/toyota-kirloskar-motor-launches-improved-innova-crysta-and-fortuner.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor's April 2019 release counts Innova Crysta sales since its 2016 launch; 2018 falls in that run. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2018, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2019:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2019/toyota-kirloskar-motor-launches-improved-innova-crysta-and-fortuner.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor launched the improved Innova Crysta on April 8, 2019, and dates its launch to 2016. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2019, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2020:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2020/celebrating-15-years-of-remarkable-leadership-tkm-opens-bookings-for-bs-vi-compliant-innova-crysta.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor opened bookings for the BS-VI Innova Crysta in 2020. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2020, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2021:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Innova",
+      "retrievedAt": "2027-01-01",
+      "note": "Wikipedia dates the facelifted Innova Crysta in India from November 24, 2020 until its January 2023 restyle; 2021 falls in that run. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2021, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Innova",
+      "retrievedAt": "2027-01-01",
+      "note": "Wikipedia dates the facelifted Innova Crysta in India from November 24, 2020 until its January 2023 restyle; 2022 falls in that run. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2022, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2023/tkm-commences-bookings-for-the-new-innova-crysta.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor opened bookings for the New Innova Crysta on January 27, 2023. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2023, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2024/tkm-introduces-innova-crysta-gx-as-a-new-standard-grade.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor added a grade to the Innova Crysta line on May 6, 2024. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2024, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-hycross:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2024/toyota-innova-hycross-surpasses-50000-sales-milestone.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor's February 22, 2024 release counts Innova HyCross sales since its launch in November 2022; 2022 falls in that run. The monocoque Innova HyCross; not the Innova Crysta sold beside it. Calendar catalog year 2022, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-hycross:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2024/toyota-innova-hycross-surpasses-50000-sales-milestone.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor's February 22, 2024 release counts Innova HyCross sales since its launch in November 2022; 2023 falls in that run. The monocoque Innova HyCross; not the Innova Crysta sold beside it. Calendar catalog year 2023, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-hycross:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2024/toyota-innova-hycross-surpasses-50000-sales-milestone.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor's February 22, 2024 release counts Innova HyCross sales since its launch in November 2022; 2024 falls in that run. The monocoque Innova HyCross; not the Innova Crysta sold beside it. Calendar catalog year 2024, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:4217729568:nexon-ev:2020:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tatamotors.com/press-releases/tata-motors-ushers-in-a-new-wave-of-e-mobility-in-india-launches-the-nexon-ev-at-inr-13-99-lakhs/",
+      "retrievedAt": "2027-01-01",
+      "note": "Tata Motors launched the Nexon EV in India on January 28, 2020. The electric Nexon; not the petrol, diesel or CNG Nexon. Calendar catalog year 2020, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:4217729568:nexon-ev:2021:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tatamotors.com/press-releases/tata-motors-repositions-nexon-ev-portfolio-with-aggressive-pricing-enhances-range-of-max-variants-to-453-kms/",
+      "retrievedAt": "2027-01-01",
+      "note": "Tata Motors' January 2023 release marks three years of the Nexon EV on sale in India since 2020; 2021 falls in that run. The electric Nexon; not the petrol, diesel or CNG Nexon. Calendar catalog year 2021, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:4217729568:nexon-ev:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tatamotors.com/press-releases/tata-motors-repositions-nexon-ev-portfolio-with-aggressive-pricing-enhances-range-of-max-variants-to-453-kms/",
+      "retrievedAt": "2027-01-01",
+      "note": "Tata Motors' January 2023 release marks three years of the Nexon EV on sale in India since 2020; 2022 falls in that run. The electric Nexon; not the petrol, diesel or CNG Nexon. Calendar catalog year 2022, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:4217729568:nexon-ev:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tatamotors.com/press-releases/gadget-on-wheels-for-the-evolved-launched-new-nexon-ev-the-game-changer-ev-redefines-advanced-mobility/",
+      "retrievedAt": "2027-01-01",
+      "note": "Tata Passenger Electric Mobility launched the restyled Nexon.ev on September 14, 2023. The electric Nexon; not the petrol, diesel or CNG Nexon. Calendar catalog year 2023, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:4217729568:nexon-ev:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tatamotors.com/press-releases/tata-motors-boosts-the-nexons-appeal-launches-nexon-icng-and-nexon-ev-45-kwh/",
+      "retrievedAt": "2027-01-01",
+      "note": "Tata Motors added the 45 kWh Nexon.ev on September 24, 2024. The electric Nexon; not the petrol, diesel or CNG Nexon. Calendar catalog year 2024, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:4217729568:nexon-ev:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://static-assets.tatamotors.com/Production/www-tatamotors-com-NEW/wp-content/uploads/2025/09/PR-Indias-No1-Next-Level-Nexon-Ev-Launched-With-ADAS.pdf",
+      "retrievedAt": "2027-01-01",
+      "note": "TATA.ev launched the Nexon.ev with ADAS in September 2025. The electric Nexon; not the petrol, diesel or CNG Nexon. Calendar catalog year 2025, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:4217729568:punch-ev:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tatamotors.com/press-releases/tata-passenger-electric-mobility-launches-its-first-pure-ev-punch-ev-powered-by-acti-ev/",
+      "retrievedAt": "2027-01-01",
+      "note": "Tata Passenger Electric Mobility launched the Punch.ev on January 17, 2024. The electric Punch; not the petrol or CNG Punch. Calendar catalog year 2024, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:4217729568:punch-ev:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://en.wikipedia.org/wiki/Tata_Punch",
+      "retrievedAt": "2027-01-01",
+      "note": "Wikipedia dates the first Punch.ev in India from January 2024 until its facelift of February 2026; 2025 falls in that run. The electric Punch; not the petrol or CNG Punch. Calendar catalog year 2025, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "coverage:defender-130-epa",
+      "sourceId": "fueleconomy-us",
+      "url": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+      "retrievedAt": "2027-01-01",
+      "note": "EPA lists Defender 130 configurations for US model years 2023 to 2027 (P300 MHEV and P400 MHEV from 2023, Outbound from 2024). Dates the name and body in the US; asserts no facelift or visual equivalence between the years."
+    },
+    {
+      "id": "coverage:mercedes-benz-us-2027-epa",
+      "sourceId": "fueleconomy-us",
+      "url": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+      "retrievedAt": "2027-01-01",
+      "note": "EPA lists the CLA 220, CLA250 Plus with EQ Tech and CLA350 4matic with EQ Tech, and the EQS 500 4matic and EQS 580 4matic sedans, for US model year 2027. Dates the line names only; asserts no generation, facelift or visual equivalence."
     }
   ],
   "homologation": [],
@@ -40748,6 +44344,26 @@
       ],
       "evidenceIds": [
         "cohort:3233934283:alto-k10:2026:IN"
+      ]
+    },
+    {
+      "text": "IM",
+      "makeId": 4226060534,
+      "markets": [
+        "CN"
+      ],
+      "evidenceIds": [
+        "im-motors:im-name"
+      ]
+    },
+    {
+      "text": "Excalibur Autos",
+      "makeId": 7477,
+      "markets": [
+        "US"
+      ],
+      "evidenceIds": [
+        "epa:excalibur-autos-name"
       ]
     }
   ]

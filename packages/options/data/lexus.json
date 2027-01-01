@@ -1,0 +1,321 @@
+{
+  "make": "Lexus",
+  "evidence": {
+    "gx-2025-spec": {
+      "url": "https://web.archive.org/web/20241229103913id_/https://lexus-cms-media.s3.us-east-2.amazonaws.com/wp-content/uploads/2024/12/2025_GX_Spec_Sheet_FINAL.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "Lexus 2025 GX specification sheet (archived copy): the wheel and finish of Premium, Premium+, Luxury, Luxury+, Overtrail and Overtrail+."
+    },
+    "rx-2023-reveal": {
+      "url": "https://pressroom.lexus.com/redefining-the-luxury-crossover-that-launched-a-segment-the-all-new-2023-lexus-rx/",
+      "retrievedAt": "2026-12-31",
+      "note": "Lexus reveal of the 2023 RX: 19-inch dark gray machined wheels, available 21-inch wheels, and 21-inch wheels on the RX 500h F SPORT Performance."
+    },
+    "rx-2023-release": {
+      "url": "https://pressroom.lexus.com/the-evolution-of-an-icon-the-all-new-2023-lexus-rx/",
+      "retrievedAt": "2026-12-31",
+      "note": "Lexus release on the 2023 RX: 19 or 21-inch wheels are available and the F SPORT Performance grade has exclusive 21-inch wheels."
+    },
+    "tx-2024-release": {
+      "url": "https://pressroom.lexus.com/three-rows-zero-compromise-the-first-ever-2024-lexus-tx/",
+      "retrievedAt": "2026-12-31",
+      "note": "Lexus release on the 2024 TX: 20-inch wheels on Standard, Premium and Luxury, optional 22-inch on TX 350 Luxury, exclusive 22-inch on F SPORT Performance."
+    },
+    "lx-2022-release": {
+      "url": "https://pressroom.lexus.com/a-flagship-suv-is-born-introducing-the-all-new-2022-lexus-lx-600/",
+      "retrievedAt": "2026-12-31",
+      "note": "Lexus release on the 2022 LX 600: the F SPORT grade has its own 22-inch forged aluminum wheels."
+    }
+  },
+  "designs": {
+    "wheel:gx-20-six-twin-spoke-dark-gray": {
+      "name": "20-inch six-twin-spoke alloy"
+    },
+    "wheel:gx-20-six-twin-spoke-black-machined": {
+      "name": "20-inch six-twin-spoke alloy"
+    },
+    "wheel:gx-22-12-spoke-forged": {
+      "name": "22-inch 12-spoke forged alloy"
+    },
+    "wheel:gx-18-six-spoke": {
+      "name": "18-inch six-spoke alloy"
+    },
+    "wheel:rx-21-f-sport-performance": {
+      "name": "21-inch F SPORT Performance aluminum"
+    },
+    "wheel:rx-19-dark-gray-machined": {
+      "name": "19-inch dark gray machined"
+    },
+    "wheel:rx-21": {
+      "name": "21-inch wheel"
+    },
+    "wheel:tx-20": {
+      "name": "20-inch wheel"
+    },
+    "wheel:tx-22": {
+      "name": "22-inch wheel"
+    },
+    "wheel:tx-22-f-sport-performance": {
+      "name": "22-inch F SPORT Performance aluminum alloy"
+    },
+    "wheel:lx-22-f-sport-forged": {
+      "name": "22-inch F SPORT forged aluminum"
+    }
+  },
+  "vehicles": [
+    {
+      "id": "lexus:gx:2025:us",
+      "models": [
+        "GX",
+        "GX 550"
+      ],
+      "years": [
+        2025,
+        2025
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:gx-20-six-twin-spoke-dark-gray",
+          "finish": "dark gray metallic",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "Premium",
+            "Premium+"
+          ],
+          "evidence": [
+            "gx-2025-spec"
+          ]
+        },
+        {
+          "design": "wheel:gx-20-six-twin-spoke-black-machined",
+          "finish": "black and machined",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "Premium+"
+          ],
+          "evidence": [
+            "gx-2025-spec"
+          ]
+        },
+        {
+          "design": "wheel:gx-22-12-spoke-forged",
+          "finish": "dark gray metallic and machined",
+          "diameter": 22,
+          "availability": "standard",
+          "trims": [
+            "Luxury",
+            "Luxury+"
+          ],
+          "evidence": [
+            "gx-2025-spec"
+          ]
+        },
+        {
+          "design": "wheel:gx-18-six-spoke",
+          "finish": "matte gray metallic",
+          "diameter": 18,
+          "availability": "standard",
+          "trims": [
+            "Overtrail",
+            "Overtrail+"
+          ],
+          "evidence": [
+            "gx-2025-spec"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lexus:rx:2023:us",
+      "models": [
+        "RX 350",
+        "RX 350 AWD",
+        "RX 350h AWD"
+      ],
+      "years": [
+        2023,
+        2023
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        {
+          "design": "wheel:rx-19-dark-gray-machined",
+          "finish": "dark gray machined",
+          "diameter": 19,
+          "availability": "standard",
+          "evidence": [
+            "rx-2023-reveal",
+            "rx-2023-release"
+          ]
+        },
+        {
+          "design": "wheel:rx-21",
+          "diameter": 21,
+          "availability": "optional",
+          "evidence": [
+            "rx-2023-reveal",
+            "rx-2023-release"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lexus:rx:2023:us:500h",
+      "models": [
+        "RX 500h AWD"
+      ],
+      "years": [
+        2023,
+        2023
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:rx-21-f-sport-performance",
+          "diameter": 21,
+          "availability": "standard",
+          "trims": [
+            "F SPORT Performance"
+          ],
+          "evidence": [
+            "rx-2023-reveal",
+            "rx-2023-release"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lexus:tx:2024:us",
+      "models": [
+        "TX 350",
+        "TX 350 AWD"
+      ],
+      "years": [
+        2024,
+        2024
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        {
+          "design": "wheel:tx-20",
+          "diameter": 20,
+          "availability": "standard",
+          "trims": [
+            "Standard",
+            "Premium",
+            "Luxury"
+          ],
+          "evidence": [
+            "tx-2024-release"
+          ]
+        },
+        {
+          "design": "wheel:tx-22",
+          "diameter": 22,
+          "availability": "optional",
+          "trims": [
+            "Luxury"
+          ],
+          "evidence": [
+            "tx-2024-release"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lexus:tx:2024:us:500h",
+      "models": [
+        "TX 500h AWD"
+      ],
+      "years": [
+        2024,
+        2024
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:tx-22-f-sport-performance",
+          "finish": "gloss black and gray",
+          "diameter": 22,
+          "availability": "standard",
+          "trims": [
+            "F SPORT Performance"
+          ],
+          "evidence": [
+            "tx-2024-release"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lexus:lx:2022:us",
+      "models": [
+        "LX 600"
+      ],
+      "years": [
+        2022,
+        2022
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        {
+          "design": "wheel:lx-22-f-sport-forged",
+          "diameter": 22,
+          "availability": "standard",
+          "trims": [
+            "F SPORT"
+          ],
+          "evidence": [
+            "lx-2022-release"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lexus:lx:2022:us:f-sport",
+      "models": [
+        "LX 600 F Sport"
+      ],
+      "years": [
+        2022,
+        2022
+      ],
+      "market": "US",
+      "yearBasis": "model-year",
+      "complete": [
+        "wheel"
+      ],
+      "wheels": [
+        {
+          "design": "wheel:lx-22-f-sport-forged",
+          "diameter": 22,
+          "availability": "standard",
+          "trims": [
+            "F SPORT"
+          ],
+          "evidence": [
+            "lx-2022-release"
+          ]
+        }
+      ]
+    }
+  ]
+}

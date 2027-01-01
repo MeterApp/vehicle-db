@@ -53,16 +53,17 @@ interface PlannedToken {
   distances: Map<string, number>;
 }
 
-let plannedFor: string[] | undefined;
-let plan: PlannedToken[] = [];
+// A caller may search for arbitrary text. Keep query tokens and their distance
+// maps only for as long as that search is reachable.
+const queryPlans = new WeakMap<string[], PlannedToken[]>();
 
-/** Query tokens, longest first (stable), memoized for the query being matched. */
 function queryPlan(queryTokens: string[]): PlannedToken[] {
-  if (queryTokens !== plannedFor) {
-    plannedFor = queryTokens;
+  let plan = queryPlans.get(queryTokens);
+  if (!plan) {
     plan = [...queryTokens]
       .sort((left, right) => right.length - left.length)
       .map((token) => ({ token, limit: allowedEdits(token.length), distances: new Map() }));
+    queryPlans.set(queryTokens, plan);
   }
   return plan;
 }
@@ -126,18 +127,11 @@ function minimum(row: Uint16Array, width: number): number {
   return least;
 }
 
-const letters = new Map<string, number>();
-const MAX_REMEMBERED_WORDS = 200_000;
-
-/** The set of characters in a normalized word (a-z, 0-9), folded to 32 bits; two characters sharing a bit only makes the filter let more through. */
+// A collision only lets more candidates through to the distance calculation.
+// Compute this short mask inline so no cache retains arbitrary query text.
 function lettersOf(text: string): number {
-  let mask = letters.get(text);
-  if (mask === undefined) {
-    mask = 0;
-    for (let index = 0; index < text.length; index++) mask |= 1 << (text.charCodeAt(index) % 36);
-    if (letters.size >= MAX_REMEMBERED_WORDS) letters.clear();
-    letters.set(text, mask);
-  }
+  let mask = 0;
+  for (let index = 0; index < text.length; index++) mask |= 1 << (text.charCodeAt(index) % 36);
   return mask;
 }
 

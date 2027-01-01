@@ -1,0 +1,45 @@
+{
+  "make": "Mercedes-Benz",
+  "evidence": {
+    "c-class-2022-qrg": {
+      "url": "https://media.mbusa.com/storage/media/api/1/releases/bf1efe5aaf5bd27d95a735b6a42ed184-quick-reference-guide-2022-mercedes-benz-c-class-sedan-revnew.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "MBUSA's 2022 C-Class Sedan quick reference guide lists 18-inch wheels as standard on the Premium trim, whose content Exclusive and Pinnacle include."
+    },
+    "lineup-2023": {
+      "url": "https://media.mbusa.com/news/2023-mercedes-benz-model-line-updates",
+      "retrievedAt": "2026-12-31",
+      "note": "MBUSA states the C-Class Sedan returns for model year 2023 with no equipment changes."
+    },
+    "e-class-2024-qrg": {
+      "url": "https://media.mbusa.com/storage/media/api/1/releases/d1fddb0969e53d2029cfa36ecb060390-quick-reference-guide-2024-mercedes-benz-e-class-sedan-rev.pdf",
+      "retrievedAt": "2026-12-31",
+      "note": "MBUSA's 2024 E-Class Sedan quick reference guide lists 18-inch wheels as standard and 19 to 21-inch wheels as options."
+    }
+  },
+  "designs": {},
+  "vehicles": [
+    {
+      "id": "mercedes-benz:c-class-sedan:2023:us",
+      "models": ["C-Class", "C300", "C300 4matic"],
+      "years": [2023, 2023],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "diameter": 18, "availability": "standard", "trims": ["Premium", "Exclusive", "Pinnacle"], "evidence": ["c-class-2022-qrg", "lineup-2023"] }
+      ]
+    },
+    {
+      "id": "mercedes-benz:e-class-sedan:2024:us",
+      "models": ["E-Class", "E350 4matic", "E450 4matic"],
+      "years": [2024, 2024],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "diameter": 18, "availability": "standard", "evidence": ["e-class-2024-qrg"] },
+        { "diameter": 19, "availability": "optional", "evidence": ["e-class-2024-qrg"] },
+        { "diameter": 21, "availability": "optional", "evidence": ["e-class-2024-qrg"] }
+      ]
+    }
+  ]
+}

@@ -99,7 +99,9 @@
       "COMO",
       "FARGO",
       "FILLY",
-      "ASKA"
+      "ASKA",
+      "NPR HD",
+      "NPR XD"
     ],
     "patterns": [
       "^[A-Z]{0,2} ?SERIES( |$)",

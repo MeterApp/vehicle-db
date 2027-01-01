@@ -111,6 +111,14 @@ describe("editDistance", () => {
 });
 
 describe("typoTokenDistance", () => {
+  it("matches each target word only once and keeps different queries independent", () => {
+    const query = ["camry", "camry"];
+    expect(typoTokenDistance(query, ["camry", "crown"])).toBeUndefined();
+    expect(typoTokenDistance(["crown", "camry"], ["camry", "crown"])).toBe(0);
+    expect(typoTokenDistance(query, ["camry", "cmary"])).toBe(1);
+    expect(typoTokenDistance(query, ["camry", "crown"])).toBeUndefined();
+  });
+
   it("answers as the 2.187.0 matcher", () => {
     for (let round = 0; round < 60; round++) {
       const query = names[random(names.length)].tokens.map((token) => (random(2) ? mistyped(token) : token)).filter(Boolean);

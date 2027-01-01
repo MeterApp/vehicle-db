@@ -1,5 +1,8 @@
 # Data license
 
+`packages/options` has its own terms: [packages/options/DATA-LICENSE.md](packages/options/DATA-LICENSE.md). This page is
+about `@meterapp/vehicle-db`.
+
 The code in this repository (`src/`, `scripts/` and the compiled JavaScript and type declarations in `dist/`, except the data they embed) is under the ISC license (see [LICENSE](LICENSE)). The vehicle data is not:
 it has two layers, each with its own terms.
 
@@ -28,7 +31,7 @@ contribute factual product names, years and markets only, never copied text or i
 | Australian Green Vehicle Guide (`au-gvg`) | © Commonwealth of Australia, under its [copyright terms](https://www.infrastructure.gov.au/copyright); factual make, model and year names only | Source: Australian Government, Green Vehicle Guide |
 | Netherlands RDW vehicle register (`rdw-nl-vehicle-register`) | [Public domain (RDW Open Data)](https://opendata.rdw.nl/) | Source: Open Data RDW (Dienst Wegverkeer) |
 | Brazil SENATRAN RENAVAM (`senatran-br-renavam`) | [Public domain (dados.transportes.gov.br)](https://dados.transportes.gov.br/dataset/registro-nacional-de-veiculos-automotores-renavam) | Source: SENATRAN, Ministério dos Transportes, Registro Nacional de Veículos Automotores |
-| Manufacturer catalogs (`atul-auto-catalog`, `bajaj-manufacturer-catalog`, `changan-manufacturer-catalog`, `changan-manufacturer-model-years`, `sgmw-manufacturer-catalog`, `sgmw-manufacturer-model-years`, `hyundai-brazil-catalog`, `india-commercial-sales-catalog`, `india-hero-sales-catalog`, `india-passenger-sales-catalog`, `india-tvs-sales-catalog`, `india-two-wheelers-sales-catalog`, `manufacturer-reviewed`, `manufacturer-reviewed-catalog`) | Factual product names, years and markets taken from the manufacturers' public catalogs; each manufacturer keeps its rights in its own material and trademarks | Source: the manufacturer named by the row's make; per-record URLs are in `data/evidence/` |
+| Manufacturer catalogs (`atul-auto-catalog`, `bajaj-manufacturer-catalog`, `changan-manufacturer-catalog`, `changan-manufacturer-model-years`, `sgmw-manufacturer-catalog`, `sgmw-manufacturer-model-years`, `hyundai-brazil-catalog`, `india-commercial-sales-catalog`, `india-hero-sales-catalog`, `india-passenger-sales-catalog`, `india-tvs-sales-catalog`, `india-two-wheelers-sales-catalog`, `manufacturer-reviewed`, `manufacturer-reviewed-catalog`) | Factual product names, years and markets taken from the manufacturers' public catalogs; each manufacturer keeps its rights in its own material and trademarks | Source: the manufacturer named by the row's make; per-record URLs are in `data/evidence/`. The Canadian Acura 1.6EL, 1.7EL and CSX years in `manufacturer-reviewed` come from Natural Resources Canada: contains information licensed under the [Open Government Licence - Canada](https://open.canada.ca/en/open-government-licence-canada) |
 
 Make and model names are trademarks of their owners. Their use here identifies the vehicles and
 implies no endorsement.

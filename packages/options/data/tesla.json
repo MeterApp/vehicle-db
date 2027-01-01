@@ -1,0 +1,91 @@
+{
+  "make": "Tesla",
+  "evidence": {
+    "model3-2021-configurator": {
+      "url": "https://www.teslarati.com/tesla-model-3-refresh-price-wheels-range/",
+      "retrievedAt": "2026-12-31",
+      "note": "Teslarati on the 2021 Model 3 configurator: new 18-inch Aero, 19-inch Sport wheels for Standard Range Plus and Long Range, and 20-inch Uberturbine wheels on Performance."
+    },
+    "model3-2021-shipment": {
+      "url": "https://www.teslarati.com/tesla-model-3-refresh-shipment-fremont/",
+      "retrievedAt": "2026-12-31",
+      "note": "Teslarati states the Aero wheels came standard on the Standard Range+ and Long Range Model 3."
+    },
+    "modely-standard-2026": {
+      "url": "https://electrek.co/2025/10/07/tesla-releases-new-more-affordable-model-y-3-2k-more-than-last-week/",
+      "retrievedAt": "2026-12-31",
+      "note": "Electrek on the US Model Y Standard: new 18-inch Aperture wheels."
+    },
+    "modely-rwd-2026": {
+      "url": "https://www.notebookcheck.net/New-Model-Y-with-the-longest-range-priced-4-000-less-than-the-AWD-trim.1011343.0.html",
+      "retrievedAt": "2026-12-31",
+      "note": "Notebookcheck states the 2026 US Model Y RWD starts with 19-inch Crossflow wheels."
+    },
+    "modely-premium-2026": {
+      "url": "https://www.notebookcheck.net/Tesla-releases-7-seat-Model-Y-in-the-US-with-free-black-headliner-and-16-inch-screen-interior-upgrades-in-tow.1203249.0.html",
+      "retrievedAt": "2026-12-31",
+      "note": "Notebookcheck reports graphite 20-inch Helix wheels as a paid option on the US Model Y Premium trims."
+    },
+    "modely-performance-2026": {
+      "url": "https://electrek.co/2025/09/30/tesla-launches-model-y-performance-us-price/",
+      "retrievedAt": "2026-12-31",
+      "note": "Electrek's US launch report of the Model Y Performance shows its 21-inch Arachnid wheels."
+    }
+  },
+  "designs": {
+    "wheel:model-3-18-aero": { "name": "18-inch Aero" },
+    "wheel:model-3-19-sport": { "name": "19-inch Sport" },
+    "wheel:uberturbine-20": { "name": "20-inch Überturbine" },
+    "wheel:aperture-18": { "name": "18-inch Aperture" },
+    "wheel:crossflow-19": { "name": "19-inch Crossflow" },
+    "wheel:helix-20": { "name": "20-inch Helix" },
+    "wheel:arachnid-21": { "name": "21-inch Arachnid" }
+  },
+  "vehicles": [
+    {
+      "id": "tesla:model-3:2021:us",
+      "models": ["Model 3"],
+      "years": [2021, 2021],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:model-3-18-aero", "diameter": 18, "availability": "standard", "trims": ["Standard Range Plus", "Long Range"], "evidence": ["model3-2021-shipment", "model3-2021-configurator"] },
+        { "design": "wheel:model-3-19-sport", "diameter": 19, "availability": "optional", "trims": ["Standard Range Plus", "Long Range"], "evidence": ["model3-2021-configurator"] },
+        { "design": "wheel:uberturbine-20", "diameter": 20, "availability": "standard", "trims": ["Performance"], "evidence": ["model3-2021-configurator"] }
+      ]
+    },
+    {
+      "id": "tesla:model-y:2026:us",
+      "models": ["Model Y"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:aperture-18", "diameter": 18, "availability": "standard", "trims": ["Standard"], "evidence": ["modely-standard-2026"] },
+        { "design": "wheel:crossflow-19", "diameter": 19, "availability": "standard", "trims": ["RWD"], "evidence": ["modely-rwd-2026"] },
+        { "design": "wheel:helix-20", "diameter": 20, "availability": "optional", "trims": ["Premium"], "evidence": ["modely-premium-2026"], "finish": "graphite" },
+        { "design": "wheel:arachnid-21", "diameter": 21, "availability": "standard", "trims": ["Performance"], "evidence": ["modely-performance-2026"] }
+      ]
+    },
+    {
+      "id": "tesla:model-y-performance:2026:us",
+      "models": ["Model Y Performance AWD"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:arachnid-21", "diameter": 21, "availability": "standard", "trims": ["Performance"], "evidence": ["modely-performance-2026"] }
+      ]
+    },
+    {
+      "id": "tesla:model-y-standard-rwd-18:2026:us",
+      "models": ["Model Y Standard RWD (18in Wheels)"],
+      "years": [2026, 2026],
+      "market": "US",
+      "yearBasis": "model-year",
+      "wheels": [
+        { "design": "wheel:aperture-18", "diameter": 18, "availability": "standard", "trims": ["Standard"], "evidence": ["modely-standard-2026"] }
+      ]
+    }
+  ]
+}
