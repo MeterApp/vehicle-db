@@ -1,0 +1,20 @@
+{
+  "make": "STERLING MOTOR CAR",
+  "makeId": 5555,
+  "evidence": [
+    {"url":"https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"EPA's FuelEconomy.gov feed (Internet Archive capture 2026-10-01) lists model year 1987 Sterling '825' (record IDs 3164, 3165). The sedan; not the 827 and not a Sterling truck. Model year 1987, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."},
+    {"url":"https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"EPA's FuelEconomy.gov feed (Internet Archive capture 2026-10-01) lists model year 1988 Sterling '825' (record IDs 4362, 4363). The sedan; not the 827 and not a Sterling truck. Model year 1988, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."},
+    {"url":"https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"EPA's FuelEconomy.gov feed (Internet Archive capture 2026-10-01) lists model year 1988 Sterling '827' (record IDs 4364, 4365). The 827 car line; not the 825 and not a Sterling truck. Model year 1988, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."},
+    {"url":"https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"EPA's FuelEconomy.gov feed (Internet Archive capture 2026-10-01) lists model year 1989 Sterling '827' (record IDs 5501, 5502). The 827 car line; not the 825 and not a Sterling truck. Model year 1989, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."},
+    {"url":"https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"EPA's FuelEconomy.gov feed (Internet Archive capture 2026-10-01) lists model year 1990 Sterling '827' (record IDs 6638, 6639). The 827 car line; not the 825 and not a Sterling truck. Model year 1990, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."},
+    {"url":"https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"EPA's FuelEconomy.gov feed (Internet Archive capture 2026-10-01) lists model year 1991 Sterling '827' (record IDs 7747, 7748). The 827 car line; not the 825 and not a Sterling truck. Model year 1991, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."}
+  ],
+  "entries": [
+    {"model":"825","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1987],"evidence":0},
+    {"model":"825","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1988],"evidence":1},
+    {"model":"827","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1988],"evidence":2},
+    {"model":"827","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1989],"evidence":3},
+    {"model":"827","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1990],"evidence":4},
+    {"model":"827","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1991],"evidence":5}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "make": "MORGAN",
+  "makeId": 539,
+  "evidence": [
+    {"url":"https://morgan-motor.com/news/introducing-super-3-the-all-new-morgan/","note":"Morgan Motor Company release dated 2022-02-24 introduces the Super 3. Calendar year of the release, not a factory model year. The three-wheeled Super 3, distinct from the four-wheeled Morgans and the earlier 3 Wheeler; vehicle type as the UK register files three-wheelers. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-24."},
+    {"url":"https://web.archive.org/web/20230829173603/https://morgan-motor.com/super-3/","note":"Morgan Motor Company's own Super 3 model page, Internet Archive capture 2023-08-29. Calendar year of the dated page only, not a factory model year. The three-wheeled Super 3, distinct from the four-wheeled Morgans and the earlier 3 Wheeler; vehicle type as the UK register files three-wheelers. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-24."},
+    {"url":"https://web.archive.org/web/20240207084709/https://morgan-motor.com/super-3/","note":"Morgan Motor Company's own Super 3 model page, Internet Archive capture 2024-02-07. Calendar year of the dated page only, not a factory model year. The three-wheeled Super 3, distinct from the four-wheeled Morgans and the earlier 3 Wheeler; vehicle type as the UK register files three-wheelers. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-24."},
+    {"url":"https://web.archive.org/web/20250305034408/https://morgan-motor.com/models/super-3/","note":"Morgan Motor Company's own Super 3 model page, Internet Archive capture 2025-03-05. Calendar year of the dated page only, not a factory model year. The three-wheeled Super 3, distinct from the four-wheeled Morgans and the earlier 3 Wheeler; vehicle type as the UK register files three-wheelers. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-24."},
+    {"url":"https://web.archive.org/web/20260113084618/https://morgan-motor.com/models/super-3/","note":"Morgan Motor Company's own Super 3 model page, Internet Archive capture 2026-01-13. Calendar year of the dated page only, not a factory model year. The three-wheeled Super 3, distinct from the four-wheeled Morgans and the earlier 3 Wheeler; vehicle type as the UK register files three-wheelers. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-24."}
+  ],
+  "entries": [
+    {"model":"Super 3","vehicleTypeId":10002,"market":"GB","yearBasis":"catalog-year","years":[2022],"evidence":0},
+    {"model":"Super 3","vehicleTypeId":10002,"market":"GB","yearBasis":"catalog-year","years":[2023],"evidence":1},
+    {"model":"Super 3","vehicleTypeId":10002,"market":"GB","yearBasis":"catalog-year","years":[2024],"evidence":2},
+    {"model":"Super 3","vehicleTypeId":10002,"market":"GB","yearBasis":"catalog-year","years":[2025],"evidence":3},
+    {"model":"Super 3","vehicleTypeId":10002,"market":"GB","yearBasis":"catalog-year","years":[2026],"evidence":4}
+  ]
+}

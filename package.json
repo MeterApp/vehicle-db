@@ -110,7 +110,7 @@
     "build:identities": "tsx scripts/build-identities.ts",
     "check:compatibility": "tsx scripts/check-compatibility.ts",
     "refresh:fueleconomy-us": "tsx scripts/import-fueleconomy-us.ts",
-    "refresh:reviewed": "tsx scripts/import-reviewed-models.ts data/evidence/manufacturer-reviewed.json",
+    "refresh:reviewed": "tsx scripts/import-reviewed-models.ts data/evidence/reviewed",
     "replay": "tsx scripts/replay-catalog.ts",
     "export:db": "tsx scripts/export-db.ts",
     "release:diff": "tsx scripts/release-diff.ts",

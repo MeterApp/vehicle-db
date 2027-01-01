@@ -1,0 +1,435 @@
+{
+  "make": "SKODA",
+  "makeId": 100105,
+  "identities": [
+    {
+      "id": "cohort:100105:slavia:catalog-year:IN",
+      "kind": "line",
+      "makeId": 100105,
+      "vehicleTypeId": 2,
+      "name": "Slavia",
+      "names": [
+        "Slavia"
+      ],
+      "evidenceIds": [
+        "cohort:100105:slavia:2024:IN"
+      ],
+      "years": [
+        2024
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:100105:kushaq:catalog-year:IN",
+      "kind": "line",
+      "makeId": 100105,
+      "vehicleTypeId": 7,
+      "name": "Kushaq",
+      "names": [
+        "Kushaq"
+      ],
+      "evidenceIds": [
+        "cohort:100105:kushaq:2024:IN"
+      ],
+      "years": [
+        2024
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "skoda:kodiaq",
+      "kind": "line",
+      "makeId": 100105,
+      "vehicleTypeId": 2,
+      "name": "Kodiaq",
+      "names": [
+        "Kodiaq"
+      ],
+      "evidenceIds": [
+        "oem:skoda-kodiaq-first",
+        "oem:skoda-kodiaq-second"
+      ]
+    },
+    {
+      "id": "skoda:kodiaq:first",
+      "kind": "generation",
+      "makeId": 100105,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "skoda:kodiaq",
+      "evidenceIds": [
+        "oem:skoda-kodiaq-first"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "NS"
+      ]
+    },
+    {
+      "id": "skoda:kodiaq:first:original",
+      "kind": "visual",
+      "makeId": 100105,
+      "vehicleTypeId": 2,
+      "name": "Kodiaq first generation original",
+      "names": [],
+      "parentId": "skoda:kodiaq:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:skoda-kodiaq-first"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "skoda:kodiaq:first:facelift-2022",
+      "kind": "visual",
+      "makeId": 100105,
+      "vehicleTypeId": 2,
+      "name": "Kodiaq first generation 2022 facelift",
+      "names": [],
+      "parentId": "skoda:kodiaq:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:skoda-kodiaq-first",
+        "oem:skoda-kodiaq-first-facelift-2022"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "skoda:kodiaq:second",
+      "kind": "generation",
+      "makeId": 100105,
+      "vehicleTypeId": 2,
+      "name": "Second generation",
+      "names": [],
+      "parentId": "skoda:kodiaq",
+      "evidenceIds": [
+        "oem:skoda-kodiaq-second"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "cohort:100105:slavia:catalog-year:IN",
+      "year": 2024,
+      "makeId": 100105,
+      "modelId": 1304259487,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:100105:slavia:2024:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:100105:kushaq:catalog-year:IN",
+      "year": 2024,
+      "makeId": 100105,
+      "modelId": 1739506572,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:100105:kushaq:2024:IN"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq",
+      "year": 2016,
+      "makeId": 100105,
+      "modelId": 5096071663,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-first",
+        "oem:skoda-kodiaq-second"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq",
+      "year": 2017,
+      "makeId": 100105,
+      "modelId": 3370187052,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-first"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq:first",
+      "year": 2017,
+      "makeId": 100105,
+      "modelId": 3370187052,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-first"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq",
+      "year": 2018,
+      "makeId": 100105,
+      "modelId": 3370187052,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-first"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq:first",
+      "year": 2018,
+      "makeId": 100105,
+      "modelId": 3370187052,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-first"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq",
+      "year": 2019,
+      "makeId": 100105,
+      "modelId": 3370187052,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-first"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq:first",
+      "year": 2019,
+      "makeId": 100105,
+      "modelId": 3370187052,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-first"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq",
+      "year": 2020,
+      "makeId": 100105,
+      "modelId": 3370187052,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-first"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq:first",
+      "year": 2020,
+      "makeId": 100105,
+      "modelId": 3370187052,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-first"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq",
+      "year": 2021,
+      "makeId": 100105,
+      "modelId": 3370187052,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-first"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq:first",
+      "year": 2021,
+      "makeId": 100105,
+      "modelId": 3370187052,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-first"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq",
+      "year": 2022,
+      "makeId": 100105,
+      "modelId": 3370187052,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-first"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq:first",
+      "year": 2022,
+      "makeId": 100105,
+      "modelId": 3370187052,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-first"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq",
+      "year": 2023,
+      "makeId": 100105,
+      "modelId": 3370187052,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-first"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq:first",
+      "year": 2023,
+      "makeId": 100105,
+      "modelId": 3370187052,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-first"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq",
+      "year": 2024,
+      "makeId": 100105,
+      "modelId": 3370187052,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-second"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq:second",
+      "year": 2024,
+      "makeId": 100105,
+      "modelId": 3370187052,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-second"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq",
+      "year": 2025,
+      "makeId": 100105,
+      "modelId": 3370187052,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-second"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq:second",
+      "year": 2025,
+      "makeId": 100105,
+      "modelId": 3370187052,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-second"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq",
+      "year": 2026,
+      "makeId": 100105,
+      "modelId": 1887284081,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-second"
+      ]
+    },
+    {
+      "identityId": "skoda:kodiaq:second",
+      "year": 2026,
+      "makeId": 100105,
+      "modelId": 1887284081,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:skoda-kodiaq-second"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cohort:100105:slavia:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.skoda-auto.co.in/news/news-detail/skodas-auto-india-announces-new-value-proposition-on-kushaq-and-slavia",
+      "retrievedAt": "2026-10-13",
+      "note": "June 18, 2024 India market offer explicitly names Slavia sedan and Kushaq SUV. Calendar marketed year only."
+    },
+    {
+      "id": "cohort:100105:kushaq:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.skoda-auto.co.in/news/news-detail/skodas-auto-india-announces-new-value-proposition-on-kushaq-and-slavia",
+      "retrievedAt": "2026-10-13",
+      "note": "June 18, 2024 India market offer explicitly names Slavia sedan and Kushaq SUV. Calendar marketed year only."
+    },
+    {
+      "id": "oem:skoda-kodiaq-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.skoda-storyboard.com/en/press-releases/skoda-kodiaq-motor-show-premiere-pictures/",
+      "retrievedAt": "2026-11-04",
+      "note": "World premiere 1 September 2016 (2016 stays exact), on sale from early 2017. The facelift premiered 13 April 2021 and went on sale in July 2021, so 2021 stays exact. Bodies: five-door seven-seat SUV. Launched 2017-02."
+    },
+    {
+      "id": "oem:skoda-kodiaq-first-facelift-2022",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.skoda-storyboard.com/en/press-kits/the-new-skoda-kodiaq-press-kit/exterior-redesigned-front-and-more-rugged-look/",
+      "retrievedAt": "2026-11-04",
+      "note": "The 2021 facelift: a more upright hexagonal grille with double ribs, slimmer LED headlights with a separate LED module below them giving a four-eyed look, raised bonnet edges and a reshaped bumper."
+    },
+    {
+      "id": "oem:skoda-kodiaq-second",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.skoda-storyboard.com/en/press-releases/world-premiere-of-the-all-new-skoda-kodiaq-pictures-on-the-skoda-storyboard/",
+      "retrievedAt": "2026-11-04",
+      "note": "World premiere 4 October 2023; production at Kvasiny from 17 January 2024 and first-generation production ended the same winter, so 2024 is this car. Bodies: five-door seven-seat SUV. Launched 2024-02."
+    }
+  ]
+}

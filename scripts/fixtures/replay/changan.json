@@ -1,0 +1,8 @@
+[
+  {"query":"2016 CHANGAN CS15","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["CS35","CS15 EV"]},
+  {"query":"2021 CHANGAN CS15","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["CS35","CS15 EV"]},
+  {"query":"2018 Changan CS35 Plus","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["CS35","CS35 Max","CS55 Plus"]},
+  {"query":"2021 Changan CS35 Plus","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["CS35","CS35 Max","CS55 Plus"]},
+  {"query":"2024 Changan CS35 Plus","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["CS35","CS35 Max","CS55 Plus"]},
+  {"query":"2025 Changan CS35 Plus","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["CS35","CS35 Max","CS55 Plus"]}
+]

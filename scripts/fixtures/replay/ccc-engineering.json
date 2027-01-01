@@ -1,0 +1,4 @@
+[
+  {"query":"1987 CCC Engineering Duntov GT","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Corvette"]},
+  {"query":"1988 CCC Engineering Duntov GT","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Corvette"]}
+]

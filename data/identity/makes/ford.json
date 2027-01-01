@@ -1,0 +1,972 @@
+{
+  "make": "FORD",
+  "makeId": 460,
+  "identities": [
+    {
+      "id": "ford:mustang-mach-e",
+      "kind": "line",
+      "makeId": 460,
+      "vehicleTypeId": 2,
+      "name": "Mustang Mach-E",
+      "names": [
+        "MUSTANG MACH-E"
+      ],
+      "evidenceIds": [
+        "oem:ford-mustang-mach-e-first"
+      ]
+    },
+    {
+      "id": "ford:mustang-mach-e:first",
+      "kind": "generation",
+      "makeId": 460,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "ford:mustang-mach-e",
+      "evidenceIds": [
+        "oem:ford-mustang-mach-e-first"
+      ],
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "CX727"
+      ]
+    },
+    {
+      "id": "ford:ranger",
+      "kind": "line",
+      "makeId": 460,
+      "vehicleTypeId": 3,
+      "name": "Ranger",
+      "names": [],
+      "evidenceIds": [
+        "oem:ford-ranger-au-px-2012",
+        "oem:ford-ranger-us-2019"
+      ]
+    },
+    {
+      "id": "ford:ranger:px",
+      "kind": "generation",
+      "makeId": 460,
+      "vehicleTypeId": 3,
+      "name": "PX (Australia)",
+      "names": [],
+      "parentId": "ford:ranger",
+      "evidenceIds": [
+        "oem:ford-ranger-au-px-2012",
+        "oem:ford-ranger-au-px-mkii-name",
+        "oem:ford-ranger-next-gen-arrival"
+      ],
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year",
+      "codes": [
+        "PX"
+      ]
+    },
+    {
+      "id": "ford:ranger:px:original",
+      "kind": "visual",
+      "makeId": 460,
+      "vehicleTypeId": 3,
+      "name": "Ford Ranger PX original (Australia)",
+      "names": [],
+      "parentId": "ford:ranger:px",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:ford-ranger-au-px-2012",
+        "oem:ford-ranger-2015-reveal"
+      ],
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "ford:ranger:px:facelift-2015",
+      "kind": "visual",
+      "makeId": 460,
+      "vehicleTypeId": 3,
+      "name": "Ford Ranger PX MkII 2015 front (Australia)",
+      "names": [],
+      "parentId": "ford:ranger:px",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:ford-ranger-2015-reveal",
+        "oem:ford-ranger-au-2015-front",
+        "oem:ford-ranger-au-px-mkii-name",
+        "oem:ford-ranger-au-2021-update",
+        "oem:ford-ranger-next-gen-arrival"
+      ],
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "ford:ranger:next-gen",
+      "kind": "generation",
+      "makeId": 460,
+      "vehicleTypeId": 3,
+      "name": "Next-Generation Ranger (Australia)",
+      "names": [],
+      "parentId": "ford:ranger",
+      "evidenceIds": [
+        "oem:ford-ranger-next-gen-reveal",
+        "oem:ford-ranger-next-gen-arrival",
+        "oem:ford-ranger-au-2026-page"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "ford:ranger:next-gen:original",
+      "kind": "visual",
+      "makeId": 460,
+      "vehicleTypeId": 3,
+      "name": "Ford Next-Generation Ranger original (Australia)",
+      "names": [],
+      "parentId": "ford:ranger:next-gen",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:ford-ranger-next-gen-reveal",
+        "oem:ford-ranger-next-gen-arrival",
+        "oem:ford-ranger-au-2026-page"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "ford:ranger:north-america-2019",
+      "kind": "generation",
+      "makeId": 460,
+      "vehicleTypeId": 3,
+      "name": "North American Ranger, model years 2019-2023",
+      "names": [],
+      "parentId": "ford:ranger",
+      "evidenceIds": [
+        "oem:ford-ranger-us-2019",
+        "oem:ford-ranger-us-2024"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year"
+    },
+    {
+      "id": "ford:ranger:north-america-2019:original",
+      "kind": "visual",
+      "makeId": 460,
+      "vehicleTypeId": 3,
+      "name": "Ford Ranger North America 2019 original",
+      "names": [],
+      "parentId": "ford:ranger:north-america-2019",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:ford-ranger-us-2019",
+        "oem:ford-ranger-us-2024"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year"
+    },
+    {
+      "id": "ford:ka-sedan:br",
+      "kind": "line",
+      "makeId": 460,
+      "vehicleTypeId": 2,
+      "name": "Ka Sedan",
+      "names": [],
+      "evidenceIds": [
+        "ford:ka-sedan-br:2015-12",
+        "ford:ka-sedan-br:2017-01",
+        "ford:ka-sedan-br:2017-04",
+        "ford:ka-sedan-br:2018-08",
+        "ford:ka-sedan-br:2020-09"
+      ],
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "markets": [
+        "BR"
+      ],
+      "yearBasis": "model-year"
+    }
+  ],
+  "aliases": [
+    {
+      "text": "Ka+ Sedan",
+      "targetId": "ford:ka-sedan:br",
+      "kind": "marketing-name",
+      "years": [
+        2016,
+        2017,
+        2018
+      ],
+      "markets": [
+        "BR"
+      ],
+      "yearBasis": "model-year",
+      "evidenceIds": [
+        "ford:ka-sedan-br:2017-01",
+        "ford:ka-sedan-br:2017-04"
+      ]
+    }
+  ],
+  "catalogLinks": [
+    {
+      "identityId": "ford:mustang-mach-e",
+      "year": 2020,
+      "makeId": 460,
+      "modelId": 2782932120,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:ford-mustang-mach-e-first"
+      ]
+    },
+    {
+      "identityId": "ford:mustang-mach-e:first",
+      "year": 2020,
+      "makeId": 460,
+      "modelId": 2782932120,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:ford-mustang-mach-e-first"
+      ]
+    },
+    {
+      "identityId": "ford:mustang-mach-e",
+      "year": 2021,
+      "makeId": 460,
+      "modelId": 2782932120,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:ford-mustang-mach-e-first"
+      ]
+    },
+    {
+      "identityId": "ford:mustang-mach-e:first",
+      "year": 2021,
+      "makeId": 460,
+      "modelId": 2782932120,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:ford-mustang-mach-e-first"
+      ]
+    },
+    {
+      "identityId": "ford:mustang-mach-e",
+      "year": 2022,
+      "makeId": 460,
+      "modelId": 2782932120,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:ford-mustang-mach-e-first"
+      ]
+    },
+    {
+      "identityId": "ford:mustang-mach-e:first",
+      "year": 2022,
+      "makeId": 460,
+      "modelId": 2782932120,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:ford-mustang-mach-e-first"
+      ]
+    },
+    {
+      "identityId": "ford:mustang-mach-e",
+      "year": 2023,
+      "makeId": 460,
+      "modelId": 2782932120,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:ford-mustang-mach-e-first"
+      ]
+    },
+    {
+      "identityId": "ford:mustang-mach-e:first",
+      "year": 2023,
+      "makeId": 460,
+      "modelId": 2782932120,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:ford-mustang-mach-e-first"
+      ]
+    },
+    {
+      "identityId": "ford:mustang-mach-e",
+      "year": 2024,
+      "makeId": 460,
+      "modelId": 2782932120,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:ford-mustang-mach-e-first"
+      ]
+    },
+    {
+      "identityId": "ford:mustang-mach-e:first",
+      "year": 2024,
+      "makeId": 460,
+      "modelId": 2782932120,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:ford-mustang-mach-e-first"
+      ]
+    },
+    {
+      "identityId": "ford:mustang-mach-e",
+      "year": 2025,
+      "makeId": 460,
+      "modelId": 2782932120,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:ford-mustang-mach-e-first"
+      ]
+    },
+    {
+      "identityId": "ford:mustang-mach-e:first",
+      "year": 2025,
+      "makeId": 460,
+      "modelId": 2782932120,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:ford-mustang-mach-e-first"
+      ]
+    },
+    {
+      "identityId": "ford:mustang-mach-e",
+      "year": 2026,
+      "makeId": 460,
+      "modelId": 2270971403,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:ford-mustang-mach-e-first"
+      ]
+    },
+    {
+      "identityId": "ford:mustang-mach-e:first",
+      "year": 2026,
+      "makeId": 460,
+      "modelId": 2270971403,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:ford-mustang-mach-e-first"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:px:original",
+      "year": 2012,
+      "makeId": 460,
+      "modelId": 2350274207,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-au-px-2012"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:px:original",
+      "year": 2013,
+      "makeId": 460,
+      "modelId": 2350274207,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-au-px-2012"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:px:original",
+      "year": 2014,
+      "makeId": 460,
+      "modelId": 2350274207,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-au-px-2012"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:px:original",
+      "year": 2015,
+      "makeId": 460,
+      "modelId": 2350274207,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-au-px-2012"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:px:facelift-2015",
+      "year": 2015,
+      "makeId": 460,
+      "modelId": 2350274207,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-au-2015-front"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:px:facelift-2015",
+      "year": 2016,
+      "makeId": 460,
+      "modelId": 2350274207,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-au-2015-front"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:px:facelift-2015",
+      "year": 2017,
+      "makeId": 460,
+      "modelId": 2350274207,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-au-2015-front"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:px:facelift-2015",
+      "year": 2018,
+      "makeId": 460,
+      "modelId": 2350274207,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-au-2015-front"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:px:facelift-2015",
+      "year": 2019,
+      "makeId": 460,
+      "modelId": 1803,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-au-2015-front"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:px:facelift-2015",
+      "year": 2020,
+      "makeId": 460,
+      "modelId": 1803,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-au-2015-front"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:px:facelift-2015",
+      "year": 2021,
+      "makeId": 460,
+      "modelId": 1803,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-au-2015-front"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:px:facelift-2015",
+      "year": 2022,
+      "makeId": 460,
+      "modelId": 1803,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-au-2015-front"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:next-gen:original",
+      "year": 2022,
+      "makeId": 460,
+      "modelId": 1803,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-next-gen-arrival"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:next-gen:original",
+      "year": 2023,
+      "makeId": 460,
+      "modelId": 1803,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-next-gen-arrival"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:next-gen:original",
+      "year": 2024,
+      "makeId": 460,
+      "modelId": 1803,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-next-gen-arrival"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:next-gen:original",
+      "year": 2025,
+      "makeId": 460,
+      "modelId": 1803,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-next-gen-arrival"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:next-gen:original",
+      "year": 2026,
+      "makeId": 460,
+      "modelId": 1803,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-next-gen-arrival"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:next-gen:original",
+      "year": 2022,
+      "makeId": 460,
+      "modelId": 1346919552,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-next-gen-arrival"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:next-gen:original",
+      "year": 2023,
+      "makeId": 460,
+      "modelId": 1346919552,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-next-gen-arrival"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:next-gen:original",
+      "year": 2024,
+      "makeId": 460,
+      "modelId": 1346919552,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-next-gen-arrival"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:next-gen:original",
+      "year": 2025,
+      "makeId": 460,
+      "modelId": 1346919552,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-next-gen-arrival"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:next-gen:original",
+      "year": 2026,
+      "makeId": 460,
+      "modelId": 1346919552,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-next-gen-arrival"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:north-america-2019:original",
+      "year": 2019,
+      "makeId": 460,
+      "modelId": 1803,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-us-2019"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:north-america-2019:original",
+      "year": 2020,
+      "makeId": 460,
+      "modelId": 1803,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-us-2019"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:north-america-2019:original",
+      "year": 2021,
+      "makeId": 460,
+      "modelId": 1803,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-us-2019"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:north-america-2019:original",
+      "year": 2022,
+      "makeId": 460,
+      "modelId": 1803,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-us-2019"
+      ]
+    },
+    {
+      "identityId": "ford:ranger:north-america-2019:original",
+      "year": 2023,
+      "makeId": 460,
+      "modelId": 1803,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:ford-ranger-us-2019"
+      ]
+    },
+    {
+      "identityId": "ford:ka-sedan:br",
+      "year": 2016,
+      "makeId": 460,
+      "modelId": 1960952569,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "ford:ka-sedan-br:2015-12"
+      ]
+    },
+    {
+      "identityId": "ford:ka-sedan:br",
+      "year": 2017,
+      "makeId": 460,
+      "modelId": 1960952569,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "ford:ka-sedan-br:2017-01"
+      ]
+    },
+    {
+      "identityId": "ford:ka-sedan:br",
+      "year": 2018,
+      "makeId": 460,
+      "modelId": 1960952569,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "ford:ka-sedan-br:2017-04"
+      ]
+    },
+    {
+      "identityId": "ford:ka-sedan:br",
+      "year": 2019,
+      "makeId": 460,
+      "modelId": 1960952569,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "ford:ka-sedan-br:2018-08"
+      ]
+    },
+    {
+      "identityId": "ford:ka-sedan:br",
+      "year": 2020,
+      "makeId": 460,
+      "modelId": 1960952569,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "ford:ka-sedan-br:2020-09"
+      ]
+    },
+    {
+      "identityId": "ford:ka-sedan:br",
+      "year": 2021,
+      "makeId": 460,
+      "modelId": 1960952569,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "ford:ka-sedan-br:2020-09"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:ford-mustang-mach-e-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/whats-new-2026-ford-mustang-mach-e",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed in Los Angeles on 17 November 2019; production began in late 2020 and the first US deliveries were in late December 2020 as model year 2021 (dated by Ford Authority, December 2020). Ford media pages for the reveal now redirect, so the source is Ford's 27 August 2025 What's New page: 2026 brings colours, rear grab handles and package changes only, and Ford's 22 October 2026 2027 page lists only paint and the Trail package (Carbon Black lower front fascia). Rally and GT fascias are trim variants, not a facelift. Bodies: five-door electric crossover SUV. Launched 2020-12."
+    },
+    {
+      "id": "oem:ford-ranger-au-px-2012",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20120222201039/http://www.ford.com.au:80/commercial/new-ranger",
+      "retrievedAt": "2026-11-12",
+      "note": "Ford Australia's 'All-New Ranger' model page (Internet Archive capture 2012-02-22) offers the all-new Ranger; the site's menu lists 'Ranger (All-New)' and the outgoing 'Ranger' as separate models. Calendar year of the dated capture, not a factory model year. An on-sale date in 2011 was not found on a manufacturer page and is not asserted."
+    },
+    {
+      "id": "oem:ford-ranger-au-px-mkii-name",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20190327125535/https://www.ford.com.au/about-ford/newsroom/2017/ford-announces-new-enhancements-to-the-award-winning-ranger-line/",
+      "retrievedAt": "2026-11-12",
+      "note": "Ford Australia newsroom, Melbourne, 27 June 2017 (Internet Archive capture 2019-03-27): upgrades for the 'PX MkII Ranger 2017MY range', also written 'PX Ranger MkII'. Ford Australia's own series names: PX for this Ranger and PX MkII for the updated truck then on sale. No Ford page using 'PX MkIII' could be opened, so that name is not recorded."
+    },
+    {
+      "id": "oem:ford-ranger-2015-reveal",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20190327135225/https://www.ford.com.au/about-ford/newsroom/2015/ford-challenges-the-conventional-world-of-pickup-trucks-with-a-t/",
+      "retrievedAt": "2026-11-12",
+      "note": "Ford Australia newsroom copy of the Bangkok reveal, 23 March 2015 (Internet Archive capture 2019-03-27): the new Ranger has an updated exterior, a more muscular hood, a new trapezoidal grille and projector headlamps, on sale 'starting later this year' in more than 180 markets."
+    },
+    {
+      "id": "oem:ford-ranger-au-2015-front",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20160303201857/http://www.ford.com.au/commercial/ranger",
+      "retrievedAt": "2026-11-12",
+      "note": "Ford Australia's Ranger model page (Internet Archive capture 2016-03-03) offers the '2015 Ranger' range (single cab, Super Cab and double cab; cab-chassis and pick-up) and says the 2015 Ford Ranger has 'a bold new front end' and a redesigned interior. Calendar year of the dated capture, not a factory model year."
+    },
+    {
+      "id": "oem:ford-ranger-au-2021-update",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20210514045602/https://www.ford.com.au/about-ford/newsroom/2021/updated-ford-ranger-ready-to-work-with-new-ranger-4x2-xl-sport/",
+      "retrievedAt": "2026-11-12",
+      "note": "Ford Australia newsroom, Melbourne, 22 April 2021 (Internet Archive capture 2021-05-14): new and enhanced Ranger variants for the range then on sale, before the Next-Generation Ranger was revealed. It announces no new front-end design; no Ford Australia source for the exterior of the 2018 update ('2019 Ranger') could be opened, so that update is not a separate appearance here."
+    },
+    {
+      "id": "oem:ford-ranger-next-gen-reveal",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20211125102656/https://media.ford.com/content/fordmedia/img/au/en/news/2021/11/24/next-gen-ranger.html",
+      "retrievedAt": "2026-11-12",
+      "note": "Ford Australia media release, Melbourne, 24 November 2021 (Internet Archive capture 2021-11-25): reveal of the Next-Generation Ranger with a new grille and C-clamp headlight treatment, built in Thailand and South Africa from 2022. The release gives no programme code, so none is recorded."
+    },
+    {
+      "id": "oem:ford-ranger-next-gen-arrival",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20220415122846/https://media.ford.com/content/fordmedia/img/au/en/news/2022/04/07/2022-ranger-pricing-announced.html",
+      "retrievedAt": "2026-11-12",
+      "note": "Ford Australia media release, Melbourne, 7 April 2022 (Internet Archive capture 2022-04-15): pricing of the 2022 Next-Generation Ranger, orders open and 'vehicle arrivals from June'. The previous Ranger was therefore the truck in Australian showrooms in the first part of 2022 and both shapes belong to that calendar year."
+    },
+    {
+      "id": "oem:ford-ranger-us-2019",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20180114183932/https://media.ford.com/content/fordmedia/fna/us/en/news/2018/01/14/an-american-favorite-reinvented--new-ford-ranger-brings-built-fo.html",
+      "retrievedAt": "2026-11-12",
+      "note": "Ford US media release, Detroit, 14 January 2018 (Internet Archive capture of the same day): the all-new 2019 Ford Ranger for North America has 'a new exterior design, chassis and powertrain developed specifically for North American truck customers', built at Michigan Assembly Plant. US model year."
+    },
+    {
+      "id": "oem:ford-ranger-us-2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20230510124043/https://media.ford.com/content/fordmedia/fna/us/en/news/2023/05/10/all-new-ford-ranger-is-the-most-connected-and-capable-ranger-eve.html",
+      "retrievedAt": "2026-11-12",
+      "note": "Ford US media release, Dearborn, 10 May 2023 (Internet Archive capture of the same day): the 'fully redesigned 2024 Ford Ranger', called all-new. The North American Ranger introduced for model year 2019 therefore ends with model year 2023."
+    },
+    {
+      "id": "oem:ford-ranger-au-2026-page",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20260116004323/https://www.ford.com.au/showroom/trucks-and-vans/ranger/",
+      "retrievedAt": "2026-11-12",
+      "note": "Ford Australia's Ranger model page (Internet Archive capture 2026-01-16) offers the current Ranger with the 3.0L V6, 2.0L bi-turbo and 2.0L single-turbo diesels of the Next-Generation range. Calendar year of the dated capture; the latest year this batch dates."
+    },
+    {
+      "id": "ford:ka-sedan-br:2015-12",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20151220090836/http://www.ford.com.br:80/carros/ka-mais/compare-as-versoes",
+      "retrievedAt": "2026-11-23",
+      "note": "Official Ford Brasil KA+ 'Compare as Versões' page captured 2015-12-20, headed 'Explore o Ford KA+ 2016'. Ford Brasil's KA+ is a four-door sedan (the KA+ technical specifications page captured 2015-09-09 lists a 4,254 mm length and a 445 L boot), not the European five-door Ka+ hatch. Model year 2016."
+    },
+    {
+      "id": "ford:ka-sedan-br:2017-01",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20170106102247/http://www.ford.com.br/carros/ka-mais/compare-as-versoes",
+      "retrievedAt": "2026-11-23",
+      "note": "Official Ford Brasil page titled 'KA+ Sedan: Compare as Versões' captured 2017-01-06, headed 'Explore o Ka+ Sedan 2017'. Model year 2017, Brazil."
+    },
+    {
+      "id": "ford:ka-sedan-br:2017-04",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20170424125910/http://www.ford.com.br:80/carros/ka-mais/compare-as-versoes",
+      "retrievedAt": "2026-11-23",
+      "note": "Official Ford Brasil page titled 'KA+ Sedan: Compare as Versões' captured 2017-04-24, headed 'Explore o Ka+ Sedan 2018'. Model year 2018, Brazil."
+    },
+    {
+      "id": "ford:ka-sedan-br:2018-08",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20180812094128/https://www.ford.com.br/carros/ka-sedan/",
+      "retrievedAt": "2026-11-23",
+      "note": "Official Ford Brasil model page titled 'Novo Ka Sedan 2019' captured 2018-08-12. Model year 2019, Brazil; the Ka+ Sedan renamed Ka Sedan."
+    },
+    {
+      "id": "ford:ka-sedan-br:2020-09",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20200923234204/https://www.ford.com.br/carros/ka-sedan/",
+      "retrievedAt": "2026-11-23",
+      "note": "Official Ford Brasil model page titled 'Ka Sedan 2020' captured 2020-09-23, headed 'Explore o KA SEDAN 2021'. Model years 2020 and 2021, Brazil."
+    }
+  ],
+  "visualCompatibility": [
+    {
+      "id": "deny:ford-ranger-au-px-vs-north-america:a",
+      "requestedVisualIdentityId": "ford:ranger:px:facelift-2015",
+      "assetVisualIdentityId": "ford:ranger:north-america-2019:original",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:ford-ranger-us-2019",
+        "oem:ford-ranger-au-2015-front"
+      ],
+      "rationale": "Same name and overlapping years, different trucks: Ford says the 2019 Ranger for North America has an exterior design developed specifically for North American customers, while Australia kept selling the PX with its 2015 front until the Next-Generation Ranger arrived in 2022.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-au-pickups"
+    },
+    {
+      "id": "deny:ford-ranger-au-px-vs-north-america:b",
+      "requestedVisualIdentityId": "ford:ranger:north-america-2019:original",
+      "assetVisualIdentityId": "ford:ranger:px:facelift-2015",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:ford-ranger-us-2019",
+        "oem:ford-ranger-au-2015-front"
+      ],
+      "rationale": "Same name and overlapping years, different trucks: Ford says the 2019 Ranger for North America has an exterior design developed specifically for North American customers, while Australia kept selling the PX with its 2015 front until the Next-Generation Ranger arrived in 2022.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-au-pickups"
+    },
+    {
+      "id": "deny:ford-ranger-au-px-vs-next-gen:a",
+      "requestedVisualIdentityId": "ford:ranger:px:facelift-2015",
+      "assetVisualIdentityId": "ford:ranger:next-gen:original",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:ford-ranger-next-gen-reveal",
+        "oem:ford-ranger-next-gen-arrival"
+      ],
+      "rationale": "2022 holds both in Australia: the Next-Generation Ranger is a new body with a new grille and C-clamp headlights, not a revision of the PX.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-au-pickups"
+    },
+    {
+      "id": "deny:ford-ranger-au-px-vs-next-gen:b",
+      "requestedVisualIdentityId": "ford:ranger:next-gen:original",
+      "assetVisualIdentityId": "ford:ranger:px:facelift-2015",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:ford-ranger-next-gen-reveal",
+        "oem:ford-ranger-next-gen-arrival"
+      ],
+      "rationale": "2022 holds both in Australia: the Next-Generation Ranger is a new body with a new grille and C-clamp headlights, not a revision of the PX.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-au-pickups"
+    },
+    {
+      "id": "deny:ford-ranger-north-america-vs-au-next-gen:a",
+      "requestedVisualIdentityId": "ford:ranger:north-america-2019:original",
+      "assetVisualIdentityId": "ford:ranger:next-gen:original",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:ford-ranger-us-2019",
+        "oem:ford-ranger-us-2024",
+        "oem:ford-ranger-next-gen-arrival"
+      ],
+      "rationale": "In 2022 and 2023 a Ranger in Australia is the Next-Generation truck while the US model years 2022 and 2023 are still the North American Ranger introduced for 2019; the US received its redesigned Ranger for model year 2024.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-au-pickups"
+    },
+    {
+      "id": "deny:ford-ranger-north-america-vs-au-next-gen:b",
+      "requestedVisualIdentityId": "ford:ranger:next-gen:original",
+      "assetVisualIdentityId": "ford:ranger:north-america-2019:original",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:ford-ranger-us-2019",
+        "oem:ford-ranger-us-2024",
+        "oem:ford-ranger-next-gen-arrival"
+      ],
+      "rationale": "In 2022 and 2023 a Ranger in Australia is the Next-Generation truck while the US model years 2022 and 2023 are still the North American Ranger introduced for 2019; the US received its redesigned Ranger for model year 2024.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-au-pickups"
+    }
+  ]
+}

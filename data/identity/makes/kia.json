@@ -1,0 +1,1153 @@
+{
+  "make": "KIA",
+  "makeId": 499,
+  "identities": [
+    {
+      "id": "kia:pegas",
+      "kind": "line",
+      "makeId": 499,
+      "vehicleTypeId": 2,
+      "name": "Pegas",
+      "names": [
+        "Pegas"
+      ],
+      "evidenceIds": [
+        "oem:0"
+      ],
+      "years": [
+        2025
+      ],
+      "yearBasis": "model-year",
+      "markets": [
+        "SA"
+      ]
+    },
+    {
+      "id": "cohort:499:sonet:catalog-year:IN",
+      "kind": "line",
+      "makeId": 499,
+      "vehicleTypeId": 7,
+      "name": "Sonet",
+      "names": [
+        "Sonet"
+      ],
+      "evidenceIds": [
+        "cohort:499:sonet:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:499:sportage-x-line:catalog-year:VN",
+      "kind": "line",
+      "makeId": 499,
+      "vehicleTypeId": 7,
+      "name": "Sportage X-Line",
+      "names": [
+        "Sportage X-Line"
+      ],
+      "evidenceIds": [
+        "cohort:499:sportage-x-line:2022:VN"
+      ],
+      "years": [
+        2022
+      ],
+      "markets": [
+        "VN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "kia:ev3",
+      "kind": "line",
+      "makeId": 499,
+      "vehicleTypeId": 2,
+      "name": "EV3",
+      "names": [
+        "EV3"
+      ],
+      "evidenceIds": [
+        "oem:kia-ev3-first"
+      ]
+    },
+    {
+      "id": "kia:ev3:first",
+      "kind": "generation",
+      "makeId": 499,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "kia:ev3",
+      "evidenceIds": [
+        "oem:kia-ev3-first"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "SV1"
+      ]
+    },
+    {
+      "id": "kia:ev6",
+      "kind": "line",
+      "makeId": 499,
+      "vehicleTypeId": 2,
+      "name": "EV6",
+      "names": [
+        "EV6"
+      ],
+      "evidenceIds": [
+        "oem:kia-ev6-first"
+      ]
+    },
+    {
+      "id": "kia:ev6:first",
+      "kind": "generation",
+      "makeId": 499,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "kia:ev6",
+      "evidenceIds": [
+        "oem:kia-ev6-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "CV"
+      ]
+    },
+    {
+      "id": "kia:ev6:first:original",
+      "kind": "visual",
+      "makeId": 499,
+      "vehicleTypeId": 2,
+      "name": "Kia EV6 first generation original",
+      "names": [],
+      "parentId": "kia:ev6:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:kia-ev6-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "kia:ev6:first:facelift-2025",
+      "kind": "visual",
+      "makeId": 499,
+      "vehicleTypeId": 2,
+      "name": "Kia EV6 first generation 2025 facelift",
+      "names": [],
+      "parentId": "kia:ev6:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:kia-ev6-first",
+        "oem:kia-ev6-first-facelift-2025"
+      ],
+      "years": [
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "kia:ev9",
+      "kind": "line",
+      "makeId": 499,
+      "vehicleTypeId": 7,
+      "name": "EV9",
+      "names": [
+        "EV9"
+      ],
+      "evidenceIds": [
+        "oem:kia-ev9-first"
+      ]
+    },
+    {
+      "id": "kia:ev9:first",
+      "kind": "generation",
+      "makeId": 499,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "kia:ev9",
+      "evidenceIds": [
+        "oem:kia-ev9-first"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "MV"
+      ]
+    },
+    {
+      "id": "kia:niro-electric",
+      "kind": "line",
+      "makeId": 499,
+      "vehicleTypeId": 7,
+      "name": "Niro EV",
+      "names": [
+        "Niro Electric"
+      ],
+      "evidenceIds": [
+        "oem:kia-niro-electric-first",
+        "oem:kia-niro-electric-second"
+      ]
+    },
+    {
+      "id": "kia:niro-electric:first",
+      "kind": "generation",
+      "makeId": 499,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "kia:niro-electric",
+      "evidenceIds": [
+        "oem:kia-niro-electric-first"
+      ],
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "DE"
+      ]
+    },
+    {
+      "id": "kia:niro-electric:second",
+      "kind": "generation",
+      "makeId": 499,
+      "vehicleTypeId": 7,
+      "name": "Second generation",
+      "names": [],
+      "parentId": "kia:niro-electric",
+      "evidenceIds": [
+        "oem:kia-niro-electric-second"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "SG2"
+      ]
+    },
+    {
+      "id": "kia:soul-ev",
+      "kind": "line",
+      "makeId": 499,
+      "vehicleTypeId": 2,
+      "name": "Soul EV",
+      "names": [
+        "SOUL EV"
+      ],
+      "evidenceIds": [
+        "oem:kia-soul-ev-first"
+      ]
+    },
+    {
+      "id": "kia:soul-ev:first",
+      "kind": "generation",
+      "makeId": 499,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "kia:soul-ev",
+      "evidenceIds": [
+        "oem:kia-soul-ev-first"
+      ],
+      "years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "PS"
+      ]
+    },
+    {
+      "id": "kia:k9",
+      "kind": "line",
+      "makeId": 499,
+      "vehicleTypeId": 2,
+      "name": "K9",
+      "names": [
+        "K9"
+      ],
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "text": "Quoris",
+      "targetId": "kia:k9",
+      "kind": "marketing-name",
+      "years": [
+        2013,
+        2014,
+        2015
+      ],
+      "yearBasis": "model-year",
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    }
+  ],
+  "catalogLinks": [
+    {
+      "identityId": "kia:pegas",
+      "year": 2025,
+      "makeId": 499,
+      "modelId": 2554132110,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:0"
+      ]
+    },
+    {
+      "identityId": "cohort:499:sonet:catalog-year:IN",
+      "year": 2025,
+      "makeId": 499,
+      "modelId": 2863561405,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:499:sonet:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:499:sportage-x-line:catalog-year:VN",
+      "year": 2022,
+      "makeId": 499,
+      "modelId": 2024274394,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:499:sportage-x-line:2022:VN"
+      ]
+    },
+    {
+      "identityId": "kia:ev3",
+      "year": 2024,
+      "makeId": 499,
+      "modelId": 4305065515,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-ev3-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev3:first",
+      "year": 2024,
+      "makeId": 499,
+      "modelId": 4305065515,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-ev3-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev3",
+      "year": 2025,
+      "makeId": 499,
+      "modelId": 2826785577,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-ev3-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev3:first",
+      "year": 2025,
+      "makeId": 499,
+      "modelId": 2826785577,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-ev3-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev3",
+      "year": 2026,
+      "makeId": 499,
+      "modelId": 2826785577,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-ev3-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev3:first",
+      "year": 2026,
+      "makeId": 499,
+      "modelId": 2826785577,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-ev3-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev6",
+      "year": 2021,
+      "makeId": 499,
+      "modelId": 2391669865,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-ev6-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev6:first",
+      "year": 2021,
+      "makeId": 499,
+      "modelId": 2391669865,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-ev6-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev6",
+      "year": 2022,
+      "makeId": 499,
+      "modelId": 2391669865,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-ev6-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev6:first",
+      "year": 2022,
+      "makeId": 499,
+      "modelId": 2391669865,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-ev6-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev6",
+      "year": 2023,
+      "makeId": 499,
+      "modelId": 2391669865,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-ev6-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev6:first",
+      "year": 2023,
+      "makeId": 499,
+      "modelId": 2391669865,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-ev6-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev6",
+      "year": 2024,
+      "makeId": 499,
+      "modelId": 2391669865,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-ev6-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev6:first",
+      "year": 2024,
+      "makeId": 499,
+      "modelId": 2391669865,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-ev6-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev6",
+      "year": 2025,
+      "makeId": 499,
+      "modelId": 2391669865,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-ev6-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev6:first",
+      "year": 2025,
+      "makeId": 499,
+      "modelId": 2391669865,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-ev6-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev6",
+      "year": 2026,
+      "makeId": 499,
+      "modelId": 2877118434,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-ev6-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev6:first",
+      "year": 2026,
+      "makeId": 499,
+      "modelId": 2877118434,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-ev6-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev9",
+      "year": 2023,
+      "makeId": 499,
+      "modelId": 4998260521,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:kia-ev9-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev9:first",
+      "year": 2023,
+      "makeId": 499,
+      "modelId": 4998260521,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:kia-ev9-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev9",
+      "year": 2024,
+      "makeId": 499,
+      "modelId": 32587,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:kia-ev9-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev9:first",
+      "year": 2024,
+      "makeId": 499,
+      "modelId": 32587,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:kia-ev9-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev9",
+      "year": 2025,
+      "makeId": 499,
+      "modelId": 32587,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:kia-ev9-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev9:first",
+      "year": 2025,
+      "makeId": 499,
+      "modelId": 32587,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:kia-ev9-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev9",
+      "year": 2026,
+      "makeId": 499,
+      "modelId": 32587,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:kia-ev9-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev9:first",
+      "year": 2026,
+      "makeId": 499,
+      "modelId": 32587,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:kia-ev9-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev9",
+      "year": 2027,
+      "makeId": 499,
+      "modelId": 32587,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:kia-ev9-first"
+      ]
+    },
+    {
+      "identityId": "kia:ev9:first",
+      "year": 2027,
+      "makeId": 499,
+      "modelId": 32587,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:kia-ev9-first"
+      ]
+    },
+    {
+      "identityId": "kia:niro-electric",
+      "year": 2024,
+      "makeId": 499,
+      "modelId": 2485123727,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:kia-niro-electric-second"
+      ]
+    },
+    {
+      "identityId": "kia:niro-electric:second",
+      "year": 2024,
+      "makeId": 499,
+      "modelId": 2485123727,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:kia-niro-electric-second"
+      ]
+    },
+    {
+      "identityId": "kia:niro-electric",
+      "year": 2025,
+      "makeId": 499,
+      "modelId": 2485123727,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:kia-niro-electric-second"
+      ]
+    },
+    {
+      "identityId": "kia:niro-electric:second",
+      "year": 2025,
+      "makeId": 499,
+      "modelId": 2485123727,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:kia-niro-electric-second"
+      ]
+    },
+    {
+      "identityId": "kia:niro-electric",
+      "year": 2026,
+      "makeId": 499,
+      "modelId": 2485123727,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:kia-niro-electric-second"
+      ]
+    },
+    {
+      "identityId": "kia:niro-electric:second",
+      "year": 2026,
+      "makeId": 499,
+      "modelId": 2485123727,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:kia-niro-electric-second"
+      ]
+    },
+    {
+      "identityId": "kia:soul-ev",
+      "year": 2014,
+      "makeId": 499,
+      "modelId": 1964425737,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-soul-ev-first"
+      ]
+    },
+    {
+      "identityId": "kia:soul-ev:first",
+      "year": 2014,
+      "makeId": 499,
+      "modelId": 1964425737,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-soul-ev-first"
+      ]
+    },
+    {
+      "identityId": "kia:soul-ev",
+      "year": 2015,
+      "makeId": 499,
+      "modelId": 1964425737,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-soul-ev-first"
+      ]
+    },
+    {
+      "identityId": "kia:soul-ev:first",
+      "year": 2015,
+      "makeId": 499,
+      "modelId": 1964425737,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-soul-ev-first"
+      ]
+    },
+    {
+      "identityId": "kia:soul-ev",
+      "year": 2016,
+      "makeId": 499,
+      "modelId": 1964425737,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-soul-ev-first"
+      ]
+    },
+    {
+      "identityId": "kia:soul-ev:first",
+      "year": 2016,
+      "makeId": 499,
+      "modelId": 1964425737,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-soul-ev-first"
+      ]
+    },
+    {
+      "identityId": "kia:soul-ev",
+      "year": 2017,
+      "makeId": 499,
+      "modelId": 1964425737,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-soul-ev-first"
+      ]
+    },
+    {
+      "identityId": "kia:soul-ev:first",
+      "year": 2017,
+      "makeId": 499,
+      "modelId": 1964425737,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-soul-ev-first"
+      ]
+    },
+    {
+      "identityId": "kia:soul-ev",
+      "year": 2018,
+      "makeId": 499,
+      "modelId": 1964425737,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-soul-ev-first"
+      ]
+    },
+    {
+      "identityId": "kia:soul-ev:first",
+      "year": 2018,
+      "makeId": 499,
+      "modelId": 1964425737,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-soul-ev-first"
+      ]
+    },
+    {
+      "identityId": "kia:soul-ev",
+      "year": 2019,
+      "makeId": 499,
+      "modelId": 1964425737,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-soul-ev-first"
+      ]
+    },
+    {
+      "identityId": "kia:soul-ev:first",
+      "year": 2019,
+      "makeId": 499,
+      "modelId": 1964425737,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:kia-soul-ev-first"
+      ]
+    },
+    {
+      "identityId": "kia:soul-ev",
+      "year": 2020,
+      "makeId": 499,
+      "modelId": 3704920184,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "gov:nrcan-ca-soul-ev-sk3"
+      ]
+    },
+    {
+      "identityId": "kia:soul-ev",
+      "year": 2021,
+      "makeId": 499,
+      "modelId": 1528599224,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "gov:nrcan-ca-soul-ev-sk3"
+      ]
+    },
+    {
+      "identityId": "kia:soul-ev",
+      "year": 2022,
+      "makeId": 499,
+      "modelId": 1528599224,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "gov:nrcan-ca-soul-ev-sk3"
+      ]
+    },
+    {
+      "identityId": "kia:soul-ev",
+      "year": 2023,
+      "makeId": 499,
+      "modelId": 1528599224,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "gov:nrcan-ca-soul-ev-sk3"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2012,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2013,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2014,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2015,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2016,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2017,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2018,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2019,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2020,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2021,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2022,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2023,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2024,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2025,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    },
+    {
+      "identityId": "kia:k9",
+      "year": 2026,
+      "makeId": 499,
+      "modelId": 3602025360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "kia:k9-quoris-name"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:0",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.kia.com/content/dam/kwcms/sa/en/files/trim/Pegas/LX-D389.pdf",
+      "retrievedAt": "2026-09-24",
+      "note": "Manufacturer specification explicitly labels Pegas 2025 MY; Saudi distributor Aljabr."
+    },
+    {
+      "id": "cohort:499:sonet:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/sonet/htk/Sonet_Mobile_2025.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India Sonet 2025 brochure establishes marketed catalog year. No trim, body or model-year history inferred."
+    },
+    {
+      "id": "cohort:499:sportage-x-line:2022:VN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.thacoauto.vn/en/thaco-auto-now-accepts-orders-for-kia-sportage-cars",
+      "retrievedAt": "2026-10-13",
+      "note": "THACO Vietnam order offer dated June 10, 2022 explicitly names Sportage X-Line exterior design separately from Sportage; calendar catalog/order year only, not factory MY."
+    },
+    {
+      "id": "oem:kia-ev3-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://prod2-press.kia.com/eu/en/home/media-resouces/press-releases/2024/Kia-EV3.html",
+      "retrievedAt": "2026-11-05",
+      "note": "World premiere 23 May 2024 in Seoul; Korean launch July 2024, Europe in the second half of 2024 (Ireland October 2024); US model year 2027. Every catalog year is this car. Bodies: five-door compact crossover SUV. Launched 2024-07."
+    },
+    {
+      "id": "oem:kia-ev6-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.kia.com/ie/about-kia/news-and-events/new-kia-ev6-now-available-in-ireland/",
+      "retrievedAt": "2026-11-05",
+      "note": "Kia dates the original EV6 launch to August 2021 (Kia Ireland, 13 February 2025); European deliveries from autumn 2021, US model year 2022. The facelift opened for orders in Korea in May 2024, Europe in October 2024 and reached Ireland in February 2025; US model year 2025. US model year 2024 is the original front, so the facelift starts at 2025 (matches the current groups). Kia's Korean and US press pages were unfetchable (403/401), so the Kia Ireland newsroom page is cited for both. Excludes GT bumpers. Bodies: five-door crossover. Launched 2021-08."
+    },
+    {
+      "id": "oem:kia-ev6-first-facelift-2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.kia.com/ie/about-kia/news-and-events/new-kia-ev6-now-available-in-ireland/",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2024 facelift (Korea from May 2024, Europe and US model year 2025): Star Map daytime running lights of short angled light segments in reshaped headlights, a sharper, wing-shaped front bumper with a character line running from the bonnet into the lower body, and three-dimensional Star Map graphics in the full-width taillights with a wider, wing-shaped rear bumper."
+    },
+    {
+      "id": "oem:kia-ev9-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://prod2-press.kia.com/content/kiapress/eu/en/home/media-resouces/press-kits/products/2023/The-Kia-EV9-the-future-ready-electric-SUV.html",
+      "retrievedAt": "2026-11-05",
+      "note": "Full exterior revealed 15 March 2023, world premiere late March 2023 and Seoul Mobility Show; Korean pre-orders in Q2 2023 with first sales mid-2023, Europe from late 2023, US model year 2024. No visible facelift through model year 2027. Every catalog year is this car. Bodies: three-row electric SUV. Launched 2023-06."
+    },
+    {
+      "id": "oem:kia-niro-electric-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://prod2-press.kia.com/eu/en/home/media-resouces/press-kits/products/2019/Kia-eSoul-Press-Kit.html",
+      "retrievedAt": "2026-11-05",
+      "note": "e-Niro launched in Korea in 2018 and Europe from late 2018; sold until the second generation arrived during 2022. Kept for the 2022 changeover only; no first-generation catalog year in this slug. Source is a Kia Europe 2019 press kit that names the e-Niro alongside the e-Soul (maker e-Niro launch page not found). Bodies: five-door compact crossover. Launched 2018-07."
+    },
+    {
+      "id": "oem:kia-niro-electric-second",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://press.kia.com/at/at/home/press-releases/2022/innovative-zweite-generation.html",
+      "retrievedAt": "2026-11-05",
+      "note": "Kia unveiled the second-generation Niro in Seoul in January 2022 (Kia Austria, 18 January 2022), with the hybrid first and the EV revealed later; European EV deliveries began during mid-2022, US model year 2023. This slug's years are European registrations, so 2022 sold both generations and stays exact. Bodies: five-door compact crossover. Launched 2022-06."
+    },
+    {
+      "id": "oem:kia-soul-ev-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://prod2-press.kia.com/eu/en/home/media-resouces/press-kits/products/2019/Kia-eSoul-Press-Kit.html",
+      "retrievedAt": "2026-11-05",
+      "note": "First electric Soul, based on the second-generation (PS) Soul, sold in Korea and Europe from 2014 and in the US for model years 2015-2019. Kia's 5 April 2019 e-Soul press kit says the e-Soul (SK3, a solid panel in place of the grille, a full-width headlight 'brow', strake LED foglamps, wraparound taillights) replaces the Soul EV, was on sale in select European markets from the end of Q1 2019, and that the outgoing Soul EV outsold petrol and diesel Souls in Europe in 2018. 2019 kept in this generation as the customer requested; see doubts. Bodies: five-door boxy hatchback. Launched 2014-04."
+    },
+    {
+      "id": "gov:nrcan-ca-soul-ev-sk3",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/026e45b4-eb63-451f-b34f-d9308ea3a3d9/download/my2012-2025-battery-electric-vehicles.csv",
+      "retrievedAt": "2026-12-11",
+      "note": "Natural Resources Canada fuel consumption ratings for battery-electric vehicles (Government of Canada open data) list the Kia Soul EV (120 Ah and 180 Ah, small station wagon) for Canadian model years 2020-2023, after the earlier Soul EV of 2015-2019; Kia Canada's MY22 and MY23 Soul EV brochures cover those years. Links these catalog rows to the Soul EV line only; no generation is assigned and no visual equivalence with the first generation is asserted. Facts only; no text or images copied."
+    },
+    {
+      "id": "kia:k9-quoris-name",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.kia.com/pe/util/news/quoris-advertencia.html",
+      "retrievedAt": "2026-12-26",
+      "note": "Kia's Peruvian distributor dates the Quoris to model years 2013 to 2015 in its safety notice of 7 November 2024. Paul Tan's report of 18 July 2012 (paultan.org/2012/07/18/kia-quoris-the-k9-gets-a-name-for-global-markets/) gives Quoris as the export name of the K9 sedan. Two names of one car; the U.S. car is the K900 and keeps its own row. No other year of the Quoris name is dated here. No generation or visual equivalence asserted."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+[
+  {"query":"2025 AC Cobra GT Roadster","cohort":"synthetic","options":{"market":"GB","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Cobra GT Coupe","AC Cobra"]},
+  {"query":"2026 AC Cobra GT Roadster","cohort":"synthetic","options":{"market":"GB","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Cobra GT Coupe","AC Cobra"]},
+  {"query":"2025 AC Cobra GT Coupe","cohort":"synthetic","options":{"market":"GB","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Cobra GT Roadster","AC Cobra"]},
+  {"query":"2026 AC Cobra GT Coupe","cohort":"synthetic","options":{"market":"GB","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Cobra GT Roadster","AC Cobra"]}
+]

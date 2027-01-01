@@ -1,0 +1,18 @@
+{
+  "make": "HAVAL",
+  "makeId": 4118364328,
+  "evidence": [
+    {"url":"https://goauto.com.au/new-models/haval/h6/gt/2022-07-08/88367.html","note":"GoAuto reports GWM Haval Australia's launch of the H6 GT on 8 July 2022. The coupe-backed SUV with its own rear body; not the Haval H6. Calendar year 2022 on sale, not a factory model year, Australia. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."},
+    {"url":"https://carexpert.com.au/car-reviews/2023-gwm-haval-h6-gt-review","note":"CarExpert's review of the H6 GT sold in Australia is dated June 2023. The coupe-backed SUV with its own rear body; not the Haval H6. Calendar year 2023 on sale, not a factory model year, Australia. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."},
+    {"url":"https://web.archive.org/web/20240229211413/https://www.gwmanz.com/au/models/suv/haval-h6gt/","note":"GWM Australia's own H6GT model page, archived 2024-02-29. The coupe-backed SUV with its own rear body; not the Haval H6. Calendar year 2024 on sale, not a factory model year, Australia. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."},
+    {"url":"https://web.archive.org/web/20250521080712/https://www.gwmanz.com/au/models/suv/haval-h6gt/","note":"GWM Australia's own H6GT model page, archived 2025-05-21. The coupe-backed SUV with its own rear body; not the Haval H6. Calendar year 2025 on sale, not a factory model year, Australia. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."},
+    {"url":"https://www.gwmanz.com/au/models/suv/h6gt","note":"GWM Australia's own H6GT model page offers 2026-build cars. The coupe-backed SUV with its own rear body; not the Haval H6. Calendar year 2026 on sale, not a factory model year, Australia. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."}
+  ],
+  "entries": [
+    {"model":"H6GT","vehicleTypeId":7,"market":"AU","yearBasis":"catalog-year","years":[2022],"evidence":0},
+    {"model":"H6GT","vehicleTypeId":7,"market":"AU","yearBasis":"catalog-year","years":[2023],"evidence":1},
+    {"model":"H6GT","vehicleTypeId":7,"market":"AU","yearBasis":"catalog-year","years":[2024],"evidence":2},
+    {"model":"H6GT","vehicleTypeId":7,"market":"AU","yearBasis":"catalog-year","years":[2025],"evidence":3},
+    {"model":"H6GT","vehicleTypeId":7,"market":"AU","yearBasis":"catalog-year","years":[2026],"evidence":4}
+  ]
+}

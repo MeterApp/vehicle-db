@@ -1,0 +1,378 @@
+{
+  "make": "SUBARU",
+  "makeId": 523,
+  "identities": [
+    {
+      "id": "subaru:solterra",
+      "kind": "line",
+      "makeId": 523,
+      "vehicleTypeId": 2,
+      "name": "Solterra",
+      "names": [
+        "SOLTERRA"
+      ],
+      "evidenceIds": [
+        "oem:subaru-solterra-first"
+      ]
+    },
+    {
+      "id": "subaru:solterra:first",
+      "kind": "generation",
+      "makeId": 523,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "subaru:solterra",
+      "evidenceIds": [
+        "oem:subaru-solterra-first"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "subaru:solterra:first:original",
+      "kind": "visual",
+      "makeId": 523,
+      "vehicleTypeId": 2,
+      "name": "Subaru Solterra first generation original",
+      "names": [],
+      "parentId": "subaru:solterra:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:subaru-solterra-first"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "subaru:solterra:first:facelift-2026",
+      "kind": "visual",
+      "makeId": 523,
+      "vehicleTypeId": 2,
+      "name": "Subaru Solterra first generation 2026 facelift",
+      "names": [],
+      "parentId": "subaru:solterra:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:subaru-solterra-first",
+        "oem:subaru-solterra-first-facelift-2026"
+      ],
+      "years": [
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "subaru:trailseeker",
+      "kind": "line",
+      "makeId": 523,
+      "vehicleTypeId": 7,
+      "name": "Trailseeker",
+      "names": [
+        "Trailseeker"
+      ],
+      "evidenceIds": [
+        "oem:subaru-trailseeker-first"
+      ]
+    },
+    {
+      "id": "subaru:trailseeker:first",
+      "kind": "generation",
+      "makeId": 523,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "subaru:trailseeker",
+      "evidenceIds": [
+        "oem:subaru-trailseeker-first"
+      ],
+      "years": [
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "subaru:uncharted",
+      "kind": "line",
+      "makeId": 523,
+      "vehicleTypeId": 7,
+      "name": "Uncharted",
+      "names": [
+        "Uncharted"
+      ],
+      "evidenceIds": [
+        "oem:subaru-uncharted-first"
+      ]
+    },
+    {
+      "id": "subaru:uncharted:first",
+      "kind": "generation",
+      "makeId": 523,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "subaru:uncharted",
+      "evidenceIds": [
+        "oem:subaru-uncharted-first"
+      ],
+      "years": [
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "subaru:solterra",
+      "year": 2022,
+      "makeId": 523,
+      "modelId": 3111685617,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:subaru-solterra-first"
+      ]
+    },
+    {
+      "identityId": "subaru:solterra:first",
+      "year": 2022,
+      "makeId": 523,
+      "modelId": 3111685617,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:subaru-solterra-first"
+      ]
+    },
+    {
+      "identityId": "subaru:solterra",
+      "year": 2023,
+      "makeId": 523,
+      "modelId": 3111685617,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:subaru-solterra-first"
+      ]
+    },
+    {
+      "identityId": "subaru:solterra:first",
+      "year": 2023,
+      "makeId": 523,
+      "modelId": 3111685617,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:subaru-solterra-first"
+      ]
+    },
+    {
+      "identityId": "subaru:solterra",
+      "year": 2024,
+      "makeId": 523,
+      "modelId": 3111685617,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:subaru-solterra-first"
+      ]
+    },
+    {
+      "identityId": "subaru:solterra:first",
+      "year": 2024,
+      "makeId": 523,
+      "modelId": 3111685617,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:subaru-solterra-first"
+      ]
+    },
+    {
+      "identityId": "subaru:solterra",
+      "year": 2025,
+      "makeId": 523,
+      "modelId": 3111685617,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:subaru-solterra-first"
+      ]
+    },
+    {
+      "identityId": "subaru:solterra:first",
+      "year": 2025,
+      "makeId": 523,
+      "modelId": 3111685617,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:subaru-solterra-first"
+      ]
+    },
+    {
+      "identityId": "subaru:solterra",
+      "year": 2026,
+      "makeId": 523,
+      "modelId": 3334328306,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:subaru-solterra-first"
+      ]
+    },
+    {
+      "identityId": "subaru:solterra:first",
+      "year": 2026,
+      "makeId": 523,
+      "modelId": 3334328306,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:subaru-solterra-first"
+      ]
+    },
+    {
+      "identityId": "subaru:trailseeker",
+      "year": 2026,
+      "makeId": 523,
+      "modelId": 37354,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:subaru-trailseeker-first"
+      ]
+    },
+    {
+      "identityId": "subaru:trailseeker:first",
+      "year": 2026,
+      "makeId": 523,
+      "modelId": 37354,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:subaru-trailseeker-first"
+      ]
+    },
+    {
+      "identityId": "subaru:trailseeker",
+      "year": 2027,
+      "makeId": 523,
+      "modelId": 37354,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:subaru-trailseeker-first"
+      ]
+    },
+    {
+      "identityId": "subaru:trailseeker:first",
+      "year": 2027,
+      "makeId": 523,
+      "modelId": 37354,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:subaru-trailseeker-first"
+      ]
+    },
+    {
+      "identityId": "subaru:uncharted",
+      "year": 2026,
+      "makeId": 523,
+      "modelId": 37418,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:subaru-uncharted-first"
+      ]
+    },
+    {
+      "identityId": "subaru:uncharted:first",
+      "year": 2026,
+      "makeId": 523,
+      "modelId": 37418,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:subaru-uncharted-first"
+      ]
+    },
+    {
+      "identityId": "subaru:uncharted",
+      "year": 2027,
+      "makeId": 523,
+      "modelId": 37418,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:subaru-uncharted-first"
+      ]
+    },
+    {
+      "identityId": "subaru:uncharted:first",
+      "year": 2027,
+      "makeId": 523,
+      "modelId": 37418,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:subaru-uncharted-first"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:subaru-solterra-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.subaru.com/pressrelease/1793/subaru-announces-new-information-about-upcoming-2023-subaru",
+      "retrievedAt": "2026-11-05",
+      "note": "Subaru's 2021 release dates the Solterra as the 2023 model reaching showrooms mid-2022; Japan sales began May 2022, so the European-register 2022 year is this car. Subaru of America revealed the updated 2026 Solterra at the New York show on 16 April 2025 (embargoed release, Subaru media PDF), on sale later in 2025 as US model year 2026; MY2025 is the original front. The 2027 Solterra adds a NACS port only. media.subaru.com pages sit behind a captcha; the press release PDF is hosted on Subaru's media S3 bucket. Bodies: five-door crossover SUV. Launched 2022-05."
+    },
+    {
+      "id": "oem:subaru-solterra-first-facelift-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://s3.amazonaws.com/subarumedia.iconicweb.com/mediasite/attachments/2026_Subaru_Solterra_EV_Debuts_at_2025_NYIAS.pdf",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2026 update revealed in April 2025: an all-new Subaru EV lighting signature with an illuminated six-star front logo, redesigned slimmer headlamps, a new front bumper, body-colour front fenders on some paints, and at the rear a new badge, rear gate garnish and spoiler."
+    },
+    {
+      "id": "oem:subaru-trailseeker-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://s3.amazonaws.com/subarumedia.iconicweb.com/mediasite/attachments/2026_Subaru_Trailseeker_Debuts_at_2025_NYIAS.pdf",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed at the New York show on 16 April 2025 (Subaru of America release: more than 6 inches longer and nearly an inch taller than the Solterra, raised roof rails, six-star illuminated logo, 3D SUBARU rear logo), launch early 2026; pricing came in December 2025 and press drives in February-March 2026, so 2026-02 is approximate. Subaru twin of the Toyota bZ Woodland. Bodies: five-door crossover estate SUV. Launched 2026-02."
+    },
+    {
+      "id": "oem:subaru-uncharted-first",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://insideevs.com/news/766241/2026-subaru-uncharted-ev-crossover-coupe/",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed in New York on 17 July 2025 as the 2026 Uncharted, on sale early 2026; Subaru's own release (media.subaru.com) sits behind a captcha, so it is dated by InsideEVs, 17 July 2025. The launch month is approximate. 2027 is the same car. Bodies: five-door compact crossover. Launched 2026-03."
+    }
+  ]
+}

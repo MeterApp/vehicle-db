@@ -1,0 +1,381 @@
+{
+  "make": "TVS",
+  "makeId": 1837396753,
+  "identities": [
+    {
+      "id": "catalog:1837396753:king-ev-max",
+      "kind": "line",
+      "makeId": 1837396753,
+      "vehicleTypeId": 10001,
+      "name": "King EV Max",
+      "names": [
+        "King EV Max"
+      ],
+      "evidenceIds": [
+        "coverage:23"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:1837396753:apache-rtr-160:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1837396753,
+      "vehicleTypeId": 1,
+      "name": "Apache RTR 160",
+      "names": [
+        "Apache RTR 160"
+      ],
+      "evidenceIds": [
+        "cohort:1837396753:apache-rtr-160:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:1837396753:apache-rtr-200-4v:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1837396753,
+      "vehicleTypeId": 1,
+      "name": "Apache RTR 200 4V",
+      "names": [
+        "Apache RTR 200 4V"
+      ],
+      "evidenceIds": [
+        "cohort:1837396753:apache-rtr-200-4v:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:1837396753:apache-rr-310:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1837396753,
+      "vehicleTypeId": 1,
+      "name": "Apache RR 310",
+      "names": [
+        "Apache RR 310"
+      ],
+      "evidenceIds": [
+        "cohort:1837396753:apache-rr-310:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:1837396753:ronin:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1837396753,
+      "vehicleTypeId": 1,
+      "name": "Ronin",
+      "names": [
+        "Ronin"
+      ],
+      "evidenceIds": [
+        "cohort:1837396753:ronin:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:1837396753:raider:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1837396753,
+      "vehicleTypeId": 1,
+      "name": "Raider",
+      "names": [
+        "Raider"
+      ],
+      "evidenceIds": [
+        "cohort:1837396753:raider:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:1837396753:jupiter-110:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1837396753,
+      "vehicleTypeId": 1,
+      "name": "Jupiter 110",
+      "names": [
+        "Jupiter 110"
+      ],
+      "evidenceIds": [
+        "cohort:1837396753:jupiter-110:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:1837396753:jupiter-125:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1837396753,
+      "vehicleTypeId": 1,
+      "name": "Jupiter 125",
+      "names": [
+        "Jupiter 125"
+      ],
+      "evidenceIds": [
+        "cohort:1837396753:jupiter-125:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:1837396753:ntorq-125:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1837396753,
+      "vehicleTypeId": 1,
+      "name": "NTorq 125",
+      "names": [
+        "NTorq 125"
+      ],
+      "evidenceIds": [
+        "cohort:1837396753:ntorq-125:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:1837396753:iqube:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1837396753,
+      "vehicleTypeId": 1,
+      "name": "iQube",
+      "names": [
+        "iQube"
+      ],
+      "evidenceIds": [
+        "cohort:1837396753:iqube:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "catalog:1837396753:king-ev-max",
+      "year": 2025,
+      "makeId": 1837396753,
+      "modelId": 3593650272,
+      "vehicleTypeId": 10001,
+      "evidenceIds": [
+        "coverage:23"
+      ]
+    },
+    {
+      "identityId": "cohort:1837396753:apache-rtr-160:catalog-year:IN",
+      "year": 2025,
+      "makeId": 1837396753,
+      "modelId": 1322844055,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:1837396753:apache-rtr-160:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:1837396753:apache-rtr-200-4v:catalog-year:IN",
+      "year": 2025,
+      "makeId": 1837396753,
+      "modelId": 2171492286,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:1837396753:apache-rtr-200-4v:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:1837396753:apache-rr-310:catalog-year:IN",
+      "year": 2025,
+      "makeId": 1837396753,
+      "modelId": 1173340990,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:1837396753:apache-rr-310:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:1837396753:ronin:catalog-year:IN",
+      "year": 2025,
+      "makeId": 1837396753,
+      "modelId": 3343712292,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:1837396753:ronin:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:1837396753:raider:catalog-year:IN",
+      "year": 2025,
+      "makeId": 1837396753,
+      "modelId": 5234122615,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:1837396753:raider:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:1837396753:jupiter-110:catalog-year:IN",
+      "year": 2025,
+      "makeId": 1837396753,
+      "modelId": 1050901127,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:1837396753:jupiter-110:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:1837396753:jupiter-125:catalog-year:IN",
+      "year": 2025,
+      "makeId": 1837396753,
+      "modelId": 2845561907,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:1837396753:jupiter-125:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:1837396753:ntorq-125:catalog-year:IN",
+      "year": 2025,
+      "makeId": 1837396753,
+      "modelId": 3619034304,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:1837396753:ntorq-125:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:1837396753:iqube:catalog-year:IN",
+      "year": 2025,
+      "makeId": 1837396753,
+      "modelId": 2508852548,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:1837396753:iqube:2025:IN"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "coverage:23",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tvsmotor.com/-/media/04C72359318E4567A12EF684616EB12B.ashx",
+      "retrievedAt": "2026-10-12",
+      "note": "TVS July 31, 2025 earnings-call transcript explicitly reports sales of the recently launched King EV Max electric passenger three-wheeler. Calendar catalog year only."
+    },
+    {
+      "id": "cohort:1837396753:apache-rtr-160:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tvsmotor.com/api/InvestorDownloadData?ItemId=08DD6A09C74C44A9897135C52F73CBBC",
+      "retrievedAt": "2026-10-13",
+      "note": "TVS September 11, 2025 Information Memorandum printed p57 (PDF p45) lists current key motorcycle and scooter products. Calendar catalog observation only; Jupiter 110/125 and Apache engine/valve variants remain separate. No trim or visual-generation inference."
+    },
+    {
+      "id": "cohort:1837396753:apache-rtr-200-4v:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tvsmotor.com/api/InvestorDownloadData?ItemId=08DD6A09C74C44A9897135C52F73CBBC",
+      "retrievedAt": "2026-10-13",
+      "note": "TVS September 11, 2025 Information Memorandum printed p57 (PDF p45) lists current key motorcycle and scooter products. Calendar catalog observation only; Jupiter 110/125 and Apache engine/valve variants remain separate. No trim or visual-generation inference."
+    },
+    {
+      "id": "cohort:1837396753:apache-rr-310:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tvsmotor.com/api/InvestorDownloadData?ItemId=08DD6A09C74C44A9897135C52F73CBBC",
+      "retrievedAt": "2026-10-13",
+      "note": "TVS September 11, 2025 Information Memorandum printed p57 (PDF p45) lists current key motorcycle and scooter products. Calendar catalog observation only; Jupiter 110/125 and Apache engine/valve variants remain separate. No trim or visual-generation inference."
+    },
+    {
+      "id": "cohort:1837396753:ronin:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tvsmotor.com/api/InvestorDownloadData?ItemId=08DD6A09C74C44A9897135C52F73CBBC",
+      "retrievedAt": "2026-10-13",
+      "note": "TVS September 11, 2025 Information Memorandum printed p57 (PDF p45) lists current key motorcycle and scooter products. Calendar catalog observation only; Jupiter 110/125 and Apache engine/valve variants remain separate. No trim or visual-generation inference."
+    },
+    {
+      "id": "cohort:1837396753:raider:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tvsmotor.com/api/InvestorDownloadData?ItemId=08DD6A09C74C44A9897135C52F73CBBC",
+      "retrievedAt": "2026-10-13",
+      "note": "TVS September 11, 2025 Information Memorandum printed p57 (PDF p45) lists current key motorcycle and scooter products. Calendar catalog observation only; Jupiter 110/125 and Apache engine/valve variants remain separate. No trim or visual-generation inference."
+    },
+    {
+      "id": "cohort:1837396753:jupiter-110:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tvsmotor.com/api/InvestorDownloadData?ItemId=08DD6A09C74C44A9897135C52F73CBBC",
+      "retrievedAt": "2026-10-13",
+      "note": "TVS September 11, 2025 Information Memorandum printed p57 (PDF p45) lists current key motorcycle and scooter products. Calendar catalog observation only; Jupiter 110/125 and Apache engine/valve variants remain separate. No trim or visual-generation inference."
+    },
+    {
+      "id": "cohort:1837396753:jupiter-125:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tvsmotor.com/api/InvestorDownloadData?ItemId=08DD6A09C74C44A9897135C52F73CBBC",
+      "retrievedAt": "2026-10-13",
+      "note": "TVS September 11, 2025 Information Memorandum printed p57 (PDF p45) lists current key motorcycle and scooter products. Calendar catalog observation only; Jupiter 110/125 and Apache engine/valve variants remain separate. No trim or visual-generation inference."
+    },
+    {
+      "id": "cohort:1837396753:ntorq-125:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tvsmotor.com/api/InvestorDownloadData?ItemId=08DD6A09C74C44A9897135C52F73CBBC",
+      "retrievedAt": "2026-10-13",
+      "note": "TVS September 11, 2025 Information Memorandum printed p57 (PDF p45) lists current key motorcycle and scooter products. Calendar catalog observation only; Jupiter 110/125 and Apache engine/valve variants remain separate. No trim or visual-generation inference."
+    },
+    {
+      "id": "cohort:1837396753:iqube:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.tvsmotor.com/api/InvestorDownloadData?ItemId=08DD6A09C74C44A9897135C52F73CBBC",
+      "retrievedAt": "2026-10-13",
+      "note": "TVS September 11, 2025 Information Memorandum printed p57 (PDF p45) lists current key motorcycle and scooter products. Calendar catalog observation only; Jupiter 110/125 and Apache engine/valve variants remain separate. No trim or visual-generation inference."
+    }
+  ]
+}

@@ -36,16 +36,20 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile --prefer-offline
 
-      - name: Verify generated catalog
+      - name: Verify deterministic catalog build
         run: |
           pnpm run build:data
-          git diff --exit-code -- data/compact.json src/data.ts src/identity-data.ts src/market-data.ts src/label-data.ts
+          H1="$(node -e 'const fs=require("fs"),c=require("crypto");console.log(["data/compact.json","data/runtime/catalog.bin","data/runtime/identity.json","data/runtime/markets.json","data/runtime/labels.json"].map(f=>c.createHash("sha256").update(fs.readFileSync(f)).digest("hex")).join(","))')"
+          pnpm run build:data
+          H2="$(node -e 'const fs=require("fs"),c=require("crypto");console.log(["data/compact.json","data/runtime/catalog.bin","data/runtime/identity.json","data/runtime/markets.json","data/runtime/labels.json"].map(f=>c.createHash("sha256").update(fs.readFileSync(f)).digest("hex")).join(","))')"
+          test "$H1" = "$H2"
+          git diff --exit-code -- src/
 
       - name: Preserve published selections
         env:
           BASE_REF: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: |
-          if [[ -z "$BASE_REF" ]] || ! git cat-file -e "$BASE_REF:data/compact.json" 2>/dev/null; then
+          if [[ -z "$BASE_REF" ]] || ! git rev-parse --verify "$BASE_REF^{commit}" >/dev/null 2>&1; then
             PACKAGE_NAME="$(node -p "require('./package.json').name")"
             PUBLISHED_VERSION="$(npm view "$PACKAGE_NAME" version)"
             if [[ ! "$PUBLISHED_VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
@@ -53,7 +57,7 @@ jobs:
               exit 1
             fi
             BASE_REF="refs/tags/v$PUBLISHED_VERSION"
-            if ! git cat-file -e "$BASE_REF:data/compact.json" 2>/dev/null; then
+            if ! git rev-parse --verify "$BASE_REF^{commit}" >/dev/null 2>&1; then
               echo "Published compatibility baseline $BASE_REF is unavailable" >&2
               exit 1
             fi

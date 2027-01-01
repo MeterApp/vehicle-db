@@ -1,0 +1,16 @@
+{
+  "make": "TVR",
+  "makeId": 4081531132,
+  "evidence": [
+    {"url":"https://webarchive.library.unt.edu/eot2008/20090822015122mp_/http://www.fueleconomy.gov/feg/bymake/TVR_Engineering_Ltd1985.shtml","note":"FuelEconomy.gov's list of 1985 TVR Engineering Ltd vehicles, archived in 2009, names the TVR 280i Coupe. The coupe, listed apart from the convertible. Model year 1985, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://webarchive.library.unt.edu/eot2008/20090822015122mp_/http://www.fueleconomy.gov/feg/bymake/TVR_Engineering_Ltd1985.shtml","note":"FuelEconomy.gov's list of 1985 TVR Engineering Ltd vehicles, archived in 2009, names the TVR 280i Convertible. The convertible, listed apart from the coupe. Model year 1985, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://webarchive.library.unt.edu/eot2008/20090822015122mp_/http://www.fueleconomy.gov/feg/bymake/TVR_Engineering_Ltd1986.shtml","note":"FuelEconomy.gov's list of 1986 TVR Engineering Ltd vehicles, archived in 2009, names the TVR 280i/350i Coupe, with the 280i's 2.8-litre six-cylinder engine. The coupe, listed apart from the convertible. Model year 1986, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://webarchive.library.unt.edu/eot2008/20090822015122mp_/http://www.fueleconomy.gov/feg/bymake/TVR_Engineering_Ltd1986.shtml","note":"FuelEconomy.gov's list of 1986 TVR Engineering Ltd vehicles, archived in 2009, names the TVR 280i/350i Convertible, with the 280i's 2.8-litre six-cylinder engine. The convertible, listed apart from the coupe. Model year 1986, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."}
+  ],
+  "entries": [
+    {"model":"280i Convertible","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1985],"evidence":1},
+    {"model":"280i Convertible","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1986],"evidence":3},
+    {"model":"280i Coupe","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1985],"evidence":0},
+    {"model":"280i Coupe","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1986],"evidence":2}
+  ]
+}

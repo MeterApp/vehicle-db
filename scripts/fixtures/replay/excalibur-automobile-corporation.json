@@ -1,0 +1,7 @@
+[
+  {"query":"1985 EXCALIBUR AUTOMOBILE CORPORATION Phaeton","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Roadster","Sedan","Limousine"]},
+  {"query":"1986 EXCALIBUR AUTOMOBILE CORPORATION Phaeton","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Roadster","Sedan","Limousine"]},
+  {"query":"1987 EXCALIBUR AUTOMOBILE CORPORATION Phaeton","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Roadster","Sedan","Limousine"]},
+  {"query":"1988 EXCALIBUR AUTOMOBILE CORPORATION Phaeton","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Roadster","Sedan","Limousine"]},
+  {"query":"1989 EXCALIBUR AUTOMOBILE CORPORATION Phaeton","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Roadster","Sedan","Limousine"]}
+]

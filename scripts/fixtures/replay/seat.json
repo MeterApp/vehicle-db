@@ -1,0 +1,9 @@
+[
+  {"query":"1997 SEAT IBIZA 3-DOOR","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["IBIZA"]},
+  {"query":"2008 SEAT IBIZA 3-DOOR","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["IBIZA"]},
+  {"query":"2012 SEAT MII 3-DOOR","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["MII"]},
+  {"query":"2015 SEAT MII 3-DOOR","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["MII"]},
+  {"query":"2009 SEAT IBIZA SC","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["IBIZA"]},
+  {"query":"2017 SEAT IBIZA SC","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["IBIZA"]},
+  {"query":"2012 SEAT Ibiza","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["IBIZA 3-DOOR","IBIZA SC","IBIZA COUPE"]}
+]

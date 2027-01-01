@@ -1,0 +1,1738 @@
+{
+  "make": "TESLA",
+  "makeId": 441,
+  "identities": [
+    {
+      "id": "tesla:cybertruck",
+      "kind": "line",
+      "makeId": 441,
+      "vehicleTypeId": 3,
+      "name": "Cybertruck",
+      "names": [
+        "Cybertruck"
+      ],
+      "evidenceIds": [
+        "oem:tesla-cybertruck-first"
+      ]
+    },
+    {
+      "id": "tesla:cybertruck:first",
+      "kind": "generation",
+      "makeId": 441,
+      "vehicleTypeId": 3,
+      "name": "First generation",
+      "names": [],
+      "parentId": "tesla:cybertruck",
+      "evidenceIds": [
+        "oem:tesla-cybertruck-first"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "tesla:model-3",
+      "kind": "line",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "Model 3",
+      "names": [
+        "Model 3"
+      ],
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "id": "tesla:model-3:first",
+      "kind": "generation",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "tesla:model-3",
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "tesla:model-3:first:original",
+      "kind": "visual",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "Tesla Model 3 first generation original",
+      "names": [],
+      "parentId": "tesla:model-3:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "tesla:model-3:first:facelift-2024",
+      "kind": "visual",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "Tesla Model 3 first generation 2024 facelift",
+      "names": [],
+      "parentId": "tesla:model-3:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:tesla-model-3-first",
+        "oem:tesla-model-3-first-facelift-2024"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "tesla:model-s",
+      "kind": "line",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "Model S",
+      "names": [
+        "Model S"
+      ],
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "id": "tesla:model-s:first",
+      "kind": "generation",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "tesla:model-s",
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ],
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "tesla:model-s:first:original",
+      "kind": "visual",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "Tesla Model S first generation original",
+      "names": [],
+      "parentId": "tesla:model-s:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ],
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "tesla:model-s:first:facelift-2017",
+      "kind": "visual",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "Tesla Model S first generation 2017 facelift",
+      "names": [],
+      "parentId": "tesla:model-s:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:tesla-model-s-first",
+        "oem:tesla-model-s-first-facelift-2017"
+      ],
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "tesla:model-s:first:facelift-2021",
+      "kind": "visual",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "Tesla Model S first generation 2021 facelift",
+      "names": [],
+      "parentId": "tesla:model-s:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:tesla-model-s-first",
+        "oem:tesla-model-s-first-facelift-2021"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "tesla:model-x",
+      "kind": "line",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "Model X",
+      "names": [
+        "MODEL X",
+        "Model X"
+      ],
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "id": "tesla:model-x:first",
+      "kind": "generation",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "tesla:model-x",
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ],
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "tesla:model-x:first:original",
+      "kind": "visual",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "Tesla Model X first generation original",
+      "names": [],
+      "parentId": "tesla:model-x:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ],
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "tesla:model-x:first:facelift-2022",
+      "kind": "visual",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "Tesla Model X first generation 2022 facelift",
+      "names": [],
+      "parentId": "tesla:model-x:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:tesla-model-x-first",
+        "oem:tesla-model-x-first-facelift-2022"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "tesla:model-y",
+      "kind": "line",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "Model Y",
+      "names": [
+        "MODEL Y",
+        "Model Y"
+      ],
+      "evidenceIds": [
+        "oem:tesla-model-y-first"
+      ]
+    },
+    {
+      "id": "tesla:model-y:first",
+      "kind": "generation",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "tesla:model-y",
+      "evidenceIds": [
+        "oem:tesla-model-y-first"
+      ],
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "tesla:model-y:first:original",
+      "kind": "visual",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "Tesla Model Y first generation original",
+      "names": [],
+      "parentId": "tesla:model-y:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:tesla-model-y-first"
+      ],
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "tesla:model-y:first:facelift-2026",
+      "kind": "visual",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "Tesla Model Y first generation 2026 facelift",
+      "names": [],
+      "parentId": "tesla:model-y:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:tesla-model-y-first",
+        "oem:tesla-model-y-first-facelift-2026"
+      ],
+      "years": [
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "tesla:roadster",
+      "kind": "line",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "Roadster",
+      "names": [
+        "ROADSTER",
+        "Roadster"
+      ],
+      "evidenceIds": [
+        "oem:tesla-roadster-first"
+      ]
+    },
+    {
+      "id": "tesla:roadster:first",
+      "kind": "generation",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "tesla:roadster",
+      "evidenceIds": [
+        "oem:tesla-roadster-first"
+      ],
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "tesla:roadster:first:original",
+      "kind": "visual",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "Tesla Roadster first generation original",
+      "names": [],
+      "parentId": "tesla:roadster:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:tesla-roadster-first"
+      ],
+      "years": [
+        2008,
+        2009,
+        2010
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "tesla:roadster:first:facelift-2011",
+      "kind": "visual",
+      "makeId": 441,
+      "vehicleTypeId": 2,
+      "name": "Tesla Roadster first generation 2011 facelift",
+      "names": [],
+      "parentId": "tesla:roadster:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:tesla-roadster-first",
+        "oem:tesla-roadster-first-facelift-2011"
+      ],
+      "years": [
+        2010,
+        2011,
+        2012
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "tesla:cybertruck",
+      "year": 2024,
+      "makeId": 441,
+      "modelId": 33135,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:tesla-cybertruck-first"
+      ]
+    },
+    {
+      "identityId": "tesla:cybertruck:first",
+      "year": 2024,
+      "makeId": 441,
+      "modelId": 33135,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:tesla-cybertruck-first"
+      ]
+    },
+    {
+      "identityId": "tesla:cybertruck",
+      "year": 2025,
+      "makeId": 441,
+      "modelId": 33135,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:tesla-cybertruck-first"
+      ]
+    },
+    {
+      "identityId": "tesla:cybertruck:first",
+      "year": 2025,
+      "makeId": 441,
+      "modelId": 33135,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:tesla-cybertruck-first"
+      ]
+    },
+    {
+      "identityId": "tesla:cybertruck",
+      "year": 2026,
+      "makeId": 441,
+      "modelId": 33135,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:tesla-cybertruck-first"
+      ]
+    },
+    {
+      "identityId": "tesla:cybertruck:first",
+      "year": 2026,
+      "makeId": 441,
+      "modelId": 33135,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:tesla-cybertruck-first"
+      ]
+    },
+    {
+      "identityId": "tesla:cybertruck",
+      "year": 2027,
+      "makeId": 441,
+      "modelId": 33135,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:tesla-cybertruck-first"
+      ]
+    },
+    {
+      "identityId": "tesla:cybertruck:first",
+      "year": 2027,
+      "makeId": 441,
+      "modelId": 33135,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:tesla-cybertruck-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3",
+      "year": 2017,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3:first",
+      "year": 2017,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3",
+      "year": 2018,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3:first",
+      "year": 2018,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3",
+      "year": 2019,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3:first",
+      "year": 2019,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3",
+      "year": 2020,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3:first",
+      "year": 2020,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3",
+      "year": 2021,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3:first",
+      "year": 2021,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3",
+      "year": 2022,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3:first",
+      "year": 2022,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3",
+      "year": 2023,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3:first",
+      "year": 2023,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3",
+      "year": 2024,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3:first",
+      "year": 2024,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3",
+      "year": 2025,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3:first",
+      "year": 2025,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3",
+      "year": 2026,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3:first",
+      "year": 2026,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3",
+      "year": 2027,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-3:first",
+      "year": 2027,
+      "makeId": 441,
+      "modelId": 17834,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-3-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s",
+      "year": 2012,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s:first",
+      "year": 2012,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s",
+      "year": 2013,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s:first",
+      "year": 2013,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s",
+      "year": 2014,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s:first",
+      "year": 2014,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s",
+      "year": 2015,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s:first",
+      "year": 2015,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s",
+      "year": 2016,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s:first",
+      "year": 2016,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s",
+      "year": 2017,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s:first",
+      "year": 2017,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s",
+      "year": 2018,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s:first",
+      "year": 2018,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s",
+      "year": 2019,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s:first",
+      "year": 2019,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s",
+      "year": 2020,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s:first",
+      "year": 2020,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s",
+      "year": 2021,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s:first",
+      "year": 2021,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s",
+      "year": 2022,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s:first",
+      "year": 2022,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s",
+      "year": 2023,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s:first",
+      "year": 2023,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s",
+      "year": 2024,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s:first",
+      "year": 2024,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s",
+      "year": 2025,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s:first",
+      "year": 2025,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s",
+      "year": 2026,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-s:first",
+      "year": 2026,
+      "makeId": 441,
+      "modelId": 1685,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-s-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x",
+      "year": 2016,
+      "makeId": 441,
+      "modelId": 10199,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x:first",
+      "year": 2016,
+      "makeId": 441,
+      "modelId": 10199,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x",
+      "year": 2017,
+      "makeId": 441,
+      "modelId": 10199,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x:first",
+      "year": 2017,
+      "makeId": 441,
+      "modelId": 10199,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x",
+      "year": 2018,
+      "makeId": 441,
+      "modelId": 10199,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x:first",
+      "year": 2018,
+      "makeId": 441,
+      "modelId": 10199,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x",
+      "year": 2019,
+      "makeId": 441,
+      "modelId": 10199,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x:first",
+      "year": 2019,
+      "makeId": 441,
+      "modelId": 10199,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x",
+      "year": 2020,
+      "makeId": 441,
+      "modelId": 10199,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x:first",
+      "year": 2020,
+      "makeId": 441,
+      "modelId": 10199,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x",
+      "year": 2021,
+      "makeId": 441,
+      "modelId": 10199,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x:first",
+      "year": 2021,
+      "makeId": 441,
+      "modelId": 10199,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x",
+      "year": 2022,
+      "makeId": 441,
+      "modelId": 3946864974,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x:first",
+      "year": 2022,
+      "makeId": 441,
+      "modelId": 3946864974,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x",
+      "year": 2023,
+      "makeId": 441,
+      "modelId": 4994023887,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x:first",
+      "year": 2023,
+      "makeId": 441,
+      "modelId": 4994023887,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x",
+      "year": 2024,
+      "makeId": 441,
+      "modelId": 4994023887,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x:first",
+      "year": 2024,
+      "makeId": 441,
+      "modelId": 4994023887,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x",
+      "year": 2025,
+      "makeId": 441,
+      "modelId": 4994023887,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x:first",
+      "year": 2025,
+      "makeId": 441,
+      "modelId": 4994023887,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x",
+      "year": 2026,
+      "makeId": 441,
+      "modelId": 5083076712,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-x:first",
+      "year": 2026,
+      "makeId": 441,
+      "modelId": 5083076712,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-x-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-y",
+      "year": 2020,
+      "makeId": 441,
+      "modelId": 27027,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-y-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-y:first",
+      "year": 2020,
+      "makeId": 441,
+      "modelId": 27027,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-y-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-y",
+      "year": 2021,
+      "makeId": 441,
+      "modelId": 27027,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-y-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-y:first",
+      "year": 2021,
+      "makeId": 441,
+      "modelId": 27027,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-y-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-y",
+      "year": 2022,
+      "makeId": 441,
+      "modelId": 4977246268,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-y-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-y:first",
+      "year": 2022,
+      "makeId": 441,
+      "modelId": 4977246268,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-y-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-y",
+      "year": 2023,
+      "makeId": 441,
+      "modelId": 4977246268,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-y-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-y:first",
+      "year": 2023,
+      "makeId": 441,
+      "modelId": 4977246268,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-y-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-y",
+      "year": 2024,
+      "makeId": 441,
+      "modelId": 4977246268,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-y-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-y:first",
+      "year": 2024,
+      "makeId": 441,
+      "modelId": 4977246268,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-y-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-y",
+      "year": 2025,
+      "makeId": 441,
+      "modelId": 4977246268,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-y-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-y:first",
+      "year": 2025,
+      "makeId": 441,
+      "modelId": 4977246268,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-y-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-y",
+      "year": 2026,
+      "makeId": 441,
+      "modelId": 3757634123,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-y-first"
+      ]
+    },
+    {
+      "identityId": "tesla:model-y:first",
+      "year": 2026,
+      "makeId": 441,
+      "modelId": 3757634123,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-model-y-first"
+      ]
+    },
+    {
+      "identityId": "tesla:roadster",
+      "year": 2008,
+      "makeId": 441,
+      "modelId": 2071,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-roadster-first"
+      ]
+    },
+    {
+      "identityId": "tesla:roadster:first",
+      "year": 2008,
+      "makeId": 441,
+      "modelId": 2071,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-roadster-first"
+      ]
+    },
+    {
+      "identityId": "tesla:roadster",
+      "year": 2009,
+      "makeId": 441,
+      "modelId": 2071,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-roadster-first"
+      ]
+    },
+    {
+      "identityId": "tesla:roadster:first",
+      "year": 2009,
+      "makeId": 441,
+      "modelId": 2071,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-roadster-first"
+      ]
+    },
+    {
+      "identityId": "tesla:roadster",
+      "year": 2010,
+      "makeId": 441,
+      "modelId": 2071,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-roadster-first"
+      ]
+    },
+    {
+      "identityId": "tesla:roadster:first",
+      "year": 2010,
+      "makeId": 441,
+      "modelId": 2071,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-roadster-first"
+      ]
+    },
+    {
+      "identityId": "tesla:roadster",
+      "year": 2011,
+      "makeId": 441,
+      "modelId": 2071,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-roadster-first"
+      ]
+    },
+    {
+      "identityId": "tesla:roadster:first",
+      "year": 2011,
+      "makeId": 441,
+      "modelId": 2071,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-roadster-first"
+      ]
+    },
+    {
+      "identityId": "tesla:roadster",
+      "year": 2012,
+      "makeId": 441,
+      "modelId": 2071,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-roadster-first"
+      ]
+    },
+    {
+      "identityId": "tesla:roadster:first",
+      "year": 2012,
+      "makeId": 441,
+      "modelId": 2071,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-roadster-first"
+      ]
+    },
+    {
+      "identityId": "tesla:roadster",
+      "year": 2013,
+      "makeId": 441,
+      "modelId": 2851216671,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-roadster-first"
+      ]
+    },
+    {
+      "identityId": "tesla:roadster",
+      "year": 2014,
+      "makeId": 441,
+      "modelId": 3198906140,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-roadster-first"
+      ]
+    },
+    {
+      "identityId": "tesla:roadster",
+      "year": 2015,
+      "makeId": 441,
+      "modelId": 3198906140,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:tesla-roadster-first"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:tesla-cybertruck-first",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://techcrunch.com/2023/11/30/tesla-cybertruck-delivery-event-everything-elon-revealed-about-the-ev-pickup/",
+      "retrievedAt": "2026-11-05",
+      "note": "Tesla has no press room and its tesla.com/ir pages refuse automated fetches, so dates come from trade coverage: the first trucks were handed over at the Giga Texas delivery event on 30 November 2023 (TechCrunch, 30 November 2023) as 2024 models. No visible update since; the later Long Range RWD and Cyberbeast versions share the body. Bodies: four-door crew-cab pickup truck. Launched 2023-11."
+    },
+    {
+      "id": "oem:tesla-model-3-first",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://www.cars.com/articles/tesla-delivers-first-model-3s-confirms-details-1420696443852",
+      "retrievedAt": "2026-11-05",
+      "note": "Tesla has no press room and its tesla.com/ir pages refuse automated fetches, so dates come from trade coverage: first deliveries at Fremont on 28 July 2017 (Cars.com, 29 July 2017; Tesla's Q2 2017 letter says the same), so 2017 is this car. The 2021 update (black trim instead of chrome, new wheels) is trim-only and is not a facelift. Highland was revealed 1 September 2023 and delivered in Europe from October 2023 (InsideEVs, 23 October 2023), but the US got it only from 10 January 2024 as the 2024 Model 3 (The Drive, 10 January 2024); the US 2023 model year was the original car, so 2024 is the facelift year. The Model 3 Standard of October 2025 has only minor exterior tweaks (CarExpert, 8 October 2025) and stays in the 2024 family. Bodies: four-door fastback sedan. Launched 2017-07."
+    },
+    {
+      "id": "oem:tesla-model-3-first-facelift-2024",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://www.thedrive.com/news/2024-tesla-model-3-with-new-face-and-interior-finally-arrives-in-us",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2024 facelift (Project Highland): slimmer, sharper headlights set lower in a smoother nose, no fog lights, a cleaner lower bumper with a wider intake and crisp corner edges, and C-shaped taillights with TESLA lettering across the trunk lid in place of the rear T badge."
+    },
+    {
+      "id": "oem:tesla-model-s-first",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://electrek.co/2020/06/28/tesla-model-s-turns-8-years-old-changing-entire-industry/",
+      "retrievedAt": "2026-11-05",
+      "note": "Tesla has no press room and its tesla.com/ir pages refuse automated fetches, so dates come from trade coverage: first deliveries at the Fremont event on 22 June 2012 (Electrek, 28 June 2020). The nose-cone-free front entered production on 12 April 2016 (Engadget, 12 April 2016), so the 2016 model year sold both fronts and stays exact. The refresh was revealed 27 January 2021 (Tesla Oracle, 28 January 2021); legacy 2021 cars built late 2020 were sold early in 2021 and the refreshed car was delivered from the Plaid event on 10 June 2021 (Electrek), also as a 2021, so 2021 stays exact. The June 2025 update (Teslarati, 12 June 2025) adds a front bumper camera, adaptive headlights and new wheels and leaves the Long Range looking the same; only the Plaid got a sportier front bumper, so it is not a facelift here. Tesla ended Model S production; custom orders closed 1 April 2026 (Electrek, 1 April 2026), so 2026 is the last year. Bodies: five-door liftback sedan. Launched 2012-06."
+    },
+    {
+      "id": "oem:tesla-model-s-first-facelift-2017",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://www.engadget.com/2016/04/12/tesla-model-s-grill-faster-charging/",
+      "retrievedAt": "2026-11-05",
+      "note": "The April 2016 facelift: the black nose cone is gone, replaced by a smooth body-colour nose with only a T badge and a slim black slot below it, a reshaped lower bumper with a wide black intake, and new full-LED headlights."
+    },
+    {
+      "id": "oem:tesla-model-s-first-facelift-2021",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://www.teslaoracle.com/2021/01/28/tesla-model-s-plaid-exterior-performance-comparison/",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2021 refresh (revealed 27 January 2021, delivered from June 2021; legacy cars built late in 2020 also carried 2021 VINs, but the 2021 car customers ordered is this one): all chrome is replaced by black trim (window surrounds, mirrors, front and rear fascia), the front bumper gets larger, more squared-off lower corner intakes for a wider, sportier stance, and the rear bumper gets a black diffuser section; the headlights, nose and taillights keep their shape."
+    },
+    {
+      "id": "oem:tesla-model-x-first",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://cleantechnica.com/2015/10/06/1st-hand-take-on-tesla-model-x-model-x-launch-event-original-pics-videos-more/",
+      "retrievedAt": "2026-11-05",
+      "note": "Tesla has no press room and its tesla.com/ir pages refuse automated fetches, so dates come from trade coverage: the first customer cars were handed over at the Fremont launch event on 29 September 2015 (CleanTechnica, 6 October 2015) as 2016 models. The refresh was revealed with the Model S in January 2021; legacy 2021 cars built late 2020 were sold early in 2021 and the first refreshed cars were delivered on 16 October 2021, reportedly still with 2021 VINs (Drive Tesla Canada, 16 October 2021; InsideEVs, 29 October 2021), so 2021 stays exact. The June 2025 update adds a front bumper camera, adaptive headlights and new wheels without changing the shape (Teslarati, 12 June 2025). Custom orders closed 1 April 2026 (Electrek, 1 April 2026), so 2026 is the last year. Bodies: five-door three-row crossover SUV with falcon-wing rear doors. Launched 2015-09."
+    },
+    {
+      "id": "oem:tesla-model-x-first-facelift-2022",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://insideevs.com/news/544277/first-look-refresh-tesla-modelx/",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2021 refresh: the chrome window surrounds and fascia trim are replaced by black trim and the lower front and rear bumper details are refined; the nose, headlights and taillights keep their shape."
+    },
+    {
+      "id": "oem:tesla-model-y-first",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://electrek.co/2020/03/11/tesla-model-y-confirmed-deliveries-this-weekend/",
+      "retrievedAt": "2026-11-05",
+      "note": "Tesla has no press room and its tesla.com/ir pages refuse automated fetches, so dates come from trade coverage: first deliveries on the US West Coast from 13 March 2020 (Electrek, 11 March 2020), so 2020 is this car. The New Model Y was launched 10 January 2025 in China and Asia-Pacific while the old car stayed on sale in North America and Europe (Tesla Oracle, 10 January 2025); US deliveries began 8 March 2025 at Giga Texas and Fremont (Tesla Oracle, 9 March 2025), while legacy inventory was still being cleared in March 2025 (Notebookcheck), so the US 2025 model year sold both fronts and stays exact. The plain slug is the Long Range/Premium car with light bars; the Model Y Standard of October 2025 has no front or rear light bars and a different front bumper around isolated headlights (CarExpert, 8 October 2025) and is not what this entry describes. Bodies: five-door crossover SUV. Launched 2020-03."
+    },
+    {
+      "id": "oem:tesla-model-y-first-facelift-2026",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://www.teslaoracle.com/2025/01/10/tesla-launches-2025-model-y-juniper-in-select-markets-with-redesigned-interior-and-exterior",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2025 facelift (the New Model Y, Juniper): a thin full-width light bar runs across the nose edge, the main headlights move down into the bumper corners, the bumper is smoother with a wider lower intake and no fog lights, and at the rear a full-width red light bar links slim taillights, with TESLA lettering on the liftgate in place of the T badge."
+    },
+    {
+      "id": "oem:tesla-roadster-first",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://tesmanian.com/blogs/tesmanian-blog/tesla-roadster-mass-production-began-on-this-day-19-years-ago",
+      "retrievedAt": "2026-11-05",
+      "note": "Tesla has no press room and its tesla.com/ir pages refuse automated fetches, so dates come from trade coverage: regular production began 17 March 2008, when Tesla said it had delivered the first production Roadster (Tesmanian, 17 March 2021). Roadster 2.5 was unveiled 1 July 2010 at the new Copenhagen and Newport Beach stores (Paul Tan, 3 July 2010), so 2010 sold both fronts and stays exact. Production ended early 2012; catalog years 2013-2015 (no NHTSA years) are left outside the generation and stay exact. Bodies: two-door two-seat roadster. Launched 2008-03."
+    },
+    {
+      "id": "oem:tesla-roadster-first-facelift-2011",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://paultan.org/2010/07/03/tesla-roadster-2-5-roadster-with-a-revised-face",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2010 facelift (Roadster 2.5): a reshaped front fascia with a larger lower intake split by diffusing vents in the style of the Model S, and a new black rear diffuser in the lower rear bumper."
+    }
+  ]
+}

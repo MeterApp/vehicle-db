@@ -1,0 +1,10 @@
+[
+  {"query":"1992 Winnebago Adventurer","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Class C","Travato 59G"]},
+  {"query":"2000 Winnebago Adventurer","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Class C","Travato 59G"]},
+  {"query":"2013 Winnebago Adventurer","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Class C","Travato 59G"]},
+  {"query":"2025 Winnebago Adventurer","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Class C","Travato 59G"]},
+  {"query":"2015 Winnebago Travato 59G","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Travato 59K","Adventurer"]},
+  {"query":"2015 Winnebago Travato 59K","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Travato 59G","Adventurer"]},
+  {"query":"2026 Winnebago Travato 59G","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Travato 59K","Adventurer"]},
+  {"query":"2026 Winnebago Travato 59K","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Travato 59G","Adventurer"]}
+]

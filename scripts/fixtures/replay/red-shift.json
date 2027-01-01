@@ -1,0 +1,4 @@
+[
+  {"query":"1987 Red Shift Delta 204T","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Delta"]},
+  {"query":"1988 Red Shift Delta 204T","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Delta"]}
+]

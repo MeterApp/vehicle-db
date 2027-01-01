@@ -1,0 +1,78 @@
+{
+  "make": "MERCEDES-MAYBACH",
+  "makeId": 3280659239,
+  "identities": [
+    {
+      "id": "mercedes-maybach:eqs-680",
+      "kind": "line",
+      "makeId": 3280659239,
+      "vehicleTypeId": 7,
+      "name": "EQS 680 SUV",
+      "names": [
+        "EQS 680"
+      ],
+      "evidenceIds": [
+        "oem:mercedes-maybach-eqs-680-first"
+      ]
+    },
+    {
+      "id": "mercedes-maybach:eqs-680:first",
+      "kind": "generation",
+      "makeId": 3280659239,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "mercedes-maybach:eqs-680",
+      "evidenceIds": [
+        "oem:mercedes-maybach-eqs-680-first"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "X296"
+      ]
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "mercedes-maybach:eqs-680",
+      "year": 2025,
+      "makeId": 3280659239,
+      "modelId": 2342514551,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:mercedes-maybach-eqs-680-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-maybach:eqs-680:first",
+      "year": 2025,
+      "makeId": 3280659239,
+      "modelId": 2342514551,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:mercedes-maybach-eqs-680-first"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:mercedes-maybach-eqs-680-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/mercedes-maybach-eqs-suv-premiere-of-the-legendary-brands-first-all-electric-model",
+      "retrievedAt": "2026-11-05",
+      "note": "World premiere 17 April 2023 in Shanghai; the maker says US dealers from autumn 2023 (US model year 2024, pricing announced 24 Oct 2023). No visible facelift through the 2025 catalog year; the 2026 model-line update adds only wheels and paints. Bodies: five-door large luxury SUV. Launched 2023-10."
+    }
+  ]
+}

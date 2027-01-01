@@ -64,6 +64,7 @@ jobs:
         if: steps.state.outputs.release == 'true' || steps.state.outputs.npm == 'true'
         run: |
           pnpm install --frozen-lockfile --prefer-offline
+          (cd ../.. && pnpm run build:data)
           pnpm run check:data
           (cd ../.. && pnpm exec vitest run packages/options)
           pnpm run build

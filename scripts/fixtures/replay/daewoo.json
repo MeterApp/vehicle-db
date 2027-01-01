@@ -1,0 +1,20 @@
+[
+  {"query":"2006 Daewoo Tosca","cohort":"synthetic","options":{"market":"KR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Leganza","Magnus"]},
+  {"query":"2010 Daewoo Tosca","cohort":"synthetic","options":{"market":"KR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Leganza","Magnus"]},
+  {"query":"2006 Daewoo Winstorm","cohort":"synthetic","options":{"market":"KR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Winstorm MAXX"]},
+  {"query":"2010 Daewoo Winstorm","cohort":"synthetic","options":{"market":"KR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Winstorm MAXX"]},
+  {"query":"2005 Daewoo Gentra","cohort":"synthetic","options":{"market":"KR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Gentra X"]},
+  {"query":"2010 Daewoo Gentra","cohort":"synthetic","options":{"market":"KR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Gentra X"]},
+  {"query":"2007 Daewoo Gentra X","cohort":"synthetic","options":{"market":"KR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Gentra"]},
+  {"query":"2010 Daewoo Gentra X","cohort":"synthetic","options":{"market":"KR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Gentra"]},
+  {"query":"2006 Daewoo Lacetti","cohort":"synthetic","options":{"market":"KR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Lacetti Premiere"]},
+  {"query":"2008 Daewoo Lacetti","cohort":"synthetic","options":{"market":"KR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Lacetti Premiere"]},
+  {"query":"2008 Daewoo Lacetti Premiere","cohort":"synthetic","options":{"market":"KR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Lacetti"]},
+  {"query":"2010 Daewoo Lacetti Premiere","cohort":"synthetic","options":{"market":"KR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Lacetti"]},
+  {"query":"2008 Daewoo Winstorm MAXX","cohort":"synthetic","options":{"market":"KR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Winstorm"]},
+  {"query":"2010 Daewoo Winstorm MAXX","cohort":"synthetic","options":{"market":"KR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Winstorm"]},
+  {"query":"2008 Daewoo Veritas","cohort":"synthetic","options":{"market":"KR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Statesman"]},
+  {"query":"2010 Daewoo Veritas","cohort":"synthetic","options":{"market":"KR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Statesman"]},
+  {"query":"2009 Daewoo Matiz Creative","cohort":"synthetic","options":{"market":"KR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Matiz"]},
+  {"query":"2010 Daewoo Matiz Creative","cohort":"synthetic","options":{"market":"KR","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Matiz"]}
+]

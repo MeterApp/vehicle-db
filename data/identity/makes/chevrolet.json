@@ -1,0 +1,877 @@
+{
+  "make": "CHEVROLET",
+  "makeId": 467,
+  "identities": [
+    {
+      "id": "chevrolet:blazer-ev-awd",
+      "kind": "line",
+      "makeId": 467,
+      "vehicleTypeId": 7,
+      "name": "Blazer EV",
+      "names": [
+        "Blazer EV AWD"
+      ],
+      "evidenceIds": [
+        "oem:chevrolet-blazer-ev-awd-first"
+      ]
+    },
+    {
+      "id": "chevrolet:blazer-ev-awd:first",
+      "kind": "generation",
+      "makeId": 467,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "chevrolet:blazer-ev-awd",
+      "evidenceIds": [
+        "oem:chevrolet-blazer-ev-awd-first"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "chevrolet:equinox-ev-awd",
+      "kind": "line",
+      "makeId": 467,
+      "vehicleTypeId": 7,
+      "name": "Equinox EV",
+      "names": [
+        "Equinox EV AWD"
+      ],
+      "evidenceIds": [
+        "oem:chevrolet-equinox-ev-awd-first"
+      ]
+    },
+    {
+      "id": "chevrolet:equinox-ev-awd:first",
+      "kind": "generation",
+      "makeId": 467,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "chevrolet:equinox-ev-awd",
+      "evidenceIds": [
+        "oem:chevrolet-equinox-ev-awd-first"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "chevrolet:silverado-ev",
+      "kind": "line",
+      "makeId": 467,
+      "vehicleTypeId": 3,
+      "name": "Silverado EV",
+      "names": [
+        "Silverado EV"
+      ],
+      "evidenceIds": [
+        "oem:chevrolet-silverado-ev-first"
+      ]
+    },
+    {
+      "id": "chevrolet:silverado-ev:first",
+      "kind": "generation",
+      "makeId": 467,
+      "vehicleTypeId": 3,
+      "name": "First generation",
+      "names": [],
+      "parentId": "chevrolet:silverado-ev",
+      "evidenceIds": [
+        "oem:chevrolet-silverado-ev-first",
+        "nhtsa:chevrolet-silverado-ev-2025-2026",
+        "oem:chevrolet-silverado-ev-2027"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "chevrolet:silverado-2500hd",
+      "kind": "line",
+      "makeId": 467,
+      "vehicleTypeId": 3,
+      "name": "Silverado 2500HD",
+      "names": [
+        "Silverado 2500HD"
+      ],
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006",
+        "gm:silverado-2500hd-name:2015-2019",
+        "gm:silverado-2500hd-name:2020-2024"
+      ]
+    },
+    {
+      "id": "chevrolet:camaro",
+      "kind": "line",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Camaro",
+      "names": [],
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1985-kit"
+      ]
+    },
+    {
+      "id": "chevrolet:camaro:third",
+      "kind": "generation",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Third generation Camaro",
+      "names": [],
+      "parentId": "chevrolet:camaro",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1985-kit",
+        "oem:chevrolet-camaro-1986-kit",
+        "oem:chevrolet-camaro-1987-kit",
+        "oem:chevrolet-camaro-1988-kit",
+        "oem:chevrolet-camaro-1989-kit",
+        "oem:chevrolet-camaro-1990-kit"
+      ]
+    },
+    {
+      "id": "chevrolet:camaro:third:coupe",
+      "kind": "derivative",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Camaro coupe",
+      "names": [],
+      "parentId": "chevrolet:camaro:third",
+      "bodyStyle": "coupe",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1985-kit",
+        "oem:chevrolet-camaro-1986-kit",
+        "oem:chevrolet-camaro-1987-kit",
+        "oem:chevrolet-camaro-1988-kit",
+        "oem:chevrolet-camaro-1989-kit",
+        "oem:chevrolet-camaro-1990-kit"
+      ]
+    },
+    {
+      "id": "chevrolet:camaro:third:coupe:iroc-z:us:1985",
+      "kind": "specification",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Camaro IROC-Z",
+      "names": [],
+      "parentId": "chevrolet:camaro:third:coupe",
+      "years": [
+        1985,
+        1986,
+        1987
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "coupe",
+      "specification": {
+        "trim": "IROC-Z",
+        "rawText": "Camaro Z28 with IROC Sport Equipment Package (RPO B4Z)"
+      },
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1985-kit",
+        "oem:chevrolet-camaro-1986-kit",
+        "oem:chevrolet-camaro-1987-kit"
+      ]
+    },
+    {
+      "id": "chevrolet:camaro:third:coupe:iroc-z:us:1985:exterior",
+      "kind": "visual",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Camaro IROC-Z",
+      "names": [],
+      "parentId": "chevrolet:camaro:third:coupe:iroc-z:us:1985",
+      "years": [
+        1985,
+        1986,
+        1987
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "coupe",
+      "appearanceRevision": "IROC-Z exterior on the 1985 front: air dam with fog lamps, ground-effects rocker moldings, 16-inch five-spoke aluminum wheels, IROC-Z door decals, rear spoiler",
+      "exteriorDifferences": [
+        "front_bumper",
+        "side_skirts",
+        "wheels",
+        "badges",
+        "lamps",
+        "spoiler"
+      ],
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1985-kit",
+        "oem:chevrolet-camaro-1986-kit",
+        "oem:chevrolet-camaro-1987-kit"
+      ]
+    },
+    {
+      "id": "chevrolet:camaro:third:coupe:iroc-z:us:1988",
+      "kind": "specification",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Camaro IROC-Z",
+      "names": [],
+      "parentId": "chevrolet:camaro:third:coupe",
+      "years": [
+        1988,
+        1989,
+        1990
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "coupe",
+      "specification": {
+        "trim": "IROC-Z",
+        "rawText": "Camaro IROC-Z Coupe"
+      },
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1988-kit",
+        "oem:chevrolet-camaro-1989-kit",
+        "oem:chevrolet-camaro-1990-kit"
+      ]
+    },
+    {
+      "id": "chevrolet:camaro:third:coupe:iroc-z:us:1988:exterior",
+      "kind": "visual",
+      "makeId": 467,
+      "vehicleTypeId": 2,
+      "name": "Camaro IROC-Z",
+      "names": [],
+      "parentId": "chevrolet:camaro:third:coupe:iroc-z:us:1988",
+      "years": [
+        1988,
+        1989,
+        1990
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "coupe",
+      "appearanceRevision": "IROC-Z exterior from 1988: CAMARO lettering and fog lamps in the grille opening, black headlamp openings, IROC-Z door decals, specific tail lamps and rear spoiler",
+      "exteriorDifferences": [
+        "grille",
+        "badges",
+        "lamps",
+        "spoiler"
+      ],
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1988-kit",
+        "oem:chevrolet-camaro-1989-kit",
+        "oem:chevrolet-camaro-1990-kit"
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "text": "Silverado 2500",
+      "targetId": "chevrolet:silverado-2500hd",
+      "kind": "abbreviation",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2015-2019",
+        "gm:silverado-2500hd-name:2020-2024"
+      ]
+    }
+  ],
+  "catalogLinks": [
+    {
+      "identityId": "chevrolet:blazer-ev-awd",
+      "year": 2024,
+      "makeId": 467,
+      "modelId": 4435778464,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:chevrolet-blazer-ev-awd-first"
+      ]
+    },
+    {
+      "identityId": "chevrolet:blazer-ev-awd:first",
+      "year": 2024,
+      "makeId": 467,
+      "modelId": 4435778464,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:chevrolet-blazer-ev-awd-first"
+      ]
+    },
+    {
+      "identityId": "chevrolet:blazer-ev-awd",
+      "year": 2025,
+      "makeId": 467,
+      "modelId": 4435778464,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:chevrolet-blazer-ev-awd-first"
+      ]
+    },
+    {
+      "identityId": "chevrolet:blazer-ev-awd:first",
+      "year": 2025,
+      "makeId": 467,
+      "modelId": 4435778464,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:chevrolet-blazer-ev-awd-first"
+      ]
+    },
+    {
+      "identityId": "chevrolet:blazer-ev-awd",
+      "year": 2026,
+      "makeId": 467,
+      "modelId": 4435778464,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:chevrolet-blazer-ev-awd-first"
+      ]
+    },
+    {
+      "identityId": "chevrolet:blazer-ev-awd:first",
+      "year": 2026,
+      "makeId": 467,
+      "modelId": 4435778464,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:chevrolet-blazer-ev-awd-first"
+      ]
+    },
+    {
+      "identityId": "chevrolet:blazer-ev-awd",
+      "year": 2027,
+      "makeId": 467,
+      "modelId": 4435778464,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:chevrolet-blazer-ev-awd-first"
+      ]
+    },
+    {
+      "identityId": "chevrolet:blazer-ev-awd:first",
+      "year": 2027,
+      "makeId": 467,
+      "modelId": 4435778464,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:chevrolet-blazer-ev-awd-first"
+      ]
+    },
+    {
+      "identityId": "chevrolet:equinox-ev-awd",
+      "year": 2024,
+      "makeId": 467,
+      "modelId": 2574822767,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:chevrolet-equinox-ev-awd-first"
+      ]
+    },
+    {
+      "identityId": "chevrolet:equinox-ev-awd:first",
+      "year": 2024,
+      "makeId": 467,
+      "modelId": 2574822767,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:chevrolet-equinox-ev-awd-first"
+      ]
+    },
+    {
+      "identityId": "chevrolet:equinox-ev-awd",
+      "year": 2027,
+      "makeId": 467,
+      "modelId": 2574822767,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:chevrolet-equinox-ev-awd-first"
+      ]
+    },
+    {
+      "identityId": "chevrolet:equinox-ev-awd:first",
+      "year": 2027,
+      "makeId": 467,
+      "modelId": 2574822767,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:chevrolet-equinox-ev-awd-first"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-ev",
+      "year": 2024,
+      "makeId": 467,
+      "modelId": 2184313803,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:chevrolet-silverado-ev-first"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-ev:first",
+      "year": 2024,
+      "makeId": 467,
+      "modelId": 2184313803,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:chevrolet-silverado-ev-first"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-ev",
+      "year": 2025,
+      "makeId": 467,
+      "modelId": 2050842347,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "nhtsa:chevrolet-silverado-ev-2025-2026"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-ev:first",
+      "year": 2025,
+      "makeId": 467,
+      "modelId": 2050842347,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "nhtsa:chevrolet-silverado-ev-2025-2026"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-ev",
+      "year": 2026,
+      "makeId": 467,
+      "modelId": 2050842347,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "nhtsa:chevrolet-silverado-ev-2025-2026"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-ev:first",
+      "year": 2026,
+      "makeId": 467,
+      "modelId": 2050842347,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "nhtsa:chevrolet-silverado-ev-2025-2026"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-ev",
+      "year": 2027,
+      "makeId": 467,
+      "modelId": 2050842347,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:chevrolet-silverado-ev-2027"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-ev:first",
+      "year": 2027,
+      "makeId": 467,
+      "modelId": 2050842347,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:chevrolet-silverado-ev-2027"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2001,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2002,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2003,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2004,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2005,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2006,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2001-2006"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2015,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2015-2019"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2016,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2015-2019"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2017,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2015-2019"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2018,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2015-2019"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2019,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2015-2019"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2020,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2020-2024"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2021,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2020-2024"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2022,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2020-2024"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2023,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2020-2024"
+      ]
+    },
+    {
+      "identityId": "chevrolet:silverado-2500hd",
+      "year": 2024,
+      "makeId": 467,
+      "modelId": 2286227581,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "gm:silverado-2500hd-name:2020-2024"
+      ]
+    },
+    {
+      "identityId": "chevrolet:camaro:third:coupe:iroc-z:us:1985",
+      "year": 1985,
+      "makeId": 467,
+      "modelId": 2882142922,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1985-kit"
+      ]
+    },
+    {
+      "identityId": "chevrolet:camaro:third:coupe:iroc-z:us:1985",
+      "year": 1986,
+      "makeId": 467,
+      "modelId": 2882142922,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1986-kit"
+      ]
+    },
+    {
+      "identityId": "chevrolet:camaro:third:coupe:iroc-z:us:1985",
+      "year": 1987,
+      "makeId": 467,
+      "modelId": 2882142922,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1987-kit"
+      ]
+    },
+    {
+      "identityId": "chevrolet:camaro:third:coupe:iroc-z:us:1988",
+      "year": 1988,
+      "makeId": 467,
+      "modelId": 2882142922,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1988-kit"
+      ]
+    },
+    {
+      "identityId": "chevrolet:camaro:third:coupe:iroc-z:us:1988",
+      "year": 1989,
+      "makeId": 467,
+      "modelId": 2882142922,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1989-kit"
+      ]
+    },
+    {
+      "identityId": "chevrolet:camaro:third:coupe:iroc-z:us:1988",
+      "year": 1990,
+      "makeId": 467,
+      "modelId": 1829,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:chevrolet-camaro-1990-kit"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:chevrolet-blazer-ev-awd-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2022/jul/0718-blazerev.html",
+      "retrievedAt": "2026-11-05",
+      "note": "Chevrolet revealed the 2024 Blazer EV on 18 July 2022 (built at Ramos Arizpe, Mexico); GM said the first RS AWD units shipped in late July 2023 and reached dealers in August 2023 (dated by Autoblog/Motor1, 31 July 2023). 2025-2027 carry the same body: the 2027 update is NACS port and equipment only (Electrek, 22 May 2026). RS/SS trims add the black grille and dual-element lighting animation; no body change. Bodies: five-door midsize crossover SUV. Launched 2023-08."
+    },
+    {
+      "id": "oem:chevrolet-equinox-ev-awd-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2022/sep/0908-equinoxev-reveal.html",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed 8 September 2022; production at Ramos Arizpe slipped from late 2023 into early 2024 and the 3LT launch model reached customers in the first months of 2024 (InsideEVs and Electrek, December 2023). The 2027 model year adds a NACS port, Bose audio and interior trim changes only (Electrek, 20 May 2026), so 2024 and 2027 are the same body. Bodies: five-door compact crossover SUV. Launched 2024-02."
+    },
+    {
+      "id": "oem:chevrolet-silverado-ev-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/may/0513-silveradoev.html",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed at CES on 5 January 2022. Fleet WT trucks were delivered first from Factory ZERO (late 2023); Chevrolet announced on 13 May 2024 that production of the 2024 RST First Edition was under way. Both share the body; WT has steel wheels and a plainer front panel. Bodies: four-door crew-cab full-size electric pickup with a 5-foot-11 bed. Launched 2023-12."
+    },
+    {
+      "id": "gm:silverado-2500hd-name:2001-2006",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/heritage/archive/vehicle-information-kits",
+      "retrievedAt": "2026-12-24",
+      "note": "GM's Heritage Archive Vehicle Information Kits for the 2001, 2002, 2003, 2004, 2005 and 2006 Chevrolet Silverado each name the 2500HD series. Through 2005 a light-duty 2500 was sold beside it, so the bare name 'Silverado 2500' is not an abbreviation of the 2500HD in these years."
+    },
+    {
+      "id": "gm:silverado-2500hd-name:2015-2019",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10160642-9999.pdf",
+      "retrievedAt": "2026-12-09",
+      "note": "GM bulletin PIT5540A explicitly names Chevrolet Silverado 2500/3500 for model years 2015–2019 in North America. Chevrolet US brochures for the same years identify the distinct 2500HD and 3500HD series. The abbreviated Silverado 2500 name is scoped only to the 2500HD line and these US model years, never to Silverado 3500HD or the light-duty Silverado."
+    },
+    {
+      "id": "gm:silverado-2500hd-name:2020-2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V060-3862.PDF",
+      "retrievedAt": "2026-12-09",
+      "note": "GM Part 573 report 24V-060 explicitly identifies Chevrolet Silverado 2500/3500 as the HD series for model years 2020–2024. Silverado 2500 is the shortened name for the 2500HD series in this US scope; the 3500HD series remains distinct. No cab, bed, equipment or visual equivalence is asserted."
+    },
+    {
+      "id": "oem:chevrolet-camaro-1985-kit",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/1985-Chevrolet-Camaro.pdf",
+      "retrievedAt": "2026-12-29",
+      "note": "GM's Vehicle Information Kit '1985 Chevrolet Camaro' (US, model year 1985). The IROC Sport Equipment Package (RPO B4Z) debuts as an option on the Z28, not a separate model: lower ride, fog lamps, 16x8 aluminum wheels and its own graphics. The Z28 adds a front air dam, ground-effects rocker moldings and a rear spoiler to the Sport Coupe."
+    },
+    {
+      "id": "oem:chevrolet-camaro-1986-kit",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/1986-Chevrolet-Camaro.pdf",
+      "retrievedAt": "2026-12-29",
+      "note": "GM's Vehicle Information Kit '1986 Chevrolet Camaro' (US, model year 1986). The IROC-Z page draws the fog lamps, 16-inch aluminum wheels with IROC-Z hubcaps, IROC-Z door decals and striping, body-color air dam and rocker extensions, and the rear spoiler."
+    },
+    {
+      "id": "oem:chevrolet-camaro-1987-kit",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/1987-Chevrolet-Camaro.pdf",
+      "retrievedAt": "2026-12-29",
+      "note": "GM's Vehicle Information Kit '1987 Chevrolet Camaro' (US, model year 1987). The IROC-Z page draws the fog lamps, 16-inch aluminum wheels, IROC-Z door decal, lower-body striping, air dam and rocker extensions, and the rear spoiler; the Sport Coupe has no air dam or ground-effects moldings."
+    },
+    {
+      "id": "oem:chevrolet-camaro-1988-kit",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/1988-Chevrolet-Camaro.pdf",
+      "retrievedAt": "2026-12-29",
+      "note": "GM's Vehicle Information Kit '1988 Chevrolet Camaro' (US, model year 1988). The IROC-Z adds to the Camaro, which now has ground effects of its own: black headlamp openings, hood louvers, CAMARO letters on the grille, fog lamps, a specific rear spoiler, IROC-Z door decals and specific tail lamps."
+    },
+    {
+      "id": "oem:chevrolet-camaro-1989-kit",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/1989-Chevrolet-Camaro.pdf",
+      "retrievedAt": "2026-12-29",
+      "note": "GM's Vehicle Information Kit '1989 Chevrolet Camaro' (US, model year 1989). The IROC-Z Coupe adds to the RS Coupe: fog lamps and CAMARO lettering in the grille opening, hood louvers, black headlamp openings, IROC-Z badges and door decals, and a specific rear spoiler."
+    },
+    {
+      "id": "oem:chevrolet-camaro-1990-kit",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.gm.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/1990-Chevrolet-Camaro.pdf",
+      "retrievedAt": "2026-12-29",
+      "note": "GM's Vehicle Information Kit '1990 Chevrolet Camaro' (US, model year 1990). The IROC-Z adds to the RS: hood louvers, CAMARO lettering on the front fascia, fog lamps, specific striping, IROC-Z door badging, specific tail lamps and a three-piece rear spoiler."
+    },
+    {
+      "id": "nhtsa:chevrolet-silverado-ev-2025-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://api.nhtsa.gov/SafetyRatings/modelyear/2026/make/chevrolet",
+      "retrievedAt": "2026-12-30",
+      "note": "NHTSA's safety ratings list the Chevrolet Silverado EV beside the Silverado 1500 for 2026, and the 2025 list (same address with 2025) does too."
+    },
+    {
+      "id": "oem:chevrolet-silverado-ev-2027",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.chevrolet.com/electric/2027-silverado-ev",
+      "retrievedAt": "2026-12-30",
+      "note": "Chevrolet's U.S. site offers the 2027 Silverado EV."
+    }
+  ]
+}

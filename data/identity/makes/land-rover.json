@@ -1,0 +1,327 @@
+{
+  "make": "LAND ROVER",
+  "makeId": 444,
+  "identities": [
+    {
+      "id": "lr:defender",
+      "kind": "line",
+      "makeId": 444,
+      "vehicleTypeId": 7,
+      "name": "Defender",
+      "names": [],
+      "evidenceIds": [
+        "coverage:defender-130"
+      ]
+    },
+    {
+      "id": "lr:defender:l663",
+      "kind": "generation",
+      "makeId": 444,
+      "vehicleTypeId": 7,
+      "name": "Modern Defender L663",
+      "names": [],
+      "evidenceIds": [
+        "coverage:defender-130",
+        "coverage:defender-modern-shape",
+        "coverage:defender-130-epa"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "codes": [
+        "L663"
+      ],
+      "parentId": "lr:defender"
+    },
+    {
+      "id": "lr:defender:l663:130",
+      "kind": "derivative",
+      "makeId": 444,
+      "vehicleTypeId": 7,
+      "name": "Defender 130",
+      "names": [
+        "Defender 130"
+      ],
+      "evidenceIds": [
+        "coverage:defender-130",
+        "coverage:defender-modern-shape",
+        "coverage:defender-130-epa"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "Five-door extended SUV",
+      "parentId": "lr:defender:l663"
+    },
+    {
+      "id": "lr:defender:l663:130:my23",
+      "kind": "visual",
+      "makeId": 444,
+      "vehicleTypeId": 7,
+      "name": "Defender 130 MY2023",
+      "names": [],
+      "evidenceIds": [
+        "coverage:defender-130",
+        "coverage:defender-modern-shape"
+      ],
+      "years": [
+        2023
+      ],
+      "yearBasis": "model-year",
+      "appearanceRevision": "MY2023 extended body",
+      "parentId": "lr:defender:l663:130"
+    },
+    {
+      "id": "lr:defender:historical",
+      "kind": "generation",
+      "makeId": 444,
+      "vehicleTypeId": 7,
+      "name": "Historical Defender",
+      "names": [],
+      "evidenceIds": [
+        "coverage:defender-historical"
+      ],
+      "years": [
+        2012
+      ],
+      "markets": [
+        "GB"
+      ],
+      "yearBasis": "model-year",
+      "parentId": "lr:defender"
+    },
+    {
+      "id": "lr:defender:l663:octa",
+      "kind": "derivative",
+      "makeId": 444,
+      "vehicleTypeId": 7,
+      "name": "Defender OCTA",
+      "names": [
+        "Defender OCTA"
+      ],
+      "evidenceIds": [
+        "coverage:octa",
+        "coverage:octa-shape"
+      ],
+      "years": [
+        2025
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "Five-door performance SUV",
+      "parentId": "lr:defender:l663"
+    },
+    {
+      "id": "lr:defender:l663:octa:my25",
+      "kind": "visual",
+      "makeId": 444,
+      "vehicleTypeId": 7,
+      "name": "OCTA MY2025",
+      "names": [],
+      "evidenceIds": [
+        "coverage:octa",
+        "coverage:octa-shape"
+      ],
+      "years": [
+        2025
+      ],
+      "yearBasis": "model-year",
+      "appearanceRevision": "OCTA wider body and bumpers",
+      "parentId": "lr:defender:l663:octa"
+    },
+    {
+      "id": "lr:rrsport",
+      "kind": "line",
+      "makeId": 444,
+      "vehicleTypeId": 7,
+      "name": "Range Rover Sport",
+      "names": [],
+      "evidenceIds": [
+        "coverage:lr:rrsport"
+      ]
+    },
+    {
+      "id": "lr:rrsport:2024",
+      "kind": "generation",
+      "makeId": 444,
+      "vehicleTypeId": 7,
+      "name": "Range Rover Sport SV generation",
+      "names": [],
+      "evidenceIds": [
+        "coverage:lr:rrsport"
+      ],
+      "years": [
+        2024
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "parentId": "lr:rrsport"
+    },
+    {
+      "id": "lr:rrsport:2024:distinct",
+      "kind": "derivative",
+      "makeId": 444,
+      "vehicleTypeId": 7,
+      "name": "Range Rover Sport SV",
+      "names": [
+        "Range Rover Sport SV"
+      ],
+      "evidenceIds": [
+        "coverage:lr:rrsport"
+      ],
+      "bodyStyle": "Performance SUV",
+      "parentId": "lr:rrsport:2024"
+    },
+    {
+      "id": "lr:rrsport:2024:distinct:appearance",
+      "kind": "visual",
+      "makeId": 444,
+      "vehicleTypeId": 7,
+      "name": "Range Rover Sport SV original appearance",
+      "names": [],
+      "evidenceIds": [
+        "coverage:lr:rrsport"
+      ],
+      "appearanceRevision": "Original documented 2024 appearance",
+      "parentId": "lr:rrsport:2024:distinct"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "lr:defender:l663:130",
+      "year": 2023,
+      "makeId": 444,
+      "modelId": 2889693437,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:defender-130"
+      ]
+    },
+    {
+      "identityId": "lr:defender:l663:130",
+      "year": 2024,
+      "makeId": 444,
+      "modelId": 3231631023,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:defender-130-epa"
+      ]
+    },
+    {
+      "identityId": "lr:defender:l663:130",
+      "year": 2025,
+      "makeId": 444,
+      "modelId": 2341902269,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:defender-130-epa"
+      ]
+    },
+    {
+      "identityId": "lr:defender:l663:130",
+      "year": 2026,
+      "makeId": 444,
+      "modelId": 2341902269,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:defender-130-epa"
+      ]
+    },
+    {
+      "identityId": "lr:defender:l663:130",
+      "year": 2027,
+      "makeId": 444,
+      "modelId": 2889693437,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:defender-130-epa"
+      ]
+    },
+    {
+      "identityId": "lr:defender:l663:octa",
+      "year": 2025,
+      "makeId": 444,
+      "modelId": 3392526662,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:octa"
+      ]
+    },
+    {
+      "identityId": "lr:rrsport:2024:distinct",
+      "year": 2024,
+      "makeId": 444,
+      "modelId": 4860815990,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:lr:rrsport"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "coverage:defender-130",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://static.nhtsa.gov/odi/rcl/2023/RCRIT-23V137-8571.pdf",
+      "retrievedAt": "2026-10-12",
+      "note": "JLR recall technical questions explicitly identify 2023 model-year Defender 130 and third-row seating; modern L663 body. Manufacturer document hosted by NHTSA."
+    },
+    {
+      "id": "coverage:defender-modern-shape",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.landroverusa.com/vehicles/defender-23my/defender-130/index",
+      "retrievedAt": "2026-10-12",
+      "note": "Official Defender 130 MY23 product page describes extended enclosed body, eight seats and third-row glazing; separate from historical Defender 130 pickup."
+    },
+    {
+      "id": "coverage:defender-historical",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.jlr.com/defender/en/press-kit",
+      "retrievedAt": "2026-10-12",
+      "note": "JLR explicitly separates historical Defender (1990-2016) from current 90, 110 and 130; this establishes separate generations, not equivalence or every historical year."
+    },
+    {
+      "id": "coverage:octa",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.jlr.com/corporate/en-us/news/2024/04/groundbreaking-new-defender-octa-will-be-revealed-july-3-following-exclusive-client",
+      "retrievedAt": "2026-10-12",
+      "note": "JLR explicitly allocates Defender OCTA to North American Model Year 2025. Distinct performance derivative; no base Defender substitution."
+    },
+    {
+      "id": "coverage:octa-shape",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.jlr.com/defender/news/2024/07/introducing-defender-octa-new-master-extreme-performance-and-road",
+      "retrievedAt": "2026-10-12",
+      "note": "JLR distinguishes OCTA performance chassis, wider track and flared wheel arches, raised ride height and revised bumpers. No base Defender appearance sharing."
+    },
+    {
+      "id": "coverage:lr:rrsport",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.jlr.com/range-rover/en-us/news/2023/05/new-range-rover-sport-sv-modern-luxury-performance-flagship",
+      "retrievedAt": "2026-10-12",
+      "note": "JLR US introduces SV as new for 2024 in the Range Rover Sport model-year update; EDITION ONE performance flagship with distinct chassis/body features, not SVR."
+    },
+    {
+      "id": "coverage:defender-130-epa",
+      "sourceId": "fueleconomy-us",
+      "url": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+      "retrievedAt": "2027-01-01",
+      "note": "EPA lists Defender 130 configurations for US model years 2023 to 2027 (P300 MHEV and P400 MHEV from 2023, Outbound from 2024). Dates the name and body in the US; asserts no facelift or visual equivalence between the years."
+    }
+  ]
+}

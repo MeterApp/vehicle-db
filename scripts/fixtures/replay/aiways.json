@@ -1,0 +1,3 @@
+[
+  {"query":"2022 Aiways U6","cohort":"synthetic","options":{"market":"DE","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["U5"]}
+]

@@ -17,6 +17,7 @@ import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import { normalizeName, writeSourceJson, type SourceCatalog } from "./catalog-types";
 import { compareCatalogs, norm, readRetractions, selectionKey } from "./check-compatibility";
+import { loadCatalogAtRef } from "./catalog-ref";
 import type { CatalogSnapshot } from "./identity-types";
 import { MAKE_NAME_ALIASES } from "./make-names";
 import { CURRENT_SOURCES } from "./refresh-current-years";
@@ -58,7 +59,7 @@ const build = () => execFileSync(process.execPath, ["--import", "tsx", "scripts/
 function main() {
   const ref = process.argv[2];
   if (!ref || ref.startsWith("-")) throw new Error("Usage: settle-refresh.ts <git-ref>");
-  const published = show(ref, "data/compact.json") as CatalogSnapshot;
+  const published = loadCatalogAtRef(ref);
   for (const { snapshot } of CURRENT_SOURCES) {
     const file = `data/sources/${snapshot}.json`;
     const { catalog, dropped } = dropRetypedRows(show(ref, file), JSON.parse(fs.readFileSync(file, "utf8")), published);

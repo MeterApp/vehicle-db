@@ -1,0 +1,8 @@
+[
+  {"query":"2022 Chery Tiggo 2","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["Tiggo 2 Pro","TIGGO 3","Tiggo 3","Tiggo 4"]},
+  {"query":"2024 Chery Tiggo 2","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["Tiggo 2 Pro","TIGGO 3","Tiggo 3","Tiggo 4"]},
+  {"query":"2025 Chery Tiggo 2","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"YEAR_UNVERIFIED"},
+  {"query":"2023 Chery Tiggo 2","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"SCOPE_UNVERIFIED"},
+  {"query":"2023 Chery Tiggo 7 Pro","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Tiggo 7","TIGGO 7"]},
+  {"query":"2022 Chery Tiggo 7 Pro","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Tiggo 7","TIGGO 7"]}
+]

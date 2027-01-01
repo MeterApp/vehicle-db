@@ -1,0 +1,23 @@
+[
+  {"query":"2014 Datsun on-DO","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["mi-DO"]},
+  {"query":"2020 Datsun on-DO","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["mi-DO"]},
+  {"query":"2015 Datsun mi-DO","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["on-DO"]},
+  {"query":"2020 Datsun mi-DO","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["on-DO"]},
+  {"query":"2014 Datsun GO","cohort":"synthetic","options":{"market":"ZA","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["GO Plus","on-DO","mi-DO"]},
+  {"query":"2015 Datsun GO","cohort":"synthetic","options":{"market":"ZA","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["GO Plus","on-DO","mi-DO"]},
+  {"query":"2016 Datsun GO","cohort":"synthetic","options":{"market":"ZA","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["GO Plus","on-DO","mi-DO"]},
+  {"query":"2017 Datsun GO","cohort":"synthetic","options":{"market":"ZA","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["GO Plus","on-DO","mi-DO"]},
+  {"query":"2018 Datsun GO","cohort":"synthetic","options":{"market":"ZA","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["GO Plus","on-DO","mi-DO"]},
+  {"query":"2019 Datsun GO","cohort":"synthetic","options":{"market":"ZA","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["GO Plus","on-DO","mi-DO"]},
+  {"query":"2020 Datsun GO","cohort":"synthetic","options":{"market":"ZA","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["GO Plus","on-DO","mi-DO"]},
+  {"query":"2021 Datsun GO","cohort":"synthetic","options":{"market":"ZA","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["GO Plus","on-DO","mi-DO"]},
+  {"query":"2014 Datsun GO Plus","cohort":"synthetic","options":{"market":"ID","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["GO","on-DO","mi-DO"]},
+  {"query":"2015 Datsun GO Plus","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["GO","on-DO","mi-DO"]},
+  {"query":"2016 Datsun GO Plus","cohort":"synthetic","options":{"market":"ZA","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["GO","on-DO","mi-DO"]},
+  {"query":"2017 Datsun GO Plus","cohort":"synthetic","options":{"market":"ZA","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["GO","on-DO","mi-DO"]},
+  {"query":"2018 Datsun GO Plus","cohort":"synthetic","options":{"market":"ZA","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["GO","on-DO","mi-DO"]},
+  {"query":"2019 Datsun GO Plus","cohort":"synthetic","options":{"market":"ZA","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["GO","on-DO","mi-DO"]},
+  {"query":"2020 Datsun GO Plus","cohort":"synthetic","options":{"market":"ZA","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["GO","on-DO","mi-DO"]},
+  {"query":"2021 Datsun GO Plus","cohort":"synthetic","options":{"market":"ZA","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["GO","on-DO","mi-DO"]},
+  {"query":"2018 Datsun GO+","cohort":"synthetic","forbiddenModelNames":["GO"]}
+]

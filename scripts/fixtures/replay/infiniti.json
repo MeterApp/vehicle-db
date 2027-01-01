@@ -1,0 +1,17 @@
+[
+  {"query":"2009 Infiniti G37 Convertible","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["G37","G37 Coupe","G35"]},
+  {"query":"2008 Infiniti G37 Coupe","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["G37","G37 Convertible","G35"]},
+  {"query":"2014 Infiniti Q60 Convertible","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Q60","Q60 Coupe"]},
+  {"query":"2014 Infiniti Q60 Coupe","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Q60","Q60 Convertible"]},
+  {"query":"2009 Infiniti G37 Sedan","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["G37","G37 Coupe","G37 Convertible","G25"]},
+  {"query":"2011 Infiniti G37 Sedan","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["G37","G37 Coupe","G37 Convertible","G25"]},
+  {"query":"2013 Infiniti G37 Sedan","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["G37","G37 Coupe","G37 Convertible","G25"]},
+  {"query":"2003 Infiniti G35 Coupe","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["G35","G35 Sedan","G37 Coupe"]},
+  {"query":"2007 Infiniti G35 Coupe","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["G35","G35 Sedan","G37 Coupe"]},
+  {"query":"2003 Infiniti G35 Sedan","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["G35","G35 Coupe","G37 Coupe"]},
+  {"query":"2008 Infiniti G35 Sedan","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["G35","G35 Coupe","G37 Coupe"]},
+  {"query":"2016 Infiniti Q50 Red Sport","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Q50","Q50 Hybrid"]},
+  {"query":"2021 Infiniti Q50 Red Sport","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Q50","Q50 AWD"]},
+  {"query":"2017 Infiniti Q60 Red Sport","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Q60","Q50 Red Sport"]},
+  {"query":"2021 Infiniti Q60 Red Sport","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Q60","Q50 Red Sport"]}
+]

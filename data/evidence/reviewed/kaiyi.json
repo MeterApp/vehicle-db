@@ -1,0 +1,38 @@
+{
+  "make": "KAIYI",
+  "makeId": 1131493017,
+  "evidence": [
+    {"url":"https://web.archive.org/web/20230509204908/https://kaiyi-auto.ru/models/kaiyi-e5/","note":"KAIYI's Russian distributor site, archived 2023-05-09, lists the E5 in its model range. Sedan. Calendar catalog year 2023, Russia; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://web.archive.org/web/20240523065330/https://kaiyi-auto.ru/models/kaiyi-x3/","note":"KAIYI's Russian distributor site, archived 2024-05-23, lists the E5 in its model range. Sedan. Calendar catalog year 2024, Russia; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://web.archive.org/web/20250521214600/https://kaiyi-auto.ru/models/kaiyi-x3/","note":"KAIYI's Russian distributor site, archived 2025-05-21, lists the E5 in its model range. Sedan. Calendar catalog year 2025, Russia; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://web.archive.org/web/20260308041722/https://kaiyi-auto.ru/models/kaiyi-e5/","note":"KAIYI's Russian distributor site, archived 2026-03-08, lists the E5 in its model range. Sedan. Calendar catalog year 2026, Russia; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://web.archive.org/web/20231210211207/https://kaiyi-auto.ru/models/kaiyi-x3/","note":"KAIYI's Russian distributor site, archived 2023-12-10, lists the X3 in its model range. SUV; not the X3 Pro. Calendar catalog year 2023, Russia; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://web.archive.org/web/20240523065330/https://kaiyi-auto.ru/models/kaiyi-x3/","note":"KAIYI's Russian distributor site, archived 2024-05-23, lists the X3 in its model range. SUV; not the X3 Pro. Calendar catalog year 2024, Russia; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://web.archive.org/web/20250521214600/https://kaiyi-auto.ru/models/kaiyi-x3/","note":"KAIYI's Russian distributor site, archived 2025-05-21, lists the X3 in its model range. SUV; not the X3 Pro. Calendar catalog year 2025, Russia; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://web.archive.org/web/20260415105229/https://kaiyi-auto.ru/models/kaiyi-x3/","note":"KAIYI's Russian distributor site, archived 2026-04-15, lists the X3 in its model range. SUV; not the X3 Pro. Calendar catalog year 2026, Russia; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://web.archive.org/web/20231202062341/https://kaiyi-auto.ru/models/kaiyi-x3pro/","note":"KAIYI's Russian distributor site, archived 2023-12-02, lists the X3 Pro in its model range. SUV; not the X3. Calendar catalog year 2023, Russia; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://web.archive.org/web/20240615084153/https://kaiyi-auto.ru/models/kaiyi-x3pro/","note":"KAIYI's Russian distributor site, archived 2024-06-15, lists the X3 Pro in its model range. SUV; not the X3. Calendar catalog year 2024, Russia; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://web.archive.org/web/20250521214600/https://kaiyi-auto.ru/models/kaiyi-x3/","note":"KAIYI's Russian distributor site, archived 2025-05-21, lists the X3 Pro in its model range. SUV; not the X3. Calendar catalog year 2025, Russia; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://kaiyi-auto.ru/models/kaiyi-x3pro","note":"KAIYI's Russian distributor site, opened 2026-12-25, lists the X3 Pro in its model range. SUV; not the X3. Calendar catalog year 2026, Russia; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://web.archive.org/web/20240205143314/https://kaiyi-auto.ru/models/kaiyi-x7-kunlun/","note":"KAIYI's Russian distributor site, archived 2024-02-05, lists the X7 Kunlun in its model range. SUV. Calendar catalog year 2024, Russia; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://web.archive.org/web/20250428130203/https://kaiyi-auto.ru/models/kaiyi-x7-kunlun/","note":"KAIYI's Russian distributor site, archived 2025-04-28, lists the X7 Kunlun in its model range. SUV. Calendar catalog year 2025, Russia; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://web.archive.org/web/20260519193241/https://kaiyi-auto.ru/models/kaiyi-x7-kunlun/","note":"KAIYI's Russian distributor site, archived 2026-05-19, lists the X7 Kunlun in its model range. SUV. Calendar catalog year 2026, Russia; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."}
+  ],
+  "entries": [
+    {"model":"E5","vehicleTypeId":2,"market":"RU","yearBasis":"catalog-year","years":[2023],"evidence":0},
+    {"model":"E5","vehicleTypeId":2,"market":"RU","yearBasis":"catalog-year","years":[2024],"evidence":1},
+    {"model":"E5","vehicleTypeId":2,"market":"RU","yearBasis":"catalog-year","years":[2025],"evidence":2},
+    {"model":"E5","vehicleTypeId":2,"market":"RU","yearBasis":"catalog-year","years":[2026],"evidence":3},
+    {"model":"X3","vehicleTypeId":7,"market":"RU","yearBasis":"catalog-year","years":[2023],"evidence":4},
+    {"model":"X3","vehicleTypeId":7,"market":"RU","yearBasis":"catalog-year","years":[2024],"evidence":5},
+    {"model":"X3","vehicleTypeId":7,"market":"RU","yearBasis":"catalog-year","years":[2025],"evidence":6},
+    {"model":"X3","vehicleTypeId":7,"market":"RU","yearBasis":"catalog-year","years":[2026],"evidence":7},
+    {"model":"X3 Pro","vehicleTypeId":7,"market":"RU","yearBasis":"catalog-year","years":[2023],"evidence":8},
+    {"model":"X3 Pro","vehicleTypeId":7,"market":"RU","yearBasis":"catalog-year","years":[2024],"evidence":9},
+    {"model":"X3 Pro","vehicleTypeId":7,"market":"RU","yearBasis":"catalog-year","years":[2025],"evidence":10},
+    {"model":"X3 Pro","vehicleTypeId":7,"market":"RU","yearBasis":"catalog-year","years":[2026],"evidence":11},
+    {"model":"X7 Kunlun","vehicleTypeId":7,"market":"RU","yearBasis":"catalog-year","years":[2024],"evidence":12},
+    {"model":"X7 Kunlun","vehicleTypeId":7,"market":"RU","yearBasis":"catalog-year","years":[2025],"evidence":13},
+    {"model":"X7 Kunlun","vehicleTypeId":7,"market":"RU","yearBasis":"catalog-year","years":[2026],"evidence":14}
+  ]
+}

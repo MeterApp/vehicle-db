@@ -1,6 +1,9 @@
 node_modules
 dist
 data/runtime
+data/compact.json
+data/sources/manufacturer-reviewed.json
+data/sources/manufacturer-reviewed-catalog.json
 *.db-shm
 *.db-wal
 *.db-journal

@@ -1,0 +1,14 @@
+{
+  "make": "LIFAN",
+  "makeId": 1425731200,
+  "evidence": [
+    {"url":"https://web.archive.org/web/20141002153954/http://lifan-car.ru/cars/solano/","note":"Official Lifan Motors Rus Solano model page (lifan-car.ru/cars/solano/, title 'Solano'), Internet Archive capture 2014-10-02: the 'Наши Автомобили' range lists X60, Cebrium, Solano NEW, Solano, Celliya and Smily, and the page describes the LIFAN Solano sedan; an earlier capture of the same page is dated 2014-04-03. Listed as Solano, separate from the Solano II (launched in Russia in autumn 2016 under its own page, lifan-car.ru/cars/solano_ii/) and from the Solano new derivative listed beside it. Calendar marketed year in Russia only, not factory model year or visual-generation equivalence. Facts only; no text or images copied. Retrieved 2026-12-10."},
+    {"url":"https://web.archive.org/web/20150601005229/http://lifan-car.ru/cars/solano/","note":"Official Lifan Motors Rus Solano model page (lifan-car.ru/cars/solano/, title 'Solano'), Internet Archive capture 2015-06-01: the range lists X60, Cebrium, Solano new, Solano, Celliya and Smily; monthly captures of the page run through 2015. Listed as Solano, separate from the Solano II (launched in Russia in autumn 2016 under its own page, lifan-car.ru/cars/solano_ii/) and from the Solano new derivative listed beside it. Calendar marketed year in Russia only, not factory model year or visual-generation equivalence. Facts only; no text or images copied. Retrieved 2026-12-10."},
+    {"url":"https://web.archive.org/web/20160414111501/http://lifan-car.ru/cars/solano/","note":"Official Lifan Motors Rus Solano model page (lifan-car.ru/cars/solano/, title 'Solano'), Internet Archive capture 2016-04-14: the range offers 'Solano от 404 900 руб.' beside 'Solano new от 464 900 руб.'; the 2016-09-02 capture (https://web.archive.org/web/20160902190726/http://lifan-car.ru/cars/solano/) still offers 'Solano от 499 900 руб.' with the sedan's specifications. Listed as Solano, separate from the Solano II (launched in Russia in autumn 2016 under its own page, lifan-car.ru/cars/solano_ii/) and from the Solano new derivative listed beside it. Calendar marketed year in Russia only, not factory model year or visual-generation equivalence. Facts only; no text or images copied. Retrieved 2026-12-10."}
+  ],
+  "entries": [
+    {"model":"Solano","vehicleTypeId":2,"market":"RU","yearBasis":"catalog-year","years":[2014],"evidence":0},
+    {"model":"Solano","vehicleTypeId":2,"market":"RU","yearBasis":"catalog-year","years":[2015],"evidence":1},
+    {"model":"Solano","vehicleTypeId":2,"market":"RU","yearBasis":"catalog-year","years":[2016],"evidence":2}
+  ]
+}

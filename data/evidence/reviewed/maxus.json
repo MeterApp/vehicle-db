@@ -1,0 +1,14 @@
+{
+  "make": "MAXUS",
+  "makeId": 100103,
+  "evidence": [
+    {"url":"https://web.archive.org/web/20220525233308id_/https://maxus.cl/-/maxus-t60-1","note":"Maxus Chile's 'MAXUS T60' page (maxus.cl, capture 2022-05-25) offers the 'MAXUS T60 DIÉSEL' pickup, 'precio desde corresponde a modelo T60 DX 4X2 CS, IVA incluido, incluye bonos $ 17.124.100'. The existing MAXUS T60 rows (2025, 2026) and the LDV T60 rows are unchanged; no LDV/Maxus twin rule or duplicate row is added. Catalog year (the capture date), not a factory model year; no generation identity is asserted. Retrieved 2026-11-18."},
+    {"url":"https://web.archive.org/web/20230208174930id_/https://maxus.cl/-/maxus-t60-1","note":"Maxus Chile's 'MAXUS T60' page (maxus.cl, capture 2023-02-08) offers the 'MAXUS T60 D20 DIÉSEL' pickup in manual and automatic versions, 'precio desde corresponde a modelo T60 GL 4X4 D20, IVA incluido, incluye bonos $ 21.408.100'. No LDV/Maxus twin rule or duplicate row is added. Catalog year (the capture date), not a factory model year; no generation identity is asserted. Retrieved 2026-11-18."},
+    {"url":"https://web.archive.org/web/20240104140059id_/https://maxus.cl/","note":"Maxus Chile's homepage (maxus.cl, capture 2024-01-04) offers the 'MAXUS NEW T60 DIÉSEL' pickup in manual and automatic 4x4 versions, 'precio corresponde a modelo T60 4X2 DX MT E6, IVA no incluido, incluye bono BK $ 14.990.000 + IVA'. 'New' is the importer's name for the updated T60; no generation is asserted. No LDV/Maxus twin rule or duplicate row is added. Catalog year (the capture date), not a factory model year; no generation identity is asserted. Retrieved 2026-11-18."}
+  ],
+  "entries": [
+    {"model":"T60","vehicleTypeId":3,"market":"CL","yearBasis":"catalog-year","years":[2022],"evidence":0},
+    {"model":"T60","vehicleTypeId":3,"market":"CL","yearBasis":"catalog-year","years":[2023],"evidence":1},
+    {"model":"T60","vehicleTypeId":3,"market":"CL","yearBasis":"catalog-year","years":[2024],"evidence":2}
+  ]
+}

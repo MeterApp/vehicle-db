@@ -1,0 +1,3 @@
+[
+  {"query":"2024 Benelli Leoncino","cohort":"synthetic","options":{"vehicleTypeId":1},"expectedStatus":"MATCHED","forbiddenModelNames":["LEONCINO 500","LEONCINO 800"]}
+]

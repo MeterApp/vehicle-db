@@ -1,0 +1,12 @@
+[
+  {"query":"2026 Tiffin Phaeton","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Phaeton 40 IH"]},
+  {"query":"2026 Tiffin Phaeton 35 CH","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Phaeton","Phaeton 37 BH","Phaeton 44 OH"]},
+  {"query":"2022 Tiffin Phaeton 36 SH","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Phaeton","Phaeton 37 BH","Phaeton 44 OH"]},
+  {"query":"2024 Tiffin Phaeton 37 BH","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Phaeton","Phaeton 44 OH"]},
+  {"query":"2026 Tiffin Phaeton 40 IH","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Phaeton","Phaeton 37 BH","Phaeton 44 OH"]},
+  {"query":"2020 Tiffin Phaeton 40 IH","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Phaeton","Phaeton 37 BH","Phaeton 44 OH"]},
+  {"query":"2021 Tiffin Phaeton 40 AH","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Phaeton","Phaeton 37 BH","Phaeton 44 OH"]},
+  {"query":"2021 Tiffin Phaeton 40 QBH","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Phaeton","Phaeton 37 BH","Phaeton 44 OH"]},
+  {"query":"2021 Tiffin Phaeton 40 QKH","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Phaeton","Phaeton 37 BH","Phaeton 44 OH"]},
+  {"query":"2025 Tiffin Phaeton 44 OH","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Phaeton","Phaeton 37 BH"]}
+]

@@ -1,0 +1,13 @@
+[
+  {"query":"2027 Thor Motor Coach Sequence 20L","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Sequence 20U","Sequence 20Y","Tellaro 20L"]},
+  {"query":"2026 Thor Motor Coach Sequence 20U","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Sequence 20L","Tellaro 20U"]},
+  {"query":"2027 Thor Motor Coach Sequence 20Y","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Sequence 20L","Sequence 20U","Tellaro 20Y"]},
+  {"query":"2027 Thor Motor Coach Tellaro 20L","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Tellaro 20U","Tellaro 20Y","Sequence 20L"]},
+  {"query":"2027 Thor Motor Coach Scope 18M","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Scope 18Z","Scope 18G"]},
+  {"query":"2026 Thor Motor Coach Scope 18G","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Scope 18M"]},
+  {"query":"2027 Thor Motor Coach Palladium 1930","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Palladium 1920"]},
+  {"query":"2026 Thor Motor Coach Gemini AWD 22MT","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Gemini AWD 23TW","Gemini AWD 24JG","Gemini AWD 24KB"]},
+  {"query":"2027 Thor Motor Coach Gemini AWD 23XT","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Gemini AWD 22MT","Gemini AWD 23TW"]},
+  {"query":"2026 Thor Motor Coach Riviera 34SD","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Riviera 38RB","Riviera 39BH"]},
+  {"query":"2027 Thor Motor Coach Riviera 39BH","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["Riviera 34SD","Riviera 38RB"]}
+]

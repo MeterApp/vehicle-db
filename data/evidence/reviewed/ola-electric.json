@@ -1,0 +1,12 @@
+{
+  "make": "OLA ELECTRIC",
+  "makeId": 5207964035,
+  "evidence": [
+    {"url":"https://cdn.olaelectric.com/magazine/END_ICE_AGE_MAGAZINE_SEPTEMBER_2023.pdf","note":"Ola official September2023 magazine documents S1 Pro second generation,S1 Air and new S1 X range. Calendar marketed catalog observation only; exact generations,battery and equipment must be supplied before a visual binding."}
+  ],
+  "entries": [
+    {"model":"S1 Air","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2023],"evidence":0},
+    {"model":"S1 Pro","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2023],"evidence":0},
+    {"model":"S1 X","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2023],"evidence":0}
+  ]
+}

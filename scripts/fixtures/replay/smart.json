@@ -1,0 +1,23 @@
+[
+  {"query":"2003 SMART FORTWO BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Forfour Brabus","Roadster Brabus","Fortwo"]},
+  {"query":"2004 SMART FORTWO BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Forfour Brabus","Roadster Brabus","Fortwo"]},
+  {"query":"2005 SMART FORTWO BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Forfour Brabus","Roadster Brabus","Fortwo"]},
+  {"query":"2006 SMART FORTWO BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Forfour Brabus","Roadster Brabus","Fortwo"]},
+  {"query":"2007 SMART FORTWO BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Forfour Brabus","Roadster Brabus","Fortwo"]},
+  {"query":"2008 SMART FORTWO BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Forfour Brabus","Roadster Brabus","Fortwo"]},
+  {"query":"2009 SMART FORTWO BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Forfour Brabus","Roadster Brabus","Fortwo"]},
+  {"query":"2011 SMART FORTWO BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Forfour Brabus","Roadster Brabus","Fortwo"]},
+  {"query":"2012 SMART FORTWO BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Forfour Brabus","Roadster Brabus","Fortwo"]},
+  {"query":"2013 SMART FORTWO BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Forfour Brabus","Roadster Brabus","Fortwo"]},
+  {"query":"2014 SMART FORTWO BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Forfour Brabus","Roadster Brabus","Fortwo"]},
+  {"query":"2015 SMART FORTWO BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Forfour Brabus","Roadster Brabus","Fortwo"]},
+  {"query":"2016 SMART FORTWO BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Forfour Brabus","Roadster Brabus","Fortwo"]},
+  {"query":"2018 SMART FORTWO BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Forfour Brabus","Roadster Brabus","Fortwo"]},
+  {"query":"2003 SMART FORTWO COUPE BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Fortwo Cabrio Brabus","Fortwo Coupe","Forfour Brabus"]},
+  {"query":"2004 SMART FORTWO COUPE BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Fortwo Cabrio Brabus","Fortwo Coupe","Forfour Brabus"]},
+  {"query":"2006 SMART FORTWO COUPE BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Fortwo Cabrio Brabus","Fortwo Coupe","Forfour Brabus"]},
+  {"query":"2007 SMART FORTWO COUPE BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Fortwo Cabrio Brabus","Fortwo Coupe","Forfour Brabus"]},
+  {"query":"2003 SMART FORTWO CABRIO BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Fortwo Coupe Brabus","Fortwo Cabrio","Forfour Brabus"]},
+  {"query":"2004 SMART FORTWO CABRIO BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Fortwo Coupe Brabus","Fortwo Cabrio","Forfour Brabus"]},
+  {"query":"2006 SMART FORTWO CABRIO BRABUS","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Fortwo Coupe Brabus","Fortwo Cabrio","Forfour Brabus"]}
+]

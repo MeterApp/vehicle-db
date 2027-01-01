@@ -1,0 +1,161 @@
+{
+  "make": "ROLLS-ROYCE",
+  "makeId": 445,
+  "identities": [
+    {
+      "id": "rolls-royce:spectre",
+      "kind": "line",
+      "makeId": 445,
+      "vehicleTypeId": 2,
+      "name": "Spectre",
+      "names": [
+        "SPECTRE",
+        "Spectre"
+      ],
+      "evidenceIds": [
+        "oem:rolls-royce-spectre-first"
+      ]
+    },
+    {
+      "id": "rolls-royce:spectre:first",
+      "kind": "generation",
+      "makeId": 445,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "rolls-royce:spectre",
+      "evidenceIds": [
+        "oem:rolls-royce-spectre-first"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "RR25"
+      ]
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "rolls-royce:spectre",
+      "year": 2023,
+      "makeId": 445,
+      "modelId": 1663048715,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:rolls-royce-spectre-first"
+      ]
+    },
+    {
+      "identityId": "rolls-royce:spectre:first",
+      "year": 2023,
+      "makeId": 445,
+      "modelId": 1663048715,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:rolls-royce-spectre-first"
+      ]
+    },
+    {
+      "identityId": "rolls-royce:spectre",
+      "year": 2024,
+      "makeId": 445,
+      "modelId": 32329,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:rolls-royce-spectre-first"
+      ]
+    },
+    {
+      "identityId": "rolls-royce:spectre:first",
+      "year": 2024,
+      "makeId": 445,
+      "modelId": 32329,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:rolls-royce-spectre-first"
+      ]
+    },
+    {
+      "identityId": "rolls-royce:spectre",
+      "year": 2025,
+      "makeId": 445,
+      "modelId": 32329,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:rolls-royce-spectre-first"
+      ]
+    },
+    {
+      "identityId": "rolls-royce:spectre:first",
+      "year": 2025,
+      "makeId": 445,
+      "modelId": 32329,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:rolls-royce-spectre-first"
+      ]
+    },
+    {
+      "identityId": "rolls-royce:spectre",
+      "year": 2026,
+      "makeId": 445,
+      "modelId": 32329,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:rolls-royce-spectre-first"
+      ]
+    },
+    {
+      "identityId": "rolls-royce:spectre:first",
+      "year": 2026,
+      "makeId": 445,
+      "modelId": 32329,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:rolls-royce-spectre-first"
+      ]
+    },
+    {
+      "identityId": "rolls-royce:spectre",
+      "year": 2027,
+      "makeId": 445,
+      "modelId": 32329,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:rolls-royce-spectre-first"
+      ]
+    },
+    {
+      "identityId": "rolls-royce:spectre:first",
+      "year": 2027,
+      "makeId": 445,
+      "modelId": 32329,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:rolls-royce-spectre-first"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:rolls-royce-spectre-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.rolls-roycemotorcars.com/rolls-royce-spectre-unveiled-the-marques-first-fully-electric-motor-car",
+      "retrievedAt": "2026-11-05",
+      "note": "Unveiled 18 October 2022; production from late summer 2023 and first client deliveries in autumn 2023 (European 2023 is this car), North American model year 2024. Spectre Series II (released 2 June 2026, https://newsroom.rolls-roycemotorcars.com/rolls-royce-presents-spectre-series-ii-the-relentless-pursuit-of-perfection-continues) keeps the body and the split-headlamp signature; it adds paint, wheel designs and Black Badge matte brightwork only, so it is not a facelift. Bodies: two-door electric fastback coupe. Launched 2023-10."
+    }
+  ]
+}

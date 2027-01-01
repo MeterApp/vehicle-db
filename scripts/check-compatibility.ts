@@ -1,6 +1,6 @@
 import fs from "fs";
-import { execFileSync } from "child_process";
 import type { CatalogSnapshot } from "./identity-types";
+import { loadCatalogAtRef } from "./catalog-ref";
 export const norm = (s: string) => s.trim().toUpperCase().replace(/\s+/g, " ");
 /** One published selection: year, make ID, normalized model name and vehicle type. */
 export const selectionKey = (d: CatalogSnapshot, r: number[]) => [r[0], r[1], norm(d.modelNames[r[3]]), r[4]].join(":");
@@ -48,7 +48,7 @@ export function compareCatalogs(before: CatalogSnapshot, after: CatalogSnapshot,
 if (require.main === module) {
   const ref = process.argv[2];
   if (!ref || ref.startsWith("-")) throw new Error("Usage: check-compatibility.ts <git-ref>");
-  const before = JSON.parse(execFileSync("git", ["show", `${ref}:data/compact.json`], { maxBuffer: 50 * 1024 * 1024 }).toString());
+  const before = loadCatalogAtRef(ref);
   const report = compareCatalogs(before, JSON.parse(fs.readFileSync("data/compact.json", "utf8")), readRetractions());
   console.log(JSON.stringify(report, null, 2)); if (!report.compatible) process.exitCode = 1;
 }

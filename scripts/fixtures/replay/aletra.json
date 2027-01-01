@@ -1,0 +1,4 @@
+[
+  {"query":"2026 Aletra L8","cohort":"synthetic","options":{"market":"ID"},"expectedStatus":"MATCHED"},
+  {"query":"2025 Aletra L8","cohort":"synthetic","options":{"market":"ID"},"expectedStatus":"MATCHED"}
+]

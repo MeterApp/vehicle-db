@@ -1,0 +1,85 @@
+{
+  "make": "KTM",
+  "makeId": 2794540878,
+  "identities": [
+    {
+      "id": "cohort:2794540878:250-duke:catalog-year:IN",
+      "kind": "line",
+      "makeId": 2794540878,
+      "vehicleTypeId": 1,
+      "name": "250 Duke",
+      "names": [
+        "250 Duke"
+      ],
+      "evidenceIds": [
+        "cohort:2794540878:250-duke:2026:IN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:2794540878:rc-200:catalog-year:IN",
+      "kind": "line",
+      "makeId": 2794540878,
+      "vehicleTypeId": 1,
+      "name": "RC 200",
+      "names": [
+        "RC 200"
+      ],
+      "evidenceIds": [
+        "cohort:2794540878:rc-200:2026:IN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "cohort:2794540878:250-duke:catalog-year:IN",
+      "year": 2026,
+      "makeId": 2794540878,
+      "modelId": 4901160449,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:2794540878:250-duke:2026:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:2794540878:rc-200:catalog-year:IN",
+      "year": 2026,
+      "makeId": 2794540878,
+      "modelId": 3525903706,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:2794540878:rc-200:2026:IN"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cohort:2794540878:250-duke:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.ktmindia.com/ktm-bikes/naked-bike/ktm-250-duke",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India bookable 250 Duke product and price page observed 2026-10-13. Calendar catalog observation only; redirected 2025 URL does not prove MY2025."
+    },
+    {
+      "id": "cohort:2794540878:rc-200:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.ktmindia.com/ktm-bikes/supersport/ktm-rc-200",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India bookable RC 200 product and price page observed 2026-10-13. Calendar catalog observation only; not generic KTM 200 or RC390."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+[
+  {"query":"2018 DS DS3 Crossback","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["DS3","3"]},
+  {"query":"2014 DS DS 5LS","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["DS5","5"]},
+  {"query":"2015 DS DS 5LS","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["DS5","5"]},
+  {"query":"2016 DS DS 5LS","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["DS5","5"]},
+  {"query":"2016 DS DS5","cohort":"synthetic","forbiddenModelNames":["DS 5LS"]}
+]

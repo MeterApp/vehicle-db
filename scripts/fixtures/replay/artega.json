@@ -1,0 +1,5 @@
+[
+  {"query":"2010 Artega GT","cohort":"synthetic","options":{"market":"DE","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":[]},
+  {"query":"2011 Artega GT","cohort":"synthetic","options":{"market":"DE","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":[]},
+  {"query":"2012 Artega GT","cohort":"synthetic","options":{"market":"DE","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":[]}
+]

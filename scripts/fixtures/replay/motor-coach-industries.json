@@ -1,0 +1,7 @@
+[
+  {"query":"1987 Motor Coach Industries 102C3","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["D4500","J4500"]},
+  {"query":"1989 Motor Coach Industries 102C3","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["D4500","J4500"]},
+  {"query":"1993 Motor Coach Industries 102C3","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["D4500","J4500"]},
+  {"query":"2015 Motor Coach Industries D4500","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["J4500"]},
+  {"query":"2025 Motor Coach Industries J4500","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["D4500"]}
+]

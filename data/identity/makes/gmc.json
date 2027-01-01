@@ -1,0 +1,355 @@
+{
+  "make": "GMC",
+  "makeId": 472,
+  "identities": [
+    {
+      "id": "gmc:canyon",
+      "kind": "line",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon",
+      "names": [],
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2021"
+      ]
+    },
+    {
+      "id": "gmc:canyon:second",
+      "kind": "generation",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Second generation Canyon",
+      "names": [],
+      "parentId": "gmc:canyon",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2021"
+      ]
+    },
+    {
+      "id": "gmc:canyon:second:crew-cab",
+      "kind": "derivative",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon Crew Cab",
+      "names": [],
+      "parentId": "gmc:canyon:second",
+      "bodyStyle": "pickup",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2021"
+      ]
+    },
+    {
+      "id": "gmc:canyon:third",
+      "kind": "generation",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Third generation Canyon",
+      "names": [],
+      "parentId": "gmc:canyon",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2023"
+      ]
+    },
+    {
+      "id": "gmc:canyon:third:crew-cab",
+      "kind": "derivative",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon Crew Cab",
+      "names": [],
+      "parentId": "gmc:canyon:third",
+      "bodyStyle": "pickup",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2023"
+      ]
+    },
+    {
+      "id": "gmc:canyon:second:crew-cab:at4:us:2021",
+      "kind": "specification",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon AT4",
+      "names": [],
+      "parentId": "gmc:canyon:second:crew-cab",
+      "years": [
+        2021,
+        2022
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "pickup",
+      "specification": {
+        "trim": "AT4",
+        "rawText": "Canyon AT4 (Crew Cab, 4WD)"
+      },
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2021",
+        "oem:gmc-us-canyon-at4-2022"
+      ]
+    },
+    {
+      "id": "gmc:canyon:second:crew-cab:at4:us:2021:exterior",
+      "kind": "visual",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon AT4",
+      "names": [],
+      "parentId": "gmc:canyon:second:crew-cab:at4:us:2021",
+      "years": [
+        2021,
+        2022
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "pickup",
+      "appearanceRevision": "AT4 exterior on the 2021 Canyon: black chrome grille and surround, red front recovery hooks, 17-inch dark argent wheels, AT4 badges",
+      "exteriorDifferences": [
+        "grille",
+        "wheels",
+        "badges"
+      ],
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2021",
+        "oem:gmc-us-canyon-at4-2022"
+      ]
+    },
+    {
+      "id": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "kind": "specification",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon AT4",
+      "names": [],
+      "parentId": "gmc:canyon:third:crew-cab",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "pickup",
+      "specification": {
+        "trim": "AT4",
+        "rawText": "Canyon AT4 (Crew Cab, 4WD)"
+      },
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2023",
+        "oem:gmc-us-canyon-at4-2024",
+        "review:cars-com-canyon-at4-2025",
+        "review:cars-com-canyon-at4-2026"
+      ]
+    },
+    {
+      "id": "gmc:canyon:third:crew-cab:at4:us:2023:exterior",
+      "kind": "visual",
+      "makeId": 472,
+      "vehicleTypeId": 3,
+      "name": "Canyon AT4",
+      "names": [],
+      "parentId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "pickup",
+      "appearanceRevision": "AT4 exterior on the 2023 Canyon: its own grille, red front recovery hooks, 18-inch dark gray machined wheels, AT4 badges",
+      "exteriorDifferences": [
+        "grille",
+        "wheels",
+        "badges"
+      ],
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2023",
+        "oem:gmc-us-canyon-at4-2024",
+        "review:cars-com-canyon-at4-2025",
+        "review:cars-com-canyon-at4-2026"
+      ]
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "gmc:canyon:second:crew-cab:at4:us:2021",
+      "year": 2021,
+      "makeId": 472,
+      "modelId": 4093,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2021"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:second:crew-cab:at4:us:2021",
+      "year": 2022,
+      "makeId": 472,
+      "modelId": 4093,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2022"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:second:crew-cab:at4:us:2021",
+      "year": 2022,
+      "makeId": 472,
+      "modelId": 4366060107,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2022"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2023,
+      "makeId": 472,
+      "modelId": 4093,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2023"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2023,
+      "makeId": 472,
+      "modelId": 4366060107,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2023"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2024,
+      "makeId": 472,
+      "modelId": 4093,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2024"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2024,
+      "makeId": 472,
+      "modelId": 4366060107,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:gmc-us-canyon-at4-2024"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2025,
+      "makeId": 472,
+      "modelId": 4093,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "review:cars-com-canyon-at4-2025",
+        "oem:gmc-us-canyon-at4-2024"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2025,
+      "makeId": 472,
+      "modelId": 4366060107,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "review:cars-com-canyon-at4-2025",
+        "oem:gmc-us-canyon-at4-2024"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2026,
+      "makeId": 472,
+      "modelId": 4093,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "review:cars-com-canyon-at4-2026",
+        "oem:gmc-us-canyon-at4-2024"
+      ]
+    },
+    {
+      "identityId": "gmc:canyon:third:crew-cab:at4:us:2023",
+      "year": 2026,
+      "makeId": 472,
+      "modelId": 4366060107,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "review:cars-com-canyon-at4-2026",
+        "oem:gmc-us-canyon-at4-2024"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:gmc-us-canyon-at4-2021",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.auto-brochures.com/makes/GMC/Canyon/GMC_US%20Canyon_2021.pdf",
+      "retrievedAt": "2026-12-30",
+      "note": "GMC's US brochure for the 2021 Canyon: the first Canyon AT4 has the AT4 black chrome grille, red front recovery hooks and its own 17-inch dark argent wheels; the other grades have black hooks and other wheels."
+    },
+    {
+      "id": "oem:gmc-us-canyon-at4-2022",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.auto-brochures.com/makes/GMC/Canyon/GMC_US%20Canyon_2022.pdf",
+      "retrievedAt": "2026-12-30",
+      "note": "GMC's US brochure for the 2022 Canyon: the AT4 has the AT4 black chrome grille, red front recovery hooks and black AT4 badges."
+    },
+    {
+      "id": "oem:gmc-us-canyon-at4-2023",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.auto-brochures.com/makes/GMC/Canyon/GMC_US%20Canyon_2023.pdf",
+      "retrievedAt": "2026-12-30",
+      "note": "GMC's US brochure for the 2023 Canyon, the redesigned truck: the AT4 has a unique grille and badging and red recovery hooks. The AT4X is a model of its own and not this grade."
+    },
+    {
+      "id": "oem:gmc-us-canyon-at4-2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.auto-brochures.com/makes/GMC/Canyon/GMC_US%20Canyon_2024-specs.pdf",
+      "retrievedAt": "2026-12-30",
+      "note": "GMC's US features and specifications guide for the 2024 Canyon: red recovery hooks and 18-inch dark gray machined wheels on the AT4, black hooks and painted wheels on the Elevation."
+    },
+    {
+      "id": "review:cars-com-canyon-at4-2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.cars.com/research/gmc-canyon-2025/trims",
+      "retrievedAt": "2026-12-30",
+      "note": "Cars.com lists the 4WD AT4 among the 2025 GMC Canyon trims. It dates the grade; it does not describe its exterior."
+    },
+    {
+      "id": "review:cars-com-canyon-at4-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.cars.com/research/gmc-canyon-2026/trims",
+      "retrievedAt": "2026-12-30",
+      "note": "Cars.com lists the 4WD AT4 among the 2026 GMC Canyon trims. It dates the grade; it does not describe its exterior."
+    }
+  ]
+}

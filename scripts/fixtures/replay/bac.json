@@ -1,0 +1,8 @@
+[
+  {"query":"2011 BAC Mono","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Mono R"]},
+  {"query":"2019 BAC Mono","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Mono R"]},
+  {"query":"2023 BAC Mono","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Mono R"]},
+  {"query":"2027 BAC Mono","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Mono R"]},
+  {"query":"2020 BAC Mono R","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Mono"]},
+  {"query":"2022 BAC Mono R","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Mono"]}
+]

@@ -1,0 +1,17 @@
+{
+  "make": "LYNK&CO",
+  "makeId": 3885285967,
+  "evidence": [
+    {"url":"https://lynkco.com.vn/tu-hao-tien-buoc-uu-dai-but-pha-cung-lynk-co-thang-9-2025","note":"Official Vietnam sales offer explicitly applies September 1-30, 2025 and names this model. Catalog marketed year only; 03+ is distinct from 03."},
+    {"url":"https://lynkco.com.vn/en/lynk-co-chinh-thuc-gioi-thieu-lynk-co-02-va-lynk-co-03-hai-mau-xe-hoan-toan-moi-cua-thuong-hieu-tai-thi-truong-viet-nam","note":"Official Vietnam launch and market offer dated August 12, 2026 names the 03 separately from 03+. This is marketed catalog year, not MY2026."},
+    {"url":"https://zgh.com/media-center/news/2024-04-26/?lang=en","note":"Geely Holding April26,2024 dated release explicitly identifies Lynk&Co07EM-P PHEV sedan unveiled in China March2024. Calendar announced catalog year only; no Vietnam-market proof or equivalence to07GT."}
+  ],
+  "entries": [
+    {"model":"03","vehicleTypeId":2,"market":"VN","yearBasis":"catalog-year","years":[2026],"evidence":1},
+    {"model":"03+","vehicleTypeId":2,"market":"VN","yearBasis":"catalog-year","years":[2025],"evidence":0},
+    {"model":"05","vehicleTypeId":7,"market":"VN","yearBasis":"catalog-year","years":[2025],"evidence":0},
+    {"model":"06","vehicleTypeId":7,"market":"VN","yearBasis":"catalog-year","years":[2025],"evidence":0},
+    {"model":"07 EM-P","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2024],"evidence":2},
+    {"model":"09","vehicleTypeId":7,"market":"VN","yearBasis":"catalog-year","years":[2025],"evidence":0}
+  ]
+}

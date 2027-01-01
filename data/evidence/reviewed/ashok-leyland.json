@@ -1,0 +1,16 @@
+{
+  "make": "ASHOK LEYLAND",
+  "makeId": 3451353903,
+  "evidence": [
+    {"url":"https://www.ashokleyland.com/in/lightvehicles","note":"Official India priced LCV catalog observed2026-10-13 names distinct Dost XL and Partner4/6 tyre configurations. Calendar catalog observation only; generic Dost/Partner does not select any one configuration."},
+    {"url":"https://www.ashokleyland.com/backend/wp-content/uploads/2025/07/Annual-Report-FY-2024-25.pdf","note":"Ashok Leyland FY2024-25 annual report printed p49 identifies India domestic truck launches and commenced electric deliveries. Catalog portfolio at report year end2025 only; not factory MY. Ecomet/BOSS/AVTR family requests cannot choose fuel,tonnage,axles or body."}
+  ],
+  "entries": [
+    {"model":"AVTR 55T Electric","vehicleTypeId":3,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":1},
+    {"model":"BOSS Electric","vehicleTypeId":3,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":1},
+    {"model":"Dost XL","vehicleTypeId":3,"market":"IN","yearBasis":"catalog-year","years":[2026],"evidence":0},
+    {"model":"Partner 4 Tyre","vehicleTypeId":3,"market":"IN","yearBasis":"catalog-year","years":[2026],"evidence":0},
+    {"model":"Partner 6 Tyre","vehicleTypeId":3,"market":"IN","yearBasis":"catalog-year","years":[2026],"evidence":0},
+    {"model":"ecomet Star 11T CNG","vehicleTypeId":3,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":1}
+  ]
+}

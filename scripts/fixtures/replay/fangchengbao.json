@@ -1,0 +1,6 @@
+[
+  {"query":"2025 Fangchengbao BAO 5","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["TAI 3"]},
+  {"query":"2025 Fangchengbao TAI 3","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["BAO 5"]},
+  {"query":"2026 Fangchengbao Formula S","cohort":"synthetic","options":{"market":"CN","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Formula S GT","Bao 5","Tai 3"]},
+  {"query":"2026 Fangchengbao Formula S GT","cohort":"synthetic","options":{"market":"CN","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Formula S","Bao 5","Tai 3"]}
+]

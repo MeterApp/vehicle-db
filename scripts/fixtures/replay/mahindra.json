@@ -1,0 +1,19 @@
+[
+  {"query":"2011 MAHINDRA Verito","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Verito Vibe"]},
+  {"query":"2012 MAHINDRA Verito","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Verito Vibe"]},
+  {"query":"2013 MAHINDRA Verito","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Verito Vibe"]},
+  {"query":"2014 MAHINDRA Verito","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Verito Vibe"]},
+  {"query":"2015 MAHINDRA Verito","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Verito Vibe"]},
+  {"query":"2016 MAHINDRA Verito","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Verito Vibe"]},
+  {"query":"2017 MAHINDRA Verito","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Verito Vibe"]},
+  {"query":"2018 MAHINDRA Verito","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Verito Vibe"]},
+  {"query":"2013 MAHINDRA Verito Vibe","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Verito"]},
+  {"query":"2014 MAHINDRA Verito Vibe","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Verito"]},
+  {"query":"2015 MAHINDRA Verito Vibe","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Verito"]},
+  {"query":"2016 MAHINDRA Verito Vibe","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Verito"]},
+  {"query":"2025 MAHINDRA BE 6","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["XEV 9e","XUV400"]},
+  {"query":"2026 MAHINDRA BE 6","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["XEV 9e","XEV 9S"]},
+  {"query":"2025 MAHINDRA XEV 9e","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["BE 6","XUV700"]},
+  {"query":"2026 MAHINDRA XEV 9e","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["BE 6","XEV 9S"]},
+  {"query":"2026 MAHINDRA XEV 9S","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["XEV 9e","BE 6"]}
+]

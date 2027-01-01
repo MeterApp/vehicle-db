@@ -1,0 +1,14 @@
+{
+  "make": "ARTEGA",
+  "makeId": 3449916264,
+  "evidence": [
+    {"url":"https://web.archive.org/web/20100914023820/http://www.artega.de/d/deutsch/startseite/artega-gt/highlights-2/","note":"Artega Automobil's German site presents the Artega GT as its current car, archived 2010-09-14. Calendar catalog year 2010, Germany; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."},
+    {"url":"https://web.archive.org/web/20110317093719/http://www.artega.de/d/deutsch/startseite/artega-gt/technische-daten","note":"Artega Automobil's German site carries the Artega GT's technical data and prices as its current car, archived 2011-03-17. Calendar catalog year 2011, Germany; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."},
+    {"url":"https://web.archive.org/web/20120606105055/http://www.artega.de/artega-gt/preiseausstattung.html","note":"Artega Automobil's German site offers the 2012 brochure and the 2012 price list of the Artega GT, archived 2012-06-06. Calendar catalog year 2012, Germany; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."}
+  ],
+  "entries": [
+    {"model":"GT","vehicleTypeId":2,"market":"DE","yearBasis":"catalog-year","years":[2010],"evidence":0},
+    {"model":"GT","vehicleTypeId":2,"market":"DE","yearBasis":"catalog-year","years":[2011],"evidence":1},
+    {"model":"GT","vehicleTypeId":2,"market":"DE","yearBasis":"catalog-year","years":[2012],"evidence":2}
+  ]
+}

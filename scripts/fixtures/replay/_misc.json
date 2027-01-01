@@ -1,0 +1,3 @@
+[
+  {"query":"1987 Excalibur Autos Phaeton","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Roadster","Sedan","Limousine"]}
+]

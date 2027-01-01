@@ -1,0 +1,6 @@
+[
+  {"query":"2023 TOGG T10X","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["T10F"]},
+  {"query":"2024 TOGG T10X","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["T10F"]},
+  {"query":"2025 TOGG T10F","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["T10X"]},
+  {"query":"2026 TOGG T10F","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["T10X"]}
+]

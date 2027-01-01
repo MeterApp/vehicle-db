@@ -1,0 +1,452 @@
+{
+  "make": "VOLVO",
+  "makeId": 485,
+  "identities": [
+    {
+      "id": "volvo:ec40",
+      "kind": "line",
+      "makeId": 485,
+      "vehicleTypeId": 2,
+      "name": "EC40",
+      "names": [
+        "EC40"
+      ],
+      "evidenceIds": [
+        "oem:volvo-ec40-first"
+      ]
+    },
+    {
+      "id": "volvo:ec40:first",
+      "kind": "generation",
+      "makeId": 485,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "volvo:ec40",
+      "evidenceIds": [
+        "oem:volvo-ec40-first"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "539"
+      ]
+    },
+    {
+      "id": "volvo:ex30",
+      "kind": "line",
+      "makeId": 485,
+      "vehicleTypeId": 2,
+      "name": "EX30",
+      "names": [
+        "EX30"
+      ],
+      "evidenceIds": [
+        "oem:volvo-ex30-first"
+      ]
+    },
+    {
+      "id": "volvo:ex30:first",
+      "kind": "generation",
+      "makeId": 485,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "volvo:ex30",
+      "evidenceIds": [
+        "oem:volvo-ex30-first"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "volvo:ex40",
+      "kind": "line",
+      "makeId": 485,
+      "vehicleTypeId": 2,
+      "name": "EX40",
+      "names": [
+        "EX40"
+      ],
+      "evidenceIds": [
+        "oem:volvo-ex40-first"
+      ]
+    },
+    {
+      "id": "volvo:ex40:first",
+      "kind": "generation",
+      "makeId": 485,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "volvo:ex40",
+      "evidenceIds": [
+        "oem:volvo-ex40-first"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "536"
+      ]
+    },
+    {
+      "id": "volvo:ex90",
+      "kind": "line",
+      "makeId": 485,
+      "vehicleTypeId": 2,
+      "name": "EX90",
+      "names": [
+        "EX90"
+      ],
+      "evidenceIds": [
+        "oem:volvo-ex90-first"
+      ]
+    },
+    {
+      "id": "volvo:ex90:first",
+      "kind": "generation",
+      "makeId": 485,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "volvo:ex90",
+      "evidenceIds": [
+        "oem:volvo-ex90-first"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "volvo:ec40",
+      "year": 2024,
+      "makeId": 485,
+      "modelId": 3058740505,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ec40-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ec40:first",
+      "year": 2024,
+      "makeId": 485,
+      "modelId": 3058740505,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ec40-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ec40",
+      "year": 2025,
+      "makeId": 485,
+      "modelId": 3058740505,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ec40-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ec40:first",
+      "year": 2025,
+      "makeId": 485,
+      "modelId": 3058740505,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ec40-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ec40",
+      "year": 2026,
+      "makeId": 485,
+      "modelId": 2687425272,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ec40-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ec40:first",
+      "year": 2026,
+      "makeId": 485,
+      "modelId": 2687425272,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ec40-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ex30",
+      "year": 2023,
+      "makeId": 485,
+      "modelId": 2361866783,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ex30-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ex30:first",
+      "year": 2023,
+      "makeId": 485,
+      "modelId": 2361866783,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ex30-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ex30",
+      "year": 2024,
+      "makeId": 485,
+      "modelId": 2361866783,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ex30-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ex30:first",
+      "year": 2024,
+      "makeId": 485,
+      "modelId": 2361866783,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ex30-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ex30",
+      "year": 2025,
+      "makeId": 485,
+      "modelId": 2361866783,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ex30-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ex30:first",
+      "year": 2025,
+      "makeId": 485,
+      "modelId": 2361866783,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ex30-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ex30",
+      "year": 2026,
+      "makeId": 485,
+      "modelId": 3880671134,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ex30-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ex30:first",
+      "year": 2026,
+      "makeId": 485,
+      "modelId": 3880671134,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ex30-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ex40",
+      "year": 2024,
+      "makeId": 485,
+      "modelId": 2192957760,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ex40-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ex40:first",
+      "year": 2024,
+      "makeId": 485,
+      "modelId": 2192957760,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ex40-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ex40",
+      "year": 2025,
+      "makeId": 485,
+      "modelId": 2192957760,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ex40-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ex40:first",
+      "year": 2025,
+      "makeId": 485,
+      "modelId": 2192957760,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ex40-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ex40",
+      "year": 2026,
+      "makeId": 485,
+      "modelId": 3913387729,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ex40-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ex40:first",
+      "year": 2026,
+      "makeId": 485,
+      "modelId": 3913387729,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ex40-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ex90",
+      "year": 2024,
+      "makeId": 485,
+      "modelId": 3363542702,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ex90-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ex90:first",
+      "year": 2024,
+      "makeId": 485,
+      "modelId": 3363542702,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ex90-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ex90",
+      "year": 2025,
+      "makeId": 485,
+      "modelId": 3363542702,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ex90-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ex90:first",
+      "year": 2025,
+      "makeId": 485,
+      "modelId": 3363542702,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ex90-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ex90",
+      "year": 2026,
+      "makeId": 485,
+      "modelId": 1798672260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ex90-first"
+      ]
+    },
+    {
+      "identityId": "volvo:ex90:first",
+      "year": 2026,
+      "makeId": 485,
+      "modelId": 1798672260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volvo-ex90-first"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:volvo-ec40-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://news.cision.com/volvo-car-uk/r/volvo-cars-introduces-upgrades-to-fully-electric-and-hybrid-cars--and-streamlines-model-names-to-aid-customer-transparency,c4194182",
+      "retrievedAt": "2026-11-05",
+      "note": "The C40 Recharge renamed EC40 on 20 February 2024 with no exterior change; the C40 Recharge itself went on sale in late 2021. The catalog starts at 2024. Bodies: five-door electric crossover coupe. Launched 2021-10."
+    },
+    {
+      "id": "oem:volvo-ex30-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://news.cision.com/volvo-car-usa/r/volvo-car-usa-announces-pricing-for-2025-volvo-ex30,c4194323",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed 7 June 2023 in Milan; first customer deliveries in Belgium, the Netherlands, Spain and Portugal in December 2023, US 2025 model year (Volvo Car USA, 3 October 2023). The Cross Country version is a body variant, not a facelift. Bodies: five-door electric small SUV. Launched 2023-12."
+    },
+    {
+      "id": "oem:volvo-ex40-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://news.cision.com/volvo-car-uk/r/volvo-cars-introduces-upgrades-to-fully-electric-and-hybrid-cars--and-streamlines-model-names-to-aid-customer-transparency,c4194182",
+      "retrievedAt": "2026-11-05",
+      "note": "The XC40 Recharge renamed EX40 on 20 February 2024 with no exterior change; its front is the March 2022 refresh (frameless grille plate, new bumper, pixel LED headlights: https://news.cision.com/volvo-car-uk/r/volvo-cars-introduces-refreshed-models-and-a-new-single-motor-c40-recharge-variant,c4194603). The catalog starts at 2024. Bodies: five-door electric compact SUV. Launched 2020-10."
+    },
+    {
+      "id": "oem:volvo-ex90-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://news.cision.com/volvo-car-usa/r/the-all-new--all-electric-volvo-ex90-suv-on-the-road---first-customers-will-get-their-cars-this-month,c4194184",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed November 2022; production at Charleston from June 2024 and first customer deliveries in the US and Europe in September 2024, as the US 2025 model year (Volvo, 4 September 2024). Bodies: five-door electric seven-seat SUV. Launched 2024-09."
+    }
+  ]
+}

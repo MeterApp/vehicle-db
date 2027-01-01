@@ -1,0 +1,12 @@
+{
+  "make": "JINPENG",
+  "makeId": 4202242475,
+  "evidence": [
+    {"url":"https://web.archive.org/web/20250715203414/https://www.electric-tricycle.com/Cargo-And-Passenger-Electric-Tricycle-TY150UK-pd562440658.html","note":"Jiangsu Jinpeng Group Co., Ltd. official export catalog (electric-tricycle.com, footer: Jiangsu Jinpeng Group Co., Ltd, ICP 苏ICP备2023029413号-2) lists \"Cargo And Passenger Electric Tricycle TY150UK\", Model: TY150UK, Brand: JINPENG, under Electric Cargo Tricycle (Internet Archive capture 2025-07-15; earlier 2025 captures of language versions 2025-02-18 and of the jinpeng-global.com TY150UK page 2025-03-20). Cargo three-wheeler typed as Truck, as for Bajaj Maxima Cargo and TVS King Kargo. Calendar year of the dated capture only, not model year; no capture before 2025 exists, so no earlier year is claimed. Retrieved 2026-11-22."},
+    {"url":"https://web.archive.org/web/20260306093204/https://www.electric-tricycle.com/Cargo-And-Passenger-Electric-Tricycle-TY150UK-pd562440658.html","note":"Jiangsu Jinpeng Group Co., Ltd. official export catalog (electric-tricycle.com) lists \"Cargo And Passenger Electric Tricycle TY150UK\", Model: TY150UK, Brand: JINPENG (Internet Archive capture 2026-03-06). Jinpeng's jinpeng-global.com (footer: Jiangsu Jinpeng Group Co., Ltd., ICP 苏ICP备2023029413号-1) lists \"Electric Cargo Tricycle TY150UK\" live on 2026-11-22. Calendar year of the dated capture only, not model year. Retrieved 2026-11-22."}
+  ],
+  "entries": [
+    {"model":"TY150UK","vehicleTypeId":3,"market":"CN","yearBasis":"catalog-year","years":[2025],"evidence":0},
+    {"model":"TY150UK","vehicleTypeId":3,"market":"CN","yearBasis":"catalog-year","years":[2026],"evidence":1}
+  ]
+}

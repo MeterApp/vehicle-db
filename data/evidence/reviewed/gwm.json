@@ -1,0 +1,28 @@
+{
+  "make": "GWM",
+  "makeId": 2190310505,
+  "evidence": [
+    {"url":"https://web.archive.org/web/20240801032106/https://www.gwmanz.com/au/models/ute/cannon-alpha/","note":"GWM Australia's Cannon Alpha model page (Internet Archive capture 2024-08-01) offers the Cannon Alpha dual-cab ute in Australia, 'All-New Cannon Alpha Available Now'. Calendar year of the dated capture only, not a factory model year. Its own body; not the smaller GWM Cannon ute. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://web.archive.org/web/20250521081848/https://www.gwmanz.com/au/models/ute/cannon-alpha/","note":"GWM Australia's Cannon Alpha model page (Internet Archive capture 2025-05-21) offers the Cannon Alpha dual-cab ute in Australia, with its Lux, Ultra, Ultra HEV and PHEV range. Calendar year of the dated capture only, not a factory model year. Its own body; not the smaller GWM Cannon ute. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://web.archive.org/web/20260520094506/https://www.gwmanz.com/au/models/ute/cannon-alpha/","note":"GWM Australia's Cannon Alpha model page (Internet Archive capture 2026-05-20) offers the Cannon Alpha dual-cab ute in Australia, with its Ultra and PHEV range. Calendar year of the dated capture only, not a factory model year. Its own body; not the smaller GWM Cannon ute. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://www.ancap.com.au/safety-ratings/great-wall-motors/tank-300/9cd3ff","note":"ANCAP's safety rating page states that the GWM Tank 300 was introduced in Australia in December 2022. Calendar year of introduction, Australia, not a factory model year. Not the larger Tank 500. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://www.gwm-global.com/news/3402847.html","note":"GWM's news release of 10 July 2023 names the TANK 300 among the models launched in overseas markets including Australia from January to June 2023; its release of 19 July 2023 (https://www.gwm-global.com/news/3402868.html) repeats the launches. Calendar year, Australia, not a factory model year. Not the larger Tank 500. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://www.ancap.com.au/safety-ratings/great-wall-motors/tank-500/62fb09","note":"ANCAP's safety rating page states that the GWM Tank 500 was introduced in Australia in April 2024. Calendar year of introduction, Australia, not a factory model year. Not the smaller Tank 300. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://web.archive.org/web/20250118071316/https://www.gwmanz.com/au/models/suv/tank-500/","note":"GWM Australia's Tank 500 model page (Internet Archive capture 2025-01-18) offers the Tank 500 seven-seat SUV in Australia with prices. Calendar year of the dated capture only, not a factory model year. Not the smaller Tank 300. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://web.archive.org/web/20260123010939/https://www.gwmanz.com/au/models/suv/tank-500/","note":"GWM Australia's Tank 500 model page (Internet Archive capture 2026-01-23) offers the Tank 500 seven-seat SUV in Australia with prices. Calendar year of the dated capture only, not a factory model year. Not the smaller Tank 300. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://www.prnewswire.com/ae/news-releases/a-hit-in-china-gwm-s-tank-about-to-debut-the-global-market-807091180.html","note":"GWM's release of 22 June 2021 reports the TANK 300 on sale in China, with orders and deliveries. Not the larger TANK 500. Calendar catalog year 2021, China; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."},
+    {"url":"https://gwm-global.com/news/3402036.html","note":"GWM's release of 16 February 2022 reports 10,363 TANK 300 delivered in January 2022. Not the larger TANK 500. Calendar catalog year 2022, China; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-28."}
+  ],
+  "entries": [
+    {"model":"Cannon Alpha","vehicleTypeId":3,"market":"AU","yearBasis":"catalog-year","years":[2024],"evidence":0},
+    {"model":"Cannon Alpha","vehicleTypeId":3,"market":"AU","yearBasis":"catalog-year","years":[2025],"evidence":1},
+    {"model":"Cannon Alpha","vehicleTypeId":3,"market":"AU","yearBasis":"catalog-year","years":[2026],"evidence":2},
+    {"model":"TANK 300","vehicleTypeId":7,"market":"AU","yearBasis":"catalog-year","years":[2022],"evidence":3},
+    {"model":"TANK 300","vehicleTypeId":7,"market":"AU","yearBasis":"catalog-year","years":[2023],"evidence":4},
+    {"model":"TANK 300","vehicleTypeId":7,"market":"CN","yearBasis":"catalog-year","years":[2021],"evidence":8},
+    {"model":"TANK 300","vehicleTypeId":7,"market":"CN","yearBasis":"catalog-year","years":[2022],"evidence":9},
+    {"model":"TANK 500","vehicleTypeId":7,"market":"AU","yearBasis":"catalog-year","years":[2024],"evidence":5},
+    {"model":"TANK 500","vehicleTypeId":7,"market":"AU","yearBasis":"catalog-year","years":[2025],"evidence":6},
+    {"model":"TANK 500","vehicleTypeId":7,"market":"AU","yearBasis":"catalog-year","years":[2026],"evidence":7}
+  ]
+}

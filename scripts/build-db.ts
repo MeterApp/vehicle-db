@@ -1,6 +1,6 @@
 /**
- * Composes all normalized source snapshots into the compiled runtime binary catalog
- * (`data/runtime/catalog.bin`) and compatibility snapshot (`data/compact.json`).
+ * Composes all normalized source snapshots and sharded reviewed evidence into the compiled
+ * runtime binary catalog (`data/runtime/catalog.bin`) and gitignored snapshot (`data/compact.json`).
  *
  * Usage: npx tsx scripts/build-db.ts
  */
@@ -10,6 +10,7 @@ import { MAKE_NAME_ALIASES } from "./make-names";
 import { compareStrings, normalizeName, type SourceCatalog } from "./catalog-types";
 import { compilePopularity, loadRegisterVolumes } from "./register-volume";
 import { SOURCE_MARKETS } from "./source-markets";
+import { compileReviewedCatalogs, loadReviewedEvidence } from "./reviewed-store";
 import { toReviewedSteps } from "../src/reviewed-markets";
 import {
   encodeCatalogBinary,
@@ -18,19 +19,7 @@ import {
   type CompiledSource,
 } from "../src/catalog-binary";
 
-const SOURCES_DIRECTORY = path.join(__dirname, "..", "data", "sources");
-const COMPACT_JSON_PATH = path.join(__dirname, "..", "data", "compact.json");
-const RUNTIME_BIN_PATH = path.join(__dirname, "..", "data", "runtime", "catalog.bin");
-// New source coverage must not replace IDs already published for an identical
-// year/make/model/type. These pins retain prior-release selections where expanded
-// source coverage would otherwise outrank an earlier source's model ID.
-const MODEL_ID_COMPATIBILITY_PATH = path.join(__dirname, "..", "data", "model-id-compatibility.json");
-// Reviewed manufacturer rows are evidenced for one market each. The market stays in the evidence
-// sidecars; the bundle carries only a compact mask so the resolver can answer a market request.
-const REVIEWED_EVIDENCE_PATHS = [
-  path.join(__dirname, "..", "data", "evidence", "manufacturer-reviewed.json"),
-  path.join(__dirname, "..", "data", "evidence", "manufacturer-catalogs", "legacy-regional.json"),
-];
+const DEFAULT_ROOT = path.join(__dirname, "..");
 const REVIEWED_SOURCE_IDS = new Set(["manufacturer-reviewed", "manufacturer-reviewed-catalog"]);
 const SOURCE_PRIORITY = [
   "nhtsa-vpic",
@@ -58,29 +47,28 @@ const SOURCE_PRIORITY = [
   "india-two-wheelers-sales-catalog",
   "au-gvg",
 ];
-// Preserve previously shipped make IDs as source coverage expands, so stored
-// selections remain valid even when an earlier-priority source gains a make.
-const LEGACY_MAKE_IDS = new Map<string, number>(
-  Object.entries(
-    JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data", "make-id-compatibility.json"), "utf8")) as Record<
-      string,
-      number
-    >,
-  ),
-);
 
-function loadSources(): SourceCatalog[] {
-  const sources = fs
-    .readdirSync(SOURCES_DIRECTORY)
+function loadSourcesFromRoot(rootDir: string): SourceCatalog[] {
+  const sourcesDir = path.join(rootDir, "data", "sources");
+  const shardedReviewedDir = path.join(rootDir, "data", "evidence", "reviewed");
+  const useShardedReviewed = fs.existsSync(path.join(shardedReviewedDir, "_metadata.json"));
+
+  const sources: SourceCatalog[] = fs
+    .readdirSync(sourcesDir)
     .filter((fileName) => fileName.endsWith(".json"))
+    .filter((fileName) => !(useShardedReviewed && REVIEWED_SOURCE_IDS.has(fileName.replace(/\.json$/, ""))))
     .map((fileName) => {
-      const filePath = path.join(SOURCES_DIRECTORY, fileName);
+      const filePath = path.join(sourcesDir, fileName);
       const catalog = JSON.parse(fs.readFileSync(filePath, "utf8")) as SourceCatalog;
       if (!catalog.metadata?.id || !Array.isArray(catalog.models)) {
         throw new Error(`Invalid source catalog: ${filePath}`);
       }
       return catalog;
     });
+
+  if (useShardedReviewed) {
+    sources.push(...compileReviewedCatalogs(shardedReviewedDir));
+  }
 
   const priority = new Map(SOURCE_PRIORITY.map((sourceId, index) => [sourceId, index]));
   sources.sort(
@@ -93,14 +81,32 @@ function loadSources(): SourceCatalog[] {
   return sources;
 }
 
-interface CompiledBundle {
+export interface CompiledBundle {
   compact: CompactData;
   binary: Buffer;
   reviewedRowCount: number;
   reviewedMarketSetCount: number;
 }
 
-function compile(sources: SourceCatalog[]): CompiledBundle {
+/**
+ * Pure offline catalog compiler over any repo/archive directory containing `data/`.
+ * Shared by `build:data` and `scripts/catalog-ref.ts` (for comparing against git refs without committed `compact.json`).
+ */
+export function compileCatalogFromRoot(rootDir: string = DEFAULT_ROOT, options: { encodeBinary?: boolean } = {}): CompiledBundle {
+  const encodeBinary = options.encodeBinary ?? true;
+  const sources = loadSourcesFromRoot(rootDir);
+
+  const legacyMakeIds = new Map<string, number>(
+    Object.entries(
+      JSON.parse(fs.readFileSync(path.join(rootDir, "data", "make-id-compatibility.json"), "utf8")) as Record<
+        string,
+        number
+      >,
+    ),
+  );
+  const modelIdCompatibilityPath = path.join(rootDir, "data", "model-id-compatibility.json");
+  const registerVolumeDir = path.join(rootDir, "data", "evidence", "register-volume");
+
   const vehicleTypes = new Map<number, string>();
   const makeByNormalizedName = new Map<string, { id: number; name: string }>();
   const makeNameById = new Map<number, string>();
@@ -123,7 +129,7 @@ function compile(sources: SourceCatalog[]): CompiledBundle {
       const normalizedName = MAKE_NAME_ALIASES.get(sourceName) ?? sourceName;
       let canonical = makeByNormalizedName.get(normalizedName);
       if (!canonical) {
-        const canonicalId = LEGACY_MAKE_IDS.get(normalizedName) ?? make.make_id;
+        const canonicalId = legacyMakeIds.get(normalizedName) ?? make.make_id;
         const existingName = makeNameById.get(canonicalId);
         if (existingName && existingName !== normalizedName) {
           throw new Error(`Make ID ${canonicalId} conflicts: ${existingName} vs ${normalizedName}`);
@@ -192,7 +198,7 @@ function compile(sources: SourceCatalog[]): CompiledBundle {
     }
   }
 
-  const compatibilityRows = JSON.parse(fs.readFileSync(MODEL_ID_COMPATIBILITY_PATH, "utf8")) as [
+  const compatibilityRows = JSON.parse(fs.readFileSync(modelIdCompatibilityPath, "utf8")) as [
     number,
     number,
     string,
@@ -238,22 +244,32 @@ function compile(sources: SourceCatalog[]): CompiledBundle {
     sources.map((s, i) => (REVIEWED_SOURCE_IDS.has(s.metadata.id) ? i : -1)).filter((i) => i >= 0),
   );
   const marketsByRow = new Map<string, Set<string>>();
-  for (const file of REVIEWED_EVIDENCE_PATHS) {
-    if (!fs.existsSync(file)) continue;
-    const { records } = JSON.parse(fs.readFileSync(file, "utf8")) as {
+  const addMarketRecord = (record: { year: number; make: string; model: string; vehicleTypeId: number; market?: string }) => {
+    if (!record.market || !/^[A-Z]{2}$/.test(record.market)) return;
+    const makeName = normalizeName(record.make);
+    const make = makeByNormalizedName.get(MAKE_NAME_ALIASES.get(makeName) ?? makeName);
+    if (!make) return;
+    const key = `${record.year}\u0000${make.id}\u0000${normalizeName(record.model)}\u0000${record.vehicleTypeId}`;
+    const markets = marketsByRow.get(key) ?? new Set<string>();
+    markets.add(record.market);
+    marketsByRow.set(key, markets);
+  };
+
+  const shardedReviewedDir = path.join(rootDir, "data", "evidence", "reviewed");
+  const legacyReviewedFile = path.join(rootDir, "data", "evidence", "manufacturer-reviewed.json");
+  if (fs.existsSync(path.join(shardedReviewedDir, "_metadata.json"))) {
+    for (const record of loadReviewedEvidence(shardedReviewedDir).records) addMarketRecord(record);
+  } else if (fs.existsSync(legacyReviewedFile)) {
+    for (const record of loadReviewedEvidence(legacyReviewedFile).records) addMarketRecord(record);
+  }
+  const legacyRegionalPath = path.join(rootDir, "data", "evidence", "manufacturer-catalogs", "legacy-regional.json");
+  if (fs.existsSync(legacyRegionalPath)) {
+    const { records } = JSON.parse(fs.readFileSync(legacyRegionalPath, "utf8")) as {
       records: { year: number; make: string; model: string; vehicleTypeId: number; market?: string }[];
     };
-    for (const record of records) {
-      if (!record.market || !/^[A-Z]{2}$/.test(record.market)) continue;
-      const makeName = normalizeName(record.make);
-      const make = makeByNormalizedName.get(MAKE_NAME_ALIASES.get(makeName) ?? makeName);
-      if (!make) continue;
-      const key = `${record.year}\u0000${make.id}\u0000${normalizeName(record.model)}\u0000${record.vehicleTypeId}`;
-      const markets = marketsByRow.get(key) ?? new Set<string>();
-      markets.add(record.market);
-      marketsByRow.set(key, markets);
-    }
+    for (const record of records) addMarketRecord(record);
   }
+
   const marketSets: string[][] = [];
   const marketSetIndexes = new Map<string, number>();
   const marketRows: number[] = [];
@@ -312,7 +328,7 @@ function compile(sources: SourceCatalog[]): CompiledBundle {
     .sort(([left], [right]) => left - right)
     .map(([id, name]) => ({ vehicle_type_id: id, vehicle_type_name: name }));
 
-  const popularity = compilePopularity(loadRegisterVolumes(), {
+  const popularity = compilePopularity(loadRegisterVolumes(registerVolumeDir), {
     makeId: (_sourceId, makeName) => {
       const normalized = normalizeName(makeName);
       return makeByNormalizedName.get(MAKE_NAME_ALIASES.get(normalized) ?? normalized)?.id;
@@ -356,14 +372,16 @@ function compile(sources: SourceCatalog[]): CompiledBundle {
     popularity: { models: modelPopularity, makes: makePopularityPairs },
   };
 
-  const binary = encodeCatalogBinary({
-    sources: compiledSources,
-    vehicleTypes: compiledVehicleTypes,
-    makes,
-    modelNames,
-    rows: binaryRows,
-    makePopularity: makePopularityDense,
-  });
+  const binary = encodeBinary
+    ? encodeCatalogBinary({
+        sources: compiledSources,
+        vehicleTypes: compiledVehicleTypes,
+        makes,
+        modelNames,
+        rows: binaryRows,
+        makePopularity: makePopularityDense,
+      })
+    : Buffer.alloc(0);
 
   return {
     compact,
@@ -396,14 +414,15 @@ function compileMarkets(
 }
 
 function writeCatalog(bundle: CompiledBundle): void {
-  fs.mkdirSync(path.dirname(RUNTIME_BIN_PATH), { recursive: true });
-  fs.writeFileSync(RUNTIME_BIN_PATH, bundle.binary);
-  fs.writeFileSync(COMPACT_JSON_PATH, JSON.stringify(bundle.compact));
+  const runtimeBinPath = path.join(DEFAULT_ROOT, "data", "runtime", "catalog.bin");
+  const compactJsonPath = path.join(DEFAULT_ROOT, "data", "compact.json");
+  fs.mkdirSync(path.dirname(runtimeBinPath), { recursive: true });
+  fs.writeFileSync(runtimeBinPath, bundle.binary);
+  fs.writeFileSync(compactJsonPath, JSON.stringify(bundle.compact));
 }
 
 function main(): void {
-  const sources = loadSources();
-  const bundle = compile(sources);
+  const bundle = compileCatalogFromRoot(DEFAULT_ROOT);
   writeCatalog(bundle);
 
   const data = bundle.compact;
@@ -426,7 +445,9 @@ function main(): void {
   console.log(
     `  Popularity:    ${(data.popularity.models.length / 2).toLocaleString()} models, ${(data.popularity.makes.length / 2).toLocaleString()} makes`,
   );
-  console.log(`  Binary size:   ${binMb} MB (${RUNTIME_BIN_PATH})`);
+  console.log(`  Binary size:   ${binMb} MB`);
 }
 
-main();
+if (require.main === module) {
+  main();
+}

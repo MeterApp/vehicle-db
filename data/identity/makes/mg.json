@@ -1,0 +1,271 @@
+{
+  "make": "MG",
+  "makeId": 100108,
+  "identities": [
+    {
+      "id": "cohort:100108:comet-ev:catalog-year:IN",
+      "kind": "line",
+      "makeId": 100108,
+      "vehicleTypeId": 2,
+      "name": "Comet EV",
+      "names": [
+        "Comet EV"
+      ],
+      "evidenceIds": [
+        "cohort:100108:comet-ev:2024:IN"
+      ],
+      "years": [
+        2024
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:100108:astor:catalog-year:IN",
+      "kind": "line",
+      "makeId": 100108,
+      "vehicleTypeId": 7,
+      "name": "Astor",
+      "names": [
+        "Astor"
+      ],
+      "evidenceIds": [
+        "cohort:100108:astor:2024:IN"
+      ],
+      "years": [
+        2024
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:100108:hector:catalog-year:IN",
+      "kind": "line",
+      "makeId": 100108,
+      "vehicleTypeId": 7,
+      "name": "Hector",
+      "names": [
+        "Hector"
+      ],
+      "evidenceIds": [
+        "cohort:100108:hector:2024:IN"
+      ],
+      "years": [
+        2024
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:100108:gloster:catalog-year:IN",
+      "kind": "line",
+      "makeId": 100108,
+      "vehicleTypeId": 7,
+      "name": "Gloster",
+      "names": [
+        "Gloster"
+      ],
+      "evidenceIds": [
+        "cohort:100108:gloster:2024:IN"
+      ],
+      "years": [
+        2024
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:100108:windsor-ev:catalog-year:IN",
+      "kind": "line",
+      "makeId": 100108,
+      "vehicleTypeId": 7,
+      "name": "Windsor EV",
+      "names": [
+        "Windsor EV"
+      ],
+      "evidenceIds": [
+        "cohort:100108:windsor-ev:2026:IN",
+        "cohort:100108:windsor-ev:2024:IN",
+        "cohort:100108:windsor-ev:2025:IN"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:100108:hector-plus:catalog-year:IN",
+      "kind": "line",
+      "makeId": 100108,
+      "vehicleTypeId": 7,
+      "name": "Hector Plus",
+      "names": [
+        "Hector Plus"
+      ],
+      "evidenceIds": [
+        "cohort:100108:hector-plus:2020:IN"
+      ],
+      "years": [
+        2020
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "cohort:100108:comet-ev:catalog-year:IN",
+      "year": 2024,
+      "makeId": 100108,
+      "modelId": 1486900988,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:100108:comet-ev:2024:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:100108:astor:catalog-year:IN",
+      "year": 2024,
+      "makeId": 100108,
+      "modelId": 2047887624,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:100108:astor:2024:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:100108:hector:catalog-year:IN",
+      "year": 2024,
+      "makeId": 100108,
+      "modelId": 3958091466,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:100108:hector:2024:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:100108:gloster:catalog-year:IN",
+      "year": 2024,
+      "makeId": 100108,
+      "modelId": 5079005645,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:100108:gloster:2024:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:100108:windsor-ev:catalog-year:IN",
+      "year": 2026,
+      "makeId": 100108,
+      "modelId": 3345219770,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:100108:windsor-ev:2026:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:100108:windsor-ev:catalog-year:IN",
+      "year": 2025,
+      "makeId": 100108,
+      "modelId": 3345219770,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:100108:windsor-ev:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:100108:windsor-ev:catalog-year:IN",
+      "year": 2024,
+      "makeId": 100108,
+      "modelId": 3345219770,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:100108:windsor-ev:2024:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:100108:hector-plus:catalog-year:IN",
+      "year": 2020,
+      "makeId": 100108,
+      "modelId": 2789456354,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:100108:hector-plus:2020:IN"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cohort:100108:comet-ev:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-celebrates-100-years-with-wow-offerings",
+      "retrievedAt": "2026-10-13",
+      "note": "MG India February 2, 2024 dated market offer names Comet EV. Catalog sales year only."
+    },
+    {
+      "id": "cohort:100108:astor:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-celebrates-100-years-with-wow-offerings",
+      "retrievedAt": "2026-10-13",
+      "note": "MG India February 2, 2024 dated market offer names Astor, Hector and Gloster. Catalog sales year only; distinct marketed lines."
+    },
+    {
+      "id": "cohort:100108:hector:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-celebrates-100-years-with-wow-offerings",
+      "retrievedAt": "2026-10-13",
+      "note": "MG India February 2, 2024 dated market offer names Astor, Hector and Gloster. Catalog sales year only; distinct marketed lines."
+    },
+    {
+      "id": "cohort:100108:gloster:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-celebrates-100-years-with-wow-offerings",
+      "retrievedAt": "2026-10-13",
+      "note": "MG India February 2, 2024 dated market offer names Astor, Hector and Gloster. Catalog sales year only; distinct marketed lines."
+    },
+    {
+      "id": "cohort:100108:windsor-ev:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://cc.mgmotor.co.in/windsorev",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India configurator observed 2026-10-13 offers WINDSOR EV ESSENCE. Catalog observation year only; Windsor Pro is not substituted."
+    },
+    {
+      "id": "cohort:100108:windsor-ev:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-windsor-indias-best-selling-ev-inches-closer-to-30,000-sales-mark",
+      "retrievedAt": "2026-12-31",
+      "note": "JSW MG Motor India's release of 2025-06-11 states more than 27,000 Windsors sold in eight months. The electric crossover, not the ZS EV or Comet. Calendar catalog year 2025, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."
+    },
+    {
+      "id": "cohort:100108:windsor-ev:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-windsor-to-disrupt-the-car-industry",
+      "retrievedAt": "2026-12-31",
+      "note": "JSW MG Motor India's release of 2024-09-11 launches the MG Windsor, with bookings from 2024-10-03. The electric crossover, not the ZS EV or Comet. Calendar catalog year 2024, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."
+    },
+    {
+      "id": "cohort:100108:hector-plus:2020:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.mgmotor.co.in/content/dam/mgmotor/documents/mg-dc-pdf-0140.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "MG India July13,2020 launch explicitly describes six-seat Hector Plus SUV with new grille, headlamps, bumpers and taillights. Calendar marketed launch year only; base Hector is not an alias."
+    }
+  ]
+}

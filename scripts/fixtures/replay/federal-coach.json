@@ -1,0 +1,16 @@
+[
+  {"query":"1995 Federal Coach 24E","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Lincoln 24E","Town Car","Fleetwood"]},
+  {"query":"1995 Federal Coach 85J","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Lincoln 85J","Town Car","Fleetwood"]},
+  {"query":"1995 Federal Coach Eagle","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Lincoln Eagle/Windsor","Town Car","Fleetwood"]},
+  {"query":"1995 Federal Coach Formal","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Town Car","Fleetwood"]},
+  {"query":"1995 Federal Coach Heritage","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Town Car","Fleetwood"]},
+  {"query":"1995 Federal Coach Lincoln 100J","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Lincoln 85J","Town Car","Fleetwood"]},
+  {"query":"1995 Federal Coach Lincoln 24E","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["24E","Town Car","Fleetwood"]},
+  {"query":"1995 Federal Coach Lincoln 85J","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["85J","Lincoln 100J","Town Car","Fleetwood"]},
+  {"query":"1995 Federal Coach Lincoln Eagle/Windsor","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Eagle","Windsor","Town Car","Fleetwood"]},
+  {"query":"1995 Federal Coach Lincoln Eaton","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Town Car","Fleetwood"]},
+  {"query":"1995 Federal Coach Lincoln Stratford","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Town Car","Fleetwood"]},
+  {"query":"1995 Federal Coach Renaissance","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Town Car","Fleetwood"]},
+  {"query":"1995 Federal Coach Six Door","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Town Car","Fleetwood"]},
+  {"query":"1995 Federal Coach Windsor","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Lincoln Eagle/Windsor","Town Car","Fleetwood"]}
+]

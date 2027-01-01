@@ -1,0 +1,48 @@
+{
+  "make": "BYD",
+  "makeId": 1991,
+  "identities": [
+    {
+      "id": "cohort:1991:emax-7:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1991,
+      "vehicleTypeId": 7,
+      "name": "eMAX 7",
+      "names": [
+        "eMAX 7"
+      ],
+      "evidenceIds": [
+        "cohort:1991:emax-7:2024:IN"
+      ],
+      "years": [
+        2024
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "cohort:1991:emax-7:catalog-year:IN",
+      "year": 2024,
+      "makeId": 1991,
+      "modelId": 4746006078,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:1991:emax-7:2024:IN"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cohort:1991:emax-7:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://bydautoindia.com/news/BYD-India-Launches-Country%27s-First-Electric-MPV-in-6-and-7-Seater-Options",
+      "retrievedAt": "2026-10-13",
+      "note": "BYD India October 8, 2024 six/seven-seat electric MPV market launch. Calendar launch/catalog year only; e6 and Song derivatives are not aliases."
+    }
+  ]
+}

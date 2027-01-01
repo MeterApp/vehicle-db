@@ -1,0 +1,13 @@
+[
+  {"query":"2026 FAW F-2650","cohort":"synthetic","options":{"market":"CL","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["F-2250","F-2650 EV","F-2655","F-1724","JH6"]},
+  {"query":"2026 FAW F-2250","cohort":"synthetic","options":{"market":"CL","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["F-2650","F-2650 EV","F-2655","F-1724","JH6"]},
+  {"query":"2026 FAW F-2655","cohort":"synthetic","options":{"market":"CL","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["F-2250","F-2650","F-2650 EV","F-1724","JH6"]},
+  {"query":"2026 FAW F-2650 EV","cohort":"synthetic","options":{"market":"CL","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["F-2250","F-2650","F-2655","F-1724","JH6"]},
+  {"query":"2026 FAW F-1724","cohort":"synthetic","options":{"market":"CL","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["F-2250","F-2650","F-2650 EV","F-2655","JH6"]},
+  {"query":"2026 FAW F-1726","cohort":"synthetic","options":{"market":"CL","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["F-2250","F-2650","F-2650 EV","F-2655","JH6"]},
+  {"query":"2026 FAW F-916","cohort":"synthetic","options":{"market":"CL","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["F-2250","F-2650","F-2650 EV","F-2655","JH6"]},
+  {"query":"2026 FAW F-1117 L","cohort":"synthetic","options":{"market":"CL","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["F-2250","F-2650","F-2650 EV","F-2655","JH6"]},
+  {"query":"2026 FAW F-1419 L","cohort":"synthetic","options":{"market":"CL","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["F-2250","F-2650","F-2650 EV","F-2655","JH6"]},
+  {"query":"2026 FAW F-513","cohort":"synthetic","options":{"market":"CL","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["F-2250","F-2650","F-2650 EV","F-2655","JH6"]},
+  {"query":"2026 FAW F-615","cohort":"synthetic","options":{"market":"CL","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["F-2250","F-2650","F-2650 EV","F-2655","JH6"]}
+]

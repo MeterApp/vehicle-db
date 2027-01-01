@@ -1,0 +1,3 @@
+[
+  {"query":"2003 Alpina Roadster V8","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Roadster S"]}
+]

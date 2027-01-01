@@ -1,0 +1,6 @@
+[
+  {"query":"1987 Sterling Motor Car 825","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["827"]},
+  {"query":"1988 Sterling Motor Car 825","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["827"]},
+  {"query":"1988 Sterling Motor Car 827","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["825"]},
+  {"query":"1991 Sterling Motor Car 827","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["825"]}
+]

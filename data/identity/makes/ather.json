@@ -1,0 +1,122 @@
+{
+  "make": "ATHER",
+  "makeId": 3622210114,
+  "identities": [
+    {
+      "id": "cohort:3622210114:450-apex:catalog-year:IN",
+      "kind": "line",
+      "makeId": 3622210114,
+      "vehicleTypeId": 1,
+      "name": "450 Apex",
+      "names": [
+        "450 Apex"
+      ],
+      "evidenceIds": [
+        "cohort:3622210114:450-apex:2026:IN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:3622210114:450x:catalog-year:IN",
+      "kind": "line",
+      "makeId": 3622210114,
+      "vehicleTypeId": 1,
+      "name": "450X",
+      "names": [
+        "450X"
+      ],
+      "evidenceIds": [
+        "cohort:3622210114:450x:2026:IN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:3622210114:rizta:catalog-year:IN",
+      "kind": "line",
+      "makeId": 3622210114,
+      "vehicleTypeId": 1,
+      "name": "Rizta",
+      "names": [
+        "Rizta"
+      ],
+      "evidenceIds": [
+        "cohort:3622210114:rizta:2026:IN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "cohort:3622210114:450-apex:catalog-year:IN",
+      "year": 2026,
+      "makeId": 3622210114,
+      "modelId": 2779721154,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:3622210114:450-apex:2026:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3622210114:450x:catalog-year:IN",
+      "year": 2026,
+      "makeId": 3622210114,
+      "modelId": 3001408094,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:3622210114:450x:2026:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3622210114:rizta:catalog-year:IN",
+      "year": 2026,
+      "makeId": 3622210114,
+      "modelId": 2063882773,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:3622210114:rizta:2026:IN"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cohort:3622210114:450-apex:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.atherenergy.com/electric-scooter-all-models",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India bookable model list observed 2026-10-13 names 450 Apex, 450X and Rizta with S/Z variants. Calendar catalog observation only; battery/year/generation and Rizta variant remain to be established."
+    },
+    {
+      "id": "cohort:3622210114:450x:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.atherenergy.com/electric-scooter-all-models",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India bookable model list observed 2026-10-13 names 450 Apex, 450X and Rizta with S/Z variants. Calendar catalog observation only; battery/year/generation and Rizta variant remain to be established."
+    },
+    {
+      "id": "cohort:3622210114:rizta:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.atherenergy.com/electric-scooter-all-models",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India bookable model list observed 2026-10-13 names 450 Apex, 450X and Rizta with S/Z variants. Calendar catalog observation only; battery/year/generation and Rizta variant remain to be established."
+    }
+  ]
+}

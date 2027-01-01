@@ -1,0 +1,14 @@
+{
+  "make": "EVANS AUTOMOBILES",
+  "makeId": 5269306567,
+  "evidence": [
+    {"url":"https://web.archive.org/web/20251130234524id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"The EPA fuel economy file lists the Evans Automobiles Series I as a 1989 model (record 5256), a two-seater. The file writes the same car Series 1 in 1990 and 1991. Model year 1989, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."},
+    {"url":"https://web.archive.org/web/20251130234524id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"The EPA fuel economy file lists the Evans Automobiles Series 1 as a 1990 model (record 6403), a two-seater. Model year 1990, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."},
+    {"url":"https://web.archive.org/web/20251130234524id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"The EPA fuel economy file lists the Evans Automobiles Series 1 as a 1991 model (record 7461), a two-seater. Model year 1991, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."}
+  ],
+  "entries": [
+    {"model":"Series 1","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1989],"evidence":0},
+    {"model":"Series 1","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1990],"evidence":1},
+    {"model":"Series 1","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1991],"evidence":2}
+  ]
+}

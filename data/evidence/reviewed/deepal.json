@@ -1,0 +1,10 @@
+{
+  "make": "DEEPAL",
+  "makeId": 4771193858,
+  "evidence": [
+    {"url":"https://www.inchcape.com/en/news-and-insights/2024/deepal-s07-officially-arrives-in-australia","note":"Inchcape, Deepal's Australian distributor (2024-12-19), announces the first S07 electric SUVs in Australia and that customer deliveries are commencing. Calendar year of first sale, not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."}
+  ],
+  "entries": [
+    {"model":"S07","vehicleTypeId":2,"market":"AU","yearBasis":"catalog-year","years":[2024],"evidence":0}
+  ]
+}

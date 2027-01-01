@@ -1,0 +1,48 @@
+{
+  "make": "BENTLEY",
+  "makeId": 583,
+  "identities": [
+    {
+      "id": "cohort:583:torcal:catalog-year:US",
+      "kind": "line",
+      "makeId": 583,
+      "vehicleTypeId": 7,
+      "name": "Torcal",
+      "names": [
+        "Torcal"
+      ],
+      "evidenceIds": [
+        "cohort:583:torcal:2026:US"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "catalog-year"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "cohort:583:torcal:catalog-year:US",
+      "year": 2026,
+      "makeId": 583,
+      "modelId": 1185924867,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:583:torcal:2026:US"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cohort:583:torcal:2026:US",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.bentleymotors.com/us/en/models/torcal.html",
+      "retrievedAt": "2026-10-13",
+      "note": "Official US Torcal announced model range observed2026-10-13 distinguishes Torcal and Torcal S, EV luxury SUV with LED diamond grille. Calendar announced catalog year only; neither delivery date nor US MY2028 is established."
+    }
+  ]
+}

@@ -67,14 +67,14 @@ Broad historical Indian portfolios refresh with `pnpm run refresh:india-history`
 4. **Rebuild and test.**
 
    ```bash
-   pnpm run build:data   # regenerates data/compact.json and src/data.ts
+   pnpm run build:data   # compiles data/runtime/* (catalog.bin, identity/markets/labels.json) and data/compact.json
    pnpm test
    pnpm run typecheck
    pnpm run build
    ```
 
-   CI verifies that the generated catalog is deterministic
-   (`git diff --exit-code -- data/compact.json src/data.ts src/identity-data.ts src/market-data.ts src/label-data.ts`).
+   CI verifies that `pnpm run build:data` is byte-for-byte deterministic and keeps generated
+   runtime artifacts out of git (`data/runtime/` and `data/compact.json` are gitignored).
 
    Compare the rebuilt catalog with the previous release before publishing:
    preserve existing make/model IDs, including the first result for consumers
@@ -104,8 +104,7 @@ Open an issue with the `makeId`/`modelId`, the source it came from
 A pull request from a `request/*` branch is opened by the missing-vehicle
 automation and merges itself when CI passes. The `Request PR scope` check
 (`scripts/check-request-pr-scope.ts`) therefore holds it to a data release:
-`data/`, the generated `src/data.ts`, `src/identity-data.ts` and
-`src/market-data.ts`, `scripts/fixtures/`, `README.md`, `CHANGELOG.md` and the
+`data/`, `scripts/fixtures/`, `README.md`, `CHANGELOG.md` and the
 `version` in `package.json`. Change code, workflows or dependencies on a branch with another
 name, where a person reads the diff.
 
@@ -124,7 +123,8 @@ name, where a person reads the diff.
 
 ## Identity enrichment
 
-Curate `data/identity/catalog.json`, then run `pnpm run build:identities`.
+Curate `data/identity/makes/<make-slug>.json` (and `data/identity/_meta.json` for cross-make rules),
+then run `pnpm run build:identities`.
 Generations are first-class; derivatives belong to a generation, and facelifts
 use separate visual identities. Uncertain observations remain evidence instead
 of being assigned a guessed generation. Aliases target identities and never

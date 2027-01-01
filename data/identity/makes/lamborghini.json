@@ -1,0 +1,145 @@
+{
+  "make": "LAMBORGHINI",
+  "makeId": 502,
+  "identities": [
+    {
+      "id": "lamborghini:huracan",
+      "kind": "line",
+      "makeId": 502,
+      "vehicleTypeId": 2,
+      "name": "Huracán",
+      "names": [
+        "Huracan"
+      ],
+      "evidenceIds": [
+        "oem:4"
+      ]
+    },
+    {
+      "id": "lamborghini:huracan:first",
+      "kind": "generation",
+      "makeId": 502,
+      "vehicleTypeId": 2,
+      "name": "Huracán generation",
+      "names": [],
+      "evidenceIds": [
+        "oem:4"
+      ],
+      "parentId": "lamborghini:huracan"
+    },
+    {
+      "id": "lamborghini:huracan:sto",
+      "kind": "derivative",
+      "makeId": 502,
+      "vehicleTypeId": 2,
+      "name": "STO",
+      "names": [
+        "Huracan STO"
+      ],
+      "evidenceIds": [
+        "oem:4",
+        "oem:lamborghini-huracan-sto-it:2021",
+        "oem:lamborghini-huracan-sto-it:2022",
+        "oem:lamborghini-huracan-sto-it:2024"
+      ],
+      "markets": [
+        "US",
+        "IT"
+      ],
+      "bodyStyle": "Coupe",
+      "parentId": "lamborghini:huracan:first"
+    },
+    {
+      "id": "lamborghini:huracan:sto:2023",
+      "kind": "visual",
+      "makeId": 502,
+      "vehicleTypeId": 2,
+      "name": "STO exterior",
+      "names": [],
+      "evidenceIds": [
+        "oem:4"
+      ],
+      "years": [
+        2023
+      ],
+      "yearBasis": "model-year",
+      "markets": [
+        "US"
+      ],
+      "parentId": "lamborghini:huracan:sto"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "lamborghini:huracan:sto",
+      "year": 2023,
+      "makeId": 502,
+      "modelId": 1352298313,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:4"
+      ]
+    },
+    {
+      "identityId": "lamborghini:huracan:sto",
+      "year": 2021,
+      "makeId": 502,
+      "modelId": 1425496287,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:lamborghini-huracan-sto-it:2021"
+      ]
+    },
+    {
+      "identityId": "lamborghini:huracan:sto",
+      "year": 2022,
+      "makeId": 502,
+      "modelId": 1425496287,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:lamborghini-huracan-sto-it:2022"
+      ]
+    },
+    {
+      "identityId": "lamborghini:huracan:sto",
+      "year": 2024,
+      "makeId": 502,
+      "modelId": 1425496287,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:lamborghini-huracan-sto-it:2024"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:4",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://preowned.lamborghini.com/en_gb/vdp/30004705-2023-Hurac%C3%A1n-EVO-LP-640-2-STO",
+      "retrievedAt": "2026-09-24",
+      "note": "Lamborghini official pre-owned US dealer listing explicitly identifies model year 2023 STO; no VIN or individual vehicle data retained."
+    },
+    {
+      "id": "oem:lamborghini-huracan-sto-it:2021",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20210613050443/https://www.lamborghini.com/en-en/models/huracan/huracan-sto",
+      "retrievedAt": "2026-12-10",
+      "note": "Automobili Lamborghini's own model page for the Huracan STO (title 'Lamborghini Huracan STO'), Internet Archive capture 2021-06-13, offers the STO in the current range. Calendar year of the capture only; the STO is the same Huracan coupe derivative named in the US scope. Links the IT catalog row of that year to the derivative; no new visual identity is asserted."
+    },
+    {
+      "id": "oem:lamborghini-huracan-sto-it:2022",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20220528202453/https://www.lamborghini.com/en-en/models/huracan/huracan-sto",
+      "retrievedAt": "2026-12-10",
+      "note": "Automobili Lamborghini's own model page for the Huracan STO (title 'Lamborghini Huracan STO'), Internet Archive capture 2022-05-28, offers the STO in the current range. Calendar year of the capture only; the STO is the same Huracan coupe derivative named in the US scope. Links the IT catalog row of that year to the derivative; no new visual identity is asserted."
+    },
+    {
+      "id": "oem:lamborghini-huracan-sto-it:2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20240112131843/https://www.lamborghini.com/en-en/models/huracan/huracan-sto",
+      "retrievedAt": "2026-12-10",
+      "note": "Automobili Lamborghini's own model page for the Huracan STO (title 'Lamborghini Huracan STO'), Internet Archive capture 2024-01-12, offers the STO in the current range. Calendar year of the capture only; the STO is the same Huracan coupe derivative named in the US scope. Links the IT catalog row of that year to the derivative; no new visual identity is asserted."
+    }
+  ]
+}

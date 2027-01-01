@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "metadata": {
+    "id": "manufacturer-reviewed",
+    "name": "Reviewed manufacturer model-year catalogs",
+    "url": "https://www.kia.com/saudiarabia/en.html",
+    "license": "Source attribution (factual product names only)",
+    "region": "Saudi Arabia, United States, China and India, Mexico, Canada, Argentina, Brazil (Honda), China (Great Wall, Hongqi)",
+    "retrievedAt": "2027-01-01",
+    "description": "Individually reviewed marketed models and body derivatives with explicit model-year evidence. Evidence URLs and market scopes are retained in data/evidence/manufacturer-reviewed.json. Published Changan/Wuling/Bajaj regional entries are retained for source-filter compatibility; their original evidence is now in data/evidence/manufacturer-catalogs/legacy-regional.json and maintained by refresh:manufacturer-catalogs.",
+    "yearBasis": "model-year"
+  },
+  "catalogYearMetadata": {
+    "id": "manufacturer-reviewed-catalog",
+    "name": "Reviewed dated manufacturer market catalogs",
+    "url": "https://lynkco.com.vn/en",
+    "license": "Source attribution (factual product names only)",
+    "region": "Vietnam, India, China and United States (including Ford), Germany, United Kingdom, South Africa, Mexico, Turkey, Russia, United Kingdom (Jeep), Croatia and France (Renault, Renault Trucks, Ligier), Australia (Toyota, Volkswagen, Nissan, Ford, Isuzu, GWM, Holden), Philippines (Kia, Honda, Toyota, Geely, Mitsubishi), Chile (Chevrolet, Chery, Suzuki, Kia, Great Wall, Maxus), Indonesia (Toyota, Suzuki, Daihatsu), South Korea (Hyundai, Kia, Genesis), India (Tata), Japan (Toyota, Mitsubishi, Nissan, Daihatsu, Subaru, Suzuki, Renault), Italy (Lamborghini), Saudi Arabia (SOUEAST, Ford), Brazil (Chevrolet, Volkswagen), Thailand (Mitsubishi, Toyota), Taiwan (Foxtron), Netherlands (Fiat, Mercedes-Benz, Volkswagen, Talbot, Ford, Ligier), Austria and Ireland (Volkswagen), Poland (Renault), Kazakhstan (EXEED), United Arab Emirates (Geely), Czechia (Škoda), Netherlands (Mitsubishi, Alpine), China (Honda), United States (Alfa Romeo), Brazil (BRM), South Africa (Ford), China (Volvo), United Kingdom (AC), China (Nissan, BYD, ROX), India (Toyota), Japan (Mitsuoka), Brazil (Honda), Australia (Haval), China (Hongqi), Japan (Honda), France (Aixam), China (BAIC), Russia (Geely), China (IM Motors), United States (Panoz), South Africa (Nissan), China (Fangchengbao), Uzbekistan (BYD), Japan (BYD), United Kingdom (Caterham), Japan and Netherlands (Honda motorcycles), South Korea (Daewoo), New Zealand (Nissan), Peru and China (Changan)",
+    "retrievedAt": "2027-01-01",
+    "yearBasis": "catalog-year",
+    "description": "Individually reviewed dated sales, portfolio, launch and explicitly retrieved catalog observations. Catalog years are observations, not factory model years. Includes announced Torcal, not delivery-year proof. Per-record sources and scopes remain in data/evidence/manufacturer-reviewed.json."
+  }
+}

@@ -1,0 +1,817 @@
+{
+  "make": "LEXUS",
+  "makeId": 515,
+  "identities": [
+    {
+      "id": "lexus:lx600:fourth:suv:fsport:us:2022",
+      "kind": "specification",
+      "makeId": 515,
+      "vehicleTypeId": 7,
+      "name": "LX 600 F Sport",
+      "names": [
+        "LX 600 F Sport"
+      ],
+      "evidenceIds": [
+        "cohort:515:lx-600-f-sport:2022:US"
+      ],
+      "years": [
+        2022
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "parentId": "lexus:lx600:fourth:suv",
+      "specification": {
+        "trim": "F SPORT",
+        "rawText": "LX 600 F SPORT"
+      },
+      "bodyStyle": "suv"
+    },
+    {
+      "id": "lexus:lx570:third:suv:peak:cn2019",
+      "kind": "specification",
+      "makeId": 515,
+      "vehicleTypeId": 7,
+      "name": "LX 570 Peak Edition",
+      "names": [
+        "LX 570 Peak Edition"
+      ],
+      "evidenceIds": [
+        "cohort:515:lx-570-peak-edition:2019:CN"
+      ],
+      "years": [
+        2019
+      ],
+      "markets": [
+        "CN"
+      ],
+      "yearBasis": "model-year",
+      "parentId": "lexus:lx570:third:suv",
+      "specification": {
+        "trim": "Peak Special Edition",
+        "rawText": "LX 570 巅峰特别版"
+      },
+      "bodyStyle": "suv"
+    },
+    {
+      "id": "lexus:lx600:fourth:suv:fsport:vn:2026",
+      "kind": "specification",
+      "makeId": 515,
+      "vehicleTypeId": 7,
+      "name": "LX 600 F Sport",
+      "names": [
+        "LX 600 F Sport"
+      ],
+      "evidenceIds": [
+        "cohort:515:lx-600-f-sport:2026:VN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "VN"
+      ],
+      "yearBasis": "catalog-year",
+      "parentId": "lexus:lx600:fourth:suv",
+      "specification": {
+        "trim": "F SPORT",
+        "rawText": "LX 600 F SPORT"
+      },
+      "bodyStyle": "suv"
+    },
+    {
+      "id": "lexus:lx600",
+      "kind": "line",
+      "makeId": 515,
+      "vehicleTypeId": 7,
+      "name": "LX 600",
+      "names": [],
+      "evidenceIds": [
+        "cohort:515:lx-600-f-sport:2022:US",
+        "cohort:515:lx-600-f-sport:2026:VN"
+      ]
+    },
+    {
+      "id": "lexus:lx600:fourth",
+      "kind": "generation",
+      "makeId": 515,
+      "vehicleTypeId": 7,
+      "name": "Fourth generation LX",
+      "names": [],
+      "evidenceIds": [
+        "cohort:515:lx-600-f-sport:2022:US",
+        "cohort:515:lx-600-f-sport:2026:VN"
+      ],
+      "parentId": "lexus:lx600"
+    },
+    {
+      "id": "lexus:lx600:fourth:suv",
+      "kind": "derivative",
+      "makeId": 515,
+      "vehicleTypeId": 7,
+      "name": "LX 600 SUV",
+      "names": [],
+      "evidenceIds": [
+        "cohort:515:lx-600-f-sport:2022:US",
+        "cohort:515:lx-600-f-sport:2026:VN"
+      ],
+      "parentId": "lexus:lx600:fourth"
+    },
+    {
+      "id": "lexus:lx600:fourth:suv:fsport:us:2022:exterior",
+      "kind": "visual",
+      "makeId": 515,
+      "vehicleTypeId": 7,
+      "name": "LX 600 F Sport",
+      "names": [],
+      "evidenceIds": [
+        "cohort:515:lx-600-f-sport:2022:US"
+      ],
+      "years": [
+        2022
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "suv",
+      "appearanceRevision": "F SPORT mesh grille and exclusive exterior equipment; 2022 US source snapshot",
+      "parentId": "lexus:lx600:fourth:suv:fsport:us:2022",
+      "exteriorDifferences": [
+        "grille",
+        "wheels"
+      ]
+    },
+    {
+      "id": "lexus:lx600:fourth:suv:fsport:vn:2026:exterior",
+      "kind": "visual",
+      "makeId": 515,
+      "vehicleTypeId": 7,
+      "name": "LX 600 F Sport",
+      "names": [],
+      "evidenceIds": [
+        "cohort:515:lx-600-f-sport:2026:VN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "VN"
+      ],
+      "yearBasis": "catalog-year",
+      "bodyStyle": "suv",
+      "appearanceRevision": "F SPORT mesh grille and exclusive exterior equipment; 2026 VN source snapshot",
+      "parentId": "lexus:lx600:fourth:suv:fsport:vn:2026",
+      "exteriorDifferences": [
+        "grille",
+        "wheels"
+      ]
+    },
+    {
+      "id": "lexus:lx570",
+      "kind": "line",
+      "makeId": 515,
+      "vehicleTypeId": 7,
+      "name": "LX 570",
+      "names": [],
+      "evidenceIds": [
+        "cohort:515:lx-570-peak-edition:2019:CN",
+        "cohort:lexus:lx570-generation"
+      ]
+    },
+    {
+      "id": "lexus:lx570:third",
+      "kind": "generation",
+      "makeId": 515,
+      "vehicleTypeId": 7,
+      "name": "Third generation LX",
+      "names": [],
+      "evidenceIds": [
+        "cohort:515:lx-570-peak-edition:2019:CN",
+        "cohort:lexus:lx570-generation"
+      ],
+      "parentId": "lexus:lx570"
+    },
+    {
+      "id": "lexus:lx570:third:suv",
+      "kind": "derivative",
+      "makeId": 515,
+      "vehicleTypeId": 7,
+      "name": "LX 570 SUV",
+      "names": [],
+      "evidenceIds": [
+        "cohort:515:lx-570-peak-edition:2019:CN",
+        "cohort:lexus:lx570-generation"
+      ],
+      "parentId": "lexus:lx570:third"
+    },
+    {
+      "id": "lexus:lx570:third:suv:peak:cn2019:exterior",
+      "kind": "visual",
+      "makeId": 515,
+      "vehicleTypeId": 7,
+      "name": "LX 570 Peak Edition",
+      "names": [],
+      "evidenceIds": [
+        "cohort:515:lx-570-peak-edition:2019:CN"
+      ],
+      "years": [
+        2019
+      ],
+      "markets": [
+        "CN"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "suv",
+      "appearanceRevision": "2019 Peak Special Edition spindle grille, specific bumpers and dark exterior mirrors",
+      "parentId": "lexus:lx570:third:suv:peak:cn2019"
+    },
+    {
+      "id": "lexus:rz",
+      "kind": "line",
+      "makeId": 515,
+      "vehicleTypeId": 7,
+      "name": "RZ",
+      "names": [
+        "RZ"
+      ],
+      "evidenceIds": [
+        "oem:lexus-rz-first"
+      ]
+    },
+    {
+      "id": "lexus:rz:first",
+      "kind": "generation",
+      "makeId": 515,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "lexus:rz",
+      "evidenceIds": [
+        "oem:lexus-rz-first"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "lexus:is",
+      "kind": "line",
+      "makeId": 515,
+      "vehicleTypeId": 2,
+      "name": "IS",
+      "names": [],
+      "evidenceIds": [
+        "oem:lexus-is-third-2014"
+      ]
+    },
+    {
+      "id": "lexus:is:third",
+      "kind": "generation",
+      "makeId": 515,
+      "vehicleTypeId": 2,
+      "name": "Third generation IS",
+      "names": [],
+      "parentId": "lexus:is",
+      "evidenceIds": [
+        "oem:lexus-is-third-2014",
+        "oem:lexus-is-minor-change-2020-jp"
+      ]
+    },
+    {
+      "id": "lexus:is:third:sedan",
+      "kind": "derivative",
+      "makeId": 515,
+      "vehicleTypeId": 2,
+      "name": "IS sedan",
+      "names": [],
+      "parentId": "lexus:is:third",
+      "bodyStyle": "sedan",
+      "evidenceIds": [
+        "oem:lexus-is-third-2014"
+      ]
+    },
+    {
+      "id": "lexus:is:third:sedan:fsport:us:2021",
+      "kind": "specification",
+      "makeId": 515,
+      "vehicleTypeId": 2,
+      "name": "IS F SPORT",
+      "names": [],
+      "parentId": "lexus:is:third:sedan",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "sedan",
+      "specification": {
+        "trim": "F SPORT",
+        "rawText": "IS 350 F SPORT; IS 300 F SPORT (2024)"
+      },
+      "evidenceIds": [
+        "oem:lexus-is-fsport-2021-us",
+        "oem:lexus-is-fsport-2022-us",
+        "oem:lexus-is-fsport-2023-us",
+        "oem:lexus-is-fsport-2024-us"
+      ]
+    },
+    {
+      "id": "lexus:is:third:sedan:fsport:us:2021:exterior",
+      "kind": "visual",
+      "makeId": 515,
+      "vehicleTypeId": 2,
+      "name": "IS F SPORT",
+      "names": [],
+      "parentId": "lexus:is:third:sedan:fsport:us:2021",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "sedan",
+      "appearanceRevision": "F SPORT exterior on the 2021 restyle: F mesh grille, front and rear bumpers, rocker molding, lip spoiler, 19-inch wheels, exhaust and diffuser, badges",
+      "exteriorDifferences": [
+        "grille",
+        "front_bumper",
+        "rear_bumper",
+        "side_skirts",
+        "spoiler",
+        "wheels",
+        "badges",
+        "exhaust"
+      ],
+      "evidenceIds": [
+        "oem:lexus-is-fsport-2021-us",
+        "oem:lexus-is-fsport-2022-us",
+        "oem:lexus-is-fsport-2023-us",
+        "oem:lexus-is-fsport-2024-us"
+      ]
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "lexus:lx600:fourth:suv:fsport:us:2022",
+      "year": 2022,
+      "makeId": 515,
+      "modelId": 3385515062,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:515:lx-600-f-sport:2022:US"
+      ]
+    },
+    {
+      "identityId": "lexus:lx570:third:suv:peak:cn2019",
+      "year": 2019,
+      "makeId": 515,
+      "modelId": 2838211921,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:515:lx-570-peak-edition:2019:CN"
+      ]
+    },
+    {
+      "identityId": "lexus:lx600:fourth:suv:fsport:vn:2026",
+      "year": 2026,
+      "makeId": 515,
+      "modelId": 5189454392,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:515:lx-600-f-sport:2026:VN"
+      ]
+    },
+    {
+      "identityId": "lexus:rz",
+      "year": 2023,
+      "makeId": 515,
+      "modelId": 31443,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:lexus-rz-first"
+      ]
+    },
+    {
+      "identityId": "lexus:rz:first",
+      "year": 2023,
+      "makeId": 515,
+      "modelId": 31443,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:lexus-rz-first"
+      ]
+    },
+    {
+      "identityId": "lexus:rz",
+      "year": 2024,
+      "makeId": 515,
+      "modelId": 31443,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:lexus-rz-first"
+      ]
+    },
+    {
+      "identityId": "lexus:rz:first",
+      "year": 2024,
+      "makeId": 515,
+      "modelId": 31443,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:lexus-rz-first"
+      ]
+    },
+    {
+      "identityId": "lexus:rz",
+      "year": 2025,
+      "makeId": 515,
+      "modelId": 31443,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:lexus-rz-first"
+      ]
+    },
+    {
+      "identityId": "lexus:rz:first",
+      "year": 2025,
+      "makeId": 515,
+      "modelId": 31443,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:lexus-rz-first"
+      ]
+    },
+    {
+      "identityId": "lexus:rz",
+      "year": 2026,
+      "makeId": 515,
+      "modelId": 31443,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:lexus-rz-first"
+      ]
+    },
+    {
+      "identityId": "lexus:rz:first",
+      "year": 2026,
+      "makeId": 515,
+      "modelId": 31443,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:lexus-rz-first"
+      ]
+    },
+    {
+      "identityId": "lexus:rz",
+      "year": 2027,
+      "makeId": 515,
+      "modelId": 31443,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:lexus-rz-first"
+      ]
+    },
+    {
+      "identityId": "lexus:rz:first",
+      "year": 2027,
+      "makeId": 515,
+      "modelId": 31443,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:lexus-rz-first"
+      ]
+    },
+    {
+      "identityId": "lexus:is:third:sedan:fsport:us:2021",
+      "year": 2021,
+      "makeId": 515,
+      "modelId": 2184,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:lexus-is-fsport-2021-us"
+      ]
+    },
+    {
+      "identityId": "lexus:is:third:sedan:fsport:us:2021",
+      "year": 2021,
+      "makeId": 515,
+      "modelId": 3573963307,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:lexus-is-fsport-2021-us"
+      ]
+    },
+    {
+      "identityId": "lexus:is:third:sedan:fsport:us:2021",
+      "year": 2022,
+      "makeId": 515,
+      "modelId": 2184,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:lexus-is-fsport-2022-us"
+      ]
+    },
+    {
+      "identityId": "lexus:is:third:sedan:fsport:us:2021",
+      "year": 2022,
+      "makeId": 515,
+      "modelId": 2789494252,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:lexus-is-fsport-2022-us"
+      ]
+    },
+    {
+      "identityId": "lexus:is:third:sedan:fsport:us:2021",
+      "year": 2022,
+      "makeId": 515,
+      "modelId": 1092045940,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:lexus-is-fsport-2022-us"
+      ]
+    },
+    {
+      "identityId": "lexus:is:third:sedan:fsport:us:2021",
+      "year": 2022,
+      "makeId": 515,
+      "modelId": 3573963307,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:lexus-is-fsport-2022-us"
+      ]
+    },
+    {
+      "identityId": "lexus:is:third:sedan:fsport:us:2021",
+      "year": 2023,
+      "makeId": 515,
+      "modelId": 2184,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:lexus-is-fsport-2023-us"
+      ]
+    },
+    {
+      "identityId": "lexus:is:third:sedan:fsport:us:2021",
+      "year": 2023,
+      "makeId": 515,
+      "modelId": 2789494252,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:lexus-is-fsport-2023-us"
+      ]
+    },
+    {
+      "identityId": "lexus:is:third:sedan:fsport:us:2021",
+      "year": 2023,
+      "makeId": 515,
+      "modelId": 1092045940,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:lexus-is-fsport-2023-us"
+      ]
+    },
+    {
+      "identityId": "lexus:is:third:sedan:fsport:us:2021",
+      "year": 2023,
+      "makeId": 515,
+      "modelId": 3573963307,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:lexus-is-fsport-2023-us"
+      ]
+    },
+    {
+      "identityId": "lexus:is:third:sedan:fsport:us:2021",
+      "year": 2024,
+      "makeId": 515,
+      "modelId": 2184,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:lexus-is-fsport-2024-us"
+      ]
+    },
+    {
+      "identityId": "lexus:is:third:sedan:fsport:us:2021",
+      "year": 2024,
+      "makeId": 515,
+      "modelId": 2789494252,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:lexus-is-fsport-2024-us"
+      ]
+    },
+    {
+      "identityId": "lexus:is:third:sedan:fsport:us:2021",
+      "year": 2024,
+      "makeId": 515,
+      "modelId": 1092045940,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:lexus-is-fsport-2024-us"
+      ]
+    },
+    {
+      "identityId": "lexus:is:third:sedan:fsport:us:2021",
+      "year": 2024,
+      "makeId": 515,
+      "modelId": 3573963307,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:lexus-is-fsport-2024-us"
+      ]
+    },
+    {
+      "identityId": "lexus:is:third:sedan:fsport:us:2021",
+      "year": 2024,
+      "makeId": 515,
+      "modelId": 5171371697,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:lexus-is-fsport-2024-us"
+      ]
+    },
+    {
+      "identityId": "lexus:is:third:sedan:fsport:us:2021",
+      "year": 2024,
+      "makeId": 515,
+      "modelId": 1753206501,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:lexus-is-fsport-2024-us"
+      ]
+    },
+    {
+      "identityId": "lexus:is:third:sedan:fsport:us:2021",
+      "year": 2024,
+      "makeId": 515,
+      "modelId": 1192085862,
+      "vehicleTypeId": 2,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:lexus-is-fsport-2024-us"
+      ]
+    },
+    {
+      "identityId": "lexus:lx600:fourth:suv:fsport:us:2022",
+      "year": 2022,
+      "makeId": 515,
+      "modelId": 2212,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "cohort:515:lx-600-f-sport:2022:US"
+      ]
+    },
+    {
+      "identityId": "lexus:lx600:fourth:suv:fsport:us:2022",
+      "year": 2022,
+      "makeId": 515,
+      "modelId": 2166581238,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "cohort:515:lx-600-f-sport:2022:US"
+      ]
+    },
+    {
+      "identityId": "lexus:lx600:fourth:suv:fsport:vn:2026",
+      "year": 2026,
+      "makeId": 515,
+      "modelId": 2212,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "cohort:515:lx-600-f-sport:2026:VN"
+      ]
+    },
+    {
+      "identityId": "lexus:lx600:fourth:suv:fsport:vn:2026",
+      "year": 2026,
+      "makeId": 515,
+      "modelId": 2166581238,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "cohort:515:lx-600-f-sport:2026:VN"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cohort:515:lx-600-f-sport:2022:US",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.lexus.com/content/dam/lexus/documents/fcv/2022_Lexus_LX_600_Press_Release.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Lexus explicitly identifies all-new US 2022 LX600 and F SPORT grade with mesh grille and exclusive 22-inch forged wheels. Exact model year and exterior derivative; no VN sales claim."
+    },
+    {
+      "id": "cohort:515:lx-570-peak-edition:2019:CN",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.lexus.com.cn/node/3625",
+      "retrievedAt": "2026-10-13",
+      "note": "Lexus China explicitly identifies 2019款 LX570 巅峰特别版 (translated Peak Special Edition), reusing 2018 special edition spindle grille, front/rear bumpers and dark mirrors. Exact China model year; not generic LX570 or a VN official trim."
+    },
+    {
+      "id": "cohort:515:lx-600-f-sport:2026:VN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.lexus.com.vn/vn/models/lx/lx-600-fsport.html/",
+      "retrievedAt": "2026-10-13",
+      "note": "Official Vietnam LX600 F Sport product/price page observed2026-10-13 confirms local trim, SUV body and distinct mesh grille/wheels. Calendar catalog observation only; no inferred MY2023/2026."
+    },
+    {
+      "id": "cohort:lexus:lx570-generation",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://pressroom.lexus.com/album/2008-lexus-lx-570-third-3rd-generation/",
+      "retrievedAt": "2026-10-13",
+      "note": "Lexus official 2008 LX570 album labels third generation. China2019 trim release identifies LX570 continuation; no intervening exterior sharing rule."
+    },
+    {
+      "id": "oem:lexus-rz-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.lexus.com/meet-the-all-new-lexus-rz-the-luxury-brands-first-battery-ev/",
+      "retrievedAt": "2026-11-05",
+      "note": "World premiere 20 April 2022 (Lexus pressroom: BEV Spindle Body replaces the spindle grille, horizontal rear lamps with spelled-out LEXUS, roof spoiler and ducktail), US release of 13 March 2023 for the 2023 RZ 450e, on sale early 2023. The 2026 RZ (pressroom 19 May 2025, on sale November 2025) adds power and an F SPORT grade with black bumper moldings, grille and spoiler; Lexus describes no exterior change for the other grades, so there is no facelift. The F SPORT trim and wheels are trim-only and ignored. Bodies: five-door crossover SUV. Launched 2023-03."
+    },
+    {
+      "id": "oem:lexus-is-third-2014",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.lexus.com/lexus-third-generation-is-sport-sedan-2014/",
+      "retrievedAt": "2026-11-13",
+      "note": "Lexus USA newsroom, 25 March 2013: debut of the third-generation IS sport sedan as model year 2014, a four-door sedan, with F SPORT offered across the range (IS 250 and IS 350). Starts the third generation in the US."
+    },
+    {
+      "id": "oem:lexus-is-minor-change-2020-jp",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://global.toyota/jp/newsroom/lexus/34258837.html",
+      "retrievedAt": "2026-11-13",
+      "note": "Toyota/Lexus Japan release, 5 November 2020: the new IS goes on sale as a minor change (マイナーチェンジ) of the compact rear-drive sedan, so the 2020 restyle (US model year 2021) stays within the third generation. The F SPORT has an exclusive F mesh spindle grille, rear spoiler, rear bumper lower garnish and staggered 19-inch wheels."
+    },
+    {
+      "id": "oem:lexus-is-fsport-2021-us",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.lexus.com/2021-lexus-is-agility-and-athleticism-expand-pure-driving-performance/",
+      "retrievedAt": "2026-11-13",
+      "note": "Lexus USA newsroom, 15 June 2020: the 2021 IS (US, model year 2021, on sale late 2020). F SPORT only on the IS 350; F SPORT exterior differs from the other grades in a unique front bumper, rear bumper, grille surround and F mesh grille pattern with a grille-bottom intake, rear lip spoiler, rocker molding, 19-inch F SPORT wheels, F SPORT exhaust and diffuser, and F SPORT badges on the sides and rear. Carbon mirror caps and spoiler only with the Dynamic Handling Package (option, not recorded)."
+    },
+    {
+      "id": "oem:lexus-is-fsport-2022-us",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.lexus.com/whats-new-2022-lexus-is-300-350/",
+      "retrievedAt": "2026-11-13",
+      "note": "Lexus USA newsroom, 10 September 2021: What's New 2022 IS 300, 350 (US, model year 2022). F SPORT only on the IS 350; repeats the F SPORT front bumper, rear bumper, grille surround, rear lip spoiler, rocker molding, 19-inch wheels, exhaust and diffuser, and F SPORT badges."
+    },
+    {
+      "id": "oem:lexus-is-fsport-2023-us",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.lexus.com/whats-new-2023-is-300-350-500/",
+      "retrievedAt": "2026-11-13",
+      "note": "Lexus USA newsroom, 14 September 2022: What's New 2023 IS 300/350/500 (US, model year 2023). IS 350 F SPORT continues (RWD and AWD) with F SPORT bumpers, grille, rear lip spoiler, badging and 19-inch F SPORT wheels; adds the separate IS 350 F SPORT Design grade (not recorded here). The IS 500 F SPORT Performance is its own model."
+    },
+    {
+      "id": "oem:lexus-is-fsport-2024-us",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.lexus.com/whats-new-2024-lexus-is-300-350-500/",
+      "retrievedAt": "2026-11-13",
+      "note": "Lexus USA newsroom, 12 October 2023: What's New 2024 IS 300/350/500 (US, model year 2024). The IS 300 adds F SPORT (RWD and AWD) beside the IS 350 F SPORT; F SPORT front bumper, rear bumper, grille surround, rear lip spoiler, rocker molding, 19-inch wheels and side F SPORT badges."
+    }
+  ]
+}

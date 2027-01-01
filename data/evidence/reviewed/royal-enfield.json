@@ -1,0 +1,12 @@
+{
+  "make": "ROYAL ENFIELD",
+  "makeId": 3395073354,
+  "evidence": [
+    {"url":"https://www.royalenfield.com/content/dam/royal-enfield/india/our-world/news-and-media/news/product-launches/gt-2024/press-release-continental-gt-cup-finals.pdf","note":"Royal Enfield India 2024 GT Cup release describes marketed Continental GT 650 twin separately from other models. Calendar catalog year only; not Continental GT 535."},
+    {"url":"https://www.royalenfield.com/in/en/motorcycles/new-himalayan/","note":"Official India priced Himalayan 450 page observed 2026-10-13. Catalog observation year only; earlier 411 is not an alias."}
+  ],
+  "entries": [
+    {"model":"Continental GT 650","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2024],"evidence":0},
+    {"model":"Himalayan 450","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2026],"evidence":1}
+  ]
+}

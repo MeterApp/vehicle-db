@@ -1,0 +1,14 @@
+[
+  {"query":"2015 Polaris Slingshot","cohort":"synthetic","options":{"market":"US","vehicleTypeId":1},"expectedStatus":"MATCHED"},
+  {"query":"2016 Polaris Slingshot","cohort":"synthetic","options":{"market":"US","vehicleTypeId":1},"expectedStatus":"MATCHED"},
+  {"query":"2017 Polaris Slingshot","cohort":"synthetic","options":{"market":"US","vehicleTypeId":1},"expectedStatus":"MATCHED"},
+  {"query":"2018 Polaris Slingshot","cohort":"synthetic","options":{"market":"US","vehicleTypeId":1},"expectedStatus":"MATCHED"},
+  {"query":"2019 Polaris Slingshot","cohort":"synthetic","options":{"market":"US","vehicleTypeId":1},"expectedStatus":"MATCHED"},
+  {"query":"2020 Polaris Slingshot","cohort":"synthetic","options":{"market":"US","vehicleTypeId":1},"expectedStatus":"MATCHED"},
+  {"query":"2021 Polaris Slingshot","cohort":"synthetic","options":{"market":"US","vehicleTypeId":1},"expectedStatus":"MATCHED"},
+  {"query":"2022 Polaris Slingshot","cohort":"synthetic","options":{"market":"US","vehicleTypeId":1},"expectedStatus":"MATCHED"},
+  {"query":"2023 Polaris Slingshot","cohort":"synthetic","options":{"market":"US","vehicleTypeId":1},"expectedStatus":"MATCHED"},
+  {"query":"2024 Polaris Slingshot","cohort":"synthetic","options":{"market":"US","vehicleTypeId":1},"expectedStatus":"MATCHED"},
+  {"query":"2025 Polaris Slingshot","cohort":"synthetic","options":{"market":"US","vehicleTypeId":1},"expectedStatus":"MATCHED"},
+  {"query":"2026 Polaris Slingshot","cohort":"synthetic","options":{"market":"US","vehicleTypeId":1},"expectedStatus":"MATCHED"}
+]

@@ -1,0 +1,10 @@
+{
+  "make": "AURORA CARS LTD",
+  "makeId": 2296662979,
+  "evidence": [
+    {"url":"https://web.archive.org/web/20251130234524id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"The EPA fuel economy file, read in its archived copy of 2025-11-30, lists 'Aurora' in the class 'Two Seaters' as a 1988 model (record 4118). The two-seater of Aurora Cars Ltd, not the Oldsmobile Aurora. Model year 1988, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."}
+  ],
+  "entries": [
+    {"model":"Aurora","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1988],"evidence":0}
+  ]
+}

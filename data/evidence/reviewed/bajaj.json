@@ -1,0 +1,22 @@
+{
+  "make": "BAJAJ",
+  "makeId": 2485975730,
+  "evidence": [
+    {"url":"https://www.bajajauto.com/corporate/media-centre/press-releases/2025-dominar-launched-with-ride-by-wire-ride-modes-and-touring-accessories","note":"Bajaj explicitly names the 2025 Dominar 250 and 400 models in its July 4, 2025 India launch release; the two engine models remain distinct."},
+    {"url":"https://www.bajajauto.com/","note":"Official India priced model range observed 2026-10-13 lists these exact engine/series names. Calendar catalog observation only; no 2025 lighting revision or previous generation equivalence inferred."},
+    {"url":"https://cdn.bajajauto.com/pdf/Owner%27s-Manual-Avenger-160-BSVI.pdf","note":"Official Avenger160 Street BS-VI owner manual cover revision03 March2021. Calendar manual/catalog edition only; Avenger160 request needs BSIV/BSVI and exact year before visual selection."},
+    {"url":"https://web.archive.org/web/20250512212147/https://www.bajajauto.com/en-np/three-wheelers/re-4s-petrol","note":"Bajaj Auto official Nepal country product page for the RE 4S Petrol passenger three-wheeler (bajajauto.com/en-np/three-wheelers/re-4s-petrol), Internet Archive capture 2025-05-12 (also 2025-07-08 and 2025-09-16; the same product page exists for AE, BD and KE in 2025): titled 'RE 4S Petrol | Bajaj Auto - Nepal' with power, colours and features. Calendar catalog observation for Nepal in 2025 only; not a factory model year. Same nameplate as the published RE 4S row (re-4s-petrol/cng/lpg aggregate to RE 4S). No trim or visual-generation inference. Facts only; no text or images copied. Retrieved 2026-12-15."},
+    {"url":"https://web.archive.org/web/20250117212236/https://www.bajajauto.com/three-wheelers/re","note":"Bajaj Auto official Indian product page for the RE passenger auto rickshaw (bajajauto.com/three-wheelers/re), Internet Archive capture 2025-01-17 (also 2025-05-12 /specifications): titled 'Bajaj RE - Price, Mileage, Features, Colours | Bajaj Three Wheelers', presenting the RE 4-stroke auto for sale in India. Calendar catalog observation for India in 2025 only; not a factory model year. Same nameplate as the published RE row; fuel options do not create models. No trim or visual-generation inference. Facts only; no text or images copied. Retrieved 2026-12-15. Bajaj Auto also names RE as a current combustion-engine auto in its domestic commercial vehicle discussion on May 29, 2025 (page 4 of https://www.bajajauto.com/-/media/images/bajajauto/media-kit/press-release/new-quarter-results/fy2024-25/bajaj-auto-earnings-call-q4-fy25.pdf, checked 2027-01-01)."}
+  ],
+  "entries": [
+    {"model":"Avenger 160 Street","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2021],"evidence":2},
+    {"model":"Dominar 250","vehicleTypeId":1,"market":"IN","yearBasis":"model-year","years":[2025],"evidence":0},
+    {"model":"Dominar 400","vehicleTypeId":1,"market":"IN","yearBasis":"model-year","years":[2025],"evidence":0},
+    {"model":"Pulsar 125","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2026],"evidence":1},
+    {"model":"Pulsar 150","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2026],"evidence":1},
+    {"model":"Pulsar N160","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2026],"evidence":1},
+    {"model":"Pulsar NS200","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2026],"evidence":1},
+    {"model":"RE","vehicleTypeId":10001,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":4},
+    {"model":"RE 4S","vehicleTypeId":10001,"market":"NP","yearBasis":"catalog-year","years":[2025],"evidence":3}
+  ]
+}

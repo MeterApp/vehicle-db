@@ -1,0 +1,10 @@
+{
+  "make": "FOXTRON",
+  "makeId": 2041541100,
+  "evidence": [
+    {"url":"https://www.foxtronev.com/models/explore/bria","note":"Foxtron Vehicle Technologies' official Taiwan site offers the FOXTRON BRIA (\"Electric Crossover SUV\") for order and test drive, retrieved 2026-12-24; the site content also names a 2026 Taiwan Car Of The Year award for the BRIA and a purchase offer to the end of July. The same model page address was captured by the Internet Archive on 2026-02-06, 2026-04-11, 2026-05-24, 2026-06-13, 2026-08-12 and 2026-09-16. Independent check: Taiwanese registration reporting (https://cars.tvbs.com.tw/car-news/301367) describes customer deliveries planned for early 2026 after a December 2025 launch, with the first registrations mostly dealer and company cars, so 2025 is not claimed. Calendar sales year in Taiwan only, not a factory model year. The Elegant, Emerge and Pioneer grades are not separate models; the Mitsubishi ASX VR-e is not claimed. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-24."}
+  ],
+  "entries": [
+    {"model":"Bria","vehicleTypeId":7,"market":"TW","yearBasis":"catalog-year","years":[2026],"evidence":0}
+  ]
+}

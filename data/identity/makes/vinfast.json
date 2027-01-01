@@ -1,0 +1,360 @@
+{
+  "make": "VINFAST",
+  "makeId": 11366,
+  "identities": [
+    {
+      "id": "catalog:11366:ec-van",
+      "kind": "line",
+      "makeId": 11366,
+      "vehicleTypeId": 3,
+      "name": "EC Van",
+      "names": [
+        "EC Van"
+      ],
+      "evidenceIds": [
+        "coverage:7"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "VN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "vinfast:vf-8",
+      "kind": "line",
+      "makeId": 11366,
+      "vehicleTypeId": 7,
+      "name": "VF 8",
+      "names": [
+        "VF 8"
+      ],
+      "evidenceIds": [
+        "oem:vinfast-vf-8-first"
+      ]
+    },
+    {
+      "id": "vinfast:vf-8:first",
+      "kind": "generation",
+      "makeId": 11366,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "vinfast:vf-8",
+      "evidenceIds": [
+        "oem:vinfast-vf-8-first"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "vinfast:vf-9",
+      "kind": "line",
+      "makeId": 11366,
+      "vehicleTypeId": 7,
+      "name": "VF 9",
+      "names": [
+        "VF 9"
+      ],
+      "evidenceIds": [
+        "oem:vinfast-vf-9-first"
+      ]
+    },
+    {
+      "id": "vinfast:vf-9:first",
+      "kind": "generation",
+      "makeId": 11366,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "vinfast:vf-9",
+      "evidenceIds": [
+        "oem:vinfast-vf-9-first"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "catalog:11366:ec-van",
+      "year": 2025,
+      "makeId": 11366,
+      "modelId": 1450051149,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "coverage:7"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-8",
+      "year": 2022,
+      "makeId": 11366,
+      "modelId": 30336,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-8-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-8",
+      "year": 2023,
+      "makeId": 11366,
+      "modelId": 30336,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-8-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-8:first",
+      "year": 2023,
+      "makeId": 11366,
+      "modelId": 30336,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-8-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-8",
+      "year": 2024,
+      "makeId": 11366,
+      "modelId": 30336,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-8-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-8:first",
+      "year": 2024,
+      "makeId": 11366,
+      "modelId": 30336,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-8-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-8",
+      "year": 2025,
+      "makeId": 11366,
+      "modelId": 30336,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-8-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-8:first",
+      "year": 2025,
+      "makeId": 11366,
+      "modelId": 30336,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-8-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-8",
+      "year": 2026,
+      "makeId": 11366,
+      "modelId": 30336,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-8-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-8:first",
+      "year": 2026,
+      "makeId": 11366,
+      "modelId": 30336,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-8-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-8",
+      "year": 2027,
+      "makeId": 11366,
+      "modelId": 30336,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-8-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-8:first",
+      "year": 2027,
+      "makeId": 11366,
+      "modelId": 30336,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-8-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-9",
+      "year": 2022,
+      "makeId": 11366,
+      "modelId": 30337,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-9-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-9",
+      "year": 2023,
+      "makeId": 11366,
+      "modelId": 30337,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-9-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-9:first",
+      "year": 2023,
+      "makeId": 11366,
+      "modelId": 30337,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-9-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-9",
+      "year": 2024,
+      "makeId": 11366,
+      "modelId": 30337,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-9-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-9:first",
+      "year": 2024,
+      "makeId": 11366,
+      "modelId": 30337,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-9-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-9",
+      "year": 2025,
+      "makeId": 11366,
+      "modelId": 30337,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-9-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-9:first",
+      "year": 2025,
+      "makeId": 11366,
+      "modelId": 30337,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-9-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-9",
+      "year": 2026,
+      "makeId": 11366,
+      "modelId": 30337,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-9-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-9:first",
+      "year": 2026,
+      "makeId": 11366,
+      "modelId": 30337,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-9-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-9",
+      "year": 2027,
+      "makeId": 11366,
+      "modelId": 30337,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-9-first"
+      ]
+    },
+    {
+      "identityId": "vinfast:vf-9:first",
+      "year": 2027,
+      "makeId": 11366,
+      "modelId": 30337,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:vinfast-vf-9-first"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "coverage:7",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://static-cms-prod.vinfastauto.com/20250603_thong-bao-chinh-sach-thuc-day-ban-hang-thang-05.2025.pdf",
+      "retrievedAt": "2026-10-12",
+      "note": "VinFast May 2025 sales policy explicitly offers EC Van preorders May 25-30, 2025. Cargo van; marketed catalog year only, not MY2025 proof."
+    },
+    {
+      "id": "oem:vinfast-vf-8-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://vinfastauto.us/newsroom/press-release/vinfast-officially-delivers-first-vf-8-city-edition-vehicles-to-us-customers",
+      "retrievedAt": "2026-11-05",
+      "note": "VinFast delivered the first VF 8 City Edition vehicles to US customers on 1 March 2023 (999 cars imported the previous December); later US years (2024-2027 Eco/Plus) keep the body. Catalog 2022 (an early NHTSA year) stays exact as before. VinFast's 6 June 2026 release announces a next-generation VF 8 on a new platform with deliveries in Vietnam from July 2026; the US 2027 VF 8 Eco/Plus offers do not say it is that car, so it is not entered. Bodies: five-door mid-size crossover SUV. Launched 2023-03."
+    },
+    {
+      "id": "oem:vinfast-vf-9-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://vinfastauto.us/newsroom/press-release/vinfast-vf-9-has-epa-rated-battery-ranges-of-330291-miles-ecoplus-trim",
+      "retrievedAt": "2026-11-05",
+      "note": "VinFast's 21 August 2023 release says the VF 9 was already delivered in Vietnam and was expected in North America in Q4 2023; Vietnam deliveries began in spring 2023 (month unverified). No exterior update through the 2027 US model year. Catalog 2022 (an early NHTSA year) stays exact as before. Bodies: five-door full-size three-row SUV. Launched 2023-03."
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "make": "VAUXHALL",
+  "makeId": 100101,
+  "identities": [
+    {
+      "id": "vauxhall:mokka",
+      "kind": "line",
+      "makeId": 100101,
+      "vehicleTypeId": 2,
+      "name": "Mokka",
+      "names": [],
+      "evidenceIds": [
+        "oem:vauxhall-mokka-2021"
+      ]
+    },
+    {
+      "id": "vauxhall:mokka:2021",
+      "kind": "generation",
+      "makeId": 100101,
+      "vehicleTypeId": 2,
+      "name": "Mokka launched in 2021 (United Kingdom)",
+      "names": [],
+      "parentId": "vauxhall:mokka",
+      "evidenceIds": [
+        "oem:vauxhall-mokka-2021",
+        "oem:vauxhall-mokka-2024-facelift"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "markets": [
+        "GB"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "vauxhall:mokka:2021:original",
+      "kind": "visual",
+      "makeId": 100101,
+      "vehicleTypeId": 2,
+      "name": "Vauxhall Mokka as launched in 2021 (United Kingdom)",
+      "names": [],
+      "parentId": "vauxhall:mokka:2021",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:vauxhall-mokka-2021",
+        "oem:vauxhall-mokka-2024-facelift"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "markets": [
+        "GB"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "vauxhall:corsa",
+      "kind": "line",
+      "makeId": 100101,
+      "vehicleTypeId": 2,
+      "name": "Corsa",
+      "names": [],
+      "evidenceIds": [
+        "oem:opel-vauxhall-corsa-2019-generation"
+      ]
+    },
+    {
+      "id": "vauxhall:corsa:2019",
+      "kind": "generation",
+      "makeId": 100101,
+      "vehicleTypeId": 2,
+      "name": "Corsa generation built from 2019 (United Kingdom)",
+      "names": [],
+      "parentId": "vauxhall:corsa",
+      "evidenceIds": [
+        "oem:opel-vauxhall-corsa-2019-generation",
+        "oem:vauxhall-corsa-gb-2024",
+        "oem:vauxhall-corsa-gb-2025"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "markets": [
+        "GB"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "vauxhall:corsa:2019:facelift-2023",
+      "kind": "visual",
+      "makeId": 100101,
+      "vehicleTypeId": 2,
+      "name": "Vauxhall Corsa 2023 Vizor front (United Kingdom)",
+      "names": [],
+      "parentId": "vauxhall:corsa:2019",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:vauxhall-corsa-2023-front",
+        "oem:vauxhall-corsa-gb-2024",
+        "oem:vauxhall-corsa-gb-2025"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "markets": [
+        "GB"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "vauxhall:astra",
+      "kind": "line",
+      "makeId": 100101,
+      "vehicleTypeId": 2,
+      "name": "Astra",
+      "names": [],
+      "evidenceIds": [
+        "oem:vauxhall-astra-2021-reveal"
+      ]
+    },
+    {
+      "id": "vauxhall:astra:2021",
+      "kind": "generation",
+      "makeId": 100101,
+      "vehicleTypeId": 2,
+      "name": "Eighth Vauxhall Astra generation (United Kingdom)",
+      "names": [],
+      "parentId": "vauxhall:astra",
+      "evidenceIds": [
+        "oem:vauxhall-astra-2021-reveal",
+        "oem:vauxhall-astra-2026-facelift"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "markets": [
+        "GB"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "vauxhall:astra:2021:original",
+      "kind": "visual",
+      "makeId": 100101,
+      "vehicleTypeId": 2,
+      "name": "Vauxhall Astra as revealed in 2021 (United Kingdom)",
+      "names": [],
+      "parentId": "vauxhall:astra:2021",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:vauxhall-astra-2021-reveal",
+        "oem:vauxhall-astra-gb-pictures",
+        "oem:vauxhall-astra-2026-facelift"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "markets": [
+        "GB"
+      ],
+      "yearBasis": "catalog-year"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "vauxhall:mokka:2021:original",
+      "year": 2021,
+      "makeId": 100101,
+      "modelId": 4572301837,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:vauxhall-mokka-2021",
+        "oem:vauxhall-mokka-2024-facelift"
+      ]
+    },
+    {
+      "identityId": "vauxhall:mokka:2021:original",
+      "year": 2022,
+      "makeId": 100101,
+      "modelId": 4572301837,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:vauxhall-mokka-2021",
+        "oem:vauxhall-mokka-2024-facelift"
+      ]
+    },
+    {
+      "identityId": "vauxhall:mokka:2021:original",
+      "year": 2023,
+      "makeId": 100101,
+      "modelId": 4572301837,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:vauxhall-mokka-2021",
+        "oem:vauxhall-mokka-2024-facelift"
+      ]
+    },
+    {
+      "identityId": "vauxhall:mokka:2021:original",
+      "year": 2024,
+      "makeId": 100101,
+      "modelId": 4572301837,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:vauxhall-mokka-2021",
+        "oem:vauxhall-mokka-2024-facelift"
+      ]
+    },
+    {
+      "identityId": "vauxhall:corsa:2019:facelift-2023",
+      "year": 2024,
+      "makeId": 100101,
+      "modelId": 4679894736,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:vauxhall-corsa-gb-2024",
+        "oem:vauxhall-corsa-gb-2025"
+      ]
+    },
+    {
+      "identityId": "vauxhall:corsa:2019:facelift-2023",
+      "year": 2025,
+      "makeId": 100101,
+      "modelId": 4679894736,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:vauxhall-corsa-gb-2024",
+        "oem:vauxhall-corsa-gb-2025"
+      ]
+    },
+    {
+      "identityId": "vauxhall:astra:2021:original",
+      "year": 2022,
+      "makeId": 100101,
+      "modelId": 4736839337,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:vauxhall-astra-2021-reveal",
+        "oem:vauxhall-astra-2026-facelift"
+      ]
+    },
+    {
+      "identityId": "vauxhall:astra:2021:original",
+      "year": 2023,
+      "makeId": 100101,
+      "modelId": 4736839337,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:vauxhall-astra-2021-reveal",
+        "oem:vauxhall-astra-2026-facelift"
+      ]
+    },
+    {
+      "identityId": "vauxhall:astra:2021:original",
+      "year": 2024,
+      "makeId": 100101,
+      "modelId": 4736839337,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:vauxhall-astra-2021-reveal",
+        "oem:vauxhall-astra-2026-facelift"
+      ]
+    },
+    {
+      "identityId": "vauxhall:astra:2021:original",
+      "year": 2025,
+      "makeId": 100101,
+      "modelId": 4736839337,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:vauxhall-astra-2021-reveal",
+        "oem:vauxhall-astra-2026-facelift"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:vauxhall-mokka-2024-facelift",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20260613151239/https://www.media.stellantis.com/uk-en/vauxhall/press/vauxhall-reveals-new-mokka-with-crisper-more-modern-design",
+      "retrievedAt": "2026-11-12",
+      "note": "Vauxhall release, 22 October 2024 (Internet Archive capture 2026-06-13): Vauxhall reveals the new-look Mokka with a new LED lighting signature. The Mokka launched in 2021 is therefore the car in UK showrooms until late 2024; 2024 holds both."
+    },
+    {
+      "id": "oem:vauxhall-corsa-gb-2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20260615134224/https://www.media.stellantis.com/uk-en/vauxhall/press/vauxhall-opens-orders-for-2025-corsa-yes-edition",
+      "retrievedAt": "2026-11-12",
+      "note": "Vauxhall release, 5 February 2025 (Internet Archive capture 2026-06-15): orders open for the 2025 Corsa YES Edition, from £18,995. The Corsa is on sale in the United Kingdom in calendar year 2025."
+    },
+    {
+      "id": "oem:vauxhall-astra-2026-facelift",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20260613032948/https://www.media.stellantis.com/uk-en/vauxhall/press/vauxhall-announces-new-astra-and-astra-sports-tourer-for-2026",
+      "retrievedAt": "2026-11-12",
+      "note": "Vauxhall release, 10 December 2025 (Internet Archive capture 2026-06-13): the new Astra and Astra Sports Tourer for 2026, with a new Vizor design and a permanently illuminated Griffin logo. The Astra revealed in 2021 is therefore the car on sale in the United Kingdom to the end of 2025."
+    }
+  ]
+}

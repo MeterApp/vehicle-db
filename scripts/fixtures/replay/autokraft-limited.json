@@ -1,0 +1,6 @@
+[
+  {"query":"1986 Autokraft Limited A.C. Mkiv","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Cobra GT Roadster"]},
+  {"query":"1987 Autokraft Limited A.C. Mkiv","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Cobra GT Roadster"]},
+  {"query":"1992 Autokraft Limited A.C. Mark IV","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Cobra GT Roadster"]},
+  {"query":"1993 Autokraft Limited A.C. Mark IV","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Cobra GT Roadster"]}
+]
