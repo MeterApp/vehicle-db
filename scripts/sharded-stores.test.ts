@@ -45,5 +45,6 @@ describe("sharded curated stores", () => {
     expect(report.changedIds).toEqual([]);
     expect(report.changedMakes).toEqual([]);
     expect(report.changedFirstSelections).toEqual([]);
-  });
+    // Compiles the whole catalog from a git archive: about 5 s on a CI runner, which is the default limit.
+  }, 60_000);
 });
