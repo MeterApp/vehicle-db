@@ -273,6 +273,99 @@
         "BR"
       ],
       "yearBasis": "model-year"
+    },
+    {
+      "id": "ford:f-150",
+      "kind": "line",
+      "makeId": 460,
+      "vehicleTypeId": 3,
+      "name": "F-150",
+      "names": [],
+      "evidenceIds": [
+        "oem:ford-us-f150-order-guide-2026"
+      ]
+    },
+    {
+      "id": "ford:f-150:fourteenth",
+      "kind": "generation",
+      "makeId": 460,
+      "vehicleTypeId": 3,
+      "name": "Fourteenth generation F-150",
+      "names": [],
+      "parentId": "ford:f-150",
+      "evidenceIds": [
+        "oem:ford-us-f150-order-guide-2026"
+      ]
+    },
+    {
+      "id": "ford:f-150:fourteenth:supercrew",
+      "kind": "derivative",
+      "makeId": 460,
+      "vehicleTypeId": 3,
+      "name": "F-150 SuperCrew",
+      "names": [],
+      "parentId": "ford:f-150:fourteenth",
+      "bodyStyle": "pickup",
+      "evidenceIds": [
+        "oem:ford-us-f150-order-guide-2026"
+      ]
+    },
+    {
+      "id": "ford:f-150:fourteenth:supercrew:xlt:us:2026",
+      "kind": "specification",
+      "makeId": 460,
+      "vehicleTypeId": 3,
+      "name": "F-150 XLT",
+      "names": [],
+      "parentId": "ford:f-150:fourteenth:supercrew",
+      "years": [
+        2026
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "pickup",
+      "specification": {
+        "trim": "XLT",
+        "rawText": "F-150 XLT (SuperCrew, equipment group 300A)"
+      },
+      "evidenceIds": [
+        "oem:ford-us-f150-order-guide-2026",
+        "oem:ford-us-f150-xlt-2026",
+        "oem:ford-us-f150-lariat-2026"
+      ]
+    },
+    {
+      "id": "ford:f-150:fourteenth:supercrew:xlt:us:2026:exterior",
+      "kind": "visual",
+      "makeId": 460,
+      "vehicleTypeId": 3,
+      "name": "F-150 XLT",
+      "names": [],
+      "parentId": "ford:f-150:fourteenth:supercrew:xlt:us:2026",
+      "years": [
+        2026
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "pickup",
+      "appearanceRevision": "XLT exterior on the 2026 F-150: black grille with black mesh and a chrome center bar, body-color front bumper, black mirror caps and door handles, LED reflector headlamps, 17-inch (4x2) or 18-inch (4x4) painted wheels",
+      "exteriorDifferences": [
+        "grille",
+        "front_bumper",
+        "wheels",
+        "mirrors",
+        "lamps",
+        "trim_color"
+      ],
+      "evidenceIds": [
+        "oem:ford-us-f150-order-guide-2026",
+        "oem:ford-us-f150-xlt-2026",
+        "oem:ford-us-f150-lariat-2026"
+      ]
     }
   ],
   "aliases": [
@@ -765,6 +858,19 @@
       "evidenceIds": [
         "ford:ka-sedan-br:2020-09"
       ]
+    },
+    {
+      "identityId": "ford:f-150:fourteenth:supercrew:xlt:us:2026",
+      "year": 2026,
+      "makeId": 460,
+      "modelId": 5211472909,
+      "vehicleTypeId": 3,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:ford-us-f150-order-guide-2026",
+        "oem:ford-us-f150-xlt-2026",
+        "oem:ford-us-f150-lariat-2026"
+      ]
     }
   ],
   "evidence": [
@@ -879,6 +985,27 @@
       "url": "https://web.archive.org/web/20200923234204/https://www.ford.com.br/carros/ka-sedan/",
       "retrievedAt": "2026-11-23",
       "note": "Official Ford Brasil model page titled 'Ka Sedan 2020' captured 2020-09-23, headed 'Explore o KA SEDAN 2021'. Model years 2020 and 2021, Brazil."
+    },
+    {
+      "id": "oem:ford-us-f150-order-guide-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/order-guides/2026_Ford_F-150_Order_Guide.pdf",
+      "retrievedAt": "2027-01-01",
+      "note": "Ford's US order guide for the 2026 F-150: the XLT, offered as SuperCab and SuperCrew, has body-color front and rear bumpers, black door and tailgate handles and painted 17-inch (4x2) or 18-inch (4x4) aluminum wheels as standard (group 300A). Chrome bumpers are an option or part of a higher group. The Lariat has chrome mirror caps and a grille with chrome center bars and surround."
+    },
+    {
+      "id": "oem:ford-us-f150-xlt-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.ford.com/trucks/f150/2026/models/xlt/",
+      "retrievedAt": "2027-01-01",
+      "note": "Ford's US page for the 2026 F-150 XLT, standard features: black painted grille with black mesh and a chrome center bar, body-color front bumper, black mirror caps, LED reflector headlamps. It lists a chrome rear bumper, which the order guide does not, so the rear bumper is not recorded as a difference."
+    },
+    {
+      "id": "oem:ford-us-f150-lariat-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.ford.com/trucks/f150/2026/models/lariat/",
+      "retrievedAt": "2027-01-01",
+      "note": "Ford's US page for the 2026 F-150 Lariat, standard features: grille with chrome bars and a chrome surround, chrome front bumper, chrome mirror caps and door handles, LED projector headlamps."
     }
   ],
   "visualCompatibility": [

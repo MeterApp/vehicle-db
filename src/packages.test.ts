@@ -57,6 +57,15 @@ describe("appearance packages (bundled)", () => {
     }
     expect(getAppearancePackages({ ...CANYON, year: 2020 })).toEqual([]);
   });
+  test("F-150 XLT (US 2026) sits on the SuperCrew row alone", () => {
+    const SUPERCREW = { makeId: 460, modelId: 5211472909, market: "US" };
+    const [pkg, ...rest] = getAppearancePackages({ ...SUPERCREW, year: 2026 });
+    expect(rest).toEqual([]);
+    expect(pkg).toMatchObject({ slug: "xlt", name: "XLT", years: [2026], markets: ["US"], yearBasis: "model-year" });
+    expect(pkg.exteriorDifferences).toEqual(["grille", "front_bumper", "wheels", "mirrors", "lamps", "trim_color"]);
+    for (const year of [2025, 2027]) expect(getAppearancePackages({ ...SUPERCREW, year })).toEqual([]);
+    for (const modelId of [1801, 3568363010]) expect(getAppearancePackages({ ...SUPERCREW, modelId, year: 2026 })).toEqual([]);
+  });
   test("invalid input returns no packages", () => {
     expect(getAppearancePackages({ makeId: LEXUS, modelId: IS, year: 2022.5, market: "US" })).toEqual([]);
     expect(getAppearancePackages({ makeId: NaN, modelId: IS, year: 2022, market: "US" })).toEqual([]);
