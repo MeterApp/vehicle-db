@@ -1,0 +1,25 @@
+{
+  "sourceId": "nhtsa-vpic",
+  "sourceUrl": "https://vpic.nhtsa.dot.gov/api/",
+  "retrievedAt": "2026-09-22",
+  "license": "U.S. government public data",
+  "basis": "Exact designations in the vPIC model-year snapshot. Classify only the wording carried by the register. No conclusion about production or actual bodies sold.",
+  "groups": [
+    {"make": "ATLANTA FABRICATING & EQUIPMENT CO", "kind": "make-only", "models": ["Atlanta Fabricating & Equipment Co"]},
+    {"make": "AUTOCAR LTD", "kind": "make-only", "models": ["Autocar Ltd"]},
+    {"make": "AUTODELTA USA INC", "kind": "make-only", "models": ["Autodelta USA Inc"]},
+    {"make": "BAKKURA MOBILITY", "kind": "make-only", "models": ["Bakkura Mobility"]},
+    {"make": "CX AUTOMOTIVE", "kind": "make-only", "models": ["CX Automotive"]},
+    {"make": "BBC", "kind": "vehicle-class", "models": ["BBC Passenger Car"]},
+    {"make": "AVERA MOTORS", "kind": "body-style", "models": ["Coupe", "Crossover", "Open Top", "Roadster"]},
+    {"make": "BLUE BIRD", "kind": "incomplete-vehicle", "models": ["Chassis Only", "Shell All American", "Shell BB Conventional", "Shell Commercial Series", "Shell TC2000", "Shell Wanderlodge"]},
+    {"make": "BYD", "kind": "incomplete-vehicle", "models": ["Electric Truck Chassis", "Fuel Cell Truck Chassis"]},
+    {"make": "BYD", "kind": "vehicle-class", "models": ["Electric Truck", "Electric Truck Tractor", "Fuel Cell Truck", "Fuel Cell Truck Tractor"]},
+    {"make": "ARMBRUSTER STAGEWAY", "kind": "other-make-prefix", "models": [
+      "Buick First Call", "Buick Funeral Car", "Buick Limousine", "Buick Ski Cruiser",
+      "Cadillac First Call", "Cadillac Funeral Car", "Cadillac Limousine", "Cadillac Ski Cruiser",
+      "Lincoln First Call", "Lincoln Funeral Car", "Lincoln Limousine", "Lincoln Ski Cruiser",
+      "Mercedes First Call", "Mercedes Funeral Car", "Mercedes Limousine", "Mercedes Ski Cruiser"
+    ]}
+  ]
+}

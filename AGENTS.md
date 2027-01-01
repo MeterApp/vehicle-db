@@ -101,7 +101,7 @@ register's misspelling goes into `data/evidence/register-name-exclusions.json` b
 
    ```bash
    pnpm install --frozen-lockfile --prefer-offline
-   pnpm run build:data && git diff --exit-code -- data/compact.json src/data.ts src/identity-data.ts src/market-data.ts
+   pnpm run build:data && git diff --exit-code -- data/compact.json src/data.ts src/identity-data.ts src/market-data.ts src/label-data.ts
    pnpm run check:compatibility <prior-release-ref>   # for example v2.51.0
    pnpm run years check <prior-release-ref>
    pnpm run replay

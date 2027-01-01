@@ -1,5 +1,29 @@
 [
   {
+    "query": "2024 Benelli Leoncino",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "LEONCINO 500",
+      "LEONCINO 800"
+    ]
+  },
+  {
+    "query": "2024 Yamaha MT",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "MT-07",
+      "MT-09"
+    ]
+  },
+  {
     "query": "2018 Chevrolet Cavalier",
     "cohort": "synthetic",
     "options": {
