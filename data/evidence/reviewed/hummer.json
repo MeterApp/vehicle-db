@@ -1,0 +1,10 @@
+{
+  "make": "HUMMER",
+  "makeId": 951,
+  "evidence": [
+    {"url":"https://en.wikipedia.org/wiki/Hummer_H2","note":"The H2 SUT is the four-door pickup of the H2, with an open cargo bed and midgate; the article dates its introduction to the 2005 model year and the H2 line's end to the 2009 model year. NHTSA's vehicle list names an H2 SUT for 2005 and an H2 four-door pickup for 2007, 2008 and 2009 (https://api.nhtsa.gov/products/vehicle/models?modelYear=2005&make=HUMMER&issueType=r). Not the closed H2 SUV or the H3T. No drivetrain, engine or equipment grade claimed. Model year, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."}
+  ],
+  "entries": [
+    {"model":"H2 SUT","vehicleTypeId":3,"market":"US","yearBasis":"model-year","years":[[2005,2009]],"evidence":0}
+  ]
+}

@@ -1,0 +1,4 @@
+[
+  {"query":"2005 Hummer H2 SUT","cohort":"synthetic","options":{"market":"US","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["H2","H3","H3T"]},
+  {"query":"2009 Hummer H2 SUT","cohort":"synthetic","options":{"market":"US","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["H2","H3","H3T"]}
+]
