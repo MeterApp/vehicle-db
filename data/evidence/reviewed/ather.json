@@ -1,0 +1,18 @@
+{
+  "make": "ATHER",
+  "makeId": 3622210114,
+  "evidence": [
+    {"url":"https://www.atherenergy.com/electric-scooter-all-models","note":"Official India bookable model list observed 2026-10-13 names 450 Apex, 450X and Rizta with S/Z variants. Calendar catalog observation only; battery/year/generation and Rizta variant remain to be established."},
+    {"url":"https://media.atherenergy.com/Ather-Energy-Prospectus.pdf#page=66","note":"Prospectus physical page 66 (printed 61) lists Ather 450X battery variants with New Delhi prices as at December 31, 2024 and sales during that period. Scooter family only; battery/generation/body resolution remains unverified. Calendar-year evidence, not factory model year."},
+    {"url":"https://media.atherenergy.com/Ather-Energy-Prospectus.pdf#page=66","note":"Prospectus physical page 66 (printed 61) lists Ather 450 Apex with New Delhi prices as at December 31, 2024 and sales during that period. Scooter family only; battery/generation/body resolution remains unverified. Calendar-year evidence, not factory model year."},
+    {"url":"https://media.atherenergy.com/Ather-Energy-Prospectus.pdf#page=66","note":"Prospectus physical page 66 (printed 61) lists Ather Rizta S and Rizta Z with New Delhi prices as at December 31, 2024 and sales during that period. Scooter family only; battery/generation/body resolution remains unverified. Calendar-year evidence, not factory model year."}
+  ],
+  "entries": [
+    {"model":"450 Apex","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2024],"evidence":2,"makeId":4809200172},
+    {"model":"450 Apex","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2026],"evidence":0},
+    {"model":"450X","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2024],"evidence":1,"makeId":4809200172},
+    {"model":"450X","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2026],"evidence":0},
+    {"model":"Rizta","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2024],"evidence":3,"makeId":4809200172},
+    {"model":"Rizta","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2026],"evidence":0}
+  ]
+}

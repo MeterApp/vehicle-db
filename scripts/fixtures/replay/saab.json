@@ -1,0 +1,20 @@
+[
+  {"query":"2006 Saab 9-3 SportCombi","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["9-3","9-3X","9-3 Convertible","9-5 SportCombi"]},
+  {"query":"2006 Saab 9-3 Convertible","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["9-3","9-3 SportCombi"]},
+  {"query":"2007 Saab 9-3 SportCombi","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["9-3","9-3X","9-3 Convertible","9-5 SportCombi"]},
+  {"query":"2007 Saab 9-3 Convertible","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["9-3","9-3 SportCombi"]},
+  {"query":"2010 Saab 9-3 SportCombi","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["9-3","9-3X","9-3 Convertible","9-5 SportCombi"]},
+  {"query":"2010 Saab 9-3 Convertible","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["9-3","9-3 SportCombi"]},
+  {"query":"2012 Saab 9-3 SportCombi","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["9-3","9-3X","9-3 Convertible","9-5 SportCombi"]},
+  {"query":"2012 Saab 9-3 Convertible","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["9-3","9-3 SportCombi"]},
+  {"query":"2011 Saab 9-3X","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["9-3","9-3 SportCombi","9-4x"]},
+  {"query":"2010 Saab 9-3","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["9-3 SportCombi","9-3 Convertible","9-3X"]},
+  {"query":"1987 Saab 900 Cabriolet","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["900","9000"]},
+  {"query":"1991 Saab 900 Cabriolet","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["900","9000"]},
+  {"query":"1985 Saab 900","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["900 CABRIOLET","9000"]},
+  {"query":"1987 Saab 9000","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["900","9000 CD"]},
+  {"query":"1990 Saab 9000 CD","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["9000","9000 CS"]},
+  {"query":"1994 Saab 9000 CD","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["9000","9000 CS"]},
+  {"query":"2010 Saab 9-5 SportCombi","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["9-5"]},
+  {"query":"2005 Saab 9-3 SportCombi","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["9-3"]}
+]

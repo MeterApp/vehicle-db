@@ -1,0 +1,797 @@
+{
+  "make": "MASERATI",
+  "makeId": 443,
+  "identities": [
+    {
+      "id": "maserati:granturismo",
+      "kind": "line",
+      "makeId": 443,
+      "vehicleTypeId": 2,
+      "name": "GranTurismo",
+      "names": [
+        "GRANTURISMO",
+        "Granturismo"
+      ],
+      "evidenceIds": [
+        "oem:maserati-granturismo-first",
+        "oem:maserati-granturismo-second"
+      ]
+    },
+    {
+      "id": "maserati:granturismo:first",
+      "kind": "generation",
+      "makeId": 443,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "maserati:granturismo",
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ],
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "M145"
+      ]
+    },
+    {
+      "id": "maserati:granturismo:first:original",
+      "kind": "visual",
+      "makeId": 443,
+      "vehicleTypeId": 2,
+      "name": "Maserati GranTurismo first generation original",
+      "names": [],
+      "parentId": "maserati:granturismo:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ],
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "maserati:granturismo:first:facelift-2018",
+      "kind": "visual",
+      "makeId": 443,
+      "vehicleTypeId": 2,
+      "name": "Maserati GranTurismo first generation 2018 facelift",
+      "names": [],
+      "parentId": "maserati:granturismo:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:maserati-granturismo-first",
+        "oem:maserati-granturismo-first-facelift-2018"
+      ],
+      "years": [
+        2018,
+        2019
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "maserati:granturismo:second",
+      "kind": "generation",
+      "makeId": 443,
+      "vehicleTypeId": 2,
+      "name": "Second generation",
+      "names": [],
+      "parentId": "maserati:granturismo",
+      "evidenceIds": [
+        "oem:maserati-granturismo-second"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "M189"
+      ]
+    },
+    {
+      "id": "maserati:granturismo:second:original",
+      "kind": "visual",
+      "makeId": 443,
+      "vehicleTypeId": 2,
+      "name": "Maserati GranTurismo second generation original",
+      "names": [],
+      "parentId": "maserati:granturismo:second",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:maserati-granturismo-second"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "maserati:granturismo:second:facelift-2027",
+      "kind": "visual",
+      "makeId": 443,
+      "vehicleTypeId": 2,
+      "name": "Maserati GranTurismo second generation 2027 facelift",
+      "names": [],
+      "parentId": "maserati:granturismo:second",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:maserati-granturismo-second",
+        "oem:maserati-granturismo-second-facelift-2027"
+      ],
+      "years": [
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "maserati:grecale",
+      "kind": "line",
+      "makeId": 443,
+      "vehicleTypeId": 2,
+      "name": "Grecale",
+      "names": [
+        "GRECALE"
+      ],
+      "evidenceIds": [
+        "oem:maserati-grecale-first"
+      ]
+    },
+    {
+      "id": "maserati:grecale:first",
+      "kind": "generation",
+      "makeId": 443,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "maserati:grecale",
+      "evidenceIds": [
+        "oem:maserati-grecale-first"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "M182"
+      ]
+    },
+    {
+      "id": "maserati:grecale:first:original",
+      "kind": "visual",
+      "makeId": 443,
+      "vehicleTypeId": 2,
+      "name": "Maserati Grecale first generation original",
+      "names": [],
+      "parentId": "maserati:grecale:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:maserati-grecale-first"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2007,
+      "makeId": 443,
+      "modelId": 4137229195,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo:first",
+      "year": 2007,
+      "makeId": 443,
+      "modelId": 4137229195,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2008,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo:first",
+      "year": 2008,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2009,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo:first",
+      "year": 2009,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2010,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo:first",
+      "year": 2010,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2011,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo:first",
+      "year": 2011,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2012,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo:first",
+      "year": 2012,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2013,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo:first",
+      "year": 2013,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2014,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo:first",
+      "year": 2014,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2015,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo:first",
+      "year": 2015,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2016,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo:first",
+      "year": 2016,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2017,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo:first",
+      "year": 2017,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2018,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo:first",
+      "year": 2018,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2019,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo:first",
+      "year": 2019,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2020,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first",
+        "oem:maserati-granturismo-second"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2021,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first",
+        "oem:maserati-granturismo-second"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2022,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-first",
+        "oem:maserati-granturismo-second"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2023,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-second"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo:second",
+      "year": 2023,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-second"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2024,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-second"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo:second",
+      "year": 2024,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-second"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2025,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-second"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo:second",
+      "year": 2025,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-second"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2026,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-second"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo:second",
+      "year": 2026,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-second"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo",
+      "year": 2027,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-second"
+      ]
+    },
+    {
+      "identityId": "maserati:granturismo:second",
+      "year": 2027,
+      "makeId": 443,
+      "modelId": 1700,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-granturismo-second"
+      ]
+    },
+    {
+      "identityId": "maserati:grecale",
+      "year": 2022,
+      "makeId": 443,
+      "modelId": 4037628388,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-grecale-first"
+      ]
+    },
+    {
+      "identityId": "maserati:grecale:first",
+      "year": 2022,
+      "makeId": 443,
+      "modelId": 4037628388,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-grecale-first"
+      ]
+    },
+    {
+      "identityId": "maserati:grecale",
+      "year": 2023,
+      "makeId": 443,
+      "modelId": 4037628388,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-grecale-first"
+      ]
+    },
+    {
+      "identityId": "maserati:grecale:first",
+      "year": 2023,
+      "makeId": 443,
+      "modelId": 4037628388,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-grecale-first"
+      ]
+    },
+    {
+      "identityId": "maserati:grecale",
+      "year": 2024,
+      "makeId": 443,
+      "modelId": 4037628388,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-grecale-first"
+      ]
+    },
+    {
+      "identityId": "maserati:grecale:first",
+      "year": 2024,
+      "makeId": 443,
+      "modelId": 4037628388,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-grecale-first"
+      ]
+    },
+    {
+      "identityId": "maserati:grecale",
+      "year": 2025,
+      "makeId": 443,
+      "modelId": 4037628388,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-grecale-first"
+      ]
+    },
+    {
+      "identityId": "maserati:grecale:first",
+      "year": 2025,
+      "makeId": 443,
+      "modelId": 4037628388,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-grecale-first"
+      ]
+    },
+    {
+      "identityId": "maserati:grecale",
+      "year": 2026,
+      "makeId": 443,
+      "modelId": 5100320297,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-grecale-first"
+      ]
+    },
+    {
+      "identityId": "maserati:grecale:first",
+      "year": 2026,
+      "makeId": 443,
+      "modelId": 5100320297,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:maserati-grecale-first"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:maserati-granturismo-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.maserati.com/gb/en/news/my18-granturismo-grancabrio-star-at-goodwood-festival-of-speed",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed at Geneva in March 2007, sold in Europe from mid-2007 and in the US as model year 2008. The MY2018 facelift was unveiled in New York on 27 June 2017 and shown at Goodwood that July (Maserati; page blocks automated fetches, content confirmed via search). Production ended in late 2019; 2020-2022 sold no GranTurismo and stay exact. Bodies: two-door four-seat coupe. Launched 2007-06."
+    },
+    {
+      "id": "oem:maserati-granturismo-first-facelift-2018",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.maserati.com/gb/en/news/my18-granturismo-grancabrio-star-at-goodwood-festival-of-speed",
+      "retrievedAt": "2026-11-05",
+      "note": "The MY2018 restyling: a taller hexagonal 'shark-nose' grille with a chrome surround that leans forward at the top, inspired by the Alfieri concept, a redesigned front bumper with a new splitter and larger side intakes, and slightly restyled headlamps."
+    },
+    {
+      "id": "oem:maserati-granturismo-second",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.maserati.com/global/en/news/the-new-maserati-granturismo",
+      "retrievedAt": "2026-11-05",
+      "note": "Presented in October 2022 (Modena and Trofeo with the Nettuno V6, plus the Folgore), with European deliveries from 2023 and the US from model year 2024 (dealers from Q2 2024). The MY2027 facelift was revealed on 18 June 2026; Maserati's pages block automated fetches, so it is dated by CarExpert, PistonHeads and Paultan (18 June 2026). Bodies: two-door four-seat coupe, including the electric Folgore. Launched 2023-03."
+    },
+    {
+      "id": "oem:maserati-granturismo-second-facelift-2027",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://www.carexpert.com.au/car-news/maseratis-refreshed-lineup-brings-more-v6-power-more-ev-range",
+      "retrievedAt": "2026-11-05",
+      "note": "The MY2027 facelift: a larger grille with a 'shark-nose' lip protruding above it, a more angular redesigned front bumper with reshaped central and side intakes, a new splitter, black trim linking the grille to the side intakes and air curtains at the outer bumper edges; the headlamp signature is unchanged, and the LED taillights get clear lenses."
+    },
+    {
+      "id": "oem:maserati-grecale-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.maserati.com/global/en/news/new-maserati-grecale-global-premiere",
+      "retrievedAt": "2026-11-05",
+      "note": "Global premiere 22 March 2022, built at Cassino; European deliveries began in late 2022 and the US from model year 2023. The Folgore electric version followed in 2024 with the same body. The MY2027 facelift was revealed on 18 June 2026; Maserati's pages block automated fetches, so it is dated by Paultan, CarExpert and The Drive (18 June 2026). Bodies: five-door midsize SUV, including the electric Folgore. Launched 2022-10."
+    }
+  ]
+}

@@ -1,0 +1,404 @@
+{
+  "make": "RIVIAN",
+  "makeId": 10887,
+  "identities": [
+    {
+      "id": "rivian:r1s",
+      "kind": "line",
+      "makeId": 10887,
+      "vehicleTypeId": 7,
+      "name": "R1S",
+      "names": [
+        "R1S"
+      ],
+      "evidenceIds": [
+        "oem:rivian-r1s-first"
+      ]
+    },
+    {
+      "id": "rivian:r1s:first",
+      "kind": "generation",
+      "makeId": 10887,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "rivian:r1s",
+      "evidenceIds": [
+        "oem:rivian-r1s-first"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "rivian:r1t",
+      "kind": "line",
+      "makeId": 10887,
+      "vehicleTypeId": 3,
+      "name": "R1T",
+      "names": [
+        "R1T"
+      ],
+      "evidenceIds": [
+        "oem:rivian-r1t-first"
+      ]
+    },
+    {
+      "id": "rivian:r1t:first",
+      "kind": "generation",
+      "makeId": 10887,
+      "vehicleTypeId": 3,
+      "name": "First generation",
+      "names": [],
+      "parentId": "rivian:r1t",
+      "evidenceIds": [
+        "oem:rivian-r1t-first"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "rivian:r2",
+      "kind": "line",
+      "makeId": 10887,
+      "vehicleTypeId": 7,
+      "name": "R2",
+      "names": [
+        "R2"
+      ],
+      "evidenceIds": [
+        "oem:rivian-r2-first"
+      ]
+    },
+    {
+      "id": "rivian:r2:first",
+      "kind": "generation",
+      "makeId": 10887,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "rivian:r2",
+      "evidenceIds": [
+        "oem:rivian-r2-first"
+      ],
+      "years": [
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "rivian:r1s",
+      "year": 2022,
+      "makeId": 10887,
+      "modelId": 29173,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:rivian-r1s-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1s:first",
+      "year": 2022,
+      "makeId": 10887,
+      "modelId": 29173,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:rivian-r1s-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1s",
+      "year": 2023,
+      "makeId": 10887,
+      "modelId": 29173,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:rivian-r1s-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1s:first",
+      "year": 2023,
+      "makeId": 10887,
+      "modelId": 29173,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:rivian-r1s-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1s",
+      "year": 2024,
+      "makeId": 10887,
+      "modelId": 29173,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:rivian-r1s-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1s:first",
+      "year": 2024,
+      "makeId": 10887,
+      "modelId": 29173,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:rivian-r1s-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1s",
+      "year": 2025,
+      "makeId": 10887,
+      "modelId": 29173,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:rivian-r1s-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1s:first",
+      "year": 2025,
+      "makeId": 10887,
+      "modelId": 29173,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:rivian-r1s-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1s",
+      "year": 2026,
+      "makeId": 10887,
+      "modelId": 29173,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:rivian-r1s-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1s:first",
+      "year": 2026,
+      "makeId": 10887,
+      "modelId": 29173,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:rivian-r1s-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1s",
+      "year": 2027,
+      "makeId": 10887,
+      "modelId": 29173,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:rivian-r1s-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1s:first",
+      "year": 2027,
+      "makeId": 10887,
+      "modelId": 29173,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:rivian-r1s-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1t",
+      "year": 2022,
+      "makeId": 10887,
+      "modelId": 28467,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:rivian-r1t-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1t:first",
+      "year": 2022,
+      "makeId": 10887,
+      "modelId": 28467,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:rivian-r1t-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1t",
+      "year": 2023,
+      "makeId": 10887,
+      "modelId": 28467,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:rivian-r1t-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1t:first",
+      "year": 2023,
+      "makeId": 10887,
+      "modelId": 28467,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:rivian-r1t-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1t",
+      "year": 2024,
+      "makeId": 10887,
+      "modelId": 28467,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:rivian-r1t-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1t:first",
+      "year": 2024,
+      "makeId": 10887,
+      "modelId": 28467,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:rivian-r1t-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1t",
+      "year": 2025,
+      "makeId": 10887,
+      "modelId": 28467,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:rivian-r1t-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1t:first",
+      "year": 2025,
+      "makeId": 10887,
+      "modelId": 28467,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:rivian-r1t-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1t",
+      "year": 2026,
+      "makeId": 10887,
+      "modelId": 28467,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:rivian-r1t-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1t:first",
+      "year": 2026,
+      "makeId": 10887,
+      "modelId": 28467,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:rivian-r1t-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1t",
+      "year": 2027,
+      "makeId": 10887,
+      "modelId": 28467,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:rivian-r1t-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r1t:first",
+      "year": 2027,
+      "makeId": 10887,
+      "modelId": 28467,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:rivian-r1t-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r2",
+      "year": 2027,
+      "makeId": 10887,
+      "modelId": 37617,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:rivian-r2-first"
+      ]
+    },
+    {
+      "identityId": "rivian:r2:first",
+      "year": 2027,
+      "makeId": 10887,
+      "modelId": 37617,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:rivian-r2-first"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:rivian-r1s-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://rivian.com/stories/meet-the-new-r1",
+      "retrievedAt": "2026-11-05",
+      "note": "Rivian's first two R1S were built and delivered in December 2021 as 2022 models (Rivian Q3 2021 shareholder letter and 15 December 2021 update). The second-generation R1 (Rivian, 6 June 2024, model year 2025) is a hardware and electrical overhaul; Rivian says the exterior design remains largely the same, with redesigned headlamps and tail lamps that add RGB LEDs in the light bar but keep the oval-plus-bar signature, so it is not split. The 2027 update (13 August 2026) adds trims, paint and captain's chairs. Bodies: five-door three-row electric SUV. Launched 2021-12."
+    },
+    {
+      "id": "oem:rivian-r1t-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://rivian.com/stories/meet-the-new-r1",
+      "retrievedAt": "2026-11-05",
+      "note": "Rivian delivered its first R1T in September 2021 as a 2022 model (Rivian Q3 2021 shareholder letter). The 6 June 2024 second-generation R1 (model year 2025) keeps the exterior design largely the same; the redesigned lamps add RGB LEDs in the light bar but keep the oval-plus-bar look, so it is not split. Bodies: four-door crew-cab electric pickup with a 4.5-foot bed. Launched 2021-09."
+    },
+    {
+      "id": "oem:rivian-r2-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://rivian.com/stories/r2-start-of-production-spring-delivery-2026",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed 7 March 2024 at Laguna Beach; final details and trims on 13 March 2026. Customer production began at Normal, Illinois, by 22 April 2026, with employee deliveries in April and public deliveries from June 2026 (Rivian newsroom). Sold as model year 2027. Bodies: five-door midsize electric SUV. Launched 2026-04."
+    }
+  ]
+}

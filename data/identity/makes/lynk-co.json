@@ -1,0 +1,233 @@
+{
+  "make": "LYNK&CO",
+  "makeId": 3885285967,
+  "identities": [
+    {
+      "id": "catalog:3885285967:03+",
+      "kind": "line",
+      "makeId": 3885285967,
+      "vehicleTypeId": 2,
+      "name": "03+",
+      "names": [
+        "03+"
+      ],
+      "evidenceIds": [
+        "coverage:11"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "VN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "catalog:3885285967:05",
+      "kind": "line",
+      "makeId": 3885285967,
+      "vehicleTypeId": 7,
+      "name": "05",
+      "names": [
+        "05"
+      ],
+      "evidenceIds": [
+        "coverage:12"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "VN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "catalog:3885285967:06",
+      "kind": "line",
+      "makeId": 3885285967,
+      "vehicleTypeId": 7,
+      "name": "06",
+      "names": [
+        "06"
+      ],
+      "evidenceIds": [
+        "coverage:13"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "VN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "catalog:3885285967:09",
+      "kind": "line",
+      "makeId": 3885285967,
+      "vehicleTypeId": 7,
+      "name": "09",
+      "names": [
+        "09"
+      ],
+      "evidenceIds": [
+        "coverage:14"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "VN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "catalog:3885285967:03",
+      "kind": "line",
+      "makeId": 3885285967,
+      "vehicleTypeId": 2,
+      "name": "03",
+      "names": [
+        "03"
+      ],
+      "evidenceIds": [
+        "coverage:15"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "VN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:3885285967:07-em-p:catalog-year:CN",
+      "kind": "line",
+      "makeId": 3885285967,
+      "vehicleTypeId": 2,
+      "name": "07 EM-P",
+      "names": [
+        "07 EM-P"
+      ],
+      "evidenceIds": [
+        "cohort:3885285967:07-em-p:2024:CN"
+      ],
+      "years": [
+        2024
+      ],
+      "markets": [
+        "CN"
+      ],
+      "yearBasis": "catalog-year"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "catalog:3885285967:03+",
+      "year": 2025,
+      "makeId": 3885285967,
+      "modelId": 4429705849,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "coverage:11"
+      ]
+    },
+    {
+      "identityId": "catalog:3885285967:05",
+      "year": 2025,
+      "makeId": 3885285967,
+      "modelId": 3173939418,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:12"
+      ]
+    },
+    {
+      "identityId": "catalog:3885285967:06",
+      "year": 2025,
+      "makeId": 3885285967,
+      "modelId": 3157161799,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:13"
+      ]
+    },
+    {
+      "identityId": "catalog:3885285967:09",
+      "year": 2025,
+      "makeId": 3885285967,
+      "modelId": 2972607990,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:14"
+      ]
+    },
+    {
+      "identityId": "catalog:3885285967:03",
+      "year": 2026,
+      "makeId": 3885285967,
+      "modelId": 3073273704,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "coverage:15"
+      ]
+    },
+    {
+      "identityId": "cohort:3885285967:07-em-p:catalog-year:CN",
+      "year": 2024,
+      "makeId": 3885285967,
+      "modelId": 4919863447,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:3885285967:07-em-p:2024:CN"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "coverage:11",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://lynkco.com.vn/tu-hao-tien-buoc-uu-dai-but-pha-cung-lynk-co-thang-9-2025",
+      "retrievedAt": "2026-10-12",
+      "note": "Official Vietnam sales offer explicitly applies September 1-30, 2025 and names this model. Catalog marketed year only; 03+ is distinct from 03."
+    },
+    {
+      "id": "coverage:12",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://lynkco.com.vn/tu-hao-tien-buoc-uu-dai-but-pha-cung-lynk-co-thang-9-2025",
+      "retrievedAt": "2026-10-12",
+      "note": "Official Vietnam sales offer explicitly applies September 1-30, 2025 and names this model. Catalog marketed year only; 03+ is distinct from 03."
+    },
+    {
+      "id": "coverage:13",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://lynkco.com.vn/tu-hao-tien-buoc-uu-dai-but-pha-cung-lynk-co-thang-9-2025",
+      "retrievedAt": "2026-10-12",
+      "note": "Official Vietnam sales offer explicitly applies September 1-30, 2025 and names this model. Catalog marketed year only; 03+ is distinct from 03."
+    },
+    {
+      "id": "coverage:14",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://lynkco.com.vn/tu-hao-tien-buoc-uu-dai-but-pha-cung-lynk-co-thang-9-2025",
+      "retrievedAt": "2026-10-12",
+      "note": "Official Vietnam sales offer explicitly applies September 1-30, 2025 and names this model. Catalog marketed year only; 03+ is distinct from 03."
+    },
+    {
+      "id": "coverage:15",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://lynkco.com.vn/en/lynk-co-chinh-thuc-gioi-thieu-lynk-co-02-va-lynk-co-03-hai-mau-xe-hoan-toan-moi-cua-thuong-hieu-tai-thi-truong-viet-nam",
+      "retrievedAt": "2026-10-12",
+      "note": "Official Vietnam launch and market offer dated August 12, 2026 names the 03 separately from 03+. This is marketed catalog year, not MY2026."
+    },
+    {
+      "id": "cohort:3885285967:07-em-p:2024:CN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://zgh.com/media-center/news/2024-04-26/?lang=en",
+      "retrievedAt": "2026-10-13",
+      "note": "Geely Holding April26,2024 dated release explicitly identifies Lynk&Co07EM-P PHEV sedan unveiled in China March2024. Calendar announced catalog year only; no Vietnam-market proof or equivalence to07GT."
+    }
+  ]
+}

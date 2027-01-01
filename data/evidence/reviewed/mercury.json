@@ -1,0 +1,10 @@
+{
+  "make": "MERCURY",
+  "makeId": 465,
+  "evidence": [
+    {"url":"https://webarchive.library.unt.edu/eot2008/20090822015122mp_/http://www.fueleconomy.gov/feg/bymake/Mercury2003.shtml","note":"FuelEconomy.gov's list of 2003 Mercury vehicles, archived in 2009, names the Marauder beside the Grand Marquis. The Marauder, not the Grand Marquis it shares a body with. Model year 2003, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."}
+  ],
+  "entries": [
+    {"model":"Marauder","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[2003],"evidence":0}
+  ]
+}

@@ -1,0 +1,6 @@
+[
+  {"query":"1985 TVR 280i Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["280i Convertible","TASMIN"]},
+  {"query":"1985 TVR 280i Convertible","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["280i Coupe","TASMIN"]},
+  {"query":"1986 TVR 280i Coupe","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["280i Convertible","TASMIN"]},
+  {"query":"1986 TVR 280i Convertible","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["280i Coupe","TASMIN"]}
+]

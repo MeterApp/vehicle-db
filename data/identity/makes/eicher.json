@@ -1,0 +1,122 @@
+{
+  "make": "EICHER",
+  "makeId": 1223187720,
+  "identities": [
+    {
+      "id": "cohort:1223187720:pro-3015:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1223187720,
+      "vehicleTypeId": 3,
+      "name": "Pro 3015",
+      "names": [
+        "Pro 3015"
+      ],
+      "evidenceIds": [
+        "cohort:1223187720:pro-3015:2026:IN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:1223187720:pro-6042:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1223187720,
+      "vehicleTypeId": 3,
+      "name": "Pro 6042",
+      "names": [
+        "Pro 6042"
+      ],
+      "evidenceIds": [
+        "cohort:1223187720:pro-6042:2026:IN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:1223187720:pro-2055:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1223187720,
+      "vehicleTypeId": 3,
+      "name": "Pro 2055",
+      "names": [
+        "Pro 2055"
+      ],
+      "evidenceIds": [
+        "cohort:1223187720:pro-2055:2026:IN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "cohort:1223187720:pro-3015:catalog-year:IN",
+      "year": 2026,
+      "makeId": 1223187720,
+      "modelId": 3624352485,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "cohort:1223187720:pro-3015:2026:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:1223187720:pro-6042:catalog-year:IN",
+      "year": 2026,
+      "makeId": 1223187720,
+      "modelId": 4376285944,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "cohort:1223187720:pro-6042:2026:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:1223187720:pro-2055:catalog-year:IN",
+      "year": 2026,
+      "makeId": 1223187720,
+      "modelId": 3069937660,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "cohort:1223187720:pro-2055:2026:IN"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cohort:1223187720:pro-3015:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.eichertrucksandbuses.com/light-medium-duty-trucks/medium-duty/pro-3015",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India Pro3015 E494 and seven-speed gearbox product page observed 2026-10-13. Calendar catalog observation only; wheelbase, body and year must be specified before rendering."
+    },
+    {
+      "id": "cohort:1223187720:pro-6042:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.eichertrucksandbuses.com/heavy-duty-trucks/haulage/pro-6042",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India haulage Pro6042 product page observed 2026-10-13. Calendar catalog observation only; not tipper 6042T. Wheelbase/body/year not selected."
+    },
+    {
+      "id": "cohort:1223187720:pro-2055:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.eichertrucksandbuses.com/light-medium-duty-trucks/light-duty/pro-2055",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India Pro2055 product page observed 2026-10-13. Calendar catalog observation only; Nigeria specification is not substituted. Body/wheelbase/year unresolved."
+    }
+  ]
+}

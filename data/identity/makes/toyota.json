@@ -1,0 +1,2553 @@
+{
+  "make": "TOYOTA",
+  "makeId": 448,
+  "identities": [
+    {
+      "id": "toyota:prado",
+      "kind": "line",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "Land Cruiser Prado",
+      "names": [
+        "Land Cruiser Prado"
+      ],
+      "evidenceIds": [
+        "toyota:prado-name"
+      ]
+    },
+    {
+      "id": "cohort:448:urban-cruiser-taisor:catalog-year:IN",
+      "kind": "line",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "Urban Cruiser Taisor",
+      "names": [
+        "Urban Cruiser Taisor"
+      ],
+      "evidenceIds": [
+        "cohort:448:urban-cruiser-taisor:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:448:urban-cruiser-hyryder:catalog-year:IN",
+      "kind": "line",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "Urban Cruiser Hyryder",
+      "names": [
+        "Urban Cruiser Hyryder"
+      ],
+      "evidenceIds": [
+        "cohort:448:urban-cruiser-hyryder:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:448:innova-hycross:catalog-year:IN",
+      "kind": "line",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "Innova Hycross",
+      "names": [
+        "Innova Hycross"
+      ],
+      "evidenceIds": [
+        "cohort:448:innova-hycross:2025:IN",
+        "cohort:448:innova-hycross:2022:IN",
+        "cohort:448:innova-hycross:2023:IN",
+        "cohort:448:innova-hycross:2024:IN"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:448:innova-crysta:catalog-year:IN",
+      "kind": "line",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "Innova Crysta",
+      "names": [
+        "Innova Crysta"
+      ],
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2025:IN",
+        "cohort:448:innova-crysta:2016:IN",
+        "cohort:448:innova-crysta:2017:IN",
+        "cohort:448:innova-crysta:2018:IN",
+        "cohort:448:innova-crysta:2019:IN",
+        "cohort:448:innova-crysta:2020:IN",
+        "cohort:448:innova-crysta:2021:IN",
+        "cohort:448:innova-crysta:2022:IN",
+        "cohort:448:innova-crysta:2023:IN",
+        "cohort:448:innova-crysta:2024:IN"
+      ],
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:448:land-cruiser-300:catalog-year:IN",
+      "kind": "line",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "Land Cruiser 300",
+      "names": [
+        "Land Cruiser 300"
+      ],
+      "evidenceIds": [
+        "cohort:448:land-cruiser-300:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "toyota:bz",
+      "kind": "line",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "bZ",
+      "names": [
+        "bZ"
+      ],
+      "evidenceIds": [
+        "oem:toyota-bz-first"
+      ]
+    },
+    {
+      "id": "toyota:bz:first",
+      "kind": "generation",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "toyota:bz",
+      "evidenceIds": [
+        "oem:toyota-bz-first"
+      ],
+      "years": [
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "toyota:bz-woodland",
+      "kind": "line",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "bZ Woodland",
+      "names": [
+        "bZ Woodland"
+      ],
+      "evidenceIds": [
+        "oem:toyota-bz-woodland-first"
+      ]
+    },
+    {
+      "id": "toyota:bz-woodland:first",
+      "kind": "generation",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "toyota:bz-woodland",
+      "evidenceIds": [
+        "oem:toyota-bz-woodland-first"
+      ],
+      "years": [
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "toyota:bz4x",
+      "kind": "line",
+      "makeId": 448,
+      "vehicleTypeId": 2,
+      "name": "bZ4X",
+      "names": [
+        "BZ4X"
+      ],
+      "evidenceIds": [
+        "oem:toyota-bz4x-first"
+      ]
+    },
+    {
+      "id": "toyota:bz4x:first",
+      "kind": "generation",
+      "makeId": 448,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "toyota:bz4x",
+      "evidenceIds": [
+        "oem:toyota-bz4x-first"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "toyota:bz4x:first:original",
+      "kind": "visual",
+      "makeId": 448,
+      "vehicleTypeId": 2,
+      "name": "Toyota bZ4X first generation original",
+      "names": [],
+      "parentId": "toyota:bz4x:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:toyota-bz4x-first"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "toyota:bz4x:first:facelift-2026",
+      "kind": "visual",
+      "makeId": 448,
+      "vehicleTypeId": 2,
+      "name": "Toyota bZ4X first generation 2026 facelift",
+      "names": [],
+      "parentId": "toyota:bz4x:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:toyota-bz4x-first",
+        "oem:toyota-bz4x-first-facelift-2026"
+      ],
+      "years": [
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "toyota:hilux",
+      "kind": "line",
+      "makeId": 448,
+      "vehicleTypeId": 3,
+      "name": "HiLux",
+      "names": [],
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ]
+    },
+    {
+      "id": "toyota:hilux:seventh",
+      "kind": "generation",
+      "makeId": 448,
+      "vehicleTypeId": 3,
+      "name": "Seventh generation (Australia)",
+      "names": [],
+      "parentId": "toyota:hilux",
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ],
+      "years": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "toyota:hilux:seventh:pre-2011",
+      "kind": "visual",
+      "makeId": 448,
+      "vehicleTypeId": 3,
+      "name": "Toyota HiLux seventh generation before the September 2011 front (Australia)",
+      "names": [],
+      "parentId": "toyota:hilux:seventh",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations",
+        "oem:toyota-hilux-au-2011-front"
+      ],
+      "years": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "toyota:hilux:seventh:facelift-2011",
+      "kind": "visual",
+      "makeId": 448,
+      "vehicleTypeId": 3,
+      "name": "Toyota HiLux seventh generation 2011 front (Australia)",
+      "names": [],
+      "parentId": "toyota:hilux:seventh",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations",
+        "oem:toyota-hilux-au-2011-front"
+      ],
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "toyota:hilux:eighth",
+      "kind": "generation",
+      "makeId": 448,
+      "vehicleTypeId": 3,
+      "name": "Eighth generation (Australia)",
+      "names": [],
+      "parentId": "toyota:hilux",
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations",
+        "oem:toyota-hilux-au-ninth-launch"
+      ],
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "toyota:hilux:eighth:original",
+      "kind": "visual",
+      "makeId": 448,
+      "vehicleTypeId": 3,
+      "name": "Toyota HiLux eighth generation original (Australia)",
+      "names": [],
+      "parentId": "toyota:hilux:eighth",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations",
+        "oem:toyota-hilux-au-2018-front",
+        "oem:toyota-hilux-au-2020-front"
+      ],
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "toyota:hilux:eighth:facelift-2018",
+      "kind": "visual",
+      "makeId": 448,
+      "vehicleTypeId": 3,
+      "name": "Toyota HiLux eighth generation 2018 front of Rogue, SR and SR5 extra and double cabs (Australia)",
+      "names": [],
+      "parentId": "toyota:hilux:eighth",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:toyota-hilux-au-2018-front",
+        "oem:toyota-hilux-au-2020-front"
+      ],
+      "years": [
+        2018,
+        2019,
+        2020
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "toyota:hilux:eighth:facelift-2020",
+      "kind": "visual",
+      "makeId": 448,
+      "vehicleTypeId": 3,
+      "name": "Toyota HiLux eighth generation 2020 front (Australia)",
+      "names": [],
+      "parentId": "toyota:hilux:eighth",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:toyota-hilux-au-2020-front",
+        "oem:toyota-hilux-au-2024-front",
+        "oem:toyota-hilux-au-ninth-launch"
+      ],
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "toyota:hilux:eighth:facelift-2024",
+      "kind": "visual",
+      "makeId": 448,
+      "vehicleTypeId": 3,
+      "name": "Toyota HiLux eighth generation 2024 front of the core grades (Australia)",
+      "names": [],
+      "parentId": "toyota:hilux:eighth",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:toyota-hilux-au-2024-front",
+        "oem:toyota-hilux-au-ninth-launch"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "toyota:hilux:ninth",
+      "kind": "generation",
+      "makeId": 448,
+      "vehicleTypeId": 3,
+      "name": "Ninth generation (Australia)",
+      "names": [],
+      "parentId": "toyota:hilux",
+      "evidenceIds": [
+        "oem:toyota-hilux-au-ninth",
+        "oem:toyota-hilux-au-ninth-launch"
+      ],
+      "years": [
+        2025,
+        2026
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "toyota:hilux:ninth:original",
+      "kind": "visual",
+      "makeId": 448,
+      "vehicleTypeId": 3,
+      "name": "Toyota HiLux ninth generation original (Australia)",
+      "names": [],
+      "parentId": "toyota:hilux:ninth",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:toyota-hilux-au-ninth",
+        "oem:toyota-hilux-au-ninth-launch"
+      ],
+      "years": [
+        2025,
+        2026
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "toyota:landcruiser-70",
+      "kind": "line",
+      "makeId": 448,
+      "vehicleTypeId": 3,
+      "name": "LandCruiser 70",
+      "names": [],
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history"
+      ]
+    },
+    {
+      "id": "toyota:landcruiser-70:2007",
+      "kind": "generation",
+      "makeId": 448,
+      "vehicleTypeId": 3,
+      "name": "70 Series from the 2007 revamp (Australia)",
+      "names": [],
+      "parentId": "toyota:landcruiser-70",
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history",
+        "oem:toyota-landcruiser-70-au-2023",
+        "oem:toyota-landcruiser-70-au-2026-page"
+      ],
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year",
+      "codes": [
+        "76",
+        "78",
+        "79"
+      ]
+    },
+    {
+      "id": "toyota:landcruiser-70:2007:original",
+      "kind": "visual",
+      "makeId": 448,
+      "vehicleTypeId": 3,
+      "name": "Toyota LandCruiser 70 2007 V8 front (Australia)",
+      "names": [],
+      "parentId": "toyota:landcruiser-70:2007",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history"
+      ],
+      "years": [
+        2007,
+        2008,
+        2009
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "toyota:landcruiser-70:2007:facelift-2009",
+      "kind": "visual",
+      "makeId": 448,
+      "vehicleTypeId": 3,
+      "name": "Toyota LandCruiser 70 2009 front (Australia)",
+      "names": [],
+      "parentId": "toyota:landcruiser-70:2007",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history",
+        "oem:toyota-landcruiser-70-au-2009",
+        "oem:toyota-landcruiser-70-au-2023-arrival"
+      ],
+      "years": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "toyota:landcruiser-70:2007:single-cab-2016",
+      "kind": "visual",
+      "makeId": 448,
+      "vehicleTypeId": 3,
+      "name": "Toyota LandCruiser 70 2016 single cab-chassis with the taller bonnet (Australia)",
+      "names": [],
+      "parentId": "toyota:landcruiser-70:2007",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-2016",
+        "oem:toyota-landcruiser-70-au-2023-arrival"
+      ],
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year",
+      "bodyStyle": "Single cab-chassis"
+    },
+    {
+      "id": "toyota:landcruiser-70:2007:facelift-2023",
+      "kind": "visual",
+      "makeId": 448,
+      "vehicleTypeId": 3,
+      "name": "Toyota LandCruiser 70 2023 front (Australia)",
+      "names": [],
+      "parentId": "toyota:landcruiser-70:2007",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-2023",
+        "oem:toyota-landcruiser-70-au-2023-arrival",
+        "oem:toyota-landcruiser-70-au-2026-page"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "toyota:rav4",
+      "kind": "line",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "RAV4",
+      "names": [],
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026"
+      ]
+    },
+    {
+      "id": "toyota:rav4:sixth",
+      "kind": "generation",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "Sixth generation RAV4",
+      "names": [],
+      "parentId": "toyota:rav4",
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026"
+      ]
+    },
+    {
+      "id": "toyota:rav4:sixth:suv",
+      "kind": "derivative",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "RAV4 SUV",
+      "names": [],
+      "parentId": "toyota:rav4:sixth",
+      "bodyStyle": "suv",
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026"
+      ]
+    },
+    {
+      "id": "toyota:rav4:sixth:suv:gr-sport:na:2026",
+      "kind": "specification",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "RAV4 GR SPORT",
+      "names": [],
+      "parentId": "toyota:rav4:sixth:suv",
+      "years": [
+        2026
+      ],
+      "markets": [
+        "CA",
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "suv",
+      "specification": {
+        "trim": "GR SPORT",
+        "rawText": "RAV4 GR SPORT (plug-in hybrid, AWD)"
+      },
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026",
+        "oem:car-and-driver-rav4-gr-sport-2026"
+      ]
+    },
+    {
+      "id": "toyota:rav4:sixth:suv:gr-sport:na:2026:exterior",
+      "kind": "visual",
+      "makeId": 448,
+      "vehicleTypeId": 7,
+      "name": "RAV4 GR SPORT",
+      "names": [],
+      "parentId": "toyota:rav4:sixth:suv:gr-sport:na:2026",
+      "years": [
+        2026
+      ],
+      "markets": [
+        "CA",
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "suv",
+      "appearanceRevision": "GR SPORT exterior on the 2026 RAV4: front bumper and grille, black 20-inch wheels, larger rear spoiler",
+      "exteriorDifferences": [
+        "grille",
+        "front_bumper",
+        "wheels",
+        "spoiler"
+      ],
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026",
+        "oem:car-and-driver-rav4-gr-sport-2026"
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "text": "Prado",
+      "targetId": "toyota:prado",
+      "kind": "abbreviation",
+      "evidenceIds": [
+        "toyota:prado-name"
+      ]
+    }
+  ],
+  "catalogLinks": [
+    {
+      "identityId": "toyota:prado",
+      "year": 1990,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 1991,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 1992,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 1993,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 1994,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 1995,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 1996,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 1997,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 1998,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 1999,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2000,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2001,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2002,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2003,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2004,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2005,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2006,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2007,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2008,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2009,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2010,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2011,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2012,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2013,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2014,
+      "makeId": 448,
+      "modelId": 4991408659,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-prado-jp-ucar"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2015,
+      "makeId": 448,
+      "modelId": 4481618588,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "toyota:prado-name"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2016,
+      "makeId": 448,
+      "modelId": 4481618588,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "toyota:prado-name"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2017,
+      "makeId": 448,
+      "modelId": 4481618588,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "toyota:prado-name"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2018,
+      "makeId": 448,
+      "modelId": 4481618588,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "toyota:prado-name"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2019,
+      "makeId": 448,
+      "modelId": 4481618588,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "toyota:prado-name"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2020,
+      "makeId": 448,
+      "modelId": 4481618588,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "toyota:prado-name"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2021,
+      "makeId": 448,
+      "modelId": 4481618588,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "toyota:prado-name"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2022,
+      "makeId": 448,
+      "modelId": 4481618588,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "toyota:prado-name"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2023,
+      "makeId": 448,
+      "modelId": 4481618588,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "toyota:prado-name"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2024,
+      "makeId": 448,
+      "modelId": 4481618588,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "toyota:prado-name"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2025,
+      "makeId": 448,
+      "modelId": 4481618588,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "toyota:prado-name"
+      ]
+    },
+    {
+      "identityId": "toyota:prado",
+      "year": 2026,
+      "makeId": 448,
+      "modelId": 4481618588,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "toyota:prado-name"
+      ]
+    },
+    {
+      "identityId": "cohort:448:urban-cruiser-taisor:catalog-year:IN",
+      "year": 2025,
+      "makeId": 448,
+      "modelId": 1580801858,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:urban-cruiser-taisor:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:urban-cruiser-hyryder:catalog-year:IN",
+      "year": 2025,
+      "makeId": 448,
+      "modelId": 4303679377,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:urban-cruiser-hyryder:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-hycross:catalog-year:IN",
+      "year": 2025,
+      "makeId": 448,
+      "modelId": 3895839429,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-hycross:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2025,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:land-cruiser-300:catalog-year:IN",
+      "year": 2025,
+      "makeId": 448,
+      "modelId": 3205162622,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:land-cruiser-300:2025:IN"
+      ]
+    },
+    {
+      "identityId": "toyota:bz",
+      "year": 2026,
+      "makeId": 448,
+      "modelId": 37150,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-bz-first"
+      ]
+    },
+    {
+      "identityId": "toyota:bz:first",
+      "year": 2026,
+      "makeId": 448,
+      "modelId": 37150,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-bz-first"
+      ]
+    },
+    {
+      "identityId": "toyota:bz",
+      "year": 2027,
+      "makeId": 448,
+      "modelId": 37150,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-bz-first"
+      ]
+    },
+    {
+      "identityId": "toyota:bz:first",
+      "year": 2027,
+      "makeId": 448,
+      "modelId": 37150,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-bz-first"
+      ]
+    },
+    {
+      "identityId": "toyota:bz-woodland",
+      "year": 2026,
+      "makeId": 448,
+      "modelId": 37355,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-bz-woodland-first"
+      ]
+    },
+    {
+      "identityId": "toyota:bz-woodland:first",
+      "year": 2026,
+      "makeId": 448,
+      "modelId": 37355,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-bz-woodland-first"
+      ]
+    },
+    {
+      "identityId": "toyota:bz-woodland",
+      "year": 2027,
+      "makeId": 448,
+      "modelId": 37355,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-bz-woodland-first"
+      ]
+    },
+    {
+      "identityId": "toyota:bz-woodland:first",
+      "year": 2027,
+      "makeId": 448,
+      "modelId": 37355,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:toyota-bz-woodland-first"
+      ]
+    },
+    {
+      "identityId": "toyota:bz4x",
+      "year": 2020,
+      "makeId": 448,
+      "modelId": 2863186267,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:toyota-bz4x-first"
+      ]
+    },
+    {
+      "identityId": "toyota:bz4x",
+      "year": 2022,
+      "makeId": 448,
+      "modelId": 2863186267,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:toyota-bz4x-first"
+      ]
+    },
+    {
+      "identityId": "toyota:bz4x:first",
+      "year": 2022,
+      "makeId": 448,
+      "modelId": 2863186267,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:toyota-bz4x-first"
+      ]
+    },
+    {
+      "identityId": "toyota:bz4x",
+      "year": 2023,
+      "makeId": 448,
+      "modelId": 2863186267,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:toyota-bz4x-first"
+      ]
+    },
+    {
+      "identityId": "toyota:bz4x:first",
+      "year": 2023,
+      "makeId": 448,
+      "modelId": 2863186267,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:toyota-bz4x-first"
+      ]
+    },
+    {
+      "identityId": "toyota:bz4x",
+      "year": 2024,
+      "makeId": 448,
+      "modelId": 2863186267,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:toyota-bz4x-first"
+      ]
+    },
+    {
+      "identityId": "toyota:bz4x:first",
+      "year": 2024,
+      "makeId": 448,
+      "modelId": 2863186267,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:toyota-bz4x-first"
+      ]
+    },
+    {
+      "identityId": "toyota:bz4x",
+      "year": 2025,
+      "makeId": 448,
+      "modelId": 2863186267,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:toyota-bz4x-first"
+      ]
+    },
+    {
+      "identityId": "toyota:bz4x:first",
+      "year": 2025,
+      "makeId": 448,
+      "modelId": 2863186267,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:toyota-bz4x-first"
+      ]
+    },
+    {
+      "identityId": "toyota:bz4x",
+      "year": 2026,
+      "makeId": 448,
+      "modelId": 5036682928,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:toyota-bz4x-first"
+      ]
+    },
+    {
+      "identityId": "toyota:bz4x:first",
+      "year": 2026,
+      "makeId": 448,
+      "modelId": 5036682928,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:toyota-bz4x-first"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:seventh:pre-2011",
+      "year": 2005,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:seventh:pre-2011",
+      "year": 2006,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:seventh:pre-2011",
+      "year": 2007,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:seventh:pre-2011",
+      "year": 2008,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:seventh:pre-2011",
+      "year": 2009,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:seventh:pre-2011",
+      "year": 2010,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:seventh:pre-2011",
+      "year": 2011,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:seventh:facelift-2011",
+      "year": 2011,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:seventh:facelift-2011",
+      "year": 2012,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:seventh:facelift-2011",
+      "year": 2013,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:seventh:facelift-2011",
+      "year": 2014,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:seventh:facelift-2011",
+      "year": 2015,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:eighth:original",
+      "year": 2015,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:eighth:original",
+      "year": 2016,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:eighth:original",
+      "year": 2017,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:eighth:original",
+      "year": 2018,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:eighth:original",
+      "year": 2019,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:eighth:original",
+      "year": 2020,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:eighth:facelift-2018",
+      "year": 2018,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-2018-front"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:eighth:facelift-2018",
+      "year": 2019,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-2018-front"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:eighth:facelift-2018",
+      "year": 2020,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-2018-front"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:eighth:facelift-2020",
+      "year": 2020,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-2020-front"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:eighth:facelift-2020",
+      "year": 2021,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-2020-front"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:eighth:facelift-2020",
+      "year": 2022,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-2020-front"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:eighth:facelift-2020",
+      "year": 2023,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-2020-front"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:eighth:facelift-2020",
+      "year": 2024,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-2020-front"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:eighth:facelift-2020",
+      "year": 2025,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-2020-front"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:eighth:facelift-2024",
+      "year": 2024,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-2024-front"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:eighth:facelift-2024",
+      "year": 2025,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-2024-front"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:ninth:original",
+      "year": 2025,
+      "makeId": 448,
+      "modelId": 4884845205,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-ninth"
+      ]
+    },
+    {
+      "identityId": "toyota:hilux:ninth:original",
+      "year": 2026,
+      "makeId": 448,
+      "modelId": 3058751128,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-hilux-au-ninth"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:original",
+      "year": 2007,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:original",
+      "year": 2008,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:original",
+      "year": 2009,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:facelift-2009",
+      "year": 2009,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:facelift-2009",
+      "year": 2010,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:facelift-2009",
+      "year": 2011,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:facelift-2009",
+      "year": 2012,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:facelift-2009",
+      "year": 2013,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:facelift-2009",
+      "year": 2014,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:facelift-2009",
+      "year": 2015,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:facelift-2009",
+      "year": 2016,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:facelift-2009",
+      "year": 2017,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:facelift-2009",
+      "year": 2018,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:facelift-2009",
+      "year": 2019,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:facelift-2009",
+      "year": 2020,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:facelift-2009",
+      "year": 2021,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:facelift-2009",
+      "year": 2022,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:facelift-2009",
+      "year": 2023,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-history"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:single-cab-2016",
+      "year": 2016,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-2016"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:single-cab-2016",
+      "year": 2017,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-2016"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:single-cab-2016",
+      "year": 2018,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-2016"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:single-cab-2016",
+      "year": 2019,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-2016"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:single-cab-2016",
+      "year": 2020,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-2016"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:single-cab-2016",
+      "year": 2021,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-2016"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:single-cab-2016",
+      "year": 2022,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-2016"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:single-cab-2016",
+      "year": 2023,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-2016"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:facelift-2023",
+      "year": 2023,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-2023"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:facelift-2023",
+      "year": 2024,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-2023"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:facelift-2023",
+      "year": 2025,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-2023"
+      ]
+    },
+    {
+      "identityId": "toyota:landcruiser-70:2007:facelift-2023",
+      "year": 2026,
+      "makeId": 448,
+      "modelId": 1658771358,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:toyota-landcruiser-70-au-2023"
+      ]
+    },
+    {
+      "identityId": "toyota:rav4:sixth:suv:gr-sport:na:2026",
+      "year": 2026,
+      "makeId": 448,
+      "modelId": 2217,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026",
+        "oem:car-and-driver-rav4-gr-sport-2026"
+      ]
+    },
+    {
+      "identityId": "toyota:rav4:sixth:suv:gr-sport:na:2026",
+      "year": 2026,
+      "makeId": 448,
+      "modelId": 28070,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:toyota-ca-rav4-gr-sport-2026",
+        "oem:car-and-driver-rav4-gr-sport-2026"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2016,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2016:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2017,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2017:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2018,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2018:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2019,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2019:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2020,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2020:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2021,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2021:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2022,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2022:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2023,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2023:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-crysta:catalog-year:IN",
+      "year": 2024,
+      "makeId": 448,
+      "modelId": 3173830198,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-crysta:2024:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-hycross:catalog-year:IN",
+      "year": 2022,
+      "makeId": 448,
+      "modelId": 3895839429,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-hycross:2022:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-hycross:catalog-year:IN",
+      "year": 2023,
+      "makeId": 448,
+      "modelId": 3895839429,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-hycross:2023:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:448:innova-hycross:catalog-year:IN",
+      "year": 2024,
+      "makeId": 448,
+      "modelId": 3895839429,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:448:innova-hycross:2024:IN"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "toyota:prado-name",
+      "sourceId": "toyota-catalog",
+      "url": "https://www.toyota.com.au/prado",
+      "retrievedAt": "2026-09-24",
+      "note": "Toyota uses both Prado and LandCruiser Prado for the model line. No mapping to other Land Cruiser lines or generations."
+    },
+    {
+      "id": "cohort:448:urban-cruiser-taisor:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2025/urban-cruiser-hyryder-elevates-mobility-experience-with-advanced-feature-enhancements.html",
+      "retrievedAt": "2026-10-13",
+      "note": "Toyota India 2025 Hyryder market offer and TKM plant/product overview explicitly identify marketed range including imported LC 300. Calendar catalog year only; Innova bodies/powertrains and LC 300 remain separate."
+    },
+    {
+      "id": "cohort:448:urban-cruiser-hyryder:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2025/urban-cruiser-hyryder-elevates-mobility-experience-with-advanced-feature-enhancements.html",
+      "retrievedAt": "2026-10-13",
+      "note": "Toyota India 2025 Hyryder market offer and TKM plant/product overview explicitly identify marketed range including imported LC 300. Calendar catalog year only; Innova bodies/powertrains and LC 300 remain separate."
+    },
+    {
+      "id": "cohort:448:innova-hycross:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2025/urban-cruiser-hyryder-elevates-mobility-experience-with-advanced-feature-enhancements.html",
+      "retrievedAt": "2026-10-13",
+      "note": "Toyota India 2025 Hyryder market offer and TKM plant/product overview explicitly identify marketed range including imported LC 300. Calendar catalog year only; Innova bodies/powertrains and LC 300 remain separate."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2025/urban-cruiser-hyryder-elevates-mobility-experience-with-advanced-feature-enhancements.html",
+      "retrievedAt": "2026-10-13",
+      "note": "Toyota India 2025 Hyryder market offer and TKM plant/product overview explicitly identify marketed range including imported LC 300. Calendar catalog year only; Innova bodies/powertrains and LC 300 remain separate."
+    },
+    {
+      "id": "cohort:448:land-cruiser-300:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2025/urban-cruiser-hyryder-elevates-mobility-experience-with-advanced-feature-enhancements.html",
+      "retrievedAt": "2026-10-13",
+      "note": "Toyota India 2025 Hyryder market offer and TKM plant/product overview explicitly identify marketed range including imported LC 300. Calendar catalog year only; Innova bodies/powertrains and LC 300 remain separate."
+    },
+    {
+      "id": "oem:toyota-bz-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.toyota.com/toyota-bz-all-electric-suv-adds-range-charging-and-exterior-updates-for-2026/",
+      "retrievedAt": "2026-11-05",
+      "note": "Toyota USA announced the 2026 bZ on 13 May 2025 as the updated bZ4X with a new name, refined front fascia and lighting, slim LED daytime running lights in a hammerhead front and redesigned overfenders (color-matched on some paints), arriving in the second half of 2025; the 22 October 2025 release says it went on sale. The 2027 bZ (pressroom 4 August 2026) carries no exterior change. Do not draw the original 2023-2025 bZ4X front with the black band and heavy black cladding. Bodies: five-door crossover SUV. Launched 2025-10."
+    },
+    {
+      "id": "oem:toyota-bz-woodland-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.toyota.com/toyota-announces-powerful-all-electric-bz-woodland-suv/",
+      "retrievedAt": "2026-11-05",
+      "note": "Announced 15 May 2025 (Toyota pressroom: about six inches longer and nearly an inch taller at the rear than the bZ, hammerhead front with full-width LED lighting, wide black overfenders, standard roof rails, arrival early 2026); Toyota's on-sale release is dated 17 February 2026. It is the Toyota twin of the Subaru Trailseeker. The 2027 model shows no announced exterior change. Bodies: five-door crossover estate SUV. Launched 2026-02."
+    },
+    {
+      "id": "oem:toyota-bz4x-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.toyota.com/the-future-is-now-toyota-launches-all-new-bz4x-suv-battery-electric-vehicle/",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed 17 November 2021 (Toyota pressroom); Toyota USA's 12 April 2022 release says it reaches dealers spring 2022 as the 2023 bZ4X, and Japan sales began in May 2022, so the European-register 2022 year is this car. Catalog 2020 predates the car and stays exact. US model years 2023-2025 are the original front. Toyota Europe announced the updated bZ4X on 11 March 2025 for launch in late 2025 (UK and European deliveries from about December 2025); the US version of the same update is the 2026 bZ (pressroom.toyota.com, 13 May 2025). Catalog 2026 for this slug is European (no US 2026 bZ4X), so it is the updated car. The UK release does not detail the exterior; the visual changes are from the US bZ release (refined front fascia and lighting elements, slim LED DRLs in a hammerhead front, redesigned overfenders) and dated trade coverage. Bodies: five-door crossover SUV. Launched 2022-05."
+    },
+    {
+      "id": "oem:toyota-bz4x-first-facelift-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.toyota.co.uk/toyota-expands-its-battery-electric-model-range-across-the-core-suv-segments/",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2025 update (revealed for Europe on 11 March 2025, sold as the bZ in the US): slimmer, sharper headlights with slim LED daytime light lines set into a sleeker hammerhead front, a reshaped front bumper and intakes, redesigned slimmer wheel-arch overfenders (body-colour on some paints) and a revised rear spoiler and rear fascia."
+    },
+    {
+      "id": "oem:toyota-hilux-au-generations",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=cb2140af-330e-438e-9a35-3c0391d89fe5",
+      "retrievedAt": "2026-11-12",
+      "note": "Toyota Australia press kit document 'HiLux through the generations' (2020 Toyota HiLux press kit): seventh generation 2005, eighth generation 2015 ('the 2015 HiLux'), with Rogue and Rugged X added in 2018; vehicles for Australia come from Thailand. Years are the Australian launch years Toyota gives, not factory model years. The document gives no chassis codes, so none are recorded."
+    },
+    {
+      "id": "oem:toyota-hilux-au-2011-front",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=0376de7a-b2a3-4608-adfc-c5a9e7c16236",
+      "retrievedAt": "2026-11-12",
+      "note": "Toyota Australia, 'HiLux - what's new or different' (2011 HiLux press kit, 5 September 2011): new bonnet, front fenders, front bumper, headlamps and upper and lower radiator grilles across the range. An earlier 2008 revision of the seventh generation could not be found on a Toyota page and is not dated here."
+    },
+    {
+      "id": "oem:toyota-hilux-au-2018-front",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=f3631139-1b6c-420b-bb97-da5c6749f01b",
+      "retrievedAt": "2026-11-12",
+      "note": "Toyota Australia release 'Aussie-styled face fronts updated HiLux SR, SR5' (22 August 2018): a new front bumper and grille for all SR and SR5 extra cab and double cab models, the face of the HiLux Rogue launched earlier in 2018. Other grades and single cabs keep the earlier front."
+    },
+    {
+      "id": "oem:toyota-hilux-au-2020-front",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=203cdabc-7626-45f3-b878-80ce73837877",
+      "retrievedAt": "2026-11-12",
+      "note": "Toyota Australia release 'New HiLux: tougher, better-looking, more capable than ever' (2020 Toyota HiLux press kit): a larger trapezoidal grille and smaller, newly designed headlights for WorkMate, SR and SR5 in single, extra and double cab bodies. The year is the press kit's '2020 Toyota HiLux'; the release itself only says the range goes on sale 'from tomorrow'."
+    },
+    {
+      "id": "oem:toyota-hilux-au-2024-front",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=1836d366-9d99-426f-bc52-9fc7e469fc92",
+      "retrievedAt": "2026-11-12",
+      "note": "Toyota Australia release 'Upgraded Toyota HiLux range arrives in Australia with V-Active technology' (20 March 2024): on sale with new front bumpers and a honeycomb mesh grille on all core grades except the WorkMate, the SR single cab and petrol variants, which keep the 2020 front."
+    },
+    {
+      "id": "oem:toyota-hilux-au-ninth",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=ba76bbe1-38ee-4602-936c-01e00efa5b7e",
+      "retrievedAt": "2026-11-12",
+      "note": "Toyota Australia release of 10 November 2025: 'its new 9th generation HiLux', with an exterior designed by Toyota Design Australia."
+    },
+    {
+      "id": "oem:toyota-hilux-au-ninth-launch",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=55f03d39-5177-404d-a56e-47f73ac9f609",
+      "retrievedAt": "2026-11-12",
+      "note": "Toyota Australia release 'New Toyota HiLux range lands in Australia' (8 December 2025): the new-generation HiLux is launched in Australia in single, extra and double cab bodies as cab-chassis or pick-up. The eighth generation was therefore the HiLux on sale in Australia until December 2025, and 2025 holds both shapes."
+    },
+    {
+      "id": "oem:toyota-landcruiser-70-au-history",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=4b999de4-6ee7-456d-b86a-ff965793f94c",
+      "retrievedAt": "2026-11-12",
+      "note": "Toyota Australia, 'The new LC70 Series - more than 30 years in the making' (2016 LandCruiser 70 Series press kit, 25 October 2016): a major revamp in March 2007 brought the first V8 turbo-diesel and the first wagon (76 Series) with structural and styling changes, including a large scoop in the bonnet, for a more imposing front end; August 2009 brought 'a revision to front-end styling' with driver and passenger airbags; the double cab joined in September 2012."
+    },
+    {
+      "id": "oem:toyota-landcruiser-70-au-2009",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=fd746f21-743e-4c5f-94b0-f1740440fe4b",
+      "retrievedAt": "2026-11-12",
+      "note": "Toyota Australia release 'Toyota beefs up workhorse LandCruiser' (21 August 2009): the cab-chassis, troop carrier and wagon range gains front airbags and 'an extended front bumper to accommodate airbag requirements'."
+    },
+    {
+      "id": "oem:toyota-landcruiser-70-au-2016",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=4c768137-8ad9-4587-95b3-fbd8771fca32",
+      "retrievedAt": "2026-11-12",
+      "note": "Toyota Australia, 'What's new in LandCruiser 70 Series' (2016 press kit, 25 October 2016): the changes listed for single cab-chassis models include a new frame and 'new body panels, including taller bonnet'; no body-panel change is listed for the wagon, troop carrier or double cab."
+    },
+    {
+      "id": "oem:toyota-landcruiser-70-au-2023",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=ad84fa41-da1e-4e6e-91ce-dbeb4dcb1c55",
+      "retrievedAt": "2026-11-12",
+      "note": "Toyota Australia launch release of 1 December 2023: the upgraded LandCruiser 70 Series (76 Series wagon, 78 Series troop carrier, 79 Series single and double cab-chassis) has circular LED headlamps in place of the halogen cluster, a new square grille with TOYOTA lettering and a wide bumper; Toyota dates the current-generation 70 Series from its launch in 2007."
+    },
+    {
+      "id": "oem:toyota-landcruiser-70-au-2023-arrival",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://pressroom.toyota.com.au/PressRelease?pr-code=d75a8b54-11c8-47fe-968a-a038bf040e72",
+      "retrievedAt": "2026-11-12",
+      "note": "Toyota Australia release of 13 October 2023: the upgraded LandCruiser 70 Series with its redesigned front end arrives in Australian showrooms in November 2023, so 2023 holds both fronts."
+    },
+    {
+      "id": "oem:toyota-landcruiser-70-au-2026-page",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20260103045258/https://www.toyota.com.au/landcruiser-70",
+      "retrievedAt": "2026-11-12",
+      "note": "Toyota Australia's 'LandCruiser 70 Series | Single, Dual Cab, Wagon, Troop Carrier' model page (Internet Archive capture 2026-01-03) still offers the range. Calendar year of the dated capture; the latest year this batch dates."
+    },
+    {
+      "id": "oem:toyota-prado-jp-ucar",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-LAND_CRUISER_PRADO/",
+      "retrievedAt": "2026-12-20",
+      "note": "Toyota Japan used-car catalog page for the Land Cruiser Prado lists the Japanese generations with their sale periods: 1990/4-1996/5, 1996/5-2002/10, 2002/10-2009/9 and 2009/9-2024/4, after which Japan sells the successor as Land Cruiser 250. Calendar years on sale in Japan; links the JP rows to the Prado line only, no generation or visual equivalence asserted."
+    },
+    {
+      "id": "oem:toyota-ca-rav4-gr-sport-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.toyota.ca/en/releases/2025/three---two---one--toyota-debuts-amazing-all-new-rav4.html",
+      "retrievedAt": "2026-12-29",
+      "note": "Toyota Canada, May 2025: the 2026 RAV4, sixth generation, adds North America's first RAV4 GR SPORT, sold only as a plug-in hybrid with AWD, with an exterior style of its own beside the SE and XSE."
+    },
+    {
+      "id": "oem:car-and-driver-rav4-gr-sport-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.aol.com/2026-toyota-rav4-gr-sport-010000910.html",
+      "retrievedAt": "2026-12-29",
+      "note": "Car and Driver, republished by AOL, 21 May 2025, on the US 2026 RAV4 GR Sport: a front bumper of its own with a large grille and side vents, a chin spoiler, black 20-inch wheels and a larger rear wing on the roof. Black roof only as a paint choice (option, not recorded)."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2016:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2016/toyota-launches-the-most-anticipated-all-new-innova-crysta-in-india.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor launched the Innova Crysta in India in May 2016. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2016, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2017:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2019/toyota-kirloskar-motor-launches-improved-innova-crysta-and-fortuner.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor's April 2019 release counts Innova Crysta sales since its 2016 launch; 2017 falls in that run. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2017, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2018:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2019/toyota-kirloskar-motor-launches-improved-innova-crysta-and-fortuner.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor's April 2019 release counts Innova Crysta sales since its 2016 launch; 2018 falls in that run. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2018, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2019:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2019/toyota-kirloskar-motor-launches-improved-innova-crysta-and-fortuner.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor launched the improved Innova Crysta on April 8, 2019, and dates its launch to 2016. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2019, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2020:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2020/celebrating-15-years-of-remarkable-leadership-tkm-opens-bookings-for-bs-vi-compliant-innova-crysta.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor opened bookings for the BS-VI Innova Crysta in 2020. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2020, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2021:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Innova",
+      "retrievedAt": "2027-01-01",
+      "note": "Wikipedia dates the facelifted Innova Crysta in India from November 24, 2020 until its January 2023 restyle; 2021 falls in that run. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2021, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Innova",
+      "retrievedAt": "2027-01-01",
+      "note": "Wikipedia dates the facelifted Innova Crysta in India from November 24, 2020 until its January 2023 restyle; 2022 falls in that run. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2022, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2023/tkm-commences-bookings-for-the-new-innova-crysta.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor opened bookings for the New Innova Crysta on January 27, 2023. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2023, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-crysta:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2024/tkm-introduces-innova-crysta-gx-as-a-new-standard-grade.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor added a grade to the Innova Crysta line on May 6, 2024. The second-generation Innova sold in India as Innova Crysta; not the Innova HyCross and not the first Innova. Calendar catalog year 2024, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-hycross:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2024/toyota-innova-hycross-surpasses-50000-sales-milestone.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor's February 22, 2024 release counts Innova HyCross sales since its launch in November 2022; 2022 falls in that run. The monocoque Innova HyCross; not the Innova Crysta sold beside it. Calendar catalog year 2022, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-hycross:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2024/toyota-innova-hycross-surpasses-50000-sales-milestone.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor's February 22, 2024 release counts Innova HyCross sales since its launch in November 2022; 2023 falls in that run. The monocoque Innova HyCross; not the Innova Crysta sold beside it. Calendar catalog year 2023, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    },
+    {
+      "id": "cohort:448:innova-hycross:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.toyotabharat.com/news/2024/toyota-innova-hycross-surpasses-50000-sales-milestone.html",
+      "retrievedAt": "2027-01-01",
+      "note": "Toyota Kirloskar Motor's February 22, 2024 release counts Innova HyCross sales since its launch in November 2022; 2024 falls in that run. The monocoque Innova HyCross; not the Innova Crysta sold beside it. Calendar catalog year 2024, India; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."
+    }
+  ],
+  "visualCompatibility": [
+    {
+      "id": "deny:toyota-hilux-seventh-vs-eighth:a",
+      "requestedVisualIdentityId": "toyota:hilux:seventh:facelift-2011",
+      "assetVisualIdentityId": "toyota:hilux:eighth:original",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ],
+      "rationale": "2015 holds both in Australia: Toyota counts the 2015 HiLux as the eighth generation, a different body from the seventh.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-au-pickups"
+    },
+    {
+      "id": "deny:toyota-hilux-seventh-vs-eighth:b",
+      "requestedVisualIdentityId": "toyota:hilux:eighth:original",
+      "assetVisualIdentityId": "toyota:hilux:seventh:facelift-2011",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:toyota-hilux-au-generations"
+      ],
+      "rationale": "2015 holds both in Australia: Toyota counts the 2015 HiLux as the eighth generation, a different body from the seventh.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-au-pickups"
+    },
+    {
+      "id": "deny:toyota-hilux-eighth-2020-vs-ninth:a",
+      "requestedVisualIdentityId": "toyota:hilux:eighth:facelift-2020",
+      "assetVisualIdentityId": "toyota:hilux:ninth:original",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:toyota-hilux-au-ninth",
+        "oem:toyota-hilux-au-ninth-launch"
+      ],
+      "rationale": "2025 holds both in Australia: Toyota launched its ninth-generation HiLux, with a new exterior design, in December 2025.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-au-pickups"
+    },
+    {
+      "id": "deny:toyota-hilux-eighth-2020-vs-ninth:b",
+      "requestedVisualIdentityId": "toyota:hilux:ninth:original",
+      "assetVisualIdentityId": "toyota:hilux:eighth:facelift-2020",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:toyota-hilux-au-ninth",
+        "oem:toyota-hilux-au-ninth-launch"
+      ],
+      "rationale": "2025 holds both in Australia: Toyota launched its ninth-generation HiLux, with a new exterior design, in December 2025.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-au-pickups"
+    },
+    {
+      "id": "deny:toyota-hilux-eighth-2024-vs-ninth:a",
+      "requestedVisualIdentityId": "toyota:hilux:eighth:facelift-2024",
+      "assetVisualIdentityId": "toyota:hilux:ninth:original",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:toyota-hilux-au-ninth",
+        "oem:toyota-hilux-au-ninth-launch"
+      ],
+      "rationale": "2025 holds both in Australia: Toyota launched its ninth-generation HiLux, with a new exterior design, in December 2025.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-au-pickups"
+    },
+    {
+      "id": "deny:toyota-hilux-eighth-2024-vs-ninth:b",
+      "requestedVisualIdentityId": "toyota:hilux:ninth:original",
+      "assetVisualIdentityId": "toyota:hilux:eighth:facelift-2024",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:toyota-hilux-au-ninth",
+        "oem:toyota-hilux-au-ninth-launch"
+      ],
+      "rationale": "2025 holds both in Australia: Toyota launched its ninth-generation HiLux, with a new exterior design, in December 2025.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-au-pickups"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+[
+  {"query":"1990 Consulier GTP GTP","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Vango"]}
+]

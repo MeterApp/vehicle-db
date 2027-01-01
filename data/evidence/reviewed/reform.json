@@ -1,0 +1,24 @@
+{
+  "make": "REFORM",
+  "makeId": 1952024603,
+  "evidence": [
+    {"url":"https://www.reform.at/en/company/timeline","note":"Reform's company timeline names the Mounty 65 under 1999. A four-wheel-drive mountain tractor; only the year the timeline states. Calendar catalog year 1999, Austria; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."},
+    {"url":"https://www.reform.at/en/company/timeline","note":"Reform's company timeline names the Mounty 80 under 2001. A four-wheel-drive mountain tractor; only the year the timeline states. Calendar catalog year 2001, Austria; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."},
+    {"url":"https://www.reform.at/en/company/timeline","note":"Reform's company timeline names the Mounty 70 under 2003. A four-wheel-drive mountain tractor; only the year the timeline states. Calendar catalog year 2003, Austria; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."},
+    {"url":"https://www.reform.at/en/company/timeline","note":"Reform's company timeline names the Mounty 80 S under 2003. A four-wheel-drive mountain tractor; only the year the timeline states. Calendar catalog year 2003, Austria; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."},
+    {"url":"https://www.reform.at/en/company/timeline","note":"Reform's company timeline names the Mounty 100 under 2004. A four-wheel-drive mountain tractor; only the year the timeline states. Calendar catalog year 2004, Austria; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."},
+    {"url":"https://www.reform.at/en/company/timeline","note":"Reform's company timeline names the Mounty 100 V under 2010. A four-wheel-drive mountain tractor; only the year the timeline states. Calendar catalog year 2010, Austria; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."},
+    {"url":"https://www.reform.at/en/company/timeline","note":"Reform's company timeline names the Mounty 110 V under 2015. A four-wheel-drive mountain tractor; only the year the timeline states. Calendar catalog year 2015, Austria; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."},
+    {"url":"https://opendata.rdw.nl/resource/m9d7-ebf2.json?merk=REFORM&handelsbenaming=MOUNTY%20100","note":"The Dutch vehicle register (RDW open data, CC0) holds 1 tractor under the trade name MOUNTY 100 first admitted in 2011. Year of first admission. A four-wheel-drive mountain tractor. Calendar catalog year 2011, Netherlands; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."}
+  ],
+  "entries": [
+    {"model":"Mounty 100","vehicleTypeId":10002,"market":"AT","yearBasis":"catalog-year","years":[2004],"evidence":4},
+    {"model":"Mounty 100","vehicleTypeId":10002,"market":"NL","yearBasis":"catalog-year","years":[2011],"evidence":7},
+    {"model":"Mounty 100 V","vehicleTypeId":10002,"market":"AT","yearBasis":"catalog-year","years":[2010],"evidence":5},
+    {"model":"Mounty 110 V","vehicleTypeId":10002,"market":"AT","yearBasis":"catalog-year","years":[2015],"evidence":6},
+    {"model":"Mounty 65","vehicleTypeId":10002,"market":"AT","yearBasis":"catalog-year","years":[1999],"evidence":0},
+    {"model":"Mounty 70","vehicleTypeId":10002,"market":"AT","yearBasis":"catalog-year","years":[2003],"evidence":2},
+    {"model":"Mounty 80","vehicleTypeId":10002,"market":"AT","yearBasis":"catalog-year","years":[2001],"evidence":1},
+    {"model":"Mounty 80 S","vehicleTypeId":10002,"market":"AT","yearBasis":"catalog-year","years":[2003],"evidence":3}
+  ]
+}

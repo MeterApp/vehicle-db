@@ -1,0 +1,10 @@
+{
+  "make": "AIWAYS",
+  "makeId": 3736415455,
+  "evidence": [
+    {"url":"https://www.presseportal.de/pm/150402/5363055","note":"Aiways Automobile Europe release dated 7 November 2022 opens orders for the U6 SUV-Coupé in Germany, with a price in euros. It is the coupé-roofed electric SUV; not the U5. Calendar catalog year 2022, Germany; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."}
+  ],
+  "entries": [
+    {"model":"U6","vehicleTypeId":2,"market":"DE","yearBasis":"catalog-year","years":[2022],"evidence":0}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "make": "VINFAST",
+  "makeId": 11366,
+  "evidence": [
+    {"url":"https://static-cms-prod.vinfastauto.com/20250603_thong-bao-chinh-sach-thuc-day-ban-hang-thang-05.2025.pdf","note":"VinFast May 2025 sales policy explicitly offers EC Van preorders May 25-30, 2025. Cargo van; marketed catalog year only, not MY2025 proof."},
+    {"url":"https://static-cms-prod.vinfastauto.com/20260105_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-01.2026.pdf","note":"VinFast Vietnam sales policy 20260105_ThongbaoCSthucdaybanhangotodienVinFasttaiVN lists Limo Green in its 'Manh liet vi Tuong lai Xanh' program for cars invoiced January 4 to December 31, 2026 (and in section 3 for VIN-2025 Limo Green stock). VinFast writes the name 'Limo Green'. Passenger MPV; catalog year of sale only, not MY2026 proof."},
+    {"url":"https://static-cms-prod.vinfastauto.com/11022026-thong-bao-chinh-sach-uu-dai-dat-coc-som-dong-xe-may-dien-vinfast-feliz-ii-va-viper.pdf","note":"VinFast Vietnam notice 20260211_ThongbaoCSuudaiDatcocsomdongXMDVFFelizIIvaViper offers a nationwide early-deposit promotion (March 1 to May 31, 2026) on 'Xe may dien Feliz II' produced from 2026, with a recommended retail price table for FELIZ II. VinFast writes the name 'Feliz II'. Electric scooter; catalog year of sale only, not MY2026 proof."},
+    {"url":"https://static-cms-prod.vinfastauto.com/20260105_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-01.2026.pdf","note":"VinFast Vietnam sales policy 20260105_ThongbaoCSthucdaybanhangotodienVinFasttaiVN lists the VF 5 in its 'Manh liet vi Tuong lai Xanh' program for cars invoiced January 4 to December 31, 2026. Small SUV; catalog year of sale only, not MY2026 proof. The 2024 Malaysian register row 'VF5' is the register's spelling and is left unchanged."},
+    {"url":"https://static-cms-prod.vinfastauto.com/20250603_thong-bao-chinh-sach-thuc-day-ban-hang-thang-05.2025.pdf","note":"VinFast May 2025 Vietnam sales policy 20250526_ThongbaoCSthucdaybanhangotoVinFastVN lists the VF 5 in its 'VINFASCINATION' retail promotion table for cars bought and invoiced April 24 to May 31, 2025. Small SUV; catalog year of sale only, not MY2025 proof. 'VF 5 Plus' is a trim of this model, not a separate model. The 2024 Malaysian register row 'VF5' is the register's spelling and is left unchanged."},
+    {"url":"https://static-cms-prod.vinfastauto.com/20250603_thong-bao-chinh-sach-thuc-day-ban-hang-thang-05.2025.pdf","note":"VinFast May 2025 Vietnam sales policy lists the VF 3 in its retail promotion table for cars bought and invoiced April 24 to May 31, 2025. Mini SUV; catalog year of sale only, not MY2025 proof."},
+    {"url":"https://static-cms-prod.vinfastauto.com/20250603_thong-bao-chinh-sach-thuc-day-ban-hang-thang-05.2025.pdf","note":"VinFast May 2025 Vietnam sales policy lists 'Nerio Green/VFe 34' in its retail promotion table for cars bought and invoiced April 24 to May 31, 2025; VinFast writes the name VF e34 on its own sites. Compact SUV; catalog year of sale only, not MY2025 proof. The 2024 Malaysian register row 'E34' is the register's spelling and is left unchanged."}
+  ],
+  "entries": [
+    {"model":"EC Van","vehicleTypeId":3,"market":"VN","yearBasis":"catalog-year","years":[2025],"evidence":0},
+    {"model":"Feliz II","vehicleTypeId":1,"market":"VN","yearBasis":"catalog-year","years":[2026],"evidence":2},
+    {"model":"Limo Green","vehicleTypeId":7,"market":"VN","yearBasis":"catalog-year","years":[2026],"evidence":1},
+    {"model":"VF 3","vehicleTypeId":7,"market":"VN","yearBasis":"catalog-year","years":[2025],"evidence":5},
+    {"model":"VF 5","vehicleTypeId":7,"market":"VN","yearBasis":"catalog-year","years":[2025],"evidence":4},
+    {"model":"VF 5","vehicleTypeId":7,"market":"VN","yearBasis":"catalog-year","years":[2026],"evidence":3},
+    {"model":"VF e34","vehicleTypeId":7,"market":"VN","yearBasis":"catalog-year","years":[2025],"evidence":6}
+  ]
+}

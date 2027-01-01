@@ -1,0 +1,10 @@
+{
+  "make": "SYM",
+  "makeId": 3116762559,
+  "evidence": [
+    {"url":"https://symuk.co.uk/model/2026-sym-mmbcu-125cc-1914","note":"SYM UK (symuk.co.uk, the SYM brand site run by its UK distributor MotoGB Ltd, through whose authorised dealers the manufacturer warranty is given) model page '2026-sym-mmbcu-125cc-1914', headed 'Sym MMBCU 125cc' with images labelled 'Sym MMBCU 125cc 2026' and a 125 cc displacement in its specification. The page labels the 2026 model year; the former 2025 page (/model/2025-sym-mmbcu-125-1914) now serves the same 2026 listing. The name matches the existing UK DVLA 'MMBCU 125' (2025) row of make SYM. The 150/158 cc MMBCU sold in Taiwan, China and continental Europe is not claimed. Facts only; no text or images copied. Retrieved 2026-11-26."}
+  ],
+  "entries": [
+    {"model":"MMBCU 125","vehicleTypeId":1,"market":"GB","yearBasis":"model-year","years":[2026],"evidence":0}
+  ]
+}

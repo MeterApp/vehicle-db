@@ -1,0 +1,281 @@
+{
+  "make": "LUCID",
+  "makeId": 10919,
+  "identities": [
+    {
+      "id": "lucid:air",
+      "kind": "line",
+      "makeId": 10919,
+      "vehicleTypeId": 2,
+      "name": "Air",
+      "names": [
+        "Air"
+      ],
+      "evidenceIds": [
+        "oem:lucid-air-first"
+      ]
+    },
+    {
+      "id": "lucid:air:first",
+      "kind": "generation",
+      "makeId": 10919,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "lucid:air",
+      "evidenceIds": [
+        "oem:lucid-air-first"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "lucid:gravity",
+      "kind": "line",
+      "makeId": 10919,
+      "vehicleTypeId": 7,
+      "name": "Gravity",
+      "names": [
+        "Gravity"
+      ],
+      "evidenceIds": [
+        "oem:lucid-gravity-first"
+      ]
+    },
+    {
+      "id": "lucid:gravity:first",
+      "kind": "generation",
+      "makeId": 10919,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "lucid:gravity",
+      "evidenceIds": [
+        "oem:lucid-gravity-first"
+      ],
+      "years": [
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "lucid:air",
+      "year": 2022,
+      "makeId": 10919,
+      "modelId": 28593,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:lucid-air-first"
+      ]
+    },
+    {
+      "identityId": "lucid:air:first",
+      "year": 2022,
+      "makeId": 10919,
+      "modelId": 28593,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:lucid-air-first"
+      ]
+    },
+    {
+      "identityId": "lucid:air",
+      "year": 2023,
+      "makeId": 10919,
+      "modelId": 28593,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:lucid-air-first"
+      ]
+    },
+    {
+      "identityId": "lucid:air:first",
+      "year": 2023,
+      "makeId": 10919,
+      "modelId": 28593,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:lucid-air-first"
+      ]
+    },
+    {
+      "identityId": "lucid:air",
+      "year": 2024,
+      "makeId": 10919,
+      "modelId": 28593,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:lucid-air-first"
+      ]
+    },
+    {
+      "identityId": "lucid:air:first",
+      "year": 2024,
+      "makeId": 10919,
+      "modelId": 28593,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:lucid-air-first"
+      ]
+    },
+    {
+      "identityId": "lucid:air",
+      "year": 2025,
+      "makeId": 10919,
+      "modelId": 28593,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:lucid-air-first"
+      ]
+    },
+    {
+      "identityId": "lucid:air:first",
+      "year": 2025,
+      "makeId": 10919,
+      "modelId": 28593,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:lucid-air-first"
+      ]
+    },
+    {
+      "identityId": "lucid:air",
+      "year": 2026,
+      "makeId": 10919,
+      "modelId": 28593,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:lucid-air-first"
+      ]
+    },
+    {
+      "identityId": "lucid:air:first",
+      "year": 2026,
+      "makeId": 10919,
+      "modelId": 28593,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:lucid-air-first"
+      ]
+    },
+    {
+      "identityId": "lucid:air",
+      "year": 2027,
+      "makeId": 10919,
+      "modelId": 28593,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:lucid-air-first"
+      ]
+    },
+    {
+      "identityId": "lucid:air:first",
+      "year": 2027,
+      "makeId": 10919,
+      "modelId": 28593,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:lucid-air-first"
+      ]
+    },
+    {
+      "identityId": "lucid:gravity",
+      "year": 2025,
+      "makeId": 10919,
+      "modelId": 35254,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:lucid-gravity-first"
+      ]
+    },
+    {
+      "identityId": "lucid:gravity:first",
+      "year": 2025,
+      "makeId": 10919,
+      "modelId": 35254,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:lucid-gravity-first"
+      ]
+    },
+    {
+      "identityId": "lucid:gravity",
+      "year": 2026,
+      "makeId": 10919,
+      "modelId": 35254,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:lucid-gravity-first"
+      ]
+    },
+    {
+      "identityId": "lucid:gravity:first",
+      "year": 2026,
+      "makeId": 10919,
+      "modelId": 35254,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:lucid-gravity-first"
+      ]
+    },
+    {
+      "identityId": "lucid:gravity",
+      "year": 2027,
+      "makeId": 10919,
+      "modelId": 35254,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:lucid-gravity-first"
+      ]
+    },
+    {
+      "identityId": "lucid:gravity:first",
+      "year": 2027,
+      "makeId": 10919,
+      "modelId": 35254,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:lucid-gravity-first"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:lucid-air-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://ir.lucidmotors.com/news-releases/news-release-details/dreams-come-true-lucid-confirms-first-customer-deliveries-take",
+      "retrievedAt": "2026-11-05",
+      "note": "First customer deliveries (Dream Edition) on 30 October 2021 as 2022 models, after production began at Casa Grande in September 2021. Lucid's investor pages block automated fetches, so the date is confirmed from the release title and trade coverage. The 2025 and 2026 updates are efficiency, hardware, heat pump, NACS access and new wheels with no exterior change (InsideEVs, Electrek 22 July 2025); Stealth Look is a dark-trim package. Bodies: four-door electric full-size sedan. Launched 2021-10."
+    },
+    {
+      "id": "oem:lucid-gravity-first",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://www.motorauthority.com/news/1145219_lucid-gravity-starts-production-in-us",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed November 2023. Lucid's pages block automated fetches, so dated by Motor Authority, 6 December 2024: production started at Casa Grande on 5 December 2024 as a 2025 model. First units went to employees in December 2024; US customer deliveries began around the end of April 2025. The 2027 lineup (Lucid, 2 April 2026) changes equipment and wheels only. Bodies: five-door three-row electric SUV. Launched 2025-04."
+    }
+  ]
+}

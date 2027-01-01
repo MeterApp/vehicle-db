@@ -21,6 +21,7 @@ import readline from "readline";
 import { Readable } from "stream";
 import { pipeline } from "stream/promises";
 import { parseCsvLine } from "./catalog-types";
+import { loadIdentityGraph } from "./identity-store";
 import { createMarketAnswerer, type MarketAnswer } from "../src/markets";
 import type { MarketData } from "../src/market-data";
 import type { IdentityGraph } from "../src/identity";
@@ -363,7 +364,7 @@ export function loadCompact(): Compact {
 }
 
 function loadGraph(): IdentityGraph {
-  return JSON.parse(fs.readFileSync(GRAPH_PATH, "utf8")) as IdentityGraph;
+  return loadIdentityGraph(path.join(ROOT, "data", "identity"));
 }
 
 // ---------------------------------------------------------------------------

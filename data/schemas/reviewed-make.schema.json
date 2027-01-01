@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://meterapp.github.io/vehicle-db/schemas/reviewed-make.schema.json",
+  "title": "Reviewed Make Evidence Shard",
+  "description": "Per-make reviewed manufacturer vehicle evidence (data/evidence/reviewed/<make-slug>.json).",
+  "type": "object",
+  "required": ["make", "makeId", "evidence", "entries"],
+  "additionalProperties": false,
+  "properties": {
+    "make": { "type": "string", "minLength": 1 },
+    "makeId": { "type": "integer", "minimum": 1 },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["url", "note"],
+        "additionalProperties": false,
+        "properties": {
+          "url": { "type": "string", "pattern": "^https://" },
+          "note": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["model", "vehicleTypeId", "market", "years", "evidence"],
+        "additionalProperties": false,
+        "properties": {
+          "model": { "type": "string", "minLength": 1 },
+          "vehicleTypeId": { "type": "integer", "enum": [1, 2, 3, 5, 7, 10001, 10002] },
+          "market": { "type": "string", "pattern": "^[A-Z]{2}$" },
+          "yearBasis": { "type": "string", "enum": ["model-year", "catalog-year"] },
+          "years": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "oneOf": [
+                { "type": "integer", "minimum": 1900, "maximum": 2200 },
+                {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "prefixItems": [
+                    { "type": "integer", "minimum": 1900, "maximum": 2200 },
+                    { "type": "integer", "minimum": 1900, "maximum": 2200 }
+                  ]
+                }
+              ]
+            }
+          },
+          "evidence": { "type": "integer", "minimum": 0 },
+          "makeId": { "type": "integer", "minimum": 1 },
+          "make": { "type": "string", "minLength": 1 },
+          "forbidSubstitutions": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          }
+        }
+      }
+    }
+  }
+}

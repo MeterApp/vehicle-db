@@ -1,0 +1,14 @@
+[
+  {"query":"2001 Saturn L200","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["LW200","L300"]},
+  {"query":"2002 Saturn L200","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["LW200","L300"]},
+  {"query":"2001 Saturn L300","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["LW300","L200"]},
+  {"query":"2002 Saturn L300","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["LW300","L200"]},
+  {"query":"2001 Saturn LW200","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["L200","LW300"]},
+  {"query":"2002 Saturn LW200","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["L200","LW300"]},
+  {"query":"2001 Saturn LW300","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["L300","LW200"]},
+  {"query":"2005 Saturn LW300","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["L300","LW200"]},
+  {"query":"1991 SATURN SL","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["SC1","SW1","SL2"]},
+  {"query":"1992 SATURN SL","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["SC1","SW1","SL2"]},
+  {"query":"1993 SATURN SL","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["SC1","SW1","SL2"]},
+  {"query":"1997 SATURN SL","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["SC1","SW1","SL2"]}
+]

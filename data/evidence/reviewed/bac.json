@@ -1,0 +1,18 @@
+{
+  "make": "BAC",
+  "makeId": 1621061646,
+  "evidence": [
+    {"url":"https://www.bac-mono.com/model-heritage-evolution","note":"BAC's Model Heritage & Evolution page dates the Mono 2011-2016. A calendar span the maker states, not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://www.bac-mono.com/model-heritage-evolution","note":"BAC's Model Heritage & Evolution page dates the Mono 2016-2020. A calendar span the maker states, not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://www.bac-mono.com/model-heritage-evolution","note":"BAC's Model Heritage & Evolution page dates the Mono 2023-2025. A calendar span the maker states, not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://www.bac-mono.com/model-heritage-evolution","note":"BAC's Model Heritage & Evolution page introduces the Mono as a Model Year 2027 car, now in production. Model year 2027. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://www.bac-mono.com/model-heritage-evolution","note":"BAC's Model Heritage & Evolution page dates the Mono R 2020-2024. A calendar span the maker states, not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."}
+  ],
+  "entries": [
+    {"model":"Mono","vehicleTypeId":2,"market":"GB","yearBasis":"catalog-year","years":[[2011,2015]],"evidence":0},
+    {"model":"Mono","vehicleTypeId":2,"market":"GB","yearBasis":"catalog-year","years":[[2016,2020]],"evidence":1},
+    {"model":"Mono","vehicleTypeId":2,"market":"GB","yearBasis":"catalog-year","years":[[2023,2025]],"evidence":2},
+    {"model":"Mono","vehicleTypeId":2,"market":"GB","yearBasis":"model-year","years":[2027],"evidence":3},
+    {"model":"Mono R","vehicleTypeId":2,"market":"GB","yearBasis":"catalog-year","years":[[2020,2024]],"evidence":4}
+  ]
+}

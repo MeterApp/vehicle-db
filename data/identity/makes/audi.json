@@ -1,0 +1,6605 @@
+{
+  "make": "AUDI",
+  "makeId": 582,
+  "identities": [
+    {
+      "id": "audi:a4",
+      "kind": "line",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A4",
+      "names": [
+        "A4"
+      ],
+      "evidenceIds": [
+        "oem:audi-a4-first",
+        "oem:audi-a4-second",
+        "oem:audi-a4-third",
+        "oem:audi-a4-fourth",
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "id": "audi:a4:first",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "audi:a4",
+      "evidenceIds": [
+        "oem:audi-a4-first"
+      ],
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "B5"
+      ]
+    },
+    {
+      "id": "audi:a4:second",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Second generation",
+      "names": [],
+      "parentId": "audi:a4",
+      "evidenceIds": [
+        "oem:audi-a4-second"
+      ],
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "B6"
+      ]
+    },
+    {
+      "id": "audi:a4:third",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Third generation",
+      "names": [],
+      "parentId": "audi:a4",
+      "evidenceIds": [
+        "oem:audi-a4-third"
+      ],
+      "years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "B7"
+      ]
+    },
+    {
+      "id": "audi:a4:fourth",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Fourth generation",
+      "names": [],
+      "parentId": "audi:a4",
+      "evidenceIds": [
+        "oem:audi-a4-fourth"
+      ],
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "B8"
+      ]
+    },
+    {
+      "id": "audi:a4:fourth:original",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A4 fourth generation original",
+      "names": [],
+      "parentId": "audi:a4:fourth",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:audi-a4-fourth"
+      ],
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a4:fourth:facelift-2013",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A4 fourth generation 2013 facelift",
+      "names": [],
+      "parentId": "audi:a4:fourth",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:audi-a4-fourth",
+        "oem:audi-a4-fourth-facelift-2013"
+      ],
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a4:fifth",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Fifth generation",
+      "names": [],
+      "parentId": "audi:a4",
+      "evidenceIds": [
+        "oem:audi-a4-fifth"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "B9"
+      ]
+    },
+    {
+      "id": "audi:a4:fifth:original",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A4 fifth generation original",
+      "names": [],
+      "parentId": "audi:a4:fifth",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:audi-a4-fifth"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a4:fifth:facelift-2020",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A4 fifth generation 2020 facelift",
+      "names": [],
+      "parentId": "audi:a4:fifth",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:audi-a4-fifth",
+        "oem:audi-a4-fifth-facelift-2020"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a4-avant",
+      "kind": "line",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A4 Avant",
+      "names": [
+        "A4 Avant"
+      ],
+      "evidenceIds": [
+        "oem:audi-a4-avant-first",
+        "oem:audi-a4-avant-second",
+        "oem:audi-a4-avant-third",
+        "oem:audi-a4-avant-fourth",
+        "oem:audi-a4-avant-fifth"
+      ]
+    },
+    {
+      "id": "audi:a4-avant:first",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "audi:a4-avant",
+      "evidenceIds": [
+        "oem:audi-a4-avant-first"
+      ],
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "B5"
+      ]
+    },
+    {
+      "id": "audi:a4-avant:second",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Second generation",
+      "names": [],
+      "parentId": "audi:a4-avant",
+      "evidenceIds": [
+        "oem:audi-a4-avant-second"
+      ],
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "B6"
+      ]
+    },
+    {
+      "id": "audi:a4-avant:third",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Third generation",
+      "names": [],
+      "parentId": "audi:a4-avant",
+      "evidenceIds": [
+        "oem:audi-a4-avant-third"
+      ],
+      "years": [
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "B7"
+      ]
+    },
+    {
+      "id": "audi:a4-avant:fourth",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Fourth generation",
+      "names": [],
+      "parentId": "audi:a4-avant",
+      "evidenceIds": [
+        "oem:audi-a4-avant-fourth"
+      ],
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "B8"
+      ]
+    },
+    {
+      "id": "audi:a4-avant:fourth:original",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A4 Avant fourth generation original",
+      "names": [],
+      "parentId": "audi:a4-avant:fourth",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:audi-a4-avant-fourth"
+      ],
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a4-avant:fourth:facelift-2013",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A4 Avant fourth generation 2013 facelift",
+      "names": [],
+      "parentId": "audi:a4-avant:fourth",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:audi-a4-avant-fourth",
+        "oem:audi-a4-avant-fourth-facelift-2013"
+      ],
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a4-avant:fifth",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Fifth generation",
+      "names": [],
+      "parentId": "audi:a4-avant",
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "B9"
+      ]
+    },
+    {
+      "id": "audi:a4-avant:fifth:original",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A4 Avant fifth generation original",
+      "names": [],
+      "parentId": "audi:a4-avant:fifth",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a4-avant:fifth:facelift-2020",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A4 Avant fifth generation 2020 facelift",
+      "names": [],
+      "parentId": "audi:a4-avant:fifth",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth",
+        "oem:audi-a4-avant-fifth-facelift-2020"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a5",
+      "kind": "line",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5",
+      "names": [
+        "A5"
+      ],
+      "evidenceIds": [
+        "oem:audi-a5-first",
+        "oem:audi-a5-second",
+        "oem:audi-a5-third"
+      ]
+    },
+    {
+      "id": "audi:a5:first",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "audi:a5",
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ],
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "8T"
+      ]
+    },
+    {
+      "id": "audi:a5:first:original",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5 first generation original",
+      "names": [],
+      "parentId": "audi:a5:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ],
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a5:first:facelift-2013",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5 first generation 2013 facelift",
+      "names": [],
+      "parentId": "audi:a5:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:audi-a5-first",
+        "oem:audi-a5-first-facelift-2013"
+      ],
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a5:second",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Second generation",
+      "names": [],
+      "parentId": "audi:a5",
+      "evidenceIds": [
+        "oem:audi-a5-second"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "F5"
+      ]
+    },
+    {
+      "id": "audi:a5:second:original",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5 second generation original",
+      "names": [],
+      "parentId": "audi:a5:second",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:audi-a5-second"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a5:second:facelift-2020",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5 second generation 2020 facelift",
+      "names": [],
+      "parentId": "audi:a5:second",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:audi-a5-second",
+        "oem:audi-a5-second-facelift-2020"
+      ],
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a5:third",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Third generation",
+      "names": [],
+      "parentId": "audi:a5",
+      "evidenceIds": [
+        "oem:audi-a5-third"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "B10"
+      ]
+    },
+    {
+      "id": "audi:a5-avant",
+      "kind": "line",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5 Avant",
+      "names": [
+        "A5 Avant"
+      ],
+      "evidenceIds": [
+        "oem:audi-a5-avant-third"
+      ]
+    },
+    {
+      "id": "audi:a5-avant:third",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Third generation",
+      "names": [],
+      "parentId": "audi:a5-avant",
+      "evidenceIds": [
+        "oem:audi-a5-avant-third"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "B10"
+      ]
+    },
+    {
+      "id": "audi:a5-sportback",
+      "kind": "line",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5 Sportback",
+      "names": [
+        "A5 Sportback"
+      ],
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first",
+        "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "id": "audi:a5-sportback:first",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "audi:a5-sportback",
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ],
+      "years": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "8T"
+      ]
+    },
+    {
+      "id": "audi:a5-sportback:first:original",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5 Sportback first generation original",
+      "names": [],
+      "parentId": "audi:a5-sportback:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ],
+      "years": [
+        2009,
+        2010,
+        2011,
+        2012
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a5-sportback:first:facelift-2013",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5 Sportback first generation 2013 facelift",
+      "names": [],
+      "parentId": "audi:a5-sportback:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first",
+        "oem:audi-a5-sportback-first-facelift-2013"
+      ],
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a5-sportback:second",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Second generation",
+      "names": [],
+      "parentId": "audi:a5-sportback",
+      "evidenceIds": [
+        "oem:audi-a5-sportback-second"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "F5"
+      ]
+    },
+    {
+      "id": "audi:a5-sportback:second:original",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5 Sportback second generation original",
+      "names": [],
+      "parentId": "audi:a5-sportback:second",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:audi-a5-sportback-second"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a5-sportback:second:facelift-2020",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5 Sportback second generation 2020 facelift",
+      "names": [],
+      "parentId": "audi:a5-sportback:second",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:audi-a5-sportback-second",
+        "oem:audi-a5-sportback-second-facelift-2020"
+      ],
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a5-coupe",
+      "kind": "line",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5 Coupe",
+      "names": [
+        "A5 Coupe"
+      ],
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first",
+        "oem:audi-a5-coupe-second"
+      ]
+    },
+    {
+      "id": "audi:a5-coupe:first",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "audi:a5-coupe",
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ],
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "8T"
+      ]
+    },
+    {
+      "id": "audi:a5-coupe:first:original",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5 Coupe first generation original",
+      "names": [],
+      "parentId": "audi:a5-coupe:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ],
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a5-coupe:first:facelift-2013",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5 Coupe first generation 2013 facelift",
+      "names": [],
+      "parentId": "audi:a5-coupe:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first",
+        "oem:audi-a5-coupe-first-facelift-2013"
+      ],
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a5-coupe:second",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Second generation",
+      "names": [],
+      "parentId": "audi:a5-coupe",
+      "evidenceIds": [
+        "oem:audi-a5-coupe-second"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "F5"
+      ]
+    },
+    {
+      "id": "audi:a5-coupe:second:original",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5 Coupe second generation original",
+      "names": [],
+      "parentId": "audi:a5-coupe:second",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:audi-a5-coupe-second"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a5-coupe:second:facelift-2020",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5 Coupe second generation 2020 facelift",
+      "names": [],
+      "parentId": "audi:a5-coupe:second",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:audi-a5-coupe-second",
+        "oem:audi-a5-coupe-second-facelift-2020"
+      ],
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a5-cabriolet",
+      "kind": "line",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5 Cabriolet",
+      "names": [
+        "A5 Cabriolet"
+      ],
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first",
+        "oem:audi-a5-cabriolet-second"
+      ]
+    },
+    {
+      "id": "audi:a5-cabriolet:first",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "audi:a5-cabriolet",
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first"
+      ],
+      "years": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "8F"
+      ]
+    },
+    {
+      "id": "audi:a5-cabriolet:first:original",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5 Cabriolet first generation original",
+      "names": [],
+      "parentId": "audi:a5-cabriolet:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first"
+      ],
+      "years": [
+        2009,
+        2010,
+        2011,
+        2012
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a5-cabriolet:first:facelift-2013",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5 Cabriolet first generation 2013 facelift",
+      "names": [],
+      "parentId": "audi:a5-cabriolet:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first",
+        "oem:audi-a5-cabriolet-first-facelift-2013"
+      ],
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a5-cabriolet:second",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Second generation",
+      "names": [],
+      "parentId": "audi:a5-cabriolet",
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-second"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "F5"
+      ]
+    },
+    {
+      "id": "audi:a5-cabriolet:second:original",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5 Cabriolet second generation original",
+      "names": [],
+      "parentId": "audi:a5-cabriolet:second",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-second"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:a5-cabriolet:second:facelift-2020",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "A5 Cabriolet second generation 2020 facelift",
+      "names": [],
+      "parentId": "audi:a5-cabriolet:second",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-second",
+        "oem:audi-a5-cabriolet-second-facelift-2020"
+      ],
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:q3",
+      "kind": "line",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Q3",
+      "names": [
+        "Q3"
+      ],
+      "evidenceIds": [
+        "oem:audi-q3-first",
+        "oem:audi-q3-second",
+        "oem:audi-q3-third"
+      ]
+    },
+    {
+      "id": "audi:q3:first",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "audi:q3",
+      "evidenceIds": [
+        "oem:audi-q3-first"
+      ],
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "8U"
+      ]
+    },
+    {
+      "id": "audi:q3:first:original",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Q3 first generation original",
+      "names": [],
+      "parentId": "audi:q3:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:audi-q3-first"
+      ],
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:q3:first:facelift-2016",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Q3 first generation 2016 facelift",
+      "names": [],
+      "parentId": "audi:q3:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:audi-q3-first",
+        "oem:audi-q3-first-facelift-2016"
+      ],
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:q3:second",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Second generation",
+      "names": [],
+      "parentId": "audi:q3",
+      "evidenceIds": [
+        "oem:audi-q3-second"
+      ],
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "F3"
+      ]
+    },
+    {
+      "id": "audi:q3:third",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Third generation",
+      "names": [],
+      "parentId": "audi:q3",
+      "evidenceIds": [
+        "oem:audi-q3-third"
+      ],
+      "years": [
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:q3-sportback",
+      "kind": "line",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Q3 Sportback",
+      "names": [
+        "Q3 Sportback"
+      ],
+      "evidenceIds": [
+        "oem:audi-q3-sportback-second",
+        "oem:audi-q3-sportback-third"
+      ]
+    },
+    {
+      "id": "audi:q3-sportback:second",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Second generation",
+      "names": [],
+      "parentId": "audi:q3-sportback",
+      "evidenceIds": [
+        "oem:audi-q3-sportback-second"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "F3"
+      ]
+    },
+    {
+      "id": "audi:q3-sportback:third",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Third generation",
+      "names": [],
+      "parentId": "audi:q3-sportback",
+      "evidenceIds": [
+        "oem:audi-q3-sportback-third"
+      ],
+      "years": [
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:q5",
+      "kind": "line",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Q5",
+      "names": [
+        "Q5"
+      ],
+      "evidenceIds": [
+        "oem:audi-q5-first",
+        "oem:audi-q5-second",
+        "oem:audi-q5-third"
+      ]
+    },
+    {
+      "id": "audi:q5:first",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "audi:q5",
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ],
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "8R"
+      ]
+    },
+    {
+      "id": "audi:q5:first:original",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Q5 first generation original",
+      "names": [],
+      "parentId": "audi:q5:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ],
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:q5:first:facelift-2013",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Q5 first generation 2013 facelift",
+      "names": [],
+      "parentId": "audi:q5:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:audi-q5-first",
+        "oem:audi-q5-first-facelift-2013"
+      ],
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:q5:second",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Second generation",
+      "names": [],
+      "parentId": "audi:q5",
+      "evidenceIds": [
+        "oem:audi-q5-second"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "FY"
+      ]
+    },
+    {
+      "id": "audi:q5:second:original",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Q5 second generation original",
+      "names": [],
+      "parentId": "audi:q5:second",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:audi-q5-second"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:q5:second:facelift-2021",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Q5 second generation 2021 facelift",
+      "names": [],
+      "parentId": "audi:q5:second",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:audi-q5-second",
+        "oem:audi-q5-second-facelift-2021"
+      ],
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:q5:third",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Third generation",
+      "names": [],
+      "parentId": "audi:q5",
+      "evidenceIds": [
+        "oem:audi-q5-third"
+      ],
+      "years": [
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:q5-sportback",
+      "kind": "line",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Q5 Sportback",
+      "names": [
+        "Q5 Sportback"
+      ],
+      "evidenceIds": [
+        "oem:audi-q5-sportback-second",
+        "oem:audi-q5-sportback-third"
+      ]
+    },
+    {
+      "id": "audi:q5-sportback:second",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Second generation",
+      "names": [],
+      "parentId": "audi:q5-sportback",
+      "evidenceIds": [
+        "oem:audi-q5-sportback-second"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "FY"
+      ]
+    },
+    {
+      "id": "audi:q5-sportback:third",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Third generation",
+      "names": [],
+      "parentId": "audi:q5-sportback",
+      "evidenceIds": [
+        "oem:audi-q5-sportback-third"
+      ],
+      "years": [
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:e-tron-gt",
+      "kind": "line",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "e-tron GT",
+      "names": [
+        "E-TRON GT",
+        "e-tron GT"
+      ],
+      "evidenceIds": [
+        "oem:audi-e-tron-gt-first"
+      ]
+    },
+    {
+      "id": "audi:e-tron-gt:first",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "audi:e-tron-gt",
+      "evidenceIds": [
+        "oem:audi-e-tron-gt-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "F8"
+      ]
+    },
+    {
+      "id": "audi:e-tron-gt:first:original",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Audi e-tron GT first generation original",
+      "names": [],
+      "parentId": "audi:e-tron-gt:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:audi-e-tron-gt-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:e-tron-gt:first:facelift-2025",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Audi e-tron GT first generation 2025 facelift",
+      "names": [],
+      "parentId": "audi:e-tron-gt:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:audi-e-tron-gt-first",
+        "oem:audi-e-tron-gt-first-facelift-2025"
+      ],
+      "years": [
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:q4-e-tron",
+      "kind": "line",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Q4 e-tron",
+      "names": [
+        "Q4 E-TRON"
+      ],
+      "evidenceIds": [
+        "oem:audi-q4-e-tron-first"
+      ]
+    },
+    {
+      "id": "audi:q4-e-tron:first",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "audi:q4-e-tron",
+      "evidenceIds": [
+        "oem:audi-q4-e-tron-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "F4"
+      ]
+    },
+    {
+      "id": "audi:q4-e-tron:first:original",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Audi Q4 e-tron first generation original",
+      "names": [],
+      "parentId": "audi:q4-e-tron:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:audi-q4-e-tron-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:q4-e-tron:first:facelift-2027",
+      "kind": "visual",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Audi Q4 e-tron first generation 2027 facelift",
+      "names": [],
+      "parentId": "audi:q4-e-tron:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:audi-q4-e-tron-first",
+        "oem:audi-q4-e-tron-first-facelift-2027"
+      ],
+      "years": [
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "audi:q8-e-tron",
+      "kind": "line",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "Q8 e-tron",
+      "names": [
+        "Q8 E-TRON"
+      ],
+      "evidenceIds": [
+        "oem:audi-q8-e-tron-first"
+      ]
+    },
+    {
+      "id": "audi:q8-e-tron:first",
+      "kind": "generation",
+      "makeId": 582,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "audi:q8-e-tron",
+      "evidenceIds": [
+        "oem:audi-q8-e-tron-first"
+      ],
+      "years": [
+        2023,
+        2024
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "GE"
+      ]
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "audi:a4",
+      "year": 1992,
+      "makeId": 582,
+      "modelId": 1815742191,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-first",
+        "oem:audi-a4-second",
+        "oem:audi-a4-third",
+        "oem:audi-a4-fourth",
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 1993,
+      "makeId": 582,
+      "modelId": 1815742191,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-first",
+        "oem:audi-a4-second",
+        "oem:audi-a4-third",
+        "oem:audi-a4-fourth",
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 1995,
+      "makeId": 582,
+      "modelId": 1815742191,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-first",
+        "oem:audi-a4-second",
+        "oem:audi-a4-third",
+        "oem:audi-a4-fourth",
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 1996,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-first"
+      ]
+    },
+    {
+      "identityId": "audi:a4:first",
+      "year": 1996,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-first"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 1997,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-first"
+      ]
+    },
+    {
+      "identityId": "audi:a4:first",
+      "year": 1997,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-first"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 1998,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-first"
+      ]
+    },
+    {
+      "identityId": "audi:a4:first",
+      "year": 1998,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-first"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 1999,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-first"
+      ]
+    },
+    {
+      "identityId": "audi:a4:first",
+      "year": 1999,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-first"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2000,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-first"
+      ]
+    },
+    {
+      "identityId": "audi:a4:first",
+      "year": 2000,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-first"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2001,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-first",
+        "oem:audi-a4-second"
+      ]
+    },
+    {
+      "identityId": "audi:a4:first",
+      "year": 2001,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-first"
+      ]
+    },
+    {
+      "identityId": "audi:a4:second",
+      "year": 2001,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-second"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2002,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-second"
+      ]
+    },
+    {
+      "identityId": "audi:a4:second",
+      "year": 2002,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-second"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2003,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-second"
+      ]
+    },
+    {
+      "identityId": "audi:a4:second",
+      "year": 2003,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-second"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2004,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-second",
+        "oem:audi-a4-third"
+      ]
+    },
+    {
+      "identityId": "audi:a4:second",
+      "year": 2004,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-second"
+      ]
+    },
+    {
+      "identityId": "audi:a4:third",
+      "year": 2004,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-third"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2005,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-second",
+        "oem:audi-a4-third"
+      ]
+    },
+    {
+      "identityId": "audi:a4:second",
+      "year": 2005,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-second"
+      ]
+    },
+    {
+      "identityId": "audi:a4:third",
+      "year": 2005,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-third"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2006,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-third"
+      ]
+    },
+    {
+      "identityId": "audi:a4:third",
+      "year": 2006,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-third"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2007,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-third"
+      ]
+    },
+    {
+      "identityId": "audi:a4:third",
+      "year": 2007,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-third"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2008,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-third",
+        "oem:audi-a4-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4:third",
+      "year": 2008,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-third"
+      ]
+    },
+    {
+      "identityId": "audi:a4:fourth",
+      "year": 2008,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4:fourth",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2010,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4:fourth",
+      "year": 2010,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2011,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4:fourth",
+      "year": 2011,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2012,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4:fourth",
+      "year": 2012,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2013,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4:fourth",
+      "year": 2013,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2014,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4:fourth",
+      "year": 2014,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2015,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4:fourth",
+      "year": 2015,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2016,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4:fourth",
+      "year": 2016,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4:fifth",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2018,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4:fifth",
+      "year": 2018,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2019,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4:fifth",
+      "year": 2019,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2020,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4:fifth",
+      "year": 2020,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4:fifth",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4:fifth",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4:fifth",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4:fifth",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4:fifth",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4",
+      "year": 2026,
+      "makeId": 582,
+      "modelId": 3146,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-first",
+        "oem:audi-a4-second",
+        "oem:audi-a4-third",
+        "oem:audi-a4-fourth",
+        "oem:audi-a4-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 1996,
+      "makeId": 582,
+      "modelId": 2596175592,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-first"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:first",
+      "year": 1996,
+      "makeId": 582,
+      "modelId": 2596175592,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-first"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 1997,
+      "makeId": 582,
+      "modelId": 2596175592,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-first"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:first",
+      "year": 1997,
+      "makeId": 582,
+      "modelId": 2596175592,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-first"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2002,
+      "makeId": 582,
+      "modelId": 2596175592,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-second"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:second",
+      "year": 2002,
+      "makeId": 582,
+      "modelId": 2596175592,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-second"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2003,
+      "makeId": 582,
+      "modelId": 2596175592,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-second"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:second",
+      "year": 2003,
+      "makeId": 582,
+      "modelId": 2596175592,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-second"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2004,
+      "makeId": 582,
+      "modelId": 2596175592,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-second"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:second",
+      "year": 2004,
+      "makeId": 582,
+      "modelId": 2596175592,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-second"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2005,
+      "makeId": 582,
+      "modelId": 2596175592,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-second",
+        "oem:audi-a4-avant-third"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:second",
+      "year": 2005,
+      "makeId": 582,
+      "modelId": 2596175592,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-second"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:third",
+      "year": 2005,
+      "makeId": 582,
+      "modelId": 2596175592,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-third"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2007,
+      "makeId": 582,
+      "modelId": 2596175592,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-third"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:third",
+      "year": 2007,
+      "makeId": 582,
+      "modelId": 2596175592,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-third"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2008,
+      "makeId": 582,
+      "modelId": 2596175592,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-third",
+        "oem:audi-a4-avant-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:third",
+      "year": 2008,
+      "makeId": 582,
+      "modelId": 2596175592,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-third"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:fourth",
+      "year": 2008,
+      "makeId": 582,
+      "modelId": 2596175592,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 2596175592,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:fourth",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 2596175592,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2010,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:fourth",
+      "year": 2010,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2011,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:fourth",
+      "year": 2011,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2012,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:fourth",
+      "year": 2012,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2013,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:fourth",
+      "year": 2013,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2014,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:fourth",
+      "year": 2014,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2015,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:fourth",
+      "year": 2015,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2016,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:fourth",
+      "year": 2016,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fourth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:fifth",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2018,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:fifth",
+      "year": 2018,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2019,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:fifth",
+      "year": 2019,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2020,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:fifth",
+      "year": 2020,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:fifth",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:fifth",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:fifth",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:fifth",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a4-avant:fifth",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 2405664190,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a4-avant-fifth"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 1996,
+      "makeId": 582,
+      "modelId": 1798964572,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first",
+        "oem:audi-a5-second",
+        "oem:audi-a5-third"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2000,
+      "makeId": 582,
+      "modelId": 1798964572,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first",
+        "oem:audi-a5-second",
+        "oem:audi-a5-third"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2003,
+      "makeId": 582,
+      "modelId": 1798964572,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first",
+        "oem:audi-a5-second",
+        "oem:audi-a5-third"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2004,
+      "makeId": 582,
+      "modelId": 1798964572,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first",
+        "oem:audi-a5-second",
+        "oem:audi-a5-third"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2005,
+      "makeId": 582,
+      "modelId": 1798964572,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first",
+        "oem:audi-a5-second",
+        "oem:audi-a5-third"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2007,
+      "makeId": 582,
+      "modelId": 1798964572,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first",
+        "oem:audi-a5-second",
+        "oem:audi-a5-third"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2008,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5:first",
+      "year": 2008,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5:first",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2010,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5:first",
+      "year": 2010,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2011,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5:first",
+      "year": 2011,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2012,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5:first",
+      "year": 2012,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2013,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5:first",
+      "year": 2013,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2014,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5:first",
+      "year": 2014,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2015,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5:first",
+      "year": 2015,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2016,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5:first",
+      "year": 2016,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first",
+        "oem:audi-a5-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5:first",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5:second",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2018,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5:second",
+      "year": 2018,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2019,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5:second",
+      "year": 2019,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2020,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5:second",
+      "year": 2020,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5:second",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5:second",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5:second",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-second",
+        "oem:audi-a5-third"
+      ]
+    },
+    {
+      "identityId": "audi:a5:second",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5:third",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-third"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-third"
+      ]
+    },
+    {
+      "identityId": "audi:a5:third",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-third"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2026,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-third"
+      ]
+    },
+    {
+      "identityId": "audi:a5:third",
+      "year": 2026,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-third"
+      ]
+    },
+    {
+      "identityId": "audi:a5",
+      "year": 2027,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-third"
+      ]
+    },
+    {
+      "identityId": "audi:a5:third",
+      "year": 2027,
+      "makeId": 582,
+      "modelId": 3787,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-third"
+      ]
+    },
+    {
+      "identityId": "audi:a5-avant",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 5212351505,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-avant-third"
+      ]
+    },
+    {
+      "identityId": "audi:a5-avant:third",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 5212351505,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-avant-third"
+      ]
+    },
+    {
+      "identityId": "audi:a5-avant",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 5212351505,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-avant-third"
+      ]
+    },
+    {
+      "identityId": "audi:a5-avant:third",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 5212351505,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-avant-third"
+      ]
+    },
+    {
+      "identityId": "audi:a5-avant",
+      "year": 2026,
+      "makeId": 582,
+      "modelId": 4544922571,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-avant-third"
+      ]
+    },
+    {
+      "identityId": "audi:a5-avant:third",
+      "year": 2026,
+      "makeId": 582,
+      "modelId": 4544922571,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-avant-third"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 3060558422,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback:first",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 3060558422,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback",
+      "year": 2010,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback:first",
+      "year": 2010,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback",
+      "year": 2011,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback:first",
+      "year": 2011,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback",
+      "year": 2012,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback:first",
+      "year": 2012,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback",
+      "year": 2013,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback:first",
+      "year": 2013,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback",
+      "year": 2014,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback:first",
+      "year": 2014,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback",
+      "year": 2015,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback:first",
+      "year": 2015,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback",
+      "year": 2016,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback:first",
+      "year": 2016,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first",
+        "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback:first",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback:second",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback",
+      "year": 2018,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback:second",
+      "year": 2018,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback",
+      "year": 2019,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback:second",
+      "year": 2019,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback",
+      "year": 2020,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback:second",
+      "year": 2020,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback:second",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback:second",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback:second",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 1542401692,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback:second",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 1542401692,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-sportback:second",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 2109385260,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2007,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:first",
+      "year": 2007,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2008,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:first",
+      "year": 2008,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:first",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2010,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:first",
+      "year": 2010,
+      "makeId": 582,
+      "modelId": 1571360345,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2011,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:first",
+      "year": 2011,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2012,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:first",
+      "year": 2012,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2013,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:first",
+      "year": 2013,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2014,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:first",
+      "year": 2014,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2015,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:first",
+      "year": 2015,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2016,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:first",
+      "year": 2016,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first",
+        "oem:audi-a5-coupe-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:first",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:second",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2018,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:second",
+      "year": 2018,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2019,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:second",
+      "year": 2019,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2020,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:second",
+      "year": 2020,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:second",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:second",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:second",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:second",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-coupe:second",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 1231243007,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-coupe-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 1654774686,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet:first",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 1654774686,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet",
+      "year": 2010,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet:first",
+      "year": 2010,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet",
+      "year": 2011,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet:first",
+      "year": 2011,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet",
+      "year": 2012,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet:first",
+      "year": 2012,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet",
+      "year": 2013,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet:first",
+      "year": 2013,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet",
+      "year": 2014,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet:first",
+      "year": 2014,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet",
+      "year": 2015,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet:first",
+      "year": 2015,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet",
+      "year": 2016,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet:first",
+      "year": 2016,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first",
+        "oem:audi-a5-cabriolet-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet:first",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-first"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet:second",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet",
+      "year": 2018,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet:second",
+      "year": 2018,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet",
+      "year": 2019,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet:second",
+      "year": 2019,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet",
+      "year": 2020,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet:second",
+      "year": 2020,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet:second",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet:second",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet:second",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet:second",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-second"
+      ]
+    },
+    {
+      "identityId": "audi:a5-cabriolet:second",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 4812429964,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-a5-cabriolet-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3",
+      "year": 2011,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-first"
+      ]
+    },
+    {
+      "identityId": "audi:q3:first",
+      "year": 2011,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-first"
+      ]
+    },
+    {
+      "identityId": "audi:q3",
+      "year": 2012,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-first"
+      ]
+    },
+    {
+      "identityId": "audi:q3:first",
+      "year": 2012,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-first"
+      ]
+    },
+    {
+      "identityId": "audi:q3",
+      "year": 2013,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-first"
+      ]
+    },
+    {
+      "identityId": "audi:q3:first",
+      "year": 2013,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-first"
+      ]
+    },
+    {
+      "identityId": "audi:q3",
+      "year": 2014,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-first"
+      ]
+    },
+    {
+      "identityId": "audi:q3:first",
+      "year": 2014,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-first"
+      ]
+    },
+    {
+      "identityId": "audi:q3",
+      "year": 2015,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-first"
+      ]
+    },
+    {
+      "identityId": "audi:q3:first",
+      "year": 2015,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-first"
+      ]
+    },
+    {
+      "identityId": "audi:q3",
+      "year": 2016,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-first"
+      ]
+    },
+    {
+      "identityId": "audi:q3:first",
+      "year": 2016,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-first"
+      ]
+    },
+    {
+      "identityId": "audi:q3",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-first"
+      ]
+    },
+    {
+      "identityId": "audi:q3:first",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-first"
+      ]
+    },
+    {
+      "identityId": "audi:q3",
+      "year": 2018,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-first",
+        "oem:audi-q3-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3:first",
+      "year": 2018,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-first"
+      ]
+    },
+    {
+      "identityId": "audi:q3:second",
+      "year": 2018,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3",
+      "year": 2019,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3:second",
+      "year": 2019,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3",
+      "year": 2020,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3:second",
+      "year": 2020,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3:second",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3:second",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3:second",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3:second",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-second",
+        "oem:audi-q3-third"
+      ]
+    },
+    {
+      "identityId": "audi:q3:second",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3:third",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 3910281542,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-third"
+      ]
+    },
+    {
+      "identityId": "audi:q3",
+      "year": 2026,
+      "makeId": 582,
+      "modelId": 4965568293,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-third"
+      ]
+    },
+    {
+      "identityId": "audi:q3:third",
+      "year": 2026,
+      "makeId": 582,
+      "modelId": 4965568293,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-third"
+      ]
+    },
+    {
+      "identityId": "audi:q3-sportback",
+      "year": 2019,
+      "makeId": 582,
+      "modelId": 1791580994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3-sportback:second",
+      "year": 2019,
+      "makeId": 582,
+      "modelId": 1791580994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3-sportback",
+      "year": 2020,
+      "makeId": 582,
+      "modelId": 1791580994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3-sportback:second",
+      "year": 2020,
+      "makeId": 582,
+      "modelId": 1791580994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3-sportback",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 1791580994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3-sportback:second",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 1791580994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3-sportback",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 1791580994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3-sportback:second",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 1791580994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3-sportback",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 1791580994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3-sportback:second",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 1791580994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3-sportback",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 1791580994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3-sportback:second",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 1791580994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3-sportback",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 1791580994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-sportback-second",
+        "oem:audi-q3-sportback-third"
+      ]
+    },
+    {
+      "identityId": "audi:q3-sportback:second",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 1791580994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q3-sportback:third",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 1791580994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-sportback-third"
+      ]
+    },
+    {
+      "identityId": "audi:q3-sportback",
+      "year": 2026,
+      "makeId": 582,
+      "modelId": 5199095528,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-sportback-third"
+      ]
+    },
+    {
+      "identityId": "audi:q3-sportback:third",
+      "year": 2026,
+      "makeId": 582,
+      "modelId": 5199095528,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q3-sportback-third"
+      ]
+    },
+    {
+      "identityId": "audi:q5",
+      "year": 2000,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first",
+        "oem:audi-q5-second",
+        "oem:audi-q5-third"
+      ]
+    },
+    {
+      "identityId": "audi:q5",
+      "year": 2008,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ]
+    },
+    {
+      "identityId": "audi:q5:first",
+      "year": 2008,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ]
+    },
+    {
+      "identityId": "audi:q5",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ]
+    },
+    {
+      "identityId": "audi:q5:first",
+      "year": 2009,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ]
+    },
+    {
+      "identityId": "audi:q5",
+      "year": 2010,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ]
+    },
+    {
+      "identityId": "audi:q5:first",
+      "year": 2010,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ]
+    },
+    {
+      "identityId": "audi:q5",
+      "year": 2011,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ]
+    },
+    {
+      "identityId": "audi:q5:first",
+      "year": 2011,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ]
+    },
+    {
+      "identityId": "audi:q5",
+      "year": 2012,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ]
+    },
+    {
+      "identityId": "audi:q5:first",
+      "year": 2012,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ]
+    },
+    {
+      "identityId": "audi:q5",
+      "year": 2013,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ]
+    },
+    {
+      "identityId": "audi:q5:first",
+      "year": 2013,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ]
+    },
+    {
+      "identityId": "audi:q5",
+      "year": 2014,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ]
+    },
+    {
+      "identityId": "audi:q5:first",
+      "year": 2014,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ]
+    },
+    {
+      "identityId": "audi:q5",
+      "year": 2015,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ]
+    },
+    {
+      "identityId": "audi:q5:first",
+      "year": 2015,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ]
+    },
+    {
+      "identityId": "audi:q5",
+      "year": 2016,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ]
+    },
+    {
+      "identityId": "audi:q5:first",
+      "year": 2016,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ]
+    },
+    {
+      "identityId": "audi:q5",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first",
+        "oem:audi-q5-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5:first",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-first"
+      ]
+    },
+    {
+      "identityId": "audi:q5:second",
+      "year": 2017,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5",
+      "year": 2018,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5:second",
+      "year": 2018,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5",
+      "year": 2019,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5:second",
+      "year": 2019,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5",
+      "year": 2020,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5:second",
+      "year": 2020,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5:second",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5:second",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5:second",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5:second",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-third"
+      ]
+    },
+    {
+      "identityId": "audi:q5:third",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 3943836780,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-third"
+      ]
+    },
+    {
+      "identityId": "audi:q5",
+      "year": 2026,
+      "makeId": 582,
+      "modelId": 4864902579,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-third"
+      ]
+    },
+    {
+      "identityId": "audi:q5:third",
+      "year": 2026,
+      "makeId": 582,
+      "modelId": 4864902579,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-third"
+      ]
+    },
+    {
+      "identityId": "audi:q5-sportback",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 2257567036,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5-sportback:second",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 2257567036,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5-sportback",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 2257567036,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5-sportback:second",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 2257567036,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5-sportback",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 2257567036,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5-sportback:second",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 2257567036,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5-sportback",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 2257567036,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5-sportback:second",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 2257567036,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-sportback-second"
+      ]
+    },
+    {
+      "identityId": "audi:q5-sportback",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 2257567036,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-sportback-third"
+      ]
+    },
+    {
+      "identityId": "audi:q5-sportback:third",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 2257567036,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q5-sportback-third"
+      ]
+    },
+    {
+      "identityId": "audi:e-tron-gt",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 3215005745,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-e-tron-gt-first"
+      ]
+    },
+    {
+      "identityId": "audi:e-tron-gt:first",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 3215005745,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-e-tron-gt-first"
+      ]
+    },
+    {
+      "identityId": "audi:e-tron-gt",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 29994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-e-tron-gt-first"
+      ]
+    },
+    {
+      "identityId": "audi:e-tron-gt:first",
+      "year": 2022,
+      "makeId": 582,
+      "modelId": 29994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-e-tron-gt-first"
+      ]
+    },
+    {
+      "identityId": "audi:e-tron-gt",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 29994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-e-tron-gt-first"
+      ]
+    },
+    {
+      "identityId": "audi:e-tron-gt:first",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 29994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-e-tron-gt-first"
+      ]
+    },
+    {
+      "identityId": "audi:e-tron-gt",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 29994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-e-tron-gt-first"
+      ]
+    },
+    {
+      "identityId": "audi:e-tron-gt:first",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 29994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-e-tron-gt-first"
+      ]
+    },
+    {
+      "identityId": "audi:e-tron-gt",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 29994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-e-tron-gt-first"
+      ]
+    },
+    {
+      "identityId": "audi:e-tron-gt:first",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 29994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-e-tron-gt-first"
+      ]
+    },
+    {
+      "identityId": "audi:e-tron-gt",
+      "year": 2026,
+      "makeId": 582,
+      "modelId": 29994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-e-tron-gt-first"
+      ]
+    },
+    {
+      "identityId": "audi:e-tron-gt:first",
+      "year": 2026,
+      "makeId": 582,
+      "modelId": 29994,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-e-tron-gt-first"
+      ]
+    },
+    {
+      "identityId": "audi:q4-e-tron",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 5213836293,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q4-e-tron-first"
+      ]
+    },
+    {
+      "identityId": "audi:q4-e-tron:first",
+      "year": 2021,
+      "makeId": 582,
+      "modelId": 5213836293,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q4-e-tron-first"
+      ]
+    },
+    {
+      "identityId": "audi:q4-e-tron",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 4194823989,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q4-e-tron-first"
+      ]
+    },
+    {
+      "identityId": "audi:q4-e-tron:first",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 4194823989,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q4-e-tron-first"
+      ]
+    },
+    {
+      "identityId": "audi:q4-e-tron",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 2898496763,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q4-e-tron-first"
+      ]
+    },
+    {
+      "identityId": "audi:q4-e-tron:first",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 2898496763,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q4-e-tron-first"
+      ]
+    },
+    {
+      "identityId": "audi:q4-e-tron",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 2898496763,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q4-e-tron-first"
+      ]
+    },
+    {
+      "identityId": "audi:q4-e-tron:first",
+      "year": 2025,
+      "makeId": 582,
+      "modelId": 2898496763,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q4-e-tron-first"
+      ]
+    },
+    {
+      "identityId": "audi:q4-e-tron",
+      "year": 2026,
+      "makeId": 582,
+      "modelId": 5213836293,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q4-e-tron-first"
+      ]
+    },
+    {
+      "identityId": "audi:q4-e-tron:first",
+      "year": 2026,
+      "makeId": 582,
+      "modelId": 5213836293,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q4-e-tron-first"
+      ]
+    },
+    {
+      "identityId": "audi:q8-e-tron",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 4572646127,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q8-e-tron-first"
+      ]
+    },
+    {
+      "identityId": "audi:q8-e-tron:first",
+      "year": 2023,
+      "makeId": 582,
+      "modelId": 4572646127,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q8-e-tron-first"
+      ]
+    },
+    {
+      "identityId": "audi:q8-e-tron",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 4572646127,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q8-e-tron-first"
+      ]
+    },
+    {
+      "identityId": "audi:q8-e-tron:first",
+      "year": 2024,
+      "makeId": 582,
+      "modelId": 4572646127,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:audi-q8-e-tron-first"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:audi-a4-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "Typ 8D; on sale in Europe from January 1995 and in North America as a 1996 model. The 1999 update kept the body. Catalog years before 1996 are not this car and stay exact. Bodies: four-door sedan and Avant estate. Launched 1995-01."
+    },
+    {
+      "id": "oem:audi-a4-second",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "Typ 8E/8H, revealed 10 October 2000 and sold in Europe from 2001 and in North America as 2002-2005 models. 2001 and 2005 sold two generations, and the 2026-10-25 exact-year review (docs/render-groups-review-2026-10-25.md: CVS rows at 2003 carry two body codes) keeps 2003-2005 exact, so this generation owns 2002 alone, which stays exact too (a one-year family is not a group). Bodies: four-door sedan, Avant estate and Cabriolet. Launched 2000-11."
+    },
+    {
+      "id": "oem:audi-a4-third",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "Typ 8E/8H, sold in Europe from late 2004 and in North America for 2005-2008; 2005 and 2008 sold two generations and stay exact. Bodies: four-door sedan, Avant estate and Cabriolet. Launched 2004-11."
+    },
+    {
+      "id": "oem:audi-a4-fourth",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "Typ 8K, revealed at Frankfurt in September 2007; European sales from November 2007 and North American 2009-2016 model years. The facelift reached Europe in early 2012 and North America for 2013, so 2012 stays exact. Bodies: four-door sedan, Avant estate and allroad. Launched 2007-11."
+    },
+    {
+      "id": "oem:audi-a4-fourth-facelift-2013",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "The 2012 facelift (B8.5): a flatter, wider single-frame grille with angled top corners, headlights with a continuous LED daytime-running-light line, a reshaped bumper and wider taillights."
+    },
+    {
+      "id": "oem:audi-a4-fifth",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/the-audi-a4-major-upgrade-for-the-bestseller-2019-11884/the-design-11889",
+      "retrievedAt": "2026-11-04",
+      "note": "Typ 8W, revealed June 2015; European deliveries from November 2015 (2016 stays exact) and North American 2017-2025 model years. The facelift reached Europe in mid-2019 and North America for 2020, so 2019 stays exact. The A4 name ends with the B9: its successor is sold as the A5 (https://www.audi.com/en/media-releases/the-new-audi-a5-models-modern-sportiness-meets-premium-proportions-16104), so 2026 stays exact. Bodies: four-door sedan, Avant estate and allroad. Launched 2015-11."
+    },
+    {
+      "id": "oem:audi-a4-fifth-facelift-2020",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/the-audi-a4-major-upgrade-for-the-bestseller-2019-11884/the-design-11889",
+      "retrievedAt": "2026-11-04",
+      "note": "The 2019 facelift: a flatter, wider single-frame grille with sculpted horizontal cross bars, headlights without the jagged lower edge, large pentagonal side air inlets in the bumper and a continuous chrome strip linking the taillights."
+    },
+    {
+      "id": "oem:audi-a4-avant-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "Typ 8D Avant, on sale from February 1996. Bodies: five-door Avant estate. Launched 1996-02."
+    },
+    {
+      "id": "oem:audi-a4-avant-second",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "Typ 8E Avant; 2001 and 2005 sold two generations and stay exact. Bodies: five-door Avant estate. Launched 2001-09."
+    },
+    {
+      "id": "oem:audi-a4-avant-third",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "Typ 8E Avant; 2005 and 2008 sold two generations and stay exact. Bodies: five-door Avant estate. Launched 2004-11."
+    },
+    {
+      "id": "oem:audi-a4-avant-fourth",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "Typ 8K Avant, shown at Geneva in March 2008. The facelift reached Europe in early 2012 and North America (as the allroad) for 2013, so 2012 stays exact. Bodies: five-door Avant estate. Launched 2008-04."
+    },
+    {
+      "id": "oem:audi-a4-avant-fourth-facelift-2013",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "The 2012 facelift (B8.5): a flatter, wider single-frame grille with angled top corners, headlights with a continuous LED daytime-running-light line, a reshaped bumper and wider taillights."
+    },
+    {
+      "id": "oem:audi-a4-avant-fifth",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/the-audi-a4-major-upgrade-for-the-bestseller-2019-11884/the-design-11889",
+      "retrievedAt": "2026-11-04",
+      "note": "Typ 8W Avant; its successor is the A5 Avant from late 2024. Bodies: five-door Avant estate. Launched 2015-11."
+    },
+    {
+      "id": "oem:audi-a4-avant-fifth-facelift-2020",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/the-audi-a4-major-upgrade-for-the-bestseller-2019-11884/the-design-11889",
+      "retrievedAt": "2026-11-04",
+      "note": "The 2019 facelift: a flatter, wider single-frame grille with sculpted horizontal cross bars, headlights without the jagged lower edge, large pentagonal side air inlets in the bumper and a continuous chrome strip linking the taillights."
+    },
+    {
+      "id": "oem:audi-a5-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "Typ 8T coupe, revealed at Geneva in March 2007, delivered in Europe from June 2007 and sold in North America from 2008. The facelift reached Europe in late 2011 and North America for 2013, so 2011 and 2012 stay exact. Bodies: two-door coupe, Cabriolet and five-door Sportback. Launched 2007-06."
+    },
+    {
+      "id": "oem:audi-a5-first-facelift-2013",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "The 2011 facelift: a flatter single-frame grille with angled top corners, reshaped headlights with a continuous LED daytime-running-light line, a new bumper and revised taillights."
+    },
+    {
+      "id": "oem:audi-a5-second",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://press.audi.co.uk/releases/436",
+      "retrievedAt": "2026-11-04",
+      "note": "Revealed June 2016; European sales from September 2016 and North American 2018 model year (2016 and 2017 sold two generations and stay exact). The facelift was revealed September 2019 and reached dealers in early 2020 in both markets. Audi's B10 successor sold beside it in 2024, which stays exact. Bodies: two-door coupe, Cabriolet and five-door Sportback. Launched 2016-09."
+    },
+    {
+      "id": "oem:audi-a5-second-facelift-2020",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.audiusa.com/releases/380",
+      "retrievedAt": "2026-11-04",
+      "note": "The 2019 facelift: a wider, flatter single-frame grille with a honeycomb insert, standard LED headlights with a new daytime-running-light signature, larger lower air inlets and a redesigned rear bumper with a diffuser."
+    },
+    {
+      "id": "oem:audi-a5-third",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/media-releases/the-new-audi-a5-models-modern-sportiness-meets-premium-proportions-16104",
+      "retrievedAt": "2026-11-04",
+      "note": "Audi's 16 July 2024 release; European market launch November 2024 and North American 2025 model year. It replaces the A4 sedan and Avant. Bodies: five-door liftback sedan and Avant estate, no coupe or cabriolet. Launched 2024-11."
+    },
+    {
+      "id": "oem:audi-a5-avant-third",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/media-releases/the-new-audi-a5-models-modern-sportiness-meets-premium-proportions-16104",
+      "retrievedAt": "2026-11-04",
+      "note": "The first A5 Avant: Audi's 16 July 2024 release, European market launch November 2024. It replaces the A4 Avant, so every catalog year is this car. Bodies: five-door Avant estate. Launched 2024-11."
+    },
+    {
+      "id": "oem:audi-a5-sportback-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "Typ 8TA, on sale in Europe from September 2009; not sold in North America. Bodies: five-door Sportback fastback. Launched 2009-09."
+    },
+    {
+      "id": "oem:audi-a5-sportback-first-facelift-2013",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "The 2011 facelift: a flatter single-frame grille with angled top corners, reshaped headlights with a continuous LED daytime-running-light line, a new bumper and revised taillights."
+    },
+    {
+      "id": "oem:audi-a5-sportback-second",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://press.audi.co.uk/releases/436",
+      "retrievedAt": "2026-11-04",
+      "note": "European sales from autumn 2016 and North American 2018-2025 model years (2016 and 2017 stay exact). The B10 successor carries no Sportback name, so this slug ends with the F5. Bodies: five-door Sportback fastback. Launched 2016-09."
+    },
+    {
+      "id": "oem:audi-a5-sportback-second-facelift-2020",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.audiusa.com/releases/380",
+      "retrievedAt": "2026-11-04",
+      "note": "The 2019 facelift: a wider, flatter single-frame grille with a honeycomb insert, standard LED headlights with a new daytime-running-light signature, larger lower air inlets and a redesigned rear bumper with a diffuser."
+    },
+    {
+      "id": "oem:audi-a5-coupe-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "Typ 8T coupe; this slug's catalog years start in 2007. Bodies: two-door coupe. Launched 2007-06."
+    },
+    {
+      "id": "oem:audi-a5-coupe-first-facelift-2013",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "The 2011 facelift: a flatter single-frame grille with angled top corners, reshaped headlights with a continuous LED daytime-running-light line, a new bumper and revised taillights."
+    },
+    {
+      "id": "oem:audi-a5-coupe-second",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://press.audi.co.uk/releases/436",
+      "retrievedAt": "2026-11-04",
+      "note": "The last A5 coupe: the B10 A5 has no coupe. Bodies: two-door coupe. Launched 2016-09."
+    },
+    {
+      "id": "oem:audi-a5-coupe-second-facelift-2020",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.audiusa.com/releases/380",
+      "retrievedAt": "2026-11-04",
+      "note": "The 2019 facelift: a wider, flatter single-frame grille with a honeycomb insert, standard LED headlights with a new daytime-running-light signature, larger lower air inlets and a redesigned rear bumper with a diffuser."
+    },
+    {
+      "id": "oem:audi-a5-cabriolet-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "Typ 8F, on sale from spring 2009. Bodies: two-door fabric-roof convertible. Launched 2009-04."
+    },
+    {
+      "id": "oem:audi-a5-cabriolet-first-facelift-2013",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "The 2011 facelift: a flatter single-frame grille with angled top corners, reshaped headlights with a continuous LED daytime-running-light line, a new bumper and revised taillights."
+    },
+    {
+      "id": "oem:audi-a5-cabriolet-second",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://press.audi.co.uk/releases/436",
+      "retrievedAt": "2026-11-04",
+      "note": "Revealed November 2016, on sale from March 2017; the last A5 Cabriolet. Bodies: two-door fabric-roof convertible. Launched 2017-03."
+    },
+    {
+      "id": "oem:audi-a5-cabriolet-second-facelift-2020",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.audiusa.com/releases/380",
+      "retrievedAt": "2026-11-04",
+      "note": "The 2019 facelift: a wider, flatter single-frame grille with a honeycomb insert, standard LED headlights with a new daytime-running-light signature, larger lower air inlets and a redesigned rear bumper with a diffuser."
+    },
+    {
+      "id": "oem:audi-q3-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "Revealed at Auto Shanghai in April 2011, European sales from June 2011, North American 2015-2018 model years. The facelift reached Europe in February 2015 while the first North American cars kept the old front, so 2015 stays exact. 2018 sold both generations in Europe and stays exact. Bodies: five-door compact SUV. Launched 2011-06."
+    },
+    {
+      "id": "oem:audi-q3-first-facelift-2016",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "The 2015 facelift: a wider, lower single-frame grille with horizontal slats, reshaped bumpers and new LED headlight and taillight signatures."
+    },
+    {
+      "id": "oem:audi-q3-second",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.audiusa.com/releases/249",
+      "retrievedAt": "2026-11-04",
+      "note": "Revealed 25 July 2018, at European dealers from November 2018, North American 2019 model year. Production ended in mid-2025 as the third generation arrived, so 2025 stays exact. Bodies: five-door compact SUV. Launched 2018-11."
+    },
+    {
+      "id": "oem:audi-q3-third",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/press-releases/versatile-sporty-and-digitally-connected-the-new-audi-q3-16771",
+      "retrievedAt": "2026-11-04",
+      "note": "Revealed 16 June 2025; European market launch October 2025 and North American 2026 model year (https://media.audiusa.com/releases/652). Bodies: five-door compact SUV. Launched 2025-10."
+    },
+    {
+      "id": "oem:audi-q3-sportback-second",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.audiusa.com/releases/249",
+      "retrievedAt": "2026-11-04",
+      "note": "On sale from autumn 2019; replaced by the third-generation Sportback from late 2025, so 2025 stays exact. Bodies: five-door coupe-style SUV. Launched 2019-10."
+    },
+    {
+      "id": "oem:audi-q3-sportback-third",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/press-releases/versatile-sporty-and-digitally-connected-the-new-audi-q3-16771",
+      "retrievedAt": "2026-11-04",
+      "note": "Revealed with the SUV on 16 June 2025; European market launch November 2025. Bodies: five-door coupe-style SUV. Launched 2025-11."
+    },
+    {
+      "id": "oem:audi-q5-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "Revealed at Beijing in April 2008, European sales from October 2008, North American 2009-2017 model years. The facelift reached Europe in summer 2012 and North America for 2013, so 2012 stays exact. Catalog years before 2008 are not this car and stay exact. Bodies: five-door mid-size SUV. Launched 2008-10."
+    },
+    {
+      "id": "oem:audi-q5-first-facelift-2013",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/company/history/",
+      "retrievedAt": "2026-11-04",
+      "note": "The 2012 facelift: a flatter single-frame grille with angled top corners, a revised bumper with LED daytime running lights, reshaped headlights and LED taillights."
+    },
+    {
+      "id": "oem:audi-q5-second",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/press-releases/a-bestseller-gets-even-betteraudi-unveils-a-new-look-for-the-q5-12872",
+      "retrievedAt": "2026-11-04",
+      "note": "Revealed at Paris on 29 September 2016, European sales from early 2017 and North American 2018 model year (2017 stays exact). Audi's 29 June 2020 release dates the facelift to autumn 2020 in Europe and the 2021 model year in North America, so 2020 stays exact. Bodies: five-door mid-size SUV. Launched 2017-01."
+    },
+    {
+      "id": "oem:audi-q5-second-facelift-2021",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/press-releases/a-bestseller-gets-even-betteraudi-unveils-a-new-look-for-the-q5-12872",
+      "retrievedAt": "2026-11-04",
+      "note": "The 2020 facelift: a shallower, wider octagonal single-frame grille, taller side air intakes with trapezoidal inserts, a new LED daytime-running-light signature, a redesigned sill, a diffuser with a horizontal fin and OLED taillights."
+    },
+    {
+      "id": "oem:audi-q5-third",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/press-releases/the-new-audi-q5-suv-proven-concept-in-its-third-generation-16232",
+      "retrievedAt": "2026-11-04",
+      "note": "Audi's 2 September 2024 release; European orders from September 2024 with deliveries in early 2025, North American 2025 model year from May 2025. Bodies: five-door mid-size SUV. Launched 2025-01."
+    },
+    {
+      "id": "oem:audi-q5-sportback-second",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/press-releases/a-bestseller-gets-even-betteraudi-unveils-a-new-look-for-the-q5-12872",
+      "retrievedAt": "2026-11-04",
+      "note": "On sale from early 2021 with the facelifted front only. Bodies: five-door coupe-style SUV. Launched 2021-01."
+    },
+    {
+      "id": "oem:audi-q5-sportback-third",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/press-releases/the-new-audi-q5-suv-proven-concept-in-its-third-generation-16232",
+      "retrievedAt": "2026-11-04",
+      "note": "Revealed 26 November 2024, on sale from early 2025. Bodies: five-door coupe-style SUV. Launched 2025-03."
+    },
+    {
+      "id": "oem:audi-e-tron-gt-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/audi-e-tron-gt-quattro-until-2024-13659",
+      "retrievedAt": "2026-11-05",
+      "note": "Presales opened in mid-February 2021 and Audi reported the car on sale in numerous markets from May 2021 (European 2021 is this car); North American model year 2022. The facelift (S, RS and RS performance e-tron GT) was released on 18 June 2024 and is the US 2025 model year (Audi of America 21 November 2024, https://media.audiusa.com/releases/623); the US 2024 model year sold only the original front, so 2024 belongs to it. Bodies: four-door electric gran turismo sedan. Launched 2021-05."
+    },
+    {
+      "id": "oem:audi-e-tron-gt-first-facelift-2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/press-releases/the-new-audi-e-tron-gtan-electrifying-masterpiece-16054",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2025 facelift: a reshaped front apron with more strongly shaped air curtains around the front wheels (on the RS, L-shaped blades and an apron that opens downward), a body-colour strip above the single-frame grille on the S e-tron GT, flat two-dimensional four rings instead of chrome ones, and a new rear diffuser with vertical fins and a body-colour inlay linking it to the bumper."
+    },
+    {
+      "id": "oem:audi-q4-e-tron-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/electric-suvs-in-the-premium-compact-segment-the-audi-q4-e-tron-and-the-q4-sportback-e-tron-until-2026-13887/exterior-design-and-lighting-technology-13892",
+      "retrievedAt": "2026-11-05",
+      "note": "World premiere 14 April 2021; European market launch June 2021, the Sportback in late summer 2021. The 2023 model-year update (rear motor, efficiency) and the 2024-2025 equipment changes left the exterior alone. The facelift was released 27 April 2026 with European orders from May and deliveries from summer 2026, so 2026 sold both fronts and stays exact; the facelift year is set to 2027, the first year sold only with the new front (no 2027 catalog row yet). Bodies: five-door compact SUV and five-door Sportback coupe-SUV. Launched 2021-06."
+    },
+    {
+      "id": "oem:audi-q4-e-tron-first-facelift-2027",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/press-releases/audi-q4-e-tron-the-electric-bestseller-gets-an-upgrade-17102",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2026 update: the single-frame grille painted in body colour, a reworked front bumper with functional intakes that channel air around the front wheels and wing elements that add visual width, new digital daytime-running-light signatures, second-generation digital OLED rear lights, a newly contoured rear spoiler (with a roof-edge spoiler at the D-pillar on the SUV) and a redesigned, higher-mounted diffuser."
+    },
+    {
+      "id": "oem:audi-q8-e-tron-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069/a-fresh-face-and-our-new-ci-exterior-design-15076",
+      "retrievedAt": "2026-11-05",
+      "note": "The renamed and facelifted Audi e-tron (2019-2022); Audi presented it in November 2022 (exterior design text dated 19 December 2022) and it reached European customers in early 2023 (US 2024 model year, Audi of America 30 March 2023, https://media.audiusa.com/releases/566). Production ended in early 2025. Do not draw the earlier e-tron's three-dimensional chrome rings, vertical grille slats or separate rear lettering. Bodies: five-door electric SUV and five-door Sportback coupe-SUV. Launched 2023-02."
+    }
+  ]
+}

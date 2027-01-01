@@ -10,11 +10,11 @@
  * here chose. A model that really skipped a year is listed with its reason in
  * data/evidence/reviewed-year-gaps.json.
  */
-import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { parseArgs } from "node:util";
 import { normalizeName } from "./catalog-types";
+import { loadCatalogAtRef } from "./catalog-ref";
 import type { CatalogSnapshot } from "./identity-types";
 
 const REVIEWED_GAPS = path.join(__dirname, "..", "data", "evidence", "reviewed-year-gaps.json");
@@ -97,7 +97,7 @@ async function main() {
     return;
   }
   if (positionals[0] === "check" && positionals[1]) {
-    const before = JSON.parse(execFileSync("git", ["show", `${positionals[1]}:data/compact.json`], { maxBuffer: 64 * 1024 * 1024 }).toString()) as CatalogSnapshot;
+    const before = loadCatalogAtRef(positionals[1]);
     const { gaps } = JSON.parse(fs.readFileSync(REVIEWED_GAPS, "utf8")) as { gaps: ReviewedGap[] };
     const found = newHoles(before, read(), gaps);
     for (const hole of found) console.error(`${hole.make} ${hole.model}: ${hole.missing.join(", ")} missing between carried years`);

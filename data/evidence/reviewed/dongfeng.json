@@ -1,0 +1,20 @@
+{
+  "make": "DONGFENG",
+  "makeId": 10623,
+  "evidence": [
+    {"url":"https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dongfeng/huge/1generation/343114/","note":"ADAC's car catalogue dates the start of the Huge to August 2025. The large SUV, not the Mage. Calendar catalog year 2025, Germany; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."},
+    {"url":"https://www.dongfeng-italia.it/huge","note":"Dongfeng Italy's model page offers the Huge with a price valid until 31 December 2026: large SUV. Calendar catalog year 2026, Italy; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."},
+    {"url":"https://www.dongfeng-italia.it/mage","note":"Dongfeng Italy's model page offers the Mage with a price valid until 31 December 2026: SUV with a petrol or hybrid drivetrain, not the plug-in Mage PHEV. Calendar catalog year 2026, Italy; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."},
+    {"url":"https://www.dongfeng-italia.it/mage-phev","note":"Dongfeng Italy's model page offers the Mage PHEV with a price valid until 31 December 2026: plug-in hybrid SUV, which the importer lists as a model of its own. Calendar catalog year 2026, Italy; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."},
+    {"url":"https://www.dongfeng-italia.it/shine-gs","note":"Dongfeng Italy's model page offers the Shine GS with a price valid until 31 December 2026: crossover, not the Shine saloon. Calendar catalog year 2026, Italy; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."},
+    {"url":"https://www.dongfeng-italia.it/shine","note":"Dongfeng Italy's model page offers the Shine with a price valid until 31 December 2026: saloon, not the Shine GS crossover. Calendar catalog year 2026, Italy; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."}
+  ],
+  "entries": [
+    {"model":"Huge","vehicleTypeId":7,"market":"DE","yearBasis":"catalog-year","years":[2025],"evidence":0},
+    {"model":"Huge","vehicleTypeId":7,"market":"IT","yearBasis":"catalog-year","years":[2026],"evidence":1},
+    {"model":"Mage","vehicleTypeId":7,"market":"IT","yearBasis":"catalog-year","years":[2026],"evidence":2},
+    {"model":"Mage PHEV","vehicleTypeId":7,"market":"IT","yearBasis":"catalog-year","years":[2026],"evidence":3},
+    {"model":"Shine","vehicleTypeId":2,"market":"IT","yearBasis":"catalog-year","years":[2026],"evidence":5},
+    {"model":"Shine GS","vehicleTypeId":7,"market":"IT","yearBasis":"catalog-year","years":[2026],"evidence":4}
+  ]
+}

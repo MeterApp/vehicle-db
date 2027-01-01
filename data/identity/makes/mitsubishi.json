@@ -1,0 +1,263 @@
+{
+  "make": "MITSUBISHI",
+  "makeId": 481,
+  "identities": [
+    {
+      "id": "mitsubishi:i-miev",
+      "kind": "line",
+      "makeId": 481,
+      "vehicleTypeId": 2,
+      "name": "i-MiEV",
+      "names": [
+        "I-MIEV",
+        "i-MiEV"
+      ],
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    },
+    {
+      "id": "mitsubishi:i-miev:first",
+      "kind": "generation",
+      "makeId": 481,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "mitsubishi:i-miev",
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ],
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "HA3W"
+      ]
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "mitsubishi:i-miev",
+      "year": 2009,
+      "makeId": 481,
+      "modelId": 2839359151,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    },
+    {
+      "identityId": "mitsubishi:i-miev",
+      "year": 2010,
+      "makeId": 481,
+      "modelId": 2839359151,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    },
+    {
+      "identityId": "mitsubishi:i-miev",
+      "year": 2011,
+      "makeId": 481,
+      "modelId": 2839359151,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    },
+    {
+      "identityId": "mitsubishi:i-miev",
+      "year": 2012,
+      "makeId": 481,
+      "modelId": 2339,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    },
+    {
+      "identityId": "mitsubishi:i-miev:first",
+      "year": 2012,
+      "makeId": 481,
+      "modelId": 2339,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    },
+    {
+      "identityId": "mitsubishi:i-miev",
+      "year": 2013,
+      "makeId": 481,
+      "modelId": 2339,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    },
+    {
+      "identityId": "mitsubishi:i-miev:first",
+      "year": 2013,
+      "makeId": 481,
+      "modelId": 2339,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    },
+    {
+      "identityId": "mitsubishi:i-miev",
+      "year": 2014,
+      "makeId": 481,
+      "modelId": 2339,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    },
+    {
+      "identityId": "mitsubishi:i-miev:first",
+      "year": 2014,
+      "makeId": 481,
+      "modelId": 2339,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    },
+    {
+      "identityId": "mitsubishi:i-miev",
+      "year": 2015,
+      "makeId": 481,
+      "modelId": 2339,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    },
+    {
+      "identityId": "mitsubishi:i-miev:first",
+      "year": 2015,
+      "makeId": 481,
+      "modelId": 2339,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    },
+    {
+      "identityId": "mitsubishi:i-miev",
+      "year": 2016,
+      "makeId": 481,
+      "modelId": 2339,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    },
+    {
+      "identityId": "mitsubishi:i-miev:first",
+      "year": 2016,
+      "makeId": 481,
+      "modelId": 2339,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    },
+    {
+      "identityId": "mitsubishi:i-miev",
+      "year": 2017,
+      "makeId": 481,
+      "modelId": 2339,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    },
+    {
+      "identityId": "mitsubishi:i-miev:first",
+      "year": 2017,
+      "makeId": 481,
+      "modelId": 2339,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    },
+    {
+      "identityId": "mitsubishi:i-miev",
+      "year": 2018,
+      "makeId": 481,
+      "modelId": 2339,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    },
+    {
+      "identityId": "mitsubishi:i-miev:first",
+      "year": 2018,
+      "makeId": 481,
+      "modelId": 2339,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    },
+    {
+      "identityId": "mitsubishi:i-miev",
+      "year": 2019,
+      "makeId": 481,
+      "modelId": 4454027908,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    },
+    {
+      "identityId": "mitsubishi:i-miev",
+      "year": 2020,
+      "makeId": 481,
+      "modelId": 4454027908,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    },
+    {
+      "identityId": "mitsubishi:i-miev",
+      "year": 2021,
+      "makeId": 481,
+      "modelId": 4555330298,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mitsubishi-i-miev-first"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:mitsubishi-i-miev-first",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://www.greencarreports.com/news/1051330_first-photos-2012-mitsubishi-i-miev-electric-car-u-s-version",
+      "retrievedAt": "2026-11-05",
+      "note": "Launched in Japan in July 2009 as a kei car; the US version arrived for model year 2012 with wider bumpers and more equipment. This is a market variant, not a facelift: Japanese and European cars kept the narrow kei body, so this entry covers only the US model years 2012-2018 and leaves the Japanese/European-register years (2009-2011, 2019-2021) exact. No maker page could be confirmed (Mitsubishi's newsroom search returns no i-MiEV releases); dates are unverified. Maker page not found online; the wider US body (new front and rear bumpers with separate turn signals, about 4 inches wider) is dated by Green Car Reports, November 2010 (LA Auto Show reveal of the 2012 US car). Bodies: five-door city car. Launched 2009-07."
+    }
+  ]
+}

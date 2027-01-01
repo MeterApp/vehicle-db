@@ -1,0 +1,5 @@
+[
+  {"query":"2010 MARUSSIA B1","cohort":"synthetic","options":{"market":"RU","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["B2"]},
+  {"query":"2010 MARUSSIA B2","cohort":"synthetic","options":{"market":"RU","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["B1"]},
+  {"query":"2010 MARUSSIA B1","cohort":"synthetic","forbiddenModelNames":["B2"]}
+]

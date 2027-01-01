@@ -1,0 +1,4 @@
+[
+  {"query":"2001 Panoz Esperante","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Panoz Roadster"]},
+  {"query":"2015 Panoz Esperante","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Panoz Roadster"]}
+]

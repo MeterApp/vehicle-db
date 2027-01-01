@@ -12,6 +12,8 @@
 import fs from "fs";
 import { execFileSync } from "child_process";
 import { compareCatalogs, norm, selectionKey } from "./check-compatibility";
+import { loadCatalogAtRef, loadIdentityGraphAtRef } from "./catalog-ref";
+import { loadIdentityGraph } from "./identity-store";
 import type { CatalogSnapshot, IdentityGraph } from "./identity-types";
 
 export interface ReleaseCatalog extends CatalogSnapshot { vehicleTypes?: { vehicle_type_id: number; vehicle_type_name: string }[] }
@@ -176,7 +178,9 @@ if (require.main === module) {
   const read = (ref: string | undefined, file: string) => (ref ? git("show", `${ref}:${file}`) : fs.readFileSync(file, "utf8"));
   const side = (ref: string | undefined): ReleaseSide => {
     let graph: Graph | undefined;
-    try { graph = JSON.parse(read(ref, "data/identity/catalog.json")); } catch { /* releases before the identity graph */ }
+    try {
+      graph = ref ? loadIdentityGraphAtRef(ref) : loadIdentityGraph();
+    } catch { /* releases before the identity graph */ }
     // Reviewed market line files and offers; releases before them have none.
     const listAt = (r: string) => { try { return git("ls-tree", "--name-only", `${r}:data/evidence/market-lines/`).split("\n"); } catch { return []; } };
     const lineFiles = ref
@@ -188,7 +192,8 @@ if (require.main === module) {
       if (content.review?.state === "reviewed") markets.reviewedMakes.push(content.make);
     }
     try { markets.offers = (JSON.parse(read(ref, "data/evidence/market-offers.json")) as { offers: { id: string }[] }).offers.map(o => o.id); } catch { /* no offers yet */ }
-    return { version: JSON.parse(read(ref, "package.json")).version, catalog: JSON.parse(read(ref, "data/compact.json")), graph, markets };
+    const catalog = ref ? loadCatalogAtRef(ref) : (JSON.parse(fs.readFileSync("data/compact.json", "utf8")) as ReleaseCatalog);
+    return { version: JSON.parse(read(ref, "package.json")).version, catalog, graph, markets };
   };
   const after = side(worktree ? undefined : to);
   const parts = (v: string) => /^v?(\d+)\.(\d+)\.(\d+)$/.exec(v)?.slice(1).map(Number);

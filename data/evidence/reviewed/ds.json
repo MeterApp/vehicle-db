@@ -1,0 +1,16 @@
+{
+  "make": "DS",
+  "makeId": 3504701557,
+  "evidence": [
+    {"url":"https://opendata.rdw.nl/resource/m9d7-ebf2.json?$select=handelsbenaming%2Cdate_extract_y(datum_eerste_toelating_dt)%20as%20y%2Ccount(*)%20as%20n&$where=merk%3D'DS'%20AND%20handelsbenaming%20in('DS3%20CROSSBACK')&$group=handelsbenaming%2Cy&$order=y","note":"The Dutch vehicle register (RDW open data, CC0) holds 2 cars under the trade name DS3 CROSSBACK first admitted in 2018. Year of first admission. The crossover, not the DS 3 hatchback. Calendar catalog year 2018, Netherlands; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."},
+    {"url":"https://www.automotiveworld.com/news-releases/citroen-ds-brand-celebrates-two-years-china/","note":"The DS brand's release of July 2014, carried by Automotive World, says the DS 5LS was introduced in China in March 2014 and is built at Shenzhen. The four-door saloon, not the DS 5. Calendar catalog year 2014, China; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."},
+    {"url":"https://www.autohome.com.cn/3309/0/0-0-4-1/","note":"Autohome's DS 5LS news list says the 2015 DS 5LS goes on sale in China on 6 July 2015. The four-door saloon, not the DS 5. Calendar catalog year 2015, China; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."},
+    {"url":"https://www.autohome.com.cn/3309/0/0-0-4-1/","note":"Autohome's DS 5LS news list says the 2016 DS 5LS was presented at the Beijing motor show in April 2016. The four-door saloon, not the DS 5. Calendar catalog year 2016, China; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."}
+  ],
+  "entries": [
+    {"model":"DS 5LS","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2014],"evidence":1},
+    {"model":"DS 5LS","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2015],"evidence":2},
+    {"model":"DS 5LS","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2016],"evidence":3},
+    {"model":"DS3 Crossback","vehicleTypeId":2,"market":"NL","yearBasis":"catalog-year","years":[2018],"evidence":0}
+  ]
+}

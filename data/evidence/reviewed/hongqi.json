@@ -1,0 +1,26 @@
+{
+  "make": "HONGQI",
+  "makeId": 4010473337,
+  "evidence": [
+    {"url":"https://www.autohome.com.cn/news/201905/936130.html","note":"Autohome's report on the HS5's launch in May 2019 names the 2019 model. The mid-size SUV; not the smaller HS3 or the larger HS7. Model year 2019, China. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."},
+    {"url":"https://www.chyxx.com/shuju/1103946.html","note":"A summary of China Association of Automobile Manufacturers figures gives the HS5's production and sales for each year from 2019 to 2021. The mid-size SUV; not the smaller HS3 or the larger HS7. Calendar year 2020 on sale, not a factory model year, China. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."},
+    {"url":"https://www.chyxx.com/shuju/1103946.html","note":"A summary of China Association of Automobile Manufacturers figures gives the HS5's production and sales for each year from 2019 to 2021. The mid-size SUV; not the smaller HS3 or the larger HS7. Calendar year 2021 on sale, not a factory model year, China. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."},
+    {"url":"https://www.autohome.com.cn/news/202109/1210309.html","note":"Autohome's report of September 2021 lists the 2022 HS5 and its versions. The mid-size SUV; not the smaller HS3 or the larger HS7. Model year 2022, China. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."},
+    {"url":"https://db.auto.sohu.com/trim_144956/","note":"Sohu Auto's catalog lists 2023 versions of the HS5, the first of the second generation. The mid-size SUV; not the smaller HS3 or the larger HS7. Model year 2023, China. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."},
+    {"url":"https://db.auto.sohu.com/trim_144956/","note":"Sohu Auto's catalog lists 2025 versions of the HS5. The mid-size SUV; not the smaller HS3 or the larger HS7. Model year 2025, China. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."},
+    {"url":"https://db.auto.sohu.com/trim_144956/","note":"Sohu Auto's catalog lists 2026 versions of the HS5. The mid-size SUV; not the smaller HS3 or the larger HS7. Model year 2026, China. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."},
+    {"url":"https://db.auto.sohu.com/trim_144956/","note":"Sohu Auto's catalog lists 2027 versions of the HS5. The mid-size SUV; not the smaller HS3 or the larger HS7. Model year 2027, China. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."},
+    {"url":"https://www.bitauto.com/wiki/10017001577/","note":"Bitauto dates a new HS5 version to 11 March 2024. The mid-size SUV; not the smaller HS3 or the larger HS7. Calendar year 2024 on sale, not a factory model year, China. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."}
+  ],
+  "entries": [
+    {"model":"HS5","vehicleTypeId":2,"market":"CN","years":[2019],"evidence":0},
+    {"model":"HS5","vehicleTypeId":2,"market":"CN","years":[2022],"evidence":3},
+    {"model":"HS5","vehicleTypeId":2,"market":"CN","years":[2023],"evidence":4},
+    {"model":"HS5","vehicleTypeId":2,"market":"CN","years":[2025],"evidence":5},
+    {"model":"HS5","vehicleTypeId":2,"market":"CN","years":[2026],"evidence":6},
+    {"model":"HS5","vehicleTypeId":2,"market":"CN","years":[2027],"evidence":7},
+    {"model":"HS5","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2020],"evidence":1},
+    {"model":"HS5","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2021],"evidence":2},
+    {"model":"HS5","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2024],"evidence":8}
+  ]
+}

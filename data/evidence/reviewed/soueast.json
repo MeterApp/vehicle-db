@@ -1,0 +1,14 @@
+{
+  "make": "SOUEAST",
+  "makeId": 4156925762,
+  "evidence": [
+    {"url":"https://web.archive.org/web/20250628155840/https://www.globenewswire.com/news-release/2025/06/27/3106408/0/en/SOUEAST-Launches-S06-S07-S09-in-Saudi-Arabia-Accelerating-Expansion-in-the-Middle-East.html","note":"SOUEAST's press release distributed by GlobeNewswire, Riyadh 2025-06-27 (Internet Archive capture 2025-06-28), announces the launch of its Saudi Arabian subsidiary and of the S09, S07 and S06 SUVs in Saudi Arabia. The S06 is listed by name. New make SOUEAST (no prior source carried it). Plug-in hybrid DM versions are powertrains, not added. Calendar catalog year in that market only, not factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-13."},
+    {"url":"https://web.archive.org/web/20250628155840/https://www.globenewswire.com/news-release/2025/06/27/3106408/0/en/SOUEAST-Launches-S06-S07-S09-in-Saudi-Arabia-Accelerating-Expansion-in-the-Middle-East.html","note":"SOUEAST's press release distributed by GlobeNewswire, Riyadh 2025-06-27 (Internet Archive capture 2025-06-28), announces the launch of its Saudi Arabian subsidiary and of the S09, S07 and S06 SUVs in Saudi Arabia. The S07 is listed by name. New make SOUEAST (no prior source carried it). Plug-in hybrid DM versions are powertrains, not added. Calendar catalog year in that market only, not factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-13."},
+    {"url":"https://web.archive.org/web/20250628155840/https://www.globenewswire.com/news-release/2025/06/27/3106408/0/en/SOUEAST-Launches-S06-S07-S09-in-Saudi-Arabia-Accelerating-Expansion-in-the-Middle-East.html","note":"SOUEAST's press release distributed by GlobeNewswire, Riyadh 2025-06-27 (Internet Archive capture 2025-06-28), announces the launch of its Saudi Arabian subsidiary and of the S09, S07 and S06 SUVs in Saudi Arabia. The S09 is listed by name. New make SOUEAST (no prior source carried it). Plug-in hybrid DM versions are powertrains, not added. Calendar catalog year in that market only, not factory model year; no generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-13."}
+  ],
+  "entries": [
+    {"model":"S06","vehicleTypeId":7,"market":"SA","yearBasis":"catalog-year","years":[2025],"evidence":0},
+    {"model":"S07","vehicleTypeId":7,"market":"SA","yearBasis":"catalog-year","years":[2025],"evidence":1},
+    {"model":"S09","vehicleTypeId":7,"market":"SA","yearBasis":"catalog-year","years":[2025],"evidence":2}
+  ]
+}

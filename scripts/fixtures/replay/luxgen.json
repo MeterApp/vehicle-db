@@ -1,0 +1,3 @@
+[
+  {"query":"2019 LUXGEN S5 GT","cohort":"synthetic","options":{"market":"TW","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["S5 GT225"]}
+]

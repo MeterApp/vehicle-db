@@ -1,0 +1,16 @@
+[
+  {"query":"2021 Maruti Suzuki Swift","cohort":"synthetic","options":{"market":"IN"},"expectedStatus":"MATCHED","forbiddenModelNames":["Dzire"]},
+  {"query":"2022 Maruti Suzuki Swift","cohort":"synthetic","options":{"market":"IN"},"expectedStatus":"MATCHED","forbiddenModelNames":["Dzire"]},
+  {"query":"2023 Maruti Suzuki Swift","cohort":"synthetic","options":{"market":"IN"},"expectedStatus":"MATCHED","forbiddenModelNames":["Dzire"]},
+  {"query":"2024 Maruti Suzuki Swift","cohort":"synthetic","options":{"market":"IN"},"expectedStatus":"MATCHED","forbiddenModelNames":["Dzire"]},
+  {"query":"2022 Maruti Suzuki Brezza","cohort":"synthetic","options":{"market":"IN","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Vitara Brezza","Grand Vitara"]},
+  {"query":"2025 Maruti Suzuki Brezza","cohort":"synthetic","options":{"market":"IN","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Vitara Brezza","Grand Vitara"]},
+  {"query":"2020 Maruti Suzuki Vitara Brezza","cohort":"synthetic","options":{"market":"IN"},"expectedStatus":"MATCHED","forbiddenModelNames":["Brezza","Grand Vitara"]},
+  {"query":"2023 Maruti Suzuki Grand Vitara","cohort":"synthetic","options":{"market":"IN"},"expectedStatus":"MATCHED","forbiddenModelNames":["Brezza","Vitara Brezza","e Vitara"]},
+  {"query":"2026 Maruti Suzuki e Vitara","cohort":"synthetic","options":{"market":"IN"},"expectedStatus":"MATCHED","forbiddenModelNames":["Grand Vitara","Brezza"]},
+  {"query":"2023 Maruti Suzuki Alto K10","cohort":"synthetic","options":{"market":"IN","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["ALTO","S-Presso"]},
+  {"query":"2023 Maruti Suzuki Ertiga","cohort":"synthetic","options":{"market":"IN","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["XL6"]},
+  {"query":"2023 Maruti Suzuki XL6","cohort":"synthetic","options":{"market":"IN","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Ertiga"]},
+  {"query":"2024 Maruti Suzuki Super Carry","cohort":"synthetic","options":{"market":"IN"},"expectedStatus":"MATCHED","forbiddenModelNames":["Eeco"]},
+  {"query":"2023 Maruti Suzuki Jimny","cohort":"synthetic","options":{"market":"IN"},"expectedStatus":"MATCHED","forbiddenModelNames":["JIMNY SIERRA"]}
+]

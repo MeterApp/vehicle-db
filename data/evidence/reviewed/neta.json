@@ -1,0 +1,10 @@
+{
+  "make": "NETA",
+  "makeId": 5179655195,
+  "evidence": [
+    {"url":"https://web.archive.org/web/20240714170038id_/https://www.hozonauto.com/s.html","note":"Hozon Auto's official NETA site (hozonauto.com, Wayback capture 2024-07-14) model page for 哪吒S (NETA S) heads its offer '2024 款 运动型科技轿跑 15.48 万元起' (2024 model year sedan, from CNY 154,800), with 520 and 520 Lite versions. The site's 哪吒S配置表 (capture 2024-12-09, https://web.archive.org/web/20241209022430id_/https://www.hozonauto.com/s-set.html) lists seven range-extender and battery-electric versions with official guide prices from CNY 154,800 to 224,800. Hozon writes the model 哪吒S under its NETA brand; the shooting brake 哪吒S猎装 is a separate body and is not added. Passenger sedan; China model year 2024. Retrieved 2026-11-21."}
+  ],
+  "entries": [
+    {"model":"S","vehicleTypeId":2,"market":"CN","yearBasis":"model-year","years":[2024],"evidence":0}
+  ]
+}

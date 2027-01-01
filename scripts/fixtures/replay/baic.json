@@ -1,0 +1,4 @@
+[
+  {"query":"2022 BAIC BEIJING Mofang","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["X55","X7"]},
+  {"query":"2024 BAIC BEIJING Mofang","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["X55","X7"]}
+]

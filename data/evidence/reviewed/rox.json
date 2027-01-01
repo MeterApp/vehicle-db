@@ -1,0 +1,18 @@
+{
+  "make": "ROX",
+  "makeId": 1071051755,
+  "evidence": [
+    {"url":"https://www.roxmotor.com/milestone","note":"ROX Motor's own site (read live on 2026-12-26) dates its launch to August 2023 and first deliveries to December 2023. The ROX 01 (极石01) range-extended SUV, built by BAW; ROX's Chinese site stops listing it by January 2026, when the ROX ADAMAS takes its place, so 2026 is not asserted. Calendar year, China. Not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."},
+    {"url":"https://web.archive.org/web/20241106142759/https://www.roxmotor.com/","note":"ROX Motor's own site (archived on 2024-11-06) presents it. The ROX 01 (极石01) range-extended SUV, built by BAW; ROX's Chinese site stops listing it by January 2026, when the ROX ADAMAS takes its place, so 2026 is not asserted. Calendar year, China. Not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."},
+    {"url":"https://web.archive.org/web/20251118161804/https://www.roxmotor.com/","note":"ROX Motor's own site (archived on 2025-11-18) presents it. The ROX 01 (极石01) range-extended SUV, built by BAW; ROX's Chinese site stops listing it by January 2026, when the ROX ADAMAS takes its place, so 2026 is not asserted. Calendar year, China. Not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."},
+    {"url":"https://www.roxmotor.com/milestone","note":"ROX Motor's own site (read live on 2026-12-26) dates its Chinese launch to December 2025. The ROX ADAMAS (极石ADAMAS) SUV, with a front of its own; not the ROX 01. Calendar year, China. Not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."},
+    {"url":"https://web.archive.org/web/20260106205123/https://www.roxmotor.com/","note":"ROX Motor's own site (archived on 2026-01-06) presents it as the current model. The ROX ADAMAS (极石ADAMAS) SUV, with a front of its own; not the ROX 01. Calendar year, China. Not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."}
+  ],
+  "entries": [
+    {"model":"01","vehicleTypeId":7,"market":"CN","yearBasis":"catalog-year","years":[2023],"evidence":0},
+    {"model":"01","vehicleTypeId":7,"market":"CN","yearBasis":"catalog-year","years":[2024],"evidence":1},
+    {"model":"01","vehicleTypeId":7,"market":"CN","yearBasis":"catalog-year","years":[2025],"evidence":2},
+    {"model":"ADAMAS","vehicleTypeId":7,"market":"CN","yearBasis":"catalog-year","years":[2025],"evidence":3},
+    {"model":"ADAMAS","vehicleTypeId":7,"market":"CN","yearBasis":"catalog-year","years":[2026],"evidence":4}
+  ]
+}

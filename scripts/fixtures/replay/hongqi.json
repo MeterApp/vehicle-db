@@ -1,0 +1,7 @@
+[
+  {"query":"2019 Hongqi HS5","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["H5","H9"]},
+  {"query":"2021 Hongqi HS5","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["H5","H9"]},
+  {"query":"2023 Hongqi HS5","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["H5","H9"]},
+  {"query":"2024 Hongqi HS5","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["H5","H9"]},
+  {"query":"2027 Hongqi HS5","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["H5","H9"]}
+]

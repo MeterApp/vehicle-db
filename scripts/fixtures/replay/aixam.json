@@ -1,0 +1,5 @@
+[
+  {"query":"2018 Aixam Coupe","cohort":"synthetic","options":{"market":"FR","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["CROSSLINE","CROSSOVER"]},
+  {"query":"2022 Aixam Coupe","cohort":"synthetic","options":{"market":"FR","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["CROSSLINE","CROSSOVER"]},
+  {"query":"2026 Aixam Coupe","cohort":"synthetic","options":{"market":"FR","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["CROSSLINE","CROSSOVER"]}
+]

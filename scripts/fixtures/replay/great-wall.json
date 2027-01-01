@@ -1,0 +1,9 @@
+[
+  {"query":"2014 Great Wall Voleex C30","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["VOLEEX C10","VOLEEX C20R","C30","C30 R-DESIGN"]},
+  {"query":"2021 Great Wall Voleex C30","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["VOLEEX C10","VOLEEX C20R","C30"]},
+  {"query":"2024 Great Wall Wingle 7","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["WINGLE","POER","STEED"]},
+  {"query":"2026 Great Wall Wingle 7","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["WINGLE","POER","STEED"]},
+  {"query":"2026 Great Wall Poer","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["WINGLE","GWM CANNON","WINGLE 7"]},
+  {"query":"2018 Great Wall Poer","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"YEAR_UNVERIFIED"},
+  {"query":"2023 Great Wall TANK 300 Cyber Knight","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["TANK 300","TANK 500"]}
+]

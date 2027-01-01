@@ -1,0 +1,10 @@
+{
+  "make": "RENAULT TRUCKS",
+  "makeId": 3684168733,
+  "evidence": [
+    {"url":"https://www.renault-trucks.fr/press-release/lusine-renault-trucks-de-bourg-en-bresse-produit-son-millionieme-camion","note":"Renault Trucks France identifies the K as the heavy-construction range produced at Bourg-en-Bresse from the 2013 range renewal, separate from the outgoing Kerax. The Les Cognées event organizer records Renault Trucks unveiling the K 520 4x4 tractor in Les Gets, France in June 2017 (https://www.lescognees.fr/renault-trucks-decouvrez-k-520-4x4/). The row records French catalog presence in 2017, with no factory model-year, cab, body derivative or adjacent year inferred. Retrieved 2026-11-16."}
+  ],
+  "entries": [
+    {"model":"K","vehicleTypeId":3,"market":"FR","yearBasis":"catalog-year","years":[2017],"evidence":0}
+  ]
+}

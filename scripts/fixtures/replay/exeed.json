@@ -1,0 +1,23 @@
+[
+  {"query":"2022 EXEED LX","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TXL","RX","VX"]},
+  {"query":"2023 EXEED LX","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TXL","RX","VX"]},
+  {"query":"2024 EXEED LX","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TXL","RX","VX"]},
+  {"query":"2025 EXEED LX","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TXL","RX","VX"]},
+  {"query":"2026 EXEED LX","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TXL","RX","VX"]},
+  {"query":"2022 EXEED TXL","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["LX","RX","VX"]},
+  {"query":"2023 EXEED TXL","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["LX","RX","VX"]},
+  {"query":"2024 EXEED TXL","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["LX","RX","VX"]},
+  {"query":"2025 EXEED TXL","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["LX","RX","VX"]},
+  {"query":"2026 EXEED TXL","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["LX","RX","VX"]},
+  {"query":"2022 EXEED VX","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TXL","RX"]},
+  {"query":"2023 EXEED VX","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TXL","RX"]},
+  {"query":"2024 EXEED VX","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TXL","RX"]},
+  {"query":"2025 EXEED VX","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TXL","RX"]},
+  {"query":"2026 EXEED VX","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TXL","RX"]},
+  {"query":"2023 EXEED RX","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TXL","VX"]},
+  {"query":"2024 EXEED RX","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TXL","VX"]},
+  {"query":"2025 EXEED RX","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TXL","VX"]},
+  {"query":"2026 EXEED RX","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TXL","VX"]},
+  {"query":"2026 EXEED ET","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["RX","VX"]},
+  {"query":"2026 EXEED MX","cohort":"synthetic","options":{"market":"KZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TXL","RX"]}
+]

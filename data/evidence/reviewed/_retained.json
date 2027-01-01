@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "note": "Frozen compatibility rows previously retained by writeSnapshot (Changan/Wuling/Bajaj legacy regional records and REFORM Mounty entries). Do not add new rows here.",
+  "rows": [
+    {
+      "sourceId": "manufacturer-reviewed",
+      "year": 2026,
+      "makeId": 4638620262,
+      "make": "CHANGAN",
+      "modelId": 4576914597,
+      "model": "CS75 Plus",
+      "vehicleTypeId": 7
+    },
+    {
+      "sourceId": "manufacturer-reviewed",
+      "year": 2026,
+      "makeId": 4638620262,
+      "make": "CHANGAN",
+      "modelId": 1872393381,
+      "model": "CS95",
+      "vehicleTypeId": 7
+    },
+    {
+      "sourceId": "manufacturer-reviewed",
+      "year": 2026,
+      "makeId": 4638620262,
+      "make": "CHANGAN",
+      "modelId": 1429445466,
+      "model": "Eado Plus",
+      "vehicleTypeId": 2
+    },
+    {
+      "sourceId": "manufacturer-reviewed",
+      "year": 2026,
+      "makeId": 4638620262,
+      "make": "CHANGAN",
+      "modelId": 1858186975,
+      "model": "Hunter",
+      "vehicleTypeId": 3
+    },
+    {
+      "sourceId": "manufacturer-reviewed",
+      "year": 2026,
+      "makeId": 4638620262,
+      "make": "CHANGAN",
+      "modelId": 3533760993,
+      "model": "UNI-K",
+      "vehicleTypeId": 7
+    },
+    {
+      "sourceId": "manufacturer-reviewed",
+      "year": 2026,
+      "makeId": 4638620262,
+      "make": "CHANGAN",
+      "modelId": 3147875756,
+      "model": "UNI-T",
+      "vehicleTypeId": 7
+    },
+    {
+      "sourceId": "manufacturer-reviewed",
+      "year": 2026,
+      "makeId": 4638620262,
+      "make": "CHANGAN",
+      "modelId": 3181430994,
+      "model": "UNI-V",
+      "vehicleTypeId": 2
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 1999,
+      "makeId": 3031958231,
+      "make": "REFORM",
+      "modelId": 1869857351,
+      "model": "Mounty 65",
+      "vehicleTypeId": 10002
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2001,
+      "makeId": 3031958231,
+      "make": "REFORM",
+      "modelId": 3731775702,
+      "model": "Mounty 80",
+      "vehicleTypeId": 10002
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2003,
+      "makeId": 3031958231,
+      "make": "REFORM",
+      "modelId": 1886782065,
+      "model": "Mounty 70",
+      "vehicleTypeId": 10002
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2003,
+      "makeId": 3031958231,
+      "make": "REFORM",
+      "modelId": 1530962883,
+      "model": "Mounty 80 S",
+      "vehicleTypeId": 10002
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2004,
+      "makeId": 3031958231,
+      "make": "REFORM",
+      "modelId": 1265397845,
+      "model": "Mounty 100",
+      "vehicleTypeId": 10002
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2010,
+      "makeId": 3031958231,
+      "make": "REFORM",
+      "modelId": 2530625147,
+      "model": "Mounty 100 V",
+      "vehicleTypeId": 10002
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2011,
+      "makeId": 3031958231,
+      "make": "REFORM",
+      "modelId": 1265397845,
+      "model": "Mounty 100",
+      "vehicleTypeId": 10002
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2015,
+      "makeId": 3031958231,
+      "make": "REFORM",
+      "modelId": 3022442902,
+      "model": "Mounty 110 V",
+      "vehicleTypeId": 10002
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2026,
+      "makeId": 2485975730,
+      "make": "BAJAJ",
+      "modelId": 1762123065,
+      "model": "Maxima C",
+      "vehicleTypeId": 3
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2026,
+      "makeId": 2485975730,
+      "make": "BAJAJ",
+      "modelId": 5027674135,
+      "model": "Maxima X Wide",
+      "vehicleTypeId": 10001
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2026,
+      "makeId": 2485975730,
+      "make": "BAJAJ",
+      "modelId": 2148008302,
+      "model": "Maxima Z",
+      "vehicleTypeId": 10001
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2026,
+      "makeId": 2485975730,
+      "make": "BAJAJ",
+      "modelId": 3410518338,
+      "model": "RE",
+      "vehicleTypeId": 10001
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2026,
+      "makeId": 2485975730,
+      "make": "BAJAJ",
+      "modelId": 4348097540,
+      "model": "Riki C4005",
+      "vehicleTypeId": 3
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2026,
+      "makeId": 2485975730,
+      "make": "BAJAJ",
+      "modelId": 4546034405,
+      "model": "Riki P4005",
+      "vehicleTypeId": 10001
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2026,
+      "makeId": 4638620262,
+      "make": "CHANGAN",
+      "modelId": 3627769704,
+      "model": "Alsvin Plus",
+      "vehicleTypeId": 2
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2026,
+      "makeId": 4638620262,
+      "make": "CHANGAN",
+      "modelId": 2155347539,
+      "model": "CS35 Max",
+      "vehicleTypeId": 7
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2026,
+      "makeId": 4638620262,
+      "make": "CHANGAN",
+      "modelId": 5270164225,
+      "model": "CS55 Plus",
+      "vehicleTypeId": 7
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2026,
+      "makeId": 4638620262,
+      "make": "CHANGAN",
+      "modelId": 3364664627,
+      "model": "CS75 Plus",
+      "vehicleTypeId": 7
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2026,
+      "makeId": 5142354878,
+      "make": "WULING",
+      "modelId": 5167331796,
+      "model": "Air ev",
+      "vehicleTypeId": 2
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2026,
+      "makeId": 5142354878,
+      "make": "WULING",
+      "modelId": 1866146853,
+      "model": "Almaz RS Hybrid",
+      "vehicleTypeId": 7
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2026,
+      "makeId": 5142354878,
+      "make": "WULING",
+      "modelId": 2991063819,
+      "model": "Alvez",
+      "vehicleTypeId": 7
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2026,
+      "makeId": 5142354878,
+      "make": "WULING",
+      "modelId": 1985757310,
+      "model": "BinguoEV",
+      "vehicleTypeId": 2
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2026,
+      "makeId": 5142354878,
+      "make": "WULING",
+      "modelId": 4889252919,
+      "model": "Cloud EV",
+      "vehicleTypeId": 2
+    },
+    {
+      "sourceId": "manufacturer-reviewed-catalog",
+      "year": 2026,
+      "makeId": 5142354878,
+      "make": "WULING",
+      "modelId": 4368285788,
+      "model": "Cortez",
+      "vehicleTypeId": 7
+    }
+  ]
+}

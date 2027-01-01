@@ -1,0 +1,9 @@
+[
+  {"query":"2026 Leapmotor B01","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["B10","B05","C01"]},
+  {"query":"2026 Leapmotor C01","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["B01","C10","C11"]},
+  {"query":"2024 Leapmotor C11","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["C10","C01","C16"]},
+  {"query":"2026 Leapmotor C16","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["C10","C11"]},
+  {"query":"2026 Leapmotor D19","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["D99","C16"]},
+  {"query":"2026 Leapmotor D99","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["D19"]},
+  {"query":"2021 Leapmotor T03","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["T03D","C11"]}
+]

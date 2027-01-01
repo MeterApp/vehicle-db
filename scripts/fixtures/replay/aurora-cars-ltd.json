@@ -1,0 +1,3 @@
+[
+  {"query":"1988 Aurora Cars Ltd Aurora","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":[]}
+]

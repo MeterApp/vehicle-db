@@ -1,9 +1,10 @@
 import fs from "fs";
 import path from "path";
-import { validateIdentityGraph, type IdentityGraph } from "./identity-types";
+import { validateIdentityGraph } from "./identity-types";
+import { loadIdentityGraph } from "./identity-store";
 
 const root = path.resolve(__dirname, "..");
-const graph: IdentityGraph = JSON.parse(fs.readFileSync(path.join(root, "data/identity/catalog.json"), "utf8"));
+const graph = loadIdentityGraph(path.join(root, "data/identity"));
 validateIdentityGraph(graph, JSON.parse(fs.readFileSync(path.join(root, "data/compact.json"), "utf8")));
 
 const outPath = path.join(root, "data/runtime/identity.json");

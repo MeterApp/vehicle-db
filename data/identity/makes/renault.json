@@ -1,0 +1,975 @@
+{
+  "make": "RENAULT",
+  "makeId": 13647,
+  "identities": [
+    {
+      "id": "cohort:13647:triber:catalog-year:IN",
+      "kind": "line",
+      "makeId": 13647,
+      "vehicleTypeId": 7,
+      "name": "Triber",
+      "names": [
+        "Triber"
+      ],
+      "evidenceIds": [
+        "cohort:13647:triber:2019:IN",
+        "cohort:13647:triber:2020:IN",
+        "cohort:13647:triber:2021:IN",
+        "cohort:13647:triber:2022:IN",
+        "cohort:13647:triber:2023:IN",
+        "cohort:13647:triber:2024:IN",
+        "cohort:13647:triber:2025:IN"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "renault:clio",
+      "kind": "line",
+      "makeId": 13647,
+      "vehicleTypeId": 2,
+      "name": "Clio",
+      "names": [
+        "Clio"
+      ],
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "id": "renault:clio:fourth",
+      "kind": "generation",
+      "makeId": 13647,
+      "vehicleTypeId": 2,
+      "name": "Fourth generation",
+      "names": [],
+      "parentId": "renault:clio",
+      "evidenceIds": [
+        "oem:renault-clio-fourth"
+      ],
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "IV"
+      ]
+    },
+    {
+      "id": "renault:clio:fourth:original",
+      "kind": "visual",
+      "makeId": 13647,
+      "vehicleTypeId": 2,
+      "name": "Clio fourth generation original",
+      "names": [],
+      "parentId": "renault:clio:fourth",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:renault-clio-fourth"
+      ],
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "renault:clio:fourth:facelift-2017",
+      "kind": "visual",
+      "makeId": 13647,
+      "vehicleTypeId": 2,
+      "name": "Clio fourth generation 2017 facelift",
+      "names": [],
+      "parentId": "renault:clio:fourth",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fourth-facelift-2017"
+      ],
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "renault:clio:fifth",
+      "kind": "generation",
+      "makeId": 13647,
+      "vehicleTypeId": 2,
+      "name": "Fifth generation",
+      "names": [],
+      "parentId": "renault:clio",
+      "evidenceIds": [
+        "oem:renault-clio-fifth"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "V"
+      ]
+    },
+    {
+      "id": "renault:clio:fifth:original",
+      "kind": "visual",
+      "makeId": 13647,
+      "vehicleTypeId": 2,
+      "name": "Clio fifth generation original",
+      "names": [],
+      "parentId": "renault:clio:fifth",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:renault-clio-fifth"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "renault:clio:fifth:facelift-2024",
+      "kind": "visual",
+      "makeId": 13647,
+      "vehicleTypeId": 2,
+      "name": "Clio fifth generation 2024 facelift",
+      "names": [],
+      "parentId": "renault:clio:fifth",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-fifth-facelift-2024"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "renault:clio:sixth",
+      "kind": "generation",
+      "makeId": 13647,
+      "vehicleTypeId": 2,
+      "name": "Sixth generation",
+      "names": [],
+      "parentId": "renault:clio",
+      "evidenceIds": [
+        "oem:renault-clio-sixth"
+      ],
+      "years": [
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "VI"
+      ]
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "cohort:13647:triber:catalog-year:IN",
+      "year": 2019,
+      "makeId": 13647,
+      "modelId": 4629267242,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:13647:triber:2019:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:13647:triber:catalog-year:IN",
+      "year": 2020,
+      "makeId": 13647,
+      "modelId": 4629267242,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:13647:triber:2020:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:13647:triber:catalog-year:IN",
+      "year": 2021,
+      "makeId": 13647,
+      "modelId": 4629267242,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:13647:triber:2021:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:13647:triber:catalog-year:IN",
+      "year": 2022,
+      "makeId": 13647,
+      "modelId": 4629267242,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:13647:triber:2022:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:13647:triber:catalog-year:IN",
+      "year": 2023,
+      "makeId": 13647,
+      "modelId": 4629267242,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:13647:triber:2023:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:13647:triber:catalog-year:IN",
+      "year": 2024,
+      "makeId": 13647,
+      "modelId": 4629267242,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:13647:triber:2024:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:13647:triber:catalog-year:IN",
+      "year": 2025,
+      "makeId": 13647,
+      "modelId": 4629267242,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:13647:triber:2025:IN"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 1990,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 1991,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 1992,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 1993,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 1994,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 1995,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 1996,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 1997,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 1998,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 1999,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2000,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2001,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2002,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2003,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2004,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2005,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2006,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2007,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2008,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2009,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2010,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2011,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth",
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2012,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth"
+      ]
+    },
+    {
+      "identityId": "renault:clio:fourth",
+      "year": 2012,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2013,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth"
+      ]
+    },
+    {
+      "identityId": "renault:clio:fourth",
+      "year": 2013,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2014,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth"
+      ]
+    },
+    {
+      "identityId": "renault:clio:fourth",
+      "year": 2014,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2015,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth"
+      ]
+    },
+    {
+      "identityId": "renault:clio:fourth",
+      "year": 2015,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2016,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth"
+      ]
+    },
+    {
+      "identityId": "renault:clio:fourth",
+      "year": 2016,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2017,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth"
+      ]
+    },
+    {
+      "identityId": "renault:clio:fourth",
+      "year": 2017,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2018,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth"
+      ]
+    },
+    {
+      "identityId": "renault:clio:fourth",
+      "year": 2018,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2019,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth",
+        "oem:renault-clio-fifth"
+      ]
+    },
+    {
+      "identityId": "renault:clio:fourth",
+      "year": 2019,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fourth"
+      ]
+    },
+    {
+      "identityId": "renault:clio:fifth",
+      "year": 2019,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fifth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2020,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fifth"
+      ]
+    },
+    {
+      "identityId": "renault:clio:fifth",
+      "year": 2020,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fifth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2021,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fifth"
+      ]
+    },
+    {
+      "identityId": "renault:clio:fifth",
+      "year": 2021,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fifth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2022,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fifth"
+      ]
+    },
+    {
+      "identityId": "renault:clio:fifth",
+      "year": 2022,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fifth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2023,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fifth"
+      ]
+    },
+    {
+      "identityId": "renault:clio:fifth",
+      "year": 2023,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fifth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2024,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fifth"
+      ]
+    },
+    {
+      "identityId": "renault:clio:fifth",
+      "year": 2024,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fifth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2025,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fifth"
+      ]
+    },
+    {
+      "identityId": "renault:clio:fifth",
+      "year": 2025,
+      "makeId": 13647,
+      "modelId": 3287040289,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-fifth"
+      ]
+    },
+    {
+      "identityId": "renault:clio",
+      "year": 2026,
+      "makeId": 13647,
+      "modelId": 5095871628,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-sixth"
+      ]
+    },
+    {
+      "identityId": "renault:clio:sixth",
+      "year": 2026,
+      "makeId": 13647,
+      "modelId": 5095871628,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:renault-clio-sixth"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cohort:13647:triber:2019:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.autocarpro.in/analysis-sales/renault-triber-drives-past-100-000sales-mark-but-sees-demand-slowing-92207",
+      "retrievedAt": "2026-12-25",
+      "note": "Autocar Professional's analysis of 15 July 2022 dates the Triber's launch in India to 28 August 2019. The seven-seat MPV; not the Lodgy or the Kiger. Calendar catalog year 2019, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:13647:triber:2020:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.autocarpro.in/analysis-sales/renault-triber-drives-past-100-000sales-mark-but-sees-demand-slowing-92207",
+      "retrievedAt": "2026-12-25",
+      "note": "Autocar Professional's analysis of 15 July 2022 gives the Triber's Indian sales for each fiscal year from FY2020 to FY2022, after its launch on 28 August 2019. The seven-seat MPV; not the Lodgy or the Kiger. Calendar catalog year 2020, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:13647:triber:2021:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.autocarpro.in/analysis-sales/renault-triber-drives-past-100-000sales-mark-but-sees-demand-slowing-92207",
+      "retrievedAt": "2026-12-25",
+      "note": "Autocar Professional's analysis of 15 July 2022 gives the Triber's Indian sales for each fiscal year from FY2020 to FY2022, after its launch on 28 August 2019. The seven-seat MPV; not the Lodgy or the Kiger. Calendar catalog year 2021, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:13647:triber:2022:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.renault.co.in/discover-renault/renault-in-india.html",
+      "retrievedAt": "2026-12-25",
+      "note": "Renault India's own history lists new Triber versions under 2022. The seven-seat MPV; not the Lodgy or the Kiger. Calendar catalog year 2022, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:13647:triber:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.rushlane.com/amp/renault-india-sales-dec-2022-decline-kwid-kiger-triber-12456977.html",
+      "retrievedAt": "2026-12-25",
+      "note": "Rushlane's sales report of 7 January 2023 names the Triber in Renault India's line-up at that date. The seven-seat MPV; not the Lodgy or the Kiger. Calendar catalog year 2023, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:13647:triber:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.autocarpro.in/analysis-sales/india-ranked-12th-in-renaults-top-15-markets-plots-new-models-to-regain-growth-121688",
+      "retrievedAt": "2026-12-25",
+      "note": "Autocar Professional gives the Triber's Indian sales for January to June 2024. The seven-seat MPV; not the Lodgy or the Kiger. Calendar catalog year 2024, India; not a model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."
+    },
+    {
+      "id": "cohort:13647:triber:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://media.renault.com/new-renault-triber-launched-with-complete-design-and-feature-overhaul/?lang=eng",
+      "retrievedAt": "2026-10-13",
+      "note": "July 23, 2025 Renault India launch of refreshed seven-seat Triber. Calendar marketed year only; exact before/after facelift visual identity not established by line presence."
+    },
+    {
+      "id": "oem:renault-clio-fourth",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.renaultgroup.com/en/magazine/our-group-news/new-clio-the-legend-enters-its-sixth-chapter/",
+      "retrievedAt": "2026-11-04",
+      "note": "Revealed July 2012, on sale from October 2012 (2012 stays exact). The facelift was shown at Paris in October 2016 and sold from 2017, so 2016 stays exact. Sold beside the Clio V in 2019, which stays exact. Older generations are not requested and stay exact. Bodies: five-door hatchback and Estate. Launched 2012-10."
+    },
+    {
+      "id": "oem:renault-clio-fourth-facelift-2017",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.renaultgroup.com/en/news-on-air/news/mondial2016-renault-motor-show-press-conference/2505/",
+      "retrievedAt": "2026-11-04",
+      "note": "The 2016 facelift: C-shaped LED daytime running lights, a larger diamond on a revised grille, a reshaped bumper and new taillights."
+    },
+    {
+      "id": "oem:renault-clio-fifth",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.renaultgroup.com/en/magazine/our-group-news/new-clio-the-legend-enters-its-sixth-chapter/",
+      "retrievedAt": "2026-11-04",
+      "note": "Renault Group dates the Clio V 2019-2025 (8 September 2025 page). Renault revealed the updated front on 18 April 2023 (PR #1113), so 2023 sold both fronts and stays exact. Bodies: five-door hatchback. Launched 2019-10."
+    },
+    {
+      "id": "oem:renault-clio-fifth-facelift-2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.renault.com/new-renault-clio-the-standard-setting-versatile-city-car-ushers-in-a-new-style/",
+      "retrievedAt": "2026-11-04",
+      "note": "The 2023 update revealed in April 2023: the flat two-dimensional chrome Renault diamond logo at the centre of a redesigned front grille, slim LED headlamps, and on each side of the front bumper a vertical LED light blade shaped as half of a diamond."
+    },
+    {
+      "id": "oem:renault-clio-sixth",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.renaultgroup.com/en/magazine/our-group-news/new-clio-the-legend-enters-its-sixth-chapter/",
+      "retrievedAt": "2026-11-04",
+      "note": "Unveiled in Munich on 8 September 2025, on sale from the end of 2025 depending on the country, so 2026 is this car. Bodies: five-door hatchback. Launched 2025-12."
+    }
+  ]
+}

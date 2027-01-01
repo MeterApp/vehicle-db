@@ -1,0 +1,3 @@
+[
+  {"query":"1985 E. P. DUTTON, INC. Funeral Coach","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Funeral Coach/Hearse"]}
+]

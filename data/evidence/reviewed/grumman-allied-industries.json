@@ -1,0 +1,24 @@
+{
+  "make": "GRUMMAN ALLIED INDUSTRIES",
+  "makeId": 4127923526,
+  "evidence": [
+    {"url":"https://blog.consumerguide.com/mail-truck-mainstay-grumman-llv/","note":"Consumer Guide says the Grumman LLV mail trucks were built between 1987 and 1994. The postal delivery truck (Long Life Vehicle); the make is written as the EPA writes it. Calendar catalog year 1987, United States; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://webarchive.library.unt.edu/eot2008/20090822015122mp_/http://www.fueleconomy.gov/feg/bymake/Grumman_Allied_Industries1988.shtml","note":"FuelEconomy.gov's list for 1988, read in the University of North Texas web archive, names the Grumman Allied Industries LLV. The postal delivery truck (Long Life Vehicle). Model year 1988, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://blog.consumerguide.com/mail-truck-mainstay-grumman-llv/","note":"Consumer Guide says the Grumman LLV mail trucks were built between 1987 and 1994. The postal delivery truck (Long Life Vehicle); the make is written as the EPA writes it. Calendar catalog year 1989, United States; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://blog.consumerguide.com/mail-truck-mainstay-grumman-llv/","note":"Consumer Guide says the Grumman LLV mail trucks were built between 1987 and 1994. The postal delivery truck (Long Life Vehicle); the make is written as the EPA writes it. Calendar catalog year 1990, United States; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://blog.consumerguide.com/mail-truck-mainstay-grumman-llv/","note":"Consumer Guide says the Grumman LLV mail trucks were built between 1987 and 1994. The postal delivery truck (Long Life Vehicle); the make is written as the EPA writes it. Calendar catalog year 1991, United States; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://blog.consumerguide.com/mail-truck-mainstay-grumman-llv/","note":"Consumer Guide says the Grumman LLV mail trucks were built between 1987 and 1994. The postal delivery truck (Long Life Vehicle); the make is written as the EPA writes it. Calendar catalog year 1992, United States; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://blog.consumerguide.com/mail-truck-mainstay-grumman-llv/","note":"Consumer Guide says the Grumman LLV mail trucks were built between 1987 and 1994. The postal delivery truck (Long Life Vehicle); the make is written as the EPA writes it. Calendar catalog year 1993, United States; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://blog.consumerguide.com/mail-truck-mainstay-grumman-llv/","note":"Consumer Guide says the Grumman LLV mail trucks were built between 1987 and 1994. The postal delivery truck (Long Life Vehicle); the make is written as the EPA writes it. Calendar catalog year 1994, United States; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."}
+  ],
+  "entries": [
+    {"model":"LLV","vehicleTypeId":3,"market":"US","yearBasis":"catalog-year","years":[1987],"evidence":0},
+    {"model":"LLV","vehicleTypeId":3,"market":"US","yearBasis":"catalog-year","years":[1989],"evidence":2},
+    {"model":"LLV","vehicleTypeId":3,"market":"US","yearBasis":"catalog-year","years":[1990],"evidence":3},
+    {"model":"LLV","vehicleTypeId":3,"market":"US","yearBasis":"catalog-year","years":[1991],"evidence":4},
+    {"model":"LLV","vehicleTypeId":3,"market":"US","yearBasis":"catalog-year","years":[1992],"evidence":5},
+    {"model":"LLV","vehicleTypeId":3,"market":"US","yearBasis":"catalog-year","years":[1993],"evidence":6},
+    {"model":"LLV","vehicleTypeId":3,"market":"US","yearBasis":"catalog-year","years":[1994],"evidence":7},
+    {"model":"LLV","vehicleTypeId":3,"market":"US","yearBasis":"model-year","years":[1988],"evidence":1}
+  ]
+}

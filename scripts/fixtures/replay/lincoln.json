@@ -1,0 +1,21 @@
+[
+  {"query":"2012 Lincoln Mark LT","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED"},
+  {"query":"2013 Lincoln Mark LT","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED"},
+  {"query":"2014 Lincoln Mark LT","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED"},
+  {"query":"2011 Lincoln Mark LT","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"MATCHED","forbiddenModelNames":["F-150","Navigator","Mark VIII"]},
+  {"query":"2010 Lincoln Mark LT","cohort":"synthetic","options":{"market":"MX"},"expectedStatus":"YEAR_UNVERIFIED"},
+  {"query":"2013 Lincoln Mark LT","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"SCOPE_UNVERIFIED"},
+  {"query":"2008 Lincoln Mark LT","cohort":"synthetic","expectedStatus":"MATCHED"},
+  {"query":"1994 LINCOLN Mark VIII","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Mark VII","Mark LT","MARK LT","Continental"]},
+  {"query":"1998 LINCOLN Mark VIII","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Mark VII","Mark LT","MARK LT","Town Car"]},
+  {"query":"2007 Lincoln Navigator L","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVIGATOR","Navigator"]},
+  {"query":"2008 Lincoln Navigator L","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVIGATOR","Navigator"]},
+  {"query":"2009 Lincoln Navigator L","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVIGATOR","Navigator"]},
+  {"query":"2010 Lincoln Navigator L","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVIGATOR","Navigator"]},
+  {"query":"2011 Lincoln Navigator L","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVIGATOR","Navigator"]},
+  {"query":"2012 Lincoln Navigator L","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVIGATOR","Navigator"]},
+  {"query":"2013 Lincoln Navigator L","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVIGATOR","Navigator"]},
+  {"query":"2014 Lincoln Navigator L","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVIGATOR","Navigator"]},
+  {"query":"2015 Lincoln Navigator L","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVIGATOR","Navigator"]},
+  {"query":"2016 Lincoln Navigator L","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["NAVIGATOR","Navigator"]}
+]

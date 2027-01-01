@@ -1,0 +1,1027 @@
+{
+  "make": "MINI",
+  "makeId": 456,
+  "identities": [
+    {
+      "id": "mini:cooper-se",
+      "kind": "line",
+      "makeId": 456,
+      "vehicleTypeId": 2,
+      "name": "Cooper SE",
+      "names": [
+        "COOPER SE"
+      ],
+      "evidenceIds": [
+        "oem:mini-cooper-se-first",
+        "oem:mini-cooper-se-second"
+      ]
+    },
+    {
+      "id": "mini:cooper-se:first",
+      "kind": "generation",
+      "makeId": 456,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "mini:cooper-se",
+      "evidenceIds": [
+        "oem:mini-cooper-se-first"
+      ],
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "F56"
+      ]
+    },
+    {
+      "id": "mini:cooper-se:first:original",
+      "kind": "visual",
+      "makeId": 456,
+      "vehicleTypeId": 2,
+      "name": "MINI Cooper SE first generation original",
+      "names": [],
+      "parentId": "mini:cooper-se:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:mini-cooper-se-first"
+      ],
+      "years": [
+        2020,
+        2021
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mini:cooper-se:first:facelift-2022",
+      "kind": "visual",
+      "makeId": 456,
+      "vehicleTypeId": 2,
+      "name": "MINI Cooper SE first generation 2022 facelift",
+      "names": [],
+      "parentId": "mini:cooper-se:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:mini-cooper-se-first",
+        "oem:mini-cooper-se-first-facelift-2022"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mini:cooper-se:second",
+      "kind": "generation",
+      "makeId": 456,
+      "vehicleTypeId": 2,
+      "name": "Second generation",
+      "names": [],
+      "parentId": "mini:cooper-se",
+      "evidenceIds": [
+        "oem:mini-cooper-se-second"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "J01"
+      ]
+    },
+    {
+      "id": "mini:countryman",
+      "kind": "line",
+      "makeId": 456,
+      "vehicleTypeId": 2,
+      "name": "Countryman",
+      "names": [
+        "COUNTRYMAN",
+        "Countryman"
+      ],
+      "evidenceIds": [
+        "oem:mini-countryman-first",
+        "oem:mini-countryman-second",
+        "oem:mini-countryman-third"
+      ]
+    },
+    {
+      "id": "mini:countryman:first",
+      "kind": "generation",
+      "makeId": 456,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "mini:countryman",
+      "evidenceIds": [
+        "oem:mini-countryman-first"
+      ],
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "R60"
+      ]
+    },
+    {
+      "id": "mini:countryman:first:original",
+      "kind": "visual",
+      "makeId": 456,
+      "vehicleTypeId": 2,
+      "name": "MINI Countryman first generation original",
+      "names": [],
+      "parentId": "mini:countryman:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:mini-countryman-first"
+      ],
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mini:countryman:first:facelift-2015",
+      "kind": "visual",
+      "makeId": 456,
+      "vehicleTypeId": 2,
+      "name": "MINI Countryman first generation 2015 facelift",
+      "names": [],
+      "parentId": "mini:countryman:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:mini-countryman-first",
+        "oem:mini-countryman-first-facelift-2015"
+      ],
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mini:countryman:second",
+      "kind": "generation",
+      "makeId": 456,
+      "vehicleTypeId": 2,
+      "name": "Second generation",
+      "names": [],
+      "parentId": "mini:countryman",
+      "evidenceIds": [
+        "oem:mini-countryman-second"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "F60"
+      ]
+    },
+    {
+      "id": "mini:countryman:second:original",
+      "kind": "visual",
+      "makeId": 456,
+      "vehicleTypeId": 2,
+      "name": "MINI Countryman second generation original",
+      "names": [],
+      "parentId": "mini:countryman:second",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:mini-countryman-second"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mini:countryman:second:facelift-2021",
+      "kind": "visual",
+      "makeId": 456,
+      "vehicleTypeId": 2,
+      "name": "MINI Countryman second generation 2021 facelift",
+      "names": [],
+      "parentId": "mini:countryman:second",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:mini-countryman-second",
+        "oem:mini-countryman-second-facelift-2021"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mini:countryman:third",
+      "kind": "generation",
+      "makeId": 456,
+      "vehicleTypeId": 2,
+      "name": "Third generation",
+      "names": [],
+      "parentId": "mini:countryman",
+      "evidenceIds": [
+        "oem:mini-countryman-third"
+      ],
+      "years": [
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "U25"
+      ]
+    },
+    {
+      "id": "mini:countryman-se-all4",
+      "kind": "line",
+      "makeId": 456,
+      "vehicleTypeId": 2,
+      "name": "Countryman SE ALL4",
+      "names": [
+        "COUNTRYMAN SE ALL4"
+      ],
+      "evidenceIds": [
+        "oem:mini-countryman-se-all4-third"
+      ]
+    },
+    {
+      "id": "mini:countryman-se-all4:third",
+      "kind": "generation",
+      "makeId": 456,
+      "vehicleTypeId": 2,
+      "name": "Third generation",
+      "names": [],
+      "parentId": "mini:countryman-se-all4",
+      "evidenceIds": [
+        "oem:mini-countryman-se-all4-third"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "U25"
+      ]
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "mini:cooper-se",
+      "year": 2019,
+      "makeId": 456,
+      "modelId": 1335524573,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-cooper-se-first",
+        "oem:mini-cooper-se-second"
+      ]
+    },
+    {
+      "identityId": "mini:cooper-se",
+      "year": 2020,
+      "makeId": 456,
+      "modelId": 1335524573,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-cooper-se-first"
+      ]
+    },
+    {
+      "identityId": "mini:cooper-se:first",
+      "year": 2020,
+      "makeId": 456,
+      "modelId": 1335524573,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-cooper-se-first"
+      ]
+    },
+    {
+      "identityId": "mini:cooper-se",
+      "year": 2021,
+      "makeId": 456,
+      "modelId": 1335524573,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-cooper-se-first"
+      ]
+    },
+    {
+      "identityId": "mini:cooper-se:first",
+      "year": 2021,
+      "makeId": 456,
+      "modelId": 1335524573,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-cooper-se-first"
+      ]
+    },
+    {
+      "identityId": "mini:cooper-se",
+      "year": 2022,
+      "makeId": 456,
+      "modelId": 1335524573,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-cooper-se-first"
+      ]
+    },
+    {
+      "identityId": "mini:cooper-se:first",
+      "year": 2022,
+      "makeId": 456,
+      "modelId": 1335524573,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-cooper-se-first"
+      ]
+    },
+    {
+      "identityId": "mini:cooper-se",
+      "year": 2023,
+      "makeId": 456,
+      "modelId": 1335524573,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-cooper-se-first"
+      ]
+    },
+    {
+      "identityId": "mini:cooper-se:first",
+      "year": 2023,
+      "makeId": 456,
+      "modelId": 1335524573,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-cooper-se-first"
+      ]
+    },
+    {
+      "identityId": "mini:cooper-se",
+      "year": 2024,
+      "makeId": 456,
+      "modelId": 1335524573,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-cooper-se-second"
+      ]
+    },
+    {
+      "identityId": "mini:cooper-se:second",
+      "year": 2024,
+      "makeId": 456,
+      "modelId": 1335524573,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-cooper-se-second"
+      ]
+    },
+    {
+      "identityId": "mini:cooper-se",
+      "year": 2025,
+      "makeId": 456,
+      "modelId": 1335524573,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-cooper-se-second"
+      ]
+    },
+    {
+      "identityId": "mini:cooper-se:second",
+      "year": 2025,
+      "makeId": 456,
+      "modelId": 1335524573,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-cooper-se-second"
+      ]
+    },
+    {
+      "identityId": "mini:cooper-se",
+      "year": 2026,
+      "makeId": 456,
+      "modelId": 1777547227,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-cooper-se-second"
+      ]
+    },
+    {
+      "identityId": "mini:cooper-se:second",
+      "year": 2026,
+      "makeId": 456,
+      "modelId": 1777547227,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-cooper-se-second"
+      ]
+    },
+    {
+      "identityId": "mini:countryman",
+      "year": 2000,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-first",
+        "oem:mini-countryman-second",
+        "oem:mini-countryman-third"
+      ]
+    },
+    {
+      "identityId": "mini:countryman",
+      "year": 2010,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-first"
+      ]
+    },
+    {
+      "identityId": "mini:countryman:first",
+      "year": 2010,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-first"
+      ]
+    },
+    {
+      "identityId": "mini:countryman",
+      "year": 2011,
+      "makeId": 456,
+      "modelId": 1880,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-first"
+      ]
+    },
+    {
+      "identityId": "mini:countryman:first",
+      "year": 2011,
+      "makeId": 456,
+      "modelId": 1880,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-first"
+      ]
+    },
+    {
+      "identityId": "mini:countryman",
+      "year": 2012,
+      "makeId": 456,
+      "modelId": 1880,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-first"
+      ]
+    },
+    {
+      "identityId": "mini:countryman:first",
+      "year": 2012,
+      "makeId": 456,
+      "modelId": 1880,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-first"
+      ]
+    },
+    {
+      "identityId": "mini:countryman",
+      "year": 2013,
+      "makeId": 456,
+      "modelId": 1880,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-first"
+      ]
+    },
+    {
+      "identityId": "mini:countryman:first",
+      "year": 2013,
+      "makeId": 456,
+      "modelId": 1880,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-first"
+      ]
+    },
+    {
+      "identityId": "mini:countryman",
+      "year": 2014,
+      "makeId": 456,
+      "modelId": 1880,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-first"
+      ]
+    },
+    {
+      "identityId": "mini:countryman:first",
+      "year": 2014,
+      "makeId": 456,
+      "modelId": 1880,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-first"
+      ]
+    },
+    {
+      "identityId": "mini:countryman",
+      "year": 2015,
+      "makeId": 456,
+      "modelId": 1880,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-first"
+      ]
+    },
+    {
+      "identityId": "mini:countryman:first",
+      "year": 2015,
+      "makeId": 456,
+      "modelId": 1880,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-first"
+      ]
+    },
+    {
+      "identityId": "mini:countryman",
+      "year": 2016,
+      "makeId": 456,
+      "modelId": 1880,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-first"
+      ]
+    },
+    {
+      "identityId": "mini:countryman:first",
+      "year": 2016,
+      "makeId": 456,
+      "modelId": 1880,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-first"
+      ]
+    },
+    {
+      "identityId": "mini:countryman",
+      "year": 2017,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-first",
+        "oem:mini-countryman-second"
+      ]
+    },
+    {
+      "identityId": "mini:countryman:first",
+      "year": 2017,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-first"
+      ]
+    },
+    {
+      "identityId": "mini:countryman:second",
+      "year": 2017,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-second"
+      ]
+    },
+    {
+      "identityId": "mini:countryman",
+      "year": 2018,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-first",
+        "oem:mini-countryman-second"
+      ]
+    },
+    {
+      "identityId": "mini:countryman:first",
+      "year": 2018,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-first"
+      ]
+    },
+    {
+      "identityId": "mini:countryman:second",
+      "year": 2018,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-second"
+      ]
+    },
+    {
+      "identityId": "mini:countryman",
+      "year": 2019,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-second"
+      ]
+    },
+    {
+      "identityId": "mini:countryman:second",
+      "year": 2019,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-second"
+      ]
+    },
+    {
+      "identityId": "mini:countryman",
+      "year": 2020,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-second"
+      ]
+    },
+    {
+      "identityId": "mini:countryman:second",
+      "year": 2020,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-second"
+      ]
+    },
+    {
+      "identityId": "mini:countryman",
+      "year": 2021,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-second"
+      ]
+    },
+    {
+      "identityId": "mini:countryman:second",
+      "year": 2021,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-second"
+      ]
+    },
+    {
+      "identityId": "mini:countryman",
+      "year": 2022,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-second"
+      ]
+    },
+    {
+      "identityId": "mini:countryman:second",
+      "year": 2022,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-second"
+      ]
+    },
+    {
+      "identityId": "mini:countryman",
+      "year": 2023,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-second"
+      ]
+    },
+    {
+      "identityId": "mini:countryman:second",
+      "year": 2023,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-second"
+      ]
+    },
+    {
+      "identityId": "mini:countryman",
+      "year": 2024,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-second"
+      ]
+    },
+    {
+      "identityId": "mini:countryman:second",
+      "year": 2024,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-second"
+      ]
+    },
+    {
+      "identityId": "mini:countryman",
+      "year": 2025,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-third"
+      ]
+    },
+    {
+      "identityId": "mini:countryman:third",
+      "year": 2025,
+      "makeId": 456,
+      "modelId": 4393895310,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-third"
+      ]
+    },
+    {
+      "identityId": "mini:countryman",
+      "year": 2026,
+      "makeId": 456,
+      "modelId": 5099294115,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-third"
+      ]
+    },
+    {
+      "identityId": "mini:countryman:third",
+      "year": 2026,
+      "makeId": 456,
+      "modelId": 5099294115,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-third"
+      ]
+    },
+    {
+      "identityId": "mini:countryman-se-all4",
+      "year": 2024,
+      "makeId": 456,
+      "modelId": 3964915750,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-se-all4-third"
+      ]
+    },
+    {
+      "identityId": "mini:countryman-se-all4:third",
+      "year": 2024,
+      "makeId": 456,
+      "modelId": 3964915750,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-se-all4-third"
+      ]
+    },
+    {
+      "identityId": "mini:countryman-se-all4",
+      "year": 2025,
+      "makeId": 456,
+      "modelId": 3964915750,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-se-all4-third"
+      ]
+    },
+    {
+      "identityId": "mini:countryman-se-all4:third",
+      "year": 2025,
+      "makeId": 456,
+      "modelId": 3964915750,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-se-all4-third"
+      ]
+    },
+    {
+      "identityId": "mini:countryman-se-all4",
+      "year": 2026,
+      "makeId": 456,
+      "modelId": 4756724948,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-se-all4-third"
+      ]
+    },
+    {
+      "identityId": "mini:countryman-se-all4:third",
+      "year": 2026,
+      "makeId": 456,
+      "modelId": 4756724948,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mini-countryman-se-all4-third"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:mini-cooper-se-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.bmwgroup.com/emea/mini-timeline-2001---2026",
+      "retrievedAt": "2026-11-05",
+      "note": "MINI Electric announced at Oxford on 9 July 2019, manufacturing from late 2019, first deliveries in spring 2020; 2019 is left outside the generation and stays exact (pre-launch registrations only). The facelift was released 27 January 2021 with the global market launch from March 2021, so 2021 registrations carry both fronts and stay exact. MINI ended F56 Cooper SE production for Europe in 2023. Bodies: three-door hatchback. Launched 2020-03."
+    },
+    {
+      "id": "oem:mini-cooper-se-first-facelift-2022",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.bmwgroup.com/global/the-original---new-every-time-the-mini-3-door--the-mini-5-door--the-mini-convertible",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2021 facelift: a larger hexagonal grille surround, the round position lights replaced by vertical air inlets far out on the bumper corners, the central bumper strip in body colour instead of black, black instead of chrome headlight inner housings, redesigned side scuttles with LED indicators, new wheel-arch contours and a narrow LED rear fog light in the rear apron."
+    },
+    {
+      "id": "oem:mini-cooper-se-second",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.bmwgroup.com/global/unique-urban-driving-pleasure-the-all-electric-mini-cooper-se",
+      "retrievedAt": "2026-11-05",
+      "note": "Unveiled at the IAA in Munich on 1 September 2023 (release of 16 October 2023); built in China, first European deliveries in spring 2024. The slug's years are European registrations: F56 Cooper SE production for Europe ended in 2023, so 2024 is taken as this car (see doubts). Do not draw the F56's chrome headlight rings, side scuttles or Union Jack taillights. Bodies: three-door hatchback. Launched 2024-03."
+    },
+    {
+      "id": "oem:mini-countryman-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.bmwgroup.com/emea/mini-timeline-2001---2026",
+      "retrievedAt": "2026-11-05",
+      "note": "Announced 20 January 2010, built in Graz; European market launch September 2010 (European 2010 is this car), North American model year 2011. The facelift premiered at the New York show in April 2014 and is the US 2015 model year; maker page offline (the MINI USA release of 17 April 2014 now redirects to the newsroom home page), dated by MotoringFile, 15 April 2014. Bodies: five-door compact crossover. Launched 2010-09."
+    },
+    {
+      "id": "oem:mini-countryman-first-facelift-2015",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://www.motoringfile.com/2014/04/15/world-premier-refreshed-2015-mini-countryman/",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2014 facelift (US model year 2015): a restructured hexagonal grille with a slim chrome frame (two matte-silver horizontal ribs on the Cooper, a single chrome strut and a red 'S' on the Cooper S), a reworked lower intake, a front bumper covering in body colour instead of black, and metal-look scuff plates in the front and rear bumpers on ALL4 models."
+    },
+    {
+      "id": "oem:mini-countryman-second",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.bmwgroup.com/emea/mini-timeline-2001---2026",
+      "retrievedAt": "2026-11-05",
+      "note": "Unveiled at Los Angeles in November 2016, European market launch February 2017, US model year 2017 (the timeline lists the unveiling on 17 January 2017 for the UK). The R60 stayed on sale beside it: CVS lists two R60 trims beside one F60 for 2017 and 2018, so both years carry two generations and stay exact (as in the render-group override). The facelift was announced 26 May 2020 as the 2021 model year, in US showrooms from late summer 2020. The US 2024 model year is still the F60. Bodies: five-door compact SUV. Launched 2017-02."
+    },
+    {
+      "id": "oem:mini-countryman-second-facelift-2021",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.bmwgroup.com/americas/the-new-mini-countryman-revealed-for-2021-model-year",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2021 facelift: a redesigned hexagonal grille with a slim one-piece chrome surround (a hexagonal grid and single chrome strut on the Cooper S), standard LED headlights with a continuous light band serving as daytime running light and indicator, LED fog lights with a light band in their upper half, a front bumper covering entirely in body colour, upright LED rear lights with a chrome frame and a Union Jack pattern, and redesigned rear bumper trim."
+    },
+    {
+      "id": "oem:mini-countryman-third",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.bmwgroup.com/emea/the-all-new-mini-countryman",
+      "retrievedAt": "2026-11-05",
+      "note": "Unveiled at the IAA on 1 September 2023; built in Leipzig, first European deliveries February 2024. MINI USA sold it as the 2025 model year (debut 10 April 2024), so US 2024 stays with the F60 and 2025 on is this car, including 2027. Bodies: five-door compact SUV. Launched 2024-02."
+    },
+    {
+      "id": "oem:mini-countryman-se-all4-third",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.bmwgroup.com/emea/the-all-new-mini-countryman",
+      "retrievedAt": "2026-11-05",
+      "note": "Unveiled at the IAA on 1 September 2023 with the SE ALL4 (two motors, 230 kW) in the launch range; built in Leipzig, first European deliveries February 2024, so 2024 is this car. Not the earlier F60 plug-in hybrid, sold as the MINI Cooper SE Countryman ALL4 (2017-2023), which had a hexagonal chrome grille and round headlights. Bodies: five-door compact electric SUV. Launched 2024-02."
+    }
+  ]
+}

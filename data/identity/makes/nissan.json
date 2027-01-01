@@ -1,0 +1,1799 @@
+{
+  "make": "NISSAN",
+  "makeId": 478,
+  "identities": [
+    {
+      "id": "cohort:478:magnite:catalog-year:IN",
+      "kind": "line",
+      "makeId": 478,
+      "vehicleTypeId": 7,
+      "name": "Magnite",
+      "names": [
+        "Magnite"
+      ],
+      "evidenceIds": [
+        "cohort:478:magnite:2024:IN"
+      ],
+      "years": [
+        2024
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "nissan:ariya",
+      "kind": "line",
+      "makeId": 478,
+      "vehicleTypeId": 2,
+      "name": "Ariya",
+      "names": [
+        "ARIYA"
+      ],
+      "evidenceIds": [
+        "oem:nissan-ariya-first"
+      ]
+    },
+    {
+      "id": "nissan:ariya:first",
+      "kind": "generation",
+      "makeId": 478,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "nissan:ariya",
+      "evidenceIds": [
+        "oem:nissan-ariya-first"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "nissan:ariya:first:original",
+      "kind": "visual",
+      "makeId": 478,
+      "vehicleTypeId": 2,
+      "name": "Nissan Ariya first generation original",
+      "names": [],
+      "parentId": "nissan:ariya:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:nissan-ariya-first"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "nissan:ariya:first:facelift-2027",
+      "kind": "visual",
+      "makeId": 478,
+      "vehicleTypeId": 2,
+      "name": "Nissan Ariya first generation 2027 facelift",
+      "names": [],
+      "parentId": "nissan:ariya:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:nissan-ariya-first",
+        "oem:nissan-ariya-first-facelift-2027"
+      ],
+      "years": [
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "nissan:leaf",
+      "kind": "line",
+      "makeId": 478,
+      "vehicleTypeId": 2,
+      "name": "LEAF",
+      "names": [
+        "LEAF",
+        "Leaf"
+      ],
+      "evidenceIds": [
+        "oem:nissan-leaf-first",
+        "oem:nissan-leaf-second",
+        "oem:nissan-leaf-third"
+      ]
+    },
+    {
+      "id": "nissan:leaf:first",
+      "kind": "generation",
+      "makeId": 478,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "nissan:leaf",
+      "evidenceIds": [
+        "oem:nissan-leaf-first"
+      ],
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "ZE0"
+      ]
+    },
+    {
+      "id": "nissan:leaf:second",
+      "kind": "generation",
+      "makeId": 478,
+      "vehicleTypeId": 2,
+      "name": "Second generation",
+      "names": [],
+      "parentId": "nissan:leaf",
+      "evidenceIds": [
+        "oem:nissan-leaf-second"
+      ],
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "ZE1"
+      ]
+    },
+    {
+      "id": "nissan:leaf:second:original",
+      "kind": "visual",
+      "makeId": 478,
+      "vehicleTypeId": 2,
+      "name": "Nissan LEAF second generation original",
+      "names": [],
+      "parentId": "nissan:leaf:second",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:nissan-leaf-second"
+      ],
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "nissan:leaf:second:facelift-2023",
+      "kind": "visual",
+      "makeId": 478,
+      "vehicleTypeId": 2,
+      "name": "Nissan LEAF second generation 2023 facelift",
+      "names": [],
+      "parentId": "nissan:leaf:second",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:nissan-leaf-second",
+        "oem:nissan-leaf-second-facelift-2023"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "nissan:leaf:third",
+      "kind": "generation",
+      "makeId": 478,
+      "vehicleTypeId": 2,
+      "name": "Third generation",
+      "names": [],
+      "parentId": "nissan:leaf",
+      "evidenceIds": [
+        "oem:nissan-leaf-third"
+      ],
+      "years": [
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "nissan:navara",
+      "kind": "line",
+      "makeId": 478,
+      "vehicleTypeId": 3,
+      "name": "Navara",
+      "names": [],
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "id": "nissan:navara:d22",
+      "kind": "generation",
+      "makeId": 478,
+      "vehicleTypeId": 3,
+      "name": "D22 (Australia)",
+      "names": [],
+      "parentId": "nissan:navara",
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012",
+        "oem:nissan-navara-au-d22-2006",
+        "oem:nissan-navara-au-2015-range"
+      ],
+      "years": [
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year",
+      "codes": [
+        "D22"
+      ]
+    },
+    {
+      "id": "nissan:navara:d22:documented",
+      "kind": "visual",
+      "makeId": 478,
+      "vehicleTypeId": 3,
+      "name": "Nissan Navara D22 as sold 2006-2015 (Australia)",
+      "names": [],
+      "parentId": "nissan:navara:d22",
+      "appearanceRevision": "D22 as sold alongside the D40; revisions not dated",
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-2006",
+        "oem:nissan-navara-au-d22-d40-2012",
+        "oem:nissan-navara-au-2015-range"
+      ],
+      "years": [
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "nissan:navara:d40",
+      "kind": "generation",
+      "makeId": 478,
+      "vehicleTypeId": 3,
+      "name": "D40 (Australia)",
+      "names": [],
+      "parentId": "nissan:navara",
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012",
+        "oem:nissan-navara-au-d40-2005",
+        "oem:nissan-navara-au-2015-range"
+      ],
+      "years": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year",
+      "codes": [
+        "D40"
+      ]
+    },
+    {
+      "id": "nissan:navara:d40:documented",
+      "kind": "visual",
+      "makeId": 478,
+      "vehicleTypeId": 3,
+      "name": "Nissan Navara D40 as sold 2005-2015 (Australia)",
+      "names": [],
+      "parentId": "nissan:navara:d40",
+      "appearanceRevision": "D40; facelifts not dated",
+      "evidenceIds": [
+        "oem:nissan-navara-au-d40-2005",
+        "oem:nissan-navara-au-d22-d40-2012",
+        "oem:nissan-navara-au-2015-range"
+      ],
+      "years": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "nissan:navara:d23",
+      "kind": "generation",
+      "makeId": 478,
+      "vehicleTypeId": 3,
+      "name": "D23, launched as the NP300 Navara (Australia)",
+      "names": [],
+      "parentId": "nissan:navara",
+      "evidenceIds": [
+        "oem:nissan-navara-au-np300-2015",
+        "oem:nissan-navara-au-d23-outgoing"
+      ],
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year",
+      "codes": [
+        "D23"
+      ]
+    },
+    {
+      "id": "nissan:navara:d23:original",
+      "kind": "visual",
+      "makeId": 478,
+      "vehicleTypeId": 3,
+      "name": "Nissan Navara D23 original (Australia)",
+      "names": [],
+      "parentId": "nissan:navara:d23",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:nissan-navara-au-np300-2015",
+        "oem:nissan-navara-au-series-2-name",
+        "oem:nissan-navara-au-2021-front"
+      ],
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "nissan:navara:d23:facelift-2021",
+      "kind": "visual",
+      "makeId": 478,
+      "vehicleTypeId": 3,
+      "name": "Nissan Navara D23 2021 front (Australia)",
+      "names": [],
+      "parentId": "nissan:navara:d23",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:nissan-navara-au-2021-front",
+        "oem:nissan-navara-au-d23-outgoing"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "nissan:navara:2026",
+      "kind": "generation",
+      "makeId": 478,
+      "vehicleTypeId": 3,
+      "name": "Navara launched in 2026 (Australia)",
+      "names": [],
+      "parentId": "nissan:navara",
+      "evidenceIds": [
+        "oem:nissan-navara-au-d23-outgoing",
+        "oem:nissan-navara-au-2026-arrival"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "nissan:navara:2026:original",
+      "kind": "visual",
+      "makeId": 478,
+      "vehicleTypeId": 3,
+      "name": "Nissan Navara 2026 original (Australia)",
+      "names": [],
+      "parentId": "nissan:navara:2026",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:nissan-navara-au-d23-outgoing",
+        "oem:nissan-navara-au-2026-arrival"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "AU"
+      ],
+      "yearBasis": "catalog-year"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "cohort:478:magnite:catalog-year:IN",
+      "year": 2024,
+      "makeId": 478,
+      "modelId": 4509300748,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:478:magnite:2024:IN"
+      ]
+    },
+    {
+      "identityId": "nissan:ariya",
+      "year": 2022,
+      "makeId": 478,
+      "modelId": 1517492047,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-ariya-first"
+      ]
+    },
+    {
+      "identityId": "nissan:ariya:first",
+      "year": 2022,
+      "makeId": 478,
+      "modelId": 1517492047,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-ariya-first"
+      ]
+    },
+    {
+      "identityId": "nissan:ariya",
+      "year": 2023,
+      "makeId": 478,
+      "modelId": 1517492047,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-ariya-first"
+      ]
+    },
+    {
+      "identityId": "nissan:ariya:first",
+      "year": 2023,
+      "makeId": 478,
+      "modelId": 1517492047,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-ariya-first"
+      ]
+    },
+    {
+      "identityId": "nissan:ariya",
+      "year": 2024,
+      "makeId": 478,
+      "modelId": 1517492047,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-ariya-first"
+      ]
+    },
+    {
+      "identityId": "nissan:ariya:first",
+      "year": 2024,
+      "makeId": 478,
+      "modelId": 1517492047,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-ariya-first"
+      ]
+    },
+    {
+      "identityId": "nissan:ariya",
+      "year": 2025,
+      "makeId": 478,
+      "modelId": 1517492047,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-ariya-first"
+      ]
+    },
+    {
+      "identityId": "nissan:ariya:first",
+      "year": 2025,
+      "makeId": 478,
+      "modelId": 1517492047,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-ariya-first"
+      ]
+    },
+    {
+      "identityId": "nissan:ariya",
+      "year": 2026,
+      "makeId": 478,
+      "modelId": 3222207730,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-ariya-first"
+      ]
+    },
+    {
+      "identityId": "nissan:ariya:first",
+      "year": 2026,
+      "makeId": 478,
+      "modelId": 3222207730,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-ariya-first"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf",
+      "year": 2007,
+      "makeId": 478,
+      "modelId": 4214441650,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-first",
+        "oem:nissan-leaf-second",
+        "oem:nissan-leaf-third"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf",
+      "year": 2010,
+      "makeId": 478,
+      "modelId": 4214441650,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-first",
+        "oem:nissan-leaf-second",
+        "oem:nissan-leaf-third"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf",
+      "year": 2011,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-first"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf:first",
+      "year": 2011,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-first"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf",
+      "year": 2012,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-first"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf:first",
+      "year": 2012,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-first"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf",
+      "year": 2013,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-first"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf:first",
+      "year": 2013,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-first"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf",
+      "year": 2014,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-first"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf:first",
+      "year": 2014,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-first"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf",
+      "year": 2015,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-first"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf:first",
+      "year": 2015,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-first"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf",
+      "year": 2016,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-first"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf:first",
+      "year": 2016,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-first"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf",
+      "year": 2017,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-first"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf:first",
+      "year": 2017,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-first"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf",
+      "year": 2018,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-second"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf:second",
+      "year": 2018,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-second"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf",
+      "year": 2019,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-second"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf:second",
+      "year": 2019,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-second"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf",
+      "year": 2020,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-second"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf:second",
+      "year": 2020,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-second"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf",
+      "year": 2021,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-second"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf:second",
+      "year": 2021,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-second"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf",
+      "year": 2022,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-second"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf:second",
+      "year": 2022,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-second"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf",
+      "year": 2023,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-second"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf:second",
+      "year": 2023,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-second"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf",
+      "year": 2024,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-second"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf:second",
+      "year": 2024,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-second"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf",
+      "year": 2025,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-second"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf:second",
+      "year": 2025,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-second"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf",
+      "year": 2026,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-third"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf:third",
+      "year": 2026,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-third"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf",
+      "year": 2027,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-third"
+      ]
+    },
+    {
+      "identityId": "nissan:leaf:third",
+      "year": 2027,
+      "makeId": 478,
+      "modelId": 1905,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:nissan-leaf-third"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d22:documented",
+      "year": 2006,
+      "makeId": 478,
+      "modelId": 3662327738,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d22:documented",
+      "year": 2007,
+      "makeId": 478,
+      "modelId": 3662327738,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d22:documented",
+      "year": 2008,
+      "makeId": 478,
+      "modelId": 3662327738,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d22:documented",
+      "year": 2009,
+      "makeId": 478,
+      "modelId": 3662327738,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d22:documented",
+      "year": 2010,
+      "makeId": 478,
+      "modelId": 3662327738,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d22:documented",
+      "year": 2011,
+      "makeId": 478,
+      "modelId": 3662327738,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d22:documented",
+      "year": 2012,
+      "makeId": 478,
+      "modelId": 3662327738,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d22:documented",
+      "year": 2013,
+      "makeId": 478,
+      "modelId": 3662327738,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d22:documented",
+      "year": 2014,
+      "makeId": 478,
+      "modelId": 3662327738,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d22:documented",
+      "year": 2015,
+      "makeId": 478,
+      "modelId": 3662327738,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d22:documented",
+      "year": 2006,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d22:documented",
+      "year": 2007,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d22:documented",
+      "year": 2008,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d22:documented",
+      "year": 2009,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d22:documented",
+      "year": 2010,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d22:documented",
+      "year": 2011,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d22:documented",
+      "year": 2012,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d22:documented",
+      "year": 2013,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d22:documented",
+      "year": 2014,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d22:documented",
+      "year": 2015,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2005,
+      "makeId": 478,
+      "modelId": 3427146882,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2006,
+      "makeId": 478,
+      "modelId": 3427146882,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2007,
+      "makeId": 478,
+      "modelId": 3427146882,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2008,
+      "makeId": 478,
+      "modelId": 3427146882,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2009,
+      "makeId": 478,
+      "modelId": 3427146882,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2010,
+      "makeId": 478,
+      "modelId": 3427146882,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2011,
+      "makeId": 478,
+      "modelId": 3427146882,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2012,
+      "makeId": 478,
+      "modelId": 3427146882,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2013,
+      "makeId": 478,
+      "modelId": 3427146882,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2014,
+      "makeId": 478,
+      "modelId": 3427146882,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2015,
+      "makeId": 478,
+      "modelId": 3427146882,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2005,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2006,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2007,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2008,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2009,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2010,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2011,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2012,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2013,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2014,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d40:documented",
+      "year": 2015,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d23:original",
+      "year": 2015,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-np300-2015"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d23:original",
+      "year": 2016,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-np300-2015"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d23:original",
+      "year": 2017,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-np300-2015"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d23:original",
+      "year": 2018,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-np300-2015"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d23:original",
+      "year": 2019,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-np300-2015"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d23:original",
+      "year": 2020,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-np300-2015"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d23:original",
+      "year": 2021,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-np300-2015"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d23:original",
+      "year": 2015,
+      "makeId": 478,
+      "modelId": 4954245708,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-np300-2015",
+        "oem:nissan-navara-au-series-2-name"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d23:original",
+      "year": 2016,
+      "makeId": 478,
+      "modelId": 4954245708,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-np300-2015",
+        "oem:nissan-navara-au-series-2-name"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d23:original",
+      "year": 2017,
+      "makeId": 478,
+      "modelId": 4954245708,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-np300-2015",
+        "oem:nissan-navara-au-series-2-name"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d23:facelift-2021",
+      "year": 2021,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-2021-front"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d23:facelift-2021",
+      "year": 2022,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-2021-front"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d23:facelift-2021",
+      "year": 2023,
+      "makeId": 478,
+      "modelId": 1217305060,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-2021-front"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d23:facelift-2021",
+      "year": 2024,
+      "makeId": 478,
+      "modelId": 3495558147,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-2021-front"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:d23:facelift-2021",
+      "year": 2025,
+      "makeId": 478,
+      "modelId": 3495558147,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-2021-front"
+      ]
+    },
+    {
+      "identityId": "nissan:navara:2026:original",
+      "year": 2026,
+      "makeId": 478,
+      "modelId": 3495558147,
+      "vehicleTypeId": 3,
+      "evidenceIds": [
+        "oem:nissan-navara-au-2026-arrival"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cohort:478:magnite:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.nissan.in/latest-news/new-nissan-magnite-launched-at-special-introductory-price.html",
+      "retrievedAt": "2026-10-13",
+      "note": "October 2024 India launch market offer names refreshed Magnite. Calendar launch/catalog year only; no factory MY or historical interval inferred."
+    },
+    {
+      "id": "oem:nissan-ariya-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://europe.nissannews.com/en-GB/releases/nissans-first-all-electric-crossover-the-ariya-reimagines-electric-driving",
+      "retrievedAt": "2026-11-05",
+      "note": "Design story October 2020, Japan sales from 2022 and European media drives and deliveries from mid-2022 (Nissan Europe, 27 June 2022). This slug has no US model years, so its years are European registrations. Nissan Europe announced the MY2026 Ariya on 6 May 2026 (redesigned front, body-colour front panel, reinterpreted V-motion); 2026 registrations therefore include both fronts and stay exact; the facelift is entered for 2027, the first year sold only with the new front. Bodies: five-door crossover SUV. Launched 2022-05."
+    },
+    {
+      "id": "oem:nissan-ariya-first-facelift-2027",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://europe.nissannews.com/en-GB/releases/nissan-introduces-2026-my-ariya-with-enhanced-design-comfort-and-ev-technology",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2026 update (shown at the Japan Mobility Show in October 2025, European model year 2026 from May 2026): the black shield is replaced by a body-colour front panel for a cleaner grille-free face, the V-motion signature is reinterpreted as curved three-stripe daytime lights, with a reshaped lower bumper and intake and the side intakes and fog lights removed."
+    },
+    {
+      "id": "oem:nissan-leaf-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://global.nissannews.com/en/releases/101210-02-e",
+      "retrievedAt": "2026-11-05",
+      "note": "Nissan's 10 December 2010 release announces the world's first LEAF delivery (Petaluma, California, 11 December 2010) as US model year 2011. The 2013 US update (Smyrna production, new S grade, heat pump) and later model years did not change the body visibly, so there is no facelift. Catalog 2007 and 2010 predate the car and stay exact. Bodies: five-door hatchback. Launched 2010-12."
+    },
+    {
+      "id": "oem:nissan-leaf-second",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://global.nissannews.com/en/releases/170906-01-e",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed 6 September 2017 in Japan (5 September in the US); Japan sales from 2 October 2017, US/Canada/Europe deliveries from January 2018 as model year 2018. Nissan USA's 2023 LEAF overview (21 June 2022) lists the revised front. Built until the third generation replaced it for US model year 2026. Bodies: five-door hatchback. Launched 2017-10."
+    },
+    {
+      "id": "oem:nissan-leaf-second-facelift-2023",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://usa.nissannews.com/en-US/releases/2023-nissan-leaf-press-kit",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2023 update: a new grille shape with the flat new Nissan logo, a new front bumper molding, headlights with a black inner finisher, black instead of blue front and rear bumper deflectors, and revised rear spoiler and diffuser shapes."
+    },
+    {
+      "id": "oem:nissan-leaf-third",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://usa.nissannews.com/en-US/releases/2026-nissan-leaf-press-kit",
+      "retrievedAt": "2026-11-05",
+      "note": "Nissan unveiled the third-generation 2026 LEAF on 17 June 2025, reaching US dealers in fall 2025 (launch month approximate); Europe from spring 2026. US model year 2025 is the second generation, 2026 only this car, so no changeover. Bodies: five-door crossover. Launched 2025-10."
+    },
+    {
+      "id": "oem:nissan-navara-au-d22-d40-2012",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://australia.nissannews.com/en-AU/releases/release-31e8ec72e40241d87163a580d1044060-nissan-releases-navara-25th-anniversary-limited-edition",
+      "retrievedAt": "2026-11-12",
+      "note": "Nissan Australia release, Melbourne, 19 November 2012: the Navara D22 'is currently offered alongside the Navara D40'. Nissan Australia's own generation codes for the two utes it sold side by side."
+    },
+    {
+      "id": "oem:nissan-navara-au-d40-2005",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20051210024551/http://www.nissan.com.au:80/navaradual06/",
+      "retrievedAt": "2026-11-12",
+      "note": "Nissan Australia's '2006 Navara Dual Cab' page (Internet Archive capture 2005-12-10) offers 'the all new Nissan Navara' (the D40; the page does not use the code) and points to the carry-over DX and ST-R dual cab as a separate range. Calendar year of the dated capture, not a factory model year."
+    },
+    {
+      "id": "oem:nissan-navara-au-d22-2006",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20060113083017/http://www.nissan.com.au:80/navaradual06/",
+      "retrievedAt": "2026-11-12",
+      "note": "Nissan Australia's '2006 Navara Dual Cab' page (Internet Archive capture 2006-01-13) offers the new Navara and, as a separate range, the carry-over Navara DX and ST-R dual cab (the D22; the page does not use the code). Calendar year of the dated capture."
+    },
+    {
+      "id": "oem:nissan-navara-au-2015-range",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20150106021434/http://www.nissan.com.au/Cars-Vehicles/Navara/Overview",
+      "retrievedAt": "2026-11-12",
+      "note": "Nissan Australia's Navara page (Internet Archive capture 2015-01-06) lists three separate models: Navara (the model Nissan Australia calls the D40 in its 2012 release), Navara D22 and the NP300 Navara open for registrations of interest. Calendar year of the dated capture. Nissan Australia sources opened for this batch do not date a D40 facelift, so the D40 has one undivided appearance record."
+    },
+    {
+      "id": "oem:nissan-navara-au-np300-2015",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://australia.nissannews.com/en-AU/releases/in-detail-the-all-new-nissan-np300-navara",
+      "retrievedAt": "2026-11-12",
+      "note": "Nissan Australia release of 1 June 2015: the all-new NP300 Navara, with a V-motion grille that flows into the bonnet, goes on sale in June 2015 as dual cab pickup; dual cab chassis, single cab and king cab follow in the third quarter. It compares the truck with its predecessor, the D40."
+    },
+    {
+      "id": "oem:nissan-navara-au-series-2-name",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://australia.nissannews.com/en-AU/releases/nissan-navara-series-2-full-details",
+      "retrievedAt": "2026-11-12",
+      "note": "Nissan Australia release of 24 March 2017: Series 2 deletes the NP300 model naming, 'no longer NP300 Navara, now Navara'. No exterior change is listed."
+    },
+    {
+      "id": "oem:nissan-navara-au-2021-front",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://australia.nissannews.com/en-AU/releases/nissan-raises-the-bar-again-with-the-new-navara",
+      "retrievedAt": "2026-11-12",
+      "note": "Nissan Australia release of 4 March 2021: the new Navara, with an interlocked frame grille and C-shaped quad LED projector headlamps, is 'now available in dealerships nationwide' as single, king and dual cab, pickup or cab chassis. 2021 holds both fronts."
+    },
+    {
+      "id": "oem:nissan-navara-au-d23-outgoing",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://australia.nissannews.com/en-AU/releases/next-generation-nissan-navara-debuts-ahead-of-showroom-arrival-next-year",
+      "retrievedAt": "2026-11-12",
+      "note": "Nissan Australia release of 19 November 2025: the next-generation Navara debuts and is targeted to go on sale at the end of the first quarter of 2026; the release calls the truck then on sale 'the outgoing D23 Navara'. Nissan Australia's code for the Navara launched in 2015 as the NP300 Navara."
+    },
+    {
+      "id": "oem:nissan-navara-au-2026-arrival",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://australia.nissannews.com/en-AU/releases/all-new-nissan-navara-pricing-and-specifications-announced-ahead-of-march-arrival",
+      "retrievedAt": "2026-11-12",
+      "note": "Nissan Australia release of 5 February 2026: the all-new Navara goes on sale in Australia in March 2026, exclusively as a dual cab 4x4 pick-up. Whether the D23 was still offered in early 2026 is not stated, so 2026 is given to the new generation only."
+    }
+  ],
+  "visualCompatibility": [
+    {
+      "id": "deny:nissan-navara-d22-vs-d40:a",
+      "requestedVisualIdentityId": "nissan:navara:d22:documented",
+      "assetVisualIdentityId": "nissan:navara:d40:documented",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012",
+        "oem:nissan-navara-au-2015-range"
+      ],
+      "rationale": "Nissan Australia sold the Navara D22 alongside the Navara D40 from 2006 to 2015 as separate models; they are different generations with different bodies and share only the Navara name.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-au-pickups"
+    },
+    {
+      "id": "deny:nissan-navara-d22-vs-d40:b",
+      "requestedVisualIdentityId": "nissan:navara:d40:documented",
+      "assetVisualIdentityId": "nissan:navara:d22:documented",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:nissan-navara-au-d22-d40-2012",
+        "oem:nissan-navara-au-2015-range"
+      ],
+      "rationale": "Nissan Australia sold the Navara D22 alongside the Navara D40 from 2006 to 2015 as separate models; they are different generations with different bodies and share only the Navara name.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-au-pickups"
+    },
+    {
+      "id": "deny:nissan-navara-d40-vs-d23:a",
+      "requestedVisualIdentityId": "nissan:navara:d40:documented",
+      "assetVisualIdentityId": "nissan:navara:d23:original",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:nissan-navara-au-2015-range",
+        "oem:nissan-navara-au-np300-2015"
+      ],
+      "rationale": "2015 holds both in Australia: the all-new NP300 Navara (D23) went on sale in June 2015 while the D40 was still listed as the Navara.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-au-pickups"
+    },
+    {
+      "id": "deny:nissan-navara-d40-vs-d23:b",
+      "requestedVisualIdentityId": "nissan:navara:d23:original",
+      "assetVisualIdentityId": "nissan:navara:d40:documented",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:nissan-navara-au-2015-range",
+        "oem:nissan-navara-au-np300-2015"
+      ],
+      "rationale": "2015 holds both in Australia: the all-new NP300 Navara (D23) went on sale in June 2015 while the D40 was still listed as the Navara.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-au-pickups"
+    },
+    {
+      "id": "deny:nissan-navara-d22-vs-d23:a",
+      "requestedVisualIdentityId": "nissan:navara:d22:documented",
+      "assetVisualIdentityId": "nissan:navara:d23:original",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:nissan-navara-au-2015-range",
+        "oem:nissan-navara-au-np300-2015"
+      ],
+      "rationale": "2015 holds both in Australia: the Navara D22 was still listed when the all-new NP300 Navara (D23) went on sale in June 2015.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-au-pickups"
+    },
+    {
+      "id": "deny:nissan-navara-d22-vs-d23:b",
+      "requestedVisualIdentityId": "nissan:navara:d23:original",
+      "assetVisualIdentityId": "nissan:navara:d22:documented",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:nissan-navara-au-2015-range",
+        "oem:nissan-navara-au-np300-2015"
+      ],
+      "rationale": "2015 holds both in Australia: the Navara D22 was still listed when the all-new NP300 Navara (D23) went on sale in June 2015.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-au-pickups"
+    }
+  ]
+}

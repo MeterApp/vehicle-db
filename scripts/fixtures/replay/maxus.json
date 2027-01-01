@@ -1,0 +1,3 @@
+[
+  {"query":"2023 Maxus T60","cohort":"synthetic","options":{"market":"CL"},"expectedStatus":"MATCHED","forbiddenModelNames":["T90","T60 MAX AWD AUTO","T90 EV"]}
+]

@@ -1,0 +1,6 @@
+[
+  {"query":"2022 Haval H6GT","cohort":"synthetic","options":{"market":"AU","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["H6","HAVAL H6"]},
+  {"query":"2024 Haval H6GT","cohort":"synthetic","options":{"market":"AU","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["H6","HAVAL H6"]},
+  {"query":"2025 Haval H6GT","cohort":"synthetic","options":{"market":"AU","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["H6","HAVAL H6"]},
+  {"query":"2026 Haval H6GT","cohort":"synthetic","options":{"market":"AU","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["H6","HAVAL H6"]}
+]

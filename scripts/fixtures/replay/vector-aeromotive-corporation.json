@@ -1,0 +1,6 @@
+[
+  {"query":"1992 Vector Aeromotive Corporation W8","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["M12","VECTOR"]},
+  {"query":"1993 Vector Aeromotive Corporation W8","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["M12","VECTOR"]},
+  {"query":"1996 Vector Aeromotive Corporation M12","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["W8","VECTOR"]},
+  {"query":"1997 Vector Aeromotive Corporation M12","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["W8","VECTOR"]}
+]

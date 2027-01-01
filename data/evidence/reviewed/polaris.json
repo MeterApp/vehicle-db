@@ -1,0 +1,32 @@
+{
+  "make": "POLARIS",
+  "makeId": 3405688364,
+  "evidence": [
+    {"url":"https://api.nhtsa.gov/products/vehicle/models?modelYear=2015&make=POLARIS&issueType=r","note":"NHTSA's product list names the Polaris Slingshot for model year 2015. The open three-wheeler, which NHTSA vPIC files as a motorcycle. Model year 2015, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."},
+    {"url":"https://api.nhtsa.gov/products/vehicle/models?modelYear=2016&make=POLARIS&issueType=r","note":"NHTSA's product list names the Polaris Slingshot for model year 2016. The open three-wheeler, which NHTSA vPIC files as a motorcycle. Model year 2016, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."},
+    {"url":"https://api.nhtsa.gov/products/vehicle/models?modelYear=2017&make=POLARIS&issueType=r","note":"NHTSA's product list names the Polaris Slingshot for model year 2017. The open three-wheeler, which NHTSA vPIC files as a motorcycle. Model year 2017, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."},
+    {"url":"https://api.nhtsa.gov/products/vehicle/models?modelYear=2018&make=POLARIS&issueType=r","note":"NHTSA's product list names the Polaris Slingshot for model year 2018. The open three-wheeler, which NHTSA vPIC files as a motorcycle. Model year 2018, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."},
+    {"url":"https://api.nhtsa.gov/products/vehicle/models?modelYear=2019&make=POLARIS&issueType=r","note":"NHTSA's product list names the Polaris Slingshot for model year 2019. The open three-wheeler, which NHTSA vPIC files as a motorcycle. Model year 2019, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."},
+    {"url":"https://api.nhtsa.gov/products/vehicle/models?modelYear=2020&make=POLARIS&issueType=r","note":"NHTSA's product list names the Polaris Slingshot for model year 2020. The open three-wheeler, which NHTSA vPIC files as a motorcycle. Model year 2020, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."},
+    {"url":"https://api.nhtsa.gov/products/vehicle/models?modelYear=2021&make=POLARIS&issueType=r","note":"NHTSA's product list names the Polaris Slingshot for model year 2021. The open three-wheeler, which NHTSA vPIC files as a motorcycle. Model year 2021, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."},
+    {"url":"https://api.nhtsa.gov/products/vehicle/models?modelYear=2022&make=POLARIS&issueType=r","note":"NHTSA's product list names the Polaris Slingshot for model year 2022. The open three-wheeler, which NHTSA vPIC files as a motorcycle. Model year 2022, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."},
+    {"url":"https://api.nhtsa.gov/products/vehicle/models?modelYear=2023&make=POLARIS&issueType=r","note":"NHTSA's product list names the Polaris Slingshot for model year 2023. The open three-wheeler, which NHTSA vPIC files as a motorcycle. Model year 2023, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."},
+    {"url":"https://www.prnewswire.com/news-releases/polaris-slingshots-new-2024-model-year-lineup-delivers-extraordinary-driving-experiences--one-of-a-kind-on-road-adventures-302005313.html","note":"Polaris's release announces the 2024 model year Slingshot lineup. The open three-wheeler, which NHTSA vPIC files as a motorcycle. Model year 2024, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."},
+    {"url":"https://www.prnewswire.com/news-releases/polaris-slingshot-celebrates-10-year-anniversary-with-debut-of-2025-lineup-delivering-fresh-new-style-302364544.html","note":"Polaris's release announces the 2025 Slingshot lineup, with a redesigned front end. The open three-wheeler, which NHTSA vPIC files as a motorcycle. Model year 2025, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."},
+    {"url":"https://powersportsbusiness.com/news/slingshot/2025/12/10/polaris-slingshot-reveals-limited-edition-new-color-schemes-for-2026/","note":"Powersports Business reports (10 December 2025) the 2026 model year Slingshot lineup. The open three-wheeler, which NHTSA vPIC files as a motorcycle. Model year 2026, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."}
+  ],
+  "entries": [
+    {"model":"Slingshot","vehicleTypeId":1,"market":"US","yearBasis":"model-year","years":[2015],"evidence":0},
+    {"model":"Slingshot","vehicleTypeId":1,"market":"US","yearBasis":"model-year","years":[2016],"evidence":1},
+    {"model":"Slingshot","vehicleTypeId":1,"market":"US","yearBasis":"model-year","years":[2017],"evidence":2},
+    {"model":"Slingshot","vehicleTypeId":1,"market":"US","yearBasis":"model-year","years":[2018],"evidence":3},
+    {"model":"Slingshot","vehicleTypeId":1,"market":"US","yearBasis":"model-year","years":[2019],"evidence":4},
+    {"model":"Slingshot","vehicleTypeId":1,"market":"US","yearBasis":"model-year","years":[2020],"evidence":5},
+    {"model":"Slingshot","vehicleTypeId":1,"market":"US","yearBasis":"model-year","years":[2021],"evidence":6},
+    {"model":"Slingshot","vehicleTypeId":1,"market":"US","yearBasis":"model-year","years":[2022],"evidence":7},
+    {"model":"Slingshot","vehicleTypeId":1,"market":"US","yearBasis":"model-year","years":[2023],"evidence":8},
+    {"model":"Slingshot","vehicleTypeId":1,"market":"US","yearBasis":"model-year","years":[2024],"evidence":9},
+    {"model":"Slingshot","vehicleTypeId":1,"market":"US","yearBasis":"model-year","years":[2025],"evidence":10},
+    {"model":"Slingshot","vehicleTypeId":1,"market":"US","yearBasis":"model-year","years":[2026],"evidence":11}
+  ]
+}

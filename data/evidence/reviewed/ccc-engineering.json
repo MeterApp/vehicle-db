@@ -1,0 +1,12 @@
+{
+  "make": "CCC ENGINEERING",
+  "makeId": 4395239628,
+  "evidence": [
+    {"url":"https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"The EPA fuel economy file, read in its archived copy of 2026-10-01, lists 'CCC Engineering Duntov GT' as a 1987 model (record 3462). Model year 1987, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"The EPA fuel economy file, read in its archived copy of 2026-10-01, lists 'CCC Engineering Duntov GT' as a 1988 model (record 4635). Model year 1988, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."}
+  ],
+  "entries": [
+    {"model":"Duntov GT","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1987],"evidence":0},
+    {"model":"Duntov GT","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1988],"evidence":1}
+  ]
+}

@@ -1,0 +1,9 @@
+[
+  {"query":"2007 JEEP WRANGLER 2-DOOR","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["WRANGLER","WRANGLER UNLIMITED"]},
+  {"query":"2021 JEEP WRANGLER 2-DOOR","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["WRANGLER","WRANGLER UNLIMITED"]},
+  {"query":"2005 Jeep TJ Unlimited","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["TJ","WRANGLER","Wrangler"]},
+  {"query":"2006 Jeep TJ Unlimited","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["TJ","WRANGLER","Wrangler"]},
+  {"query":"2003 Jeep TJ","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["TJ Unlimited"]},
+  {"query":"2004 Jeep Wrangler Unlimited","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["WRANGLER","Wrangler","WRANGLER SPORT"]},
+  {"query":"2006 Jeep Wrangler Unlimited","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["WRANGLER","Wrangler","WRANGLER SPORT"]}
+]

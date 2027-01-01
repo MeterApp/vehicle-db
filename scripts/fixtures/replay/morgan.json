@@ -1,0 +1,7 @@
+[
+  {"query":"2022 Morgan Super 3","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["PLUS 4","PLUS FOUR","Plus Four","PLUS 6","PLUS SIX","SuperSport"]},
+  {"query":"2023 Morgan Super 3","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["PLUS 4","PLUS FOUR","Plus Four","PLUS 6","PLUS SIX","SuperSport"]},
+  {"query":"2024 Morgan Super 3","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["PLUS 4","PLUS FOUR","Plus Four","PLUS 6","PLUS SIX","SuperSport"]},
+  {"query":"2025 Morgan Super 3","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["PLUS 4","PLUS FOUR","Plus Four","PLUS 6","PLUS SIX","SuperSport"]},
+  {"query":"2026 Morgan Super 3","cohort":"synthetic","options":{"market":"GB"},"expectedStatus":"MATCHED","forbiddenModelNames":["PLUS 4","PLUS FOUR","Plus Four","PLUS 6","PLUS SIX","SuperSport"]}
+]

@@ -1,0 +1,336 @@
+{
+  "make": "OPEL",
+  "makeId": 471,
+  "identities": [
+    {
+      "id": "opel:mokka",
+      "kind": "line",
+      "makeId": 471,
+      "vehicleTypeId": 2,
+      "name": "Mokka",
+      "names": [],
+      "evidenceIds": [
+        "oem:opel-vauxhall-mokka-one-car",
+        "oem:opel-mokka-de-2021-2024"
+      ]
+    },
+    {
+      "id": "opel:mokka:2021",
+      "kind": "generation",
+      "makeId": 471,
+      "vehicleTypeId": 2,
+      "name": "Mokka launched in 2021 (Germany)",
+      "names": [],
+      "parentId": "opel:mokka",
+      "evidenceIds": [
+        "oem:opel-mokka-de-2021-2024",
+        "oem:opel-mokka-2024-facelift"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "markets": [
+        "DE"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "opel:mokka:2021:original",
+      "kind": "visual",
+      "makeId": 471,
+      "vehicleTypeId": 2,
+      "name": "Opel Mokka as launched in 2021 (Germany)",
+      "names": [],
+      "parentId": "opel:mokka:2021",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:opel-vauxhall-mokka-one-car",
+        "oem:opel-mokka-de-2021-2024",
+        "oem:opel-mokka-ie-2023-pictures",
+        "oem:opel-mokka-2024-facelift"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "markets": [
+        "DE"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "opel:corsa",
+      "kind": "line",
+      "makeId": 471,
+      "vehicleTypeId": 2,
+      "name": "Corsa",
+      "names": [],
+      "evidenceIds": [
+        "oem:opel-vauxhall-corsa-2019-generation"
+      ]
+    },
+    {
+      "id": "opel:corsa:2019",
+      "kind": "generation",
+      "makeId": 471,
+      "vehicleTypeId": 2,
+      "name": "Corsa generation built from 2019 (Germany)",
+      "names": [],
+      "parentId": "opel:corsa",
+      "evidenceIds": [
+        "oem:opel-vauxhall-corsa-2019-generation",
+        "oem:opel-corsa-de-2024",
+        "oem:opel-corsa-de-2025"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "markets": [
+        "DE"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "opel:corsa:2019:facelift-2023",
+      "kind": "visual",
+      "makeId": 471,
+      "vehicleTypeId": 2,
+      "name": "Opel Corsa 2023 Vizor front (Germany)",
+      "names": [],
+      "parentId": "opel:corsa:2019",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:opel-corsa-2023-front",
+        "oem:opel-corsa-de-2024",
+        "oem:opel-corsa-de-2025"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "markets": [
+        "DE"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "opel:astra",
+      "kind": "line",
+      "makeId": 471,
+      "vehicleTypeId": 2,
+      "name": "Astra",
+      "names": [],
+      "evidenceIds": [
+        "oem:opel-astra-2021-premiere"
+      ]
+    },
+    {
+      "id": "opel:astra:2021",
+      "kind": "generation",
+      "makeId": 471,
+      "vehicleTypeId": 2,
+      "name": "Sixth Opel Astra generation (Germany)",
+      "names": [],
+      "parentId": "opel:astra",
+      "evidenceIds": [
+        "oem:opel-astra-2021-premiere",
+        "oem:opel-astra-de-2021-orders",
+        "oem:opel-astra-2026-facelift"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "markets": [
+        "DE"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "opel:astra:2021:original",
+      "kind": "visual",
+      "makeId": 471,
+      "vehicleTypeId": 2,
+      "name": "Opel Astra as revealed in 2021 (Germany)",
+      "names": [],
+      "parentId": "opel:astra:2021",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:opel-astra-2021-premiere",
+        "oem:opel-astra-de-2021-orders",
+        "oem:opel-astra-2026-facelift"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "markets": [
+        "DE"
+      ],
+      "yearBasis": "catalog-year"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "opel:mokka:2021:original",
+      "year": 2021,
+      "makeId": 471,
+      "modelId": 4448433047,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:opel-mokka-de-2021-2024"
+      ]
+    },
+    {
+      "identityId": "opel:mokka:2021:original",
+      "year": 2022,
+      "makeId": 471,
+      "modelId": 4448433047,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:opel-mokka-de-2021-2024"
+      ]
+    },
+    {
+      "identityId": "opel:mokka:2021:original",
+      "year": 2023,
+      "makeId": 471,
+      "modelId": 4448433047,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:opel-mokka-de-2021-2024"
+      ]
+    },
+    {
+      "identityId": "opel:mokka:2021:original",
+      "year": 2024,
+      "makeId": 471,
+      "modelId": 4448433047,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:opel-mokka-de-2021-2024"
+      ]
+    },
+    {
+      "identityId": "opel:corsa:2019:facelift-2023",
+      "year": 2024,
+      "makeId": 471,
+      "modelId": 4595105950,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:opel-corsa-de-2024",
+        "oem:opel-corsa-de-2025"
+      ]
+    },
+    {
+      "identityId": "opel:corsa:2019:facelift-2023",
+      "year": 2025,
+      "makeId": 471,
+      "modelId": 4595105950,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:opel-corsa-de-2024",
+        "oem:opel-corsa-de-2025"
+      ]
+    },
+    {
+      "identityId": "opel:astra:2021:original",
+      "year": 2022,
+      "makeId": 471,
+      "modelId": 1550016151,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:opel-astra-de-2021-orders",
+        "oem:opel-astra-2026-facelift"
+      ]
+    },
+    {
+      "identityId": "opel:astra:2021:original",
+      "year": 2023,
+      "makeId": 471,
+      "modelId": 1550016151,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:opel-astra-de-2021-orders",
+        "oem:opel-astra-2026-facelift"
+      ]
+    },
+    {
+      "identityId": "opel:astra:2021:original",
+      "year": 2024,
+      "makeId": 471,
+      "modelId": 1550016151,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:opel-astra-de-2021-orders",
+        "oem:opel-astra-2026-facelift"
+      ]
+    },
+    {
+      "identityId": "opel:astra:2021:original",
+      "year": 2025,
+      "makeId": 471,
+      "modelId": 1550016151,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:opel-astra-de-2021-orders",
+        "oem:opel-astra-2026-facelift"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:opel-mokka-de-2021-2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20210512111258/https://www.opel.de/fahrzeuge/mokka-modelle/mokka/uebersicht.html",
+      "retrievedAt": "2026-11-12",
+      "note": "Opel Deutschland's Mokka model page ('Opel Mokka | Fakten im Überblick | Opel Deutschland', with configurator and price list), Internet Archive captures 2021-05-12, 2022-05-26, 2023-03-21 and 2024-06-02: the Mokka is offered in Germany in each of those calendar years. Opel's launch campaign for the new Mokka began on 1 March 2021 (Opel release of that date). Calendar years of the dated captures, not factory model years."
+    },
+    {
+      "id": "oem:opel-mokka-2024-facelift",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20260710083635/https://www.media.stellantis.com/em-en/opel/press/crisper-more-modern-and-digital-new-opel-mokka-available-from-26-740",
+      "retrievedAt": "2026-11-12",
+      "note": "Opel release, 23 October 2024 (Internet Archive capture 2026-07-10): the new Opel Mokka, with the new Opel Blitz and a new LED lighting signature, can be ordered from €26,740 (RRP in Germany). The Mokka launched in 2021 is therefore the car in German showrooms until late 2024; 2024 holds both."
+    },
+    {
+      "id": "oem:opel-corsa-de-2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20240911123029/https://www.opel.de/fahrzeuge/corsa-modelle/corsa/uebersicht.html",
+      "retrievedAt": "2026-11-12",
+      "note": "Opel Deutschland's Corsa model page ('Opel Corsa | Corsa 5-Türer im Überblick | Opel Deutschland', with configurator and price list), Internet Archive capture 2024-09-11: the Corsa is offered in Germany in calendar year 2024."
+    },
+    {
+      "id": "oem:opel-corsa-de-2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20260616185553/https://www.media.stellantis.com/em-en/opel/press/available-to-order-now-opel-corsa-electric-with-even-more-range",
+      "retrievedAt": "2026-11-12",
+      "note": "Opel release, 24 March 2025 (Internet Archive capture 2026-06-16): the Corsa Electric with more range can be ordered from €32,485 (RRP in Germany). The Corsa is on sale in Germany in calendar year 2025."
+    },
+    {
+      "id": "oem:opel-astra-de-2021-orders",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20260606120102/https://www.media.stellantis.com/em-en/opel/press/available-to-order-now-new-opel-astra-from-22-465-in-germany",
+      "retrievedAt": "2026-11-12",
+      "note": "Opel release, 13 October 2021 (Internet Archive capture 2026-06-06): the new Astra can be ordered from €22,465 (RRP in Germany). Orders in late 2021 are not counted as a year on sale here; the first year dated is 2022."
+    },
+    {
+      "id": "oem:opel-astra-2026-facelift",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20260716073008/https://www.media.stellantis.com/em-en/opel/press/brussels-motor-show-2026-new-opel-astra-celebrates-its-world-premiere",
+      "retrievedAt": "2026-11-12",
+      "note": "Opel release, 18 December 2025 (Internet Archive capture 2026-07-16): the new Opel Astra and Astra Sports Tourer, with a permanently illuminated Blitz in the modernised Vizor, have their world premiere at the Brussels Motor Show on 9 January 2026. The Astra revealed in 2021 is therefore the car on sale to the end of 2025."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "make": "OLA ELECTRIC",
+  "makeId": 5207964035,
+  "identities": [
+    {
+      "id": "cohort:5207964035:s1-pro:catalog-year:IN",
+      "kind": "line",
+      "makeId": 5207964035,
+      "vehicleTypeId": 1,
+      "name": "S1 Pro",
+      "names": [
+        "S1 Pro"
+      ],
+      "evidenceIds": [
+        "cohort:5207964035:s1-pro:2023:IN"
+      ],
+      "years": [
+        2023
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:5207964035:s1-air:catalog-year:IN",
+      "kind": "line",
+      "makeId": 5207964035,
+      "vehicleTypeId": 1,
+      "name": "S1 Air",
+      "names": [
+        "S1 Air"
+      ],
+      "evidenceIds": [
+        "cohort:5207964035:s1-air:2023:IN"
+      ],
+      "years": [
+        2023
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:5207964035:s1-x:catalog-year:IN",
+      "kind": "line",
+      "makeId": 5207964035,
+      "vehicleTypeId": 1,
+      "name": "S1 X",
+      "names": [
+        "S1 X"
+      ],
+      "evidenceIds": [
+        "cohort:5207964035:s1-x:2023:IN"
+      ],
+      "years": [
+        2023
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "cohort:5207964035:s1-pro:catalog-year:IN",
+      "year": 2023,
+      "makeId": 5207964035,
+      "modelId": 4137480583,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:5207964035:s1-pro:2023:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:5207964035:s1-air:catalog-year:IN",
+      "year": 2023,
+      "makeId": 5207964035,
+      "modelId": 2297070232,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:5207964035:s1-air:2023:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:5207964035:s1-x:catalog-year:IN",
+      "year": 2023,
+      "makeId": 5207964035,
+      "modelId": 2620936892,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:5207964035:s1-x:2023:IN"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cohort:5207964035:s1-pro:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://cdn.olaelectric.com/magazine/END_ICE_AGE_MAGAZINE_SEPTEMBER_2023.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Ola official September2023 magazine documents S1 Pro second generation,S1 Air and new S1 X range. Calendar marketed catalog observation only; exact generations,battery and equipment must be supplied before a visual binding."
+    },
+    {
+      "id": "cohort:5207964035:s1-air:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://cdn.olaelectric.com/magazine/END_ICE_AGE_MAGAZINE_SEPTEMBER_2023.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Ola official September2023 magazine documents S1 Pro second generation,S1 Air and new S1 X range. Calendar marketed catalog observation only; exact generations,battery and equipment must be supplied before a visual binding."
+    },
+    {
+      "id": "cohort:5207964035:s1-x:2023:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://cdn.olaelectric.com/magazine/END_ICE_AGE_MAGAZINE_SEPTEMBER_2023.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Ola official September2023 magazine documents S1 Pro second generation,S1 Air and new S1 X range. Calendar marketed catalog observation only; exact generations,battery and equipment must be supplied before a visual binding."
+    }
+  ]
+}

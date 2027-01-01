@@ -1,0 +1,319 @@
+{
+  "make": "HERO",
+  "makeId": 1109672319,
+  "identities": [
+    {
+      "id": "cohort:1109672319:splendor:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1109672319,
+      "vehicleTypeId": 1,
+      "name": "Splendor+",
+      "names": [
+        "Splendor+"
+      ],
+      "evidenceIds": [
+        "cohort:1109672319:splendor:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:1109672319:hf-deluxe:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1109672319,
+      "vehicleTypeId": 1,
+      "name": "HF Deluxe",
+      "names": [
+        "HF Deluxe"
+      ],
+      "evidenceIds": [
+        "cohort:1109672319:hf-deluxe:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:1109672319:xtreme-125r:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1109672319,
+      "vehicleTypeId": 1,
+      "name": "Xtreme 125R",
+      "names": [
+        "Xtreme 125R"
+      ],
+      "evidenceIds": [
+        "cohort:1109672319:xtreme-125r:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:1109672319:xtreme-160r:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1109672319,
+      "vehicleTypeId": 1,
+      "name": "Xtreme 160R",
+      "names": [
+        "Xtreme 160R"
+      ],
+      "evidenceIds": [
+        "cohort:1109672319:xtreme-160r:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:1109672319:karizma-xmr:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1109672319,
+      "vehicleTypeId": 1,
+      "name": "Karizma XMR",
+      "names": [
+        "Karizma XMR"
+      ],
+      "evidenceIds": [
+        "cohort:1109672319:karizma-xmr:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:1109672319:xpulse-200-4v:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1109672319,
+      "vehicleTypeId": 1,
+      "name": "Xpulse 200 4V",
+      "names": [
+        "Xpulse 200 4V"
+      ],
+      "evidenceIds": [
+        "cohort:1109672319:xpulse-200-4v:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:1109672319:glamour-xtec:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1109672319,
+      "vehicleTypeId": 1,
+      "name": "Glamour XTEC",
+      "names": [
+        "Glamour XTEC"
+      ],
+      "evidenceIds": [
+        "cohort:1109672319:glamour-xtec:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:1109672319:glamour-canvas:catalog-year:IN",
+      "kind": "line",
+      "makeId": 1109672319,
+      "vehicleTypeId": 1,
+      "name": "Glamour Canvas",
+      "names": [
+        "Glamour Canvas"
+      ],
+      "evidenceIds": [
+        "cohort:1109672319:glamour-canvas:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    }
+  ],
+  "aliases": [],
+  "makeAliases": [
+    {
+      "text": "Hero MotoCorp",
+      "makeId": 1109672319,
+      "markets": [
+        "IN"
+      ],
+      "evidenceIds": [
+        "cohort:1109672319:splendor:2025:IN"
+      ]
+    }
+  ],
+  "catalogLinks": [
+    {
+      "identityId": "cohort:1109672319:splendor:catalog-year:IN",
+      "year": 2025,
+      "makeId": 1109672319,
+      "modelId": 4668658217,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:1109672319:splendor:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:1109672319:hf-deluxe:catalog-year:IN",
+      "year": 2025,
+      "makeId": 1109672319,
+      "modelId": 3191203672,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:1109672319:hf-deluxe:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:1109672319:xtreme-125r:catalog-year:IN",
+      "year": 2025,
+      "makeId": 1109672319,
+      "modelId": 5047691428,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:1109672319:xtreme-125r:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:1109672319:xtreme-160r:catalog-year:IN",
+      "year": 2025,
+      "makeId": 1109672319,
+      "modelId": 1934523473,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:1109672319:xtreme-160r:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:1109672319:karizma-xmr:catalog-year:IN",
+      "year": 2025,
+      "makeId": 1109672319,
+      "modelId": 5219214929,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:1109672319:karizma-xmr:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:1109672319:xpulse-200-4v:catalog-year:IN",
+      "year": 2025,
+      "makeId": 1109672319,
+      "modelId": 4122519410,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:1109672319:xpulse-200-4v:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:1109672319:glamour-xtec:catalog-year:IN",
+      "year": 2025,
+      "makeId": 1109672319,
+      "modelId": 2031832756,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:1109672319:glamour-xtec:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:1109672319:glamour-canvas:catalog-year:IN",
+      "year": 2025,
+      "makeId": 1109672319,
+      "modelId": 4842073072,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:1109672319:glamour-canvas:2025:IN"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cohort:1109672319:splendor:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.heromotocorp.com/content/dam/hero-aem-website/in/en-in/company-section/investors/annual-report/annual-reports/2024-2025/hero_motocorp_ir_2024_25_c2c_v3.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Hero FY2024-25 annual report printed pp18-21 (PDF pp11-12) visually labels India product portfolio. Catalog reporting observation at fiscal year end 2025 only; not factory MY or proof of full 2024-25 availability. Xtreme 160R and 4V, Xpulse 200 4V and 210, and Glamour variants are not collapsed."
+    },
+    {
+      "id": "cohort:1109672319:hf-deluxe:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.heromotocorp.com/content/dam/hero-aem-website/in/en-in/company-section/investors/annual-report/annual-reports/2024-2025/hero_motocorp_ir_2024_25_c2c_v3.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Hero FY2024-25 annual report printed pp18-21 (PDF pp11-12) visually labels India product portfolio. Catalog reporting observation at fiscal year end 2025 only; not factory MY or proof of full 2024-25 availability. Xtreme 160R and 4V, Xpulse 200 4V and 210, and Glamour variants are not collapsed."
+    },
+    {
+      "id": "cohort:1109672319:xtreme-125r:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.heromotocorp.com/content/dam/hero-aem-website/in/en-in/company-section/investors/annual-report/annual-reports/2024-2025/hero_motocorp_ir_2024_25_c2c_v3.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Hero FY2024-25 annual report printed pp18-21 (PDF pp11-12) visually labels India product portfolio. Catalog reporting observation at fiscal year end 2025 only; not factory MY or proof of full 2024-25 availability. Xtreme 160R and 4V, Xpulse 200 4V and 210, and Glamour variants are not collapsed."
+    },
+    {
+      "id": "cohort:1109672319:xtreme-160r:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.heromotocorp.com/content/dam/hero-aem-website/in/en-in/company-section/investors/annual-report/annual-reports/2024-2025/hero_motocorp_ir_2024_25_c2c_v3.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Hero FY2024-25 annual report printed pp18-21 (PDF pp11-12) visually labels India product portfolio. Catalog reporting observation at fiscal year end 2025 only; not factory MY or proof of full 2024-25 availability. Xtreme 160R and 4V, Xpulse 200 4V and 210, and Glamour variants are not collapsed."
+    },
+    {
+      "id": "cohort:1109672319:karizma-xmr:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.heromotocorp.com/content/dam/hero-aem-website/in/en-in/company-section/investors/annual-report/annual-reports/2024-2025/hero_motocorp_ir_2024_25_c2c_v3.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Hero FY2024-25 annual report printed pp18-21 (PDF pp11-12) visually labels India product portfolio. Catalog reporting observation at fiscal year end 2025 only; not factory MY or proof of full 2024-25 availability. Xtreme 160R and 4V, Xpulse 200 4V and 210, and Glamour variants are not collapsed."
+    },
+    {
+      "id": "cohort:1109672319:xpulse-200-4v:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.heromotocorp.com/content/dam/hero-aem-website/in/en-in/company-section/investors/annual-report/annual-reports/2024-2025/hero_motocorp_ir_2024_25_c2c_v3.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Hero FY2024-25 annual report printed pp18-21 (PDF pp11-12) visually labels India product portfolio. Catalog reporting observation at fiscal year end 2025 only; not factory MY or proof of full 2024-25 availability. Xtreme 160R and 4V, Xpulse 200 4V and 210, and Glamour variants are not collapsed."
+    },
+    {
+      "id": "cohort:1109672319:glamour-xtec:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.heromotocorp.com/content/dam/hero-aem-website/in/en-in/company-section/investors/annual-report/annual-reports/2024-2025/hero_motocorp_ir_2024_25_c2c_v3.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Hero FY2024-25 annual report printed pp18-21 (PDF pp11-12) visually labels India product portfolio. Catalog reporting observation at fiscal year end 2025 only; not factory MY or proof of full 2024-25 availability. Xtreme 160R and 4V, Xpulse 200 4V and 210, and Glamour variants are not collapsed."
+    },
+    {
+      "id": "cohort:1109672319:glamour-canvas:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.heromotocorp.com/content/dam/hero-aem-website/in/en-in/company-section/investors/annual-report/annual-reports/2024-2025/hero_motocorp_ir_2024_25_c2c_v3.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Hero FY2024-25 annual report printed pp18-21 (PDF pp11-12) visually labels India product portfolio. Catalog reporting observation at fiscal year end 2025 only; not factory MY or proof of full 2024-25 availability. Xtreme 160R and 4V, Xpulse 200 4V and 210, and Glamour variants are not collapsed."
+    }
+  ]
+}

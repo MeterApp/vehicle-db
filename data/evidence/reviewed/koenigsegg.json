@@ -1,0 +1,16 @@
+{
+  "make": "KOENIGSEGG",
+  "makeId": 1896,
+  "evidence": [
+    {"url":"https://www.drivesweden.net/sites/default/files/2022-09/koenigsegg.pdf#page=3","note":"Koenigsegg's company presentation published by Drive Sweden lists the CC8S for 2002-04; Koenigsegg's history page (https://www.koenigsegg.com/history) states the first was built in 2002. Not the CCR or CCX. Calendar year, Sweden, not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://www.drivesweden.net/sites/default/files/2022-09/koenigsegg.pdf#page=3","note":"Koenigsegg's company presentation published by Drive Sweden lists the CCR for 2004-06; Koenigsegg's history page (https://www.koenigsegg.com/history) states it was produced between 2004 and 2006. Not the CC8S before it or the CCX after it. Calendar year, Sweden, not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://www.drivesweden.net/sites/default/files/2022-09/koenigsegg.pdf#page=3","note":"Koenigsegg's company presentation published by Drive Sweden lists the CCX, CCXR and editions for 2006-10; Koenigsegg's history page (https://www.koenigsegg.com/history) states the CCX was its first car sold in the United States. Not the CCR before it, the CCXR or the Agera after it. Calendar year, United States, not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://www.drivesweden.net/sites/default/files/2022-09/koenigsegg.pdf#page=3","note":"Koenigsegg's company presentation published by Drive Sweden lists the CCX, CCXR and editions for 2006-10; Koenigsegg's history page (https://www.koenigsegg.com/history) states the CCXR was launched in 2007, and its archived model page (https://web.archive.org/web/20150315003117/http://koenigsegg.com/ccxr/) gives US emission approval. Not the CCX or the Agera. Calendar year, United States, not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."}
+  ],
+  "entries": [
+    {"model":"CC8S","vehicleTypeId":2,"market":"SE","yearBasis":"catalog-year","years":[[2002,2004]],"evidence":0},
+    {"model":"CCR","vehicleTypeId":2,"market":"SE","yearBasis":"catalog-year","years":[[2004,2006]],"evidence":1},
+    {"model":"CCX","vehicleTypeId":2,"market":"US","yearBasis":"catalog-year","years":[[2006,2010]],"evidence":2},
+    {"model":"CCXR","vehicleTypeId":2,"market":"US","yearBasis":"catalog-year","years":[[2007,2010]],"evidence":3}
+  ]
+}

@@ -1,0 +1,468 @@
+{
+  "make": "POLESTAR",
+  "makeId": 10224,
+  "identities": [
+    {
+      "id": "polestar:polestar-2",
+      "kind": "line",
+      "makeId": 10224,
+      "vehicleTypeId": 2,
+      "name": "2",
+      "names": [
+        "Polestar 2"
+      ],
+      "evidenceIds": [
+        "oem:polestar-polestar-2-first"
+      ]
+    },
+    {
+      "id": "polestar:polestar-2:first",
+      "kind": "generation",
+      "makeId": 10224,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "polestar:polestar-2",
+      "evidenceIds": [
+        "oem:polestar-polestar-2-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "polestar:polestar-2:first:original",
+      "kind": "visual",
+      "makeId": 10224,
+      "vehicleTypeId": 2,
+      "name": "Polestar 2 first generation original",
+      "names": [],
+      "parentId": "polestar:polestar-2:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:polestar-polestar-2-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "polestar:polestar-2:first:facelift-2024",
+      "kind": "visual",
+      "makeId": 10224,
+      "vehicleTypeId": 2,
+      "name": "Polestar 2 first generation 2024 facelift",
+      "names": [],
+      "parentId": "polestar:polestar-2:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:polestar-polestar-2-first",
+        "oem:polestar-polestar-2-first-facelift-2024"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "polestar:polestar-3",
+      "kind": "line",
+      "makeId": 10224,
+      "vehicleTypeId": 7,
+      "name": "3",
+      "names": [
+        "Polestar 3"
+      ],
+      "evidenceIds": [
+        "oem:polestar-polestar-3-first"
+      ]
+    },
+    {
+      "id": "polestar:polestar-3:first",
+      "kind": "generation",
+      "makeId": 10224,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "polestar:polestar-3",
+      "evidenceIds": [
+        "oem:polestar-polestar-3-first"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "polestar:polestar-4",
+      "kind": "line",
+      "makeId": 10224,
+      "vehicleTypeId": 7,
+      "name": "4",
+      "names": [
+        "Polestar 4"
+      ],
+      "evidenceIds": [
+        "oem:polestar-polestar-4-first"
+      ]
+    },
+    {
+      "id": "polestar:polestar-4:first",
+      "kind": "generation",
+      "makeId": 10224,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "polestar:polestar-4",
+      "evidenceIds": [
+        "oem:polestar-polestar-4-first"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "polestar:polestar-2",
+      "year": 2021,
+      "makeId": 10224,
+      "modelId": 27554,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:polestar-polestar-2-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-2:first",
+      "year": 2021,
+      "makeId": 10224,
+      "modelId": 27554,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:polestar-polestar-2-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-2",
+      "year": 2022,
+      "makeId": 10224,
+      "modelId": 27554,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:polestar-polestar-2-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-2:first",
+      "year": 2022,
+      "makeId": 10224,
+      "modelId": 27554,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:polestar-polestar-2-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-2",
+      "year": 2023,
+      "makeId": 10224,
+      "modelId": 27554,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:polestar-polestar-2-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-2:first",
+      "year": 2023,
+      "makeId": 10224,
+      "modelId": 27554,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:polestar-polestar-2-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-2",
+      "year": 2024,
+      "makeId": 10224,
+      "modelId": 27554,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:polestar-polestar-2-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-2:first",
+      "year": 2024,
+      "makeId": 10224,
+      "modelId": 27554,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:polestar-polestar-2-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-2",
+      "year": 2025,
+      "makeId": 10224,
+      "modelId": 27554,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:polestar-polestar-2-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-2:first",
+      "year": 2025,
+      "makeId": 10224,
+      "modelId": 27554,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:polestar-polestar-2-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-2",
+      "year": 2026,
+      "makeId": 10224,
+      "modelId": 27554,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:polestar-polestar-2-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-2:first",
+      "year": 2026,
+      "makeId": 10224,
+      "modelId": 27554,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:polestar-polestar-2-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-2",
+      "year": 2027,
+      "makeId": 10224,
+      "modelId": 27554,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:polestar-polestar-2-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-2:first",
+      "year": 2027,
+      "makeId": 10224,
+      "modelId": 27554,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:polestar-polestar-2-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-3",
+      "year": 2025,
+      "makeId": 10224,
+      "modelId": 32388,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:polestar-polestar-3-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-3:first",
+      "year": 2025,
+      "makeId": 10224,
+      "modelId": 32388,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:polestar-polestar-3-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-3",
+      "year": 2026,
+      "makeId": 10224,
+      "modelId": 32388,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:polestar-polestar-3-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-3:first",
+      "year": 2026,
+      "makeId": 10224,
+      "modelId": 32388,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:polestar-polestar-3-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-3",
+      "year": 2027,
+      "makeId": 10224,
+      "modelId": 32388,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:polestar-polestar-3-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-3:first",
+      "year": 2027,
+      "makeId": 10224,
+      "modelId": 32388,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:polestar-polestar-3-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-4",
+      "year": 2025,
+      "makeId": 10224,
+      "modelId": 34853,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:polestar-polestar-4-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-4:first",
+      "year": 2025,
+      "makeId": 10224,
+      "modelId": 34853,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:polestar-polestar-4-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-4",
+      "year": 2026,
+      "makeId": 10224,
+      "modelId": 34853,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:polestar-polestar-4-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-4:first",
+      "year": 2026,
+      "makeId": 10224,
+      "modelId": 34853,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:polestar-polestar-4-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-4",
+      "year": 2027,
+      "makeId": 10224,
+      "modelId": 34853,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:polestar-polestar-4-first"
+      ]
+    },
+    {
+      "identityId": "polestar:polestar-4:first",
+      "year": 2027,
+      "makeId": 10224,
+      "modelId": 34853,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:polestar-polestar-4-first"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:polestar-polestar-2-first",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://insideevs.com/news/632828/2024-polestar-gains-rwd-variant-more-power-range/",
+      "retrievedAt": "2026-11-05",
+      "note": "European deliveries from summer 2020, US 2021 model year. The update was announced in January 2023 for the 2024 model year, with US deliveries later in 2023, so 2023 is still the original front. Polestar's own press pages could not be fetched; dated by InsideEVs, 24 January 2023 (citing Polestar). Bodies: five-door electric fastback sedan. Launched 2020-07."
+    },
+    {
+      "id": "oem:polestar-polestar-2-first-facelift-2024",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://insideevs.com/news/632828/2024-polestar-gains-rwd-variant-more-power-range/",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2024 update: the grille-shaped front panel is replaced by a smooth closed SmartZone panel, inspired by the Polestar 3, that houses the front camera and mid-range radar."
+    },
+    {
+      "id": "oem:polestar-polestar-3-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.businesswire.com/news/home/20240627118201/en/Polestar-Delivers-First-Customer-Polestar-3-Electric-SUVs",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed in October 2022; first customer deliveries in Europe on 27 June 2024 (Polestar release via Business Wire, which blocked fetching; date from the release listing), US 2025 model year. Bodies: five-door electric SUV. Launched 2024-06."
+    },
+    {
+      "id": "oem:polestar-polestar-4-first",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://www.electrive.com/2024/08/21/first-polestar-4-units-delivered-to-european-customers/",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed at Auto Shanghai in April 2023; Chinese deliveries from the end of 2023 and European deliveries from August 2024, US 2025 model year. Polestar's own press pages could not be fetched; dated by electrive, 21 August 2024. Bodies: five-door electric SUV coupe. Launched 2023-12."
+    }
+  ]
+}

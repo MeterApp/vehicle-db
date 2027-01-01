@@ -1,0 +1,25 @@
+{
+  "make": "TVS",
+  "makeId": 1837396753,
+  "evidence": [
+    {"url":"https://www.tvsmotor.com/-/media/04C72359318E4567A12EF684616EB12B.ashx","note":"TVS July 31, 2025 earnings-call transcript explicitly reports sales of the recently launched King EV Max electric passenger three-wheeler. Calendar catalog year only."},
+    {"url":"https://www.tvsmotor.com/api/InvestorDownloadData?ItemId=08DD6A09C74C44A9897135C52F73CBBC","note":"TVS September 11, 2025 Information Memorandum printed p57 (PDF p45) lists current key motorcycle and scooter products. Calendar catalog observation only; Jupiter 110/125 and Apache engine/valve variants remain separate. No trim or visual-generation inference."},
+    {"url":"https://web.archive.org/web/20210306051834/https://www.tvsmotor.com/tvs-apache","note":"TVS Motor's official Apache series page (tvsmotor.com/tvs-apache), Internet Archive capture 2021-03-06: its RTR Series product range lists TVS Apache RTR 200 4V, RTR 180, RTR 160 4V and RTR 160, each with an ex-showroom Delhi price, displacement and Book Online. Calendar catalog observation for India in 2021 only; not a factory model year. Engine/valve variants stay separate (RTR 160 is the 2V product). No trim or visual-generation inference. Facts only; no text or images copied. Retrieved 2026-12-14."}
+  ],
+  "entries": [
+    {"model":"Apache RR 310","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":1},
+    {"model":"Apache RTR 160","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2021],"evidence":2},
+    {"model":"Apache RTR 160","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":1},
+    {"model":"Apache RTR 160 4V","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2021],"evidence":2},
+    {"model":"Apache RTR 180","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2021],"evidence":2},
+    {"model":"Apache RTR 200 4V","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2021],"evidence":2},
+    {"model":"Apache RTR 200 4V","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":1},
+    {"model":"Jupiter 110","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":1},
+    {"model":"Jupiter 125","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":1},
+    {"model":"King EV Max","vehicleTypeId":10001,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":0},
+    {"model":"NTorq 125","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":1},
+    {"model":"Raider","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":1},
+    {"model":"Ronin","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":1},
+    {"model":"iQube","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":1}
+  ]
+}

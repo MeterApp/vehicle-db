@@ -1,0 +1,202 @@
+{
+  "make": "MAZDA",
+  "makeId": 473,
+  "identities": [
+    {
+      "id": "mazda:mx-30",
+      "kind": "line",
+      "makeId": 473,
+      "vehicleTypeId": 2,
+      "name": "MX-30",
+      "names": [
+        "MX-30"
+      ],
+      "evidenceIds": [
+        "oem:mazda-mx-30-first"
+      ]
+    },
+    {
+      "id": "mazda:mx-30:first",
+      "kind": "generation",
+      "makeId": 473,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "mazda:mx-30",
+      "evidenceIds": [
+        "oem:mazda-mx-30-first"
+      ],
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "DR"
+      ]
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "mazda:mx-30",
+      "year": 2020,
+      "makeId": 473,
+      "modelId": 3272379986,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mazda-mx-30-first"
+      ]
+    },
+    {
+      "identityId": "mazda:mx-30:first",
+      "year": 2020,
+      "makeId": 473,
+      "modelId": 3272379986,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mazda-mx-30-first"
+      ]
+    },
+    {
+      "identityId": "mazda:mx-30",
+      "year": 2021,
+      "makeId": 473,
+      "modelId": 4013146757,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mazda-mx-30-first"
+      ]
+    },
+    {
+      "identityId": "mazda:mx-30:first",
+      "year": 2021,
+      "makeId": 473,
+      "modelId": 4013146757,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mazda-mx-30-first"
+      ]
+    },
+    {
+      "identityId": "mazda:mx-30",
+      "year": 2022,
+      "makeId": 473,
+      "modelId": 29125,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mazda-mx-30-first"
+      ]
+    },
+    {
+      "identityId": "mazda:mx-30:first",
+      "year": 2022,
+      "makeId": 473,
+      "modelId": 29125,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mazda-mx-30-first"
+      ]
+    },
+    {
+      "identityId": "mazda:mx-30",
+      "year": 2023,
+      "makeId": 473,
+      "modelId": 29125,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mazda-mx-30-first"
+      ]
+    },
+    {
+      "identityId": "mazda:mx-30:first",
+      "year": 2023,
+      "makeId": 473,
+      "modelId": 29125,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mazda-mx-30-first"
+      ]
+    },
+    {
+      "identityId": "mazda:mx-30",
+      "year": 2024,
+      "makeId": 473,
+      "modelId": 29125,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mazda-mx-30-first"
+      ]
+    },
+    {
+      "identityId": "mazda:mx-30:first",
+      "year": 2024,
+      "makeId": 473,
+      "modelId": 29125,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mazda-mx-30-first"
+      ]
+    },
+    {
+      "identityId": "mazda:mx-30",
+      "year": 2025,
+      "makeId": 473,
+      "modelId": 29125,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mazda-mx-30-first"
+      ]
+    },
+    {
+      "identityId": "mazda:mx-30:first",
+      "year": 2025,
+      "makeId": 473,
+      "modelId": 29125,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mazda-mx-30-first"
+      ]
+    },
+    {
+      "identityId": "mazda:mx-30",
+      "year": 2026,
+      "makeId": 473,
+      "modelId": 29125,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mazda-mx-30-first"
+      ]
+    },
+    {
+      "identityId": "mazda:mx-30:first",
+      "year": 2026,
+      "makeId": 473,
+      "modelId": 29125,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mazda-mx-30-first"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:mazda-mx-30-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.mazda.com/en/publicity/release/2019/201910/191023a.html",
+      "retrievedAt": "2026-11-05",
+      "note": "Unveiled at the Tokyo Motor Show on 23 October 2019; European deliveries from September 2020, US sales (California) from fall 2021 as model year 2022. The 2023 e-Skyactiv R-EV range-extender version uses the same body. No exterior facelift through 2026. Bodies: five-door compact crossover with rear-hinged rear doors. Launched 2020-09."
+    }
+  ]
+}

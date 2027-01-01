@@ -1,0 +1,196 @@
+{
+  "make": "BAJAJ",
+  "makeId": 2485975730,
+  "identities": [
+    {
+      "id": "cohort:2485975730:pulsar-125:catalog-year:IN",
+      "kind": "line",
+      "makeId": 2485975730,
+      "vehicleTypeId": 1,
+      "name": "Pulsar 125",
+      "names": [
+        "Pulsar 125"
+      ],
+      "evidenceIds": [
+        "cohort:2485975730:pulsar-125:2026:IN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:2485975730:pulsar-150:catalog-year:IN",
+      "kind": "line",
+      "makeId": 2485975730,
+      "vehicleTypeId": 1,
+      "name": "Pulsar 150",
+      "names": [
+        "Pulsar 150"
+      ],
+      "evidenceIds": [
+        "cohort:2485975730:pulsar-150:2026:IN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:2485975730:pulsar-n160:catalog-year:IN",
+      "kind": "line",
+      "makeId": 2485975730,
+      "vehicleTypeId": 1,
+      "name": "Pulsar N160",
+      "names": [
+        "Pulsar N160"
+      ],
+      "evidenceIds": [
+        "cohort:2485975730:pulsar-n160:2026:IN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:2485975730:pulsar-ns200:catalog-year:IN",
+      "kind": "line",
+      "makeId": 2485975730,
+      "vehicleTypeId": 1,
+      "name": "Pulsar NS200",
+      "names": [
+        "Pulsar NS200"
+      ],
+      "evidenceIds": [
+        "cohort:2485975730:pulsar-ns200:2026:IN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:2485975730:avenger-160-street:catalog-year:IN",
+      "kind": "line",
+      "makeId": 2485975730,
+      "vehicleTypeId": 1,
+      "name": "Avenger 160 Street",
+      "names": [
+        "Avenger 160 Street"
+      ],
+      "evidenceIds": [
+        "cohort:2485975730:avenger-160-street:2021:IN"
+      ],
+      "years": [
+        2021
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "cohort:2485975730:pulsar-125:catalog-year:IN",
+      "year": 2026,
+      "makeId": 2485975730,
+      "modelId": 3839950796,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:2485975730:pulsar-125:2026:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:2485975730:pulsar-150:catalog-year:IN",
+      "year": 2026,
+      "makeId": 2485975730,
+      "modelId": 1742998684,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:2485975730:pulsar-150:2026:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:2485975730:pulsar-n160:catalog-year:IN",
+      "year": 2026,
+      "makeId": 2485975730,
+      "modelId": 3053349569,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:2485975730:pulsar-n160:2026:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:2485975730:pulsar-ns200:catalog-year:IN",
+      "year": 2026,
+      "makeId": 2485975730,
+      "modelId": 1429834141,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:2485975730:pulsar-ns200:2026:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:2485975730:avenger-160-street:catalog-year:IN",
+      "year": 2021,
+      "makeId": 2485975730,
+      "modelId": 1612878849,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:2485975730:avenger-160-street:2021:IN"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cohort:2485975730:pulsar-125:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.bajajauto.com/",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India priced model range observed 2026-10-13 lists these exact engine/series names. Calendar catalog observation only; no 2025 lighting revision or previous generation equivalence inferred."
+    },
+    {
+      "id": "cohort:2485975730:pulsar-150:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.bajajauto.com/",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India priced model range observed 2026-10-13 lists these exact engine/series names. Calendar catalog observation only; no 2025 lighting revision or previous generation equivalence inferred."
+    },
+    {
+      "id": "cohort:2485975730:pulsar-n160:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.bajajauto.com/",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India priced model range observed 2026-10-13 lists these exact engine/series names. Calendar catalog observation only; no 2025 lighting revision or previous generation equivalence inferred."
+    },
+    {
+      "id": "cohort:2485975730:pulsar-ns200:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.bajajauto.com/",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India priced model range observed 2026-10-13 lists these exact engine/series names. Calendar catalog observation only; no 2025 lighting revision or previous generation equivalence inferred."
+    },
+    {
+      "id": "cohort:2485975730:avenger-160-street:2021:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://cdn.bajajauto.com/pdf/Owner%27s-Manual-Avenger-160-BSVI.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Official Avenger160 Street BS-VI owner manual cover revision03 March2021. Calendar manual/catalog edition only; Avenger160 request needs BSIV/BSVI and exact year before visual selection."
+    }
+  ]
+}

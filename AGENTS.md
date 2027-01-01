@@ -7,10 +7,10 @@ For agents and people who add data to `@meterapp/vehicle-db`. The full rules are
 
 This package holds **public facts with public evidence**:
 
-- what vehicles exist (year, make, model, vehicle type: `data/sources/*.json` → `data/compact.json`);
+- what vehicles exist (year, make, model, vehicle type: `data/sources/*.json` + `data/evidence/reviewed/*.json` → compiled `data/runtime/catalog.bin` and `data/compact.json`);
 - what they are called in which market (aliases and make aliases, with market and year scope);
 - which catalog rows are the same shape: generations, facelifts, bodies, market scopes and twins
-  (the identity graph in `data/identity/catalog.json`);
+  (the identity graph in `data/identity/_meta.json` + `data/identity/makes/*.json`);
 - which factory wheels, brake calipers and wheel fitment a maker offers on those rows, in a package of its own:
   `@meterapp/vehicle-options` in `packages/options` ([docs/vehicle-options.md](docs/vehicle-options.md)). It never enters
   the core package.
@@ -51,10 +51,12 @@ Every record must be traceable to a public dataset or a manufacturer source; see
 - Source snapshots live in `data/sources/` and carry `sourceId`, `sourceUrl`, `license`, `region`
   and `retrievedAt`.
 - Per-record and raw evidence (URLs, notes, market and year basis, reviewed mappings) lives in
-  `data/evidence/`, outside the npm bundle. Reviewed manufacturer records go in
-  `data/evidence/manufacturer-reviewed.json` and are imported with `pnpm run refresh:reviewed`.
-- Every identity, alias and catalog link in `data/identity/catalog.json` names `evidenceIds`; each
-  evidence record has an `https` URL, a `sourceId`, a `retrievedAt` date and a note.
+  `data/evidence/`, outside the npm bundle. Reviewed manufacturer records live per make in
+  `data/evidence/reviewed/<make-slug>.json` (validated with `pnpm run refresh:reviewed` and compiled
+  directly by `pnpm run build:data`).
+- Every identity, alias and catalog link in `data/identity/makes/<make-slug>.json` (and `_meta.json`
+  for cross-make rules) names `evidenceIds`; each evidence record has an `https` URL, a `sourceId`,
+  a `retrievedAt` date and a note.
 - A market-specific shape under a name other markets share is a `generation`/`visual` identity scoped by
   `markets`, `years` and `yearBasis` and linked to the rows it describes. Leave `names` empty on it and on
   its line: a name on an identity captures that name for every market.
@@ -92,8 +94,10 @@ register's misspelling goes into `data/evidence/register-name-exclusions.json` b
 
 ## Shipping a batch
 
-1. Add the data with its evidence, then rebuild: `pnpm run build:data`.
-2. Add replay cases to `scripts/fixtures/resolution-replay.json`: the query that must now resolve
+1. Add the data with its evidence (per-make files under `data/evidence/reviewed/` and
+   `data/identity/makes/`), then rebuild: `pnpm run build:data`.
+2. Add replay cases to `scripts/fixtures/replay/<make-slug>.json` (or `forbidSubstitutions` directly
+   on the entry in `data/evidence/reviewed/<make-slug>.json`): the query that must now resolve
    (`expectedStatus`) and the substitution that must not happen (`forbiddenModelNames`, for example
    the parent model, another body or another generation). Customer replay files stay private.
    An allow or deny rule gets a case in `scripts/fixtures/visual-compatibility-replay.json` (the pair, a
@@ -103,8 +107,8 @@ register's misspelling goes into `data/evidence/register-name-exclusions.json` b
 
    ```bash
    pnpm install --frozen-lockfile --prefer-offline
-   pnpm run build:data && git diff --exit-code -- data/compact.json src/data.ts src/identity-data.ts src/market-data.ts src/label-data.ts
-   pnpm run check:compatibility <prior-release-ref>   # for example v2.51.0
+   pnpm run build:data
+   pnpm run check:compatibility <prior-release-ref>   # for example v2.300.0
    pnpm run years check <prior-release-ref>
    pnpm run replay
    pnpm test

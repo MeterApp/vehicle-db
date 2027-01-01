@@ -1,0 +1,714 @@
+{
+  "make": "VOLKSWAGEN",
+  "makeId": 482,
+  "identities": [
+    {
+      "id": "catalog:482:viloran",
+      "kind": "line",
+      "makeId": 482,
+      "vehicleTypeId": 7,
+      "name": "Viloran",
+      "names": [
+        "Viloran"
+      ],
+      "evidenceIds": [
+        "coverage:9"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "VN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "catalog:482:teramont-x",
+      "kind": "line",
+      "makeId": 482,
+      "vehicleTypeId": 7,
+      "name": "Teramont X",
+      "names": [
+        "Teramont X"
+      ],
+      "evidenceIds": [
+        "coverage:10"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "VN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:482:taigun:catalog-year:IN",
+      "kind": "line",
+      "makeId": 482,
+      "vehicleTypeId": 7,
+      "name": "Taigun",
+      "names": [
+        "Taigun"
+      ],
+      "evidenceIds": [
+        "cohort:482:taigun:2021:IN"
+      ],
+      "years": [
+        2021
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "volkswagen:e-golf",
+      "kind": "line",
+      "makeId": 482,
+      "vehicleTypeId": 2,
+      "name": "e-Golf",
+      "names": [
+        "E-GOLF",
+        "e-Golf"
+      ],
+      "evidenceIds": [
+        "oem:volkswagen-e-golf-first"
+      ]
+    },
+    {
+      "id": "volkswagen:e-golf:first",
+      "kind": "generation",
+      "makeId": 482,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "volkswagen:e-golf",
+      "evidenceIds": [
+        "oem:volkswagen-e-golf-first"
+      ],
+      "years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "Mk7"
+      ]
+    },
+    {
+      "id": "volkswagen:e-golf:first:original",
+      "kind": "visual",
+      "makeId": 482,
+      "vehicleTypeId": 2,
+      "name": "Volkswagen e-Golf first generation original",
+      "names": [],
+      "parentId": "volkswagen:e-golf:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:volkswagen-e-golf-first"
+      ],
+      "years": [
+        2014,
+        2015,
+        2016
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "volkswagen:e-golf:first:facelift-2017",
+      "kind": "visual",
+      "makeId": 482,
+      "vehicleTypeId": 2,
+      "name": "Volkswagen e-Golf first generation 2017 facelift",
+      "names": [],
+      "parentId": "volkswagen:e-golf:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:volkswagen-e-golf-first",
+        "oem:volkswagen-e-golf-first-facelift-2017"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "volkswagen:id-4",
+      "kind": "line",
+      "makeId": 482,
+      "vehicleTypeId": 7,
+      "name": "ID.4",
+      "names": [
+        "ID.4"
+      ],
+      "evidenceIds": [
+        "oem:volkswagen-id-4-first"
+      ]
+    },
+    {
+      "id": "volkswagen:id-4:first",
+      "kind": "generation",
+      "makeId": 482,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "volkswagen:id-4",
+      "evidenceIds": [
+        "oem:volkswagen-id-4-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "volkswagen:id-buzz",
+      "kind": "line",
+      "makeId": 482,
+      "vehicleTypeId": 2,
+      "name": "ID. Buzz",
+      "names": [
+        "ID BUZZ",
+        "ID. BUZZ"
+      ],
+      "evidenceIds": [
+        "oem:volkswagen-id-buzz-first"
+      ]
+    },
+    {
+      "id": "volkswagen:id-buzz:first",
+      "kind": "generation",
+      "makeId": 482,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "volkswagen:id-buzz",
+      "evidenceIds": [
+        "oem:volkswagen-id-buzz-first"
+      ],
+      "years": [
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "catalog:482:viloran",
+      "year": 2025,
+      "makeId": 482,
+      "modelId": 3792077351,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:9"
+      ]
+    },
+    {
+      "identityId": "catalog:482:teramont-x",
+      "year": 2025,
+      "makeId": 482,
+      "modelId": 4189100758,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:10"
+      ]
+    },
+    {
+      "identityId": "cohort:482:taigun:catalog-year:IN",
+      "year": 2021,
+      "makeId": 482,
+      "modelId": 2398255418,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:482:taigun:2021:IN"
+      ]
+    },
+    {
+      "identityId": "volkswagen:e-golf",
+      "year": 2014,
+      "makeId": 482,
+      "modelId": 1163155935,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-e-golf-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:e-golf:first",
+      "year": 2014,
+      "makeId": 482,
+      "modelId": 1163155935,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-e-golf-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:e-golf",
+      "year": 2015,
+      "makeId": 482,
+      "modelId": 8118,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-e-golf-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:e-golf:first",
+      "year": 2015,
+      "makeId": 482,
+      "modelId": 8118,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-e-golf-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:e-golf",
+      "year": 2016,
+      "makeId": 482,
+      "modelId": 8118,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-e-golf-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:e-golf:first",
+      "year": 2016,
+      "makeId": 482,
+      "modelId": 8118,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-e-golf-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:e-golf",
+      "year": 2017,
+      "makeId": 482,
+      "modelId": 8118,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-e-golf-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:e-golf:first",
+      "year": 2017,
+      "makeId": 482,
+      "modelId": 8118,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-e-golf-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:e-golf",
+      "year": 2018,
+      "makeId": 482,
+      "modelId": 8118,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-e-golf-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:e-golf:first",
+      "year": 2018,
+      "makeId": 482,
+      "modelId": 8118,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-e-golf-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:e-golf",
+      "year": 2019,
+      "makeId": 482,
+      "modelId": 8118,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-e-golf-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:e-golf:first",
+      "year": 2019,
+      "makeId": 482,
+      "modelId": 8118,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-e-golf-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:e-golf",
+      "year": 2020,
+      "makeId": 482,
+      "modelId": 8118,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-e-golf-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:e-golf:first",
+      "year": 2020,
+      "makeId": 482,
+      "modelId": 8118,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-e-golf-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-4",
+      "year": 2021,
+      "makeId": 482,
+      "modelId": 28219,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:volkswagen-id-4-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-4:first",
+      "year": 2021,
+      "makeId": 482,
+      "modelId": 28219,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:volkswagen-id-4-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-4",
+      "year": 2022,
+      "makeId": 482,
+      "modelId": 28219,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:volkswagen-id-4-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-4:first",
+      "year": 2022,
+      "makeId": 482,
+      "modelId": 28219,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:volkswagen-id-4-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-4",
+      "year": 2023,
+      "makeId": 482,
+      "modelId": 28219,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:volkswagen-id-4-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-4:first",
+      "year": 2023,
+      "makeId": 482,
+      "modelId": 28219,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:volkswagen-id-4-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-4",
+      "year": 2024,
+      "makeId": 482,
+      "modelId": 28219,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:volkswagen-id-4-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-4:first",
+      "year": 2024,
+      "makeId": 482,
+      "modelId": 28219,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:volkswagen-id-4-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-4",
+      "year": 2025,
+      "makeId": 482,
+      "modelId": 28219,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:volkswagen-id-4-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-4:first",
+      "year": 2025,
+      "makeId": 482,
+      "modelId": 28219,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:volkswagen-id-4-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-4",
+      "year": 2026,
+      "makeId": 482,
+      "modelId": 28219,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:volkswagen-id-4-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-4:first",
+      "year": 2026,
+      "makeId": 482,
+      "modelId": 28219,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:volkswagen-id-4-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-4",
+      "year": 2027,
+      "makeId": 482,
+      "modelId": 28219,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:volkswagen-id-4-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-buzz",
+      "year": 2022,
+      "makeId": 482,
+      "modelId": 1575909174,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-id-buzz-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-buzz",
+      "year": 2022,
+      "makeId": 482,
+      "modelId": 4591696041,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-id-buzz-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-buzz",
+      "year": 2023,
+      "makeId": 482,
+      "modelId": 1575909174,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-id-buzz-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-buzz",
+      "year": 2023,
+      "makeId": 482,
+      "modelId": 4591696041,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-id-buzz-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-buzz",
+      "year": 2024,
+      "makeId": 482,
+      "modelId": 1575909174,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-id-buzz-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-buzz",
+      "year": 2024,
+      "makeId": 482,
+      "modelId": 4591696041,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-id-buzz-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-buzz",
+      "year": 2025,
+      "makeId": 482,
+      "modelId": 1575909174,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-id-buzz-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-buzz:first",
+      "year": 2025,
+      "makeId": 482,
+      "modelId": 1575909174,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-id-buzz-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-buzz",
+      "year": 2025,
+      "makeId": 482,
+      "modelId": 4591696041,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-id-buzz-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-buzz:first",
+      "year": 2025,
+      "makeId": 482,
+      "modelId": 4591696041,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-id-buzz-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-buzz",
+      "year": 2026,
+      "makeId": 482,
+      "modelId": 4591696041,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-id-buzz-first"
+      ]
+    },
+    {
+      "identityId": "volkswagen:id-buzz:first",
+      "year": 2026,
+      "makeId": 482,
+      "modelId": 4591696041,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:volkswagen-id-buzz-first"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "coverage:9",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://newsletter.vw.com.vn/wp-content/uploads/2025/06/NEWSLETTER-T6_1080x1920-1.pdf",
+      "retrievedAt": "2026-10-12",
+      "note": "Volkswagen Vietnam June 2025 newsletter includes this marketed model; calendar catalog year, not MY. Viloran MPV and Teramont X SUV body identities stay separate from Teramont."
+    },
+    {
+      "id": "coverage:10",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://newsletter.vw.com.vn/wp-content/uploads/2025/06/NEWSLETTER-T6_1080x1920-1.pdf",
+      "retrievedAt": "2026-10-12",
+      "note": "Volkswagen Vietnam June 2025 newsletter includes this marketed model; calendar catalog year, not MY. Viloran MPV and Teramont X SUV body identities stay separate from Teramont."
+    },
+    {
+      "id": "cohort:482:taigun:2021:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.volkswagen.co.in/en/discover-volkswagen/news/archives/volkswagen-india-launches-suvw-taigun-price.html",
+      "retrievedAt": "2026-10-13",
+      "note": "September 2021 India market introduction begins deliveries of Taigun SUV. Catalog delivery year only; not Tiguan and not a blanket later-year/facelift assertion."
+    },
+    {
+      "id": "oem:volkswagen-e-golf-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.vw.com/releases/15",
+      "retrievedAt": "2026-11-05",
+      "note": "Shown in North America at the Los Angeles show; European sales from spring 2014 (European 2014 is this car), US model year 2015. The Golf 7 facelift was presented in November 2016 and the updated e-Golf is the US 2017 model year (Volkswagen of America 2017 e-Golf press kit: restyled bumpers, fenders, headlights and grille); production ended in 2020. VW US media pages render by script, so the cited pages were confirmed by search excerpt, not full text. Bodies: five-door hatchback. Launched 2014-03."
+    },
+    {
+      "id": "oem:volkswagen-e-golf-first-facelift-2017",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.vw.com/press-kits/2017-e-golf-press-kit",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2017 facelift (Golf 7.5): restyled bumpers, front fenders, headlights and grille, full-LED headlights with a new daytime-running-light graphic, and LED taillights with a new graphic; the C-shaped LED daytime running lights stay in the front bumper."
+    },
+    {
+      "id": "oem:volkswagen-id-4-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.volkswagen-newsroom.com/en/press-releases/the-new-volkswagen-id4-world-premiere-of-the-fully-electrically-driven-suv-6446",
+      "retrievedAt": "2026-11-05",
+      "note": "Digital world premiere 23 September 2020; production and sales first in Europe (deliveries from late 2020), then the US (model year 2021). The 2024 update was interior and powertrain only. Volkswagen replaces it with the ID. Tiguan, premiered 9 October 2026 with deliveries from early 2027, and US reports say there is no 2027 US-model-year ID.4, so the generation ends at 2026 and 2027 stays exact. Bodies: five-door compact electric SUV. Launched 2020-12."
+    },
+    {
+      "id": "oem:volkswagen-id-buzz-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.volkswagen-newsroom.com/en/id-buzz-7743",
+      "retrievedAt": "2026-11-05",
+      "note": "European deliveries of the two-row van from autumn 2022; the long-wheelbase three-row version premiered at Huntington Beach on 2 June 2023 (https://media.vw.com/releases/1743) and is the US 2025 model year. The US skipped model year 2026; Volkswagen of America announced a 2027 ID. Buzz in May 2026, which later reports say moves to model year 2028. The generation ends at 2026 so 2027 stays exact until it ships and is reviewed, as in the render-group override. The family starts at 2025, the first US model year (the long-wheelbase three-row van), so the US render keeps serving 2025-2026; the European 2022-2024 catalog years stay exact as before. Bodies: electric MPV van: two-row short wheelbase, three-row long wheelbase (the only version sold in North America). Launched 2022-10."
+    }
+  ]
+}

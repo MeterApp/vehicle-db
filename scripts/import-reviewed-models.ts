@@ -28,7 +28,7 @@ export function buildReviewedCatalog(records: ReviewedModel[], metadata: SourceC
     assertNoIdCollision(used, id, key, "reviewed model");
     return [r.year,r.makeId,id,modelNames.indexOf(r.model),r.vehicleTypeId];
   });
-  return { metadata, makes: [...makeMap].map(([make_id,make_name]) => ({make_id,make_name})), modelNames,
+  return { metadata, makes: [...makeMap].map(([make_id,make_name]) => ({make_id,make_name})).sort((a,b) => (a.make_name < b.make_name ? -1 : a.make_name > b.make_name ? 1 : a.make_id - b.make_id)), modelNames,
     models: models.sort((a,b) => a[0]-b[0] || a[1]-b[1] || a[3]-b[3]),
     vehicleTypes: VEHICLE_TYPES.filter(t=>models.some(r=>r[4]===t.vehicle_type_id)) };
 }
@@ -52,10 +52,18 @@ export function buildReviewedCatalogs(input: {
   return result;
 }
 if (require.main === module) {
-  const file = process.argv[2]; if (!file) throw new Error("Usage: import-reviewed-models.ts <evidence.json>");
-  const input = JSON.parse(fs.readFileSync(file,"utf8"));
-  for (const catalog of buildReviewedCatalogs(input)) {
-    writeSnapshot(`data/sources/${catalog.metadata.id}.json`,catalog,false);
-    console.log(`Reviewed ${catalog.metadata.yearBasis ?? "model-year"} source: ${catalog.models.length} entries`);
+  const target = process.argv[2] ?? "data/evidence/reviewed";
+  if (fs.existsSync(target) && fs.statSync(target).isDirectory()) {
+    // Sharded mode: validate all per-make files under data/evidence/reviewed/ (build:data compiles them directly).
+    const { compileReviewedCatalogs } = require("./reviewed-store") as typeof import("./reviewed-store");
+    for (const catalog of compileReviewedCatalogs(target)) {
+      console.log(`Validated reviewed ${catalog.metadata.yearBasis ?? "model-year"} source: ${catalog.models.length} entries`);
+    }
+  } else {
+    const input = JSON.parse(fs.readFileSync(target, "utf8"));
+    for (const catalog of buildReviewedCatalogs(input)) {
+      writeSnapshot(`data/sources/${catalog.metadata.id}.json`, catalog, false);
+      console.log(`Reviewed ${catalog.metadata.yearBasis ?? "model-year"} source: ${catalog.models.length} entries`);
+    }
   }
 }

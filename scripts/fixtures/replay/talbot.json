@@ -1,0 +1,17 @@
+[
+  {"query":"1982 Talbot Samba","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Samba Cabriolet","HORIZON"]},
+  {"query":"1984 Talbot Samba","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Samba Cabriolet","HORIZON"]},
+  {"query":"1985 Talbot Samba","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Samba Cabriolet","HORIZON"]},
+  {"query":"1982 Talbot Samba Cabriolet","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Samba"]},
+  {"query":"1984 Talbot Samba Cabriolet","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Samba"]},
+  {"query":"1986 Talbot Samba Cabriolet","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Samba"]},
+  {"query":"1980 Talbot HORIZON","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["SOLARA","Samba"]},
+  {"query":"1983 Talbot HORIZON","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["SOLARA","Samba"]},
+  {"query":"1985 Talbot HORIZON","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["SOLARA","Samba"]},
+  {"query":"1980 Talbot SOLARA","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["HORIZON","Tagora"]},
+  {"query":"1983 Talbot SOLARA","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["HORIZON","Tagora"]},
+  {"query":"1985 Talbot SOLARA","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["HORIZON","Tagora"]},
+  {"query":"1981 Talbot Tagora","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["SOLARA"]},
+  {"query":"1983 Talbot Tagora","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["SOLARA"]},
+  {"query":"1984 Talbot Tagora","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["SOLARA"]}
+]

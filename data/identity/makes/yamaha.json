@@ -1,0 +1,122 @@
+{
+  "make": "YAMAHA",
+  "makeId": 2427767883,
+  "identities": [
+    {
+      "id": "cohort:2427767883:mt-15:catalog-year:IN",
+      "kind": "line",
+      "makeId": 2427767883,
+      "vehicleTypeId": 1,
+      "name": "MT-15",
+      "names": [
+        "MT-15"
+      ],
+      "evidenceIds": [
+        "cohort:2427767883:mt-15:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:2427767883:rayzr-125-fi-hybrid:catalog-year:IN",
+      "kind": "line",
+      "makeId": 2427767883,
+      "vehicleTypeId": 1,
+      "name": "RayZR 125 Fi Hybrid",
+      "names": [
+        "RayZR 125 Fi Hybrid"
+      ],
+      "evidenceIds": [
+        "cohort:2427767883:rayzr-125-fi-hybrid:2026:IN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:2427767883:fascino-125-fi-hybrid:catalog-year:IN",
+      "kind": "line",
+      "makeId": 2427767883,
+      "vehicleTypeId": 1,
+      "name": "Fascino 125 Fi Hybrid",
+      "names": [
+        "Fascino 125 Fi Hybrid"
+      ],
+      "evidenceIds": [
+        "cohort:2427767883:fascino-125-fi-hybrid:2026:IN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "cohort:2427767883:mt-15:catalog-year:IN",
+      "year": 2025,
+      "makeId": 2427767883,
+      "modelId": 4780072420,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:2427767883:mt-15:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:2427767883:rayzr-125-fi-hybrid:catalog-year:IN",
+      "year": 2026,
+      "makeId": 2427767883,
+      "modelId": 2110561121,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:2427767883:rayzr-125-fi-hybrid:2026:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:2427767883:fascino-125-fi-hybrid:catalog-year:IN",
+      "year": 2026,
+      "makeId": 2427767883,
+      "modelId": 2831106292,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:2427767883:fascino-125-fi-hybrid:2026:IN"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cohort:2427767883:mt-15:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://global.yamaha-motor.com/ir/library/report/pdf/2025/mc_qa_en_01.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Yamaha 2025 medium-term management Q&A identifies MT-15 and YZF-R15 as India marketed sports models. Calendar catalog year only; request needs version/year before visual selection."
+    },
+    {
+      "id": "cohort:2427767883:rayzr-125-fi-hybrid:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.yamaha-motor-india.com/yamaha-ray-zr125fihybrid.html",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India RayZR125Fi Hybrid product page observed2026-10-13. Calendar catalog observation only; old113cc RayZR, Street Rally and drum/disc lighting equipment are not inferred aliases."
+    },
+    {
+      "id": "cohort:2427767883:fascino-125-fi-hybrid:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.yamaha-motor-india.com/yamaha-newfascino125fi.html",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India New Fascino125Fi Hybrid product page observed2026-10-13. Calendar catalog observation only; old113cc Fascino and other variants are not inferred aliases."
+    }
+  ]
+}

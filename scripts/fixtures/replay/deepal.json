@@ -1,0 +1,3 @@
+[
+  {"query":"2024 Deepal S07","cohort":"synthetic","options":{"market":"AU","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["S05"]}
+]

@@ -1,0 +1,6 @@
+[
+  {"query":"2014 Newmar Dutch Star 4369","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Dutch Star"]},
+  {"query":"2020 Newmar Dutch Star 4369","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Dutch Star"]},
+  {"query":"2026 Newmar Dutch Star 4369","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Dutch Star"]},
+  {"query":"2022 Newmar Dutch Star","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Dutch Star 4369"]}
+]

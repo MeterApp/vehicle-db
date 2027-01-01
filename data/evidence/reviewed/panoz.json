@@ -1,0 +1,30 @@
+{
+  "make": "PANOZ",
+  "makeId": 4220,
+  "evidence": [
+    {"url":"https://www.cars.com/research/panoz-esperante/","note":"Cars.com lists the Panoz Esperante for model year 2001. The front-engined two-seater; not the Panoz Roadster. Model year 2001, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-27."},
+    {"url":"https://www.cars.com/research/panoz-esperante/","note":"Cars.com lists the Panoz Esperante for model year 2002. The front-engined two-seater; not the Panoz Roadster. Model year 2002, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-27."},
+    {"url":"https://www.cars.com/research/panoz-esperante/","note":"Cars.com lists the Panoz Esperante for model year 2003. The front-engined two-seater; not the Panoz Roadster. Model year 2003, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-27."},
+    {"url":"https://www.cars.com/research/panoz-esperante/","note":"Cars.com lists the Panoz Esperante for model year 2004. The front-engined two-seater; not the Panoz Roadster. Model year 2004, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-27."},
+    {"url":"https://www.cars.com/research/panoz-esperante/","note":"Cars.com lists the Panoz Esperante for model year 2005. The front-engined two-seater; not the Panoz Roadster. Model year 2005, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-27."},
+    {"url":"https://www.cars.com/research/panoz-esperante/","note":"Cars.com lists the Panoz Esperante for model year 2006. The front-engined two-seater; not the Panoz Roadster. Model year 2006, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-27."},
+    {"url":"https://www.cars.com/research/panoz-esperante/","note":"Cars.com lists the Panoz Esperante for model year 2007. The front-engined two-seater; not the Panoz Roadster. Model year 2007, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-27."},
+    {"url":"https://www.cars.com/articles/2008-panoz-esperante-whats-new-1420685447196","note":"Cars.com lists the Panoz Esperante for model year 2008. The front-engined two-seater; not the Panoz Roadster. Model year 2008, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-27."},
+    {"url":"https://web.archive.org/web/20141009090852/http://panoz.com:80/esperante/esperante-classic/esperante-classic-design.html","note":"Panoz's own site (Internet Archive capture 2014-10-09) offers the Esperante. The front-engined two-seater; not the Panoz Roadster or GTR-1. Calendar catalog year 2014, not a factory model year, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-27."},
+    {"url":"https://web.archive.org/web/20150118003246/http://panoz.com/esperante/esperante-spyder-gt/model.html","note":"Panoz's own site (Internet Archive capture 2015-01-18) offers the Esperante Spyder GT; its home page of 2015-01-13 announces the 2015 Esperante Spyder GT. The front-engined two-seater; not the Panoz Roadster or GTR-1. Calendar catalog year 2015, not a factory model year, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-27."},
+    {"url":"https://web.archive.org/web/20160701200702/http://panoz.com:80/esperante/esperante-classic/esperante-spyder-design.html","note":"Panoz's own site (Internet Archive capture 2016-07-01) offers the Esperante. The front-engined two-seater; not the Panoz Roadster or GTR-1. Calendar catalog year 2016, not a factory model year, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-27."}
+  ],
+  "entries": [
+    {"model":"Esperante","vehicleTypeId":2,"market":"US","yearBasis":"catalog-year","years":[2014],"evidence":8},
+    {"model":"Esperante","vehicleTypeId":2,"market":"US","yearBasis":"catalog-year","years":[2015],"evidence":9},
+    {"model":"Esperante","vehicleTypeId":2,"market":"US","yearBasis":"catalog-year","years":[2016],"evidence":10},
+    {"model":"Esperante","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[2001],"evidence":0},
+    {"model":"Esperante","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[2002],"evidence":1},
+    {"model":"Esperante","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[2003],"evidence":2},
+    {"model":"Esperante","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[2004],"evidence":3},
+    {"model":"Esperante","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[2005],"evidence":4},
+    {"model":"Esperante","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[2006],"evidence":5},
+    {"model":"Esperante","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[2007],"evidence":6},
+    {"model":"Esperante","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[2008],"evidence":7}
+  ]
+}
