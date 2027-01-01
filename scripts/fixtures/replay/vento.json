@@ -1,0 +1,4 @@
+[
+  {"query":"2019 Vento Cyclone 150","cohort":"synthetic","options":{"market":"MX","vehicleTypeId":1},"expectedStatus":"MATCHED","forbiddenModelNames":["Cyclone 200","VENTO"]},
+  {"query":"2019 Vento Cyclone 200","cohort":"synthetic","options":{"market":"MX","vehicleTypeId":1},"expectedStatus":"MATCHED","forbiddenModelNames":["Cyclone 150","VENTO"]}
+]

@@ -1,0 +1,10 @@
+{
+  "make": "ENVIRONMENTAL RSCH AND DEVP CORP",
+  "makeId": 4270124194,
+  "evidence": [
+    {"url":"https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"The EPA fuel economy file lists the ERD 1 of 'Environmental Rsch and Devp Corp' in the class 'Two Seaters' as a 1989 model (record 5255). Maker's name as the file abbreviates it. Model year 1989, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."}
+  ],
+  "entries": [
+    {"model":"ERD 1","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1989],"evidence":0}
+  ]
+}

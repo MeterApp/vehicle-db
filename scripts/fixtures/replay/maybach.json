@@ -1,0 +1,11 @@
+[
+  {"query":"2007 Maybach 57 S","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["57","62 S"]},
+  {"query":"2007 Maybach 62 S","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["62","57 S"]},
+  {"query":"2008 Maybach 57 S","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["57","62 S"]},
+  {"query":"2008 Maybach 62 S","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["62","57 S"]},
+  {"query":"2009 Maybach 57 S","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["57","62 S"]},
+  {"query":"2009 Maybach 62 S","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["62","57 S"]},
+  {"query":"2012 Maybach 57 S","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["57","62 S"]},
+  {"query":"2012 Maybach 62 S","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["62","57 S"]},
+  {"query":"2012 Maybach Landaulet","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["62","62 S"]}
+]

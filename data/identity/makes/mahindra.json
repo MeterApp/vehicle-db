@@ -1,0 +1,344 @@
+{
+  "make": "MAHINDRA",
+  "makeId": 2146,
+  "identities": [
+    {
+      "id": "catalog:2146:bolero",
+      "kind": "line",
+      "makeId": 2146,
+      "vehicleTypeId": 7,
+      "name": "Bolero",
+      "names": [
+        "Bolero"
+      ],
+      "evidenceIds": [
+        "coverage:21"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "catalog:2146:bolero-neo",
+      "kind": "line",
+      "makeId": 2146,
+      "vehicleTypeId": 7,
+      "name": "Bolero Neo",
+      "names": [
+        "Bolero Neo"
+      ],
+      "evidenceIds": [
+        "coverage:22"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:2146:thar:catalog-year:IN",
+      "kind": "line",
+      "makeId": 2146,
+      "vehicleTypeId": 7,
+      "name": "Thar",
+      "names": [
+        "Thar"
+      ],
+      "evidenceIds": [
+        "cohort:2146:thar:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:2146:thar-roxx:catalog-year:IN",
+      "kind": "line",
+      "makeId": 2146,
+      "vehicleTypeId": 7,
+      "name": "Thar Roxx",
+      "names": [
+        "Thar Roxx"
+      ],
+      "evidenceIds": [
+        "cohort:2146:thar-roxx:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:2146:xuv-3xo:catalog-year:IN",
+      "kind": "line",
+      "makeId": 2146,
+      "vehicleTypeId": 7,
+      "name": "XUV 3XO",
+      "names": [
+        "XUV 3XO"
+      ],
+      "evidenceIds": [
+        "cohort:2146:xuv-3xo:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:2146:xuv400:catalog-year:IN",
+      "kind": "line",
+      "makeId": 2146,
+      "vehicleTypeId": 7,
+      "name": "XUV400",
+      "names": [
+        "XUV400"
+      ],
+      "evidenceIds": [
+        "cohort:2146:xuv400:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:2146:xuv700:catalog-year:IN",
+      "kind": "line",
+      "makeId": 2146,
+      "vehicleTypeId": 7,
+      "name": "XUV700",
+      "names": [
+        "XUV700"
+      ],
+      "evidenceIds": [
+        "cohort:2146:xuv700:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:2146:marazzo:catalog-year:IN",
+      "kind": "line",
+      "makeId": 2146,
+      "vehicleTypeId": 7,
+      "name": "Marazzo",
+      "names": [
+        "Marazzo"
+      ],
+      "evidenceIds": [
+        "cohort:2146:marazzo:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:2146:scorpio-classic:catalog-year:IN",
+      "kind": "line",
+      "makeId": 2146,
+      "vehicleTypeId": 7,
+      "name": "Scorpio Classic",
+      "names": [
+        "Scorpio Classic"
+      ],
+      "evidenceIds": [
+        "cohort:2146:scorpio-classic:2026:IN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "catalog:2146:bolero",
+      "year": 2025,
+      "makeId": 2146,
+      "modelId": 3114026018,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:21"
+      ]
+    },
+    {
+      "identityId": "catalog:2146:bolero-neo",
+      "year": 2025,
+      "makeId": 2146,
+      "modelId": 3857168152,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:22"
+      ]
+    },
+    {
+      "identityId": "cohort:2146:thar:catalog-year:IN",
+      "year": 2025,
+      "makeId": 2146,
+      "modelId": 2194816414,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:2146:thar:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:2146:thar-roxx:catalog-year:IN",
+      "year": 2025,
+      "makeId": 2146,
+      "modelId": 4394876093,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:2146:thar-roxx:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:2146:xuv-3xo:catalog-year:IN",
+      "year": 2025,
+      "makeId": 2146,
+      "modelId": 3173311724,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:2146:xuv-3xo:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:2146:xuv400:catalog-year:IN",
+      "year": 2025,
+      "makeId": 2146,
+      "modelId": 2368673332,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:2146:xuv400:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:2146:xuv700:catalog-year:IN",
+      "year": 2025,
+      "makeId": 2146,
+      "modelId": 3392280693,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:2146:xuv700:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:2146:marazzo:catalog-year:IN",
+      "year": 2025,
+      "makeId": 2146,
+      "modelId": 3389801967,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:2146:marazzo:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:2146:scorpio-classic:catalog-year:IN",
+      "year": 2026,
+      "makeId": 2146,
+      "modelId": 1895284462,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:2146:scorpio-classic:2026:IN"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "coverage:21",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://auto.mahindra.com/press-release/mahindra-introduces-new-bolero-range.html",
+      "retrievedAt": "2026-10-12",
+      "note": "Mahindra India October 6, 2025 release offers this member of the new Bolero range. Calendar catalog year, not model-year history; Neo remains distinct."
+    },
+    {
+      "id": "coverage:22",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://auto.mahindra.com/press-release/mahindra-introduces-new-bolero-range.html",
+      "retrievedAt": "2026-10-12",
+      "note": "Mahindra India October 6, 2025 release offers this member of the new Bolero range. Calendar catalog year, not model-year history; Neo remains distinct."
+    },
+    {
+      "id": "cohort:2146:thar:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.mahindra.com/sites/default/files/2025-03/MonthlyReport07032025_0.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Manufacturer February 2025 monthly report identifies the marketed models. Calendar sales/catalog year only, not factory MY. Combined sales totals do not establish appearance equivalence."
+    },
+    {
+      "id": "cohort:2146:thar-roxx:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.mahindra.com/sites/default/files/2025-03/MonthlyReport07032025_0.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Manufacturer February 2025 monthly report identifies the marketed models. Calendar sales/catalog year only, not factory MY. Combined sales totals do not establish appearance equivalence."
+    },
+    {
+      "id": "cohort:2146:xuv-3xo:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.mahindra.com/sites/default/files/2025-03/MonthlyReport07032025_0.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Manufacturer February 2025 monthly report identifies the marketed models. Calendar sales/catalog year only, not factory MY. Combined sales totals do not establish appearance equivalence."
+    },
+    {
+      "id": "cohort:2146:xuv400:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.mahindra.com/sites/default/files/2025-03/MonthlyReport07032025_0.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Manufacturer February 2025 monthly report identifies the marketed models. Calendar sales/catalog year only, not factory MY. Combined sales totals do not establish appearance equivalence."
+    },
+    {
+      "id": "cohort:2146:xuv700:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.mahindra.com/sites/default/files/2025-03/MonthlyReport07032025_0.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Manufacturer February 2025 monthly report identifies the marketed models. Calendar sales/catalog year only, not factory MY. Combined sales totals do not establish appearance equivalence."
+    },
+    {
+      "id": "cohort:2146:marazzo:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.mahindra.com/sites/default/files/2025-03/MonthlyReport07032025_0.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Manufacturer February 2025 monthly report identifies the marketed models. Calendar sales/catalog year only, not factory MY. Combined sales totals do not establish appearance equivalence."
+    },
+    {
+      "id": "cohort:2146:scorpio-classic:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://auto.mahindra.com/suv",
+      "retrievedAt": "2026-10-13",
+      "note": "Manufacturer India priced range observed 2026-10-13 names Scorpio Classic separately from Scorpio-N. Calendar catalog observation only; no generic Scorpio substitution."
+    }
+  ]
+}

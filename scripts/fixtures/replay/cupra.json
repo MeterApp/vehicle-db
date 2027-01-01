@@ -1,0 +1,4 @@
+[
+  {"query":"2026 CUPRA LEON","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["LEON SP","LEON SPORTSTOURER"]},
+  {"query":"2026 CUPRA LEON SP","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["LEON","LEON E-HYBRID150"]}
+]

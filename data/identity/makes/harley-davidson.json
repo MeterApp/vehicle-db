@@ -1,0 +1,48 @@
+{
+  "make": "HARLEY-DAVIDSON",
+  "makeId": 2561825508,
+  "identities": [
+    {
+      "id": "cohort:2561825508:x440:catalog-year:IN",
+      "kind": "line",
+      "makeId": 2561825508,
+      "vehicleTypeId": 1,
+      "name": "X440",
+      "names": [
+        "X440"
+      ],
+      "evidenceIds": [
+        "cohort:2561825508:x440:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "cohort:2561825508:x440:catalog-year:IN",
+      "year": 2025,
+      "makeId": 2561825508,
+      "modelId": 1277901353,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:2561825508:x440:2025:IN"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cohort:2561825508:x440:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.harley-davidsonx440.com/content/dam/hero-aem-website/in/en-in/premia/x440/brochure/harley-davidson-x440-brochure-2025.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India brochure explicitly labels 2025 H-D X440 variants: Denim,Vivid,S with distinct wheels and equipment. Calendar brochure/catalog edition year only; family request does not choose a trim."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "make": "EXCALIBUR AUTOMOBILE CORPORATION",
+  "makeId": 7477,
+  "evidence": [
+    {"url":"https://rmsothebys.com/auctions/af19/lots/r0332-1985-excalibur-phaeton/","note":"RM Sotheby's sold a 1985 Excalibur Phaeton, VIN 1XAPF4312FM858248. The open four-seater of Excalibur Automobile Corporation, Milwaukee; not the Roadster, Sedan or Limousine, and not the Volkswagen Phaeton. Model year 1985, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."},
+    {"url":"https://en.wikipedia.org/wiki/Excalibur_(automobile)","note":"Wikipedia dates the Excalibur Series V from 1985 to the company's 1990 bankruptcy; the Phaeton is catalogued in the years either side. The open four-seater of Excalibur Automobile Corporation, Milwaukee; not the Roadster, Sedan or Limousine, and not the Volkswagen Phaeton. Model year 1986, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."},
+    {"url":"https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"The EPA fuel economy file lists the Phaeton of 'Excalibur Autos' as a 1987 model (record 2950). The open four-seater of Excalibur Automobile Corporation, Milwaukee; not the Roadster, Sedan or Limousine, and not the Volkswagen Phaeton. Model year 1987, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."},
+    {"url":"https://en.wikipedia.org/wiki/Excalibur_(automobile)","note":"Wikipedia dates the Excalibur Series V from 1985 to the company's 1990 bankruptcy; the Phaeton is catalogued in the years either side. The open four-seater of Excalibur Automobile Corporation, Milwaukee; not the Roadster, Sedan or Limousine, and not the Volkswagen Phaeton. Model year 1988, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."},
+    {"url":"https://classiccars.com/listings/view/1168447/1989-excalibur-phaeton-for-sale-in-park-hills-missouri-63601","note":"An auction listing describes a 1989 Excalibur Series V Phaeton built in Milwaukee, Wisconsin. The open four-seater of Excalibur Automobile Corporation, Milwaukee; not the Roadster, Sedan or Limousine, and not the Volkswagen Phaeton. Model year 1989, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."}
+  ],
+  "entries": [
+    {"model":"Phaeton","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1985],"evidence":0},
+    {"model":"Phaeton","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1986],"evidence":1},
+    {"model":"Phaeton","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1987],"evidence":2},
+    {"model":"Phaeton","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1988],"evidence":3},
+    {"model":"Phaeton","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[1989],"evidence":4}
+  ]
+}

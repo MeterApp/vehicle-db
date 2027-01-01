@@ -1,0 +1,5 @@
+[
+  {"query":"1984 Bitter SC","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":[]},
+  {"query":"1985 Bitter SC","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":[]},
+  {"query":"1987 Bitter SC","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":[]}
+]

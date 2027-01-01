@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://meterapp.github.io/vehicle-db/schemas/identity-make.schema.json",
+  "title": "Identity Make Shard",
+  "description": "Per-make identity graph shard (data/identity/makes/<make-slug>.json).",
+  "type": "object",
+  "required": ["make", "makeId", "identities", "aliases", "catalogLinks", "evidence"],
+  "additionalProperties": false,
+  "properties": {
+    "make": { "type": "string", "minLength": 1 },
+    "makeId": { "type": "integer", "minimum": 1 },
+    "identities": { "type": "array", "items": { "type": "object" } },
+    "aliases": { "type": "array", "items": { "type": "object" } },
+    "makeAliases": { "type": "array", "items": { "type": "object" } },
+    "catalogLinks": { "type": "array", "items": { "type": "object" } },
+    "evidence": { "type": "array", "items": { "type": "object" } },
+    "visualCompatibility": { "type": "array", "items": { "type": "object" } }
+  }
+}

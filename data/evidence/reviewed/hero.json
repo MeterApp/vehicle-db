@@ -1,0 +1,17 @@
+{
+  "make": "HERO",
+  "makeId": 1109672319,
+  "evidence": [
+    {"url":"https://www.heromotocorp.com/content/dam/hero-aem-website/in/en-in/company-section/investors/annual-report/annual-reports/2024-2025/hero_motocorp_ir_2024_25_c2c_v3.pdf","note":"Hero FY2024-25 annual report printed pp18-21 (PDF pp11-12) visually labels India product portfolio. Catalog reporting observation at fiscal year end 2025 only; not factory MY or proof of full 2024-25 availability. Xtreme 160R and 4V, Xpulse 200 4V and 210, and Glamour variants are not collapsed."}
+  ],
+  "entries": [
+    {"model":"Glamour Canvas","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":0},
+    {"model":"Glamour XTEC","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":0},
+    {"model":"HF Deluxe","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":0},
+    {"model":"Karizma XMR","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":0},
+    {"model":"Splendor+","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":0},
+    {"model":"Xpulse 200 4V","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":0},
+    {"model":"Xtreme 125R","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":0},
+    {"model":"Xtreme 160R","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":0}
+  ]
+}

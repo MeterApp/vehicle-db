@@ -1,0 +1,8 @@
+[
+  {"query":"2006 Koenigsegg CCX","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["CCR","CCXR","Agera","Koenigsegg Automotive"]},
+  {"query":"2008 Koenigsegg CCX","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["CCR","CCXR","Agera","Koenigsegg Automotive"]},
+  {"query":"2010 Koenigsegg CCX","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["CCR","CCXR","Agera","Koenigsegg Automotive"]},
+  {"query":"2008 Koenigsegg CCXR","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["CCX","CCR","Agera"]},
+  {"query":"2003 Koenigsegg CC8S","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["CCR","CCX"]},
+  {"query":"2005 Koenigsegg CCR","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["CC8S","CCX","CCXR","Koenigsegg Automotive"]}
+]

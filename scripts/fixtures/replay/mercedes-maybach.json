@@ -1,0 +1,4 @@
+[
+  {"query":"2019 Mercedes-Maybach S-Class","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["S 560","S-Class Coupe","GLS","57","62"]},
+  {"query":"2021 Mercedes-Maybach S-Class","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["S 560","S-Class Coupe","GLS","57","62"]}
+]

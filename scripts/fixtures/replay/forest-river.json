@@ -1,0 +1,11 @@
+[
+  {"query":"2010 Forest River Forester","cohort":"synthetic","options":{"market":"US","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Sunseeker","Georgetown"]},
+  {"query":"2022 Forest River Forester","cohort":"synthetic","options":{"market":"US","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Sunseeker","Georgetown"]},
+  {"query":"2027 Forest River Forester","cohort":"synthetic","options":{"market":"US","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Sunseeker","Georgetown"]},
+  {"query":"2010 Forest River Sunseeker","cohort":"synthetic","options":{"market":"US","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Forester","Georgetown"]},
+  {"query":"2020 Forest River Sunseeker","cohort":"synthetic","options":{"market":"US","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Forester","Georgetown"]},
+  {"query":"2027 Forest River Sunseeker","cohort":"synthetic","options":{"market":"US","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Forester","Georgetown"]},
+  {"query":"2010 Forest River Georgetown","cohort":"synthetic","options":{"market":"US","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Forester","Sunseeker"]},
+  {"query":"2018 Forest River Georgetown","cohort":"synthetic","options":{"market":"US","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Forester","Sunseeker"]},
+  {"query":"2025 Forest River Georgetown","cohort":"synthetic","options":{"market":"US","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Forester","Sunseeker"]}
+]

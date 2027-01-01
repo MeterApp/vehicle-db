@@ -1,0 +1,23 @@
+[
+  {"query":"2026 Tata Sierra","cohort":"synthetic","options":{"market":"IN"},"expectedStatus":"MATCHED"},
+  {"query":"2011 Tata Aria","cohort":"synthetic","options":{"market":"IN"},"expectedStatus":"MATCHED","forbiddenModelNames":["Safari","SAFARI","Hexa","HEXA"]},
+  {"query":"2010 Tata Nano","cohort":"synthetic","options":{"market":"IN","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Nano EV"]},
+  {"query":"2019 Tata Nano","cohort":"synthetic","options":{"market":"IN","yearBasis":"catalog-year"},"expectedStatus":"YEAR_UNVERIFIED"},
+  {"query":"2017 Tata Nexon","cohort":"synthetic","options":{"market":"IN","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Nexon.ev","Nexon EV"]},
+  {"query":"2024 Tata Nexon","cohort":"synthetic","options":{"market":"IN","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Nexon.ev","Nexon EV"]},
+  {"query":"2012 Tata Safari Storme","cohort":"synthetic","options":{"market":"IN","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Safari"]},
+  {"query":"2018 Tata Safari Storme","cohort":"synthetic","options":{"market":"IN","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Safari"]},
+  {"query":"2020 TATA Nexon EV","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Nexon","Punch EV","Tiago EV"]},
+  {"query":"2021 TATA Nexon EV","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Nexon","Punch EV","Tiago EV"]},
+  {"query":"2022 TATA Nexon EV","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Nexon","Punch EV","Tiago EV"]},
+  {"query":"2023 TATA Nexon EV","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Nexon","Punch EV","Tiago EV"]},
+  {"query":"2024 TATA Nexon EV","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Nexon","Punch EV","Tiago EV"]},
+  {"query":"2025 TATA Nexon EV","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Nexon","Punch EV","Tiago EV"]},
+  {"query":"2022 TATA Tiago EV","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Tiago","Tigor","Nexon EV"]},
+  {"query":"2023 TATA Tiago EV","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Tiago","Tigor","Nexon EV"]},
+  {"query":"2024 TATA Tiago EV","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Tiago","Tigor","Nexon EV"]},
+  {"query":"2026 TATA Tiago EV","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Tiago","Tigor","Nexon EV"]},
+  {"query":"2024 TATA Punch EV","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Punch","Nexon EV","Tiago EV"]},
+  {"query":"2025 TATA Punch EV","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Punch","Nexon EV","Tiago EV"]},
+  {"query":"2019 TATA Nexon EV","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7,"yearBasis":"catalog-year"},"forbiddenModelNames":["Nexon","Nexon EV"]}
+]

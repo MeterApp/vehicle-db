@@ -1,0 +1,11 @@
+[
+  {"query":"1988 Aston Martin Virage","cohort":"synthetic","options":{"market":"GB","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Virage Volante","VIRAGE VOLANTE","V8","V8 Vantage"]},
+  {"query":"1989 Aston Martin Virage","cohort":"synthetic","options":{"market":"GB","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Virage Volante","VIRAGE VOLANTE","V8","V8 Vantage"]},
+  {"query":"1992 Aston Martin Virage Volante","cohort":"synthetic","options":{"market":"GB","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Virage","VIRAGE","V8","V8 Vantage"]},
+  {"query":"1994 Aston Martin Virage Volante","cohort":"synthetic","options":{"market":"GB","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Virage","VIRAGE","V8","V8 Vantage"]},
+  {"query":"1996 Aston Martin Virage Volante","cohort":"synthetic","options":{"market":"GB","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Virage","VIRAGE","V8","V8 Vantage"]},
+  {"query":"2020 Aston Martin Vantage Roadster","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Vantage","VANTAGE S ROADSTER","V12 VANTAGE ROADSTER","V8 VANTAGE ROADSTER","VANTAGE ROADSTER F1 EDITION"]},
+  {"query":"2026 Aston Martin Vantage Roadster","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Vantage","VANTAGE S ROADSTER","V12 VANTAGE ROADSTER","V8 VANTAGE ROADSTER","VANTAGE ROADSTER F1 EDITION"]},
+  {"query":"2015 Aston Martin Vulcan","cohort":"synthetic","options":{"market":"GB","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Vantage","Valkyrie"]},
+  {"query":"2016 Aston Martin Vulcan","cohort":"synthetic","options":{"market":"GB","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Vantage","Valkyrie"]}
+]

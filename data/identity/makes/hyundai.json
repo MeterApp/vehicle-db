@@ -1,0 +1,1731 @@
+{
+  "make": "HYUNDAI",
+  "makeId": 498,
+  "identities": [
+    {
+      "id": "catalog:498:custin",
+      "kind": "line",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "Custin",
+      "names": [
+        "Custin"
+      ],
+      "evidenceIds": [
+        "coverage:8"
+      ],
+      "years": [
+        2024
+      ],
+      "markets": [
+        "VN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:498:exter:catalog-year:IN",
+      "kind": "line",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "Exter",
+      "names": [
+        "Exter"
+      ],
+      "evidenceIds": [
+        "cohort:498:exter:2026:IN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:498:alcazar:catalog-year:IN",
+      "kind": "line",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "Alcazar",
+      "names": [
+        "Alcazar"
+      ],
+      "evidenceIds": [
+        "cohort:498:alcazar:2026:IN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:498:verna:catalog-year:IN",
+      "kind": "line",
+      "makeId": 498,
+      "vehicleTypeId": 2,
+      "name": "Verna",
+      "names": [
+        "Verna"
+      ],
+      "evidenceIds": [
+        "cohort:498:verna:2026:IN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:498:aura:catalog-year:IN",
+      "kind": "line",
+      "makeId": 498,
+      "vehicleTypeId": 2,
+      "name": "Aura",
+      "names": [
+        "Aura"
+      ],
+      "evidenceIds": [
+        "cohort:498:aura:2026:IN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:498:santa-fe-calligraphy:catalog-year:VN",
+      "kind": "line",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "Santa Fe Calligraphy",
+      "names": [
+        "Santa Fe Calligraphy"
+      ],
+      "evidenceIds": [
+        "cohort:498:santa-fe-calligraphy:2024:VN"
+      ],
+      "years": [
+        2024
+      ],
+      "markets": [
+        "VN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "hyundai:ioniq",
+      "kind": "line",
+      "makeId": 498,
+      "vehicleTypeId": 2,
+      "name": "IONIQ",
+      "names": [
+        "IONIQ",
+        "Ioniq"
+      ],
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "id": "hyundai:ioniq:first",
+      "kind": "generation",
+      "makeId": 498,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "hyundai:ioniq",
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ],
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "AE"
+      ]
+    },
+    {
+      "id": "hyundai:ioniq:first:original",
+      "kind": "visual",
+      "makeId": 498,
+      "vehicleTypeId": 2,
+      "name": "Hyundai IONIQ first generation original",
+      "names": [],
+      "parentId": "hyundai:ioniq:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ],
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "hyundai:ioniq:first:facelift-2020",
+      "kind": "visual",
+      "makeId": 498,
+      "vehicleTypeId": 2,
+      "name": "Hyundai IONIQ first generation 2020 facelift",
+      "names": [],
+      "parentId": "hyundai:ioniq:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first",
+        "oem:hyundai-ioniq-first-facelift-2020"
+      ],
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "hyundai:ioniq-5",
+      "kind": "line",
+      "makeId": 498,
+      "vehicleTypeId": 2,
+      "name": "IONIQ 5",
+      "names": [
+        "IONIQ 5"
+      ],
+      "evidenceIds": [
+        "oem:hyundai-ioniq-5-first"
+      ]
+    },
+    {
+      "id": "hyundai:ioniq-5:first",
+      "kind": "generation",
+      "makeId": 498,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "hyundai:ioniq-5",
+      "evidenceIds": [
+        "oem:hyundai-ioniq-5-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "NE"
+      ]
+    },
+    {
+      "id": "hyundai:ioniq-5:first:original",
+      "kind": "visual",
+      "makeId": 498,
+      "vehicleTypeId": 2,
+      "name": "Hyundai IONIQ 5 first generation original",
+      "names": [],
+      "parentId": "hyundai:ioniq-5:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:hyundai-ioniq-5-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "hyundai:ioniq-5:first:facelift-2025",
+      "kind": "visual",
+      "makeId": 498,
+      "vehicleTypeId": 2,
+      "name": "Hyundai IONIQ 5 first generation 2025 facelift",
+      "names": [],
+      "parentId": "hyundai:ioniq-5:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:hyundai-ioniq-5-first",
+        "oem:hyundai-ioniq-5-first-facelift-2025"
+      ],
+      "years": [
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "hyundai:ioniq-6",
+      "kind": "line",
+      "makeId": 498,
+      "vehicleTypeId": 2,
+      "name": "IONIQ 6",
+      "names": [
+        "Ioniq 6"
+      ],
+      "evidenceIds": [
+        "oem:hyundai-ioniq-6-first"
+      ]
+    },
+    {
+      "id": "hyundai:ioniq-6:first",
+      "kind": "generation",
+      "makeId": 498,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "hyundai:ioniq-6",
+      "evidenceIds": [
+        "oem:hyundai-ioniq-6-first"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "CE"
+      ]
+    },
+    {
+      "id": "hyundai:ioniq-6:first:original",
+      "kind": "visual",
+      "makeId": 498,
+      "vehicleTypeId": 2,
+      "name": "Hyundai IONIQ 6 first generation original",
+      "names": [],
+      "parentId": "hyundai:ioniq-6:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:hyundai-ioniq-6-first"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "hyundai:ioniq-6:first:facelift-2026",
+      "kind": "visual",
+      "makeId": 498,
+      "vehicleTypeId": 2,
+      "name": "Hyundai IONIQ 6 first generation 2026 facelift",
+      "names": [],
+      "parentId": "hyundai:ioniq-6:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:hyundai-ioniq-6-first",
+        "oem:hyundai-ioniq-6-first-facelift-2026"
+      ],
+      "years": [
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "hyundai:ioniq-9",
+      "kind": "line",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "IONIQ 9",
+      "names": [
+        "IONIQ 9",
+        "Ioniq 9"
+      ],
+      "evidenceIds": [
+        "oem:hyundai-ioniq-9-first"
+      ]
+    },
+    {
+      "id": "hyundai:ioniq-9:first",
+      "kind": "generation",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "hyundai:ioniq-9",
+      "evidenceIds": [
+        "oem:hyundai-ioniq-9-first"
+      ],
+      "years": [
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "ME"
+      ]
+    },
+    {
+      "id": "hyundai:ioniq-premium-ev",
+      "kind": "line",
+      "makeId": 498,
+      "vehicleTypeId": 2,
+      "name": "IONIQ Electric (Premium trim)",
+      "names": [
+        "IONIQ PREMIUM EV"
+      ],
+      "evidenceIds": [
+        "oem:hyundai-ioniq-premium-ev-first"
+      ]
+    },
+    {
+      "id": "hyundai:ioniq-premium-ev:first",
+      "kind": "generation",
+      "makeId": 498,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "hyundai:ioniq-premium-ev",
+      "evidenceIds": [
+        "oem:hyundai-ioniq-premium-ev-first"
+      ],
+      "years": [
+        2020,
+        2021,
+        2022
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "AE"
+      ]
+    },
+    {
+      "id": "hyundai:kona-electric",
+      "kind": "line",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "Kona Electric",
+      "names": [
+        "Kona Electric"
+      ],
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-first",
+        "oem:hyundai-kona-electric-us:2019",
+        "oem:hyundai-kona-electric-us:2020",
+        "oem:hyundai-kona-electric-us:2021",
+        "oem:hyundai-kona-electric-us:2024",
+        "oem:hyundai-kona-electric-us:2025"
+      ]
+    },
+    {
+      "id": "hyundai:kona-electric:first",
+      "kind": "generation",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "hyundai:kona-electric",
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-first",
+        "oem:hyundai-kona-electric-us:2022-facelift-boundary"
+      ],
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "OS"
+      ]
+    },
+    {
+      "id": "hyundai:kona-electric:first:original",
+      "kind": "visual",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "Hyundai Kona Electric first generation original",
+      "names": [],
+      "parentId": "hyundai:kona-electric:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-first",
+        "oem:hyundai-kona-electric-us:2022-facelift-boundary"
+      ],
+      "years": [
+        2018,
+        2019,
+        2020
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "hyundai:kona-electric:first:facelift-2021",
+      "kind": "visual",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "Hyundai Kona Electric first generation 2021 facelift",
+      "names": [],
+      "parentId": "hyundai:kona-electric:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-first",
+        "oem:hyundai-kona-electric-first-facelift-2021",
+        "oem:hyundai-kona-electric-us:2022-facelift-boundary"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "id": "hyundai:kona-electric:first:us",
+      "kind": "generation",
+      "name": "First generation US model years",
+      "names": [],
+      "parentId": "hyundai:kona-electric",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2019-launch",
+        "oem:hyundai-kona-electric-us:2022-facelift-boundary",
+        "oem:hyundai-kona-electric-us:2024"
+      ]
+    },
+    {
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "id": "hyundai:kona-electric:first:us:original",
+      "kind": "visual",
+      "name": "Hyundai Kona Electric first generation US original",
+      "names": [],
+      "parentId": "hyundai:kona-electric:first:us",
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2019-launch",
+        "oem:hyundai-kona-electric-us:2022-facelift-boundary"
+      ]
+    },
+    {
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "id": "hyundai:kona-electric:first:us:facelift-2022",
+      "kind": "visual",
+      "name": "Hyundai Kona Electric first generation US 2022 facelift",
+      "names": [],
+      "parentId": "hyundai:kona-electric:first:us",
+      "years": [
+        2022,
+        2023
+      ],
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2022-facelift-boundary",
+        "oem:hyundai-kona-electric-us:2024"
+      ]
+    },
+    {
+      "id": "hyundai:palisade",
+      "kind": "line",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "Palisade",
+      "names": [],
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023"
+      ]
+    },
+    {
+      "id": "hyundai:palisade:first",
+      "kind": "generation",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "First generation Palisade",
+      "names": [],
+      "parentId": "hyundai:palisade",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023"
+      ]
+    },
+    {
+      "id": "hyundai:palisade:first:suv",
+      "kind": "derivative",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "Palisade SUV",
+      "names": [],
+      "parentId": "hyundai:palisade:first",
+      "bodyStyle": "suv",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023"
+      ]
+    },
+    {
+      "id": "hyundai:palisade:first:suv:xrt:us:2023",
+      "kind": "specification",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "Palisade XRT",
+      "names": [],
+      "parentId": "hyundai:palisade:first:suv",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "suv",
+      "specification": {
+        "trim": "XRT",
+        "rawText": "Palisade XRT"
+      },
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023",
+        "oem:hyundai-us-palisade-xrt-2024",
+        "oem:hyundai-us-palisade-xrt-2025"
+      ]
+    },
+    {
+      "id": "hyundai:palisade:first:suv:xrt:us:2023:exterior",
+      "kind": "visual",
+      "makeId": 498,
+      "vehicleTypeId": 7,
+      "name": "Palisade XRT",
+      "names": [],
+      "parentId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "bodyStyle": "suv",
+      "appearanceRevision": "XRT exterior on the restyled first Palisade: dark grille, lower bumpers, 20-inch wheels, black door garnish and roof rails, liftgate badge",
+      "exteriorDifferences": [
+        "grille",
+        "front_bumper",
+        "rear_bumper",
+        "wheels",
+        "badges",
+        "trim_color"
+      ],
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023",
+        "oem:hyundai-us-palisade-xrt-2024",
+        "oem:hyundai-us-palisade-xrt-2025"
+      ]
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "catalog:498:custin",
+      "year": 2024,
+      "makeId": 498,
+      "modelId": 1826316895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:8"
+      ]
+    },
+    {
+      "identityId": "cohort:498:exter:catalog-year:IN",
+      "year": 2026,
+      "makeId": 498,
+      "modelId": 4493846857,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:498:exter:2026:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:498:alcazar:catalog-year:IN",
+      "year": 2026,
+      "makeId": 498,
+      "modelId": 4174168619,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:498:alcazar:2026:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:498:verna:catalog-year:IN",
+      "year": 2026,
+      "makeId": 498,
+      "modelId": 2242216621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:498:verna:2026:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:498:aura:catalog-year:IN",
+      "year": 2026,
+      "makeId": 498,
+      "modelId": 3528656416,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:498:aura:2026:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:498:santa-fe-calligraphy:catalog-year:VN",
+      "year": 2024,
+      "makeId": 498,
+      "modelId": 2882057121,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:498:santa-fe-calligraphy:2024:VN"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq",
+      "year": 2016,
+      "makeId": 498,
+      "modelId": 2569390899,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq:first",
+      "year": 2016,
+      "makeId": 498,
+      "modelId": 2569390899,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq",
+      "year": 2017,
+      "makeId": 498,
+      "modelId": 21961,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq:first",
+      "year": 2017,
+      "makeId": 498,
+      "modelId": 21961,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq",
+      "year": 2018,
+      "makeId": 498,
+      "modelId": 21961,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq:first",
+      "year": 2018,
+      "makeId": 498,
+      "modelId": 21961,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq",
+      "year": 2019,
+      "makeId": 498,
+      "modelId": 21961,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq:first",
+      "year": 2019,
+      "makeId": 498,
+      "modelId": 21961,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq",
+      "year": 2020,
+      "makeId": 498,
+      "modelId": 21961,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq:first",
+      "year": 2020,
+      "makeId": 498,
+      "modelId": 21961,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq",
+      "year": 2021,
+      "makeId": 498,
+      "modelId": 21961,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq:first",
+      "year": 2021,
+      "makeId": 498,
+      "modelId": 21961,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq",
+      "year": 2022,
+      "makeId": 498,
+      "modelId": 21961,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq:first",
+      "year": 2022,
+      "makeId": 498,
+      "modelId": 21961,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq",
+      "year": 2023,
+      "makeId": 498,
+      "modelId": 2569390899,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq:first",
+      "year": 2023,
+      "makeId": 498,
+      "modelId": 2569390899,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq",
+      "year": 2024,
+      "makeId": 498,
+      "modelId": 2569390899,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq:first",
+      "year": 2024,
+      "makeId": 498,
+      "modelId": 2569390899,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq",
+      "year": 2025,
+      "makeId": 498,
+      "modelId": 2569390899,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq:first",
+      "year": 2025,
+      "makeId": 498,
+      "modelId": 2569390899,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-5",
+      "year": 2021,
+      "makeId": 498,
+      "modelId": 3780750915,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-5-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-5:first",
+      "year": 2021,
+      "makeId": 498,
+      "modelId": 3780750915,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-5-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-5",
+      "year": 2022,
+      "makeId": 498,
+      "modelId": 3780750915,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-5-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-5:first",
+      "year": 2022,
+      "makeId": 498,
+      "modelId": 3780750915,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-5-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-5",
+      "year": 2023,
+      "makeId": 498,
+      "modelId": 3780750915,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-5-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-5:first",
+      "year": 2023,
+      "makeId": 498,
+      "modelId": 3780750915,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-5-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-5",
+      "year": 2024,
+      "makeId": 498,
+      "modelId": 2672243796,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-5-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-5:first",
+      "year": 2024,
+      "makeId": 498,
+      "modelId": 2672243796,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-5-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-5",
+      "year": 2025,
+      "makeId": 498,
+      "modelId": 2672243796,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-5-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-5:first",
+      "year": 2025,
+      "makeId": 498,
+      "modelId": 2672243796,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-5-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-5",
+      "year": 2026,
+      "makeId": 498,
+      "modelId": 3780750915,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-5-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-5:first",
+      "year": 2026,
+      "makeId": 498,
+      "modelId": 3780750915,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-5-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-6",
+      "year": 2023,
+      "makeId": 498,
+      "modelId": 31360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-6-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-6:first",
+      "year": 2023,
+      "makeId": 498,
+      "modelId": 31360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-6-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-6",
+      "year": 2024,
+      "makeId": 498,
+      "modelId": 31360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-6-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-6:first",
+      "year": 2024,
+      "makeId": 498,
+      "modelId": 31360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-6-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-6",
+      "year": 2025,
+      "makeId": 498,
+      "modelId": 31360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-6-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-6:first",
+      "year": 2025,
+      "makeId": 498,
+      "modelId": 31360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-6-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-6",
+      "year": 2026,
+      "makeId": 498,
+      "modelId": 31360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-6-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-6:first",
+      "year": 2026,
+      "makeId": 498,
+      "modelId": 31360,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-6-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-9",
+      "year": 2025,
+      "makeId": 498,
+      "modelId": 4951113297,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-9-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-9:first",
+      "year": 2025,
+      "makeId": 498,
+      "modelId": 4951113297,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-9-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-9",
+      "year": 2026,
+      "makeId": 498,
+      "modelId": 35749,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-9-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-9:first",
+      "year": 2026,
+      "makeId": 498,
+      "modelId": 35749,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-9-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-9",
+      "year": 2027,
+      "makeId": 498,
+      "modelId": 35749,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-9-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-9:first",
+      "year": 2027,
+      "makeId": 498,
+      "modelId": 35749,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-9-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-premium-ev",
+      "year": 2020,
+      "makeId": 498,
+      "modelId": 4887767110,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-premium-ev-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:ioniq-premium-ev:first",
+      "year": 2020,
+      "makeId": 498,
+      "modelId": 4887767110,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:hyundai-ioniq-premium-ev-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric",
+      "year": 2022,
+      "makeId": 498,
+      "modelId": 4329335125,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric:first",
+      "year": 2022,
+      "makeId": 498,
+      "modelId": 4329335125,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric",
+      "year": 2023,
+      "makeId": 498,
+      "modelId": 4329335125,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric:first",
+      "year": 2023,
+      "makeId": 498,
+      "modelId": 4329335125,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-first"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric",
+      "year": 2019,
+      "makeId": 498,
+      "modelId": 3245170421,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2019"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric",
+      "year": 2020,
+      "makeId": 498,
+      "modelId": 3245170421,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2020"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric",
+      "year": 2021,
+      "makeId": 498,
+      "modelId": 3245170421,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2021"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric",
+      "year": 2024,
+      "makeId": 498,
+      "modelId": 3245170421,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric",
+      "year": 2025,
+      "makeId": 498,
+      "modelId": 3245170421,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2025"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric:first:us",
+      "year": 2019,
+      "makeId": 498,
+      "modelId": 3245170421,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2019-launch"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric:first:us",
+      "year": 2020,
+      "makeId": 498,
+      "modelId": 3245170421,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2019-launch"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric:first:us",
+      "year": 2021,
+      "makeId": 498,
+      "modelId": 3245170421,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2019-launch"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric:first:us",
+      "year": 2022,
+      "makeId": 498,
+      "modelId": 4329335125,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2022-facelift-boundary"
+      ]
+    },
+    {
+      "identityId": "hyundai:kona-electric:first:us",
+      "year": 2023,
+      "makeId": 498,
+      "modelId": 4329335125,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:hyundai-kona-electric-us:2022-facelift-boundary"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2023,
+      "makeId": 498,
+      "modelId": 25847,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023",
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2023,
+      "makeId": 498,
+      "modelId": 1209100718,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023",
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2023,
+      "makeId": 498,
+      "modelId": 2346352955,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2023",
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2024,
+      "makeId": 498,
+      "modelId": 25847,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2024,
+      "makeId": 498,
+      "modelId": 1209100718,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2024,
+      "makeId": 498,
+      "modelId": 2346352955,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2025,
+      "makeId": 498,
+      "modelId": 25847,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2025",
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2025,
+      "makeId": 498,
+      "modelId": 1209100718,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2025",
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    },
+    {
+      "identityId": "hyundai:palisade:first:suv:xrt:us:2023",
+      "year": 2025,
+      "makeId": 498,
+      "modelId": 2346352955,
+      "vehicleTypeId": 7,
+      "relation": "offered-on",
+      "evidenceIds": [
+        "oem:hyundai-us-palisade-xrt-2025",
+        "oem:hyundai-us-palisade-xrt-2024"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "coverage:8",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://thegioiphuongtien.vn/uploaded/2024/Thang%202/News/TGPT%20-%20TC%20Group%20thong%20bao%20doanh%20so%20ban%20hang%20xe%20o%20to%20Hyundai%20thang%201%20nam%202024.pdf",
+      "retrievedAt": "2026-10-12",
+      "note": "TC Group manufacturer/distributor sales bulletin explicitly records Custin sales in January 2024. Primary authored bulletin mirrored by publication; catalog sales year, not model year. Official VN spelling Custin; Custo alias remains unreviewed."
+    },
+    {
+      "id": "cohort:498:exter:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.hyundai.com/in/en",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India priced range observed 2026-10-13. Catalog observation year only; no factory model year or historical/facelift interval inferred."
+    },
+    {
+      "id": "cohort:498:alcazar:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.hyundai.com/in/en",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India priced range observed 2026-10-13. Catalog observation year only; no factory model year or historical/facelift interval inferred."
+    },
+    {
+      "id": "cohort:498:verna:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.hyundai.com/in/en",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India priced sedan range observed 2026-10-13. Catalog observation year only; no factory model year or historical/facelift interval inferred."
+    },
+    {
+      "id": "cohort:498:aura:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.hyundai.com/in/en",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India priced sedan range observed 2026-10-13. Catalog observation year only; no factory model year or historical/facelift interval inferred."
+    },
+    {
+      "id": "cohort:498:santa-fe-calligraphy:2024:VN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.youtube.com/watch?v=PJY1mdUm4Sg",
+      "retrievedAt": "2026-10-13",
+      "note": "Hyundai Thanh Cong Vietnam official channel September18,2024 launch names new-generation Santa Fe Calligraphy 6-seat,7-seat and Turbo versions. Calendar marketed launch year only; family trim does not select seat/powertrain or MY2024."
+    },
+    {
+      "id": "oem:hyundai-ioniq-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.hyundai.news/eu/articles/press-releases/hyundai-announces-end-of-production-for-first-ioniq-series.html",
+      "retrievedAt": "2026-11-05",
+      "note": "Hyundai dates the first IONIQ series to a 2016 launch, European sales from late 2016, and the end of production at Ulsan in July 2022 (dealer stock into 2022; catalog 2023-2025 are late European registrations of this car). Hyundai Europe announced the updated IONIQ on 2 May 2019 (hybrid and plug-in on sale July 2019, Electric September 2019, per the 28 August 2019 IONIQ Electric release https://www.hyundai.news/uk/press-kit-archive/ioniq-2019/new-ioniq-electric-gets-important-enhancements.html); in the US the update arrived as model year 2020, so US model year 2019 is the original front and the facelift starts at 2020. The slug carries hybrid and plug-in rows too, so the design names both grilles. Bodies: five-door liftback hatchback (hybrid, plug-in hybrid and electric). Launched 2016-01."
+    },
+    {
+      "id": "oem:hyundai-ioniq-first-facelift-2020",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.hyundai.news/uk/articles/press-releases/new-ioniq-hyundais-revolutionary-eco-friendly-model.html",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2019 update (Europe from mid-2019, US model year 2020): a redesigned front bumper with a silver moulding along its bottom edge, redesigned LED daytime running lights in new bezels, newly available LED headlights and taillights, a new mesh-type grille on the hybrid and plug-in and a new pattern on the Electric's closed grille, and an anthracite moulding on the rear bumper."
+    },
+    {
+      "id": "oem:hyundai-ioniq-5-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.hyundai.news/eu/models/electrified/ioniq-5/press-kit/the-new-hyundai-ioniq-5.html",
+      "retrievedAt": "2026-11-05",
+      "note": "World premiere February 2021, launched in Korea and Europe in spring 2021 (Hyundai Europe press kit, 30 June 2021: 'recently launched'); US model year 2022. Hyundai announced the updated IONIQ 5 on 4 March 2024 for Korean sales from March 2024 and other markets through the year; Hyundai Motor UK priced it on 18 July 2024; the US got it as model year 2025 (Hyundai Motor America, September 2024). Catalog 2024 is a US model year that sold only the original front, so the facelift starts at 2025. Excludes the IONIQ 5 N and XRT bumpers. Bodies: five-door crossover. Launched 2021-04."
+    },
+    {
+      "id": "oem:hyundai-ioniq-5-first-facelift-2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.hyundai.news/eu/articles/press-releases/hyundais-ioniq-5-lineup-enhanced-features-and-new-n-line-model.html",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2024 update (Korea March 2024, US model year 2025): restyled front and rear bumpers that look lower and wider, a redesigned V-shaped garnish in the front bumper, a rear spoiler extended by 50 mm, a rear wiper, and a body 20 mm longer; the pixel headlights, clamshell bonnet and side are unchanged."
+    },
+    {
+      "id": "oem:hyundai-ioniq-6-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.hyundai.news/uk/models/electrified/ioniq-6/press-kit/hyundai-ioniq-6-delivers-a-new-electric-mobility-experience.html",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed July 2022, Korean sales from September 2022, Europe and US model year 2023 from early 2023. Hyundai unveiled the facelift at the Seoul Mobility Show on 3 April 2025 (Korea 2025; Hyundai Germany opened orders 13 January 2026). Hyundai Motor America did not bring the facelifted standard IONIQ 6 to the US: it sold 2025 leftovers and kept only the IONIQ 6 N (Jalopnik, 6 March 2026; Electrek, 30 October 2026). So US model years 2023-2025 are the original car, and 2026 (no standard US car; Korea and Europe sell the facelift) is the facelift. Bodies: four-door fastback sedan. Launched 2022-09."
+    },
+    {
+      "id": "oem:hyundai-ioniq-6-first-facelift-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/hyundai-motor-unveils-the-new-ioniq-6-and-ioniq-6-n-line-under-%E2%80%98pure-flow%2C-refined%E2%80%99-concept-0000000928",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2025 facelift: a longer, raised, sharper shark-nose bonnet, slim daytime running lights separated from the main headlights, which move down into a reshaped front bumper, black lower trim extended onto the doors, a redesigned rear bumper with chrome trim, and the separate wing spoiler replaced by an extended ducktail lip on the tail."
+    },
+    {
+      "id": "oem:hyundai-ioniq-9-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000000870.html",
+      "retrievedAt": "2026-11-05",
+      "note": "Teased 30 October 2024, unveiled in Los Angeles on 20 November 2024 with Korean and US sales in the first half of 2025 and Europe later; US model year 2026. Every catalog year is this car. Bodies: three-row electric SUV. Launched 2025-03."
+    },
+    {
+      "id": "oem:hyundai-ioniq-premium-ev-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.hyundai.news/uk/press-kit-archive/ioniq-2019/new-ioniq-electric-gets-important-enhancements.html",
+      "retrievedAt": "2026-11-05",
+      "note": "'Premium' is a UK trim of the IONIQ Electric (UK DVLA name IONIQ PREMIUM EV). The facelifted IONIQ Electric went on sale in September 2019 (Hyundai UK press kit, 28 August 2019), so 2020 registrations are the facelifted car. Production of the first IONIQ series ended in July 2022. The slug carries catalog year 2020 only, which is the updated car (on sale in Europe from September 2019), so the design describes that front and no facelift is listed. Bodies: five-door liftback hatchback (electric). Launched 2016-01."
+    },
+    {
+      "id": "oem:hyundai-kona-electric-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.hyundai.news/uk/press-kit-archive/kona-electric-2020/the-kona-electric-design.html",
+      "retrievedAt": "2026-11-05",
+      "note": "Launched in Korea in spring 2018 and Europe in summer 2018 (UK orders from August 2018), US model year 2019. Hyundai Europe announced the facelift on 11 November 2020; it sold from 2021 in Europe and as US model year 2022. This slug's catalog years (2022-2023) are both the facelifted first generation. The second-generation (SX2) Kona Electric began Czech production in August 2023 and is catalogued at other slugs. Bodies: five-door subcompact crossover SUV. Launched 2018-04."
+    },
+    {
+      "id": "oem:hyundai-kona-electric-first-facelift-2021",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.hyundai.news/uk/models/electrified/kona-electric/press-kit/new-hyundai-kona-electric-comes-with-a-series-of-updates.html",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2020 facelift (on sale from 2021, US model year 2022): a cleaner, smooth closed front with a new asymmetric charging-port door, new slimmer LED daytime-running lights stretching across the nose, sharper headlights that wrap round into body-colour painted arch cladding, vertical air inlets ahead of the front arches, a lower intake with horizontal satin bars, and new horizontally stretched taillights; the car is 25 mm longer."
+    },
+    {
+      "id": "oem:hyundai-kona-electric-us:2019",
+      "sourceId": "fueleconomy-us",
+      "url": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+      "retrievedAt": "2026-12-09",
+      "note": "The opened source explicitly names Kona Electric for US model year 2019. This link establishes the model line only; it assigns no generation or visual identity. The exact EPA records opened from this bulk feed are retained in data/evidence/hyundai-us-body-years.json."
+    },
+    {
+      "id": "oem:hyundai-kona-electric-us:2020",
+      "sourceId": "fueleconomy-us",
+      "url": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+      "retrievedAt": "2026-12-09",
+      "note": "The opened source explicitly names Kona Electric for US model year 2020. This link establishes the model line only; it assigns no generation or visual identity. The exact EPA records opened from this bulk feed are retained in data/evidence/hyundai-us-body-years.json."
+    },
+    {
+      "id": "oem:hyundai-kona-electric-us:2021",
+      "sourceId": "fueleconomy-us",
+      "url": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+      "retrievedAt": "2026-12-09",
+      "note": "The opened source explicitly names Kona Electric for US model year 2021. This link establishes the model line only; it assigns no generation or visual identity. The exact EPA records opened from this bulk feed are retained in data/evidence/hyundai-us-body-years.json."
+    },
+    {
+      "id": "oem:hyundai-kona-electric-us:2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.prnewswire.com/news-releases/hyundai-announces-2024-kona-electric-pricing-302010958.html",
+      "retrievedAt": "2026-12-09",
+      "note": "The opened source explicitly names Kona Electric for US model year 2024. This link establishes the model line only; it assigns no generation or visual identity. Hyundai Motor America identifies the 2024 car as the second generation, so it must not inherit the first-generation visual."
+    },
+    {
+      "id": "oem:hyundai-kona-electric-us:2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.hyundaiusa.com/us/en/vehicles/kona-electric",
+      "retrievedAt": "2026-12-09",
+      "note": "The opened source explicitly names Kona Electric for US model year 2025. This link establishes the model line only; it assigns no generation or visual identity."
+    },
+    {
+      "id": "oem:hyundai-kona-electric-us:2022-facelift-boundary",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.prnewswire.com/news-releases/hyundai-reveals-redesigned-2022-kona-and-kona-electric-suvs-301228819.html",
+      "retrievedAt": "2026-12-09",
+      "note": "Hyundai Motor America dates the revised Kona Electric exterior to US model year 2022, while the European facelift is dated calendar year 2021. US first-generation visuals are therefore scoped separately by model year: original 2019–2021, facelift 2022–2023; model year 2024 begins the second generation."
+    },
+    {
+      "id": "oem:hyundai-kona-electric-us:2019-launch",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.prnewswire.com/news-releases/2019-hyundai-kona-electric-recalibrates-eco-cuv-formula-with-an-impressive-250-miles-of-estimated-range-300620685.html",
+      "retrievedAt": "2026-12-09",
+      "note": "Hyundai Motor America introduces the first US Kona Electric as model year 2019. Its original exterior precedes the separately announced US model-year 2022 restyle. Model-year scope is limited to the first generation before the explicitly new second-generation model year 2024."
+    },
+    {
+      "id": "oem:hyundai-us-palisade-xrt-2023",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20230206121655/https://www.hyundaiusa.com/us/en/vehicles/palisade",
+      "retrievedAt": "2026-12-30",
+      "note": "Hyundai USA's Palisade page, archived February 2023: the 2023 Palisade XRT trim has its own 20-inch wheels, dark front grille, lower bumpers, skid plates and lower door garnish, and black roof rails."
+    },
+    {
+      "id": "oem:hyundai-us-palisade-xrt-2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20240118053354/https://www.hyundaiusa.com/us/en/vehicles/palisade/xrt",
+      "retrievedAt": "2026-12-30",
+      "note": "Hyundai USA's 2024 Palisade XRT page, archived January 2024: dark front grille, front and rear lower bumpers, 20-inch wheels and lower door garnish exclusive to the XRT, an XRT liftgate badge and black roof rails."
+    },
+    {
+      "id": "oem:hyundai-us-palisade-xrt-2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://web.archive.org/web/20250105123842/https://www.hyundaiusa.com/us/en/vehicles/palisade",
+      "retrievedAt": "2026-12-30",
+      "note": "Hyundai USA's Palisade page, archived January 2025: the 2025 Palisade XRT trim keeps its own 20-inch wheels and dark front grille."
+    }
+  ]
+}

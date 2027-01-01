@@ -1,0 +1,16 @@
+{
+  "make": "AC",
+  "makeId": 1166858730,
+  "evidence": [
+    {"url":"https://web.archive.org/web/20250512181715/https://ac.cars/ac-cobra-gt-roadster/","note":"AC Cars' page for the AC Cobra GT Roadster, archived on 2025-05-12, with its sterling price; AC Cars dates the first completed cars to June 2025 (https://ac.cars/ac-cobra-gt-roadsters-production-increases/). The new open car; not the AC Cobra of the 1960s and not the GT Coupe. Calendar year, United Kingdom. Not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."},
+    {"url":"https://web.archive.org/web/20260412120631/https://ac.cars/ac-cobra-gt-roadster/","note":"AC Cars' page for the AC Cobra GT Roadster, archived on 2026-04-12, with its sterling price. The new open car; not the AC Cobra of the 1960s and not the GT Coupe. Calendar year, United Kingdom. Not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."},
+    {"url":"https://web.archive.org/web/20250713210053/https://ac.cars/ac-cobra-gt-coupe/","note":"AC Cars' page for the AC Cobra GT Coupe, archived on 2025-07-13, offered to order with its sterling price. The fixed-roof car; not the GT Roadster. Calendar year, United Kingdom. Not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."},
+    {"url":"https://web.archive.org/web/20260416144307/https://ac.cars/ac-cobra-gt-coupe/","note":"AC Cars' page for the AC Cobra GT Coupe, archived on 2026-04-16, offered to order with its sterling price. The fixed-roof car; not the GT Roadster. Calendar year, United Kingdom. Not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-26."}
+  ],
+  "entries": [
+    {"model":"Cobra GT Coupe","vehicleTypeId":2,"market":"GB","yearBasis":"catalog-year","years":[2025],"evidence":2},
+    {"model":"Cobra GT Coupe","vehicleTypeId":2,"market":"GB","yearBasis":"catalog-year","years":[2026],"evidence":3},
+    {"model":"Cobra GT Roadster","vehicleTypeId":2,"market":"GB","yearBasis":"catalog-year","years":[2025],"evidence":0},
+    {"model":"Cobra GT Roadster","vehicleTypeId":2,"market":"GB","yearBasis":"catalog-year","years":[2026],"evidence":1}
+  ]
+}

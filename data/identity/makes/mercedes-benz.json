@@ -1,0 +1,3432 @@
+{
+  "make": "MERCEDES-BENZ",
+  "makeId": 449,
+  "identities": [
+    {
+      "id": "mercedes-benz:b-class",
+      "kind": "line",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "B-Class",
+      "names": [
+        "B CLASS",
+        "B-CLASS",
+        "B-Class"
+      ],
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first",
+        "oem:mercedes-benz-b-class-second",
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "id": "mercedes-benz:b-class:first",
+      "kind": "generation",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "mercedes-benz:b-class",
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ],
+      "years": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "W245"
+      ]
+    },
+    {
+      "id": "mercedes-benz:b-class:first:original",
+      "kind": "visual",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Mercedes-Benz B-Class first generation original",
+      "names": [],
+      "parentId": "mercedes-benz:b-class:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ],
+      "years": [
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mercedes-benz:b-class:first:facelift-2009",
+      "kind": "visual",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Mercedes-Benz B-Class first generation 2009 facelift",
+      "names": [],
+      "parentId": "mercedes-benz:b-class:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first",
+        "oem:mercedes-benz-b-class-first-facelift-2009"
+      ],
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mercedes-benz:b-class:second",
+      "kind": "generation",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Second generation",
+      "names": [],
+      "parentId": "mercedes-benz:b-class",
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ],
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "W246"
+      ]
+    },
+    {
+      "id": "mercedes-benz:b-class:second:original",
+      "kind": "visual",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Mercedes-Benz B-Class second generation original",
+      "names": [],
+      "parentId": "mercedes-benz:b-class:second",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ],
+      "years": [
+        2013,
+        2014
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mercedes-benz:b-class:second:facelift-2015",
+      "kind": "visual",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Mercedes-Benz B-Class second generation 2015 facelift",
+      "names": [],
+      "parentId": "mercedes-benz:b-class:second",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second",
+        "oem:mercedes-benz-b-class-second-facelift-2015"
+      ],
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mercedes-benz:b-class:third",
+      "kind": "generation",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Third generation",
+      "names": [],
+      "parentId": "mercedes-benz:b-class",
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ],
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "W247"
+      ]
+    },
+    {
+      "id": "mercedes-benz:b-class:third:original",
+      "kind": "visual",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Mercedes-Benz B-Class third generation original",
+      "names": [],
+      "parentId": "mercedes-benz:b-class:third",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ],
+      "years": [
+        2020,
+        2021,
+        2022
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mercedes-benz:b-class:third:facelift-2023",
+      "kind": "visual",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Mercedes-Benz B-Class third generation 2023 facelift",
+      "names": [],
+      "parentId": "mercedes-benz:b-class:third",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third",
+        "oem:mercedes-benz-b-class-third-facelift-2023"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mercedes-benz:cla",
+      "kind": "line",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "CLA",
+      "names": [
+        "CLA"
+      ],
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-first",
+        "oem:mercedes-benz-cla-second",
+        "oem:mercedes-benz-cla-third"
+      ]
+    },
+    {
+      "id": "mercedes-benz:cla:first",
+      "kind": "generation",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "mercedes-benz:cla",
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-first"
+      ],
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "C117"
+      ]
+    },
+    {
+      "id": "mercedes-benz:cla:first:original",
+      "kind": "visual",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Mercedes-Benz CLA first generation original",
+      "names": [],
+      "parentId": "mercedes-benz:cla:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-first"
+      ],
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mercedes-benz:cla:first:facelift-2017",
+      "kind": "visual",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Mercedes-Benz CLA first generation 2017 facelift",
+      "names": [],
+      "parentId": "mercedes-benz:cla:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-first",
+        "oem:mercedes-benz-cla-first-facelift-2017"
+      ],
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mercedes-benz:cla:second",
+      "kind": "generation",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Second generation",
+      "names": [],
+      "parentId": "mercedes-benz:cla",
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-second"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "C118"
+      ]
+    },
+    {
+      "id": "mercedes-benz:cla:second:original",
+      "kind": "visual",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Mercedes-Benz CLA second generation original",
+      "names": [],
+      "parentId": "mercedes-benz:cla:second",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-second"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mercedes-benz:cla:second:facelift-2024",
+      "kind": "visual",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Mercedes-Benz CLA second generation 2024 facelift",
+      "names": [],
+      "parentId": "mercedes-benz:cla:second",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-second",
+        "oem:mercedes-benz-cla-second-facelift-2024"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mercedes-benz:cla:third",
+      "kind": "generation",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Third generation",
+      "names": [],
+      "parentId": "mercedes-benz:cla",
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-third"
+      ],
+      "years": [
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "C174"
+      ]
+    },
+    {
+      "id": "mercedes-benz:eqb",
+      "kind": "line",
+      "makeId": 449,
+      "vehicleTypeId": 7,
+      "name": "EQB",
+      "names": [
+        "EQB"
+      ],
+      "evidenceIds": [
+        "oem:mercedes-benz-eqb-first"
+      ]
+    },
+    {
+      "id": "mercedes-benz:eqb:first",
+      "kind": "generation",
+      "makeId": 449,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "mercedes-benz:eqb",
+      "evidenceIds": [
+        "oem:mercedes-benz-eqb-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "X243"
+      ]
+    },
+    {
+      "id": "mercedes-benz:eqb:first:original",
+      "kind": "visual",
+      "makeId": 449,
+      "vehicleTypeId": 7,
+      "name": "Mercedes-Benz EQB first generation original",
+      "names": [],
+      "parentId": "mercedes-benz:eqb:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:mercedes-benz-eqb-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mercedes-benz:eqb:first:facelift-2024",
+      "kind": "visual",
+      "makeId": 449,
+      "vehicleTypeId": 7,
+      "name": "Mercedes-Benz EQB first generation 2024 facelift",
+      "names": [],
+      "parentId": "mercedes-benz:eqb:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:mercedes-benz-eqb-first",
+        "oem:mercedes-benz-eqb-first-facelift-2024"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mercedes-benz:eqe",
+      "kind": "line",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "EQE",
+      "names": [
+        "EQE"
+      ],
+      "evidenceIds": [
+        "oem:mercedes-benz-eqe-first"
+      ]
+    },
+    {
+      "id": "mercedes-benz:eqe:first",
+      "kind": "generation",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "mercedes-benz:eqe",
+      "evidenceIds": [
+        "oem:mercedes-benz-eqe-first"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "V295"
+      ]
+    },
+    {
+      "id": "mercedes-benz:eqe-350-plus-suv",
+      "kind": "line",
+      "makeId": 449,
+      "vehicleTypeId": 7,
+      "name": "EQE SUV",
+      "names": [
+        "EQE 350 Plus (SUV)"
+      ],
+      "evidenceIds": [
+        "oem:mercedes-benz-eqe-350-plus-suv-first"
+      ]
+    },
+    {
+      "id": "mercedes-benz:eqe-350-plus-suv:first",
+      "kind": "generation",
+      "makeId": 449,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "mercedes-benz:eqe-350-plus-suv",
+      "evidenceIds": [
+        "oem:mercedes-benz-eqe-350-plus-suv-first"
+      ],
+      "years": [
+        2023,
+        2024
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "X294"
+      ]
+    },
+    {
+      "id": "mercedes-benz:eqs",
+      "kind": "line",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "EQS",
+      "names": [
+        "EQS"
+      ],
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-first"
+      ]
+    },
+    {
+      "id": "mercedes-benz:eqs:first",
+      "kind": "generation",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "mercedes-benz:eqs",
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "V297"
+      ]
+    },
+    {
+      "id": "mercedes-benz:eqs:first:original",
+      "kind": "visual",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Mercedes-Benz EQS first generation original",
+      "names": [],
+      "parentId": "mercedes-benz:eqs:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mercedes-benz:eqs:first:facelift-2025",
+      "kind": "visual",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Mercedes-Benz EQS first generation 2025 facelift",
+      "names": [],
+      "parentId": "mercedes-benz:eqs:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-first",
+        "oem:mercedes-benz-eqs-first-facelift-2025"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mercedes-benz:eqs:first:facelift-2027",
+      "kind": "visual",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Mercedes-Benz EQS first generation 2027 facelift",
+      "names": [],
+      "parentId": "mercedes-benz:eqs:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-first",
+        "oem:mercedes-benz-eqs-first-facelift-2027"
+      ],
+      "years": [
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mercedes-benz:eqs-450-plus-suv",
+      "kind": "line",
+      "makeId": 449,
+      "vehicleTypeId": 7,
+      "name": "EQS SUV",
+      "names": [
+        "EQS 450 Plus (SUV)"
+      ],
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-450-plus-suv-first"
+      ]
+    },
+    {
+      "id": "mercedes-benz:eqs-450-plus-suv:first",
+      "kind": "generation",
+      "makeId": 449,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "mercedes-benz:eqs-450-plus-suv",
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-450-plus-suv-first"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "X296"
+      ]
+    },
+    {
+      "id": "mercedes-benz:g-580",
+      "kind": "line",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "G 580 with EQ Technology",
+      "names": [
+        "G 580"
+      ],
+      "evidenceIds": [
+        "oem:mercedes-benz-g-580-first"
+      ]
+    },
+    {
+      "id": "mercedes-benz:g-580:first",
+      "kind": "generation",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "mercedes-benz:g-580",
+      "evidenceIds": [
+        "oem:mercedes-benz-g-580-first"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "W465"
+      ]
+    },
+    {
+      "id": "mercedes-benz:glc",
+      "kind": "line",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "GLC",
+      "names": [
+        "GLC"
+      ],
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-first",
+        "oem:mercedes-benz-glc-second"
+      ]
+    },
+    {
+      "id": "mercedes-benz:glc:first",
+      "kind": "generation",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "mercedes-benz:glc",
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-first"
+      ],
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "X253"
+      ]
+    },
+    {
+      "id": "mercedes-benz:glc:first:original",
+      "kind": "visual",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Mercedes-Benz GLC first generation original",
+      "names": [],
+      "parentId": "mercedes-benz:glc:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-first"
+      ],
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mercedes-benz:glc:first:facelift-2020",
+      "kind": "visual",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Mercedes-Benz GLC first generation 2020 facelift",
+      "names": [],
+      "parentId": "mercedes-benz:glc:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-first",
+        "oem:mercedes-benz-glc-first-facelift-2020"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mercedes-benz:glc:second",
+      "kind": "generation",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Second generation",
+      "names": [],
+      "parentId": "mercedes-benz:glc",
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-second"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "X254"
+      ]
+    },
+    {
+      "id": "mercedes-benz:glc-400-4matic-with-eq-te",
+      "kind": "line",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "GLC with EQ Technology",
+      "names": [
+        "GLC 400 4MATIC WITH EQ TE"
+      ],
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-400-4matic-with-eq-te-first"
+      ]
+    },
+    {
+      "id": "mercedes-benz:glc-400-4matic-with-eq-te:first",
+      "kind": "generation",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "mercedes-benz:glc-400-4matic-with-eq-te",
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-400-4matic-with-eq-te-first"
+      ],
+      "years": [
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "X540"
+      ]
+    },
+    {
+      "id": "mercedes-benz:glc400-4matic-electric",
+      "kind": "line",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "GLC with EQ Technology",
+      "names": [
+        "GLC400 4matic electric"
+      ],
+      "evidenceIds": [
+        "oem:mercedes-benz-glc400-4matic-electric-first"
+      ]
+    },
+    {
+      "id": "mercedes-benz:glc400-4matic-electric:first",
+      "kind": "generation",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "mercedes-benz:glc400-4matic-electric",
+      "evidenceIds": [
+        "oem:mercedes-benz-glc400-4matic-electric-first"
+      ],
+      "years": [
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "X540"
+      ]
+    },
+    {
+      "id": "mercedes-benz:glc:second:documented",
+      "kind": "visual",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Mercedes-Benz GLC second generation as revealed in 2022",
+      "names": [],
+      "parentId": "mercedes-benz:glc:second",
+      "appearanceRevision": "as revealed in June 2022; later revisions not dated",
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-second",
+        "oem:mercedes-benz-glc-x254-front"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mercedes-benz:glc-400-4matic-with-eq-te:first:documented",
+      "kind": "visual",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Mercedes-Benz GLC with EQ Technology as revealed in 2025",
+      "names": [],
+      "parentId": "mercedes-benz:glc-400-4matic-with-eq-te:first",
+      "appearanceRevision": "as revealed in September 2025",
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-400-4matic-with-eq-te-first",
+        "oem:mercedes-benz-glc-electric-front"
+      ],
+      "years": [
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mercedes-benz:glc400-4matic-electric:first:documented",
+      "kind": "visual",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "Mercedes-Benz GLC with EQ Technology as revealed in 2025",
+      "names": [],
+      "parentId": "mercedes-benz:glc400-4matic-electric:first",
+      "appearanceRevision": "as revealed in September 2025",
+      "evidenceIds": [
+        "oem:mercedes-benz-glc400-4matic-electric-first",
+        "oem:mercedes-benz-glc-electric-front"
+      ],
+      "years": [
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "mercedes-benz:amg-gt-4-door-coupe:us",
+      "kind": "line",
+      "makeId": 449,
+      "vehicleTypeId": 2,
+      "name": "AMG GT 4-Door Coupe",
+      "names": [
+        "AMG GT 4-Door Coupe"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "evidenceIds": [
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2019",
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2020",
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2021",
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2022",
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2023",
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2024",
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2025",
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2026"
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "text": "GLC with EQ Technology",
+      "targetId": "mercedes-benz:glc-400-4matic-with-eq-te",
+      "kind": "marketing-name",
+      "years": [
+        2026
+      ],
+      "yearBasis": "model-year",
+      "evidenceIds": [
+        "mercedes-benz:glc-with-eq-technology-name"
+      ]
+    },
+    {
+      "text": "GLC with EQ Technology",
+      "targetId": "mercedes-benz:glc400-4matic-electric",
+      "kind": "marketing-name",
+      "years": [
+        2027
+      ],
+      "yearBasis": "model-year",
+      "evidenceIds": [
+        "mercedes-benz:glc-with-eq-technology-name"
+      ]
+    }
+  ],
+  "catalogLinks": [
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2005,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:first",
+      "year": 2005,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2006,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:first",
+      "year": 2006,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2007,
+      "makeId": 449,
+      "modelId": 1759923579,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:first",
+      "year": 2007,
+      "makeId": 449,
+      "modelId": 1759923579,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2007,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:first",
+      "year": 2007,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2008,
+      "makeId": 449,
+      "modelId": 1759923579,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:first",
+      "year": 2008,
+      "makeId": 449,
+      "modelId": 1759923579,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2008,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:first",
+      "year": 2008,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2009,
+      "makeId": 449,
+      "modelId": 1759923579,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:first",
+      "year": 2009,
+      "makeId": 449,
+      "modelId": 1759923579,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2009,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:first",
+      "year": 2009,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2010,
+      "makeId": 449,
+      "modelId": 1759923579,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:first",
+      "year": 2010,
+      "makeId": 449,
+      "modelId": 1759923579,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2010,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:first",
+      "year": 2010,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2011,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:first",
+      "year": 2011,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2011,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:first",
+      "year": 2011,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2012,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:first",
+      "year": 2012,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2012,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:first",
+      "year": 2012,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2013,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:second",
+      "year": 2013,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2014,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:second",
+      "year": 2014,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2014,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:second",
+      "year": 2014,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2015,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:second",
+      "year": 2015,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2015,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:second",
+      "year": 2015,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2016,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:second",
+      "year": 2016,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2016,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:second",
+      "year": 2016,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2017,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:second",
+      "year": 2017,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2017,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:second",
+      "year": 2017,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2018,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:second",
+      "year": 2018,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2018,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:second",
+      "year": 2018,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2019,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:second",
+      "year": 2019,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2019,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:second",
+      "year": 2019,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2020,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:third",
+      "year": 2020,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2020,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:third",
+      "year": 2020,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2021,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:third",
+      "year": 2021,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2021,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:third",
+      "year": 2021,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2022,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:third",
+      "year": 2022,
+      "makeId": 449,
+      "modelId": 2113,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2022,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:third",
+      "year": 2022,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2023,
+      "makeId": 449,
+      "modelId": 2381639218,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:third",
+      "year": 2023,
+      "makeId": 449,
+      "modelId": 2381639218,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2023,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:third",
+      "year": 2023,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 2381639218,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:third",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 2381639218,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:third",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 2381639218,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:third",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 2381639218,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:third",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 4055842621,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class",
+      "year": 2026,
+      "makeId": 449,
+      "modelId": 2381639218,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:b-class:third",
+      "year": 2026,
+      "makeId": 449,
+      "modelId": 2381639218,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-b-class-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla",
+      "year": 2013,
+      "makeId": 449,
+      "modelId": 4872427804,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla:first",
+      "year": 2013,
+      "makeId": 449,
+      "modelId": 4872427804,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla",
+      "year": 2014,
+      "makeId": 449,
+      "modelId": 4872427804,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla:first",
+      "year": 2014,
+      "makeId": 449,
+      "modelId": 4872427804,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla",
+      "year": 2015,
+      "makeId": 449,
+      "modelId": 4872427804,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla:first",
+      "year": 2015,
+      "makeId": 449,
+      "modelId": 4872427804,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla",
+      "year": 2016,
+      "makeId": 449,
+      "modelId": 4438265066,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla:first",
+      "year": 2016,
+      "makeId": 449,
+      "modelId": 4438265066,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla",
+      "year": 2017,
+      "makeId": 449,
+      "modelId": 4438265066,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla:first",
+      "year": 2017,
+      "makeId": 449,
+      "modelId": 4438265066,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla",
+      "year": 2018,
+      "makeId": 449,
+      "modelId": 4438265066,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla:first",
+      "year": 2018,
+      "makeId": 449,
+      "modelId": 4438265066,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla",
+      "year": 2019,
+      "makeId": 449,
+      "modelId": 4872427804,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-first",
+        "oem:mercedes-benz-cla-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla:first",
+      "year": 2019,
+      "makeId": 449,
+      "modelId": 4872427804,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla:second",
+      "year": 2019,
+      "makeId": 449,
+      "modelId": 4872427804,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla",
+      "year": 2020,
+      "makeId": 449,
+      "modelId": 2375563319,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla:second",
+      "year": 2020,
+      "makeId": 449,
+      "modelId": 2375563319,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla",
+      "year": 2021,
+      "makeId": 449,
+      "modelId": 2375563319,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla:second",
+      "year": 2021,
+      "makeId": 449,
+      "modelId": 2375563319,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla",
+      "year": 2022,
+      "makeId": 449,
+      "modelId": 2375563319,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla:second",
+      "year": 2022,
+      "makeId": 449,
+      "modelId": 2375563319,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla",
+      "year": 2023,
+      "makeId": 449,
+      "modelId": 2375563319,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla:second",
+      "year": 2023,
+      "makeId": 449,
+      "modelId": 2375563319,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 2375563319,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla:second",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 2375563319,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 2375563319,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-second",
+        "oem:mercedes-benz-cla-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla:second",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 2375563319,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla:third",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 2375563319,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla",
+      "year": 2026,
+      "makeId": 449,
+      "modelId": 2375563319,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla:third",
+      "year": 2026,
+      "makeId": 449,
+      "modelId": 2375563319,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-cla-third"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:cla",
+      "year": 2027,
+      "makeId": 449,
+      "modelId": 3019201177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "coverage:mercedes-benz-us-2027-epa"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqb",
+      "year": 2022,
+      "makeId": 449,
+      "modelId": 1688729225,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqb-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqb:first",
+      "year": 2022,
+      "makeId": 449,
+      "modelId": 1688729225,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqb-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqb",
+      "year": 2023,
+      "makeId": 449,
+      "modelId": 1688729225,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqb-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqb:first",
+      "year": 2023,
+      "makeId": 449,
+      "modelId": 1688729225,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqb-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqb",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 1688729225,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqb-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqb:first",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 1688729225,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqb-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqb",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 1688729225,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqb-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqb:first",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 1688729225,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqb-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqe",
+      "year": 2022,
+      "makeId": 449,
+      "modelId": 1705506844,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqe-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqe:first",
+      "year": 2022,
+      "makeId": 449,
+      "modelId": 1705506844,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqe-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqe",
+      "year": 2023,
+      "makeId": 449,
+      "modelId": 1705506844,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqe-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqe:first",
+      "year": 2023,
+      "makeId": 449,
+      "modelId": 1705506844,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqe-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqe",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 1705506844,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqe-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqe:first",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 1705506844,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqe-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqe",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 1705506844,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqe-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqe:first",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 1705506844,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqe-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqe",
+      "year": 2026,
+      "makeId": 449,
+      "modelId": 1705506844,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqe-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqe:first",
+      "year": 2026,
+      "makeId": 449,
+      "modelId": 1705506844,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqe-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqe-350-plus-suv",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 5292056591,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqe-350-plus-suv-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqe-350-plus-suv:first",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 5292056591,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqe-350-plus-suv-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqs",
+      "year": 2022,
+      "makeId": 449,
+      "modelId": 1403509702,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqs:first",
+      "year": 2022,
+      "makeId": 449,
+      "modelId": 1403509702,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqs",
+      "year": 2023,
+      "makeId": 449,
+      "modelId": 1403509702,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqs:first",
+      "year": 2023,
+      "makeId": 449,
+      "modelId": 1403509702,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqs",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 1403509702,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqs:first",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 1403509702,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqs",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 1403509702,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqs:first",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 1403509702,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqs",
+      "year": 2026,
+      "makeId": 449,
+      "modelId": 1403509702,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqs:first",
+      "year": 2026,
+      "makeId": 449,
+      "modelId": 1403509702,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqs",
+      "year": 2027,
+      "makeId": 449,
+      "modelId": 1153503736,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "coverage:mercedes-benz-us-2027-epa"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqs-450-plus-suv",
+      "year": 2023,
+      "makeId": 449,
+      "modelId": 1873135506,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-450-plus-suv-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqs-450-plus-suv:first",
+      "year": 2023,
+      "makeId": 449,
+      "modelId": 1873135506,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-450-plus-suv-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqs-450-plus-suv",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 1873135506,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-450-plus-suv-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqs-450-plus-suv:first",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 1873135506,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-450-plus-suv-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqs-450-plus-suv",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 1873135506,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-450-plus-suv-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:eqs-450-plus-suv:first",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 1873135506,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:mercedes-benz-eqs-450-plus-suv-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:g-580",
+      "year": 2023,
+      "makeId": 449,
+      "modelId": 1755053656,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-g-580-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:g-580",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 1755053656,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-g-580-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:g-580:first",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 1755053656,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-g-580-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:g-580",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 1755053656,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-g-580-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:g-580:first",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 1755053656,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-g-580-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:g-580",
+      "year": 2026,
+      "makeId": 449,
+      "modelId": 4971533494,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-g-580-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:g-580:first",
+      "year": 2026,
+      "makeId": 449,
+      "modelId": 4971533494,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-g-580-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc",
+      "year": 2015,
+      "makeId": 449,
+      "modelId": 3512100790,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc:first",
+      "year": 2015,
+      "makeId": 449,
+      "modelId": 3512100790,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc",
+      "year": 2016,
+      "makeId": 449,
+      "modelId": 2990142392,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc:first",
+      "year": 2016,
+      "makeId": 449,
+      "modelId": 2990142392,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc",
+      "year": 2017,
+      "makeId": 449,
+      "modelId": 2990142392,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc:first",
+      "year": 2017,
+      "makeId": 449,
+      "modelId": 2990142392,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc",
+      "year": 2018,
+      "makeId": 449,
+      "modelId": 2990142392,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc:first",
+      "year": 2018,
+      "makeId": 449,
+      "modelId": 2990142392,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc",
+      "year": 2019,
+      "makeId": 449,
+      "modelId": 3512100790,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc:first",
+      "year": 2019,
+      "makeId": 449,
+      "modelId": 3512100790,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc",
+      "year": 2020,
+      "makeId": 449,
+      "modelId": 5268626897,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc:first",
+      "year": 2020,
+      "makeId": 449,
+      "modelId": 5268626897,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc",
+      "year": 2021,
+      "makeId": 449,
+      "modelId": 5268626897,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc:first",
+      "year": 2021,
+      "makeId": 449,
+      "modelId": 5268626897,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc",
+      "year": 2022,
+      "makeId": 449,
+      "modelId": 5268626897,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-first",
+        "oem:mercedes-benz-glc-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc:first",
+      "year": 2022,
+      "makeId": 449,
+      "modelId": 5268626897,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc:second",
+      "year": 2022,
+      "makeId": 449,
+      "modelId": 5268626897,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc",
+      "year": 2023,
+      "makeId": 449,
+      "modelId": 5268626897,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc:second",
+      "year": 2023,
+      "makeId": 449,
+      "modelId": 5268626897,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 5268626897,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc:second",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 5268626897,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 3512100790,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc:second",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 3512100790,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc",
+      "year": 2026,
+      "makeId": 449,
+      "modelId": 5268626897,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc:second",
+      "year": 2026,
+      "makeId": 449,
+      "modelId": 5268626897,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-second"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc-400-4matic-with-eq-te",
+      "year": 2026,
+      "makeId": 449,
+      "modelId": 4120865375,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-400-4matic-with-eq-te-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc-400-4matic-with-eq-te:first",
+      "year": 2026,
+      "makeId": 449,
+      "modelId": 4120865375,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-400-4matic-with-eq-te-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc400-4matic-electric",
+      "year": 2027,
+      "makeId": 449,
+      "modelId": 2277911548,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc400-4matic-electric-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:glc400-4matic-electric:first",
+      "year": 2027,
+      "makeId": 449,
+      "modelId": 2277911548,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-glc400-4matic-electric-first"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:amg-gt-4-door-coupe:us",
+      "year": 2019,
+      "makeId": 449,
+      "modelId": 2791864033,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2019"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:amg-gt-4-door-coupe:us",
+      "year": 2020,
+      "makeId": 449,
+      "modelId": 2840461820,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2020"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:amg-gt-4-door-coupe:us",
+      "year": 2021,
+      "makeId": 449,
+      "modelId": 2840461820,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2021"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:amg-gt-4-door-coupe:us",
+      "year": 2022,
+      "makeId": 449,
+      "modelId": 2840461820,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2022"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:amg-gt-4-door-coupe:us",
+      "year": 2023,
+      "makeId": 449,
+      "modelId": 2840461820,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2023"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:amg-gt-4-door-coupe:us",
+      "year": 2024,
+      "makeId": 449,
+      "modelId": 2840461820,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2024"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:amg-gt-4-door-coupe:us",
+      "year": 2025,
+      "makeId": 449,
+      "modelId": 2840461820,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2025"
+      ]
+    },
+    {
+      "identityId": "mercedes-benz:amg-gt-4-door-coupe:us",
+      "year": 2026,
+      "makeId": 449,
+      "modelId": 2840461820,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:mercedes-benz-amg-gt-4-door-coupe-us:2026"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:mercedes-benz-b-class-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/245-series-B-Class-Sports-Tourer-2005---2008.xhtml?oid=453320",
+      "retrievedAt": "2026-11-05",
+      "note": "Mercedes-Benz Classic archive dates the pre-facelift 245 series B-Class Sports Tourer 2005-2008; European launch 2005 (Geneva premiere that spring). The facelifted car went on sale in mid-2008, so 2008 stays exact. NHTSA lists the Canadian B 200 (CVS MYR 06) through model year 2012, so 2011 and 2012 are this car even though the W246 was already on sale in Europe from November 2011. 2003 predates the car and stays outside. Bodies: five-door compact MPV hatchback. Launched 2005-06."
+    },
+    {
+      "id": "oem:mercedes-benz-b-class-first-facelift-2009",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/245-series-B-Class-Sports-Tourer-2005---2008.xhtml?oid=453320",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2008 facelift: reshaped front and rear bumpers with a wider lower intake, exterior mirrors with integrated indicator strips, and revised taillights with new inner graphics; the overall body and headlight shape stay the same."
+    },
+    {
+      "id": "oem:mercedes-benz-b-class-second",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://paultan.org/2011/08/26/all-new-mercedes-benz-b-class-officially-revealed/",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed August 2011 ahead of Frankfurt, on sale in Europe from November 2011 (maker launch page offline; dated by paultan.org, 26 Aug 2011). The US-only B-Class Electric Drive (later B250e, model years 2014-2017) is this car (Mercedes-Benz USA: https://media.mbusa.com/news/the-mercedes-benz-of-electric-vehicles). 2013 is European; the NHTSA years 2014-2019 are the Canadian B 250 (CVS MYR 12 for 2013-2014, MYR 15 for 2015-2019) and the US Electric Drive. The facelift was unveiled 12 Sept 2014 (maker page offline; dated by paultan.org) and reached Europe that winter and Canada for model year 2015, so model year 2014 is the original front and 2015 the facelift. NHTSA model year 2019 is still the Canadian W246 (CVS MYR 15), so 2019 belongs here although the W247 went on sale in Europe in February 2019. Bodies: five-door compact MPV hatchback. Launched 2011-11."
+    },
+    {
+      "id": "oem:mercedes-benz-b-class-second-facelift-2015",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://paultan.org/2014/09/12/facelifted-mercedes-benz-b-class-unveiled/",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2014 facelift: a redesigned front bumper with bigger air intakes, a wider grille with two louvres, new headlights with integrated LED daytime running lights in the style of the A- and CLA-Class, a refreshed rear bumper with an added chrome strip and new LED taillights."
+    },
+    {
+      "id": "oem:mercedes-benz-b-class-third",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://www.carscoops.com/2018/11/mercedes-benz-starts-production-2019-b-class-mpv-germany/",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed at Paris in October 2018; Rastatt production from November 2018, orders from 3 December 2018 and first deliveries in February 2019 (maker page offline; dated by Carscoops, 24 Nov 2018). The facelift was revealed in early October 2022 and could be ordered from 25 October 2022 with first deliveries early in 2023 (dated by paultan.org, 6 Oct 2022), so the European year 2023 is the facelift. NHTSA years 2020-2022 have no CVS rows; they are read as this car. Bodies: five-door compact MPV hatchback. Launched 2019-02."
+    },
+    {
+      "id": "oem:mercedes-benz-b-class-third-facelift-2023",
+      "sourceId": "trade-press-reviewed",
+      "url": "https://paultan.org/2022/10/06/2023-mercedes-benz-b-class-facelift-updated-w247-brings-revised-equipment-driver-assistance-systems/",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2022 facelift: redesigned headlights, a new front bumper and a new grille with a star pattern, and LED taillights as standard with revised inner graphics; the body is unchanged."
+    },
+    {
+      "id": "oem:mercedes-benz-cla-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/a-fresh-design-statement-1",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed at Detroit in January 2013, European sales from April 2013 (the maker's 2013 launch release is offline; Mercedes-Benz USA's 22 Sept 2016 release describes the facelift of this car). The European facelift went on sale in spring 2016, so 2016 stays exact. The C118 was revealed 8 January 2019 and went on sale in Europe in spring 2019 while the C117 ran out, so 2019 stays exact. This slug carries European registration years only. Bodies: four-door coupe saloon. Launched 2013-04."
+    },
+    {
+      "id": "oem:mercedes-benz-cla-first-facelift-2017",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/a-fresh-design-statement-1",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2016 facelift: new front and rear bumpers, a black diamond grille as standard, LED headlights available and new rear-light graphics; the body is unchanged."
+    },
+    {
+      "id": "oem:mercedes-benz-cla-second",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/the-new-mercedes-benz-cla-coupe",
+      "retrievedAt": "2026-11-05",
+      "note": "World premiere at CES on 8 January 2019 (Mercedes-Benz USA release of that date); European sales from spring 2019. The facelift was revealed 18 January 2023 and reached European dealers in spring 2023, so 2023 stays exact. The C174 went on sale in Europe in 2025 while the C118 ran out, so 2025 stays exact. Bodies: four-door coupe saloon. Launched 2019-05."
+    },
+    {
+      "id": "oem:mercedes-benz-cla-second-facelift-2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/express-your-drive-the-new-mercedes-benz-cla",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2023 facelift: a new grille with a three-dimensional star pattern, a reshaped front apron, LED High Performance headlights as standard with new inner graphics, and a new rear diffuser; the body is unchanged."
+    },
+    {
+      "id": "oem:mercedes-benz-cla-third",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/the-all-new-mercedes-benz-cla-gorgeous-effortless-intuitive-and-flexible",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed 13 March 2025; orders in Europe from the end of April 2025 and series production at Rastatt confirmed 4 June 2025 (electrive.com, 4 Jun 2025), with first European deliveries in summer 2025. Electric and 48-volt hybrid versions share this body. In the US the C118 stays on sale beside it for model year 2026 (CVS lists MYR 21 beside MYR 26), but this slug carries European registrations, where 2026 is this car only. Bodies: four-door coupe saloon. Launched 2025-06."
+    },
+    {
+      "id": "oem:mercedes-benz-eqb-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/the-new-eqb-family-size-electric-mobility",
+      "retrievedAt": "2026-11-05",
+      "note": "Premiered in Shanghai in April 2021; the maker's 5 Sept 2021 release says it launches in Europe and China at the end of 2021 (US in 2022). The facelift was presented 24 August 2023 at the IAA (US model year 2024, first half of 2024); European deliveries of the updated car began around the turn of 2023/2024, so 2023 is read as the original front and 2024 as the facelift. Bodies: five-door compact SUV, five or seven seats. Launched 2021-12."
+    },
+    {
+      "id": "oem:mercedes-benz-eqb-first-facelift-2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/a-new-look-and-even-more-intelligence-eqb-upgraded-throughout",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2023 facelift: the black-panel grille gains a three-dimensional star pattern, a light band links the headlights' daytime running lights, a new front bumper with high-gloss black trim in the outer recesses, and revised taillight inner graphics."
+    },
+    {
+      "id": "oem:mercedes-benz-eqe-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/the-eqe-the-new-business-avant-garde",
+      "retrievedAt": "2026-11-05",
+      "note": "World premiere at the IAA in Munich in September 2021; the maker says the staggered global launch begins mid-2022. Mercedes' 2024 update package for the EQS (chrome-slat grille and standing star) was not carried over to the EQE as a visible facelift, and the model-line updates for 2025 and 2026 list only drivetrains, wheels and paints, so 2022-2026 are one front. Bodies: four-door saloon. Launched 2022-06."
+    },
+    {
+      "id": "oem:mercedes-benz-eqe-350-plus-suv-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/the-new-eqe-suv-high-tech-and-luxury-meet-versatility",
+      "retrievedAt": "2026-11-05",
+      "note": "World premiere 16 October 2022; production at Tuscaloosa from December 2022 and European sales from early 2023. No visible facelift through the 2025 catalog year: the US model-line updates for 2026 and 2027 list only drivetrains, wheels and paints. Bodies: five-door SUV. Launched 2023-02."
+    },
+    {
+      "id": "oem:mercedes-benz-eqs-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/the-eqs-design-for-all-the-senses",
+      "retrievedAt": "2026-11-05",
+      "note": "Digital world premiere 15 April 2021; European sales from August 2021 (the 2021 year is not in this slug). The first update was announced 10 April 2024 (Mercedes-Benz press information, Switzerland) and could be ordered from 25 April 2024, so 2024 sold both fronts and stays exact. The second, larger update was revealed 13 April 2026 as US model year 2027 (US dealers in the second half of 2026); this slug is European registrations, so 2026 sold both and stays exact. No 2027 catalog year yet. Bodies: five-door liftback saloon. Launched 2021-08."
+    },
+    {
+      "id": "oem:mercedes-benz-eqs-first-facelift-2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mercedes-benz.ch/download/927ab2de-280a-478c-be35-e6319184c34f/240410-en-pi-mercedes-benz-eqs-update-2024.pdf",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2024 facelift: the black panel gains flush horizontal chrome slats, a standing three-pointed star now sits on the bonnet instead of the flat star in the grille, and the B-pillar vents get chrome frames; the body and lights are unchanged."
+    },
+    {
+      "id": "oem:mercedes-benz-eqs-first-facelift-2027",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/the-new-mercedes-benz-eqs-smarter-than-ever-travel-further-than-ever",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2026 facelift: a new bonnet with power domes and an illuminated standing star, a black grille with wide chrome slats over a backlit star pattern, headlights and light strip blended into one unit with two star emblems in the daytime running lights, a new front bumper with outer intakes, a rear bumper with a more pronounced diffuser and a full-width chrome strip, and new helix inner graphics in the rear light strip."
+    },
+    {
+      "id": "oem:mercedes-benz-eqs-450-plus-suv-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/the-eqs-suv-redefined-suv-luxury",
+      "retrievedAt": "2026-11-05",
+      "note": "World premiere 19 April 2022; production at Tuscaloosa from August 2022, sales in Europe and the US from autumn 2022. The 2024 chrome-slat grille and standing-star update was given to the EQS saloon only; the US model-line updates for 2026 and 2027 list drivetrains, roof rails, wheels and paints, so 2023-2025 are one front. Bodies: five-door large SUV, five or seven seats. Launched 2022-10."
+    },
+    {
+      "id": "oem:mercedes-benz-g-580-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/the-gelandewagen-electrified",
+      "retrievedAt": "2026-11-05",
+      "note": "World premiere 24 April 2024 (Mercedes-Benz USA release of that date), on the facelifted W465 G-Class body presented in early 2024; Europe orders from the premiere, first deliveries in the second half of 2024, US model year 2025 (EDITION ONE). The 2023 catalog year predates the electric G-Class and stays outside the generation. Bodies: five-door boxy off-road SUV. Launched 2024-09."
+    },
+    {
+      "id": "oem:mercedes-benz-glc-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/the-redesigned-mercedes-benz-glc",
+      "retrievedAt": "2026-11-05",
+      "note": "World premiere June 2015, launched in the fall of 2015 (per the maker's 27 Feb 2019 release). The facelift premiered at Geneva in March 2019 and reached European dealers in mid-2019, so 2019 stays exact. Moved from data/render-group-overrides.json, which kept 2015-2019 in one group and left 2020-2023 unlisted. Bodies: five-door SUV. Launched 2015-09."
+    },
+    {
+      "id": "oem:mercedes-benz-glc-first-facelift-2020",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/the-redesigned-mercedes-benz-glc",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2019 facelift: new front and rear bumpers, a new grille, flatter LED High Performance headlights as standard, and redesigned all-LED taillights with new inner graphics."
+    },
+    {
+      "id": "oem:mercedes-benz-glc-second",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/the-new-mercedes-benz-glc-dynamic-powerful-and-exclusively-with-electrified-drive",
+      "retrievedAt": "2026-11-05",
+      "note": "World premiere 1 June 2022 (maker release of that date), European sales from summer 2022 while the X253 ran out, so 2022 stays exact. This slug is the combustion and plug-in hybrid GLC: the electric GLC revealed at the IAA in September 2025 is a different car sold beside it (mercedes-benz/glc-400-4matic-with-eq-te and mercedes-benz/glc400-4matic-electric), so 2026 stays the X254. No facelift through 2026; trade press expects the X254 facelift in 2027. Bodies: five-door SUV. Launched 2022-06."
+    },
+    {
+      "id": "oem:mercedes-benz-glc-400-4matic-with-eq-te-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/face-of-the-future-a-new-era-of-iconic-design-at-mercedes-benz-starts-with-all-new-electric-glc",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed on the eve of the IAA in Munich (world premiere 7 September 2025; maker release of 4 Aug 2025 announces it); built in Bremen. Paultan.org's preview names it X540. It is a different car from the combustion X254 GLC (mercedes-benz/glc) and sold beside it; Mercedes-Benz USA lists the GLC 400 4MATIC Electric as model year 2027, at US dealers from fall 2026, with European sales from 2026. Bodies: five-door electric SUV. Launched 2026-01."
+    },
+    {
+      "id": "oem:mercedes-benz-glc400-4matic-electric-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/face-of-the-future-a-new-era-of-iconic-design-at-mercedes-benz-starts-with-all-new-electric-glc",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed on the eve of the IAA in Munich (world premiere 7 September 2025; maker release of 4 Aug 2025 announces it); built in Bremen. Paultan.org's preview names it X540. It is a different car from the combustion X254 GLC (mercedes-benz/glc) and sold beside it; Mercedes-Benz USA lists the GLC 400 4MATIC Electric as model year 2027, at US dealers from fall 2026, with European sales from 2026. Bodies: five-door electric SUV. Launched 2026-01."
+    },
+    {
+      "id": "mercedes-benz:glc-with-eq-technology-name",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/face-of-the-future-a-new-era-of-iconic-design-at-mercedes-benz-starts-with-all-new-electric-glc",
+      "retrievedAt": "2026-11-09",
+      "note": "The maker release names the electric X540 'the all-new Mercedes-Benz GLC with EQ Technology' (also 'the new GLC with EQ Technology'). The registers abbreviate it (RDW 'GLC 400 4MATIC WITH EQ TE', 2026) or call it 'GLC400 4matic electric' (US, model year 2027). The name is lexical only: it selects the X540 line for the requested year and never the combustion/plug-in X254 GLC (mercedes-benz/glc). Mercedes-Benz USA sells the car from model year 2027, so a 2026 model year is the European car on sale from 2026. No manufacturer source names an X540 'GLC 250'; the RDW-only 'GLC 250 ELECTRIC' row stays unattached."
+    },
+    {
+      "id": "oem:mercedes-benz-glc-x254-front",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/the-new-mercedes-benz-glc-dynamic-powerful-and-exclusively-with-electrified-drive",
+      "retrievedAt": "2026-11-12",
+      "note": "Mercedes-Benz release for the GLC revealed on 1 June 2022: a redesigned front end with headlamps that connect directly to the radiator grille; the grille has a chrome surround and a louvre in matte grey, with the star pattern on the AMG Line."
+    },
+    {
+      "id": "oem:mercedes-benz-glc-electric-front",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/face-of-the-future-a-new-era-of-iconic-design-at-mercedes-benz-starts-with-all-new-electric-glc",
+      "retrievedAt": "2026-11-12",
+      "note": "Mercedes-Benz release, 4 August 2025: the all-new electric GLC (GLC with EQ Technology, world premiere 7 September 2025) is the first Mercedes-Benz with the reimagined grille: a wide chrome frame, a smoked-glass-look lattice and integrated contour lighting. Mercedes-Benz calls it an all-new car, not a revision of the GLC of 2022."
+    },
+    {
+      "id": "oem:mercedes-benz-amg-gt-4-door-coupe-us:2019",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/2019-mercedes-amg-gt-53-4-door-coupe-specifications",
+      "retrievedAt": "2026-12-09",
+      "note": "Mercedes-Benz USA explicitly identifies the AMG GT 4-Door Coupe body family for model year 2019, distinct from the two-door AMG GT. This establishes a model-line name and year only, not visual equivalence among its performance variants. The existing RDW catalog name AMG GT 4-DOOR (COUPE)-CLASS expresses this four-door body family; the US marketing name is linked to that published row rather than adding another 2019 row."
+    },
+    {
+      "id": "oem:mercedes-benz-amg-gt-4-door-coupe-us:2020",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/2020-mercedes-amg-gt-53-4-door-coupe-specifications",
+      "retrievedAt": "2026-12-09",
+      "note": "Mercedes-Benz USA explicitly identifies the AMG GT 4-Door Coupe body family for model year 2020, distinct from the two-door AMG GT. This establishes a model-line name and year only, not visual equivalence among its performance variants."
+    },
+    {
+      "id": "oem:mercedes-benz-amg-gt-4-door-coupe-us:2021",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/new-2021-mercedes-amg-gt-43-4-door-coupe-offers-an-additional-entry-point-to-the-amg-gt-performance-car-family",
+      "retrievedAt": "2026-12-09",
+      "note": "Mercedes-Benz USA explicitly identifies the AMG GT 4-Door Coupe body family for model year 2021, distinct from the two-door AMG GT. This establishes a model-line name and year only, not visual equivalence among its performance variants."
+    },
+    {
+      "id": "oem:mercedes-benz-amg-gt-4-door-coupe-us:2022",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/mercedes-amg-gt-4-door-coupe-receives-updates-and-new-individualization-options",
+      "retrievedAt": "2026-12-09",
+      "note": "Mercedes-Benz USA explicitly identifies the AMG GT 4-Door Coupe body family for model year 2022, distinct from the two-door AMG GT. This establishes a model-line name and year only, not visual equivalence among its performance variants."
+    },
+    {
+      "id": "oem:mercedes-benz-amg-gt-4-door-coupe-us:2023",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/2023-mercedes-benz-model-line-updates",
+      "retrievedAt": "2026-12-09",
+      "note": "Mercedes-Benz USA explicitly identifies the AMG GT 4-Door Coupe body family for model year 2023, distinct from the two-door AMG GT. This establishes a model-line name and year only, not visual equivalence among its performance variants."
+    },
+    {
+      "id": "oem:mercedes-benz-amg-gt-4-door-coupe-us:2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/2024-mercedes-amg-gt-63-s-e-performance-4-door-coupe-quick-reference-guide",
+      "retrievedAt": "2026-12-09",
+      "note": "Mercedes-Benz USA explicitly identifies the AMG GT 4-Door Coupe body family for model year 2024, distinct from the two-door AMG GT. This establishes a model-line name and year only, not visual equivalence among its performance variants."
+    },
+    {
+      "id": "oem:mercedes-benz-amg-gt-4-door-coupe-us:2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/2025-mercedes-benz-model-line-updates",
+      "retrievedAt": "2026-12-09",
+      "note": "Mercedes-Benz USA explicitly identifies the AMG GT 4-Door Coupe body family for model year 2025, distinct from the two-door AMG GT. This establishes a model-line name and year only, not visual equivalence among its performance variants."
+    },
+    {
+      "id": "oem:mercedes-benz-amg-gt-4-door-coupe-us:2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/2026-mercedes-benz-model-line-updates",
+      "retrievedAt": "2026-12-09",
+      "note": "Mercedes-Benz USA explicitly identifies the AMG GT 4-Door Coupe body family for model year 2026, distinct from the two-door AMG GT. This establishes a model-line name and year only, not visual equivalence among its performance variants."
+    },
+    {
+      "id": "coverage:mercedes-benz-us-2027-epa",
+      "sourceId": "fueleconomy-us",
+      "url": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+      "retrievedAt": "2027-01-01",
+      "note": "EPA lists the CLA 220, CLA250 Plus with EQ Tech and CLA350 4matic with EQ Tech, and the EQS 500 4matic and EQS 580 4matic sedans, for US model year 2027. Dates the line names only; asserts no generation, facelift or visual equivalence."
+    }
+  ],
+  "visualCompatibility": [
+    {
+      "id": "deny:mercedes-benz-glc-vs-glc-with-eq-technology-2026:a",
+      "requestedVisualIdentityId": "mercedes-benz:glc:second:documented",
+      "assetVisualIdentityId": "mercedes-benz:glc-400-4matic-with-eq-te:first:documented",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-x254-front",
+        "oem:mercedes-benz-glc-electric-front"
+      ],
+      "rationale": "Same name, different cars sold side by side: the GLC with EQ Technology is an all-new electric car with the reimagined chrome-framed grille and its own body, not the GLC of 2022 with headlamps joined to the radiator grille.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-twins"
+    },
+    {
+      "id": "deny:mercedes-benz-glc-vs-glc-with-eq-technology-2026:b",
+      "requestedVisualIdentityId": "mercedes-benz:glc-400-4matic-with-eq-te:first:documented",
+      "assetVisualIdentityId": "mercedes-benz:glc:second:documented",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-x254-front",
+        "oem:mercedes-benz-glc-electric-front"
+      ],
+      "rationale": "Same name, different cars sold side by side: the GLC with EQ Technology is an all-new electric car with the reimagined chrome-framed grille and its own body, not the GLC of 2022 with headlamps joined to the radiator grille.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-twins"
+    },
+    {
+      "id": "deny:mercedes-benz-glc-vs-glc-electric-2027:a",
+      "requestedVisualIdentityId": "mercedes-benz:glc:second:documented",
+      "assetVisualIdentityId": "mercedes-benz:glc400-4matic-electric:first:documented",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-x254-front",
+        "oem:mercedes-benz-glc-electric-front"
+      ],
+      "rationale": "Same name, different cars sold side by side: the GLC with EQ Technology is an all-new electric car with the reimagined chrome-framed grille and its own body, not the GLC of 2022 with headlamps joined to the radiator grille.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-twins"
+    },
+    {
+      "id": "deny:mercedes-benz-glc-vs-glc-electric-2027:b",
+      "requestedVisualIdentityId": "mercedes-benz:glc400-4matic-electric:first:documented",
+      "assetVisualIdentityId": "mercedes-benz:glc:second:documented",
+      "decision": "deny",
+      "evidenceIds": [
+        "oem:mercedes-benz-glc-x254-front",
+        "oem:mercedes-benz-glc-electric-front"
+      ],
+      "rationale": "Same name, different cars sold side by side: the GLC with EQ Technology is an all-new electric car with the reimagined chrome-framed grille and its own body, not the GLC of 2022 with headlamps joined to the radiator grille.",
+      "reviewedBy": "vehicle-db data review",
+      "reviewedAt": "2026-11-12",
+      "revision": "2026-11-12-twins"
+    }
+  ]
+}

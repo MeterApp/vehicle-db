@@ -1,0 +1,2528 @@
+{
+  "make": "PORSCHE",
+  "makeId": 584,
+  "identities": [
+    {
+      "id": "porsche:macan",
+      "kind": "line",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Macan",
+      "names": [
+        "Macan"
+      ],
+      "evidenceIds": [
+        "porsche:macan-name"
+      ]
+    },
+    {
+      "id": "porsche:cayenne",
+      "kind": "line",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Cayenne",
+      "names": [],
+      "evidenceIds": [
+        "coverage:porsche:cayenne"
+      ]
+    },
+    {
+      "id": "porsche:cayenne:2026",
+      "kind": "generation",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Cayenne Electric generation",
+      "names": [],
+      "evidenceIds": [
+        "coverage:porsche:cayenne",
+        "oem:porsche-cayenne-electric-2027"
+      ],
+      "years": [
+        2026,
+        2027
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "parentId": "porsche:cayenne"
+    },
+    {
+      "id": "porsche:cayenne:2026:distinct",
+      "kind": "derivative",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Cayenne Electric",
+      "names": [
+        "Cayenne Electric"
+      ],
+      "evidenceIds": [
+        "coverage:porsche:cayenne"
+      ],
+      "bodyStyle": "Electric SUV",
+      "parentId": "porsche:cayenne:2026"
+    },
+    {
+      "id": "porsche:cayenne:2026:distinct:appearance",
+      "kind": "visual",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Cayenne Electric original appearance",
+      "names": [],
+      "evidenceIds": [
+        "coverage:porsche:cayenne"
+      ],
+      "appearanceRevision": "Original documented 2026 appearance",
+      "parentId": "porsche:cayenne:2026:distinct"
+    },
+    {
+      "id": "porsche:cayenne:first",
+      "kind": "generation",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "porsche:cayenne",
+      "evidenceIds": [
+        "oem:porsche-cayenne-first"
+      ],
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "E1"
+      ]
+    },
+    {
+      "id": "porsche:cayenne:first:original",
+      "kind": "visual",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Porsche Cayenne first generation original",
+      "names": [],
+      "parentId": "porsche:cayenne:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:porsche-cayenne-first"
+      ],
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "porsche:cayenne:first:facelift-2008",
+      "kind": "visual",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Porsche Cayenne first generation 2008 facelift",
+      "names": [],
+      "parentId": "porsche:cayenne:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:porsche-cayenne-first",
+        "oem:porsche-cayenne-first-facelift-2008"
+      ],
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "porsche:cayenne:second",
+      "kind": "generation",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Second generation",
+      "names": [],
+      "parentId": "porsche:cayenne",
+      "evidenceIds": [
+        "oem:porsche-cayenne-second"
+      ],
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "E2"
+      ]
+    },
+    {
+      "id": "porsche:cayenne:second:original",
+      "kind": "visual",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Porsche Cayenne second generation original",
+      "names": [],
+      "parentId": "porsche:cayenne:second",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:porsche-cayenne-second"
+      ],
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "porsche:cayenne:second:facelift-2015",
+      "kind": "visual",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Porsche Cayenne second generation 2015 facelift",
+      "names": [],
+      "parentId": "porsche:cayenne:second",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:porsche-cayenne-second",
+        "oem:porsche-cayenne-second-facelift-2015"
+      ],
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "porsche:cayenne:third",
+      "kind": "generation",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Third generation",
+      "names": [],
+      "parentId": "porsche:cayenne",
+      "evidenceIds": [
+        "oem:porsche-cayenne-third"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "E3"
+      ]
+    },
+    {
+      "id": "porsche:cayenne:third:original",
+      "kind": "visual",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Porsche Cayenne third generation original",
+      "names": [],
+      "parentId": "porsche:cayenne:third",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:porsche-cayenne-third"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "porsche:cayenne:third:facelift-2024",
+      "kind": "visual",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Porsche Cayenne third generation 2024 facelift",
+      "names": [],
+      "parentId": "porsche:cayenne:third",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:porsche-cayenne-third",
+        "oem:porsche-cayenne-third-facelift-2024"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "porsche:cayenne-coupe",
+      "kind": "line",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Cayenne Coupe",
+      "names": [
+        "Cayenne Coupe"
+      ],
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "id": "porsche:cayenne-coupe:first",
+      "kind": "generation",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "porsche:cayenne-coupe",
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "E3"
+      ]
+    },
+    {
+      "id": "porsche:cayenne-coupe:first:original",
+      "kind": "visual",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Porsche Cayenne Coupe first generation original",
+      "names": [],
+      "parentId": "porsche:cayenne-coupe:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "porsche:cayenne-coupe:first:facelift-2024",
+      "kind": "visual",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Porsche Cayenne Coupe first generation 2024 facelift",
+      "names": [],
+      "parentId": "porsche:cayenne-coupe:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first",
+        "oem:porsche-cayenne-coupe-first-facelift-2024"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "porsche:macan:first",
+      "kind": "generation",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "porsche:macan",
+      "evidenceIds": [
+        "oem:porsche-macan-first"
+      ],
+      "years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "95B"
+      ]
+    },
+    {
+      "id": "porsche:macan:first:original",
+      "kind": "visual",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Porsche Macan first generation original",
+      "names": [],
+      "parentId": "porsche:macan:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:porsche-macan-first"
+      ],
+      "years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "porsche:macan:first:facelift-2019",
+      "kind": "visual",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Porsche Macan first generation 2019 facelift",
+      "names": [],
+      "parentId": "porsche:macan:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:porsche-macan-first",
+        "oem:porsche-macan-first-facelift-2019"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "porsche:macan:first:facelift-2022",
+      "kind": "visual",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Porsche Macan first generation 2022 facelift",
+      "names": [],
+      "parentId": "porsche:macan:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:porsche-macan-first",
+        "oem:porsche-macan-first-facelift-2022"
+      ],
+      "years": [
+        2022,
+        2023
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "porsche:macan-4-electric",
+      "kind": "line",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Macan 4 Electric",
+      "names": [
+        "Macan 4 Electric"
+      ],
+      "evidenceIds": [
+        "oem:porsche-macan-4-electric-first"
+      ]
+    },
+    {
+      "id": "porsche:macan-4-electric:first",
+      "kind": "generation",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "porsche:macan-4-electric",
+      "evidenceIds": [
+        "oem:porsche-macan-4-electric-first"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "porsche:macan-electric",
+      "kind": "line",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Macan Electric",
+      "names": [
+        "Macan Electric"
+      ],
+      "evidenceIds": [
+        "oem:porsche-macan-electric-first"
+      ]
+    },
+    {
+      "id": "porsche:macan-electric:first",
+      "kind": "generation",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "porsche:macan-electric",
+      "evidenceIds": [
+        "oem:porsche-macan-electric-first"
+      ],
+      "years": [
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "porsche:macan-turbo-electric",
+      "kind": "line",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "Macan Turbo Electric",
+      "names": [
+        "Macan Turbo Electric"
+      ],
+      "evidenceIds": [
+        "oem:porsche-macan-turbo-electric-first"
+      ]
+    },
+    {
+      "id": "porsche:macan-turbo-electric:first",
+      "kind": "generation",
+      "makeId": 584,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "porsche:macan-turbo-electric",
+      "evidenceIds": [
+        "oem:porsche-macan-turbo-electric-first"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "porsche:taycan",
+      "kind": "line",
+      "makeId": 584,
+      "vehicleTypeId": 2,
+      "name": "Taycan",
+      "names": [
+        "Taycan"
+      ],
+      "evidenceIds": [
+        "oem:porsche-taycan-first"
+      ]
+    },
+    {
+      "id": "porsche:taycan:first",
+      "kind": "generation",
+      "makeId": 584,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "porsche:taycan",
+      "evidenceIds": [
+        "oem:porsche-taycan-first"
+      ],
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "Y1A"
+      ]
+    },
+    {
+      "id": "porsche:taycan:first:original",
+      "kind": "visual",
+      "makeId": 584,
+      "vehicleTypeId": 2,
+      "name": "Porsche Taycan first generation original",
+      "names": [],
+      "parentId": "porsche:taycan:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:porsche-taycan-first"
+      ],
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "porsche:taycan:first:facelift-2025",
+      "kind": "visual",
+      "makeId": 584,
+      "vehicleTypeId": 2,
+      "name": "Porsche Taycan first generation 2025 facelift",
+      "names": [],
+      "parentId": "porsche:taycan:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:porsche-taycan-first",
+        "oem:porsche-taycan-first-facelift-2025"
+      ],
+      "years": [
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "porsche:taycan-sport-turismo",
+      "kind": "line",
+      "makeId": 584,
+      "vehicleTypeId": 2,
+      "name": "Taycan Sport Turismo",
+      "names": [
+        "TAYCAN SPORT TURISMO"
+      ],
+      "evidenceIds": [
+        "oem:porsche-taycan-sport-turismo-first"
+      ]
+    },
+    {
+      "id": "porsche:taycan-sport-turismo:first",
+      "kind": "generation",
+      "makeId": 584,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "porsche:taycan-sport-turismo",
+      "evidenceIds": [
+        "oem:porsche-taycan-sport-turismo-first"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "Y1B"
+      ]
+    },
+    {
+      "id": "porsche:taycan-sport-turismo:first:original",
+      "kind": "visual",
+      "makeId": 584,
+      "vehicleTypeId": 2,
+      "name": "Porsche Taycan Sport Turismo first generation original",
+      "names": [],
+      "parentId": "porsche:taycan-sport-turismo:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:porsche-taycan-sport-turismo-first"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "porsche:taycan-sport-turismo:first:facelift-2025",
+      "kind": "visual",
+      "makeId": 584,
+      "vehicleTypeId": 2,
+      "name": "Porsche Taycan Sport Turismo first generation 2025 facelift",
+      "names": [],
+      "parentId": "porsche:taycan-sport-turismo:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:porsche-taycan-sport-turismo-first",
+        "oem:porsche-taycan-sport-turismo-first-facelift-2025"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "porsche:taycan-turbo-cross-turismo",
+      "kind": "line",
+      "makeId": 584,
+      "vehicleTypeId": 2,
+      "name": "Taycan Cross Turismo",
+      "names": [
+        "Taycan Turbo Cross Turismo"
+      ],
+      "evidenceIds": [
+        "oem:porsche-taycan-turbo-cross-turismo-first"
+      ]
+    },
+    {
+      "id": "porsche:taycan-turbo-cross-turismo:first",
+      "kind": "generation",
+      "makeId": 584,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "porsche:taycan-turbo-cross-turismo",
+      "evidenceIds": [
+        "oem:porsche-taycan-turbo-cross-turismo-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "Y1B"
+      ]
+    },
+    {
+      "id": "porsche:taycan-turbo-cross-turismo:first:original",
+      "kind": "visual",
+      "makeId": 584,
+      "vehicleTypeId": 2,
+      "name": "Porsche Taycan Cross Turismo first generation original",
+      "names": [],
+      "parentId": "porsche:taycan-turbo-cross-turismo:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:porsche-taycan-turbo-cross-turismo-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "porsche:taycan-turbo-cross-turismo:first:facelift-2025",
+      "kind": "visual",
+      "makeId": 584,
+      "vehicleTypeId": 2,
+      "name": "Porsche Taycan Cross Turismo first generation 2025 facelift",
+      "names": [],
+      "parentId": "porsche:taycan-turbo-cross-turismo:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:porsche-taycan-turbo-cross-turismo-first",
+        "oem:porsche-taycan-turbo-cross-turismo-first-facelift-2025"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    }
+  ],
+  "aliases": [
+    {
+      "text": "maccane",
+      "targetId": "porsche:macan",
+      "kind": "misspelling",
+      "evidenceIds": [
+        "porsche:macan-name"
+      ]
+    }
+  ],
+  "catalogLinks": [
+    {
+      "identityId": "porsche:macan",
+      "year": 2015,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "porsche:macan-name"
+      ]
+    },
+    {
+      "identityId": "porsche:macan",
+      "year": 2016,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "porsche:macan-name"
+      ]
+    },
+    {
+      "identityId": "porsche:macan",
+      "year": 2017,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "porsche:macan-name"
+      ]
+    },
+    {
+      "identityId": "porsche:macan",
+      "year": 2018,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "porsche:macan-name"
+      ]
+    },
+    {
+      "identityId": "porsche:macan",
+      "year": 2019,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "porsche:macan-name"
+      ]
+    },
+    {
+      "identityId": "porsche:macan",
+      "year": 2020,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "porsche:macan-name"
+      ]
+    },
+    {
+      "identityId": "porsche:macan",
+      "year": 2021,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "porsche:macan-name"
+      ]
+    },
+    {
+      "identityId": "porsche:macan",
+      "year": 2022,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "porsche:macan-name"
+      ]
+    },
+    {
+      "identityId": "porsche:macan",
+      "year": 2023,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "porsche:macan-name"
+      ]
+    },
+    {
+      "identityId": "porsche:macan",
+      "year": 2024,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "porsche:macan-name"
+      ]
+    },
+    {
+      "identityId": "porsche:macan",
+      "year": 2025,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "porsche:macan-name"
+      ]
+    },
+    {
+      "identityId": "porsche:macan",
+      "year": 2026,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "porsche:macan-name"
+      ]
+    },
+    {
+      "identityId": "porsche:macan",
+      "year": 2027,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "porsche:macan-name"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:2026:distinct",
+      "year": 2026,
+      "makeId": 584,
+      "modelId": 1040654207,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "coverage:porsche:cayenne"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:2026:distinct",
+      "year": 2027,
+      "makeId": 584,
+      "modelId": 1040654207,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-electric-2027"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2003,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:first",
+      "year": 2003,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2004,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:first",
+      "year": 2004,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2005,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:first",
+      "year": 2005,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2006,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:first",
+      "year": 2006,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2007,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:first",
+      "year": 2007,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2008,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:first",
+      "year": 2008,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2009,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:first",
+      "year": 2009,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2010,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:first",
+      "year": 2010,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2011,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-second"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:second",
+      "year": 2011,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-second"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2012,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-second"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:second",
+      "year": 2012,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-second"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2013,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-second"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:second",
+      "year": 2013,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-second"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2014,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-second"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:second",
+      "year": 2014,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-second"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2015,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-second"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:second",
+      "year": 2015,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-second"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2016,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-second"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:second",
+      "year": 2016,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-second"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2017,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-second"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:second",
+      "year": 2017,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-second"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2018,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-second"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:second",
+      "year": 2018,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-second"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2019,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-third"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:third",
+      "year": 2019,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-third"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2020,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-third"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:third",
+      "year": 2020,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-third"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2021,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-third"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:third",
+      "year": 2021,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-third"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2022,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-third"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:third",
+      "year": 2022,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-third"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2023,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-third"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:third",
+      "year": 2023,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-third"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2024,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-third"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:third",
+      "year": 2024,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-third"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2025,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-third"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne:third",
+      "year": 2025,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-third"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2026,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-first",
+        "oem:porsche-cayenne-second",
+        "oem:porsche-cayenne-third"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne",
+      "year": 2027,
+      "makeId": 584,
+      "modelId": 7895,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-first",
+        "oem:porsche-cayenne-second",
+        "oem:porsche-cayenne-third"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe",
+      "year": 2020,
+      "makeId": 584,
+      "modelId": 3807925062,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe:first",
+      "year": 2020,
+      "makeId": 584,
+      "modelId": 3807925062,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe",
+      "year": 2021,
+      "makeId": 584,
+      "modelId": 3807925062,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe:first",
+      "year": 2021,
+      "makeId": 584,
+      "modelId": 3807925062,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe",
+      "year": 2022,
+      "makeId": 584,
+      "modelId": 3807925062,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe:first",
+      "year": 2022,
+      "makeId": 584,
+      "modelId": 3807925062,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe",
+      "year": 2023,
+      "makeId": 584,
+      "modelId": 1101256102,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe:first",
+      "year": 2023,
+      "makeId": 584,
+      "modelId": 1101256102,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe",
+      "year": 2024,
+      "makeId": 584,
+      "modelId": 1101256102,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe:first",
+      "year": 2024,
+      "makeId": 584,
+      "modelId": 1101256102,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe",
+      "year": 2025,
+      "makeId": 584,
+      "modelId": 1101256102,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe:first",
+      "year": 2025,
+      "makeId": 584,
+      "modelId": 1101256102,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe",
+      "year": 2026,
+      "makeId": 584,
+      "modelId": 1101256102,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:cayenne-coupe:first",
+      "year": 2026,
+      "makeId": 584,
+      "modelId": 1101256102,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-cayenne-coupe-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan",
+      "year": 2014,
+      "makeId": 584,
+      "modelId": 1156003451,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan:first",
+      "year": 2014,
+      "makeId": 584,
+      "modelId": 1156003451,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan:first",
+      "year": 2015,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan:first",
+      "year": 2016,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan:first",
+      "year": 2017,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan:first",
+      "year": 2018,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan:first",
+      "year": 2019,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan:first",
+      "year": 2020,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan:first",
+      "year": 2021,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan:first",
+      "year": 2022,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan:first",
+      "year": 2023,
+      "makeId": 584,
+      "modelId": 8031,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan-4-electric",
+      "year": 2024,
+      "makeId": 584,
+      "modelId": 2383361408,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-4-electric-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan-4-electric:first",
+      "year": 2024,
+      "makeId": 584,
+      "modelId": 2383361408,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-4-electric-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan-4-electric",
+      "year": 2025,
+      "makeId": 584,
+      "modelId": 2383361408,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-4-electric-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan-4-electric:first",
+      "year": 2025,
+      "makeId": 584,
+      "modelId": 2383361408,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-4-electric-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan-4-electric",
+      "year": 2026,
+      "makeId": 584,
+      "modelId": 2383361408,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-4-electric-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan-4-electric:first",
+      "year": 2026,
+      "makeId": 584,
+      "modelId": 2383361408,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-4-electric-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan-electric",
+      "year": 2025,
+      "makeId": 584,
+      "modelId": 1118841964,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-electric-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan-electric:first",
+      "year": 2025,
+      "makeId": 584,
+      "modelId": 1118841964,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-electric-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan-electric",
+      "year": 2026,
+      "makeId": 584,
+      "modelId": 1118841964,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-electric-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan-electric:first",
+      "year": 2026,
+      "makeId": 584,
+      "modelId": 1118841964,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-electric-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan-electric",
+      "year": 2027,
+      "makeId": 584,
+      "modelId": 1118841964,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "epa:porsche-macan-electric-2027"
+      ]
+    },
+    {
+      "identityId": "porsche:macan-turbo-electric",
+      "year": 2024,
+      "makeId": 584,
+      "modelId": 1403642732,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-turbo-electric-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan-turbo-electric:first",
+      "year": 2024,
+      "makeId": 584,
+      "modelId": 1403642732,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-turbo-electric-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan-turbo-electric",
+      "year": 2025,
+      "makeId": 584,
+      "modelId": 1403642732,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-turbo-electric-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan-turbo-electric:first",
+      "year": 2025,
+      "makeId": 584,
+      "modelId": 1403642732,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-turbo-electric-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan-turbo-electric",
+      "year": 2026,
+      "makeId": 584,
+      "modelId": 1403642732,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-turbo-electric-first"
+      ]
+    },
+    {
+      "identityId": "porsche:macan-turbo-electric:first",
+      "year": 2026,
+      "makeId": 584,
+      "modelId": 1403642732,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:porsche-macan-turbo-electric-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan",
+      "year": 2020,
+      "makeId": 584,
+      "modelId": 28090,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan:first",
+      "year": 2020,
+      "makeId": 584,
+      "modelId": 28090,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan",
+      "year": 2021,
+      "makeId": 584,
+      "modelId": 28090,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan:first",
+      "year": 2021,
+      "makeId": 584,
+      "modelId": 28090,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan",
+      "year": 2022,
+      "makeId": 584,
+      "modelId": 28090,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan:first",
+      "year": 2022,
+      "makeId": 584,
+      "modelId": 28090,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan",
+      "year": 2023,
+      "makeId": 584,
+      "modelId": 28090,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan:first",
+      "year": 2023,
+      "makeId": 584,
+      "modelId": 28090,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan",
+      "year": 2024,
+      "makeId": 584,
+      "modelId": 28090,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan:first",
+      "year": 2024,
+      "makeId": 584,
+      "modelId": 28090,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan",
+      "year": 2025,
+      "makeId": 584,
+      "modelId": 28090,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan:first",
+      "year": 2025,
+      "makeId": 584,
+      "modelId": 28090,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan",
+      "year": 2026,
+      "makeId": 584,
+      "modelId": 28090,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan:first",
+      "year": 2026,
+      "makeId": 584,
+      "modelId": 28090,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan",
+      "year": 2027,
+      "makeId": 584,
+      "modelId": 28090,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan:first",
+      "year": 2027,
+      "makeId": 584,
+      "modelId": 28090,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-sport-turismo",
+      "year": 2022,
+      "makeId": 584,
+      "modelId": 3682359177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-sport-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-sport-turismo:first",
+      "year": 2022,
+      "makeId": 584,
+      "modelId": 3682359177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-sport-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-sport-turismo",
+      "year": 2023,
+      "makeId": 584,
+      "modelId": 3682359177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-sport-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-sport-turismo:first",
+      "year": 2023,
+      "makeId": 584,
+      "modelId": 3682359177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-sport-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-sport-turismo",
+      "year": 2024,
+      "makeId": 584,
+      "modelId": 3682359177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-sport-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-sport-turismo:first",
+      "year": 2024,
+      "makeId": 584,
+      "modelId": 3682359177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-sport-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-sport-turismo",
+      "year": 2025,
+      "makeId": 584,
+      "modelId": 3682359177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-sport-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-sport-turismo:first",
+      "year": 2025,
+      "makeId": 584,
+      "modelId": 3682359177,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-sport-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-turbo-cross-turismo",
+      "year": 2021,
+      "makeId": 584,
+      "modelId": 4436827934,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-turbo-cross-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-turbo-cross-turismo:first",
+      "year": 2021,
+      "makeId": 584,
+      "modelId": 4436827934,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-turbo-cross-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-turbo-cross-turismo",
+      "year": 2022,
+      "makeId": 584,
+      "modelId": 4166601640,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-turbo-cross-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-turbo-cross-turismo:first",
+      "year": 2022,
+      "makeId": 584,
+      "modelId": 4166601640,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-turbo-cross-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-turbo-cross-turismo",
+      "year": 2023,
+      "makeId": 584,
+      "modelId": 4166601640,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-turbo-cross-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-turbo-cross-turismo:first",
+      "year": 2023,
+      "makeId": 584,
+      "modelId": 4166601640,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-turbo-cross-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-turbo-cross-turismo",
+      "year": 2024,
+      "makeId": 584,
+      "modelId": 4166601640,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-turbo-cross-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-turbo-cross-turismo:first",
+      "year": 2024,
+      "makeId": 584,
+      "modelId": 4166601640,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-turbo-cross-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-turbo-cross-turismo",
+      "year": 2025,
+      "makeId": 584,
+      "modelId": 4166601640,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-turbo-cross-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-turbo-cross-turismo:first",
+      "year": 2025,
+      "makeId": 584,
+      "modelId": 4166601640,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-turbo-cross-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-turbo-cross-turismo",
+      "year": 2026,
+      "makeId": 584,
+      "modelId": 4166601640,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-turbo-cross-turismo-first"
+      ]
+    },
+    {
+      "identityId": "porsche:taycan-turbo-cross-turismo:first",
+      "year": 2026,
+      "makeId": 584,
+      "modelId": 4166601640,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:porsche-taycan-turbo-cross-turismo-first"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "porsche:macan-name",
+      "sourceId": "porsche-catalog",
+      "url": "https://www.porsche.com/usa/models/macan/",
+      "retrievedAt": "2026-09-24",
+      "note": "Macan name evidence. Reviewed maccane spelling correction is lexical only and does not choose gasoline/electric generation."
+    },
+    {
+      "id": "coverage:porsche:cayenne",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en_US/2025/products/new-porsche-all-rounder-Cayenne-nameplate-expands-portfolio-to-include-electrification-41132.html",
+      "retrievedAt": "2026-10-12",
+      "note": "Porsche USA explicitly introduces the 2026 Cayenne Electric SUV alongside separate combustion and plug-in hybrid variants."
+    },
+    {
+      "id": "oem:porsche-cayenne-electric-2027",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en_US/2026/products/more-colors-and-features-for-the-2027-porsche-cayenne-electric-43257.html",
+      "retrievedAt": "2026-12-22",
+      "note": "Porsche Cars North America's 2027 model year release for the all-electric Cayenne names new paint, interior and electric-door options and no body change, so the 2027 car continues the 2026 generation."
+    },
+    {
+      "id": "oem:porsche-cayenne-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en/products/a-perennially-popular-model-10760.html",
+      "retrievedAt": "2026-11-05",
+      "note": "Porsche's internal E1 (Typ 955, revised as Typ 957). World premiere at the Paris show in September 2002, Leipzig production from August 2002, at dealers from late 2002 in Europe and as the US 2003 model year; the 2002 catalog year stays outside. The revision premiered early 2007 and sold as the US 2008 model year, so 2007 stays exact. Bodies: five-door SUV. Launched 2002-12."
+    },
+    {
+      "id": "oem:porsche-cayenne-first-facelift-2008",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en/products/a-perennially-popular-model-10760.html",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2007 revision (Typ 957): new, more angular headlights, larger front air intakes in a new front apron, new front wings, bonnet and door mirrors, modified side sills, LED taillights in new rear trim and a redesigned roof spoiler."
+    },
+    {
+      "id": "oem:porsche-cayenne-second",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en/products/a-perennially-popular-model-10760.html",
+      "retrievedAt": "2026-11-05",
+      "note": "Porsche's internal E2 (Typ 92A / 958). Premiered at Geneva in March 2010 and delivered in Europe from May 2010; US 2011 model year. The facelift premiered at the Paris show in October 2014 and reached US dealers from late 2014 as the 2015 model year. The E3 replaced it from the US 2019 model year, so 2018 is still this car. Bodies: five-door SUV. Launched 2010-05."
+    },
+    {
+      "id": "oem:porsche-cayenne-second-facelift-2015",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en/products/a-perennially-popular-model-10760.html",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2014 facelift: a redesigned front end, front wings and bonnet with sharper lines and light-refracting edges, headlights with a four-point LED daytime-running-light signature, air intakes with horizontal slats and slimmer three-dimensional taillights."
+    },
+    {
+      "id": "oem:porsche-cayenne-third",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en/products/porsche-cayenne-world-premiere-livestream-suv-third-generation-14073.html",
+      "retrievedAt": "2026-11-05",
+      "note": "Porsche's internal E3 (Typ 9Y0). World premiere in Zuffenhausen on 29 August 2017, European deliveries from December 2017, US 2019 model year. The facelift was presented on 17 April 2023 as the 2024 model year, at US dealers from summer 2023. The Cayenne Electric (digital premiere 19 November 2025, https://newsroom.porsche.com/en/2025/products/porsche-cayenne-electric-world-premiere-41055.html) complements the combustion and hybrid models rather than replacing them, so 2026 and 2027 sell two different Cayennes and stay exact. Bodies: five-door SUV. Launched 2017-12."
+    },
+    {
+      "id": "oem:porsche-cayenne-third-facelift-2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en_US/2023/products/Porsche_Presents_The_2024_Cayenne.html",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2024 facelift: a new bonnet and more muscular front wings, redesigned HD Matrix Design LED headlights with a distinct new signature, front intakes split by two horizontal bars, and a cleaner rear with uncluttered surfaces below the three-dimensional taillights and the number plate moved down into the rear bumper."
+    },
+    {
+      "id": "oem:porsche-cayenne-coupe-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en/2019/products/porsche-cayenne-turbo-coupe-auto-shanghai-asia-premiere-china-17480.html",
+      "retrievedAt": "2026-11-05",
+      "note": "World premiere 21 March 2019, Asian premiere at Auto Shanghai 16 April 2019; European deliveries from spring 2019 and US 2020 model year. The facelift was presented 17 April 2023 for the Cayenne and Cayenne Coupe together; European deliveries began in July 2023, so the European catalog year 2023 sold both fronts and stays exact. Bodies: five-door coupe-style SUV. Launched 2019-05."
+    },
+    {
+      "id": "oem:porsche-cayenne-coupe-first-facelift-2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en_US/2023/products/Porsche_Presents_The_2024_Cayenne.html",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2023 facelift: a new bonnet and more muscular front wings, redesigned HD Matrix Design LED headlights with a distinct new signature, front intakes split by two horizontal bars, and a cleaner rear with uncluttered surfaces below the three-dimensional taillights and the number plate moved down into the rear bumper."
+    },
+    {
+      "id": "oem:porsche-macan-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en/products/porsche-macan-2018-compact-suv-world-premiere-shanghai-design-comfort-connectivity-driving-dynamics-15890.html",
+      "retrievedAt": "2026-11-05",
+      "note": "Typ 95B. Revealed at Los Angeles in November 2013, delivered in Europe from April 2014, US 2015 model year. The first facelift premiered in Shanghai on 25 July 2018 (production from 30 August 2018) and reached the US as the 2019 Macan (https://newsroom.porsche.com/en_US/products/2019-porsche-macan-north-american-debut-18366.html). The second facelift was presented 20 July 2021 and delivered in Europe from October 2021, US 2022 model year. From the US 2024 model year the electric Macan (its own slug porsche/macan-electric) is also sold as Macan, while the combustion Macan stayed on sale outside the EU, so 2024-2026 sell two different Macans and stay exact; 2027 is the electric car only and stays outside. Bodies: five-door compact SUV. Launched 2014-04."
+    },
+    {
+      "id": "oem:porsche-macan-first-facelift-2019",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en_US/products/2019-porsche-macan-north-american-debut-18366.html",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2018 facelift: a front that looks wider, with LED headlights carrying a four-point daytime-running-light signature standard in place of the lights in the intakes, and a three-dimensional LED light strip joining the taillights across the tailgate, with four-point brake lights."
+    },
+    {
+      "id": "oem:porsche-macan-first-facelift-2022",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en/2021/products/porsche-new-macan-models-25177.html",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2021 facelift: a redesigned nose with a body-coloured inlay that makes the front look wider, a front end and rear diffuser with a new three-dimensional structure, Sport Design exterior mirrors as standard and optional three-dimensional side blades."
+    },
+    {
+      "id": "oem:porsche-macan-4-electric-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en_US/2024/products/porsche_takes_the_all-electric_2024_Macan_to_a_new_level.html",
+      "retrievedAt": "2026-11-05",
+      "note": "World premiere in Singapore on 25 January 2024 as the all-electric 2024 Macan (US model name Macan, 2024 model year), North American deliveries from the second half of 2024 and European deliveries from mid-2024. Sold beside the combustion Macan (porsche/macan) outside the EU. This slug carries the electric Macan from catalog year 2024 (the 2024 model year of the US launch, Porsche release of 25 January 2024). Bodies: five-door electric compact SUV. Launched 2024-07."
+    },
+    {
+      "id": "oem:porsche-macan-electric-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en_US/2024/products/porsche_takes_the_all-electric_2024_Macan_to_a_new_level.html",
+      "retrievedAt": "2026-11-05",
+      "note": "World premiere in Singapore on 25 January 2024 as the all-electric 2024 Macan (US model name Macan, 2024 model year), North American deliveries from the second half of 2024 and European deliveries from mid-2024. Sold beside the combustion Macan (porsche/macan) outside the EU. Bodies: five-door electric compact SUV. Launched 2024-07."
+    },
+    {
+      "id": "epa:porsche-macan-electric-2027",
+      "sourceId": "fueleconomy-us",
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/51052",
+      "retrievedAt": "2026-12-08",
+      "note": "FuelEconomy.gov (U.S. DOE/EPA) record 51052: model year 2027 Porsche Macan Electric, Small Sport Utility Vehicle 2WD, EV; the 2027 feed (last modified 2026-11-20) also lists Macan 4, 4S, GTS and Turbo Electric. Establishes the U.S. 2027 model year of the Macan Electric line only; it states no generation or facelift, so the 2027 row is linked to the line and not to the first generation."
+    },
+    {
+      "id": "oem:porsche-macan-turbo-electric-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en_US/2024/products/porsche_takes_the_all-electric_2024_Macan_to_a_new_level.html",
+      "retrievedAt": "2026-11-05",
+      "note": "World premiere in Singapore on 25 January 2024 as the all-electric 2024 Macan (US model name Macan, 2024 model year), North American deliveries from the second half of 2024 and European deliveries from mid-2024. Sold beside the combustion Macan (porsche/macan) outside the EU. This slug carries the electric Macan from catalog year 2024 (the 2024 model year of the US launch, Porsche release of 25 January 2024). Bodies: five-door electric compact SUV. Launched 2024-07."
+    },
+    {
+      "id": "oem:porsche-taycan-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en/press-kits/taycan/Die-drei-Karosserieversionen.html",
+      "retrievedAt": "2026-11-05",
+      "note": "World premiere on three continents on 4 September 2019; deliveries began in December 2019, US 2020 model year. The facelift was presented in February 2024 and sold as the US 2025 model year, so 2024 is still the original car. Bodies: four-door electric sports sedan. Launched 2019-12."
+    },
+    {
+      "id": "oem:porsche-taycan-first-facelift-2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en/press-kits/taycan/Das-Design.html",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2024 facelift: reshaped front air intakes that stress the low, wide nose, flatter and more detailed four-point headlights, front wings that stand out more sharply from the body, and the PORSCHE lettering inside the rear light bar redone in a three-dimensional glass look."
+    },
+    {
+      "id": "oem:porsche-taycan-sport-turismo-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en/press-kits/taycan/Die-drei-Karosserieversionen.html",
+      "retrievedAt": "2026-11-05",
+      "note": "Shown in November 2021 and launched in spring 2022 (Porsche press kit). The facelift was presented in February 2024 for all three bodies and reached European dealers from spring 2024, so the European catalog year 2024 sold both fronts and stays exact. Bodies: five-door electric sports estate. Launched 2022-03."
+    },
+    {
+      "id": "oem:porsche-taycan-sport-turismo-first-facelift-2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en/press-kits/taycan/Das-Design.html",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2024 facelift: reshaped front air intakes that stress the low, wide nose, flatter and more detailed four-point headlights, front wings that stand out more sharply from the body, and the PORSCHE lettering inside the rear light bar redone in a three-dimensional glass look."
+    },
+    {
+      "id": "oem:porsche-taycan-turbo-cross-turismo-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en_AU/2021/products/porsche-taycan-cross-turismo-first-electric-cross-utility-vehicle-world-premiere-livestream-23817.html",
+      "retrievedAt": "2026-11-05",
+      "note": "Virtual world premiere on 4 March 2021, launched in summer 2021; the catalog's first year is 2021, the UK register's first year of manufacture. The facelift was presented in February 2024 and reached European dealers from spring 2024, so the European catalog year 2024 sold both fronts and stays exact. Bodies: five-door electric cross-utility estate. Launched 2021-07."
+    },
+    {
+      "id": "oem:porsche-taycan-turbo-cross-turismo-first-facelift-2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.porsche.com/en/press-kits/taycan/Das-Design.html",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2024 facelift: reshaped front air intakes that stress the low, wide nose, flatter and more detailed four-point headlights, front wings that stand out more sharply from the body, and the PORSCHE lettering inside the rear light bar redone in a three-dimensional glass look."
+    }
+  ]
+}

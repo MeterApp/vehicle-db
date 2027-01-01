@@ -1,0 +1,10 @@
+[
+  {"query":"2022 Bugatti Centodieci","cohort":"synthetic","options":{"market":"FR","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Chiron","EB110","Divo"]},
+  {"query":"2021 Bugatti Centodieci","cohort":"synthetic","options":{"market":"FR","vehicleTypeId":2},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["Chiron","EB110","Divo"]},
+  {"query":"2020 Bugatti Divo","cohort":"synthetic","options":{"market":"FR","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Chiron","Centodieci"]},
+  {"query":"2024 Bugatti Bolide","cohort":"synthetic","options":{"market":"FR","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Chiron","Divo"]},
+  {"query":"2025 Bugatti Bolide","cohort":"synthetic","options":{"market":"FR","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Chiron","Mistral"]},
+  {"query":"2022 Bugatti Bolide","cohort":"synthetic","options":{"market":"FR","vehicleTypeId":2},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["Chiron","Centodieci"]},
+  {"query":"2021 Bugatti La Voiture Noire","cohort":"synthetic","options":{"market":"FR","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Chiron","Divo"]},
+  {"query":"2019 Bugatti La Voiture Noire","cohort":"synthetic","options":{"market":"FR","vehicleTypeId":2},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["Chiron","Divo"]}
+]

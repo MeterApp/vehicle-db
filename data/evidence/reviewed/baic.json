@@ -1,0 +1,14 @@
+{
+  "make": "BAIC",
+  "makeId": 2691719946,
+  "evidence": [
+    {"url":"https://www.pcauto.com.cn/nation/3185/31858483.html","note":"PCauto dates the launch of the 北京魔方 (Beijing Mofang) to 28 July 2022. The compact SUV; not the Beijing X5 or X7. Calendar catalog year 2022, China; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-27."},
+    {"url":"https://www.c-ncap.org.cn/evaluation/5e9e31bfea1b8af7ac266fa7b1dbb7ba","note":"C-NCAP's 2023 test of the 魔方 (Mofang) names Beijing Automotive as the maker and BJ6460U5XDK as its type-approval code. The compact SUV; not the Beijing X5 or X7. Calendar catalog year 2023, China; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-27."},
+    {"url":"https://db.auto.sohu.com/model_6658","note":"Sohu's page for the 北京汽车魔方 (Mofang) lists a 2024 version beside those of 2022 and 2023. The compact SUV; not the Beijing X5 or X7. Calendar catalog year 2024, China; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-27."}
+  ],
+  "entries": [
+    {"model":"BEIJING Mofang","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2022],"evidence":0},
+    {"model":"BEIJING Mofang","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2023],"evidence":1},
+    {"model":"BEIJING Mofang","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2024],"evidence":2}
+  ]
+}

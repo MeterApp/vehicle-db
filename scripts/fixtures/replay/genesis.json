@@ -1,0 +1,17 @@
+[
+  {"query":"2026 Genesis GV80 Coupe","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["GV80","GV80 AWD","GV80 RWD","GV80 MHEV"]},
+  {"query":"2025 Genesis GV80 Coupe","cohort":"synthetic","options":{"market":"US"},"expectedStatus":"MATCHED","forbiddenModelNames":["GV80","GV80 AWD","GV80 RWD","GV80 MHEV"]},
+  {"query":"2026 Genesis GV80","cohort":"synthetic","options":{},"expectedStatus":"MATCHED","forbiddenModelNames":["GV80 Coupe"]},
+  {"query":"2023 Genesis Electrified GV70","cohort":"synthetic","options":{"market":"US","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["GV70","GV70 AWD","GV60","GV80"]},
+  {"query":"2021 Genesis Electrified G80","cohort":"synthetic","options":{"market":"KR"},"expectedStatus":"MATCHED","forbiddenModelNames":["G80","G80 AWD","Electrified GV70"]},
+  {"query":"2022 Genesis Electrified G80","cohort":"synthetic","options":{"market":"KR"},"expectedStatus":"MATCHED","forbiddenModelNames":["G80","G80 AWD","Electrified GV70"]},
+  {"query":"2023 Genesis Electrified G80","cohort":"synthetic","options":{"market":"KR"},"expectedStatus":"MATCHED","forbiddenModelNames":["G80","G80 AWD","Electrified GV70"]},
+  {"query":"2024 Genesis Electrified G80","cohort":"synthetic","options":{"market":"KR"},"expectedStatus":"MATCHED","forbiddenModelNames":["G80","G80 AWD","Electrified GV70"]},
+  {"query":"2025 Genesis Electrified G80","cohort":"synthetic","options":{"market":"KR"},"expectedStatus":"MATCHED","forbiddenModelNames":["G80","G80 AWD","Electrified GV70"]},
+  {"query":"2026 Genesis Electrified G80","cohort":"synthetic","options":{"market":"KR"},"expectedStatus":"MATCHED","forbiddenModelNames":["G80","G80 AWD","Electrified GV70"]},
+  {"query":"2021 Genesis G70 Shooting Brake","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["G70","G70 AWD","G70 RWD"]},
+  {"query":"2023 Genesis G70 Shooting Brake","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["G70","G70 AWD","G70 RWD"]},
+  {"query":"2026 Genesis G70 Shooting Brake","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["G70","G70 AWD","G70 RWD"]},
+  {"query":"2026 Genesis Electrified GV70","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["GV70","GV70 AWD"]},
+  {"query":"2027 Genesis Electrified GV70","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["GV70","GV70 AWD"]}
+]

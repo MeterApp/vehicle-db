@@ -1,0 +1,135 @@
+{
+  "make": "JEEP",
+  "makeId": 483,
+  "identities": [
+    {
+      "id": "jeep:wagoneer-s",
+      "kind": "line",
+      "makeId": 483,
+      "vehicleTypeId": 7,
+      "name": "Wagoneer S",
+      "names": [
+        "Wagoneer S"
+      ],
+      "evidenceIds": [
+        "oem:jeep-wagoneer-s-first"
+      ]
+    },
+    {
+      "id": "jeep:wagoneer-s:first",
+      "kind": "generation",
+      "makeId": 483,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "jeep:wagoneer-s",
+      "evidenceIds": [
+        "oem:jeep-wagoneer-s-first"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL"
+      ],
+      "marketBasis": "registers"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "jeep:wagoneer-s",
+      "year": 2024,
+      "makeId": 483,
+      "modelId": 34270,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:jeep-wagoneer-s-first"
+      ]
+    },
+    {
+      "identityId": "jeep:wagoneer-s:first",
+      "year": 2024,
+      "makeId": 483,
+      "modelId": 34270,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:jeep-wagoneer-s-first"
+      ]
+    },
+    {
+      "identityId": "jeep:wagoneer-s",
+      "year": 2025,
+      "makeId": 483,
+      "modelId": 34270,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:jeep-wagoneer-s-first"
+      ]
+    },
+    {
+      "identityId": "jeep:wagoneer-s:first",
+      "year": 2025,
+      "makeId": 483,
+      "modelId": 34270,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:jeep-wagoneer-s-first"
+      ]
+    },
+    {
+      "identityId": "jeep:wagoneer-s",
+      "year": 2026,
+      "makeId": 483,
+      "modelId": 34270,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:jeep-wagoneer-s-first"
+      ]
+    },
+    {
+      "identityId": "jeep:wagoneer-s:first",
+      "year": 2026,
+      "makeId": 483,
+      "modelId": 34270,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:jeep-wagoneer-s-first"
+      ]
+    },
+    {
+      "identityId": "jeep:wagoneer-s",
+      "year": 2027,
+      "makeId": 483,
+      "modelId": 34270,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:jeep-wagoneer-s-first"
+      ]
+    },
+    {
+      "identityId": "jeep:wagoneer-s:first",
+      "year": 2027,
+      "makeId": 483,
+      "modelId": 34270,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:jeep-wagoneer-s-first"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:jeep-wagoneer-s-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25896&mid=4",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed 30 May 2024 as the 2024 Wagoneer S Launch Edition on the STLA Large platform, built at Toluca, Mexico, with dealer availability promised for fall 2024. Production began in August 2024 but quality holds put the first units at dealers in January 2025 (dated by Mopar Insiders). 2025-2027 keep the body; 2026 changes are trims, colours and wheels. Bodies: five-door midsize electric SUV. Launched 2025-01."
+    }
+  ]
+}

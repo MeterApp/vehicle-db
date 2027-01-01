@@ -1,0 +1,5 @@
+[
+  {"query":"2025 SOUEAST S06","cohort":"synthetic","options":{"market":"SA"},"expectedStatus":"MATCHED","forbiddenModelNames":["S07","S09","S06 DM","TIGGO 7","Tiggo 7"]},
+  {"query":"2025 SOUEAST S07","cohort":"synthetic","options":{"market":"SA"},"expectedStatus":"MATCHED","forbiddenModelNames":["S06","S09","TIGGO 7","Tiggo 7"]},
+  {"query":"2025 SOUEAST S09","cohort":"synthetic","options":{"market":"SA"},"expectedStatus":"MATCHED","forbiddenModelNames":["S06","S07","TIGGO 8","Tiggo 8"]}
+]

@@ -1,0 +1,283 @@
+{
+  "make": "SMART",
+  "makeId": 504,
+  "identities": [
+    {
+      "id": "smart:eq-fortwo",
+      "kind": "line",
+      "makeId": 504,
+      "vehicleTypeId": 2,
+      "name": "EQ fortwo",
+      "names": [
+        "EQ Fortwo"
+      ],
+      "evidenceIds": [
+        "oem:smart-eq-fortwo-third"
+      ]
+    },
+    {
+      "id": "smart:eq-fortwo:third",
+      "kind": "generation",
+      "makeId": 504,
+      "vehicleTypeId": 2,
+      "name": "Third generation",
+      "names": [],
+      "parentId": "smart:eq-fortwo",
+      "evidenceIds": [
+        "oem:smart-eq-fortwo-third"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "C453"
+      ]
+    },
+    {
+      "id": "smart:eq-fortwo:third:original",
+      "kind": "visual",
+      "makeId": 504,
+      "vehicleTypeId": 2,
+      "name": "smart EQ fortwo third generation original",
+      "names": [],
+      "parentId": "smart:eq-fortwo:third",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:smart-eq-fortwo-third"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "smart:eq-fortwo:third:facelift-2020",
+      "kind": "visual",
+      "makeId": 504,
+      "vehicleTypeId": 2,
+      "name": "smart EQ fortwo third generation 2020 facelift",
+      "names": [],
+      "parentId": "smart:eq-fortwo:third",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:smart-eq-fortwo-third",
+        "oem:smart-eq-fortwo-third-facelift-2020"
+      ],
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "smart:eq-fortwo",
+      "year": 2018,
+      "makeId": 504,
+      "modelId": 24758,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:smart-eq-fortwo-third"
+      ]
+    },
+    {
+      "identityId": "smart:eq-fortwo:third",
+      "year": 2018,
+      "makeId": 504,
+      "modelId": 24758,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:smart-eq-fortwo-third"
+      ]
+    },
+    {
+      "identityId": "smart:eq-fortwo",
+      "year": 2019,
+      "makeId": 504,
+      "modelId": 24758,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:smart-eq-fortwo-third"
+      ]
+    },
+    {
+      "identityId": "smart:eq-fortwo:third",
+      "year": 2019,
+      "makeId": 504,
+      "modelId": 24758,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:smart-eq-fortwo-third"
+      ]
+    },
+    {
+      "identityId": "smart:eq-fortwo",
+      "year": 2020,
+      "makeId": 504,
+      "modelId": 24758,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:smart-eq-fortwo-third"
+      ]
+    },
+    {
+      "identityId": "smart:eq-fortwo:third",
+      "year": 2020,
+      "makeId": 504,
+      "modelId": 24758,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:smart-eq-fortwo-third"
+      ]
+    },
+    {
+      "identityId": "smart:eq-fortwo",
+      "year": 2021,
+      "makeId": 504,
+      "modelId": 24758,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:smart-eq-fortwo-third"
+      ]
+    },
+    {
+      "identityId": "smart:eq-fortwo:third",
+      "year": 2021,
+      "makeId": 504,
+      "modelId": 24758,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:smart-eq-fortwo-third"
+      ]
+    },
+    {
+      "identityId": "smart:eq-fortwo",
+      "year": 2022,
+      "makeId": 504,
+      "modelId": 24758,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:smart-eq-fortwo-third"
+      ]
+    },
+    {
+      "identityId": "smart:eq-fortwo:third",
+      "year": 2022,
+      "makeId": 504,
+      "modelId": 24758,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:smart-eq-fortwo-third"
+      ]
+    },
+    {
+      "identityId": "smart:eq-fortwo",
+      "year": 2023,
+      "makeId": 504,
+      "modelId": 24758,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:smart-eq-fortwo-third"
+      ]
+    },
+    {
+      "identityId": "smart:eq-fortwo:third",
+      "year": 2023,
+      "makeId": 504,
+      "modelId": 24758,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:smart-eq-fortwo-third"
+      ]
+    },
+    {
+      "identityId": "smart:eq-fortwo",
+      "year": 2024,
+      "makeId": 504,
+      "modelId": 24758,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:smart-eq-fortwo-third"
+      ]
+    },
+    {
+      "identityId": "smart:eq-fortwo:third",
+      "year": 2024,
+      "makeId": 504,
+      "modelId": 24758,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:smart-eq-fortwo-third"
+      ]
+    },
+    {
+      "identityId": "smart:eq-fortwo",
+      "year": 2025,
+      "makeId": 504,
+      "modelId": 24758,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:smart-eq-fortwo-third"
+      ]
+    },
+    {
+      "identityId": "smart:eq-fortwo",
+      "year": 2026,
+      "makeId": 504,
+      "modelId": 24758,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:smart-eq-fortwo-third"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:smart-eq-fortwo-third",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mbusa.com/news/world-premiere-of-next-generation-smart-electric-drive",
+      "retrievedAt": "2026-11-05",
+      "note": "The electric drive on the C453 platform premiered 22 Sept 2016 (Paris) and reached Europe in early 2017 and the US for model year 2017; it was renamed smart EQ fortwo for US model year 2019 (2019 QRG dated 31 Oct 2018). The facelift was previewed by the maker on 2 Sept 2019 and shown at the IAA in September 2019 (electrive.com, 5 Sep 2019), with sales from early 2020 in Europe; the US stopped selling smart after model year 2019, so 2018-2019 are the original front. C453 production ended in 2024; the catalog years 2025-2026 stay outside the generation. Bodies: two-door two-seat city car, coupe or cabrio. Launched 2017-02."
+    },
+    {
+      "id": "oem:smart-eq-fortwo-third-facelift-2020",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://media.mercedes-benz.fr/smart-donne-un-premier-apercu-du-lifting-des-smart-eq-fortwo-and-forfour-qui-seront-presentees-en-avant-premiere-mondiale-a-liaa-de-francfort/",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2019 facelift: a new front with a wider grille panel finished in body colour, the smart wordmark on the nose replacing the badge, optional full-LED headlights with new daytime-running-light graphics, and new LED taillight graphics."
+    }
+  ]
+}

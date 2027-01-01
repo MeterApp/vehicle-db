@@ -1,0 +1,7 @@
+[
+  {"query":"2023 ROX 01","cohort":"synthetic","options":{"market":"CN","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["ADAMAS"]},
+  {"query":"2024 ROX 01","cohort":"synthetic","options":{"market":"CN","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["ADAMAS"]},
+  {"query":"2025 ROX 01","cohort":"synthetic","options":{"market":"CN","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["ADAMAS"]},
+  {"query":"2025 ROX ADAMAS","cohort":"synthetic","options":{"market":"CN","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["01"]},
+  {"query":"2026 ROX ADAMAS","cohort":"synthetic","options":{"market":"CN","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["01"]}
+]

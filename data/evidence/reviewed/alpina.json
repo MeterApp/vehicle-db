@@ -1,0 +1,10 @@
+{
+  "make": "ALPINA",
+  "makeId": 1714893082,
+  "evidence": [
+    {"url":"https://opendata.rdw.nl/resource/m9d7-ebf2.json?$select=merk%2Chandelsbenaming%2Cdate_extract_y%28datum_eerste_toelating_dt%29%20as%20y%2Ccount%28%2A%29%20as%20n&$where=handelsbenaming%20like%20%27%25ROADSTER%20V8%25%27%20AND%20%28merk%3D%27ALPINA%27%20OR%20handelsbenaming%20like%20%27%25ALPINA%25%27%29&$group=merk%2Chandelsbenaming%2Cy&$order=y","note":"The Dutch vehicle register (RDW open data, CC0) holds 3 Alpina Roadster V8s first admitted in 2003. Year of first admission. Alpina's version of the BMW Z8; not the Z8 itself or the Z4-based Roadster S. Calendar catalog year 2003, Netherlands; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."}
+  ],
+  "entries": [
+    {"model":"ROADSTER V8","vehicleTypeId":2,"market":"NL","yearBasis":"catalog-year","years":[2003],"evidence":0}
+  ]
+}

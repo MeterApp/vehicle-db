@@ -1,0 +1,4 @@
+[
+  {"query":"1989 EVANS AUTOMOBILES SERIES 1","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":[]},
+  {"query":"1991 EVANS AUTOMOBILES SERIES 1","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":[]}
+]

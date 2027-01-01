@@ -1,0 +1,641 @@
+{
+  "make": "HONDA",
+  "makeId": 474,
+  "identities": [
+    {
+      "id": "cohort:474:amaze:catalog-year:IN",
+      "kind": "line",
+      "makeId": 474,
+      "vehicleTypeId": 2,
+      "name": "Amaze",
+      "names": [
+        "Amaze"
+      ],
+      "evidenceIds": [
+        "cohort:474:amaze:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:474:city-e-hev:catalog-year:IN",
+      "kind": "line",
+      "makeId": 474,
+      "vehicleTypeId": 2,
+      "name": "City e:HEV",
+      "names": [
+        "City e:HEV"
+      ],
+      "evidenceIds": [
+        "cohort:474:city-e-hev:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:474:elevate:catalog-year:IN",
+      "kind": "line",
+      "makeId": 474,
+      "vehicleTypeId": 7,
+      "name": "Elevate",
+      "names": [
+        "Elevate"
+      ],
+      "evidenceIds": [
+        "cohort:474:elevate:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:474:sp125:model-year:IN",
+      "kind": "line",
+      "makeId": 474,
+      "vehicleTypeId": 1,
+      "name": "SP125",
+      "names": [
+        "SP125"
+      ],
+      "evidenceIds": [
+        "cohort:474:sp125:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "model-year"
+    },
+    {
+      "id": "cohort:474:activa125:catalog-year:IN",
+      "kind": "line",
+      "makeId": 474,
+      "vehicleTypeId": 1,
+      "name": "Activa125",
+      "names": [
+        "Activa125"
+      ],
+      "evidenceIds": [
+        "cohort:474:activa125:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:474:dio125:catalog-year:IN",
+      "kind": "line",
+      "makeId": 474,
+      "vehicleTypeId": 1,
+      "name": "Dio125",
+      "names": [
+        "Dio125"
+      ],
+      "evidenceIds": [
+        "cohort:474:dio125:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:474:hornet2-0:catalog-year:IN",
+      "kind": "line",
+      "makeId": 474,
+      "vehicleTypeId": 1,
+      "name": "Hornet2.0",
+      "names": [
+        "Hornet2.0"
+      ],
+      "evidenceIds": [
+        "cohort:474:hornet2-0:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:474:cb350:catalog-year:IN",
+      "kind": "line",
+      "makeId": 474,
+      "vehicleTypeId": 1,
+      "name": "CB350",
+      "names": [
+        "CB350"
+      ],
+      "evidenceIds": [
+        "cohort:474:cb350:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:474:activa-6g:catalog-year:IN",
+      "kind": "line",
+      "makeId": 474,
+      "vehicleTypeId": 1,
+      "name": "Activa 6G",
+      "names": [
+        "Activa 6G"
+      ],
+      "evidenceIds": [
+        "cohort:474:activa-6g:2020:IN"
+      ],
+      "years": [
+        2020
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:474:cb650r:model-year:IN",
+      "kind": "line",
+      "makeId": 474,
+      "vehicleTypeId": 1,
+      "name": "CB650R",
+      "names": [],
+      "evidenceIds": [
+        "cohort:474:cb650r:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "model-year"
+    },
+    {
+      "id": "cohort:474:shine-125:model-year:IN",
+      "kind": "line",
+      "makeId": 474,
+      "vehicleTypeId": 1,
+      "name": "Shine 125",
+      "names": [
+        "Shine 125"
+      ],
+      "evidenceIds": [
+        "cohort:474:shine-125:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "model-year"
+    },
+    {
+      "id": "cohort:474:shine-100:model-year:IN",
+      "kind": "line",
+      "makeId": 474,
+      "vehicleTypeId": 1,
+      "name": "Shine 100",
+      "names": [
+        "Shine 100"
+      ],
+      "evidenceIds": [
+        "cohort:474:shine-100:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "model-year"
+    },
+    {
+      "id": "cohort:474:cb200x:catalog-year:IN",
+      "kind": "line",
+      "makeId": 474,
+      "vehicleTypeId": 1,
+      "name": "CB200X",
+      "names": [
+        "CB200X"
+      ],
+      "evidenceIds": [
+        "cohort:474:cb200x:2025:IN"
+      ],
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "honda:accord:260turbo:documented",
+      "kind": "line",
+      "makeId": 474,
+      "vehicleTypeId": 2,
+      "name": "Accord 260 Turbo",
+      "names": [
+        "Accord 260 Turbo",
+        "Accord 260TURBO"
+      ],
+      "evidenceIds": [
+        "cohort:honda:260turbo"
+      ],
+      "markets": [
+        "CN"
+      ],
+      "years": [
+        2021
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "honda:amaze:india:2:catalog2025",
+      "kind": "generation",
+      "makeId": 474,
+      "vehicleTypeId": 2,
+      "name": "Amaze generation 2",
+      "names": [
+        "Amaze 2nd Generation"
+      ],
+      "parentId": "cohort:474:amaze:catalog-year:IN",
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year",
+      "evidenceIds": [
+        "cohort:474:amaze:2025:IN"
+      ]
+    },
+    {
+      "id": "honda:amaze:india:3:catalog2025",
+      "kind": "generation",
+      "makeId": 474,
+      "vehicleTypeId": 2,
+      "name": "Amaze generation 3",
+      "names": [
+        "Amaze 3rd Generation"
+      ],
+      "parentId": "cohort:474:amaze:catalog-year:IN",
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year",
+      "evidenceIds": [
+        "cohort:474:amaze:2025:IN"
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "text": "SP 125",
+      "targetId": "cohort:474:sp125:model-year:IN",
+      "kind": "abbreviation",
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "model-year",
+      "evidenceIds": [
+        "cohort:474:sp125:2025:IN"
+      ]
+    },
+    {
+      "text": "Activa 125",
+      "targetId": "cohort:474:activa125:catalog-year:IN",
+      "kind": "abbreviation",
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year",
+      "evidenceIds": [
+        "cohort:474:activa125:2025:IN"
+      ]
+    },
+    {
+      "text": "Dio 125",
+      "targetId": "cohort:474:dio125:catalog-year:IN",
+      "kind": "abbreviation",
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year",
+      "evidenceIds": [
+        "cohort:474:dio125:2025:IN"
+      ]
+    },
+    {
+      "text": "Hornet 2.0",
+      "targetId": "cohort:474:hornet2-0:catalog-year:IN",
+      "kind": "abbreviation",
+      "years": [
+        2025
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year",
+      "evidenceIds": [
+        "cohort:474:hornet2-0:2025:IN"
+      ]
+    }
+  ],
+  "catalogLinks": [
+    {
+      "identityId": "cohort:474:amaze:catalog-year:IN",
+      "year": 2025,
+      "makeId": 474,
+      "modelId": 3494844581,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:474:amaze:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:474:city-e-hev:catalog-year:IN",
+      "year": 2025,
+      "makeId": 474,
+      "modelId": 5041046098,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:474:city-e-hev:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:474:elevate:catalog-year:IN",
+      "year": 2025,
+      "makeId": 474,
+      "modelId": 1432899087,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "cohort:474:elevate:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:474:sp125:model-year:IN",
+      "year": 2025,
+      "makeId": 474,
+      "modelId": 4926440064,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:474:sp125:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:474:activa125:catalog-year:IN",
+      "year": 2025,
+      "makeId": 474,
+      "modelId": 1321943093,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:474:activa125:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:474:dio125:catalog-year:IN",
+      "year": 2025,
+      "makeId": 474,
+      "modelId": 2952655053,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:474:dio125:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:474:hornet2-0:catalog-year:IN",
+      "year": 2025,
+      "makeId": 474,
+      "modelId": 3307137249,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:474:hornet2-0:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:474:cb350:catalog-year:IN",
+      "year": 2025,
+      "makeId": 474,
+      "modelId": 1781133734,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:474:cb350:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:474:activa-6g:catalog-year:IN",
+      "year": 2020,
+      "makeId": 474,
+      "modelId": 2550779020,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:474:activa-6g:2020:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:474:cb650r:model-year:IN",
+      "year": 2025,
+      "makeId": 474,
+      "modelId": 4034639367,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:474:cb650r:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:474:shine-125:model-year:IN",
+      "year": 2025,
+      "makeId": 474,
+      "modelId": 2333228310,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:474:shine-125:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:474:shine-100:model-year:IN",
+      "year": 2025,
+      "makeId": 474,
+      "modelId": 4766277255,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:474:shine-100:2025:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:474:cb200x:catalog-year:IN",
+      "year": 2025,
+      "makeId": 474,
+      "modelId": 3572237768,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:474:cb200x:2025:IN"
+      ]
+    },
+    {
+      "identityId": "honda:amaze:india:2:catalog2025",
+      "year": 2025,
+      "makeId": 474,
+      "modelId": 3494844581,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:474:amaze:2025:IN"
+      ]
+    },
+    {
+      "identityId": "honda:amaze:india:3:catalog2025",
+      "year": 2025,
+      "makeId": 474,
+      "modelId": 3494844581,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "cohort:474:amaze:2025:IN"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cohort:474:amaze:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://stage.hondacarindia.com/media/press-releases/honda-announces-its-car-prices-post-gst-reforms-2025",
+      "retrievedAt": "2026-10-13",
+      "note": "Honda India September 22, 2025 price offer names second and third generation Amaze concurrently. Calendar marketed year only; line presence cannot choose either generation."
+    },
+    {
+      "id": "cohort:474:city-e-hev:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://stage.hondacarindia.com/media/press-releases/honda-announces-its-car-prices-post-gst-reforms-2025",
+      "retrievedAt": "2026-10-13",
+      "note": "Honda India September 22, 2025 offer lists City e:HEV separately from petrol grades. Calendar marketed year only; no petrol City visual/powertrain substitution."
+    },
+    {
+      "id": "cohort:474:elevate:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://stage.hondacarindia.com/media/press-releases/honda-announces-its-car-prices-post-gst-reforms-2025",
+      "retrievedAt": "2026-10-13",
+      "note": "Honda India September 22, 2025 market price offer names Elevate. Calendar marketed year only; no historical year interval inferred."
+    },
+    {
+      "id": "cohort:474:sp125:2025:IN",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.honda2wheelersindia.com/news/honda-motorcycle-and-scooter-india-launches-new-2025-sp125-be-bold-be-advanced",
+      "retrievedAt": "2026-10-13",
+      "note": "Honda India December 23, 2024 launch explicitly names new 2025 SP125, LED head/taillamp and tank shrouds. Exact model-year designation; not SP160 or generic 125."
+    },
+    {
+      "id": "cohort:474:activa125:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://global.honda/content/dam/site/global-en/newsroom-new/cq_img/news/2025/05/c250522beng/c250522beng.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Honda May 22, 2025 HMSI India production milestone release lists principal India models. Calendar catalog observation only. CB350, CB350RS and CB350 Hness are separately named; no parent alias. Activa125 is distinct from Activa 110."
+    },
+    {
+      "id": "cohort:474:dio125:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://global.honda/content/dam/site/global-en/newsroom-new/cq_img/news/2025/05/c250522beng/c250522beng.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Honda May 22, 2025 HMSI India production milestone release lists principal India models. Calendar catalog observation only. CB350, CB350RS and CB350 Hness are separately named; no parent alias. Activa125 is distinct from Activa 110."
+    },
+    {
+      "id": "cohort:474:hornet2-0:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://global.honda/content/dam/site/global-en/newsroom-new/cq_img/news/2025/05/c250522beng/c250522beng.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Honda May 22, 2025 HMSI India production milestone release lists principal India models. Calendar catalog observation only. CB350, CB350RS and CB350 Hness are separately named; no parent alias. Activa125 is distinct from Activa 110."
+    },
+    {
+      "id": "cohort:474:cb350:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://global.honda/content/dam/site/global-en/newsroom-new/cq_img/news/2025/05/c250522beng/c250522beng.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Honda May 22, 2025 HMSI India production milestone release lists principal India models. Calendar catalog observation only. CB350, CB350RS and CB350 Hness are separately named; no parent alias. Activa125 is distinct from Activa 110."
+    },
+    {
+      "id": "cohort:474:activa-6g:2020:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://global.honda/jp/investors/library/financialresult/main/02/teaserItems3/0/linkList/00/link/FY202003_4Q_financial_presentation_j.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Honda FY2020 financial presentation explicitly identifies Activa 6G January 2020 India launch. Calendar launch/catalog year only; not Activa125 or an arbitrary later year."
+    },
+    {
+      "id": "cohort:474:cb650r:2025:IN",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.honda2wheelersindia.com/news/india-launches-2025-cb650r-and-cbr650r-with-revolutionary-e-clutch-technology",
+      "retrievedAt": "2026-10-13",
+      "note": "Honda India release body dated May 10, 2025 explicitly names 2025 CB650R E-Clutch, round LED lamp and sculpted tank. Page header date April16 differs; use body dated announcement. CB650R distinct from fully faired CBR650R."
+    },
+    {
+      "id": "cohort:474:shine-125:2025:IN",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.honda2wheelersindia.com/news/honda-motorcycle-scooter-india-launches-new-2025-shine-125-naye-india-ki-amazing-shine",
+      "retrievedAt": "2026-10-13",
+      "note": "Honda India February12, 2025 launch explicitly names new 2025 Shine125. Generic Shine request cannot select between this and Shine100."
+    },
+    {
+      "id": "cohort:474:shine-100:2025:IN",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.honda2wheelersindia.com/news/honda-motorcycle-and-scooter-india-launches-obd2b-shine-100-naye-india-ki-amazing-shine",
+      "retrievedAt": "2026-10-13",
+      "note": "Honda India March17, 2025 launch explicitly names 2025 Shine100. Kept separate from Shine125 and Shine100DX; generic Shine is ambiguous."
+    },
+    {
+      "id": "cohort:474:cb200x:2025:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.honda2wheelersindia.com/news/honda-motorcycle-and-scooter-india-achieves-2-crore-sales-milestone-in-south-india",
+      "retrievedAt": "2026-10-13",
+      "note": "Honda India February18,2025 release explicitly includes CB200X in current180-200cc motorcycle lineup. Calendar marketed year only; NX200 is not an alias or retroactive replacement."
+    },
+    {
+      "id": "cohort:honda:260turbo",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.honda.com.cn/news/20211009.html",
+      "retrievedAt": "2026-10-13",
+      "note": "Honda China October9,2021 refreshed tenth-generation Accord launch upgrades the 1.5L turbo range to 260TURBO. Launch/catalog year only; MY2022 and Vietnam import identity remain unverified."
+    }
+  ]
+}

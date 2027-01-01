@@ -1,0 +1,13 @@
+[
+  {"query":"1957 ARO IMS 57","cohort":"synthetic","options":{"market":"RO","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["M59","M461","24","10"]},
+  {"query":"1959 ARO M59","cohort":"synthetic","options":{"market":"RO","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["IMS 57","M461"]},
+  {"query":"1963 ARO M59","cohort":"synthetic","options":{"market":"RO","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["IMS 57","M461"]},
+  {"query":"1964 ARO M461","cohort":"synthetic","options":{"market":"RO","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["M59","24"]},
+  {"query":"1970 ARO M461","cohort":"synthetic","options":{"market":"RO","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["M59","24"]},
+  {"query":"1972 ARO 24","cohort":"synthetic","options":{"market":"RO","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["10","M461"]},
+  {"query":"1990 ARO 24","cohort":"synthetic","options":{"market":"RO","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["10","M461"]},
+  {"query":"2003 ARO 24","cohort":"synthetic","options":{"market":"RO","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["10","M461"]},
+  {"query":"1980 ARO 10","cohort":"synthetic","options":{"market":"RO","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["24"]},
+  {"query":"1995 ARO 10","cohort":"synthetic","options":{"market":"RO","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["24"]},
+  {"query":"2003 ARO 10","cohort":"synthetic","options":{"market":"RO","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["24"]}
+]

@@ -1,0 +1,6 @@
+[
+  {"query":"2005 Chatenet CH22","cohort":"synthetic","options":{"market":"NL","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["CH26","CH40","CH46"]},
+  {"query":"2012 Chatenet CH26","cohort":"synthetic","options":{"market":"NL","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["CH22","CH40","CH46"]},
+  {"query":"2021 Chatenet CH40","cohort":"synthetic","options":{"market":"NL","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["CH22","CH26","CH46"]},
+  {"query":"2024 Chatenet CH46","cohort":"synthetic","options":{"market":"NL","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["CH22","CH26","CH40"]}
+]

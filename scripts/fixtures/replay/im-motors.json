@@ -1,0 +1,8 @@
+[
+  {"query":"2025 IM Motors LS6","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["L6","LS7"]},
+  {"query":"2023 IM Motors LS7","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["L7","LS6"]},
+  {"query":"2026 IM Motors LS8","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["LS7","LS9"]},
+  {"query":"2025 IM Motors LS9","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["LS7","LS6"]},
+  {"query":"2025 IM Motors L6","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["LS6","L7"]},
+  {"query":"2022 IM Motors L7","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["LS7","L6"]}
+]

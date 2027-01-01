@@ -1,0 +1,8 @@
+[
+  {"query":"2008 SsangYong Chairman W","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Chairman H","Chairman"]},
+  {"query":"2013 SsangYong Chairman W","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Chairman H","Chairman"]},
+  {"query":"2017 SsangYong Chairman W","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Chairman H","Chairman"]},
+  {"query":"2010 SsangYong Chairman H","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Chairman W","Chairman"]},
+  {"query":"1997 SsangYong Chairman","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Chairman W","Chairman H"]},
+  {"query":"2005 SsangYong Kyron","cohort":"synthetic","options":{"market":"KR","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Rexton","Actyon"]}
+]

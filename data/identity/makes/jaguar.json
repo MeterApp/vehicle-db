@@ -1,0 +1,283 @@
+{
+  "make": "JAGUAR",
+  "makeId": 442,
+  "identities": [
+    {
+      "id": "jaguar:i-pace",
+      "kind": "line",
+      "makeId": 442,
+      "vehicleTypeId": 2,
+      "name": "I-PACE",
+      "names": [
+        "I-PACE"
+      ],
+      "evidenceIds": [
+        "oem:jaguar-i-pace-first"
+      ]
+    },
+    {
+      "id": "jaguar:i-pace:first",
+      "kind": "generation",
+      "makeId": 442,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "jaguar:i-pace",
+      "evidenceIds": [
+        "oem:jaguar-i-pace-first"
+      ],
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "X590"
+      ]
+    },
+    {
+      "id": "jaguar:i-pace:first:original",
+      "kind": "visual",
+      "makeId": 442,
+      "vehicleTypeId": 2,
+      "name": "Jaguar I-PACE first generation original",
+      "names": [],
+      "parentId": "jaguar:i-pace:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:jaguar-i-pace-first"
+      ],
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "jaguar:i-pace:first:facelift-2024",
+      "kind": "visual",
+      "makeId": 442,
+      "vehicleTypeId": 2,
+      "name": "Jaguar I-PACE first generation 2024 facelift",
+      "names": [],
+      "parentId": "jaguar:i-pace:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:jaguar-i-pace-first",
+        "oem:jaguar-i-pace-first-facelift-2024"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "jaguar:i-pace",
+      "year": 2018,
+      "makeId": 442,
+      "modelId": 2558379874,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:jaguar-i-pace-first"
+      ]
+    },
+    {
+      "identityId": "jaguar:i-pace:first",
+      "year": 2018,
+      "makeId": 442,
+      "modelId": 2558379874,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:jaguar-i-pace-first"
+      ]
+    },
+    {
+      "identityId": "jaguar:i-pace",
+      "year": 2019,
+      "makeId": 442,
+      "modelId": 2558379874,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:jaguar-i-pace-first"
+      ]
+    },
+    {
+      "identityId": "jaguar:i-pace:first",
+      "year": 2019,
+      "makeId": 442,
+      "modelId": 2558379874,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:jaguar-i-pace-first"
+      ]
+    },
+    {
+      "identityId": "jaguar:i-pace",
+      "year": 2020,
+      "makeId": 442,
+      "modelId": 2558379874,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:jaguar-i-pace-first"
+      ]
+    },
+    {
+      "identityId": "jaguar:i-pace:first",
+      "year": 2020,
+      "makeId": 442,
+      "modelId": 2558379874,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:jaguar-i-pace-first"
+      ]
+    },
+    {
+      "identityId": "jaguar:i-pace",
+      "year": 2021,
+      "makeId": 442,
+      "modelId": 2558379874,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:jaguar-i-pace-first"
+      ]
+    },
+    {
+      "identityId": "jaguar:i-pace:first",
+      "year": 2021,
+      "makeId": 442,
+      "modelId": 2558379874,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:jaguar-i-pace-first"
+      ]
+    },
+    {
+      "identityId": "jaguar:i-pace",
+      "year": 2022,
+      "makeId": 442,
+      "modelId": 2558379874,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:jaguar-i-pace-first"
+      ]
+    },
+    {
+      "identityId": "jaguar:i-pace:first",
+      "year": 2022,
+      "makeId": 442,
+      "modelId": 2558379874,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:jaguar-i-pace-first"
+      ]
+    },
+    {
+      "identityId": "jaguar:i-pace",
+      "year": 2023,
+      "makeId": 442,
+      "modelId": 2558379874,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:jaguar-i-pace-first"
+      ]
+    },
+    {
+      "identityId": "jaguar:i-pace:first",
+      "year": 2023,
+      "makeId": 442,
+      "modelId": 2558379874,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:jaguar-i-pace-first"
+      ]
+    },
+    {
+      "identityId": "jaguar:i-pace",
+      "year": 2024,
+      "makeId": 442,
+      "modelId": 2558379874,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:jaguar-i-pace-first"
+      ]
+    },
+    {
+      "identityId": "jaguar:i-pace:first",
+      "year": 2024,
+      "makeId": 442,
+      "modelId": 2558379874,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:jaguar-i-pace-first"
+      ]
+    },
+    {
+      "identityId": "jaguar:i-pace",
+      "year": 2025,
+      "makeId": 442,
+      "modelId": 2558379874,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:jaguar-i-pace-first"
+      ]
+    },
+    {
+      "identityId": "jaguar:i-pace:first",
+      "year": 2025,
+      "makeId": 442,
+      "modelId": 2558379874,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:jaguar-i-pace-first"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:jaguar-i-pace-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroomcms.jaguarlandrover.com/en-us/news/2023/06/whats-new-jaguar-2024-model-year-highlights",
+      "retrievedAt": "2026-11-05",
+      "note": "Revealed March 2018, European deliveries from mid-2018, US 2019 model year. The 2021 model year update (Pivi Pro, 11 kW charging) changed no exterior panels. The 2024 model year update was announced January 2023 (JLR release 26 June 2023). Production ended in late 2024. Bodies: five-door electric crossover. Launched 2018-06."
+    },
+    {
+      "id": "oem:jaguar-i-pace-first-facelift-2024",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroomcms.jaguarlandrover.com/en-us/news/2023/06/whats-new-jaguar-2024-model-year-highlights",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2024 update: the gloss-black lozenge grille replaced by a smooth grey panel with a new black-and-silver Jaguar badge, grey vertical blades at the front intakes, and body-coloured lower bumper and door finishers and rear diffuser in place of gloss black."
+    }
+  ]
+}

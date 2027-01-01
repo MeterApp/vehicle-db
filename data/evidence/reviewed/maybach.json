@@ -1,0 +1,26 @@
+{
+  "make": "MAYBACH",
+  "makeId": 533,
+  "evidence": [
+    {"url":"https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"The EPA fuel economy file, read in its archived copy of 2026-10-01, lists 'Maybach 57S' as a 2007 model (record 23882). Not the plain 57 or the longer 62. Model year 2007, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"The EPA fuel economy file, read in its archived copy of 2026-10-01, lists 'Maybach 57S' as a 2008 model (record 24913). Not the plain 57 or the longer 62. Model year 2008, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"The EPA fuel economy file, read in its archived copy of 2026-10-01, lists 'Maybach 57S' as a 2009 model (record 26269). Not the plain 57 or the longer 62. Model year 2009, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"The EPA fuel economy file, read in its archived copy of 2026-10-01, lists 'Maybach 57S' as a 2012 model (record 32317). Not the plain 57 or the longer 62. Model year 2012, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"The EPA fuel economy file, read in its archived copy of 2026-10-01, lists 'Maybach 62S' as a 2007 model (record 23884). Not the plain 62 or the shorter 57. Model year 2007, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"The EPA fuel economy file, read in its archived copy of 2026-10-01, lists 'Maybach 62S' as a 2008 model (record 24915). Not the plain 62 or the shorter 57. Model year 2008, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"The EPA fuel economy file, read in its archived copy of 2026-10-01, lists 'Maybach 62S' as a 2009 model (record 26271). Not the plain 62 or the shorter 57. Model year 2009, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"The EPA fuel economy file, read in its archived copy of 2026-10-01, lists 'Maybach 62S' as a 2012 model (record 32319). Not the plain 62 or the shorter 57. Model year 2012, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"The EPA fuel economy file, read in its archived copy of 2026-10-01, lists 'Maybach Landaulet' as a 2012 model (record 32320). The open-rear body, not the 62 sedan. Model year 2012, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."}
+  ],
+  "entries": [
+    {"model":"57 S","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[2007],"evidence":0},
+    {"model":"57 S","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[2008],"evidence":1},
+    {"model":"57 S","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[2009],"evidence":2},
+    {"model":"57 S","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[2012],"evidence":3},
+    {"model":"62 S","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[2007],"evidence":4},
+    {"model":"62 S","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[2008],"evidence":5},
+    {"model":"62 S","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[2009],"evidence":6},
+    {"model":"62 S","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[2012],"evidence":7},
+    {"model":"Landaulet","vehicleTypeId":2,"market":"US","yearBasis":"model-year","years":[2012],"evidence":8}
+  ]
+}

@@ -1,0 +1,1426 @@
+{
+  "make": "BMW",
+  "makeId": 452,
+  "identities": [
+    {
+      "id": "bmw:4",
+      "kind": "line",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "4 Series",
+      "names": [
+        "4 Series"
+      ],
+      "evidenceIds": [
+        "oem:1"
+      ]
+    },
+    {
+      "id": "bmw:4:first",
+      "kind": "generation",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "evidenceIds": [
+        "oem:3"
+      ],
+      "parentId": "bmw:4",
+      "years": [
+        2014
+      ],
+      "yearBasis": "model-year",
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "bmw:4:second",
+      "kind": "generation",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "Second generation",
+      "names": [],
+      "evidenceIds": [
+        "oem:1"
+      ],
+      "parentId": "bmw:4",
+      "years": [
+        2024,
+        2025
+      ],
+      "yearBasis": "model-year",
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "bmw:4:second:coupe",
+      "kind": "derivative",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "Coupe",
+      "names": [
+        "4 Series Coupe"
+      ],
+      "evidenceIds": [
+        "oem:1",
+        "oem:5"
+      ],
+      "years": [
+        2025,
+        2024
+      ],
+      "yearBasis": "model-year",
+      "markets": [
+        "US"
+      ],
+      "bodyStyle": "Coupe",
+      "parentId": "bmw:4:second"
+    },
+    {
+      "id": "bmw:4:second:coupe:2025",
+      "kind": "visual",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "4 Series Coupe 2025",
+      "names": [],
+      "evidenceIds": [
+        "oem:1",
+        "oem:5"
+      ],
+      "years": [
+        2025
+      ],
+      "yearBasis": "model-year",
+      "markets": [
+        "US"
+      ],
+      "appearanceRevision": "facelift",
+      "parentId": "bmw:4:second:coupe"
+    },
+    {
+      "id": "bmw:4:second:convertible",
+      "kind": "derivative",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "Convertible",
+      "names": [
+        "4 Series Convertible"
+      ],
+      "evidenceIds": [
+        "oem:2",
+        "oem:6"
+      ],
+      "years": [
+        2025,
+        2024
+      ],
+      "yearBasis": "model-year",
+      "markets": [
+        "US"
+      ],
+      "bodyStyle": "Convertible",
+      "parentId": "bmw:4:second"
+    },
+    {
+      "id": "bmw:4:second:convertible:2025",
+      "kind": "visual",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "4 Series Convertible 2025",
+      "names": [],
+      "evidenceIds": [
+        "oem:2",
+        "oem:6"
+      ],
+      "years": [
+        2025
+      ],
+      "yearBasis": "model-year",
+      "markets": [
+        "US"
+      ],
+      "appearanceRevision": "facelift",
+      "parentId": "bmw:4:second:convertible"
+    },
+    {
+      "id": "bmw:4:first:coupe",
+      "kind": "derivative",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "Coupe",
+      "names": [
+        "4 Series Coupe"
+      ],
+      "evidenceIds": [
+        "oem:3"
+      ],
+      "years": [
+        2014
+      ],
+      "yearBasis": "model-year",
+      "markets": [
+        "US"
+      ],
+      "bodyStyle": "Coupe",
+      "parentId": "bmw:4:first"
+    },
+    {
+      "id": "bmw:4:first:coupe:2014",
+      "kind": "visual",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "4 Series Coupe 2014",
+      "names": [],
+      "evidenceIds": [
+        "oem:3"
+      ],
+      "years": [
+        2014
+      ],
+      "yearBasis": "model-year",
+      "markets": [
+        "US"
+      ],
+      "appearanceRevision": "original",
+      "parentId": "bmw:4:first:coupe"
+    },
+    {
+      "id": "bmw:4:second:coupe:2024",
+      "kind": "visual",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "4 Series Coupe 2024",
+      "names": [],
+      "evidenceIds": [
+        "oem:5"
+      ],
+      "years": [
+        2024
+      ],
+      "yearBasis": "model-year",
+      "markets": [
+        "US"
+      ],
+      "appearanceRevision": "original",
+      "parentId": "bmw:4:second:coupe"
+    },
+    {
+      "id": "bmw:4:second:convertible:2024",
+      "kind": "visual",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "4 Series Convertible 2024",
+      "names": [],
+      "evidenceIds": [
+        "oem:6"
+      ],
+      "years": [
+        2024
+      ],
+      "yearBasis": "model-year",
+      "markets": [
+        "US"
+      ],
+      "appearanceRevision": "original",
+      "parentId": "bmw:4:second:convertible"
+    },
+    {
+      "id": "bmw:4:second:gran-coupe",
+      "kind": "derivative",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "Gran Coupe",
+      "names": [
+        "4 Series Gran Coupe"
+      ],
+      "evidenceIds": [
+        "oem:7"
+      ],
+      "years": [
+        2024
+      ],
+      "yearBasis": "model-year",
+      "markets": [
+        "US"
+      ],
+      "bodyStyle": "Gran Coupe",
+      "parentId": "bmw:4:second"
+    },
+    {
+      "id": "bmw:4:second:gran-coupe:2024",
+      "kind": "visual",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "4 Series Gran Coupe 2024",
+      "names": [],
+      "evidenceIds": [
+        "oem:7"
+      ],
+      "years": [
+        2024
+      ],
+      "yearBasis": "model-year",
+      "markets": [
+        "US"
+      ],
+      "appearanceRevision": "original",
+      "parentId": "bmw:4:second:gran-coupe"
+    },
+    {
+      "id": "bmw:5",
+      "kind": "line",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "5 Series",
+      "names": [],
+      "evidenceIds": [
+        "coverage:bmw-g60"
+      ]
+    },
+    {
+      "id": "bmw:5:g60",
+      "kind": "generation",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "G60",
+      "names": [
+        "5 Series G60",
+        "G60"
+      ],
+      "evidenceIds": [
+        "coverage:bmw-g60"
+      ],
+      "years": [
+        2024
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "codes": [
+        "G60"
+      ],
+      "parentId": "bmw:5"
+    },
+    {
+      "id": "bmw:5:g60:sedan",
+      "kind": "derivative",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "G60 Sedan",
+      "names": [],
+      "evidenceIds": [
+        "coverage:bmw-g60"
+      ],
+      "bodyStyle": "Four-door sedan",
+      "parentId": "bmw:5:g60"
+    },
+    {
+      "id": "bmw:5:g60:sedan:my24",
+      "kind": "visual",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "G60 MY2024 sedan",
+      "names": [],
+      "evidenceIds": [
+        "coverage:bmw-g60"
+      ],
+      "appearanceRevision": "Original MY2024 G60 sedan",
+      "parentId": "bmw:5:g60:sedan"
+    },
+    {
+      "id": "bmw:ix5",
+      "kind": "line",
+      "makeId": 452,
+      "vehicleTypeId": 7,
+      "name": "iX5",
+      "names": [
+        "iX5"
+      ],
+      "evidenceIds": [
+        "oem:bmw-ix5-2027"
+      ]
+    },
+    {
+      "id": "bmw:ix5:first",
+      "kind": "generation",
+      "makeId": 452,
+      "vehicleTypeId": 7,
+      "name": "First iX5",
+      "names": [],
+      "evidenceIds": [
+        "oem:bmw-ix5-2027"
+      ],
+      "years": [
+        2027
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "parentId": "bmw:ix5"
+    },
+    {
+      "id": "bmw:ix4",
+      "kind": "line",
+      "makeId": 452,
+      "vehicleTypeId": 7,
+      "name": "iX4",
+      "names": [
+        "iX4"
+      ],
+      "evidenceIds": [
+        "oem:bmw-ix4-2027"
+      ]
+    },
+    {
+      "id": "bmw:ix4:first",
+      "kind": "generation",
+      "makeId": 452,
+      "vehicleTypeId": 7,
+      "name": "First iX4",
+      "names": [],
+      "evidenceIds": [
+        "oem:bmw-ix4-2027"
+      ],
+      "years": [
+        2027
+      ],
+      "markets": [
+        "US"
+      ],
+      "yearBasis": "model-year",
+      "parentId": "bmw:ix4"
+    },
+    {
+      "id": "bmw:i4",
+      "kind": "line",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "i4",
+      "names": [
+        "I4",
+        "i4"
+      ],
+      "evidenceIds": [
+        "oem:bmw-i4-first"
+      ]
+    },
+    {
+      "id": "bmw:i4:first",
+      "kind": "generation",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "bmw:i4",
+      "evidenceIds": [
+        "oem:bmw-i4-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "G26"
+      ]
+    },
+    {
+      "id": "bmw:i4:first:original",
+      "kind": "visual",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "BMW i4 first generation original",
+      "names": [],
+      "parentId": "bmw:i4:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:bmw-i4-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "bmw:i4:first:facelift-2025",
+      "kind": "visual",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "BMW i4 first generation 2025 facelift",
+      "names": [],
+      "parentId": "bmw:i4:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:bmw-i4-first",
+        "oem:bmw-i4-first-facelift-2025"
+      ],
+      "years": [
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "bmw:i5",
+      "kind": "line",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "i5",
+      "names": [
+        "I5",
+        "i5"
+      ],
+      "evidenceIds": [
+        "oem:bmw-i5-first"
+      ]
+    },
+    {
+      "id": "bmw:i5:first",
+      "kind": "generation",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "bmw:i5",
+      "evidenceIds": [
+        "oem:bmw-i5-first"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "G60"
+      ]
+    },
+    {
+      "id": "bmw:i7",
+      "kind": "line",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "i7",
+      "names": [
+        "I7",
+        "i7"
+      ],
+      "evidenceIds": [
+        "oem:bmw-i7-first"
+      ]
+    },
+    {
+      "id": "bmw:i7:first",
+      "kind": "generation",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "bmw:i7",
+      "evidenceIds": [
+        "oem:bmw-i7-first"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "G70"
+      ]
+    },
+    {
+      "id": "bmw:i7:first:original",
+      "kind": "visual",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "BMW i7 first generation original",
+      "names": [],
+      "parentId": "bmw:i7:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:bmw-i7-first"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "bmw:i7:first:facelift-2027",
+      "kind": "visual",
+      "makeId": 452,
+      "vehicleTypeId": 2,
+      "name": "BMW i7 first generation 2027 facelift",
+      "names": [],
+      "parentId": "bmw:i7:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:bmw-i7-first",
+        "oem:bmw-i7-first-facelift-2027"
+      ],
+      "years": [
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "bmw:ix",
+      "kind": "line",
+      "makeId": 452,
+      "vehicleTypeId": 7,
+      "name": "iX",
+      "names": [
+        "iX"
+      ],
+      "evidenceIds": [
+        "oem:bmw-ix-first"
+      ]
+    },
+    {
+      "id": "bmw:ix:first",
+      "kind": "generation",
+      "makeId": 452,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "bmw:ix",
+      "evidenceIds": [
+        "oem:bmw-ix-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "I20"
+      ]
+    },
+    {
+      "id": "bmw:ix:first:original",
+      "kind": "visual",
+      "makeId": 452,
+      "vehicleTypeId": 7,
+      "name": "BMW iX first generation original",
+      "names": [],
+      "parentId": "bmw:ix:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:bmw-ix-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "bmw:ix:first:facelift-2026",
+      "kind": "visual",
+      "makeId": 452,
+      "vehicleTypeId": 7,
+      "name": "BMW iX first generation 2026 facelift",
+      "names": [],
+      "parentId": "bmw:ix:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:bmw-ix-first",
+        "oem:bmw-ix-first-facelift-2026"
+      ],
+      "years": [
+        2026,
+        2027
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "bmw:4:second:coupe",
+      "year": 2025,
+      "makeId": 452,
+      "modelId": 1126006782,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:1",
+        "oem:5"
+      ]
+    },
+    {
+      "identityId": "bmw:4:second:convertible",
+      "year": 2025,
+      "makeId": 452,
+      "modelId": 2953619411,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:2",
+        "oem:6"
+      ]
+    },
+    {
+      "identityId": "bmw:4:first:coupe",
+      "year": 2014,
+      "makeId": 452,
+      "modelId": 1126006782,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:3"
+      ]
+    },
+    {
+      "identityId": "bmw:4:second:coupe",
+      "year": 2024,
+      "makeId": 452,
+      "modelId": 1126006782,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:5"
+      ]
+    },
+    {
+      "identityId": "bmw:4:second:convertible",
+      "year": 2024,
+      "makeId": 452,
+      "modelId": 2953619411,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:6"
+      ]
+    },
+    {
+      "identityId": "bmw:4:second:gran-coupe",
+      "year": 2024,
+      "makeId": 452,
+      "modelId": 2889216836,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:7"
+      ]
+    },
+    {
+      "identityId": "bmw:5:g60:sedan",
+      "year": 2024,
+      "makeId": 452,
+      "modelId": 1241822597,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "coverage:bmw-g60"
+      ]
+    },
+    {
+      "identityId": "bmw:5:g60",
+      "year": 2024,
+      "makeId": 452,
+      "modelId": 1241822597,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "coverage:bmw-g60"
+      ]
+    },
+    {
+      "identityId": "bmw:ix5:first",
+      "year": 2027,
+      "makeId": 452,
+      "modelId": 2329647879,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:bmw-ix5-2027"
+      ]
+    },
+    {
+      "identityId": "bmw:ix5",
+      "year": 2027,
+      "makeId": 452,
+      "modelId": 2329647879,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:bmw-ix5-2027"
+      ]
+    },
+    {
+      "identityId": "bmw:ix4:first",
+      "year": 2027,
+      "makeId": 452,
+      "modelId": 2312870260,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:bmw-ix4-2027"
+      ]
+    },
+    {
+      "identityId": "bmw:ix4",
+      "year": 2027,
+      "makeId": 452,
+      "modelId": 2312870260,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:bmw-ix4-2027"
+      ]
+    },
+    {
+      "identityId": "bmw:i4",
+      "year": 2021,
+      "makeId": 452,
+      "modelId": 2362112104,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i4-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i4:first",
+      "year": 2021,
+      "makeId": 452,
+      "modelId": 2362112104,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i4-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i4",
+      "year": 2022,
+      "makeId": 452,
+      "modelId": 29579,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i4-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i4:first",
+      "year": 2022,
+      "makeId": 452,
+      "modelId": 29579,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i4-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i4",
+      "year": 2023,
+      "makeId": 452,
+      "modelId": 29579,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i4-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i4:first",
+      "year": 2023,
+      "makeId": 452,
+      "modelId": 29579,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i4-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i4",
+      "year": 2024,
+      "makeId": 452,
+      "modelId": 29579,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i4-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i4:first",
+      "year": 2024,
+      "makeId": 452,
+      "modelId": 29579,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i4-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i4",
+      "year": 2025,
+      "makeId": 452,
+      "modelId": 29579,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i4-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i4:first",
+      "year": 2025,
+      "makeId": 452,
+      "modelId": 29579,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i4-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i4",
+      "year": 2026,
+      "makeId": 452,
+      "modelId": 29579,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i4-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i4:first",
+      "year": 2026,
+      "makeId": 452,
+      "modelId": 29579,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i4-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i5",
+      "year": 2023,
+      "makeId": 452,
+      "modelId": 2378889723,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i5-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i5:first",
+      "year": 2023,
+      "makeId": 452,
+      "modelId": 2378889723,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i5-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i5",
+      "year": 2024,
+      "makeId": 452,
+      "modelId": 32328,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i5-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i5:first",
+      "year": 2024,
+      "makeId": 452,
+      "modelId": 32328,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i5-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i5",
+      "year": 2025,
+      "makeId": 452,
+      "modelId": 32328,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i5-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i5:first",
+      "year": 2025,
+      "makeId": 452,
+      "modelId": 32328,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i5-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i5",
+      "year": 2026,
+      "makeId": 452,
+      "modelId": 32328,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i5-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i5:first",
+      "year": 2026,
+      "makeId": 452,
+      "modelId": 32328,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i5-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i5",
+      "year": 2027,
+      "makeId": 452,
+      "modelId": 32328,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i5-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i5:first",
+      "year": 2027,
+      "makeId": 452,
+      "modelId": 32328,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i5-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i7",
+      "year": 2022,
+      "makeId": 452,
+      "modelId": 4257585750,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i7-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i7:first",
+      "year": 2022,
+      "makeId": 452,
+      "modelId": 4257585750,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i7-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i7",
+      "year": 2023,
+      "makeId": 452,
+      "modelId": 30512,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i7-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i7:first",
+      "year": 2023,
+      "makeId": 452,
+      "modelId": 30512,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i7-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i7",
+      "year": 2024,
+      "makeId": 452,
+      "modelId": 30512,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i7-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i7:first",
+      "year": 2024,
+      "makeId": 452,
+      "modelId": 30512,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i7-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i7",
+      "year": 2025,
+      "makeId": 452,
+      "modelId": 30512,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i7-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i7:first",
+      "year": 2025,
+      "makeId": 452,
+      "modelId": 30512,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i7-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i7",
+      "year": 2026,
+      "makeId": 452,
+      "modelId": 30512,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i7-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i7:first",
+      "year": 2026,
+      "makeId": 452,
+      "modelId": 30512,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i7-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i7",
+      "year": 2027,
+      "makeId": 452,
+      "modelId": 30512,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i7-first"
+      ]
+    },
+    {
+      "identityId": "bmw:i7:first",
+      "year": 2027,
+      "makeId": 452,
+      "modelId": 30512,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:bmw-i7-first"
+      ]
+    },
+    {
+      "identityId": "bmw:ix",
+      "year": 2022,
+      "makeId": 452,
+      "modelId": 29578,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:bmw-ix-first"
+      ]
+    },
+    {
+      "identityId": "bmw:ix:first",
+      "year": 2022,
+      "makeId": 452,
+      "modelId": 29578,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:bmw-ix-first"
+      ]
+    },
+    {
+      "identityId": "bmw:ix",
+      "year": 2023,
+      "makeId": 452,
+      "modelId": 29578,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:bmw-ix-first"
+      ]
+    },
+    {
+      "identityId": "bmw:ix:first",
+      "year": 2023,
+      "makeId": 452,
+      "modelId": 29578,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:bmw-ix-first"
+      ]
+    },
+    {
+      "identityId": "bmw:ix",
+      "year": 2024,
+      "makeId": 452,
+      "modelId": 29578,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:bmw-ix-first"
+      ]
+    },
+    {
+      "identityId": "bmw:ix:first",
+      "year": 2024,
+      "makeId": 452,
+      "modelId": 29578,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:bmw-ix-first"
+      ]
+    },
+    {
+      "identityId": "bmw:ix",
+      "year": 2025,
+      "makeId": 452,
+      "modelId": 29578,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:bmw-ix-first"
+      ]
+    },
+    {
+      "identityId": "bmw:ix:first",
+      "year": 2025,
+      "makeId": 452,
+      "modelId": 29578,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:bmw-ix-first"
+      ]
+    },
+    {
+      "identityId": "bmw:ix",
+      "year": 2026,
+      "makeId": 452,
+      "modelId": 29578,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:bmw-ix-first"
+      ]
+    },
+    {
+      "identityId": "bmw:ix:first",
+      "year": 2026,
+      "makeId": 452,
+      "modelId": 29578,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:bmw-ix-first"
+      ]
+    },
+    {
+      "identityId": "bmw:ix",
+      "year": 2027,
+      "makeId": 452,
+      "modelId": 29578,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:bmw-ix-first"
+      ]
+    },
+    {
+      "identityId": "bmw:ix:first",
+      "year": 2027,
+      "makeId": 452,
+      "modelId": 29578,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:bmw-ix-first"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:1",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.press.bmwgroup.com/usa/article/detail/T0439311EN_US/the-new-2025-bmw-4-series-coupe-and-convertible",
+      "retrievedAt": "2026-09-24",
+      "note": "BMW USA explicitly identifies 2025 model year and the two body derivatives; facelift, not a new generation."
+    },
+    {
+      "id": "oem:2",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.press.bmwgroup.com/usa/article/detail/T0439311EN_US/the-new-2025-bmw-4-series-coupe-and-convertible",
+      "retrievedAt": "2026-09-24",
+      "note": "BMW USA explicitly identifies 2025 model year and the two body derivatives; facelift, not a new generation."
+    },
+    {
+      "id": "oem:3",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.press.bmwgroup.com/usa/article/detail/T0142773EN_US/the-all-new-bmw-4-series-coupe",
+      "retrievedAt": "2026-09-24",
+      "note": "BMW USA introduces the first-generation Coupe as model year 2014."
+    },
+    {
+      "id": "oem:5",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B000223%20Attachment%205%202024%20BMW%20Group%20models%20reference%20guide%209_23.pdf",
+      "retrievedAt": "2026-09-24",
+      "note": "BMW model-year 2024 reference guide lists G22 Coupe, G23 Convertible, and G26 Gran Coupe separately."
+    },
+    {
+      "id": "oem:6",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B000223%20Attachment%205%202024%20BMW%20Group%20models%20reference%20guide%209_23.pdf",
+      "retrievedAt": "2026-09-24",
+      "note": "BMW model-year 2024 reference guide lists G22 Coupe, G23 Convertible, and G26 Gran Coupe separately."
+    },
+    {
+      "id": "oem:7",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B000223%20Attachment%205%202024%20BMW%20Group%20models%20reference%20guide%209_23.pdf",
+      "retrievedAt": "2026-09-24",
+      "note": "BMW model-year 2024 reference guide lists G22 Coupe, G23 Convertible, and G26 Gran Coupe separately."
+    },
+    {
+      "id": "coverage:bmw-g60",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.press.bmwgroup.com/usa/article/attachment/T0418778EN_US/624323",
+      "retrievedAt": "2026-10-12",
+      "note": "BMW USA technical specification explicitly identifies 2024 5 Series G60; four-door sedan, separate from other generations and Touring bodies."
+    },
+    {
+      "id": "oem:bmw-ix5-2027",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.press.bmwgroup.com/usa/article/detail/T0458814EN_US/the-new-bmw-x5-and-ix5",
+      "retrievedAt": "2026-10-20",
+      "note": "BMW USA states the 2027 X5 lineup includes the first all-electric BMW iX5 (iX5 60 xDrive, US launch Q1 2027). iX5 Hydrogen is a later, separate derivative."
+    },
+    {
+      "id": "oem:bmw-ix4-2027",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.bmwusa.com/vehicles/x-series/suv/bmw-ix4.html",
+      "retrievedAt": "2026-10-21",
+      "note": "BMW USA signup section explicitly identifies 2027 BMW iX4 50 xDrive. US model year 2027 only; coupe SUV is distinct from iX3. Factual names only; no image or marketing text copied."
+    },
+    {
+      "id": "oem:bmw-i4-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.bmwgroup.com/global/the-first-ever-bmw-i4",
+      "retrievedAt": "2026-11-05",
+      "note": "Production started at Plant Munich on 22 October 2021 and the market launch began in November 2021 (European 2021 is this car); North American model year 2022. The facelift was announced on 24 April 2024 as the 2025 i4 with production and worldwide market launch from July 2024, so the US 2024 model year is the original front. Replaces the render-group override, which kept 2022-2026 as one group because CVS does not code the facelift. Bodies: five-door gran coupe (fastback liftback). Launched 2021-11."
+    },
+    {
+      "id": "oem:bmw-i4-first-facelift-2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.bmwgroup.com/americas/the-new-2025-bmw-i4-and-4-series-gran-coupe",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2025 facelift: the kidney grille's upper section fully closed above a gloss-black lower area with a matte-silver honeycomb pattern and a matte-chrome surround, slimmer headlights with two vertical, arrow-shaped LED daytime-running-light and indicator units, large side intakes in the M Sport front apron, and new rear lights with a fine laser-lit fibre-optic graphic."
+    },
+    {
+      "id": "oem:bmw-i5-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.bmwgroup.com/global/the-new-bmw-5-series-sedan_20260723065948782",
+      "retrievedAt": "2026-11-05",
+      "note": "BMW release of 24 May 2023; market launch October 2023 (European 2023 is this car), North American model year 2024. No facelift inside the catalog years: the G60 LCI has not been presented by November 2026 and trade coverage expects production from mid-2027 (a 2028 model in the US), so 2027 is still this car. Bodies: four-door sedan (a five-door Touring estate, G61, in Europe). Launched 2023-10."
+    },
+    {
+      "id": "oem:bmw-i7-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.bmwgroup.com/global/the-new-bmw-7-series_20260723070028944",
+      "retrievedAt": "2026-11-05",
+      "note": "World premiere 20 April 2022; global market launch November 2022, in Europe with the i7 only (European 2022 is this car), North American model year 2023. The facelift was unveiled on 22 April 2026 as the 2027 7 Series and i7, with series production at Dingolfing from July 2026 (https://newsroom.bmwgroup.com/global/new-bmw-7-series-ramps-up-in-dingolfing-progressive-luxury-meets-neue-klasse-technologies); the US 2026 model year is the original front. Bodies: four-door luxury sedan. Launched 2022-11."
+    },
+    {
+      "id": "oem:bmw-i7-first-facelift-2027",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.bmwgroup.com/americas/the-new-bmw-7-series_20261020102729809",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2027 facelift: a slimmer, more vertical illuminated kidney grille with a new horizontal graphic, redesigned two-section headlights, a larger matte BMW badge, body-colour surfaces around the front elements, a new character line from the front apron along the sills into the rear, a '7' embossed in the B-pillar, and completely new slim, elongated rear lights with chrome strips and a smoked-glass look reaching far into the rear, with the badge in a recess."
+    },
+    {
+      "id": "oem:bmw-ix-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.bmwgroup.com/americas/the-new-bmw-ix-design",
+      "retrievedAt": "2026-11-05",
+      "note": "Market launch November 2021 alongside the i4 (European 2021 is this car), North American model year 2022. BMW of North America announced the facelift on 28 January 2025 (production at Dingolfing from March 2025, deliveries from the second quarter), called the 2026 iX in its text; the US 2025 model year was the original front. Bodies: five-door electric SUV. Launched 2021-11."
+    },
+    {
+      "id": "oem:bmw-ix-first-facelift-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.bmwgroup.com/americas/the-new-bmw-ix",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2026 facelift: a redesigned kidney frame with a new pattern of vertical and diagonal lines inside (optionally lit by contour lighting), headlight modules with vertical daytime-running-light and indicator elements and diagonal lines that echo the grille, a nearly seamless front apron with more body-colour surfaces, and a redesigned rear apron (with an integrated diffuser on M Sport and the M70)."
+    }
+  ]
+}

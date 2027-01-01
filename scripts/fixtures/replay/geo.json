@@ -1,0 +1,10 @@
+[
+  {"query":"1989 Geo Tracker Convertible","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Tracker","Tracker Van"]},
+  {"query":"1995 Geo Tracker Convertible","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Tracker","Tracker Van"]},
+  {"query":"1997 Geo Tracker Convertible","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Tracker","Tracker Van"]},
+  {"query":"1992 Geo Tracker Van","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Tracker","Tracker Convertible"]},
+  {"query":"1996 Geo Tracker Van","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Tracker","Tracker Convertible"]},
+  {"query":"1996 Geo Tracker","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Tracker Convertible","Tracker Van"]},
+  {"query":"1992 Geo Metro Convertible","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Metro"]},
+  {"query":"1989 Geo Spectrum","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2,"yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Metro","Prizm"]}
+]

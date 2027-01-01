@@ -1,0 +1,3 @@
+[
+  {"query":"2024 NETA S","cohort":"synthetic","options":{"market":"CN"},"expectedStatus":"MATCHED","forbiddenModelNames":["V","X","GT","AYA","L"]}
+]

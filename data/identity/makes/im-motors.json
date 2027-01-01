@@ -1,0 +1,28 @@
+{
+  "make": "IM Motors",
+  "makeId": 4226060534,
+  "identities": [],
+  "aliases": [],
+  "makeAliases": [
+    {
+      "text": "IM",
+      "makeId": 4226060534,
+      "markets": [
+        "CN"
+      ],
+      "evidenceIds": [
+        "im-motors:im-name"
+      ]
+    }
+  ],
+  "catalogLinks": [],
+  "evidence": [
+    {
+      "id": "im-motors:im-name",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://web.archive.org/web/20250117143523/https://www.immotors.com/website/ls6_detail",
+      "retrievedAt": "2026-12-27",
+      "note": "IM Motors' own site writes the brand as IM (IM LS6, IM L6, IM LS7, IM L7) and calls the company IM. One make under a short and a long name; not a model of MG, which sells IM5 and IM6 abroad. No generation or visual equivalence asserted."
+    }
+  ]
+}

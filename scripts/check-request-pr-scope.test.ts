@@ -2,8 +2,8 @@ import { expect, test } from "vitest";
 import { outOfScopePaths, packageJsonChangesBeyondVersion, requestScopeProblems } from "./check-request-pr-scope";
 
 const pkg = (over: object = {}) => JSON.stringify({ name: "@meterapp/vehicle-db", version: "2.68.0", scripts: { test: "vitest run" }, devDependencies: { vitest: "1.0.0" }, ...over });
-// The files a merged request pull request may touch (src/*-data.ts are now static runtime loaders).
-const dataRelease = ["CHANGELOG.md", "README.md", "data/compact.json", "data/evidence/manufacturer-reviewed.json", "data/sources/manufacturer-reviewed-catalog.json", "package.json", "scripts/fixtures/resolution-replay.json"];
+// The files a merged request pull request may touch (sharded curated data, fixtures, and release metadata).
+const dataRelease = ["CHANGELOG.md", "README.md", "data/evidence/reviewed/vinfast.json", "package.json", "scripts/fixtures/replay/vinfast.json"];
 
 test("a data release with a version bump is in scope", () => {
   expect(requestScopeProblems({ headRef: "request/67a61efe-vinfast-vf-5", paths: dataRelease, basePackageJson: pkg(), headPackageJson: pkg({ version: "2.69.0" }) })).toEqual([]);

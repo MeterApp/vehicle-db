@@ -1,0 +1,85 @@
+{
+  "make": "ROYAL ENFIELD",
+  "makeId": 3395073354,
+  "identities": [
+    {
+      "id": "cohort:3395073354:continental-gt-650:catalog-year:IN",
+      "kind": "line",
+      "makeId": 3395073354,
+      "vehicleTypeId": 1,
+      "name": "Continental GT 650",
+      "names": [
+        "Continental GT 650"
+      ],
+      "evidenceIds": [
+        "cohort:3395073354:continental-gt-650:2024:IN"
+      ],
+      "years": [
+        2024
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    },
+    {
+      "id": "cohort:3395073354:himalayan-450:catalog-year:IN",
+      "kind": "line",
+      "makeId": 3395073354,
+      "vehicleTypeId": 1,
+      "name": "Himalayan 450",
+      "names": [
+        "Himalayan 450"
+      ],
+      "evidenceIds": [
+        "cohort:3395073354:himalayan-450:2026:IN"
+      ],
+      "years": [
+        2026
+      ],
+      "markets": [
+        "IN"
+      ],
+      "yearBasis": "catalog-year"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "cohort:3395073354:continental-gt-650:catalog-year:IN",
+      "year": 2024,
+      "makeId": 3395073354,
+      "modelId": 4105888644,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:3395073354:continental-gt-650:2024:IN"
+      ]
+    },
+    {
+      "identityId": "cohort:3395073354:himalayan-450:catalog-year:IN",
+      "year": 2026,
+      "makeId": 3395073354,
+      "modelId": 4882642630,
+      "vehicleTypeId": 1,
+      "evidenceIds": [
+        "cohort:3395073354:himalayan-450:2026:IN"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cohort:3395073354:continental-gt-650:2024:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.royalenfield.com/content/dam/royal-enfield/india/our-world/news-and-media/news/product-launches/gt-2024/press-release-continental-gt-cup-finals.pdf",
+      "retrievedAt": "2026-10-13",
+      "note": "Royal Enfield India 2024 GT Cup release describes marketed Continental GT 650 twin separately from other models. Calendar catalog year only; not Continental GT 535."
+    },
+    {
+      "id": "cohort:3395073354:himalayan-450:2026:IN",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/new-himalayan/",
+      "retrievedAt": "2026-10-13",
+      "note": "Official India priced Himalayan 450 page observed 2026-10-13. Catalog observation year only; earlier 411 is not an alias."
+    }
+  ]
+}

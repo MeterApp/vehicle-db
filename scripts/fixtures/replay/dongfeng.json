@@ -1,0 +1,8 @@
+[
+  {"query":"2025 DONGFENG Huge","cohort":"synthetic","options":{"market":"DE","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["VIGO","BOX"]},
+  {"query":"2026 DONGFENG Huge","cohort":"synthetic","options":{"market":"IT","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Mage","VIGO"]},
+  {"query":"2026 DONGFENG Mage","cohort":"synthetic","options":{"market":"IT","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Mage PHEV","Huge"]},
+  {"query":"2026 DONGFENG Mage PHEV","cohort":"synthetic","options":{"market":"IT","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Mage","Huge"]},
+  {"query":"2026 DONGFENG Shine GS","cohort":"synthetic","options":{"market":"IT","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Shine","Huge"]},
+  {"query":"2026 DONGFENG Shine","cohort":"synthetic","options":{"market":"IT","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Shine GS","BOX"]}
+]

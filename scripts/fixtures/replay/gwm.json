@@ -1,0 +1,11 @@
+[
+  {"query":"2024 GWM Cannon Alpha","cohort":"synthetic","options":{"vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["CANNON","GWM CANNON","POER"]},
+  {"query":"2025 GWM Cannon Alpha","cohort":"synthetic","options":{"vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["CANNON","GWM CANNON","POER"]},
+  {"query":"2026 GWM Cannon Alpha","cohort":"synthetic","options":{"vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["CANNON","GWM CANNON","POER"]},
+  {"query":"2022 GWM Tank 300","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["TANK","TANK 500"]},
+  {"query":"2023 GWM Tank 300","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["TANK","TANK 500"]},
+  {"query":"2024 GWM Tank 500","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["TANK","TANK 300"]},
+  {"query":"2025 GWM Tank 500","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["TANK","TANK 300"]},
+  {"query":"2026 GWM Tank 500","cohort":"synthetic","options":{"vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["TANK","TANK 300"]},
+  {"query":"2021 GWM TANK 300","cohort":"synthetic","options":{"market":"CN","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["TANK","TANK 500"]}
+]

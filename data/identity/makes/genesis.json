@@ -1,0 +1,657 @@
+{
+  "make": "GENESIS",
+  "makeId": 5083,
+  "identities": [
+    {
+      "id": "genesis:electrified-g80",
+      "kind": "line",
+      "makeId": 5083,
+      "vehicleTypeId": 2,
+      "name": "Electrified G80",
+      "names": [
+        "Electrified G80"
+      ],
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ]
+    },
+    {
+      "id": "genesis:electrified-g80:first",
+      "kind": "generation",
+      "makeId": 5083,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "genesis:electrified-g80",
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "RG3"
+      ]
+    },
+    {
+      "id": "genesis:electrified-g80:first:original",
+      "kind": "visual",
+      "makeId": 5083,
+      "vehicleTypeId": 2,
+      "name": "Genesis Electrified G80 first generation original",
+      "names": [],
+      "parentId": "genesis:electrified-g80:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ],
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "genesis:electrified-g80:first:facelift-2025",
+      "kind": "visual",
+      "makeId": 5083,
+      "vehicleTypeId": 2,
+      "name": "Genesis Electrified G80 first generation 2025 facelift",
+      "names": [],
+      "parentId": "genesis:electrified-g80:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first",
+        "oem:genesis-electrified-g80-first-facelift-2025"
+      ],
+      "years": [
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "genesis:electrified-gv70",
+      "kind": "line",
+      "makeId": 5083,
+      "vehicleTypeId": 7,
+      "name": "Electrified GV70",
+      "names": [
+        "Electrified GV70"
+      ],
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first"
+      ]
+    },
+    {
+      "id": "genesis:electrified-gv70:first",
+      "kind": "generation",
+      "makeId": 5083,
+      "vehicleTypeId": 7,
+      "name": "First generation",
+      "names": [],
+      "parentId": "genesis:electrified-gv70",
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first",
+        "oem:genesis-electrified-gv70-first-facelift-2026"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "JK1"
+      ]
+    },
+    {
+      "id": "genesis:electrified-gv70:first:original",
+      "kind": "visual",
+      "makeId": 5083,
+      "vehicleTypeId": 7,
+      "name": "Genesis Electrified GV70 first generation original",
+      "names": [],
+      "parentId": "genesis:electrified-gv70:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "genesis:electrified-gv70:first:facelift-2026",
+      "kind": "visual",
+      "makeId": 5083,
+      "vehicleTypeId": 7,
+      "name": "Genesis Electrified GV70 first generation 2026 facelift",
+      "names": [],
+      "parentId": "genesis:electrified-gv70:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first",
+        "oem:genesis-electrified-gv70-first-facelift-2026"
+      ],
+      "years": [
+        2026
+      ],
+      "yearBasis": "model-year",
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "genesis:gv60",
+      "kind": "line",
+      "makeId": 5083,
+      "vehicleTypeId": 2,
+      "name": "GV60",
+      "names": [
+        "GV60"
+      ],
+      "evidenceIds": [
+        "oem:genesis-gv60-first"
+      ]
+    },
+    {
+      "id": "genesis:gv60:first",
+      "kind": "generation",
+      "makeId": 5083,
+      "vehicleTypeId": 2,
+      "name": "First generation",
+      "names": [],
+      "parentId": "genesis:gv60",
+      "evidenceIds": [
+        "oem:genesis-gv60-first"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers",
+      "codes": [
+        "JW1"
+      ]
+    },
+    {
+      "id": "genesis:gv60:first:original",
+      "kind": "visual",
+      "makeId": 5083,
+      "vehicleTypeId": 2,
+      "name": "Genesis GV60 first generation original",
+      "names": [],
+      "parentId": "genesis:gv60:first",
+      "appearanceRevision": "original",
+      "evidenceIds": [
+        "oem:genesis-gv60-first"
+      ],
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    },
+    {
+      "id": "genesis:gv60:first:facelift-2026",
+      "kind": "visual",
+      "makeId": 5083,
+      "vehicleTypeId": 2,
+      "name": "Genesis GV60 first generation 2026 facelift",
+      "names": [],
+      "parentId": "genesis:gv60:first",
+      "appearanceRevision": "facelift",
+      "evidenceIds": [
+        "oem:genesis-gv60-first",
+        "oem:genesis-gv60-first-facelift-2026"
+      ],
+      "years": [
+        2026
+      ],
+      "yearBasis": "catalog-year",
+      "markets": [
+        "GB",
+        "NL",
+        "US"
+      ],
+      "marketBasis": "registers"
+    }
+  ],
+  "aliases": [],
+  "catalogLinks": [
+    {
+      "identityId": "genesis:electrified-g80",
+      "year": 2021,
+      "makeId": 5083,
+      "modelId": 1547991358,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-g80:first",
+      "year": 2021,
+      "makeId": 5083,
+      "modelId": 1547991358,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-g80",
+      "year": 2022,
+      "makeId": 5083,
+      "modelId": 1547991358,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-g80:first",
+      "year": 2022,
+      "makeId": 5083,
+      "modelId": 1547991358,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-g80",
+      "year": 2023,
+      "makeId": 5083,
+      "modelId": 5152664608,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-g80:first",
+      "year": 2023,
+      "makeId": 5083,
+      "modelId": 5152664608,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-g80",
+      "year": 2024,
+      "makeId": 5083,
+      "modelId": 5152664608,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-g80:first",
+      "year": 2024,
+      "makeId": 5083,
+      "modelId": 5152664608,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-g80",
+      "year": 2025,
+      "makeId": 5083,
+      "modelId": 5152664608,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-g80:first",
+      "year": 2025,
+      "makeId": 5083,
+      "modelId": 5152664608,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-g80",
+      "year": 2026,
+      "makeId": 5083,
+      "modelId": 5152664608,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-g80:first",
+      "year": 2026,
+      "makeId": 5083,
+      "modelId": 5152664608,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-electrified-g80-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-gv70",
+      "year": 2023,
+      "makeId": 5083,
+      "modelId": 3023423525,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first",
+        "oem:genesis-electrified-gv70-us-2023"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-gv70:first",
+      "year": 2023,
+      "makeId": 5083,
+      "modelId": 3023423525,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first",
+        "oem:genesis-electrified-gv70-us-2023"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-gv70",
+      "year": 2024,
+      "makeId": 5083,
+      "modelId": 2632523205,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-gv70:first",
+      "year": 2024,
+      "makeId": 5083,
+      "modelId": 2632523205,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-gv70",
+      "year": 2025,
+      "makeId": 5083,
+      "modelId": 2632523205,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-gv70:first",
+      "year": 2025,
+      "makeId": 5083,
+      "modelId": 2632523205,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-gv70",
+      "year": 2026,
+      "makeId": 5083,
+      "modelId": 3023423525,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first-facelift-2026",
+        "fueleconomy-us:genesis-electrified-gv70-2026-2027"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-gv70:first",
+      "year": 2026,
+      "makeId": 5083,
+      "modelId": 3023423525,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first-facelift-2026",
+        "fueleconomy-us:genesis-electrified-gv70-2026-2027"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-gv70",
+      "year": 2027,
+      "makeId": 5083,
+      "modelId": 3023423525,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "fueleconomy-us:genesis-electrified-gv70-2026-2027"
+      ]
+    },
+    {
+      "identityId": "genesis:gv60",
+      "year": 2022,
+      "makeId": 5083,
+      "modelId": 2157640746,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-gv60-first"
+      ]
+    },
+    {
+      "identityId": "genesis:gv60:first",
+      "year": 2022,
+      "makeId": 5083,
+      "modelId": 2157640746,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-gv60-first"
+      ]
+    },
+    {
+      "identityId": "genesis:gv60",
+      "year": 2023,
+      "makeId": 5083,
+      "modelId": 2157640746,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-gv60-first"
+      ]
+    },
+    {
+      "identityId": "genesis:gv60:first",
+      "year": 2023,
+      "makeId": 5083,
+      "modelId": 2157640746,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-gv60-first"
+      ]
+    },
+    {
+      "identityId": "genesis:gv60",
+      "year": 2024,
+      "makeId": 5083,
+      "modelId": 2157640746,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-gv60-first"
+      ]
+    },
+    {
+      "identityId": "genesis:gv60:first",
+      "year": 2024,
+      "makeId": 5083,
+      "modelId": 2157640746,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-gv60-first"
+      ]
+    },
+    {
+      "identityId": "genesis:gv60",
+      "year": 2025,
+      "makeId": 5083,
+      "modelId": 2157640746,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-gv60-first"
+      ]
+    },
+    {
+      "identityId": "genesis:gv60:first",
+      "year": 2025,
+      "makeId": 5083,
+      "modelId": 2157640746,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-gv60-first"
+      ]
+    },
+    {
+      "identityId": "genesis:gv60",
+      "year": 2026,
+      "makeId": 5083,
+      "modelId": 5229991415,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-gv60-first"
+      ]
+    },
+    {
+      "identityId": "genesis:gv60:first",
+      "year": 2026,
+      "makeId": 5083,
+      "modelId": 5229991415,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "oem:genesis-gv60-first"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "oem:genesis-electrified-g80-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.genesis.com/genesis-premieres-the-first-electric-vehicle-at-auto-shanghai-2021/",
+      "retrievedAt": "2026-11-05",
+      "note": "Premiered at Auto Shanghai on 19 April 2021 and launched in Korea in July 2021 (Genesis, 5 September 2024); US model years 2023-2024. The redesigned Electrified G80 went on sale in Korea on 5 September 2024. The US model years 2023-2024 and 2024 European sales are the original front; the facelift was not sold in the US (Genesis pulled it after 2024, KBB/Cars.com 2025), so catalog 2025-2026 are the facelifted car sold in other markets. Bodies: four-door executive sedan. Launched 2021-07."
+    },
+    {
+      "id": "oem:genesis-electrified-g80-first-facelift-2025",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.genesis.com/genesis-launches-newly-designed-electrified-g80-in-korea/",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2024 facelift (Korea from September 2024): a new gradient G-Matrix pattern in the Crest grille, Two-Line Micro Lens Array headlights, enlarged air intakes, the charging door moved into the upper right of the bumper to blend with the grille, a cleaner rear bumper with new chrome accents along the sides, and a 130 mm longer wheelbase."
+    },
+    {
+      "id": "oem:genesis-electrified-gv70-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.genesis.com/genesis-premieres-the-electric-model-of-gv70-at-auto-guangzhou-2021/",
+      "retrievedAt": "2026-11-05",
+      "note": "Premiered at Auto Guangzhou on 19 November 2021; Korean sales from March 2022 (Genesis, 2 December 2024); US model year 2023, built in Montgomery, Alabama. Genesis revealed the redesign on 2 December 2024 for Korean sales in Q1 2025; US pricing for the 2026 GV70 came in March 2025. This slug's 2024-2025 rows are US model years of the original front. Bodies: five-door midsize luxury SUV. Launched 2022-03."
+    },
+    {
+      "id": "oem:genesis-electrified-gv70-us-2023",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://prnewswire.com/news-releases/genesis-electrified-gv70-assembled-in-usa-now-arriving-at-us-retailers-301776944.html",
+      "retrievedAt": "2026-12-19",
+      "note": "Genesis Motor America release of 21 March 2023: the 2023 Electrified GV70, assembled in Montgomery, Alabama, arrives at U.S. retailers. US model year 2023 of the original front."
+    },
+    {
+      "id": "oem:genesis-electrified-gv70-first-facelift-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.genesis.com/genesis-unveils-redesigned-electrified-gv70/",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2024 facelift (Korea from early 2025, US model year 2026): a new Crest grille with a gradient G-Matrix pattern and a refined intake pattern, Two-Line Micro Lens Array headlights, a wider front bumper, turn signals moved from the rear bumper into the two-line taillights, a slimmer high stop lamp and a two-line chrome garnish on the lower rear bumper."
+    },
+    {
+      "id": "oem:genesis-gv60-first",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.genesis.com/genesis-premieres-the-gv60-a-luxury-ev-that-connects-a-vehicle-to-a-driver/",
+      "retrievedAt": "2026-11-05",
+      "note": "Digital world premiere 30 September 2021, Korean sales from October 2021; US model year 2023. Genesis unveiled the first redesign on 6 January 2025 with Korean sales from March 2025; the US got it as model year 2026 (Green Car Reports, 6 January 2025), so US model year 2025 is the original front and the facelift starts at 2026. Excludes the Magma bumpers and wing. Bodies: five-door crossover. Launched 2021-10."
+    },
+    {
+      "id": "oem:genesis-gv60-first-facelift-2026",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://newsroom.genesis.com/genesis-unveils-first-ever-redesign-of-gv60/",
+      "retrievedAt": "2026-11-05",
+      "note": "The 2025 facelift (Korea from March 2025, US model year 2026): a redesigned, more three-dimensional front bumper, Micro Lens Array internals in the same-shape two-line headlights, a 30 mm longer front overhang, and body-colour wheel-arch cladding and rear skid plate in place of black."
+    },
+    {
+      "id": "fueleconomy-us:genesis-electrified-gv70-2026-2027",
+      "sourceId": "fueleconomy-us",
+      "url": "https://web.archive.org/web/20261001033158id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+      "retrievedAt": "2026-12-28",
+      "note": "The EPA fuel economy file lists the Genesis Electrified GV70 AWD as a 2026 model (records 49656 and 49657) and a 2027 model (record 50634)."
+    }
+  ]
+}

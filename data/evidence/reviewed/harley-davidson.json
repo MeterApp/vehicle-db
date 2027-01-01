@@ -1,0 +1,10 @@
+{
+  "make": "HARLEY-DAVIDSON",
+  "makeId": 2561825508,
+  "evidence": [
+    {"url":"https://www.harley-davidsonx440.com/content/dam/hero-aem-website/in/en-in/premia/x440/brochure/harley-davidson-x440-brochure-2025.pdf","note":"Official India brochure explicitly labels 2025 H-D X440 variants: Denim,Vivid,S with distinct wheels and equipment. Calendar brochure/catalog edition year only; family request does not choose a trim."}
+  ],
+  "entries": [
+    {"model":"X440","vehicleTypeId":1,"market":"IN","yearBasis":"catalog-year","years":[2025],"evidence":0}
+  ]
+}

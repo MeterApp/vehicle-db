@@ -1,0 +1,4 @@
+[
+  {"query":"2024 MG Windsor EV","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["ZS EV","Comet EV"]},
+  {"query":"2025 MG Windsor EV","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["ZS EV","Comet EV"]}
+]

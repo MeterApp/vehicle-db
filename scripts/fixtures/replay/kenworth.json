@@ -1,0 +1,4 @@
+[
+  {"query":"2019 Kenworth W900","cohort":"synthetic","options":{"vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["W990","T880","W9 Series","T8 Series"]},
+  {"query":"2019 Kenworth T800","cohort":"synthetic","options":{"vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["W990","T880","W9 Series","T8 Series"]}
+]

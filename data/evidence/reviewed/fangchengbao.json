@@ -1,0 +1,24 @@
+{
+  "make": "FANGCHENGBAO",
+  "makeId": 3304715646,
+  "evidence": [
+    {"url":"https://www.xinhuanet.com/auto/20231113/fad6ccaf9a7647198695ffd7f02ec5e8/c.html","note":"Xinhua (2023-11-13) reports the Fangchengbao 豹5 (Bao 5) launched in Beijing on 2023-11-09 with a price range of 289,800-352,800 yuan. BYD's English release of 2023-08-16 (byd.com/us/news-list/BYD-Launched-BAO-5-under-Its-New-Brand-FANGCHENGBAO-and-the-DMO-Technology) names the brand FANGCHENGBAO and the model BAO 5 (豹5; MIIT bulletin code QCJ2030ST6HEV1, batch 378). Calendar year of the launch only, not model year. Retrieved 2026-12-07."},
+    {"url":"https://www.autohome.com.cn/news/202409/1300163.html","note":"Autohome (2024-09-03) reports the 豹5 third OTA upgrade and four versions on sale at 239,800-302,800 yuan. BYD's English release of 2023-08-16 (byd.com/us/news-list/BYD-Launched-BAO-5-under-Its-New-Brand-FANGCHENGBAO-and-the-DMO-Technology) names the brand FANGCHENGBAO and the model BAO 5 (豹5; MIIT bulletin code QCJ2030ST6HEV1, batch 378). Calendar year of the dated on-sale report only, not model year. Retrieved 2026-12-07."},
+    {"url":"https://www.autohome.com.cn/news/202502/1304222.html","note":"Autohome (2025-02-21) reports the 豹5 driver-assist edition officially launched on 2025-02-21 in four versions. BYD's English release of 2023-08-16 (byd.com/us/news-list/BYD-Launched-BAO-5-under-Its-New-Brand-FANGCHENGBAO-and-the-DMO-Technology) names the brand FANGCHENGBAO and the model BAO 5 (豹5; MIIT bulletin code QCJ2030ST6HEV1, batch 378). Calendar year of the launch only, not model year. Retrieved 2026-12-07."},
+    {"url":"https://www.news.cn/auto/20260515/0abaed6cafe1496aa5e28c1cd52bc443/c.html","note":"Xinhua (2026-05-15) reports the 豹5 flash-charge edition launched on 2026-05-13 from 259,800 yuan. BYD's English release of 2023-08-16 (byd.com/us/news-list/BYD-Launched-BAO-5-under-Its-New-Brand-FANGCHENGBAO-and-the-DMO-Technology) names the brand FANGCHENGBAO and the model BAO 5 (豹5; MIIT bulletin code QCJ2030ST6HEV1, batch 378). Calendar year of the launch only, not model year. Retrieved 2026-12-07."},
+    {"url":"https://auto.sina.cn/newcar/2025-04-16/detail-inetkpat4339515.d.html","note":"Sina Auto (2025-04-16) reports the Fangchengbao 钛3 (Tai 3) launched on 2025-04-16 in five versions; MIIT bulletin code QCJ6460AHBEV3. Calendar year of the launch only, not model year. Retrieved 2026-12-07."},
+    {"url":"https://www.news.cn/auto/20260316/43bdb8976676465f8626acdd090f8dd6/c.html","note":"Xinhua (2026-03-16) reports the 钛3 flash-charge edition launched on 2026-03-13 at 153,800-169,800 yuan with deliveries starting at launch. Calendar year of the launch only, not model year. Retrieved 2026-12-07."},
+    {"url":"https://www.fangchengbao.com/newsDetail-20260916.html","note":"Fangchengbao's official release of 2026-09-16 announces the 方程S (Formula S) and 方程S GT on sale that day. The four-door car, named in English by CnEVPost (cnevpost.com/2026/09/16/byd-fang-cheng-bao-launches-formula-s); not the S GT. Calendar year of the launch in China only, not factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-27."},
+    {"url":"https://www.fangchengbao.com/newsDetail-20260916.html","note":"Fangchengbao's official release of 2026-09-16 announces the 方程S (Formula S) and 方程S GT on sale that day. The shooting-brake body beside the Formula S, as CnEVPost describes it (cnevpost.com/2026/09/16/byd-fang-cheng-bao-launches-formula-s); not the Formula S. Calendar year of the launch in China only, not factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-27."}
+  ],
+  "entries": [
+    {"model":"BAO 5","vehicleTypeId":7,"market":"CN","yearBasis":"catalog-year","years":[2023],"evidence":0},
+    {"model":"BAO 5","vehicleTypeId":7,"market":"CN","yearBasis":"catalog-year","years":[2024],"evidence":1},
+    {"model":"BAO 5","vehicleTypeId":7,"market":"CN","yearBasis":"catalog-year","years":[2025],"evidence":2},
+    {"model":"BAO 5","vehicleTypeId":7,"market":"CN","yearBasis":"catalog-year","years":[2026],"evidence":3},
+    {"model":"Formula S","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2026],"evidence":6},
+    {"model":"Formula S GT","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2026],"evidence":7},
+    {"model":"TAI 3","vehicleTypeId":7,"market":"CN","yearBasis":"catalog-year","years":[2025],"evidence":4},
+    {"model":"TAI 3","vehicleTypeId":7,"market":"CN","yearBasis":"catalog-year","years":[2026],"evidence":5}
+  ]
+}

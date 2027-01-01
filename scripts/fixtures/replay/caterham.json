@@ -1,0 +1,6 @@
+[
+  {"query":"2000 Caterham Seven Classic","cohort":"synthetic","options":{"market":"GB","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Seven","Seven Supersport"]},
+  {"query":"2012 Caterham Seven Classic","cohort":"synthetic","options":{"market":"GB","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Seven","Seven Supersport"]},
+  {"query":"2011 Caterham Seven Supersport","cohort":"synthetic","options":{"market":"GB","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Seven","Seven Classic","Superlight"]},
+  {"query":"2013 Caterham Seven Supersport","cohort":"synthetic","options":{"market":"GB","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Seven","Seven Classic","Superlight"]}
+]

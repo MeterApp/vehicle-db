@@ -1,0 +1,8 @@
+[
+  {"query":"2023 Kaiyi X3","cohort":"synthetic","options":{"market":"RU"},"expectedStatus":"MATCHED","forbiddenModelNames":["X3 Pro","X7 Kunlun","E5"]},
+  {"query":"2024 Kaiyi X3","cohort":"synthetic","options":{"market":"RU"},"expectedStatus":"MATCHED","forbiddenModelNames":["X3 Pro","X7 Kunlun","E5"]},
+  {"query":"2026 Kaiyi X3","cohort":"synthetic","options":{"market":"RU"},"expectedStatus":"MATCHED","forbiddenModelNames":["X3 Pro","X7 Kunlun","E5"]},
+  {"query":"2024 Kaiyi X3 Pro","cohort":"synthetic","options":{"market":"RU"},"expectedStatus":"MATCHED","forbiddenModelNames":["X3","X7 Kunlun"]},
+  {"query":"2024 Kaiyi X7 Kunlun","cohort":"synthetic","options":{"market":"RU"},"expectedStatus":"MATCHED","forbiddenModelNames":["X3","X3 Pro"]},
+  {"query":"2025 Kaiyi E5","cohort":"synthetic","options":{"market":"RU"},"expectedStatus":"MATCHED","forbiddenModelNames":["X3"]}
+]

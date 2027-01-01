@@ -1,0 +1,10 @@
+[
+  {"query":"2015 Indian Chief Vintage","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["CHIEF","Chief Classic","CHIEFTAIN"]},
+  {"query":"2018 Indian Chief Vintage","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["CHIEF","Chief Classic","CHIEFTAIN"]},
+  {"query":"2020 Indian Chief Vintage","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["CHIEF","Chief Classic","CHIEFTAIN"]},
+  {"query":"2026 Indian Chief Vintage","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["CHIEF","Chief Classic","CHIEFTAIN"]},
+  {"query":"2014 Indian Chief Classic","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["CHIEF","Chief Vintage","CHIEFTAIN"]},
+  {"query":"2019 Indian Chief Classic","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["CHIEF","Chief Vintage","CHIEFTAIN"]},
+  {"query":"2018 Indian Scout Bobber","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["SCOUT"]},
+  {"query":"2027 Indian Scout Bobber","cohort":"synthetic","options":{"market":"US","yearBasis":"model-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["SCOUT"]}
+]

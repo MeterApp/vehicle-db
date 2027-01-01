@@ -1,0 +1,36 @@
+{
+  "make": "CHANGAN",
+  "makeId": 4638620262,
+  "evidence": [
+    {"url":"https://www.autohome.com.cn/3924/","note":"Autohome's CS15 page lists versions by model year, among them 2016款. China market. The petrol CS15, never the CS15 EV. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."},
+    {"url":"https://www.autohome.com.cn/3924/","note":"Autohome's CS15 page lists versions by model year, among them 2017款. China market. The petrol CS15, never the CS15 EV. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."},
+    {"url":"https://www.autohome.com.cn/3924/","note":"Autohome's CS15 page lists versions by model year, among them 2019款. China market. The petrol CS15, never the CS15 EV. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."},
+    {"url":"https://www.autohome.com.cn/3924/","note":"Autohome's CS15 page lists versions by model year, among them 2021款. China market. The petrol CS15, never the CS15 EV. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."},
+    {"url":"https://www.autohome.com.cn/news/202012/1090812.html","note":"Autohome (2020-12-21) reports the renewed CS15 on sale in three versions from 61,900 yuan, and that the car has been out since 2016. Calendar year of sale. China market. The petrol CS15, never the CS15 EV. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."},
+    {"url":"https://www.changan.com.pe/vehiculo/new-cs15/","note":"Changan Peru's live page titles the car New CS15 2026 and prices four versions from USD 11,740; Changan Chile sells it as the CS15 Plus. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-29."},
+    {"url":"https://www.autohome.com.cn/4976/","note":"Autohome's CS35 PLUS page lists versions by model year, among them 2018款. China market. The CS35 Plus, never the CS35 or CS35 Max. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://www.autohome.com.cn/4976/","note":"Autohome's CS35 PLUS page lists versions by model year, among them 2019款. China market. The CS35 Plus, never the CS35 or CS35 Max. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://www.autohome.com.cn/4976/","note":"Autohome's CS35 PLUS page lists versions by model year, among them 2020款. China market. The CS35 Plus, never the CS35 or CS35 Max. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://www.autohome.com.cn/4976/","note":"Autohome's CS35 PLUS page lists versions by model year, among them 2021款. China market. The CS35 Plus, never the CS35 or CS35 Max. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://www.autohome.com.cn/4976/","note":"Autohome's CS35 PLUS page lists versions by model year, among them 2022款. China market. The CS35 Plus, never the CS35 or CS35 Max. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://www.autohome.com.cn/4976/","note":"Autohome's CS35 PLUS page lists versions by model year, among them 2023款. China market. The CS35 Plus, never the CS35 or CS35 Max. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://db.auto.sina.cn/car/67786/","note":"Sina Auto's catalog lists the 2024款 CS35 PLUS 1.4T DCT. China market. The CS35 Plus, never the CS35 or CS35 Max. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."},
+    {"url":"https://auto.sina.cn/info/cx/2025-03-05/detail-inenqxsm4458438.d.html","note":"Sina Auto (2025-03-05) reports dealer prices for the new CS35 PLUS then on sale in China. Calendar year of sale, not a factory model year. The CS35 Plus, never the CS35 or CS35 Max. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-30."}
+  ],
+  "entries": [
+    {"model":"CS15","vehicleTypeId":7,"market":"CN","yearBasis":"catalog-year","years":[2020],"evidence":4},
+    {"model":"CS15","vehicleTypeId":7,"market":"CN","yearBasis":"model-year","years":[2016],"evidence":0},
+    {"model":"CS15","vehicleTypeId":7,"market":"CN","yearBasis":"model-year","years":[2017],"evidence":1},
+    {"model":"CS15","vehicleTypeId":7,"market":"CN","yearBasis":"model-year","years":[2019],"evidence":2},
+    {"model":"CS15","vehicleTypeId":7,"market":"CN","yearBasis":"model-year","years":[2021],"evidence":3},
+    {"model":"CS15","vehicleTypeId":7,"market":"PE","yearBasis":"catalog-year","years":[2026],"evidence":5},
+    {"model":"CS35 Plus","vehicleTypeId":7,"market":"CN","yearBasis":"catalog-year","years":[2025],"evidence":13},
+    {"model":"CS35 Plus","vehicleTypeId":7,"market":"CN","yearBasis":"model-year","years":[2018],"evidence":6},
+    {"model":"CS35 Plus","vehicleTypeId":7,"market":"CN","yearBasis":"model-year","years":[2019],"evidence":7},
+    {"model":"CS35 Plus","vehicleTypeId":7,"market":"CN","yearBasis":"model-year","years":[2020],"evidence":8},
+    {"model":"CS35 Plus","vehicleTypeId":7,"market":"CN","yearBasis":"model-year","years":[2021],"evidence":9},
+    {"model":"CS35 Plus","vehicleTypeId":7,"market":"CN","yearBasis":"model-year","years":[2022],"evidence":10},
+    {"model":"CS35 Plus","vehicleTypeId":7,"market":"CN","yearBasis":"model-year","years":[2023],"evidence":11},
+    {"model":"CS35 Plus","vehicleTypeId":7,"market":"CN","yearBasis":"model-year","years":[2024],"evidence":12}
+  ]
+}

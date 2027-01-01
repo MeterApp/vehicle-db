@@ -1,0 +1,10 @@
+[
+  {"query":"1999 REFORM Mounty 65","cohort":"synthetic","options":{"market":"AT","vehicleTypeId":10002},"expectedStatus":"MATCHED","forbiddenModelNames":["Mounty 80","Mounty 70","Mounty 80 S","Mounty 100","Mounty 100 V","Mounty 110 V"]},
+  {"query":"2001 REFORM Mounty 80","cohort":"synthetic","options":{"market":"AT","vehicleTypeId":10002},"expectedStatus":"MATCHED","forbiddenModelNames":["Mounty 65","Mounty 70","Mounty 80 S","Mounty 100","Mounty 100 V","Mounty 110 V"]},
+  {"query":"2003 REFORM Mounty 70","cohort":"synthetic","options":{"market":"AT","vehicleTypeId":10002},"expectedStatus":"MATCHED","forbiddenModelNames":["Mounty 65","Mounty 80","Mounty 80 S","Mounty 100","Mounty 100 V","Mounty 110 V"]},
+  {"query":"2003 REFORM Mounty 80 S","cohort":"synthetic","options":{"market":"AT","vehicleTypeId":10002},"expectedStatus":"MATCHED","forbiddenModelNames":["Mounty 65","Mounty 80","Mounty 70","Mounty 100","Mounty 100 V","Mounty 110 V"]},
+  {"query":"2004 REFORM Mounty 100","cohort":"synthetic","options":{"market":"AT","vehicleTypeId":10002},"expectedStatus":"MATCHED","forbiddenModelNames":["Mounty 65","Mounty 80","Mounty 70","Mounty 80 S","Mounty 100 V","Mounty 110 V"]},
+  {"query":"2010 REFORM Mounty 100 V","cohort":"synthetic","options":{"market":"AT","vehicleTypeId":10002},"expectedStatus":"MATCHED","forbiddenModelNames":["Mounty 65","Mounty 80","Mounty 70","Mounty 80 S","Mounty 100","Mounty 110 V"]},
+  {"query":"2015 REFORM Mounty 110 V","cohort":"synthetic","options":{"market":"AT","vehicleTypeId":10002},"expectedStatus":"MATCHED","forbiddenModelNames":["Mounty 65","Mounty 80","Mounty 70","Mounty 80 S","Mounty 100","Mounty 100 V"]},
+  {"query":"2011 REFORM Mounty 100","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":10002},"expectedStatus":"MATCHED","forbiddenModelNames":["Mounty 100 V","Mounty 80"]}
+]

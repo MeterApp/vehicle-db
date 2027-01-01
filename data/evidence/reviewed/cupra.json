@@ -1,0 +1,12 @@
+{
+  "make": "CUPRA",
+  "makeId": 1819652393,
+  "evidence": [
+    {"url":"https://opendata.rdw.nl/resource/m9d7-ebf2.json?$where=merk%3D%27CUPRA%27&$select=handelsbenaming,inrichting,date_extract_y(datum_eerste_toelating_dt)%20as%20y,count(*)%20as%20n&$group=handelsbenaming,inrichting,y&$order=handelsbenaming,inrichting,y&$limit=2000","note":"The Dutch vehicle register (RDW open data, CC0) records CUPRA LEON cars first admitted in 2026: 2 without a powertrain in the name and 152 with E-HYBRID. CUPRA Netherlands offers the Leon on its model page (cupraofficial.nl/modellen/leon, opened 2026-12-25). The five-door hatchback; not the Leon Sportstourer estate. Year of first admission in the Netherlands. Calendar catalog year 2026, Netherlands; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."},
+    {"url":"https://opendata.rdw.nl/resource/m9d7-ebf2.json?$where=merk%3D%27CUPRA%27&$select=handelsbenaming,inrichting,date_extract_y(datum_eerste_toelating_dt)%20as%20y,count(*)%20as%20n&$group=handelsbenaming,inrichting,y&$order=handelsbenaming,inrichting,y&$limit=2000","note":"The Dutch vehicle register (RDW open data, CC0) records 272 cars first admitted in 2026 under a CUPRA LEON SP commercial name, all E-HYBRID. SP is the register's short form of Sportstourer: CUPRA Netherlands offers the Leon Sportstourer on its model page (cupraofficial.nl/modellen/leon-sportstourer, opened 2026-12-25). The estate; not the Leon hatchback. Year of first admission in the Netherlands. Calendar catalog year 2026, Netherlands; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-25."}
+  ],
+  "entries": [
+    {"model":"LEON","vehicleTypeId":2,"market":"NL","yearBasis":"catalog-year","years":[2026],"evidence":0},
+    {"model":"LEON SP","vehicleTypeId":2,"market":"NL","yearBasis":"catalog-year","years":[2026],"evidence":1}
+  ]
+}
