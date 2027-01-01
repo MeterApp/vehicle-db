@@ -54,5 +54,12 @@
   {"query":"2007 PONTIAC G6 Coupe","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["G6","G6 Convertible"]},
   {"query":"2008 PONTIAC G6 Coupe","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["G6","G6 Convertible"]},
   {"query":"2009 PONTIAC G6 Coupe","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["G6","G6 Convertible"]},
-  {"query":"2009 PONTIAC G3 Wave","cohort":"synthetic","options":{"market":"CA","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["G3","Wave"]}
+  {"query":"2009 PONTIAC G3 Wave","cohort":"synthetic","options":{"market":"CA","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["G3","Wave"]},
+  {"query":"1977 Pontiac Phoenix","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Firebird"]},
+  {"query":"1980 Pontiac Phoenix","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Firebird"]},
+  {"query":"1983 Pontiac Phoenix","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Firebird"]},
+  {"query":"1984 Pontiac Phoenix","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Firebird","6000"]},
+  {"query":"1984 Pontiac 2000 Sunbird","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["2000 Sunbird Convertible","2000 Sunbird Wagon","6000"]},
+  {"query":"1984 Pontiac 2000 Sunbird Convertible","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["2000 Sunbird","2000 Sunbird Wagon"]},
+  {"query":"1984 Pontiac 2000 Sunbird Wagon","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["2000 Sunbird","2000 Sunbird Convertible"]}
 ]

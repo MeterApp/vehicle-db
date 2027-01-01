@@ -163,5 +163,8 @@
   {"query":"1984 Daihatsu Rugger","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["ROCKY","FEROZA"]},
   {"query":"1988 Daihatsu Rugger","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["ROCKY","FEROZA"]},
   {"query":"1989 Daihatsu Rugger","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["ROCKY","FEROZA"]},
-  {"query":"1989 Daihatsu Feroza","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["RUGGER","ROCKY"]}
+  {"query":"1989 Daihatsu Feroza","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["RUGGER","ROCKY"]},
+  {"query":"1989 Daihatsu APPLAUSE","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["CHARADE"]},
+  {"query":"1995 Daihatsu APPLAUSE","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["CHARADE"]},
+  {"query":"2000 Daihatsu APPLAUSE","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["CHARADE"]}
 ]

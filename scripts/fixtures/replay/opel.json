@@ -49,5 +49,13 @@
   {"query":"1989 OPEL OMEGA CARAVAN","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["OMEGA","Omega"]},
   {"query":"2015 Opel Corsa 3-Door","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["CORSA"]},
   {"query":"2019 Opel Corsa 3-Door","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["CORSA"]},
-  {"query":"2018 Opel Corsa","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["CORSA 3-DOOR"]}
+  {"query":"2018 Opel Corsa","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["CORSA 3-DOOR"]},
+  {"query":"1987 Opel Kadett Cabriolet","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["KADETT","KADETT HATCHBACK"]},
+  {"query":"1993 Opel Kadett Cabriolet","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["KADETT","KADETT HATCHBACK"]},
+  {"query":"2021 Opel Rocks-e","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":10002},"expectedStatus":"MATCHED","forbiddenModelNames":["KARL ROCKS"]},
+  {"query":"2026 Opel Rocks-e","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":10002},"expectedStatus":"MATCHED","forbiddenModelNames":["KARL ROCKS"]},
+  {"query":"1988 Opel Vectra Sedan","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["VECTRA HATCHBACK","VECTRA STATION WAGON"]},
+  {"query":"2008 Opel Vectra Sedan","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["VECTRA HATCHBACK","VECTRA STATION WAGON"]},
+  {"query":"1988 Opel VECTRA","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["ASTRA","OMEGA"]},
+  {"query":"1993 Opel VECTRA","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["ASTRA","OMEGA"]}
 ]

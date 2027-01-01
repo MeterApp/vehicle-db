@@ -111,5 +111,11 @@
   {"query":"2027 Audi S6 e-tron","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["S6","A6 e-tron"]},
   {"query":"2026 Audi Q6 e-tron","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":7,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Q6 Sportback e-tron","SQ6 e-tron"]},
   {"query":"2010 Audi R8 Spyder","cohort":"synthetic","options":{"market":"NZ","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["R8","R8 COUPE"]},
-  {"query":"2010 Audi R8","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["R8 Spyder"]}
+  {"query":"2010 Audi R8","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["R8 Spyder"]},
+  {"query":"2010 Audi A7 SPORTBACK","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["A7 SE","A6"]},
+  {"query":"2011 Audi A7 SPORTBACK","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["A7 SE","A6"]},
+  {"query":"2009 Audi TT RS ROADSTER","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TT RS","TT RS COUPE","TT Roadster"]},
+  {"query":"2011 Audi TT RS ROADSTER","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TT RS","TT RS COUPE","TT Roadster"]},
+  {"query":"2009 Audi TT RS COUPE","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TT RS ROADSTER"]},
+  {"query":"2011 Audi TT RS COUPE","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TT RS ROADSTER"]}
 ]

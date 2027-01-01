@@ -37,5 +37,7 @@
   {"query":"2010 LADA Samara","cohort":"synthetic","options":{"market":"RU","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["KALINA"]},
   {"query":"2011 LADA Samara","cohort":"synthetic","options":{"market":"RU","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["KALINA"]},
   {"query":"2012 LADA Samara","cohort":"synthetic","options":{"market":"RU","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["KALINA"]},
-  {"query":"2013 LADA Samara","cohort":"synthetic","options":{"market":"RU","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["KALINA"]}
+  {"query":"2013 LADA Samara","cohort":"synthetic","options":{"market":"RU","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["KALINA"]},
+  {"query":"2006 Lada 1118","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["1117","1119"]},
+  {"query":"2009 Lada 1118","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["1117","1119"]}
 ]

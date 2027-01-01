@@ -234,5 +234,10 @@
   {"query":"1979 MAZDA 121","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["323","626"]},
   {"query":"1980 MAZDA 121","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["323","626"]},
   {"query":"1981 MAZDA 121","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["323","626"]},
-  {"query":"1988 MAZDA B2000","cohort":"synthetic","forbiddenModelNames":["B2200"]}
+  {"query":"1988 MAZDA B2000","cohort":"synthetic","forbiddenModelNames":["B2200"]},
+  {"query":"1981 Mazda 929","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["929 Coupe","626"]},
+  {"query":"1985 Mazda 929","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["929 Coupe","626"]},
+  {"query":"1989 Mazda 929","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["929 Coupe","626"]},
+  {"query":"1982 Mazda 929 Coupe","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["929"]},
+  {"query":"1986 Mazda 929 Coupe","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["929"]}
 ]
