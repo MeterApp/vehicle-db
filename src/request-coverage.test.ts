@@ -1895,7 +1895,7 @@ test("Ram, Saleen, TVR, Isuzu and CrossGolf rows keep to their dated years, coup
   expect(years("TVR", "280i Coupe")).toEqual([1985, 1986]);
   expect(years("TVR", "280i Convertible")).toEqual([1985, 1986]);
   expect(years("LAMBORGHINI", "Gallardo Spyder")).toEqual(run(2005, 2014));
-  expect(years("AUDI", "R8 Spyder")).toEqual(run(2011, 2025));
+  expect(years("AUDI", "R8 Spyder")).toEqual(run(2010, 2025));
   expect(years("MERCURY", "Marauder")).toEqual([2003, 2004]);
   // Not sold from 1995 to 1997; renamed Rodeo Sport for 2001.
   expect(years("ISUZU", "Amigo")).toEqual([...run(1989, 1994), ...run(1998, 2000)]);
@@ -2381,4 +2381,24 @@ test("2.297.0 carries the Cobalt SS by body, the Geo Spectrum, the Honda That's,
   expect(years("PEUGEOT", "205 GTI")).toEqual(run(1984, 1995));
   expect(years("PEUGEOT", "205 CTI Cabriolet")).toEqual(run(1986, 1994));
   expect(years("PEUGEOT", "205 Rallye")).toEqual(run(1988, 1990));
+});
+
+test("2.298.0 carries the PT Cruiser Convertible, the Ram SRT-10 by cab, the 360 Modena, 360 and F430 Spiders, the 1980s Voyagers, the Sierra EV run and the first 718 Spyder, R8 Spyder and Solutos", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase(), type: r.vehicleTypeId })));
+  const years = (make: string, model: string, type = 2) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("CHRYSLER", "PT Cruiser Convertible")).toEqual(run(2005, 2008));
+  expect(years("DODGE", "Ram SRT-10", 3)).toEqual(run(2004, 2007));
+  // A regular cab only in its first year.
+  expect(years("DODGE", "Ram SRT-10 Quad Cab", 3)).toEqual([2005, 2006]);
+  expect(years("FERRARI", "360 Modena Spider")).toEqual(run(2001, 2005));
+  expect(years("FERRARI", "360 Modena")).toEqual(run(1999, 2005));
+  expect(years("FERRARI", "F430 Spider")).toEqual(run(2005, 2009));
+  expect(years("PLYMOUTH", "Voyager", 7).slice(0, 7)).toEqual(run(1984, 1990));
+  // The long wheelbase came with 1987.
+  expect(years("PLYMOUTH", "Grand Voyager", 7).slice(0, 4)).toEqual(run(1987, 1990));
+  expect(years("GMC", "Sierra EV", 3)).toEqual(run(2024, 2027));
+  expect(years("KIA", "Soluto")).toEqual(run(2019, 2026));
+  expect(years("PORSCHE", "718 Spyder")).toEqual(run(2019, 2026));
 });
