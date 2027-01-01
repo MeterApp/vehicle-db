@@ -2179,3 +2179,42 @@ test("BMW 8 Series and 2 Series bodies, Dacias before the Logan, FAW Chile, Veri
   expect(years("DONGFENG", "Huge")).toEqual([2025, 2026]);
   for (const model of ["Mage", "Mage PHEV", "Shine", "Shine GS"]) expect(years("DONGFENG", model)).toEqual([2026]);
 });
+
+test("Mercedes-Benz 123 and 124 series, Pullmans, Citroen AX and Evasion, Peugeot estates, Ferrari XX cars and the Camaro Z28 keep to their dated years", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase() })));
+  const years = (make: string, model: string) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase()).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  const MB = "MERCEDES-BENZ";
+  expect(years(MB, "200 D")).toEqual(run(1976, 1993));
+  expect(years(MB, "220 D")).toEqual(run(1976, 1979));
+  expect(years(MB, "230 E")).toEqual(run(1980, 1992));
+  expect(years(MB, "240 D")).toEqual(run(1976, 1985));
+  expect(years(MB, "250 D")).toEqual(run(1985, 1993));
+  expect(years(MB, "280 E")).toEqual([...run(1975, 1985), 1993]);
+  expect(years(MB, "300 D")).toEqual(run(1976, 1993));
+  expect(years(MB, "300 E")).toEqual(run(1985, 1992));
+  for (const model of ["240 D", "250", "300 D"]) expect(years(MB, `${model} Long Wheelbase`)).toEqual(run(1977, 1985));
+  expect(years(MB, "230 C")).toEqual(run(1977, 1980));
+  expect(years(MB, "280 C")).toEqual(run(1977, 1980));
+  expect(years(MB, "280 CE")).toEqual(run(1977, 1985));
+  // No coupe of either series in 1986.
+  expect(years(MB, "230 CE")).toEqual([...run(1980, 1985), ...run(1987, 1992)]);
+  expect(years(MB, "300 CE")).toEqual(run(1987, 1993));
+  expect(years(MB, "E-Class Coupe")[0]).toBe(2009);
+  expect(years(MB, "E-Class Cabriolet")[0]).toBe(2010);
+  expect(years(MB, "S 600 Pullman")).toEqual(run(1995, 2000));
+  expect(years(MB, "S 500 Pullman")).toEqual(run(1997, 2000));
+  expect(years("CITROEN", "EVASION")).toEqual(run(1994, 2002));
+  expect(years("CITROEN", "AX 5-Door")).toEqual(run(1988, 1996));
+  expect(years("CITROEN", "AX 3-Door")).toEqual(run(1986, 1996));
+  expect(years("CITROEN", "AX").slice(0, 12)).toEqual(run(1986, 1997));
+  expect(years("PEUGEOT", "207 SW")).toEqual(run(2007, 2013));
+  expect(years("PEUGEOT", "307 SW")).toEqual(run(2002, 2008));
+  expect(years("FERRARI", "550 Maranello")).toEqual(run(1996, 2001));
+  expect(years("FERRARI", "FXX")).toEqual([2005]);
+  expect(years("FERRARI", "599XX")).toEqual([2009]);
+  expect(years("FERRARI", "FXX-K")).toEqual(run(2015, 2017));
+  // No Z28 in 1975-1976 or 1988-1990, and none after the 2015 Z/28.
+  expect(years("CHEVROLET", "Camaro Z28")).toEqual([...run(1967, 1974), ...run(1977, 1987), ...run(1991, 2002), 2014, 2015]);
+});
