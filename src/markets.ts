@@ -1,3 +1,4 @@
+import { marketCompactKey as compact } from "./normalize";
 import { getCatalogStore, type CatalogStore } from "./store";
 import { reviewedMarketRows, type ReviewedMarkets } from "./reviewed-markets";
 import graph from "./identity-data";
@@ -86,7 +87,7 @@ interface Catalog {
 /** A register's year is a year of manufacture or first registration, a model year runs ahead of it. */
 export const MARKET_YEAR_TOLERANCE = 1;
 
-const compact = (name: string) => name.normalize("NFKD").replace(/[̀-ͯ]/g, "").toUpperCase().replace(/[^A-Z0-9]+/g, "");
+// `compact` is imported from `./normalize`.
 
 /** Build an answerer over a catalog, its market data and an identity graph (tests use fixtures). */
 export function createMarketAnswerer(catalog: Catalog, markets: MarketData, identities: Pick<IdentityGraph, "identities" | "catalogLinks">) {

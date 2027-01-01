@@ -66,6 +66,10 @@ jobs:
           pnpm run check:compatibility "$BASE_REF"
           pnpm run years check "$BASE_REF"
           pnpm --filter @meterapp/vehicle-options run check:compatibility "$BASE_REF"
+          # The README's figures are those of a release, so only a pull request that bumps the version must match them.
+          if [[ "$(git show "$BASE_REF:package.json" | node -p 'JSON.parse(require("fs").readFileSync(0)).version')" != "$(node -p 'require("./package.json").version')" ]]; then
+            pnpm run readme:sync --check
+          fi
 
       - name: Verify generated vehicle options
         run: pnpm --filter @meterapp/vehicle-options run check:data

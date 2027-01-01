@@ -37,4 +37,6 @@ ORDER BY m.year_count DESC
 LIMIT 10;
 ```
 
+From a checkout, `pnpm run vehicle query "SELECT ..."` runs SQL on the catalog you just built (`build/catalog.sqlite`, rebuilt when the data changes; Node.js 22.5 or newer).
+
 In Postgres, the load script ends with the two statements that add a trigram index for the same search (they need the `pg_trgm` extension, so they are left for you to run). The files are under the same terms as the package's data: see [DATA-LICENSE.md](../DATA-LICENSE.md).

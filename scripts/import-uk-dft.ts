@@ -48,8 +48,8 @@ const RAW_URLS = [
 const DEFAULT_OUT_PATH = path.join(__dirname, "..", "data", "sources", "uk-dft.json");
 const DERIVATIVES_PATH = path.join(__dirname, "..", "data", "evidence", "uk-dft-body-derivatives.json");
 const OBSERVED_PATH = path.join(__dirname, "..", "data", "evidence", "uk-dft-body-derivatives-observed.json");
-const MIN_YEAR = 1990;
-const MAX_YEAR = 2026;
+const DEFAULT_MIN_YEAR = 1990;
+const MAX_YEAR = new Date().getUTCFullYear();
 
 const BODY_TYPE_MAP = new Map<string, { id: number; name: string }>([
   ["Motorcycles", { id: 1, name: "Motorcycle" }],
@@ -154,6 +154,7 @@ async function readSourceFile(
   derivativeCounts: DerivativeCounts = new Map(),
   volume?: VolumeCounter,
   families?: FamilyObservations,
+  minYear = DEFAULT_MIN_YEAR,
 ): Promise<number> {
   const input = readline.createInterface({
     input: fs.createReadStream(filePath),
@@ -183,10 +184,10 @@ async function readSourceFile(
     const manufactureYear = Number(yearManufacture);
     const firstUsedYear = Number(yearFirstUsed);
     const year =
-      Number.isInteger(manufactureYear) && manufactureYear >= MIN_YEAR && manufactureYear <= MAX_YEAR
+      Number.isInteger(manufactureYear) && manufactureYear >= minYear && manufactureYear <= MAX_YEAR
         ? manufactureYear
         : firstUsedYear;
-    if (!Number.isInteger(year) || year < MIN_YEAR || year > MAX_YEAR) continue;
+    if (!Number.isInteger(year) || year < minYear || year > MAX_YEAR) continue;
 
     const normalizedMake = normalizeName(makeName);
     const normalizedModel = modelNameWithoutMake(makeName, genericModel);
@@ -231,12 +232,13 @@ export async function buildSourceCatalog(
   observations: DerivativeObservation[] = [],
   volume?: VolumeCounter,
   families?: FamilyObservations,
+  minYear = DEFAULT_MIN_YEAR,
 ): Promise<SourceCatalog> {
   const entries = new Map<string, RawEntry>();
   const derivatives = bodyDerivatives.map((derivative) => ({ derivative, pattern: tokenPattern(derivative.modelToken) }));
   const derivativeCounts: DerivativeCounts = new Map();
   for (const inputPath of inputPaths) {
-    const added = await readSourceFile(inputPath, entries, derivatives, derivativeCounts, volume, families);
+    const added = await readSourceFile(inputPath, entries, derivatives, derivativeCounts, volume, families, minYear);
     console.log(`Read ${path.basename(inputPath)}: ${added.toLocaleString()} unique entries added`);
   }
 
@@ -321,28 +323,31 @@ export async function buildSourceCatalog(
   };
 }
 
-function parseArguments(): { inputPaths: string[]; outPath: string; prune: boolean; volumeOnly: boolean; familiesOnly: boolean } {
+function parseArguments(): { inputPaths: string[]; outPath: string; prune: boolean; volumeOnly: boolean; familiesOnly: boolean; minYear: number } {
   const args = process.argv.slice(2);
   const inputPaths: string[] = [];
   let outPath = DEFAULT_OUT_PATH;
   let prune = false;
   let volumeOnly = false;
   let familiesOnly = false;
+  let minYear = DEFAULT_MIN_YEAR;
   for (let index = 0; index < args.length; index++) {
     if (args[index] === "--input") inputPaths.push(path.resolve(args[++index]));
     else if (args[index] === "--out") outPath = path.resolve(args[++index]);
+    else if (args[index] === "--min-year") minYear = Number(args[++index]);
     else if (args[index] === "--prune") prune = true;
     else if (args[index] === "--families-only") familiesOnly = true;
     else if (args[index] === "--volume-only") volumeOnly = true;
     else throw new Error(`Unknown argument: ${args[index]}`);
   }
+  if (!Number.isInteger(minYear) || minYear < 1900 || minYear > MAX_YEAR) throw new Error(`Invalid --min-year: ${minYear}`);
   if (volumeOnly && familiesOnly) throw new Error("Choose a single evidence refresh");
   if (familiesOnly && inputPaths.length) throw new Error("Family observations require the published VEH0124 files");
-  return { inputPaths, outPath, prune, volumeOnly, familiesOnly };
+  return { inputPaths, outPath, prune, volumeOnly, familiesOnly, minYear };
 }
 
 async function main(): Promise<void> {
-  const { inputPaths, outPath, prune, volumeOnly, familiesOnly } = parseArguments();
+  const { inputPaths, outPath, prune, volumeOnly, familiesOnly, minYear } = parseArguments();
   let temporaryDirectory: string | undefined;
   let sources = inputPaths;
 
@@ -360,7 +365,7 @@ async function main(): Promise<void> {
     const observations: DerivativeObservation[] = [];
     const volume = new VolumeCounter();
     const families = new FamilyObservations();
-    const fresh = await buildSourceCatalog(sources, loadBodyDerivatives(), observations, volume, families);
+    const fresh = await buildSourceCatalog(sources, loadBodyDerivatives(), observations, volume, families, minYear);
     if (!inputPaths.length && !volumeOnly && (familiesOnly || outPath === DEFAULT_OUT_PATH)) {
       const evidence = { sourceId: fresh.metadata.id, sourceUrl: SOURCE_PAGE, files: RAW_URLS,
         retrievedAt: fresh.metadata.retrievedAt, license: fresh.metadata.license,
@@ -377,7 +382,7 @@ async function main(): Promise<void> {
         sourceId: fresh.metadata.id,
         sourceUrl: SOURCE_PAGE,
         retrievedAt: fresh.metadata.retrievedAt,
-        basis: `Vehicles licensed in the United Kingdom at the newest snapshot of VEH0124, manufactured ${MIN_YEAR}–${MAX_YEAR}`,
+        basis: `Vehicles licensed in the United Kingdom at the newest snapshot of VEH0124, manufactured ${minYear}–${MAX_YEAR}`,
       },
       volume,
       fresh,

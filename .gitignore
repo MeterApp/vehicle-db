@@ -1,5 +1,6 @@
 node_modules
 dist
+build
 data/runtime
 data/compact.json
 data/sources/manufacturer-reviewed.json

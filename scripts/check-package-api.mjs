@@ -27,8 +27,9 @@ import { resolveVehicle, getVisualCompatibilityRules } from "@meterapp/vehicle-d
 import { normalizeIdentityText, evaluateVisualCompatibility } from "@meterapp/vehicle-db/identity";
 import { getAppearancePackages } from "@meterapp/vehicle-db/packages";
 import { getRowMarkets, isOfferedIn, getMarketCoverage } from "@meterapp/vehicle-db/markets";
+import { getVehicleProfile } from "@meterapp/vehicle-db/profile";
 const require = createRequire(import.meta.url);
-for (const subpath of ["", "/picker", "/search", "/resolve", "/identity", "/packages", "/markets", "/labels", "/package.json"]) assert.ok(Object.keys(require("@meterapp/vehicle-db" + subpath)).length);
+for (const subpath of ["", "/picker", "/search", "/resolve", "/identity", "/packages", "/markets", "/labels", "/profile", "/package.json"]) assert.ok(Object.keys(require("@meterapp/vehicle-db" + subpath)).length);
 assert.equal(require("@meterapp/vehicle-db/package.json").version, ${JSON.stringify(manifest.version)});
 globalThis.fetch = () => { throw new Error("Offline catalog must never use the network"); };
 const toyota = getMakes({ year: 2024 }).find(make => make.makeName.toLowerCase() === "toyota");
@@ -66,6 +67,8 @@ const tacoma = getModels({ year: 2022, makeId: toyota.makeId }).find(model => mo
 assert.equal(getRowMarkets({ makeId: toyota.makeId, modelId: tacoma.modelId, year: 2022, markets: ["GB"] })[0].answer, "absent");
 assert.ok(getMarketCoverage().reviewedMakes.length >= 13);
 assert.equal(resolveVehicle("2024 Tesla Cybertruck", { market: "AU" }).marketEvidence, "unscoped");
+const isProfile = getVehicleProfile({ makeId: lexus.makeId, modelId: is.modelId, year: 2022, market: "US" });
+assert.ok(isProfile && isProfile.appearancePackages.some(p => p.slug === "f-sport") && isProfile.markets[0]?.answer === "listed");
 `);
   run(process.execPath, [join(work, "consumer.mjs")]);
   writeFileSync(join(work, "consumer-bundled.mjs"), `
@@ -76,8 +79,10 @@ import { resolveVehicle } from "@meterapp/vehicle-db/resolve";
 import { getAppearancePackages } from "@meterapp/vehicle-db/packages";
 import { getMarketCoverage } from "@meterapp/vehicle-db/markets";
 import { getModelLabelEvidence } from "@meterapp/vehicle-db/labels";
+import { getVehicleProfile } from "@meterapp/vehicle-db/profile";
 const check = (ok, what) => { if (!ok) throw new Error("Bundled lookup failed: " + what); };
 check(getMakes({ year: 2024 }).length > 100, "makes");
+check(getVehicleProfile({ makeId: 515, modelId: 2184, year: 2022, market: "US" })?.modelName === "IS", "profile");
 check(getPickerMakes({ year: 2024 }).length > 100, "picker");
 check(searchVehicles("2024 Toyota Camry").length > 0, "search");
 check(resolveVehicle("2024 Toyota Camry").status === "MATCHED", "resolve");
@@ -94,6 +99,9 @@ import { resolveVehicle, getVisualCompatibilityRules } from "@meterapp/vehicle-d
 import { normalizeIdentityText, evaluateVisualCompatibility, type VisualCompatibility } from "@meterapp/vehicle-db/identity";
 import { getAppearancePackages, type AppearancePackage, type ExteriorDifference } from "@meterapp/vehicle-db/packages";
 import { getRowMarkets, type MarketAnswer, type RowMarketAnswer } from "@meterapp/vehicle-db/markets";
+import { getVehicleProfile, type VehicleProfile } from "@meterapp/vehicle-db/profile";
+const profile: VehicleProfile | null = getVehicleProfile({ makeId: 515, modelId: 2184, year: 2022, market: "US" });
+void profile;
 const marketAnswers: RowMarketAnswer[] | null = getRowMarkets({ makeId: 452, modelId: 1, year: 2020 });
 const marketAnswer: MarketAnswer | undefined = marketAnswers?.[0]?.answer;
 void marketAnswer;

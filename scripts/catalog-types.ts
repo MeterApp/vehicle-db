@@ -1,5 +1,6 @@
 import fs from "fs";
 import path from "path";
+import { canonicalUpper } from "../src/normalize";
 
 /**
  * Serialises a source catalog with one array element or object field per line
@@ -48,7 +49,7 @@ export interface SourceCatalog {
 }
 
 export function normalizeName(value: string): string {
-  return value.trim().toLocaleUpperCase("en-US").replace(/\s+/g, " ");
+  return canonicalUpper(value);
 }
 
 export function compareStrings(left: string, right: string): number {
