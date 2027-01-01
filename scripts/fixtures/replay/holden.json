@@ -26,5 +26,9 @@
   {"query":"1984 Holden Commodore","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Commodore Wagon"]},
   {"query":"1997 Holden Commodore Wagon","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["COMMODORE"]},
   {"query":"2015 Holden Commodore Wagon","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["COMMODORE"]},
-  {"query":"2015 Holden Colorado 7","cohort":"synthetic","options":{"sourceId":"nzta-asia-pacific-mvr"},"expectedStatus":"MATCHED","forbiddenModelNames":["COLORADO"]}
+  {"query":"2015 Holden Colorado 7","cohort":"synthetic","options":{"sourceId":"nzta-asia-pacific-mvr"},"expectedStatus":"MATCHED","forbiddenModelNames":["COLORADO"]},
+  {"query":"1996 Holden Combo","cohort":"synthetic","options":{"market":"NZ","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["BARINA"]},
+  {"query":"2002 Holden Combo","cohort":"synthetic","options":{"market":"NZ","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["BARINA"]},
+  {"query":"2010 Holden Combo","cohort":"synthetic","options":{"market":"NZ","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["BARINA"]},
+  {"query":"2013 Holden Combo","cohort":"synthetic","options":{"market":"NZ","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["BARINA"]}
 ]

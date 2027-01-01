@@ -1,0 +1,10 @@
+{
+  "make": "LONDONCOACH INC",
+  "makeId": 5767,
+  "evidence": [
+    {"url":"https://www.fueleconomy.gov/feg/epadata/vehicles.csv","note":"The EPA fuel economy file lists the London Taxi of 'London Coach Co Inc' as a 1986 model, a large car (record 2220): The Londoncoach Company, Incorporated, of Mount Clemens, Michigan, which vPIC files as LONDONCOACH INC. Not the later TX1, TXII or TX4. Model year 1986, United States. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."}
+  ],
+  "entries": [
+    {"model":"London Taxi","vehicleTypeId":2,"market":"US","years":[1986],"evidence":0}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "make": "LONDONCOACH INC",
+  "makeId": 5767,
+  "identities": [],
+  "aliases": [],
+  "makeAliases": [
+    {
+      "text": "London Coach Co Inc",
+      "makeId": 5767,
+      "markets": [
+        "US"
+      ],
+      "evidenceIds": [
+        "epa:london-coach-co-inc-name"
+      ]
+    }
+  ],
+  "catalogLinks": [],
+  "evidence": [
+    {
+      "id": "epa:london-coach-co-inc-name",
+      "sourceId": "manufacturer-reviewed",
+      "url": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+      "retrievedAt": "2027-01-01",
+      "note": "The EPA fuel economy file writes the maker of the 1986 London Taxi as 'London Coach Co Inc' (record 2220): The Londoncoach Company, Incorporated, of Mount Clemens, Michigan, which vPIC names LONDONCOACH INC."
+    }
+  ]
+}

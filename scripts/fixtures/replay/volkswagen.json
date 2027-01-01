@@ -218,5 +218,14 @@
   {"query":"1999 VOLKSWAGEN Derby","cohort":"synthetic","options":{"market":"MX","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Polo","Pointer","Jetta"]},
   {"query":"2008 VOLKSWAGEN Derby","cohort":"synthetic","options":{"market":"MX","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Polo","Pointer","Jetta"]},
   {"query":"2009 VOLKSWAGEN Derby","cohort":"synthetic","options":{"market":"MX","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Polo","Pointer","Jetta"]},
-  {"query":"1997 VOLKSWAGEN Pointer","cohort":"synthetic","options":{"market":"MX","vehicleTypeId":2},"forbiddenModelNames":["Pointer","Gol"]}
+  {"query":"1997 VOLKSWAGEN Pointer","cohort":"synthetic","options":{"market":"MX","vehicleTypeId":2},"forbiddenModelNames":["Pointer","Gol"]},
+  {"query":"2000 Volkswagen Polo GTI","cohort":"synthetic","options":{"market":"NZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["POLO"]},
+  {"query":"2002 Volkswagen Polo GTI","cohort":"synthetic","options":{"market":"NZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["POLO"]},
+  {"query":"2005 Volkswagen Polo GTI","cohort":"synthetic","options":{"market":"NZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["POLO"]},
+  {"query":"2009 Volkswagen Polo GTI","cohort":"synthetic","options":{"market":"NZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["POLO"]},
+  {"query":"2003 Volkswagen Polo GTI","cohort":"synthetic","options":{"market":"NZ","vehicleTypeId":2},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["POLO"]},
+  {"query":"1982 Volkswagen Polo Classic","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["POLO","POLO COUPE"]},
+  {"query":"1985 Volkswagen Polo Classic","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["POLO","POLO COUPE"]},
+  {"query":"1977 Volkswagen Derby","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["POLO"]},
+  {"query":"1983 Volkswagen Derby","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["POLO"]}
 ]
