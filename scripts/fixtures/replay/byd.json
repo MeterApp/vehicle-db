@@ -23,5 +23,6 @@
   {"query":"2020 BYD SONG PLUS","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Song Pro","Song L EV"]},
   {"query":"2021 BYD SONG PLUS","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Song Pro","Song L EV"]},
   {"query":"2025 BYD ATTO 1","cohort":"synthetic","options":{"market":"ID","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["ATTO 2","ATTO 3"]},
-  {"query":"2026 BYD ATTO 2","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["ATTO 1"]}
+  {"query":"2026 BYD ATTO 2","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["ATTO 1"]},
+  {"query":"2027 BYD Yuan Pro","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["YUAN PLUS","SONG PRO","ATTO 2"]}
 ]
