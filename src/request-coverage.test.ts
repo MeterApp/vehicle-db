@@ -2189,7 +2189,7 @@ test("BMW 8 Series and 2 Series bodies, Dacias before the Logan, FAW Chile, Veri
   for (const model of ["F-2250", "F-2650", "F-2650 EV", "F-2655", "F-1724", "F-1726", "F-916", "F-1117 L", "F-1419 L", "F-513", "F-615"])
     expect(years("FAW", model)).toEqual([2026]);
   // The register's spelling carries the whole run: never a second "Polo Classic".
-  expect(years("VOLKSWAGEN", "POLO-CLASSIC")).toEqual(run(1995, 2000));
+  expect(years("VOLKSWAGEN", "POLO-CLASSIC")).toEqual([...run(1982, 1985), ...run(1995, 2000)]);
   expect(years("VOLKSWAGEN", "Polo Classic")).toEqual([]);
   expect(years("VOLKSWAGEN", "GOLF VI")).toEqual(run(2008, 2012));
   expect(years("MAHINDRA", "Verito")).toEqual(run(2011, 2018));
@@ -2324,7 +2324,7 @@ test("2.294.0 carries the fortwo BRABUS, the Chinese Viaggio and Ottimo, the Eur
   expect(years("TOYOTA", "Corolla Altis")).toEqual(run(2001, 2026));
   // The Escort-based Brazilian Pointer, then the Mexican one, which is a Gol.
   expect(years("VOLKSWAGEN", "Pointer")).toEqual([...run(1993, 1996), ...run(1998, 2009)]);
-  expect(years("VOLKSWAGEN", "Derby")).toEqual([...run(1995, 2006), 2008, 2009]);
+  expect(years("VOLKSWAGEN", "Derby")).toEqual([...run(1977, 1983), ...run(1995, 2006), 2008, 2009]);
   expect(years("AUDI", "A3 Sedan")).toEqual(run(2013, 2026));
   expect(years("TOYOTA", "Innova Crysta", 7)).toEqual(run(2016, 2026));
   expect(years("TOYOTA", "Innova Hycross", 7)).toEqual(run(2022, 2026));
@@ -2424,4 +2424,24 @@ test("2.298.0 carries the PT Cruiser Convertible, the Ram SRT-10 by cab, the 360
   expect(years("GMC", "Sierra EV", 3)).toEqual(run(2024, 2027));
   expect(years("KIA", "Soluto")).toEqual(run(2019, 2026));
   expect(years("PORSCHE", "718 Spyder")).toEqual(run(2019, 2026));
+});
+
+test("2.304.0 carries the first Polo GTIs, the 1980s Polo Classic and Derby, the Ultimae by body, the whole Lybra run, the Panoz Roadster from 1992, the 1986 London Taxi, the Holden Combo van and the RX-7 from 1978", () => {
+  const rows = allCatalogRows();
+  const years = (make: string, model: string, type = 2) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  // No GTI between the two generations.
+  expect(years("VOLKSWAGEN", "Polo GTI").slice(0, 9)).toEqual([...run(2000, 2002), ...run(2005, 2010)]);
+  expect(years("LAMBORGHINI", "Aventador LP 780-4 Ultimae")).toEqual([2022]);
+  expect(years("LAMBORGHINI", "Aventador LP 780-4 Ultimae Roadster")).toEqual([2022]);
+  expect(years("LANCIA", "Lybra")).toEqual(run(1999, 2005));
+  expect(years("LANCIA", "Lybra SW")).toEqual(run(1999, 2005));
+  expect(years("PANOZ", "Avezzano")).toEqual([2017]);
+  expect(years("PANOZ", "Panoz Roadster").slice(0, 6)).toEqual(run(1992, 1997));
+  // London Coach finished its cars in 1985 and 1986; vPIC's own rows start in 1990.
+  expect(years("LONDONCOACH INC", "London Taxi").slice(0, 2)).toEqual([1986, 1990]);
+  expect(years("HOLDEN", "Combo", 3)).toEqual(run(1996, 2013));
+  expect(years("MAZDA", "RX-7").slice(0, 13)).toEqual(run(1978, 1990));
+  expect(years("MAZDA", "RX-7 Convertible")).toEqual(run(1987, 1991));
 });

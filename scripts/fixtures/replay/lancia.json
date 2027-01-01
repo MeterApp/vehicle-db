@@ -1,0 +1,5 @@
+[
+  {"query":"1999 Lancia Lybra","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["LYBRA SW"]},
+  {"query":"2005 Lancia Lybra","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["LYBRA SW"]},
+  {"query":"1999 Lancia Lybra SW","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["LYBRA"]}
+]

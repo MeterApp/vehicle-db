@@ -45,5 +45,7 @@
   {"query":"2005 Lamborghini Gallardo Spyder","cohort":"synthetic","options":{"market":"IT","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Gallardo","Murcielago Roadster"]},
   {"query":"2006 Lamborghini Gallardo Spyder","cohort":"synthetic","options":{"market":"IT","yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Gallardo","Murcielago Roadster"]},
   {"query":"2007 Lamborghini Gallardo Superleggera","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Gallardo","Gallardo Spyder"]},
-  {"query":"2008 Lamborghini Gallardo Superleggera","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Gallardo","Gallardo Spyder"]}
+  {"query":"2008 Lamborghini Gallardo Superleggera","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Gallardo","Gallardo Spyder"]},
+  {"query":"2022 Lamborghini Aventador LP 780-4 Ultimae","cohort":"synthetic","options":{"market":"GB","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Aventador","Aventador Coupe","Aventador Roadster","Aventador LP 780-4 Ultimae Roadster"]},
+  {"query":"2022 Lamborghini Aventador LP 780-4 Ultimae Roadster","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Aventador","Aventador Roadster","Aventador LP 780-4 Ultimae"]}
 ]

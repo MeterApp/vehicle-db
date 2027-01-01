@@ -1,0 +1,12 @@
+{
+  "make": "LANCIA",
+  "makeId": 497,
+  "evidence": [
+    {"url":"https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=date_extract_y%28datum_eerste_toelating_dt%29+as+y%2Ccount%28*%29+as+n&%24where=merk%3D%27LANCIA%27+AND+handelsbenaming+like+%27%25LYBRA%25%27+AND+inrichting%3D%27sedan%27&%24group=y&%24order=y","note":"The Dutch vehicle register (RDW open data, CC0) holds the Lancia Lybra sedan in every year from 1999 to 2005; the years between are already published. Not the Lybra SW. First admissions in 1999: 1, in 2005: 1. Year of first admission. Calendar year of sale, Netherlands; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."},
+    {"url":"https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=date_extract_y%28datum_eerste_toelating_dt%29+as+y%2Ccount%28*%29+as+n&%24where=merk%3D%27LANCIA%27+AND+handelsbenaming+like+%27%25LYBRA+SW%25%27&%24group=y&%24order=y","note":"The Dutch vehicle register (RDW open data, CC0) holds the Lancia Lybra SW, the estate, from 1999. First admissions in 1999: 2. Not the Lybra sedan. Year of first admission. Calendar year of sale, Netherlands; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."}
+  ],
+  "entries": [
+    {"model":"LYBRA","vehicleTypeId":2,"market":"NL","yearBasis":"catalog-year","years":[1999,2005],"evidence":0,"forbidSubstitutions":["LYBRA SW"]},
+    {"model":"LYBRA SW","vehicleTypeId":2,"market":"NL","yearBasis":"catalog-year","years":[1999],"evidence":1,"forbidSubstitutions":["LYBRA"]}
+  ]
+}

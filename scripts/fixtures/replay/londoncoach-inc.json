@@ -1,0 +1,4 @@
+[
+  {"query":"1986 Londoncoach Inc London Taxi","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED"},
+  {"query":"1986 London Coach Co Inc London Taxi","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED"}
+]

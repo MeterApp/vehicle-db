@@ -1,4 +1,8 @@
 [
   {"query":"2001 Panoz Esperante","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Panoz Roadster"]},
-  {"query":"2015 Panoz Esperante","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Panoz Roadster"]}
+  {"query":"2015 Panoz Esperante","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Panoz Roadster"]},
+  {"query":"2017 Panoz Avezzano","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Esperante","Panoz Roadster"]},
+  {"query":"1992 Panoz Panoz Roadster","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Esperante"]},
+  {"query":"1995 Panoz Panoz Roadster","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Esperante"]},
+  {"query":"1996 Panoz Panoz Roadster","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Esperante"]}
 ]

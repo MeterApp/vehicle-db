@@ -654,6 +654,27 @@
       ],
       "reason": "The 2.4-litre SS was renamed Sport for 2008 and the turbocharged SS of 2008 was a coupe only; the sedan returned for 2009.",
       "url": "https://en.wikipedia.org/wiki/Chevrolet_Cobalt_SS"
+    },
+    {
+      "make": "VOLKSWAGEN",
+      "model": "Polo GTI",
+      "years": [
+        2003,
+        2004
+      ],
+      "reason": "The New Zealand register holds Polo GTIs of vehicle years 2000 to 2002 and from 2005, and none of 2003 or 2004: the car was not sold between the two generations.",
+      "url": "https://services.arcgis.com/CXBb7LAjgIIdcsPt/arcgis/rest/services/MVR_Mar26/FeatureServer/0/query?where=MAKE%3D%27VOLKSWAGEN%27%20AND%20MODEL%3D%27POLO%27%20AND%20SUBMODEL%20LIKE%20%27%25GTI%25%27%20AND%20VEHICLE_YEAR%3C2011&groupByFieldsForStatistics=VEHICLE_YEAR&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%5D&f=json"
+    },
+    {
+      "make": "LONDONCOACH INC",
+      "model": "London Taxi",
+      "years": [
+        1987,
+        1988,
+        1989
+      ],
+      "reason": "The Truth About Cars dates every car London Coach finished in Michigan to 1985 or 1986, 75 in all, and the EPA file lists the London Taxi for 1986 only. The years from 1990 are vPIC's own.",
+      "url": "https://www.thetruthaboutcars.com/2018/04/rare-rides-1986-london-sterling-limousine-formality-finery/"
     }
   ]
 }
