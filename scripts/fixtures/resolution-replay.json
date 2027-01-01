@@ -83668,5 +83668,3449 @@
       "Q6 Sportback e-tron",
       "SQ6 e-tron"
     ]
+  },
+  {
+    "query": "1999 Hyundai Equus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus Limousine"
+    ]
+  },
+  {
+    "query": "2000 Hyundai Equus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus Limousine"
+    ]
+  },
+  {
+    "query": "2001 Hyundai Equus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus Limousine"
+    ]
+  },
+  {
+    "query": "2002 Hyundai Equus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus Limousine"
+    ]
+  },
+  {
+    "query": "2003 Hyundai Equus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus Limousine"
+    ]
+  },
+  {
+    "query": "2004 Hyundai Equus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus Limousine"
+    ]
+  },
+  {
+    "query": "2005 Hyundai Equus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus Limousine"
+    ]
+  },
+  {
+    "query": "2006 Hyundai Equus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus Limousine"
+    ]
+  },
+  {
+    "query": "2007 Hyundai Equus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus Limousine"
+    ]
+  },
+  {
+    "query": "2008 Hyundai Equus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus Limousine"
+    ]
+  },
+  {
+    "query": "2009 Hyundai Equus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus Limousine"
+    ]
+  },
+  {
+    "query": "2010 Hyundai Equus",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus Limousine"
+    ]
+  },
+  {
+    "query": "1999 Hyundai Equus Limousine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus"
+    ]
+  },
+  {
+    "query": "2000 Hyundai Equus Limousine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus"
+    ]
+  },
+  {
+    "query": "2001 Hyundai Equus Limousine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus"
+    ]
+  },
+  {
+    "query": "2002 Hyundai Equus Limousine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus"
+    ]
+  },
+  {
+    "query": "2003 Hyundai Equus Limousine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus"
+    ]
+  },
+  {
+    "query": "2004 Hyundai Equus Limousine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus"
+    ]
+  },
+  {
+    "query": "2005 Hyundai Equus Limousine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus"
+    ]
+  },
+  {
+    "query": "2006 Hyundai Equus Limousine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus"
+    ]
+  },
+  {
+    "query": "2007 Hyundai Equus Limousine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus"
+    ]
+  },
+  {
+    "query": "2008 Hyundai Equus Limousine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus"
+    ]
+  },
+  {
+    "query": "2009 Hyundai Equus Limousine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus"
+    ]
+  },
+  {
+    "query": "2010 Hyundai Equus Limousine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus"
+    ]
+  },
+  {
+    "query": "2011 Hyundai Equus Limousine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus"
+    ]
+  },
+  {
+    "query": "2012 Hyundai Equus Limousine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus"
+    ]
+  },
+  {
+    "query": "2013 Hyundai Equus Limousine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus"
+    ]
+  },
+  {
+    "query": "2014 Hyundai Equus Limousine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus"
+    ]
+  },
+  {
+    "query": "2015 Hyundai Equus Limousine",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Equus"
+    ]
+  },
+  {
+    "query": "2018 Hyundai Palisade",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Santa Fe"
+    ]
+  },
+  {
+    "query": "2019 Hyundai Palisade",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 7,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Santa Fe"
+    ]
+  },
+  {
+    "query": "2015 Polaris Slingshot",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2016 Polaris Slingshot",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2017 Polaris Slingshot",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2018 Polaris Slingshot",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2019 Polaris Slingshot",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2020 Polaris Slingshot",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2021 Polaris Slingshot",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2022 Polaris Slingshot",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2023 Polaris Slingshot",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2024 Polaris Slingshot",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2025 Polaris Slingshot",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "2026 Polaris Slingshot",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 1
+    },
+    "expectedStatus": "MATCHED"
+  },
+  {
+    "query": "1984 Nissan Bluebird Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Hatchback",
+      "Bluebird Wagon"
+    ]
+  },
+  {
+    "query": "1985 Nissan Bluebird Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Hatchback",
+      "Bluebird Wagon"
+    ]
+  },
+  {
+    "query": "1986 Nissan Bluebird Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Hatchback",
+      "Bluebird Wagon"
+    ]
+  },
+  {
+    "query": "1987 Nissan Bluebird Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Hatchback",
+      "Bluebird Wagon"
+    ]
+  },
+  {
+    "query": "1988 Nissan Bluebird Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Hatchback",
+      "Bluebird Wagon"
+    ]
+  },
+  {
+    "query": "1989 Nissan Bluebird Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Hatchback",
+      "Bluebird Wagon"
+    ]
+  },
+  {
+    "query": "1990 Nissan Bluebird Sedan",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Hatchback",
+      "Bluebird Wagon"
+    ]
+  },
+  {
+    "query": "1984 Nissan Bluebird Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Sedan",
+      "Bluebird Hatchback"
+    ]
+  },
+  {
+    "query": "1985 Nissan Bluebird Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Sedan",
+      "Bluebird Hatchback"
+    ]
+  },
+  {
+    "query": "1986 Nissan Bluebird Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Sedan",
+      "Bluebird Hatchback"
+    ]
+  },
+  {
+    "query": "1987 Nissan Bluebird Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Sedan",
+      "Bluebird Hatchback"
+    ]
+  },
+  {
+    "query": "1988 Nissan Bluebird Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Sedan",
+      "Bluebird Hatchback"
+    ]
+  },
+  {
+    "query": "1989 Nissan Bluebird Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Sedan",
+      "Bluebird Hatchback"
+    ]
+  },
+  {
+    "query": "1990 Nissan Bluebird Wagon",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Sedan",
+      "Bluebird Hatchback"
+    ]
+  },
+  {
+    "query": "1986 Nissan Bluebird Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Sedan",
+      "Bluebird Wagon"
+    ]
+  },
+  {
+    "query": "1987 Nissan Bluebird Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Sedan",
+      "Bluebird Wagon"
+    ]
+  },
+  {
+    "query": "1988 Nissan Bluebird Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Sedan",
+      "Bluebird Wagon"
+    ]
+  },
+  {
+    "query": "1989 Nissan Bluebird Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Sedan",
+      "Bluebird Wagon"
+    ]
+  },
+  {
+    "query": "1990 Nissan Bluebird Hatchback",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Sedan",
+      "Bluebird Wagon"
+    ]
+  },
+  {
+    "query": "1984 Nissan Bluebird",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Sedan",
+      "Bluebird Wagon"
+    ]
+  },
+  {
+    "query": "1985 Nissan Bluebird",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Sedan",
+      "Bluebird Wagon"
+    ]
+  },
+  {
+    "query": "1986 Nissan Bluebird",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Bluebird Sedan",
+      "Bluebird Wagon"
+    ]
+  },
+  {
+    "query": "1981 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1982 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1983 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1984 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1985 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1986 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1987 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1988 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1989 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1990 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1991 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1992 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1993 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1994 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1995 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1996 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1997 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1998 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1999 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2000 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2001 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2002 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2003 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2004 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2005 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2006 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2007 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2008 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2009 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2010 Nissan Patrol 3-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 5-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1981 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1982 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1983 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1984 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1985 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1986 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1987 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1988 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1989 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1990 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1991 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1992 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1993 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1994 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1995 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1996 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1997 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1998 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1999 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2000 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2001 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2002 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2003 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2004 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2005 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2006 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2007 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2008 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2009 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "2010 Nissan Patrol 5-Door",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol"
+    ]
+  },
+  {
+    "query": "1981 Nissan Patrol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol 5-Door"
+    ]
+  },
+  {
+    "query": "1982 Nissan Patrol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol 5-Door"
+    ]
+  },
+  {
+    "query": "1983 Nissan Patrol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol 5-Door"
+    ]
+  },
+  {
+    "query": "1984 Nissan Patrol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol 5-Door"
+    ]
+  },
+  {
+    "query": "1985 Nissan Patrol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol 5-Door"
+    ]
+  },
+  {
+    "query": "1986 Nissan Patrol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol 5-Door"
+    ]
+  },
+  {
+    "query": "1987 Nissan Patrol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol 5-Door"
+    ]
+  },
+  {
+    "query": "1988 Nissan Patrol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol 5-Door"
+    ]
+  },
+  {
+    "query": "1989 Nissan Patrol",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Patrol 3-Door",
+      "Patrol 5-Door"
+    ]
+  },
+  {
+    "query": "1972 Mercedes-Benz SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SL"
+    ]
+  },
+  {
+    "query": "1973 Mercedes-Benz SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SL"
+    ]
+  },
+  {
+    "query": "1974 Mercedes-Benz SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SL"
+    ]
+  },
+  {
+    "query": "1975 Mercedes-Benz SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SL"
+    ]
+  },
+  {
+    "query": "1976 Mercedes-Benz SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SL"
+    ]
+  },
+  {
+    "query": "1977 Mercedes-Benz SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SL"
+    ]
+  },
+  {
+    "query": "1978 Mercedes-Benz SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SL"
+    ]
+  },
+  {
+    "query": "1979 Mercedes-Benz SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SL"
+    ]
+  },
+  {
+    "query": "1980 Mercedes-Benz SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SL"
+    ]
+  },
+  {
+    "query": "1981 Mercedes-Benz SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "SL"
+    ]
+  },
+  {
+    "query": "1974 Mercedes-Benz 280 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1975 Mercedes-Benz 280 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1976 Mercedes-Benz 280 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1977 Mercedes-Benz 280 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1978 Mercedes-Benz 280 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1979 Mercedes-Benz 280 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1980 Mercedes-Benz 280 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1981 Mercedes-Benz 280 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1972 Mercedes-Benz 350 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1973 Mercedes-Benz 350 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1974 Mercedes-Benz 350 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1975 Mercedes-Benz 350 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1976 Mercedes-Benz 350 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1977 Mercedes-Benz 350 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1978 Mercedes-Benz 350 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1979 Mercedes-Benz 350 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1980 Mercedes-Benz 350 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1980 Mercedes-Benz 380 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1981 Mercedes-Benz 380 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1973 Mercedes-Benz 450 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1974 Mercedes-Benz 450 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1975 Mercedes-Benz 450 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1976 Mercedes-Benz 450 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1977 Mercedes-Benz 450 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1978 Mercedes-Benz 450 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1979 Mercedes-Benz 450 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1980 Mercedes-Benz 450 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1980 Mercedes-Benz 500 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1981 Mercedes-Benz 500 SLC",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SL",
+      "SLC"
+    ]
+  },
+  {
+    "query": "1974 Mercedes-Benz 280 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1975 Mercedes-Benz 280 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1976 Mercedes-Benz 280 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1977 Mercedes-Benz 280 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1978 Mercedes-Benz 280 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1979 Mercedes-Benz 280 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1980 Mercedes-Benz 280 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1981 Mercedes-Benz 280 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1982 Mercedes-Benz 280 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1983 Mercedes-Benz 280 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1984 Mercedes-Benz 280 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 280 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 300 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1986 Mercedes-Benz 300 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1987 Mercedes-Benz 300 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1988 Mercedes-Benz 300 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1989 Mercedes-Benz 300 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "300 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1971 Mercedes-Benz 350 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1972 Mercedes-Benz 350 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1973 Mercedes-Benz 350 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1974 Mercedes-Benz 350 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1975 Mercedes-Benz 350 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1976 Mercedes-Benz 350 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1977 Mercedes-Benz 350 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1978 Mercedes-Benz 350 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1979 Mercedes-Benz 350 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1980 Mercedes-Benz 350 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "350 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1980 Mercedes-Benz 380 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1981 Mercedes-Benz 380 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1982 Mercedes-Benz 380 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1983 Mercedes-Benz 380 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1984 Mercedes-Benz 380 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 380 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "380 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 420 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1986 Mercedes-Benz 420 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1987 Mercedes-Benz 420 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1988 Mercedes-Benz 420 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1989 Mercedes-Benz 420 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "420 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1973 Mercedes-Benz 450 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1974 Mercedes-Benz 450 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1975 Mercedes-Benz 450 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1976 Mercedes-Benz 450 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1977 Mercedes-Benz 450 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1978 Mercedes-Benz 450 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1979 Mercedes-Benz 450 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1980 Mercedes-Benz 450 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1980 Mercedes-Benz 500 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1981 Mercedes-Benz 500 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1982 Mercedes-Benz 500 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1983 Mercedes-Benz 500 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1984 Mercedes-Benz 500 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1985 Mercedes-Benz 500 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1986 Mercedes-Benz 500 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1987 Mercedes-Benz 500 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1988 Mercedes-Benz 500 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "1989 Mercedes-Benz 500 SL",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500 SLC",
+      "SL"
+    ]
+  },
+  {
+    "query": "2001 Mercedes-Benz A-Class Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A-Class",
+      "A 140"
+    ]
+  },
+  {
+    "query": "2002 Mercedes-Benz A-Class Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A-Class",
+      "A 140"
+    ]
+  },
+  {
+    "query": "2003 Mercedes-Benz A-Class Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A-Class",
+      "A 140"
+    ]
+  },
+  {
+    "query": "2004 Mercedes-Benz A-Class Long Wheelbase",
+    "cohort": "synthetic",
+    "options": {
+      "market": "NL",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "A-Class",
+      "A 140"
+    ]
+  },
+  {
+    "query": "2012 Buick Regal GS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal",
+      "Regal TourX"
+    ]
+  },
+  {
+    "query": "2013 Buick Regal GS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal",
+      "Regal TourX"
+    ]
+  },
+  {
+    "query": "2014 Buick Regal GS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal",
+      "Regal TourX"
+    ]
+  },
+  {
+    "query": "2015 Buick Regal GS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal",
+      "Regal TourX"
+    ]
+  },
+  {
+    "query": "2016 Buick Regal GS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal",
+      "Regal TourX"
+    ]
+  },
+  {
+    "query": "2017 Buick Regal GS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal",
+      "Regal TourX"
+    ]
+  },
+  {
+    "query": "2018 Buick Regal GS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal",
+      "Regal TourX"
+    ]
+  },
+  {
+    "query": "2019 Buick Regal GS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal",
+      "Regal TourX"
+    ]
+  },
+  {
+    "query": "2020 Buick Regal GS",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal",
+      "Regal TourX"
+    ]
+  },
+  {
+    "query": "1984 Buick Regal",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal GS",
+      "Somerset Regal"
+    ]
+  },
+  {
+    "query": "1985 Buick Regal",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal GS",
+      "Somerset Regal"
+    ]
+  },
+  {
+    "query": "1986 Buick Regal",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal GS",
+      "Somerset Regal"
+    ]
+  },
+  {
+    "query": "1987 Buick Regal",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal GS",
+      "Somerset Regal"
+    ]
+  },
+  {
+    "query": "1988 Buick Regal",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal GS",
+      "Somerset Regal"
+    ]
+  },
+  {
+    "query": "1989 Buick Regal",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal GS",
+      "Somerset Regal"
+    ]
+  },
+  {
+    "query": "1988 Buick Reatta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal"
+    ]
+  },
+  {
+    "query": "1989 Buick Reatta",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Regal"
+    ]
+  },
+  {
+    "query": "2021 Fiat 500e",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500"
+    ]
+  },
+  {
+    "query": "2022 Fiat 500e",
+    "cohort": "synthetic",
+    "options": {
+      "market": "GB",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "500"
+    ]
+  },
+  {
+    "query": "2005 SsangYong Kyron",
+    "cohort": "synthetic",
+    "options": {
+      "market": "KR",
+      "vehicleTypeId": 2,
+      "yearBasis": "catalog-year"
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Rexton",
+      "Actyon"
+    ]
+  },
+  {
+    "query": "1980 Mercedes-Benz 450 SEL",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "450 SL",
+      "450 SLC"
+    ]
+  },
+  {
+    "query": "2017 Mercedes-Benz SLC",
+    "cohort": "synthetic",
+    "options": {
+      "vehicleTypeId": 2
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "280 SLC",
+      "SL"
+    ]
   }
 ]

@@ -2335,3 +2335,30 @@ test("the modern Defender 130 resolves in every US model year EPA lists and nowh
   expect(resolveVehicle("2026 Land Rover Defender 130", { market: "US", depth: "visual" }).status).not.toBe("MATCHED");
   for (const [year, market] of [[2005, "US"], [2026, "GB"]] as const) expect(resolveVehicle(`${year} Land Rover Defender 130`, { market }).status).not.toBe("MATCHED");
 });
+
+test("2.296.0 carries the Korean Equus and its limousine, the first Palisades, the Slingshot, the Dutch Bluebird and Patrol bodies, the 107 series SL and SLC and the Regal GS", () => {
+  const rows = getAvailableYears().flatMap(year => getModels({ year }).map(r => ({ year, make: r.makeName.toUpperCase(), model: r.modelName.toUpperCase(), type: r.vehicleTypeId })));
+  const years = (make: string, model: string, type = 2) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("HYUNDAI", "Equus")).toEqual(run(1999, 2016));
+  expect(years("HYUNDAI", "Equus Limousine")).toEqual(run(1999, 2015));
+  expect(years("HYUNDAI", "Palisade", 7)).toEqual(run(2018, 2027));
+  // NHTSA vPIC files the three-wheeler as a motorcycle.
+  expect(years("POLARIS", "Slingshot", 1)).toEqual(run(2015, 2026));
+  expect(years("NISSAN", "Bluebird Sedan")).toEqual(run(1984, 1990));
+  expect(years("NISSAN", "Bluebird Wagon")).toEqual(run(1984, 1990));
+  // The hatchback came with the second front-wheel-drive Bluebird.
+  expect(years("NISSAN", "Bluebird Hatchback")).toEqual(run(1986, 1990));
+  expect(years("NISSAN", "Patrol 3-Door")).toEqual(run(1981, 2010));
+  expect(years("NISSAN", "Patrol 5-Door")).toEqual(run(1981, 2010));
+  // The coupe of the 107 series, then the renamed SLK roadster: two cars, one name.
+  expect(years("MERCEDES-BENZ", "SLC").filter(y => y < 2015)).toEqual(run(1972, 1981));
+  expect(years("MERCEDES-BENZ", "450 SLC")).toEqual(run(1973, 1980));
+  expect(years("MERCEDES-BENZ", "380 SL")).toEqual(run(1980, 1985));
+  expect(years("MERCEDES-BENZ", "A-Class Long Wheelbase")).toEqual(run(2001, 2004));
+  expect(years("BUICK", "Regal GS")).toEqual(run(2012, 2020));
+  expect(years("BUICK", "Regal")[0]).toBe(1984);
+  expect(years("SSANGYONG", "Kyron")[0]).toBe(2005);
+  expect(years("FIAT", "500e")).toEqual([...run(2013, 2019), ...run(2021, 2027)]);
+});

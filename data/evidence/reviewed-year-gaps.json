@@ -636,6 +636,15 @@
       ],
       "reason": "Two cars share the name: the Escort-based Brazilian Pointer, which the Brazilian register dates to 1996, and the Mexican Pointer, a Gol, which Volkswagen de Mexico sold from 1998.",
       "url": "https://expansion.mx/autos/2008/12/02/adios-al-pointer-y-al-derby"
+    },
+    {
+      "make": "FIAT",
+      "model": "500e",
+      "years": [
+        2020
+      ],
+      "reason": "Two cars share the name: the American 500e, which ended with 2019, and the electric 500 sold in Europe, of which the UK registration table counts none before 2021.",
+      "url": "https://assets.publishing.service.gov.uk/media/6aad4b1ef1f8d2a39605fa1b/df_VEH0160_UK.csv"
     }
   ]
 }
