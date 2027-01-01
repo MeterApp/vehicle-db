@@ -62,8 +62,9 @@ test("lists what a release added, removed and changed", () => {
   });
 });
 
-test("collects opaque Request-Ref trailers and nothing that reads like a name or an address", () => {
+test("collects opaque Request-Ref and Miss-Ref trailers and nothing that reads like a name or an address", () => {
   expect(diff.requestRefs).toEqual(["BL-220", "board:17", "req_8f2c"]);
+  expect(collectRequestRefs(["Miss-Ref: 2479515\nmiss-ref: 60701\nRequest-Ref: req_1\nMiss-Ref: Jane Doe"])).toEqual(["2479515", "60701", "req_1"]);
   expect(collectRequestRefs(["Request-Ref:\nRequest-Ref: " + "x".repeat(65)])).toEqual([]);
   expect(JSON.stringify(diff)).not.toMatch(/Jane|example\.com\/?"|private note/);
 });
