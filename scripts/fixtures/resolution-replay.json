@@ -76379,5 +76379,18 @@
       "Camaro SS",
       "Camaro Convertible"
     ]
+  },
+  {
+    "query": "2027 Nissan Kicks",
+    "cohort": "synthetic",
+    "options": {
+      "market": "US",
+      "vehicleTypeId": 7
+    },
+    "expectedStatus": "MATCHED",
+    "forbiddenModelNames": [
+      "Kicks AWD",
+      "Kicks Play"
+    ]
   }
 ]

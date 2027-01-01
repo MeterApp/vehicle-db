@@ -2218,3 +2218,13 @@ test("Mercedes-Benz 123 and 124 series, Pullmans, Citroen AX and Evasion, Peugeo
   // No Z28 in 1975-1976 or 1988-1990, and none after the 2015 Z/28.
   expect(years("CHEVROLET", "Camaro Z28")).toEqual([...run(1967, 1974), ...run(1977, 1987), ...run(1991, 2002), 2014, 2015]);
 });
+
+test("the plain Nissan Kicks runs through 2027 beside the Kicks AWD", () => {
+  const nissan = (year: number) => getModels({ year }).filter(r => r.makeName.toUpperCase() === "NISSAN");
+  const named = (year: number, model: string) => nissan(year).filter(r => r.modelName.toUpperCase() === model);
+  for (let year = 2016; year <= 2027; year += 1) expect(named(year, "KICKS").length).toBeGreaterThan(0);
+  // One plain row, apart from the AWD row.
+  expect(named(2027, "KICKS")).toHaveLength(1);
+  expect(named(2027, "KICKS AWD")).toHaveLength(1);
+  expect(named(2027, "KICKS")[0].modelId).not.toBe(named(2027, "KICKS AWD")[0].modelId);
+});
