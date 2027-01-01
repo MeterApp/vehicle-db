@@ -1,5 +1,6 @@
 /**
- * Composes all normalized source snapshots into the bundled runtime catalog.
+ * Composes all normalized source snapshots into the compiled runtime binary catalog
+ * (`data/runtime/catalog.bin`) and compatibility snapshot (`data/compact.json`).
  *
  * Usage: npx tsx scripts/build-db.ts
  */
@@ -10,15 +11,19 @@ import { compareStrings, normalizeName, type SourceCatalog } from "./catalog-typ
 import { compilePopularity, loadRegisterVolumes } from "./register-volume";
 import { SOURCE_MARKETS } from "./source-markets";
 import { toReviewedSteps } from "../src/reviewed-markets";
+import {
+  encodeCatalogBinary,
+  type CatalogBinaryRowInput,
+  type CompactData,
+  type CompiledSource,
+} from "../src/catalog-binary";
 
 const SOURCES_DIRECTORY = path.join(__dirname, "..", "data", "sources");
 const COMPACT_JSON_PATH = path.join(__dirname, "..", "data", "compact.json");
-const TYPESCRIPT_PATH = path.join(__dirname, "..", "src", "data.ts");
+const RUNTIME_BIN_PATH = path.join(__dirname, "..", "data", "runtime", "catalog.bin");
 // New source coverage must not replace IDs already published for an identical
-// year/make/model/type. These pins retain the 2.9.0 selections where expanded
-// Malaysia coverage would otherwise outrank the European source's model ID.
-// Pins for newly reported types also preserve the first model ID returned by
-// an unfiltered year/make/model picker that previously had only another type.
+// year/make/model/type. These pins retain prior-release selections where expanded
+// source coverage would otherwise outrank an earlier source's model ID.
 const MODEL_ID_COMPATIBILITY_PATH = path.join(__dirname, "..", "data", "model-id-compatibility.json");
 // Reviewed manufacturer rows are evidenced for one market each. The market stays in the evidence
 // sidecars; the bundle carries only a compact mask so the resolver can answer a market request.
@@ -26,7 +31,7 @@ const REVIEWED_EVIDENCE_PATHS = [
   path.join(__dirname, "..", "data", "evidence", "manufacturer-reviewed.json"),
   path.join(__dirname, "..", "data", "evidence", "manufacturer-catalogs", "legacy-regional.json"),
 ];
-const REVIEWED_SOURCE_IDS = ["manufacturer-reviewed", "manufacturer-reviewed-catalog"];
+const REVIEWED_SOURCE_IDS = new Set(["manufacturer-reviewed", "manufacturer-reviewed-catalog"]);
 const SOURCE_PRIORITY = [
   "nhtsa-vpic",
   "uk-dft-vehicle-licensing",
@@ -56,53 +61,13 @@ const SOURCE_PRIORITY = [
 // Preserve previously shipped make IDs as source coverage expands, so stored
 // selections remain valid even when an earlier-priority source gains a make.
 const LEGACY_MAKE_IDS = new Map<string, number>(
-  Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data", "make-id-compatibility.json"), "utf8")) as Record<string, number>),
+  Object.entries(
+    JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data", "make-id-compatibility.json"), "utf8")) as Record<
+      string,
+      number
+    >,
+  ),
 );
-
-interface CompiledSource {
-  source_id: string;
-  source_name: string;
-  source_url: string;
-  license: string;
-  license_url?: string;
-  region: string;
-  description: string;
-  retrieved_at: string;
-  year_basis?: "model-year" | "catalog-year";
-  vehicle_type_ids: number[];
-  year_from: number;
-  year_to: number;
-  make_count: number;
-  model_count: number;
-  /** ISO 3166-1 alpha-2 markets the source proves presence in (scripts/source-markets.ts). */
-  markets: string[];
-  /** The market is recorded per row (reviewedMarkets), not per source. */
-  row_markets?: boolean;
-  /** Complete for its markets in these years and vehicle types: absence means not on the road there. */
-  complete_from?: number;
-  complete_to?: number;
-  complete_vehicle_type_ids?: number[];
-}
-
-interface CompactData {
-  sources: CompiledSource[];
-  vehicleTypes: { vehicle_type_id: number; vehicle_type_name: string }[];
-  makes: { make_id: number; make_name: string }[];
-  modelNames: string[];
-  models: [number, number, number, number, number, number][];
-  /**
-   * Markets the reviewed manufacturer rows were evidenced for: `sets` are sorted market lists,
-   * `steps` are flat pairs of (index into `models`, index into `sets`) ordered by row, each row number
-   * stored as its difference from the previous one (src/reviewed-markets.ts).
-   */
-  reviewedMarkets: { sets: string[][]; steps: number[] };
-  /**
-   * Register volume as a bucket from 1 to 15 (scripts/register-volume.ts); absent means no register
-   * counted it. `models` are flat pairs of (index into `models` of the first row of a make, model
-   * name and vehicle type, bucket), ordered by row; `makes` are flat pairs of (index into `makes`, bucket).
-   */
-  popularity: { models: number[]; makes: number[] };
-}
 
 function loadSources(): SourceCatalog[] {
   const sources = fs
@@ -125,13 +90,17 @@ function loadSources(): SourceCatalog[] {
       compareStrings(left.metadata.id, right.metadata.id),
   );
 
-  if (sources.length > 30) {
-    throw new Error("The compact source bitmask supports at most 30 source catalogs");
-  }
   return sources;
 }
 
-function compile(sources: SourceCatalog[]): CompactData {
+interface CompiledBundle {
+  compact: CompactData;
+  binary: Buffer;
+  reviewedRowCount: number;
+  reviewedMarketSetCount: number;
+}
+
+function compile(sources: SourceCatalog[]): CompiledBundle {
   const vehicleTypes = new Map<number, string>();
   const makeByNormalizedName = new Map<string, { id: number; name: string }>();
   const makeNameById = new Map<number, string>();
@@ -174,6 +143,7 @@ function compile(sources: SourceCatalog[]): CompactData {
     modelId: number;
     modelName: string;
     vehicleTypeId: number;
+    sourceIndices: number[];
     sourceMask: number;
   };
 
@@ -181,10 +151,10 @@ function compile(sources: SourceCatalog[]): CompactData {
   const modelIdOwners = new Map<number, string>();
 
   for (const [sourceIndex, source] of sources.entries()) {
-    const sourceMask = 2 ** sourceIndex;
+    const bit = sourceIndex < 31 ? 2 ** sourceIndex : 0;
     for (const model of source.models) {
       const [year, sourceMakeId, modelId, modelNameIndex, vehicleTypeId] = model;
-      const makeId = sourceMakeIds[sourceIndex].get(sourceMakeId);
+      const makeId = sourceMakeIds[sourceIndex]!.get(sourceMakeId);
       const modelName = source.modelNames[modelNameIndex];
       if (makeId == null || modelName == null) {
         throw new Error(`Source ${source.metadata.id} contains an invalid model reference`);
@@ -204,7 +174,10 @@ function compile(sources: SourceCatalog[]): CompactData {
       const key = `${year}\u0000${ownerKey}\u0000${vehicleTypeId}`;
       const existing = modelByKey.get(key);
       if (existing) {
-        existing.sourceMask |= sourceMask;
+        if (!existing.sourceIndices.includes(sourceIndex)) {
+          existing.sourceIndices.push(sourceIndex);
+        }
+        existing.sourceMask |= bit;
       } else {
         modelByKey.set(key, {
           year,
@@ -212,14 +185,20 @@ function compile(sources: SourceCatalog[]): CompactData {
           modelId,
           modelName: modelName.trim(),
           vehicleTypeId,
-          sourceMask,
+          sourceIndices: [sourceIndex],
+          sourceMask: bit,
         });
       }
     }
   }
 
-  const compatibilityRows = JSON.parse(fs.readFileSync(MODEL_ID_COMPATIBILITY_PATH, "utf8")) as
-    [number, number, string, number, number][];
+  const compatibilityRows = JSON.parse(fs.readFileSync(MODEL_ID_COMPATIBILITY_PATH, "utf8")) as [
+    number,
+    number,
+    string,
+    number,
+    number,
+  ][];
   const pinnedKeys = new Set<string>();
   for (const [year, makeId, modelName, vehicleTypeId, modelId] of compatibilityRows) {
     const ownerKey = `${makeId}\u0000${normalizeName(modelName)}`;
@@ -255,10 +234,9 @@ function compile(sources: SourceCatalog[]): CompactData {
     model.sourceMask,
   ]);
 
-  const reviewedMask = REVIEWED_SOURCE_IDS.reduce((mask, id) => {
-    const index = sources.findIndex((source) => source.metadata.id === id);
-    return index < 0 ? mask : mask + 2 ** index;
-  }, 0);
+  const reviewedSourceIndices = new Set(
+    sources.map((s, i) => (REVIEWED_SOURCE_IDS.has(s.metadata.id) ? i : -1)).filter((i) => i >= 0),
+  );
   const marketsByRow = new Map<string, Set<string>>();
   for (const file of REVIEWED_EVIDENCE_PATHS) {
     if (!fs.existsSync(file)) continue;
@@ -279,13 +257,15 @@ function compile(sources: SourceCatalog[]): CompactData {
   const marketSets: string[][] = [];
   const marketSetIndexes = new Map<string, number>();
   const marketRows: number[] = [];
+  const rowReviewedMarkets: (string[] | undefined)[] = new Array(workingModels.length);
   for (const [rowIndex, model] of workingModels.entries()) {
-    if ((model.sourceMask & reviewedMask) === 0) continue;
+    if (!model.sourceIndices.some((i) => reviewedSourceIndices.has(i))) continue;
     const markets = marketsByRow.get(
       `${model.year}\u0000${model.makeId}\u0000${normalizeName(model.modelName)}\u0000${model.vehicleTypeId}`,
     );
     if (!markets) continue;
     const set = [...markets].sort(compareStrings);
+    rowReviewedMarkets[rowIndex] = set;
     const setKey = set.join(",");
     let setIndex = marketSetIndexes.get(setKey);
     if (setIndex === undefined) {
@@ -297,12 +277,12 @@ function compile(sources: SourceCatalog[]): CompactData {
   }
 
   const compiledSources: CompiledSource[] = sources.map((source, sourceIndex) => {
-    const sourceMask = 2 ** sourceIndex;
-    const matchingModels = workingModels.filter((model) => (model.sourceMask & sourceMask) !== 0);
+    const matchingModels = workingModels.filter((model) => model.sourceIndices.includes(sourceIndex));
     if (matchingModels.length === 0) {
       throw new Error(`Source ${source.metadata.id} has no compiled models`);
     }
     const years = matchingModels.map((model) => model.year);
+    const yearTo = years.reduce((maximum, year) => Math.max(maximum, year), -Infinity);
     return {
       source_id: source.metadata.id,
       source_name: source.metadata.name,
@@ -317,16 +297,20 @@ function compile(sources: SourceCatalog[]): CompactData {
         (left, right) => left - right,
       ),
       year_from: years.reduce((minimum, year) => Math.min(minimum, year), Infinity),
-      year_to: years.reduce((maximum, year) => Math.max(maximum, year), -Infinity),
+      year_to: yearTo,
       make_count: new Set(matchingModels.map((model) => model.makeId)).size,
       model_count: matchingModels.length,
-      ...compileMarkets(source.metadata.id, years.reduce((maximum, year) => Math.max(maximum, year), -Infinity)),
+      ...compileMarkets(source.metadata.id, yearTo),
     };
   });
 
   const makes = [...makeByNormalizedName.values()]
     .map((make) => ({ make_id: make.id, make_name: make.name }))
     .sort((left, right) => compareStrings(left.make_name, right.make_name));
+
+  const compiledVehicleTypes = [...vehicleTypes]
+    .sort(([left], [right]) => left - right)
+    .map(([id, name]) => ({ vehicle_type_id: id, vehicle_type_name: name }));
 
   const popularity = compilePopularity(loadRegisterVolumes(), {
     makeId: (_sourceId, makeName) => {
@@ -336,36 +320,68 @@ function compile(sources: SourceCatalog[]): CompactData {
   });
   const modelPopularity: number[] = [];
   const seenPopularityKeys = new Set<string>();
+  const binaryRows: CatalogBinaryRowInput[] = new Array(workingModels.length);
   for (const [rowIndex, model] of workingModels.entries()) {
     const key = `${model.makeId}\u0000${normalizeName(model.modelName)}\u0000${model.vehicleTypeId}`;
-    if (seenPopularityKeys.has(key)) continue;
-    seenPopularityKeys.add(key);
-    const bucket = popularity.models.get(key);
-    if (bucket) modelPopularity.push(rowIndex, bucket);
+    const bucket = popularity.models.get(key) ?? 0;
+    if (bucket && !seenPopularityKeys.has(key)) {
+      seenPopularityKeys.add(key);
+      modelPopularity.push(rowIndex, bucket);
+    }
+    binaryRows[rowIndex] = {
+      year: model.year,
+      makeId: model.makeId,
+      modelId: model.modelId,
+      modelNameIndex: modelNameIndexes.get(model.modelName)!,
+      vehicleTypeId: model.vehicleTypeId,
+      sourceIndices: model.sourceIndices,
+      reviewedMarkets: rowReviewedMarkets[rowIndex],
+      popularity: bucket,
+    };
   }
-  const makePopularity: number[] = [];
-  for (const [makeIndex, make] of makes.entries()) {
-    const bucket = popularity.makes.get(make.make_id);
-    if (bucket) makePopularity.push(makeIndex, bucket);
-  }
+  const makePopularityPairs: number[] = [];
+  const makePopularityDense: number[] = makes.map((make, makeIndex) => {
+    const bucket = popularity.makes.get(make.make_id) ?? 0;
+    if (bucket) makePopularityPairs.push(makeIndex, bucket);
+    return bucket;
+  });
 
-  return {
+  const compact: CompactData = {
     sources: compiledSources,
-    vehicleTypes: [...vehicleTypes]
-      .sort(([left], [right]) => left - right)
-      .map(([id, name]) => ({ vehicle_type_id: id, vehicle_type_name: name })),
+    vehicleTypes: compiledVehicleTypes,
     makes,
     modelNames,
     models,
     reviewedMarkets: { sets: marketSets, steps: toReviewedSteps(marketRows) },
-    popularity: { models: modelPopularity, makes: makePopularity },
+    popularity: { models: modelPopularity, makes: makePopularityPairs },
+  };
+
+  const binary = encodeCatalogBinary({
+    sources: compiledSources,
+    vehicleTypes: compiledVehicleTypes,
+    makes,
+    modelNames,
+    rows: binaryRows,
+    makePopularity: makePopularityDense,
+  });
+
+  return {
+    compact,
+    binary,
+    reviewedRowCount: marketRows.length / 2,
+    reviewedMarketSetCount: marketSets.length,
   };
 }
 
-function compileMarkets(sourceId: string, yearTo: number): Pick<CompiledSource, "markets" | "row_markets" | "complete_from" | "complete_to" | "complete_vehicle_type_ids"> {
+function compileMarkets(
+  sourceId: string,
+  yearTo: number,
+): Pick<CompiledSource, "markets" | "row_markets" | "complete_from" | "complete_to" | "complete_vehicle_type_ids"> {
   const declared = SOURCE_MARKETS[sourceId];
   if (!declared) throw new Error(`Source ${sourceId} declares no markets in scripts/source-markets.ts`);
-  if (declared.markets.some((market) => !/^[A-Z]{2}$/.test(market))) throw new Error(`Source ${sourceId} has an invalid market`);
+  if (declared.markets.some((market) => !/^[A-Z]{2}$/.test(market))) {
+    throw new Error(`Source ${sourceId} has an invalid market`);
+  }
   return {
     markets: [...declared.markets],
     ...(declared.rowMarkets ? { row_markets: true } : {}),
@@ -379,57 +395,19 @@ function compileMarkets(sourceId: string, yearTo: number): Pick<CompiledSource, 
   };
 }
 
-function writeCatalog(data: CompactData): void {
-  const json = JSON.stringify(data);
-  const typeScript = `// Auto-generated — do not edit. Run npm run build:data to regenerate.
-
-interface CompactData {
-  sources: {
-    source_id: string;
-    source_name: string;
-    source_url: string;
-    license: string;
-    license_url?: string;
-    region: string;
-    description: string;
-    retrieved_at: string;
-    year_basis?: "model-year" | "catalog-year";
-    vehicle_type_ids: number[];
-    year_from: number;
-    year_to: number;
-    make_count: number;
-    model_count: number;
-    markets: string[];
-    row_markets?: boolean;
-    complete_from?: number;
-    complete_to?: number;
-    complete_vehicle_type_ids?: number[];
-  }[];
-  vehicleTypes: { vehicle_type_id: number; vehicle_type_name: string }[];
-  makes: { make_id: number; make_name: string }[];
-  modelNames: string[];
-  models: [number, number, number, number, number, number][];
-  /** Markets of reviewed manufacturer rows: steps holds (index into models, as the difference from the previous pair's; index into sets) pairs. */
-  reviewedMarkets: { sets: string[][]; steps: number[] };
-  /** Register volume buckets (1–15): models holds (index into models, bucket) pairs, makes (index into makes, bucket). */
-  popularity: { models: number[]; makes: number[] };
-}
-
-const data: CompactData = ${json};
-
-export default data;
-`;
-
-  fs.writeFileSync(COMPACT_JSON_PATH, json);
-  fs.writeFileSync(TYPESCRIPT_PATH, typeScript);
+function writeCatalog(bundle: CompiledBundle): void {
+  fs.mkdirSync(path.dirname(RUNTIME_BIN_PATH), { recursive: true });
+  fs.writeFileSync(RUNTIME_BIN_PATH, bundle.binary);
+  fs.writeFileSync(COMPACT_JSON_PATH, JSON.stringify(bundle.compact));
 }
 
 function main(): void {
   const sources = loadSources();
-  const data = compile(sources);
-  writeCatalog(data);
+  const bundle = compile(sources);
+  writeCatalog(bundle);
 
-  const sizeMb = (fs.statSync(TYPESCRIPT_PATH).size / 1024 / 1024).toFixed(2);
+  const data = bundle.compact;
+  const binMb = (bundle.binary.length / 1024 / 1024).toFixed(2);
   console.log(`Built catalog from ${data.sources.length} sources`);
   for (const source of data.sources) {
     console.log(`  ${source.source_id}: ${source.model_count.toLocaleString()} model-year entries`);
@@ -443,12 +421,12 @@ function main(): void {
   console.log(`  Model names:   ${data.modelNames.length.toLocaleString()}`);
   console.log(`  Model entries: ${data.models.length.toLocaleString()}`);
   console.log(
-    `  Reviewed rows with a market: ${(data.reviewedMarkets.steps.length / 2).toLocaleString()} (${data.reviewedMarkets.sets.length} market sets, ${JSON.stringify(data.reviewedMarkets).length.toLocaleString()} bytes)`,
+    `  Reviewed rows with a market: ${bundle.reviewedRowCount.toLocaleString()} (${bundle.reviewedMarketSetCount} market sets)`,
   );
   console.log(
-    `  Popularity:    ${(data.popularity.models.length / 2).toLocaleString()} models, ${(data.popularity.makes.length / 2).toLocaleString()} makes (${JSON.stringify(data.popularity).length.toLocaleString()} bytes)`,
+    `  Popularity:    ${(data.popularity.models.length / 2).toLocaleString()} models, ${(data.popularity.makes.length / 2).toLocaleString()} makes`,
   );
-  console.log(`  File size:     ${sizeMb} MB`);
+  console.log(`  Binary size:   ${binMb} MB (${RUNTIME_BIN_PATH})`);
 }
 
 main();

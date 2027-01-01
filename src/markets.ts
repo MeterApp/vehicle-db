@@ -1,4 +1,4 @@
-import data from "./data";
+import { getCatalogStore, type CatalogStore } from "./store";
 import { reviewedMarketRows, type ReviewedMarkets } from "./reviewed-markets";
 import graph from "./identity-data";
 import marketData, { type MarketData } from "./market-data";
@@ -201,8 +201,158 @@ export function createMarketAnswerer(catalog: Catalog, markets: MarketData, iden
   return { answer, coverage };
 }
 
-let answerer: ReturnType<typeof createMarketAnswerer> | undefined;
-const bundled = () => (answerer ??= createMarketAnswerer(data, marketData, graph));
+/**
+ * Store-backed answerer used by the bundled exports so market lookups never materialize `data.models`
+ * and work with any number of sources (>30).
+ */
+function createStoreMarketAnswerer(store: CatalogStore, markets: MarketData, identities: Pick<IdentityGraph, "identities" | "catalogLinks">) {
+  const { raw, typeIds } = store;
+  const marketSourceIndices = new Map<string, number[]>();
+  for (const [index, source] of raw.sources.entries()) {
+    for (const market of source.markets ?? []) {
+      const list = marketSourceIndices.get(market);
+      if (list) list.push(index);
+      else marketSourceIndices.set(market, [index]);
+    }
+  }
+  const marketMasks = new Map<string, { mask: Uint32Array; indices: number[] }>();
+  for (const [market, indices] of marketSourceIndices) {
+    marketMasks.set(market, { mask: store.makeSourceMaskWords(indices), indices });
+  }
+  const rowMarketSourceIndices = raw.sources
+    .map((s, i) => (s.row_markets ? i : -1))
+    .filter((i) => i >= 0);
+
+  const nodes = new Map(identities.identities.map((n) => [n.id, n]));
+  const scopedRow = new Map<string, { markets: string[]; identityId: string }[]>();
+  for (const link of identities.catalogLinks) {
+    if (link.relation === "offered-on") continue;
+    const chain: VehicleIdentity[] = [];
+    for (let node = nodes.get(link.identityId); node && !chain.includes(node); node = node.parentId ? nodes.get(node.parentId) : undefined) chain.push(node);
+    if (chain.some((n) => n.markets?.length && n.marketBasis === "registers")) continue;
+    const scoped = chain.filter((n) => n.markets?.length);
+    if (!scoped.length) continue;
+    const allowed = scoped.reduce<string[]>((acc, n) => acc.filter((m) => n.markets!.includes(m)), [...scoped[0]!.markets!]);
+    if (!allowed.length) continue;
+    const key = `${link.year}:${link.makeId}:${link.modelId}`;
+    const list = scopedRow.get(key) ?? [];
+    list.push({ markets: allowed, identityId: link.identityId });
+    scopedRow.set(key, list);
+  }
+
+  const lineOf = new Map<string, readonly number[]>();
+  for (const [makeId, ...names] of markets.lines) for (const name of names) lineOf.set(`${makeId}:${name}`, names);
+  const reviewed = new Map(markets.reviewedMakes.map(([makeId, from, to, at]) => [makeId, { from, to, at }]));
+  const pending = new Set(markets.pending.flatMap(([makeId, ...names]) => names.map((n) => `${makeId}:${n}`)));
+  const offers = markets.offers.map(([id, makeId, from, to, marketList, ...names]) => ({ id, makeId, from, to, markets: marketList.split(","), names: new Set(names) }));
+  const complete = raw.sources
+    .map((source, index) => ({ source, index }))
+    .filter(({ source }) => source.complete_from !== undefined && (source.markets?.length ?? 0) > 0);
+  const allMarkets = [...new Set([
+    ...raw.sources.flatMap((s) => s.markets ?? []),
+    ...raw.reviewedMarketSets.flat(),
+    ...[...scopedRow.values()].flat().flatMap((s) => s.markets),
+    ...offers.flatMap((o) => o.markets),
+  ])].sort();
+
+  const compactCache = new Map<number, string>();
+  const compactName = (index: number) => {
+    let value = compactCache.get(index);
+    if (value === undefined) compactCache.set(index, (value = compact(raw.modelNames[index]!)));
+    return value;
+  };
+
+  function answer(query: RowMarketsQuery): RowMarketAnswer[] | null {
+    const { makeId, modelId, year } = query;
+    const mIdx = store.makeIdxById.get(makeId);
+    if (mIdx === undefined) return null;
+    const gFrom = raw.makeOffsets[mIdx]!;
+    const gTo = raw.makeOffsets[mIdx + 1]!;
+
+    const ownNames = new Set<number>();
+    const types = new Set<number>();
+    for (let g = gFrom; g < gTo; g++) {
+      if (raw.modelIds[g] !== modelId || !store.groupHasYear(g, year)) continue;
+      ownNames.add(raw.nameIdx[g]!);
+      types.add(typeIds[raw.typeIdx[g]!]!);
+    }
+    if (!ownNames.size) return null;
+
+    const ownCompact = new Set([...ownNames].map(compactName));
+    const lineNames = new Set<number>();
+    for (const name of ownNames) for (const other of lineOf.get(`${makeId}:${name}`) ?? []) lineNames.add(other);
+
+    type NearEntry = { g: number; year: number };
+    const rowCandidates: NearEntry[] = [];
+    const lineCandidates: NearEntry[] = [];
+    for (let g = gFrom; g < gTo; g++) {
+      const ni = raw.nameIdx[g]!;
+      const isRow = ownNames.has(ni) || ownCompact.has(compactName(ni));
+      const isLine = !isRow && lineNames.has(ni);
+      if (!isRow && !isLine) continue;
+      for (let y = year - MARKET_YEAR_TOLERANCE; y <= year + MARKET_YEAR_TOLERANCE; y++) {
+        if (!store.groupHasYear(g, y)) continue;
+        if (isRow) rowCandidates.push({ g, year: y });
+        else lineCandidates.push({ g, year: y });
+      }
+    }
+
+    const review = [...ownNames].some((n) => pending.has(`${makeId}:${n}`)) ? undefined : reviewed.get(makeId);
+    const wanted = query.markets ?? allMarkets;
+    return wanted.map((market) => {
+      const mInfo = marketMasks.get(market);
+      for (const [via, entries] of [["row", rowCandidates], ["line", lineCandidates]] as const) {
+        const evidence = new Set<string>();
+        for (const { g, year: y } of entries) {
+          const ssIdx = raw.sourceSetIdx[g]!;
+          if (mInfo && store.sourceSetMatchesMask(ssIdx, mInfo.mask)) {
+            for (const sIdx of mInfo.indices) {
+              if (store.sourceSetHas(ssIdx, sIdx)) evidence.add(raw.sources[sIdx]!.source_id);
+            }
+          }
+          if (store.reviewedMarketsOfGroup(g)?.includes(market)) {
+            for (const sIdx of rowMarketSourceIndices) {
+              if (store.sourceSetHas(ssIdx, sIdx)) evidence.add(raw.sources[sIdx]!.source_id);
+            }
+          }
+          for (const scoped of scopedRow.get(`${y}:${makeId}:${raw.modelIds[g]!}`) ?? []) {
+            if (scoped.markets.includes(market)) evidence.add(`identity:${scoped.identityId}`);
+          }
+        }
+        if (via === "row") {
+          for (const offer of offers) {
+            if (offer.makeId === makeId && offer.markets.includes(market) && year >= offer.from && year <= offer.to && [...ownNames].some((n) => offer.names.has(n))) {
+              evidence.add(`reviewed-offer:${offer.id}`);
+            }
+          }
+        }
+        if (evidence.size) return { market, answer: "listed" as const, evidence: [...evidence].sort(), via };
+      }
+      if (review && year >= review.from && year <= review.to) {
+        const registers = complete.filter(({ source }) =>
+          source.markets!.includes(market) &&
+          year - MARKET_YEAR_TOLERANCE >= source.complete_from! &&
+          year <= (source.complete_to ?? source.year_to) &&
+          [...types].some((t) => source.complete_vehicle_type_ids!.includes(t)));
+        if (registers.length) return { market, answer: "absent" as const, evidence: registers.map(({ source }) => source.source_id) };
+      }
+      return { market, answer: "unknown" as const, evidence: [] };
+    });
+  }
+
+  function coverage(): MarketCoverage {
+    return {
+      reviewedMakes: markets.reviewedMakes.map(([makeId, yearFrom, yearTo, reviewedAt]) => ({ makeId, makeName: store.makeNameById.get(makeId) ?? "", yearFrom, yearTo, reviewedAt })),
+      markets: allMarkets,
+      completeSources: complete.map(({ source }) => ({ sourceId: source.source_id, markets: [...source.markets!], yearFrom: source.complete_from!, yearTo: source.complete_to ?? source.year_to, vehicleTypeIds: [...source.complete_vehicle_type_ids!] })),
+      offers: offers.map((o) => ({ id: o.id, makeId: o.makeId, modelNames: [...o.names].map((n) => raw.modelNames[n]!), yearFrom: o.from, yearTo: o.to, markets: [...o.markets] })),
+    };
+  }
+  return { answer, coverage };
+}
+
+let answerer: ReturnType<typeof createStoreMarketAnswerer> | undefined;
+const bundled = () => (answerer ??= createStoreMarketAnswerer(getCatalogStore(), marketData, graph));
 
 /**
  * Per market, whether a catalog row (make, model, year) was on the road there: `listed`, `absent` or
