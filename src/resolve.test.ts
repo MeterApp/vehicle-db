@@ -324,3 +324,21 @@ describe("the market of reviewed manufacturer rows", () => {
     expect(plain("2025 Example Car").status).toBe("MATCHED");
   });
 });
+
+test("without a market, a year row no reviewed identity of that name covers answers as a plain row", () => {
+  for (const year of [1992, 2004, 2014, 2022]) {
+    const r = resolveVehicle(`${year} Land Rover Defender 130`);
+    expect(r.status, String(year)).toBe("MATCHED");
+    // The old truck never takes the modern car's identity.
+    expect(r.candidates[0]?.identityId).toBeUndefined();
+    expect(r.candidates[0]?.catalogSelections.map((s) => s.year)).toEqual([year]);
+  }
+  // A row linked to a one-market identity still needs its market, a stated market still needs evidence,
+  // and nothing here answers for the exterior.
+  expect(resolveVehicle("2025 Land Rover Defender 130").status).toBe("SCOPE_UNVERIFIED");
+  expect(resolveVehicle("2025 Land Rover Defender 130", { market: "US" }).status).toBe("MATCHED");
+  expect(resolveVehicle("2004 Land Rover Defender 130", { market: "US" }).status).not.toBe("MATCHED");
+  expect(resolveVehicle("2004 Land Rover Defender 130", { market: "GB" }).status).not.toBe("MATCHED");
+  expect(resolveVehicle("2004 Land Rover Defender 130", { depth: "visual" }).status).not.toBe("MATCHED");
+  expect(resolveVehicle("2019 Land Rover Defender 130").status).not.toBe("MATCHED");
+});
