@@ -403,6 +403,16 @@
     },
     {
       "identityId": "genesis:electrified-gv70",
+      "year": 2022,
+      "makeId": 5083,
+      "modelId": 2236543119,
+      "vehicleTypeId": 7,
+      "evidenceIds": [
+        "oem:genesis-electrified-gv70-first"
+      ]
+    },
+    {
+      "identityId": "genesis:electrified-gv70",
       "year": 2023,
       "makeId": 5083,
       "modelId": 3023423525,

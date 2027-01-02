@@ -1,0 +1,38 @@
+{
+  "make": "RENAULT SAMSUNG",
+  "makeId": 1902188687,
+  "identities": [],
+  "aliases": [],
+  "makeAliases": [
+    {
+      "text": "Samsung",
+      "makeId": 1902188687,
+      "markets": [
+        "KR"
+      ],
+      "evidenceIds": [
+        "renault-samsung:samsung-name"
+      ]
+    },
+    {
+      "text": "Samsung Motors",
+      "makeId": 1902188687,
+      "markets": [
+        "KR"
+      ],
+      "evidenceIds": [
+        "renault-samsung:samsung-name"
+      ]
+    }
+  ],
+  "catalogLinks": [],
+  "evidence": [
+    {
+      "id": "renault-samsung:samsung-name",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://www.nissan-global.com/EN/DOCUMENT/PDF/ALLIANCE/HANDBOOK/2004/arriance_hb2004_02.pdf",
+      "retrievedAt": "2027-01-02",
+      "note": "The Renault-Nissan Alliance handbook of 2004 names Renault Samsung Motors as the maker and captions its cars 'Samsung SM5' and 'Samsung SM3'. One make under a short and a long name. No generation or visual equivalence asserted."
+    }
+  ]
+}

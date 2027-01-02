@@ -1313,7 +1313,7 @@ test("BMW's first 6 Series and Z1, Honda's Vamos, Buick's GS and the long Kangoo
   expect(years("BUICK", "Somerset")).toEqual([1986, 1987]);
   expect(years("BUICK", "Funeral Coach/Hearse")).toEqual([1996]);
   expect(years("RENAULT", "Kangoo Van L2")).toEqual(run(2023, 2026));
-  expect(years("GENESIS", "Electrified GV70")).toEqual(run(2023, 2027));
+  expect(years("GENESIS", "Electrified GV70")).toEqual(run(2022, 2027));
   expect(years("MERCEDES-BENZ", "G500L")).toEqual(run(1998, 2010));
 });
 
@@ -2474,4 +2474,34 @@ test("2.305.0 carries the Renault 9, 11 and 19 by door count, the South African 
   expect(years("TOYOTA", "Echo 2-Door")).toEqual(run(2000, 2005));
   expect(years("TOYOTA", "Echo 4-Door")).toEqual(run(2000, 2005));
   expect(years("FORD", "Bronco", 7).slice(0, 31)).toEqual(run(1966, 1996));
+});
+
+test("2.307.0 carries Genesis from its Korean launches, Renault Samsung, Lynk & Co in China, Rizon, the Renault 21 by body, the Palio Weekend without a hole, the Hypermini and the Omoda O4", () => {
+  const rows = allCatalogRows();
+  const years = (make: string, model: string, type = 2) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("GENESIS", "G70")).toEqual(run(2017, 2027));
+  expect(years("GENESIS", "G80")).toEqual(run(2016, 2027));
+  expect(years("GENESIS", "G90")).toEqual(run(2015, 2027));
+  expect(years("GENESIS", "GV80", 7)).toEqual(run(2020, 2027));
+  expect(years("GENESIS", "GV80 Coupe", 7)).toEqual(run(2023, 2027));
+  expect(years("GENESIS", "GV70", 7)[0]).toBe(2020);
+  expect(years("GENESIS", "GV60", 7)[0]).toBe(2021);
+  expect(years("RENAULT SAMSUNG", "SM3")).toEqual(run(2002, 2018));
+  expect(years("RENAULT SAMSUNG", "SM5")).toEqual(run(1998, 2018));
+  expect(years("RENAULT SAMSUNG", "SM7")).toEqual(run(2004, 2019));
+  expect(years("LYNK&CO", "01", 7)).toEqual(run(2017, 2023));
+  expect(years("LYNK&CO", "02", 7)).toEqual(run(2018, 2022));
+  expect(years("LYNK&CO", "03")).toEqual(run(2018, 2026));
+  // The e18L and e18M are 2024 models; the e18Lx and e18Mx took their place for 2025.
+  expect(years("RIZON", "e16L", 3)).toEqual(run(2024, 2026));
+  expect(years("RIZON", "e18L", 3)).toEqual([2024]);
+  expect(years("RIZON", "e18Lx", 3)).toEqual([2025, 2026]);
+  expect(years("RENAULT", "21 Hatchback")).toEqual(run(1989, 1993));
+  expect(years("RENAULT", "21 Sedan")).toEqual(run(1986, 1993));
+  expect(years("RENAULT", "21 Nevada")).toEqual(run(1986, 1993));
+  expect(years("FIAT", "Palio Weekend")).toEqual(run(1996, 2020));
+  expect(years("NISSAN", "Hypermini")).toEqual([2000, 2001]);
+  expect(years("OMODA", "O4", 7)).toEqual([2026]);
 });

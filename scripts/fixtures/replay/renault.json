@@ -176,5 +176,9 @@
   {"query":"1989 Renault 11","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["9","19"]},
   {"query":"1982 Renault 9","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["11","19"]},
   {"query":"1985 Renault 9","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["11","19"]},
-  {"query":"1988 Renault 9","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["11","19"]}
+  {"query":"1988 Renault 9","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["11","19"]},
+  {"query":"1989 Renault 21 Hatchback","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["21","21 Sedan","21 Nevada"]},
+  {"query":"1989 Renault 21 Sedan","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["21","21 Hatchback","21 Nevada"]},
+  {"query":"1988 Renault 21 Nevada","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["21","21 Hatchback","21 Sedan"]},
+  {"query":"1987 Renault 21","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["21 Sedan","21 Nevada"]}
 ]

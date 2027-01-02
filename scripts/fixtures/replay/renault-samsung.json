@@ -1,0 +1,6 @@
+[
+  {"query":"2002 Renault Samsung SM3","cohort":"synthetic","options":{"market":"KR","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["SM5","SM7"]},
+  {"query":"2004 Renault Samsung SM5","cohort":"synthetic","options":{"market":"KR","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["SM3","SM7"]},
+  {"query":"1998 Renault Samsung SM5","cohort":"synthetic","options":{"market":"KR","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["SM3","SM7"]},
+  {"query":"2012 Renault Samsung SM7","cohort":"synthetic","options":{"market":"KR","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["SM3","SM5"]}
+]

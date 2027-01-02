@@ -362,5 +362,7 @@
   {"query":"1988 Nissan Patrol","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Patrol 3-Door","Patrol 5-Door"]},
   {"query":"1989 Nissan Patrol","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Patrol 3-Door","Patrol 5-Door"]},
   {"query":"2006 Nissan Tiida Sedan","cohort":"synthetic","options":{"market":"NZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TIIDA","Versa Hatchback"]},
-  {"query":"2010 Nissan Tiida Sedan","cohort":"synthetic","options":{"market":"NZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TIIDA","Versa Hatchback"]}
+  {"query":"2010 Nissan Tiida Sedan","cohort":"synthetic","options":{"market":"NZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TIIDA","Versa Hatchback"]},
+  {"query":"2000 Nissan Hypermini","cohort":"synthetic","options":{"market":"JP","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["MICRA","Leaf","LEAF"]},
+  {"query":"2001 Nissan Hypermini","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["MICRA","Leaf","LEAF"]}
 ]

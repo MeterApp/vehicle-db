@@ -1,0 +1,10 @@
+{
+  "make": "OMODA",
+  "makeId": 5205453478,
+  "evidence": [
+    {"url":"https://omoda.co.id/en/news/omoda-o4-ev-resmi-hadir-di-indonesia-mulai-dari-rp-329-juta-usung-konsep-first-only-ai-car-cyber-mecha","note":"Omoda Indonesia's release announces the price of the battery-electric O4 for Indonesia on 2026-12-11. Calendar catalog year, Indonesia; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-02."}
+  ],
+  "entries": [
+    {"model":"O4","vehicleTypeId":7,"market":"ID","yearBasis":"catalog-year","years":[2026],"evidence":0,"forbidSubstitutions":["5","C5","E5"]}
+  ]
+}

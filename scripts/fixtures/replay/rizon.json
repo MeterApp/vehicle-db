@@ -1,0 +1,8 @@
+[
+  {"query":"2025 Rizon e16L","cohort":"synthetic","options":{"market":"US","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["e16M","e18Lx"]},
+  {"query":"2025 Rizon e16M","cohort":"synthetic","options":{"market":"US","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["e16L","e18Mx"]},
+  {"query":"2024 Rizon e18L","cohort":"synthetic","options":{"market":"US","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["e18M","e18Lx"]},
+  {"query":"2024 Rizon e18M","cohort":"synthetic","options":{"market":"US","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["e18L","e18Mx"]},
+  {"query":"2026 Rizon e18Lx","cohort":"synthetic","options":{"market":"US","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["e18L","e18Mx"]},
+  {"query":"2026 Rizon e18Mx","cohort":"synthetic","options":{"market":"US","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["e18M","e18Lx"]}
+]
