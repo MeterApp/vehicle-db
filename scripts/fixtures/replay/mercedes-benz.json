@@ -662,5 +662,8 @@
   {"query":"2003 Mercedes-Benz A-Class Long Wheelbase","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["A-Class","A 140"]},
   {"query":"2004 Mercedes-Benz A-Class Long Wheelbase","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["A-Class","A 140"]},
   {"query":"1980 Mercedes-Benz 450 SEL","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["450 SL","450 SLC"]},
-  {"query":"2017 Mercedes-Benz SLC","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["280 SLC","SL"]}
+  {"query":"2017 Mercedes-Benz SLC","cohort":"synthetic","options":{"vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["280 SLC","SL"]},
+  {"query":"2005 Mercedes-Benz R-Class Long Wheelbase","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["R-Class","R CLASS"]},
+  {"query":"2010 Mercedes-Benz R-Class Long Wheelbase","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["R-Class","R CLASS"]},
+  {"query":"2005 Mercedes-Benz R-Class","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["R-Class Long Wheelbase"]}
 ]

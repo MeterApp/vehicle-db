@@ -1,0 +1,8 @@
+[
+  {"query":"2016 Ravon R2","cohort":"synthetic","options":{"market":"RU","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["R4","Nexia","Gentra","Matiz"]},
+  {"query":"2018 Ravon R2","cohort":"synthetic","options":{"market":"RU","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["R4","Nexia","Gentra","Matiz"]},
+  {"query":"2018 Ravon R4","cohort":"synthetic","options":{"market":"RU","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["R2","Nexia","Gentra","Matiz"]},
+  {"query":"2017 Ravon Nexia","cohort":"synthetic","options":{"market":"RU","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["R2","R4","Gentra","Matiz"]},
+  {"query":"2018 Ravon Gentra","cohort":"synthetic","options":{"market":"RU","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["R2","R4","Nexia","Matiz"]},
+  {"query":"2016 Ravon Matiz","cohort":"synthetic","options":{"market":"RU","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["R2","R4","Nexia","Gentra"]}
+]

@@ -9,7 +9,7 @@
 
 Year, make and model data for cars, vans, trucks, buses and motorcycles around the world. Use it as an npm package, a SQLite or Postgres database, CSV files, or a hosted API. It is free, and the package works offline with no dependencies.
 
-The current snapshot spans **1931–2027** and includes **1,653 makes** and **44,007 models** in **214,137 model years**, from **24 data sources**.
+The current snapshot spans **1931–2027** and includes **1,654 makes** and **44,027 models** in **214,302 model years**, from **24 data sources**.
 
 ```bash
 npm install @meterapp/vehicle-db
@@ -226,15 +226,15 @@ Use it for delivery zones, dealer territories, fleet geofences and fare areas. I
 | Years | 1931–2027 |
 | Sources | 24 |
 | Vehicle types | 7 |
-| Makes | 1,653 |
-| Models | 44,007 |
-| Model years | 214,137 |
-| Make records (`getMakes()`) | 1,665 |
-| Model records (distinct `modelId`) | 49,487 |
-| Model-year records (`getModels()`) | 235,688 |
+| Makes | 1,654 |
+| Models | 44,027 |
+| Model years | 214,302 |
+| Make records (`getMakes()`) | 1,666 |
+| Model records (distinct `modelId`) | 49,523 |
+| Model-year records (`getModels()`) | 235,853 |
 | Bundled data | 4.2 MB |
 
-Makes and models are counted by distinct name, ignoring case, accents and punctuation. The package holds more records (1,665 makes from `getMakes()`) because sources spell some names differently.
+Makes and models are counted by distinct name, ignoring case, accents and punctuation. The package holds more records (1,666 makes from `getMakes()`) because sources spell some names differently.
 
 ## Docs
 
