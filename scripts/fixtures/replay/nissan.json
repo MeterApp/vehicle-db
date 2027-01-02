@@ -360,5 +360,7 @@
   {"query":"1986 Nissan Patrol","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Patrol 3-Door","Patrol 5-Door"]},
   {"query":"1987 Nissan Patrol","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Patrol 3-Door","Patrol 5-Door"]},
   {"query":"1988 Nissan Patrol","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Patrol 3-Door","Patrol 5-Door"]},
-  {"query":"1989 Nissan Patrol","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Patrol 3-Door","Patrol 5-Door"]}
+  {"query":"1989 Nissan Patrol","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Patrol 3-Door","Patrol 5-Door"]},
+  {"query":"2006 Nissan Tiida Sedan","cohort":"synthetic","options":{"market":"NZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TIIDA","Versa Hatchback"]},
+  {"query":"2010 Nissan Tiida Sedan","cohort":"synthetic","options":{"market":"NZ","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["TIIDA","Versa Hatchback"]}
 ]

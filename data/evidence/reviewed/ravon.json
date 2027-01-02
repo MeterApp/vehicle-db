@@ -1,0 +1,32 @@
+{
+  "make": "RAVON",
+  "makeId": 4120895064,
+  "evidence": [
+    {"url":"https://web.archive.org/web/20160903223806/http://ravon.ru/","note":"Ravon's Russian site, archived in September 2016, lists the Ravon R2 for sale with its price. Calendar catalog year 2016, Russia; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-02."},
+    {"url":"https://web.archive.org/web/20170603212737/https://ravon.ru/","note":"Ravon's Russian site, archived in June 2017, lists the Ravon R2 for sale with its price. Calendar catalog year 2017, Russia; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-02."},
+    {"url":"https://web.archive.org/web/20180629155640/https://ravon.ru/","note":"Ravon's Russian site, archived in June 2018, lists the Ravon R2 for sale with its price. Calendar catalog year 2018, Russia; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-02."},
+    {"url":"https://web.archive.org/web/20160903223806/http://ravon.ru/","note":"Ravon's Russian site, archived in September 2016, lists the Ravon Nexia for sale with its price. Calendar catalog year 2016, Russia; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-02."},
+    {"url":"https://web.archive.org/web/20170603212737/https://ravon.ru/","note":"Ravon's Russian site, archived in June 2017, lists the Ravon Nexia for sale with its price. Calendar catalog year 2017, Russia; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-02."},
+    {"url":"https://web.archive.org/web/20180629155640/https://ravon.ru/","note":"Ravon's Russian site, archived in June 2018, lists the Ravon Nexia for sale with its price. Calendar catalog year 2018, Russia; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-02."},
+    {"url":"https://web.archive.org/web/20160903223806/http://ravon.ru/","note":"Ravon's Russian site, archived in September 2016, lists the Ravon Gentra for sale with its price. Calendar catalog year 2016, Russia; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-02."},
+    {"url":"https://web.archive.org/web/20170603212737/https://ravon.ru/","note":"Ravon's Russian site, archived in June 2017, lists the Ravon Gentra for sale with its price. Calendar catalog year 2017, Russia; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-02."},
+    {"url":"https://web.archive.org/web/20180629155640/https://ravon.ru/","note":"Ravon's Russian site, archived in June 2018, lists the Ravon Gentra for sale with its price. Calendar catalog year 2018, Russia; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-02."},
+    {"url":"https://web.archive.org/web/20170603212737/https://ravon.ru/","note":"Ravon's Russian site, archived in June 2017, lists the Ravon R4 for sale with its price. Calendar catalog year 2017, Russia; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-02."},
+    {"url":"https://web.archive.org/web/20180629155640/https://ravon.ru/","note":"Ravon's Russian site, archived in June 2018, lists the Ravon R4 for sale with its price. Calendar catalog year 2018, Russia; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-02."},
+    {"url":"https://web.archive.org/web/20160903223806/http://ravon.ru/","note":"Ravon's Russian site, archived in September 2016, lists the Ravon Matiz for sale with its price. Calendar catalog year 2016, Russia; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-02."}
+  ],
+  "entries": [
+    {"model":"Gentra","vehicleTypeId":2,"market":"RU","yearBasis":"catalog-year","years":[2016],"evidence":6,"forbidSubstitutions":["Matiz","Nexia","R2","R4"]},
+    {"model":"Gentra","vehicleTypeId":2,"market":"RU","yearBasis":"catalog-year","years":[2017],"evidence":7,"forbidSubstitutions":["Matiz","Nexia","R2","R4"]},
+    {"model":"Gentra","vehicleTypeId":2,"market":"RU","yearBasis":"catalog-year","years":[2018],"evidence":8,"forbidSubstitutions":["Matiz","Nexia","R2","R4"]},
+    {"model":"Matiz","vehicleTypeId":2,"market":"RU","yearBasis":"catalog-year","years":[2016],"evidence":11,"forbidSubstitutions":["Gentra","Nexia","R2","R4"]},
+    {"model":"Nexia","vehicleTypeId":2,"market":"RU","yearBasis":"catalog-year","years":[2016],"evidence":3,"forbidSubstitutions":["Gentra","Matiz","R2","R4"]},
+    {"model":"Nexia","vehicleTypeId":2,"market":"RU","yearBasis":"catalog-year","years":[2017],"evidence":4,"forbidSubstitutions":["Gentra","Matiz","R2","R4"]},
+    {"model":"Nexia","vehicleTypeId":2,"market":"RU","yearBasis":"catalog-year","years":[2018],"evidence":5,"forbidSubstitutions":["Gentra","Matiz","R2","R4"]},
+    {"model":"R2","vehicleTypeId":2,"market":"RU","yearBasis":"catalog-year","years":[2016],"evidence":0,"forbidSubstitutions":["Gentra","Matiz","Nexia","R4"]},
+    {"model":"R2","vehicleTypeId":2,"market":"RU","yearBasis":"catalog-year","years":[2017],"evidence":1,"forbidSubstitutions":["Gentra","Matiz","Nexia","R4"]},
+    {"model":"R2","vehicleTypeId":2,"market":"RU","yearBasis":"catalog-year","years":[2018],"evidence":2,"forbidSubstitutions":["Gentra","Matiz","Nexia","R4"]},
+    {"model":"R4","vehicleTypeId":2,"market":"RU","yearBasis":"catalog-year","years":[2017],"evidence":9,"forbidSubstitutions":["Gentra","Matiz","Nexia","R2"]},
+    {"model":"R4","vehicleTypeId":2,"market":"RU","yearBasis":"catalog-year","years":[2018],"evidence":10,"forbidSubstitutions":["Gentra","Matiz","Nexia","R2"]}
+  ]
+}

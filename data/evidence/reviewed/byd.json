@@ -30,7 +30,9 @@
     {"url":"https://www.hkexnews.hk/listedco/listconews/sehk/2021/0329/2021032902856.pdf","note":"BYD's 2020 annual report, filed in Hong Kong on 2021-03-29, state that the Song Plus fuel version was released in September 2020. The SUV, not the Song Pro or Song L. Calendar catalog year 2020, China; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."},
     {"url":"https://carnewschina.com/2021/10/05/100000th-byd-song-plus-rolled-off-the-assembly-line/","note":"CarNewsChina reports the 100,000th Song PLUS built on 2021-10-02 and the DM-i and EV versions joining the fuel version in 2021. The SUV, not the Song Pro or Song L. Calendar catalog year 2021, China; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."},
     {"url":"https://www.byd.com/id/newsroom/byd-atto-1-diperkenalkan-di-giias-2025--penuhi-kebutuhan-segmen-","note":"BYD Indonesia's release of 25 July 2025 launches the ATTO 1 with prices. The electric city car, not the ATTO 2 or ATTO 3. Calendar catalog year 2025, Indonesia; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2026-12-31."},
-    {"url":"https://www.byd.com/br/historico-condicoes","note":"BYD Brazil's official archive of sales conditions offers the new 'BYD YUAN PRO, 0 km, 2026/2027' for purchases from 2026-11-01 to 2026-11-30 (also in the August, September and October 2026 conditions), beside an earlier '2025/2026' car. The Brazilian pair is year of manufacture / model year, so 2027 is the factory model year. Same nameplate as the published YUAN PRO rows of the SENATRAN register; the electric Yuan Pro, not the Yuan Plus or the Yuan Pro DM-i. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."}
+    {"url":"https://www.byd.com/br/historico-condicoes","note":"BYD Brazil's official archive of sales conditions offers the new 'BYD YUAN PRO, 0 km, 2026/2027' for purchases from 2026-11-01 to 2026-11-30 (also in the August, September and October 2026 conditions), beside an earlier '2025/2026' car. The Brazilian pair is year of manufacture / model year, so 2027 is the factory model year. Same nameplate as the published YUAN PRO rows of the SENATRAN register; the electric Yuan Pro, not the Yuan Plus or the Yuan Pro DM-i. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-01."},
+    {"url":"https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0326/2024032602559.pdf","note":"BYD's annual report for 2023 dates the market launch of the Seagull in China to April 2023 and reports its sales that year. Calendar catalog year 2023, China; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-02."},
+    {"url":"https://electrek.co/2024/03/06/byd-launches-cheaper-seagull-ev-9700-price/","note":"Electrek of March 6, 2024 reports BYD putting the Seagull Honor Edition on sale in China from 69,800 yuan; BYD's annual report for 2024 (https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0324/2025032401238.pdf) also names Seagull launches in Chile and Colombia that year. Calendar catalog year 2024, China; not a factory model year. No generation or visual equivalence asserted. Facts only; no text or images copied. Retrieved 2027-01-02."}
   ],
   "entries": [
     {"model":"ATTO 1","vehicleTypeId":2,"market":"ID","yearBasis":"catalog-year","years":[2025],"evidence":27},
@@ -43,11 +45,14 @@
     {"model":"QIN PLUS EV","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2025],"evidence":4},
     {"model":"QIN PLUS EV","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2026],"evidence":6},
     {"model":"Racco","vehicleTypeId":2,"market":"JP","yearBasis":"catalog-year","years":[2026],"evidence":19},
+    {"model":"SEAGULL","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2023],"evidence":29,"forbidSubstitutions":["DOLPHIN"]},
+    {"model":"SEAGULL","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2024],"evidence":30,"forbidSubstitutions":["DOLPHIN"]},
     {"model":"SEAL","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2022],"evidence":24},
     {"model":"SONG L DM-I","vehicleTypeId":7,"market":"CN","yearBasis":"catalog-year","years":[2025],"evidence":2},
     {"model":"SONG L EV","vehicleTypeId":7,"market":"CN","yearBasis":"catalog-year","years":[2025],"evidence":1},
     {"model":"SONG PLUS","vehicleTypeId":7,"market":"CN","yearBasis":"catalog-year","years":[2020],"evidence":25},
     {"model":"SONG PLUS","vehicleTypeId":7,"market":"CN","yearBasis":"catalog-year","years":[2021],"evidence":26},
+    {"model":"YUAN PRO","vehicleTypeId":7,"market":"BR","yearBasis":"model-year","years":[2027],"evidence":28},
     {"model":"e1","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2019],"evidence":11},
     {"model":"e1","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2020],"evidence":12},
     {"model":"e2","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2019],"evidence":7},
@@ -60,7 +65,6 @@
     {"model":"e2","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2026],"evidence":23},
     {"model":"e3","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2019],"evidence":13},
     {"model":"e3","vehicleTypeId":2,"market":"CN","yearBasis":"catalog-year","years":[2020],"evidence":14},
-    {"model":"eMAX 7","vehicleTypeId":7,"market":"IN","yearBasis":"catalog-year","years":[2024],"evidence":0},
-    {"model":"YUAN PRO","vehicleTypeId":7,"market":"BR","yearBasis":"model-year","years":[2027],"evidence":28}
+    {"model":"eMAX 7","vehicleTypeId":7,"market":"IN","yearBasis":"catalog-year","years":[2024],"evidence":0}
   ]
 }

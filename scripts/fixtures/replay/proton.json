@@ -1,0 +1,15 @@
+[
+  {"query":"2002 Proton Arena","cohort":"synthetic","options":{"market":"MY","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["SAGA","WIRA"]},
+  {"query":"2011 Proton Arena","cohort":"synthetic","options":{"market":"MY","vehicleTypeId":3},"expectedStatus":"MATCHED","forbiddenModelNames":["SAGA"]},
+  {"query":"2008 Proton Saga","cohort":"synthetic","options":{"market":"MY","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["PERSONA","ISWARA"]},
+  {"query":"2011 Proton Saga","cohort":"synthetic","options":{"market":"MY","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["PERSONA","ISWARA"]},
+  {"query":"2010 Proton Exora","cohort":"synthetic","options":{"market":"MY","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["ERTIGA"]},
+  {"query":"2012 Proton Inspira","cohort":"synthetic","options":{"market":"MY","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["PREVE"]},
+  {"query":"2005 Proton Perdana","cohort":"synthetic","options":{"market":"MY","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["WAJA"]},
+  {"query":"2013 Proton Preve","cohort":"synthetic","options":{"market":"MY","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["INSPIRA"]},
+  {"query":"2009 Proton Satria Neo","cohort":"synthetic","options":{"market":"MY","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["SATRIA"]},
+  {"query":"2005 Proton Satria","cohort":"synthetic","options":{"market":"MY","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["SATRIA NEO"]},
+  {"query":"2004 Proton Waja","cohort":"synthetic","options":{"market":"MY","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["WIRA"]},
+  {"query":"2003 Proton Iswara","cohort":"synthetic","options":{"market":"MY","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["SAGA"]},
+  {"query":"2003 Proton Juara","cohort":"synthetic","options":{"market":"MY","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["EXORA"]}
+]

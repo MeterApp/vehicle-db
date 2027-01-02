@@ -1,0 +1,10 @@
+[
+  {"query":"2022 Li Auto L9","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["L6","L7","L8","MEGA","ONE","i8","I6"]},
+  {"query":"2026 Li Auto L9","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["L6","L7","L8","MEGA","ONE","i8","I6"]},
+  {"query":"2023 Li Auto L8","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["L6","L7","L9","MEGA","ONE","i8","I6"]},
+  {"query":"2024 Li Auto L7","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["L6","L8","L9","MEGA","ONE","i8","I6"]},
+  {"query":"2025 Li Auto L6","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["L7","L8","L9","MEGA","ONE","i8","I6"]},
+  {"query":"2024 Li Auto MEGA","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["L6","L7","L8","L9","ONE","i8","I6"]},
+  {"query":"2021 Li Auto ONE","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["L6","L7","L8","L9","MEGA","i8","I6"]},
+  {"query":"2025 Li Auto i8","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["L6","L7","L8","L9","MEGA","ONE","I6"]}
+]

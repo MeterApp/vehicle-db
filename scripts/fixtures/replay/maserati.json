@@ -46,5 +46,7 @@
   {"query":"1973 MASERATI Indy","cohort":"synthetic","options":{"market":"GB","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Bora","Merak","Khamsin"]},
   {"query":"1974 MASERATI Indy","cohort":"synthetic","options":{"market":"GB","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Bora","Merak","Khamsin"]},
   {"query":"1988 MASERATI Biturbo","cohort":"synthetic","forbiddenModelNames":["228"]},
-  {"query":"1987 MASERATI Biturbo","cohort":"synthetic","forbiddenModelNames":["Spyder"]}
+  {"query":"1987 MASERATI Biturbo","cohort":"synthetic","forbiddenModelNames":["Spyder"]},
+  {"query":"1986 Maserati Biturbo 425","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Biturbo","Spyder"]},
+  {"query":"1987 Maserati Biturbo 420","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Biturbo","Spyder"]}
 ]
