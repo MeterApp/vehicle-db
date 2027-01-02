@@ -136,5 +136,15 @@
   {"query":"2004 Honda That's","cohort":"synthetic","options":{"market":"JP","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Life","Zest"]},
   {"query":"2005 Honda That's","cohort":"synthetic","options":{"market":"JP","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Life","Zest"]},
   {"query":"2006 Honda That's","cohort":"synthetic","options":{"market":"JP","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Life","Zest"]},
-  {"query":"2007 Honda That's","cohort":"synthetic","options":{"market":"JP","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Life","Zest"]}
+  {"query":"2007 Honda That's","cohort":"synthetic","options":{"market":"JP","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["Life","Zest"]},
+  {"query":"1999 Honda Civic Si Coupe","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Civic Si Sedan","Civic Coupe","Civic Sedan","Civic Si"]},
+  {"query":"2012 Honda Civic Si Coupe","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Civic Si Sedan","Civic Coupe","Civic Sedan","Civic Si"]},
+  {"query":"2020 Honda Civic Si Coupe","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Civic Si Sedan","Civic Coupe","Civic Sedan","Civic Si"]},
+  {"query":"2007 Honda Civic Si Sedan","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Civic Si Coupe","Civic Coupe","Civic Sedan","Civic Si"]},
+  {"query":"2013 Honda Civic Si Sedan","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Civic Si Coupe","Civic Coupe","Civic Sedan","Civic Si"]},
+  {"query":"2020 Honda Civic Si Sedan","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Civic Si Coupe","Civic Coupe","Civic Sedan","Civic Si"]},
+  {"query":"1986 Honda Civic Si","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Civic Si Coupe","Civic Si Sedan","Civic Sedan"]},
+  {"query":"1994 Honda Civic Si","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Civic Si Coupe","Civic Si Sedan","Civic Sedan"]},
+  {"query":"2004 Honda Civic Si","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Civic Si Coupe","Civic Si Sedan","Civic Sedan"]},
+  {"query":"2016 Honda Civic Si Coupe","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"YEAR_UNVERIFIED","forbiddenModelNames":["Civic Coupe","Civic Si"]}
 ]

@@ -1,0 +1,17 @@
+[
+  {"query":"2013 Qoros 3 Sedan","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["3 Hatch","3 City SUV","3 GT","5"]},
+  {"query":"2017 Qoros 3 Sedan","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["3 Hatch","3 City SUV","3 GT","5"]},
+  {"query":"2020 Qoros 3 Sedan","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["3 Hatch","3 City SUV","3 GT","5"]},
+  {"query":"2014 Qoros 3 Hatch","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["3 Sedan","3 City SUV","3 GT","5"]},
+  {"query":"2017 Qoros 3 Hatch","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["3 Sedan","3 City SUV","3 GT","5"]},
+  {"query":"2020 Qoros 3 Hatch","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["3 Sedan","3 City SUV","3 GT","5"]},
+  {"query":"2014 Qoros 3 City SUV","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["3 Sedan","3 Hatch","3 GT","5"]},
+  {"query":"2017 Qoros 3 City SUV","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["3 Sedan","3 Hatch","3 GT","5"]},
+  {"query":"2020 Qoros 3 City SUV","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["3 Sedan","3 Hatch","3 GT","5"]},
+  {"query":"2016 Qoros 5","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["3 Sedan","3 Hatch","3 City SUV","3 GT"]},
+  {"query":"2018 Qoros 5","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["3 Sedan","3 Hatch","3 City SUV","3 GT"]},
+  {"query":"2020 Qoros 5","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["3 Sedan","3 Hatch","3 City SUV","3 GT"]},
+  {"query":"2017 Qoros 3 GT","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["3 Sedan","3 Hatch","3 City SUV","5"]},
+  {"query":"2019 Qoros 3 GT","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["3 Sedan","3 Hatch","3 City SUV","5"]},
+  {"query":"2020 Qoros 3 GT","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["3 Sedan","3 Hatch","3 City SUV","5"]}
+]
