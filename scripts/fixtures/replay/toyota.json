@@ -337,5 +337,11 @@
   {"query":"2012 TOYOTA Innova","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Innova Crysta","Innova HyCross","Avanza"]},
   {"query":"2013 TOYOTA Innova","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Innova Crysta","Innova HyCross","Avanza"]},
   {"query":"2014 TOYOTA Innova","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Innova Crysta","Innova HyCross","Avanza"]},
-  {"query":"2015 TOYOTA Innova Crysta","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7,"yearBasis":"catalog-year"},"forbiddenModelNames":["Innova","Innova Hycross","Innova Crysta"]}
+  {"query":"2015 TOYOTA Innova Crysta","cohort":"synthetic","options":{"market":"IN","vehicleTypeId":7,"yearBasis":"catalog-year"},"forbiddenModelNames":["Innova","Innova Hycross","Innova Crysta"]},
+  {"query":"2000 Toyota Echo 2-Door","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Echo 4-Door","YARIS"]},
+  {"query":"2003 Toyota Echo 2-Door","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Echo 4-Door","YARIS"]},
+  {"query":"2005 Toyota Echo 2-Door","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Echo 4-Door","YARIS"]},
+  {"query":"2000 Toyota Echo 4-Door","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Echo 2-Door","YARIS"]},
+  {"query":"2003 Toyota Echo 4-Door","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Echo 2-Door","YARIS"]},
+  {"query":"2005 Toyota Echo 4-Door","cohort":"synthetic","options":{"market":"US","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Echo 2-Door","YARIS"]}
 ]

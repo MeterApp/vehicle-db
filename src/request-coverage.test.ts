@@ -2189,7 +2189,7 @@ test("BMW 8 Series and 2 Series bodies, Dacias before the Logan, FAW Chile, Veri
   for (const model of ["F-2250", "F-2650", "F-2650 EV", "F-2655", "F-1724", "F-1726", "F-916", "F-1117 L", "F-1419 L", "F-513", "F-615"])
     expect(years("FAW", model)).toEqual([2026]);
   // The register's spelling carries the whole run: never a second "Polo Classic".
-  expect(years("VOLKSWAGEN", "POLO-CLASSIC")).toEqual([...run(1982, 1985), ...run(1995, 2000)]);
+  expect(years("VOLKSWAGEN", "POLO-CLASSIC")).toEqual([...run(1982, 1985), ...run(1995, 2003)]);
   expect(years("VOLKSWAGEN", "Polo Classic")).toEqual([]);
   expect(years("VOLKSWAGEN", "GOLF VI")).toEqual(run(2008, 2012));
   expect(years("MAHINDRA", "Verito")).toEqual(run(2011, 2018));
@@ -2444,4 +2444,34 @@ test("2.304.0 carries the first Polo GTIs, the 1980s Polo Classic and Derby, the
   expect(years("HOLDEN", "Combo", 3)).toEqual(run(1996, 2013));
   expect(years("MAZDA", "RX-7").slice(0, 13)).toEqual(run(1978, 1990));
   expect(years("MAZDA", "RX-7 Convertible")).toEqual(run(1987, 1991));
+});
+
+test("2.305.0 carries the Renault 9, 11 and 19 by door count, the South African Polo Classic and Playa, the Civic Si by body, Qoros, the Porsche 924, 944 and 959 families, the US Echo by door count and the Bronco from 1966", () => {
+  const rows = allCatalogRows();
+  const years = (make: string, model: string, type = 2) =>
+    [...new Set(rows.filter(r => r.make === make && r.model === model.toUpperCase() && r.type === type).map(r => r.year))].sort((a, b) => a - b);
+  const run = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+  expect(years("RENAULT", "19 3-Door")).toEqual(run(1988, 1995));
+  expect(years("RENAULT", "19 5-Door")).toEqual(run(1988, 1995));
+  expect(years("RENAULT", "19 Chamade")).toEqual(run(1989, 1995));
+  expect(years("RENAULT", "11 3-Door")).toEqual(run(1983, 1989));
+  expect(years("RENAULT", "11 5-Door")).toEqual(run(1983, 1988));
+  expect(years("RENAULT", "9").slice(0, 7)).toEqual(run(1982, 1988));
+  expect(years("VOLKSWAGEN", "Polo Playa")).toEqual(run(1998, 2002));
+  // No Si for 2016: one generation ended with 2015, the next began with 2017.
+  expect(years("HONDA", "Civic Si Coupe")).toEqual([1999, 2000, ...run(2006, 2015), ...run(2017, 2020)]);
+  expect(years("HONDA", "Civic Si Sedan")).toEqual([...run(2007, 2015), ...run(2017, 2020)]);
+  expect(years("QOROS", "3 Sedan")).toEqual(run(2013, 2020));
+  expect(years("QOROS", "3 Hatch")).toEqual(run(2014, 2020));
+  expect(years("QOROS", "3 City SUV", 7)).toEqual(run(2014, 2020));
+  expect(years("QOROS", "3 GT")).toEqual(run(2017, 2020));
+  expect(years("QOROS", "5", 7)).toEqual(run(2016, 2020));
+  expect(years("PORSCHE", "959")).toEqual([1987, 1988]);
+  expect(years("PORSCHE", "944").slice(0, 13)).toEqual(run(1982, 1994));
+  expect(years("PORSCHE", "944 Turbo")).toEqual(run(1985, 1991));
+  expect(years("PORSCHE", "944 S2 Cabriolet")).toEqual(run(1989, 1991));
+  expect(years("PORSCHE", "924").slice(0, 10)).toEqual(run(1976, 1985));
+  expect(years("TOYOTA", "Echo 2-Door")).toEqual(run(2000, 2005));
+  expect(years("TOYOTA", "Echo 4-Door")).toEqual(run(2000, 2005));
+  expect(years("FORD", "Bronco", 7).slice(0, 31)).toEqual(run(1966, 1996));
 });

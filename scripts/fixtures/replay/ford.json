@@ -374,5 +374,8 @@
   {"query":"1980 FORD Escort","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Orion","Fiesta","Cortina"]},
   {"query":"1981 FORD Escort","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Orion","Fiesta","Cortina"]},
   {"query":"1982 FORD Escort","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Orion","Fiesta","Cortina"]},
-  {"query":"1983 FORD Escort","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Orion","Fiesta","Cortina"]}
+  {"query":"1983 FORD Escort","cohort":"synthetic","options":{"market":"NL","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Orion","Fiesta","Cortina"]},
+  {"query":"1966 Ford Bronco","cohort":"synthetic","options":{"market":"US","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Bronco II","Bronco Sport"]},
+  {"query":"1975 Ford Bronco","cohort":"synthetic","options":{"market":"US","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Bronco II","Bronco Sport"]},
+  {"query":"1983 Ford Bronco","cohort":"synthetic","options":{"market":"US","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Bronco II","Bronco Sport"]}
 ]

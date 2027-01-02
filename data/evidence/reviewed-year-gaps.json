@@ -25,10 +25,15 @@
       "make": "HONDA",
       "model": "Civic Si",
       "years": [
+        1988,
+        1996,
+        1997,
+        1998,
+        2001,
         2016,
         2021
       ],
-      "reason": "Between Si generations: American Honda's Civic Si channel has specifications for 2015 and 2017 and for 2020 and 2022, none for 2016 or 2021.",
+      "reason": "Between Si generations: American Honda's Civic Si timeline gives 1986-1987, 1989-1995, 1999-2000 and 2002-2015, and its Civic Si channel has specifications for 2017 and for 2020 and 2022, none for 2016 or 2021.",
       "url": "https://hondanews.com/en-US/honda-automobiles/channels/honda-civic-si?selectedTabId=honda-civic-si-specs"
     },
     {
@@ -675,6 +680,24 @@
       ],
       "reason": "The Truth About Cars dates every car London Coach finished in Michigan to 1985 or 1986, 75 in all, and the EPA file lists the London Taxi for 1986 only. The years from 1990 are vPIC's own.",
       "url": "https://www.thetruthaboutcars.com/2018/04/rare-rides-1986-london-sterling-limousine-formality-finery/"
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic Si Coupe",
+      "years": [
+        2016
+      ],
+      "reason": "Between Si generations: American Honda's Civic Si timeline ends one generation with 2015 and its specifications resume with 2017.",
+      "url": "https://hondanews.com/en-US/releases/release-5d911be38cf30e49d54f6cb4520829b7-honda-civic-si-timeline-and-milestones"
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic Si Sedan",
+      "years": [
+        2016
+      ],
+      "reason": "Between Si generations: American Honda's Civic Si timeline ends one generation with 2015 and its specifications resume with 2017.",
+      "url": "https://hondanews.com/en-US/releases/release-5d911be38cf30e49d54f6cb4520829b7-honda-civic-si-timeline-and-milestones"
     }
   ]
 }
