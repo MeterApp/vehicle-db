@@ -31,5 +31,7 @@
   {"query":"2025 Land Rover Defender 130","cohort":"synthetic","options":{"market":"US","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Defender","Defender 90","Defender 110"]},
   {"query":"2026 Land Rover Defender 130","cohort":"synthetic","options":{"market":"US","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Defender","Defender 90","Defender 110"]},
   {"query":"2027 Land Rover Defender 130","cohort":"synthetic","options":{"market":"US","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["Defender","Defender 90","Defender 110"]},
-  {"query":"2025 Land Rover Defender 130","cohort":"synthetic","options":{"market":"GB","vehicleTypeId":7},"forbiddenModelNames":["Defender 130"]}
+  {"query":"2025 Land Rover Defender 130","cohort":"synthetic","options":{"market":"GB","vehicleTypeId":7},"forbiddenModelNames":["Defender 130"]},
+  {"query":"2004 Land Rover Defender 130","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Defender","Defender 90","Defender 110"]},
+  {"query":"2014 Land Rover Defender 130","cohort":"synthetic","expectedStatus":"MATCHED","forbiddenModelNames":["Defender","Defender 90","Defender 110"]}
 ]

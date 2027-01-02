@@ -549,7 +549,22 @@ function createIndexedResolver(adapter: CatalogAdapter, identities: IdentityGrap
       ).values(),
     ];
 
-    if (allNamed.length || aliases.length) {
+    // A reviewed name can belong to one generation while the year asked for is another vehicle's row (the 2004
+    // Defender 130 is the old truck). With no market to check, a year row no identity of that name is linked to
+    // answers as any plain row does. A row that is linked keeps asking for the scope it was reviewed in.
+    const rowIsAnotherVehicle = () => {
+      if (year === undefined || options.market !== undefined || (options.depth ?? "catalog") !== "catalog") return false;
+      if (named.some(scopeOk)) return false;
+      const rows = (mkIndex.byNormName.get(text) ?? []).filter(
+        (r) =>
+          r.year === year &&
+          (options.vehicleTypeId === undefined || r.vehicleTypeId === options.vehicleTypeId) &&
+          (sourceIndex === undefined || r.hasSource(sourceIndex)),
+      );
+      return rows.length > 0 && rows.every((r) => linkedTo(r).length === 0);
+    };
+
+    if ((allNamed.length || aliases.length) && !rowIsAnotherVehicle()) {
       let matching = named.filter(scopeOk);
       if (!matching.length) {
         const otherScopeFits = named.some((n) => ancestry(n).every((p) => scopeMatches({ ...p, years: undefined }, context)));
