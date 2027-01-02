@@ -37,5 +37,7 @@
   {"query":"2016 FIAT Ottimo","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Viaggio","Bravo","Tipo"]},
   {"query":"2017 FIAT Ottimo","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["Viaggio","Bravo","Tipo"]},
   {"query":"2021 Fiat 500e","cohort":"synthetic","options":{"market":"GB","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["500"]},
-  {"query":"2022 Fiat 500e","cohort":"synthetic","options":{"market":"GB","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["500"]}
+  {"query":"2022 Fiat 500e","cohort":"synthetic","options":{"market":"GB","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["500"]},
+  {"query":"2013 Fiat Palio Weekend","cohort":"synthetic","options":{"market":"BR","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["PALIO","SIENA"]},
+  {"query":"2008 Fiat Palio Weekend","cohort":"synthetic","options":{"market":"BR","vehicleTypeId":2},"expectedStatus":"MATCHED","forbiddenModelNames":["PALIO","SIENA"]}
 ]

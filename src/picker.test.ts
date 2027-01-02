@@ -58,7 +58,7 @@ describe("picker", () => {
     const lynk = getPickerMakes({ year: 2025 }).find((m) => m.makeName === "LYNK&CO")!;
     const names = (year: number) => getPickerModels({ year, makeId: lynk.makeId }).map((m) => m.modelName);
     expect(names(2025)).toContain("03+");
-    expect(names(2025)).not.toContain("03");
+    expect(names(2025)).toContain("03"); // sold in China beside Vietnam's 03+
     expect(names(2026)).toContain("03");
     expect(getPickerMakes({ year: 2019, vehicleTypeIds: [1] }).filter((m) => /^MOTO.GUZZI$/.test(m.makeName))).toHaveLength(1);
   });

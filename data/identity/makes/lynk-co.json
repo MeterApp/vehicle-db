@@ -121,6 +121,33 @@
         "CN"
       ],
       "yearBasis": "catalog-year"
+    },
+    {
+      "id": "catalog:3885285967:03:cn",
+      "kind": "line",
+      "makeId": 3885285967,
+      "vehicleTypeId": 2,
+      "name": "03",
+      "names": [
+        "03"
+      ],
+      "evidenceIds": [
+        "gasgoo:lynk-co-03-cn"
+      ],
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "markets": [
+        "CN"
+      ],
+      "yearBasis": "catalog-year"
     }
   ],
   "aliases": [],
@@ -184,6 +211,86 @@
       "evidenceIds": [
         "cohort:3885285967:07-em-p:2024:CN"
       ]
+    },
+    {
+      "identityId": "catalog:3885285967:03:cn",
+      "year": 2018,
+      "makeId": 3885285967,
+      "modelId": 3073273704,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "gasgoo:lynk-co-03-cn"
+      ]
+    },
+    {
+      "identityId": "catalog:3885285967:03:cn",
+      "year": 2019,
+      "makeId": 3885285967,
+      "modelId": 3073273704,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "gasgoo:lynk-co-03-cn"
+      ]
+    },
+    {
+      "identityId": "catalog:3885285967:03:cn",
+      "year": 2020,
+      "makeId": 3885285967,
+      "modelId": 3073273704,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "gasgoo:lynk-co-03-cn"
+      ]
+    },
+    {
+      "identityId": "catalog:3885285967:03:cn",
+      "year": 2021,
+      "makeId": 3885285967,
+      "modelId": 3073273704,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "gasgoo:lynk-co-03-cn"
+      ]
+    },
+    {
+      "identityId": "catalog:3885285967:03:cn",
+      "year": 2022,
+      "makeId": 3885285967,
+      "modelId": 3073273704,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "gasgoo:lynk-co-03-cn"
+      ]
+    },
+    {
+      "identityId": "catalog:3885285967:03:cn",
+      "year": 2023,
+      "makeId": 3885285967,
+      "modelId": 3073273704,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "gasgoo:lynk-co-03-cn"
+      ]
+    },
+    {
+      "identityId": "catalog:3885285967:03:cn",
+      "year": 2024,
+      "makeId": 3885285967,
+      "modelId": 3073273704,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "gasgoo:lynk-co-03-cn"
+      ]
+    },
+    {
+      "identityId": "catalog:3885285967:03:cn",
+      "year": 2025,
+      "makeId": 3885285967,
+      "modelId": 3073273704,
+      "vehicleTypeId": 2,
+      "evidenceIds": [
+        "gasgoo:lynk-co-03-cn"
+      ]
     }
   ],
   "evidence": [
@@ -228,6 +335,13 @@
       "url": "https://zgh.com/media-center/news/2024-04-26/?lang=en",
       "retrievedAt": "2026-10-13",
       "note": "Geely Holding April26,2024 dated release explicitly identifies Lynk&Co07EM-P PHEV sedan unveiled in China March2024. Calendar announced catalog year only; no Vietnam-market proof or equivalence to07GT."
+    },
+    {
+      "id": "gasgoo:lynk-co-03-cn",
+      "sourceId": "manufacturer-reviewed-catalog",
+      "url": "https://auto.gasgoo.com/qcxl/cxxl/2018/12/1591",
+      "retrievedAt": "2027-01-02",
+      "note": "Gasgoo's sales tables for China count the Lynk & Co 03 in every year from 2018 to 2025; Geely's report on 2018 dates its launch to October 2018. Calendar catalog year, China; not a factory model year."
     }
   ]
 }

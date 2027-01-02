@@ -1,0 +1,6 @@
+[
+  {"query":"2018 Lynk&Co 01","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["02","03"]},
+  {"query":"2021 Lynk&Co 01","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["02","03"]},
+  {"query":"2019 Lynk&Co 02","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":7},"expectedStatus":"MATCHED","forbiddenModelNames":["01","03"]},
+  {"query":"2020 Lynk&Co 03","cohort":"synthetic","options":{"market":"CN","vehicleTypeId":2,"yearBasis":"catalog-year"},"expectedStatus":"MATCHED","forbiddenModelNames":["03+","01","02"]}
+]
